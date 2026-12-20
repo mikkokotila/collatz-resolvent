@@ -1,0 +1,1467 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-f61d1e247eab49ef9c9a88808151d84d",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:13:40.014677+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | screen the sensitivity of individual odd-period exclusion",
+  "scope": "Compare changes in counts for successive cumulative upper bounds 10^12 to 10^22 at two shared minimum floors. Use 11 points per floor and the filters in the previous comparison.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Design sensitivity only. Uniform cells and equal screen costs are modeling choices. Distinguishing cells does not measure proof probability. No hypothetical filter has been proved by this calculation."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Compare changes in counts for successive cumulative upper bounds 10^12 to 10^22 at two shared minimum floors. Use 11 points per floor and the filters in the previous comparison.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Design sensitivity only. Uniform cells and equal screen costs are modeling choices. Distinguishing cells does not measure proof probability. No hypothetical filter has been proved by this calculation."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-hercher",
+      "kind": "publication",
+      "title": "Hercher 2023 with 2026 corrigendum",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html",
+      "date": null,
+      "locator": "Corollary 29 and arithmetic in the surrounding text",
+      "excerpt": "Paraphrase: Use a common cutoff of 137500000000 and reciprocal denominator 3781 times 2^60.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-height",
+      "kind": "publication",
+      "title": "Odd heights of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/210/v1",
+      "date": null,
+      "locator": "Section 6",
+      "excerpt": "Paraphrase: A finite upper bound on the gap times the minimum divided by the odd period applies to positive integer cycles.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-gap",
+      "kind": "publication",
+      "title": "A bound on the total logarithmic gap of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/217/v1",
+      "date": null,
+      "locator": "Theorem and finite computation",
+      "excerpt": "Paraphrase: Use the reported rational upper bound on the sum as an individual cap.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "uri": null,
+      "title": "Milfoil investigate, count-filter comparison on 22 cells",
+      "date": null,
+      "locator": "method_metadata runs, counts and rankings",
+      "excerpt": "Computed with fixed opportunity weights and equal cost per screen.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-test",
+      "kind": "simulation",
+      "summary": "Under equal cost, the three deterministic screens have information 1.561768, 0.684038 and 0.439497 bits, respectively. Recomputing for each floor separately reverses the first two ranks on the higher floor. The inputs measure effects on a filter, with no sampling of orbits.",
+      "source_ids": [
+        "s-hercher",
+        "s-height",
+        "s-gap",
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "Design sensitivity only. Uniform cells and equal screen costs are modeling choices. Distinguishing cells does not measure proof probability. No hypothetical filter has been proved by this calculation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-test",
+      "class": "derived_inference",
+      "statement": "With equal design weight on the 22 specified benchmark cells, Milfoil ranked a reciprocal slope of 0.135/F first by information about the cell from the binned change in its survivor count. With the higher floor alone, the proposed 0.017 total gap cap ranked first.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-test"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Q ranges from 1 to 10^j for j=12,...,22, omitting Q <= 137500000000.",
+              "F = 2075 times 2^60 or provisionally 2^73. Baseline tests 0 < P ln 2 − Q ln 3 < min(Q/(3 times 3781 times 2^60),0.239405721417628923673537068706798201151902188639525251817511 Q/F,10580237664102933069824/443902449389746650087423).",
+              "Apply separately a slope of 0.135/F, an absolute cap of 0.017, and a cutoff of 10^12.",
+              "Fraction of baseline survivors removed in categories zero, (0,1%), [1%,10%), [10%,30%), [30%,100%].",
+              "One equal-cost screen per intervention. Equal design weights on cells."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Expected information of a deterministic filter test"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "With equal design weight on the 22 specified benchmark cells, Milfoil ranked a reciprocal slope of 0.135/F first by information about the cell from the binned change in its survivor count. With the higher floor alone, the proposed 0.017 total gap cap ranked first."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-test"
+          ],
+          "source_ids": [
+            "s-hercher",
+            "s-height",
+            "s-gap",
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil investigate with exact rational floor sums",
+            "inputs": [
+              "Q ranges from 1 to 10^j for j=12,...,22, omitting Q <= 137500000000.",
+              "F = 2075 times 2^60 or provisionally 2^73. Baseline tests 0 < P ln 2 − Q ln 3 < min(Q/(3 times 3781 times 2^60),0.239405721417628923673537068706798201151902188639525251817511 Q/F,10580237664102933069824/443902449389746650087423).",
+              "Apply separately a slope of 0.135/F, an absolute cap of 0.017, and a cutoff of 10^12.",
+              "Fraction of baseline survivors removed in categories zero, (0,1%), [1%,10%), [10%,30%), [30%,100%].",
+              "One equal-cost screen per intervention. Equal design weights on cells."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "q-priority",
+      "question": "Can an inverse-ancestor bound improve the per-period reciprocal slope with a finite, independently checkable inequality?",
+      "claim_ids": [
+        "c-test"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Compare changes in counts for successive cumulative upper bounds 10^12 to 10^22 at two shared minimum floors. Use 11 points per floor and the filters in the previous comparison.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can an inverse-ancestor bound improve the per-period reciprocal slope with a finite, independently checkable inequality?"
+    ]
+  },
+  "method_metadata": {
+    "runs": {
+      "policy": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "original12": 0.045454545454545456,
+            "original13": 0.045454545454545456,
+            "original14": 0.045454545454545456,
+            "original15": 0.045454545454545456,
+            "original16": 0.045454545454545456,
+            "original17": 0.045454545454545456,
+            "original18": 0.045454545454545456,
+            "original19": 0.045454545454545456,
+            "original20": 0.045454545454545456,
+            "original21": 0.045454545454545456,
+            "original22": 0.045454545454545456,
+            "new12": 0.045454545454545456,
+            "new13": 0.045454545454545456,
+            "new14": 0.045454545454545456,
+            "new15": 0.045454545454545456,
+            "new16": 0.045454545454545456,
+            "new17": 0.045454545454545456,
+            "new18": 0.045454545454545456,
+            "new19": 0.045454545454545456,
+            "new20": 0.045454545454545456,
+            "new21": 0.045454545454545456,
+            "new22": 0.045454545454545456
+          },
+          "cost_unit": "one idealized literature and proof screen",
+          "tests": {
+            "reciprocal": {
+              "cost": 1,
+              "likelihoods": {
+                "original12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original13": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original14": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original15": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original16": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original17": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original18": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original19": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original20": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 1,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original22": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new13": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new14": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new15": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new16": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new17": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new18": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new19": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new20": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new22": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 1,
+                  "medium": 0,
+                  "large": 0
+                }
+              }
+            },
+            "aggregate": {
+              "cost": 1,
+              "likelihoods": {
+                "original12": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original13": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original14": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original15": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original16": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original17": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original18": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original19": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original20": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original22": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "new12": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new13": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new14": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new15": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new16": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new17": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new18": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new19": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new20": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "new22": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                }
+              }
+            },
+            "firsttrillion": {
+              "cost": 1,
+              "likelihoods": {
+                "original12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "original13": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original14": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original15": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original16": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original17": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original18": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original19": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original20": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original21": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original22": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new13": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new14": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new15": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new16": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new17": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new18": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new19": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new20": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new21": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new22": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                }
+              }
+            }
+          }
+        },
+        "ranking": [
+          {
+            "test": "reciprocal",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.0,
+              "tiny": 0.045454545454545456,
+              "small": 0.09090909090909091,
+              "medium": 0.4090909090909091,
+              "large": 0.4545454545454546
+            },
+            "expected_bits": 1.5617677112802777,
+            "bits_per_cost": 1.5617677112802777
+          },
+          {
+            "test": "aggregate",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.8181818181818182,
+              "tiny": 0.0,
+              "small": 0.0,
+              "medium": 0.18181818181818182,
+              "large": 0.0
+            },
+            "expected_bits": 0.684038435639042,
+            "bits_per_cost": 0.684038435639042
+          },
+          {
+            "test": "firsttrillion",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.0,
+              "tiny": 0.9090909090909092,
+              "small": 0.0,
+              "medium": 0.0,
+              "large": 0.09090909090909091
+            },
+            "expected_bits": 0.4394969869215131,
+            "bits_per_cost": 0.4394969869215131
+          }
+        ]
+      },
+      "original": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "original12": 0.09090909090909091,
+            "original13": 0.09090909090909091,
+            "original14": 0.09090909090909091,
+            "original15": 0.09090909090909091,
+            "original16": 0.09090909090909091,
+            "original17": 0.09090909090909091,
+            "original18": 0.09090909090909091,
+            "original19": 0.09090909090909091,
+            "original20": 0.09090909090909091,
+            "original21": 0.09090909090909091,
+            "original22": 0.09090909090909091
+          },
+          "cost_unit": "one idealized literature and proof screen",
+          "tests": {
+            "reciprocal": {
+              "cost": 1,
+              "likelihoods": {
+                "original12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original13": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original14": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original15": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original16": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original17": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original18": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original19": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original20": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 1,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original22": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                }
+              }
+            },
+            "aggregate": {
+              "cost": 1,
+              "likelihoods": {
+                "original12": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original13": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original14": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original15": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original16": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original17": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original18": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original19": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original20": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "original22": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                }
+              }
+            },
+            "firsttrillion": {
+              "cost": 1,
+              "likelihoods": {
+                "original12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "original13": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original14": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original15": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original16": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original17": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original18": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original19": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original20": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original21": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "original22": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                }
+              }
+            }
+          }
+        },
+        "ranking": [
+          {
+            "test": "reciprocal",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.0,
+              "tiny": 0.09090909090909091,
+              "small": 0.09090909090909091,
+              "medium": 0.8181818181818182,
+              "large": 0.0
+            },
+            "expected_bits": 0.8658566174572233,
+            "bits_per_cost": 0.8658566174572233
+          },
+          {
+            "test": "aggregate",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.8181818181818182,
+              "tiny": 0.0,
+              "small": 0.0,
+              "medium": 0.18181818181818182,
+              "large": 0.0
+            },
+            "expected_bits": 0.6840384356390415,
+            "bits_per_cost": 0.6840384356390415
+          },
+          {
+            "test": "firsttrillion",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.0,
+              "tiny": 0.9090909090909092,
+              "small": 0.0,
+              "medium": 0.0,
+              "large": 0.09090909090909091
+            },
+            "expected_bits": 0.4394969869215135,
+            "bits_per_cost": 0.4394969869215135
+          }
+        ]
+      },
+      "new": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "new12": 0.09090909090909091,
+            "new13": 0.09090909090909091,
+            "new14": 0.09090909090909091,
+            "new15": 0.09090909090909091,
+            "new16": 0.09090909090909091,
+            "new17": 0.09090909090909091,
+            "new18": 0.09090909090909091,
+            "new19": 0.09090909090909091,
+            "new20": 0.09090909090909091,
+            "new21": 0.09090909090909091,
+            "new22": 0.09090909090909091
+          },
+          "cost_unit": "one idealized literature and proof screen",
+          "tests": {
+            "reciprocal": {
+              "cost": 1,
+              "likelihoods": {
+                "new12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new13": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new14": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new15": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new16": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new17": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new18": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new19": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new20": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new22": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 1,
+                  "medium": 0,
+                  "large": 0
+                }
+              }
+            },
+            "aggregate": {
+              "cost": 1,
+              "likelihoods": {
+                "new12": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new13": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new14": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new15": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new16": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new17": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new18": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new19": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new20": {
+                  "none": 1,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new21": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                },
+                "new22": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 1,
+                  "large": 0
+                }
+              }
+            },
+            "firsttrillion": {
+              "cost": 1,
+              "likelihoods": {
+                "new12": {
+                  "none": 0,
+                  "tiny": 0,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 1
+                },
+                "new13": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new14": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new15": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new16": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new17": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new18": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new19": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new20": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new21": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                },
+                "new22": {
+                  "none": 0,
+                  "tiny": 1,
+                  "small": 0,
+                  "medium": 0,
+                  "large": 0
+                }
+              }
+            }
+          }
+        },
+        "ranking": [
+          {
+            "test": "aggregate",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.8181818181818182,
+              "tiny": 0.0,
+              "small": 0.0,
+              "medium": 0.18181818181818182,
+              "large": 0.0
+            },
+            "expected_bits": 0.6840384356390415,
+            "bits_per_cost": 0.6840384356390415
+          },
+          {
+            "test": "reciprocal",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.0,
+              "tiny": 0.0,
+              "small": 0.09090909090909091,
+              "medium": 0.0,
+              "large": 0.9090909090909092
+            },
+            "expected_bits": 0.4394969869215135,
+            "bits_per_cost": 0.4394969869215135
+          },
+          {
+            "test": "firsttrillion",
+            "cost": 1.0,
+            "forecast": {
+              "none": 0.0,
+              "tiny": 0.9090909090909092,
+              "small": 0.0,
+              "medium": 0.0,
+              "large": 0.09090909090909091
+            },
+            "expected_bits": 0.4394969869215135,
+            "bits_per_cost": 0.4394969869215135
+          }
+        ]
+      }
+    },
+    "counts": {
+      "original12": {
+        "base": "49",
+        "reciprocal": "41",
+        "aggregate": "49",
+        "firsttrillion": "0"
+      },
+      "original13": {
+        "base": "5444",
+        "reciprocal": "4069",
+        "aggregate": "5444",
+        "firsttrillion": "5395"
+      },
+      "original14": {
+        "base": "550985",
+        "reciprocal": "407084",
+        "aggregate": "550985",
+        "firsttrillion": "550936"
+      },
+      "original15": {
+        "base": "55157952",
+        "reciprocal": "40706231",
+        "aggregate": "55157952",
+        "firsttrillion": "55157903"
+      },
+      "original16": {
+        "base": "5515905844",
+        "reciprocal": "4070619217",
+        "aggregate": "5515905844",
+        "firsttrillion": "5515905795"
+      },
+      "original17": {
+        "base": "551590617755",
+        "reciprocal": "407061914567",
+        "aggregate": "551590617755",
+        "firsttrillion": "551590617706"
+      },
+      "original18": {
+        "base": "55159061890181",
+        "reciprocal": "40706191454734",
+        "aggregate": "55159061890181",
+        "firsttrillion": "55159061890132"
+      },
+      "original19": {
+        "base": "5515906189070745",
+        "reciprocal": "4070619145472715",
+        "aggregate": "5515906189070745",
+        "firsttrillion": "5515906189070696"
+      },
+      "original20": {
+        "base": "551590618907124157",
+        "reciprocal": "407061914547264603",
+        "aggregate": "551590618907124157",
+        "firsttrillion": "551590618907124108"
+      },
+      "original21": {
+        "base": "29027008240036028901",
+        "reciprocal": "27124258734844767351",
+        "aggregate": "21799538203743808194",
+        "firsttrillion": "29027008240036028852"
+      },
+      "original22": {
+        "base": "338501551292702807455",
+        "reciprocal": "336598801787511545905",
+        "aggregate": "242531879459755209527",
+        "firsttrillion": "338501551292702807406"
+      },
+      "new12": {
+        "base": "18",
+        "reciprocal": "10",
+        "aggregate": "18",
+        "firsttrillion": "0"
+      },
+      "new13": {
+        "base": "1826",
+        "reciprocal": "1030",
+        "aggregate": "1826",
+        "firsttrillion": "1808"
+      },
+      "new14": {
+        "base": "182845",
+        "reciprocal": "103110",
+        "aggregate": "182845",
+        "firsttrillion": "182827"
+      },
+      "new15": {
+        "base": "18284765",
+        "reciprocal": "10310712",
+        "aggregate": "18284765",
+        "firsttrillion": "18284747"
+      },
+      "new16": {
+        "base": "1828476506",
+        "reciprocal": "1031071134",
+        "aggregate": "1828476506",
+        "firsttrillion": "1828476488"
+      },
+      "new17": {
+        "base": "182847650800",
+        "reciprocal": "103107113364",
+        "aggregate": "182847650800",
+        "firsttrillion": "182847650782"
+      },
+      "new18": {
+        "base": "18284765080313",
+        "reciprocal": "10310711336495",
+        "aggregate": "18284765080313",
+        "firsttrillion": "18284765080295"
+      },
+      "new19": {
+        "base": "1828476508031281",
+        "reciprocal": "1031071133649383",
+        "aggregate": "1828476508031281",
+        "firsttrillion": "1828476508031263"
+      },
+      "new20": {
+        "base": "182847650803128044",
+        "reciprocal": "103107113364938241",
+        "aggregate": "182847650803128044",
+        "firsttrillion": "182847650803128026"
+      },
+      "new21": {
+        "base": "18219580479359492095",
+        "reciprocal": "10310711336493823245",
+        "aggregate": "16301542196539074320",
+        "firsttrillion": "18219580479359492077"
+      },
+      "new22": {
+        "base": "327694123532026270649",
+        "reciprocal": "315191360624258335107",
+        "aggregate": "237033883452550475653",
+        "firsttrillion": "327694123532026270631"
+      }
+    }
+  }
+}
