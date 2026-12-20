@@ -1,0 +1,50 @@
+id: C-9a977b0fd44d5ada93b1bee6b8997403
+class: derived_inference
+statement: For the archived 190-turn Collatz inquiry, Milfoil 0.1.0.dev100 matched
+  4 of 289 receipts directly. The remaining 285 computation outputs matched by digest
+  on dev100, and replay with the 12 recorded Milfoil engines matched all 285 full
+  receipts.
+uncertainty: medium
+evidence_ids:
+- E-b8f41061a0cd59c1b444d0e1c61dfb54
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Reproducibility of the earlier Collatz Milfoil archive. The inquiry snapshot
+        has 190 turns. The separate journal audit concerns 95 archived or reconstructed
+        sources. These are different views of overlapping work.
+      - Replay is conditional on the supplied data and validation code. Solver checks
+        may concern relaxations, controls or summaries. The recorded verdicts do not
+        validate their surrounding mathematical arguments. The source index omits
+        private paths, raw conversations and research instructions.
+    observed: {}
+  outcome:
+    name: Archive validation counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the archived 190-turn Collatz inquiry, Milfoil 0.1.0.dev100 matched
+        4 of 289 receipts directly. The remaining 285 computation outputs matched
+        by digest on dev100, and replay with the 12 recorded Milfoil engines matched
+        all 285 full receipts.
+  provenance:
+    evidence_ids:
+    - E-b8f41061a0cd59c1b444d0e1c61dfb54
+    source_ids:
+    - S-1590de97951b5369ab7323140baaa345
+    derivation:
+      kind: calculated
+      method: The 285 differing receipts all reported a changed engine. Running the
+        outer file version dev97 as a single runtime matched seven receipts in total.
+        For each experiment, read the engine version from its own plan. Reconstruct
+        the corresponding Milfoil source revision, run the archived request, and compare
+        the entire receipt digest. Separately compare each dev100 result payload by
+        its digest.
+      inputs:
+      - sha256:e46e0fcc5d357408603aca703dd05afeaf98712ebc08055b1c3adb58303b34b3
+edition:
+  submission_id: RUN-07a8b0d1699d4b3ba939f2a60891595e
+  number: 1

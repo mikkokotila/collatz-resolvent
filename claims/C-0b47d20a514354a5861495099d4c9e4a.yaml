@@ -1,0 +1,47 @@
+id: C-0b47d20a514354a5861495099d4c9e4a
+class: derived_inference
+statement: Integrity checks on the separate Collatz journal covered 8491 archived
+  or reconstructed requests with 36767 claim entries and 36104 distinct claim inputs.
+  After stored isolated rechecks, the counts were 21265 supported and 15502 counterexamples.
+uncertainty: medium
+evidence_ids:
+- E-28228828e8d050b6ad03f38873d5cefd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Reproducibility of the earlier Collatz Milfoil archive. The inquiry snapshot
+        has 190 turns. The separate journal audit concerns 95 archived or reconstructed
+        sources. These are different views of overlapping work.
+      - Replay is conditional on the supplied data and validation code. Solver checks
+        may concern relaxations, controls or summaries. The recorded verdicts do not
+        validate their surrounding mathematical arguments. The source index omits
+        private paths, raw conversations and research instructions.
+    observed: {}
+  outcome:
+    name: Archive validation counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Integrity checks on the separate Collatz journal covered 8491 archived
+        or reconstructed requests with 36767 claim entries and 36104 distinct claim
+        inputs. After stored isolated rechecks, the counts were 21265 supported and
+        15502 counterexamples.
+  provenance:
+    evidence_ids:
+    - E-28228828e8d050b6ad03f38873d5cefd
+    source_ids:
+    - S-05bdf959e56057f3b490af11e71304c3
+    derivation:
+      kind: calculated
+      method: Compare the plan and reply digests to the verification events in the
+        read-only SQLite journal. Reconcile all claim identifiers and saved rechecks.
+        Count the resulting entries. This validated stored evidence without rerunning
+        8491 requests.
+      inputs:
+      - sha256:0bd45ef46b9550536374d1548a0b0c016403b0d653e190e519c0f166c9fa35bf
+edition:
+  submission_id: RUN-07a8b0d1699d4b3ba939f2a60891595e
+  number: 1
