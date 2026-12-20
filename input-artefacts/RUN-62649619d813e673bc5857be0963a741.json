@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.5",
+  "input_method": "simulation",
+  "created_at": "2026-12-20T22:18:14.049955+00:00",
+  "researcher": "Milfoil",
+  "title": "Collatz | one-step inverse-ancestor residue control",
+  "scope": "Collatz | one-step inverse-ancestor residue control",
+  "origin": {
+    "mode": "retrospective",
+    "coverage": "partial",
+    "limitations": [
+      "Local model results only. Review the saved receipts and assumptions before reuse."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Milfoil thread snapshot with 1 active checks.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Local model results only. Review the saved receipts and assumptions before reuse."
+    ],
+    "artifacts": []
+  },
+  "claims": [
+    {
+      "id": "c-40da8e683c676daf64c221dddd2eedae",
+      "class": "derived_inference",
+      "statement": "For x=0 through 26, (3x+1)/2 modulo 81 yields each of the 27 classes congruent to 2 modulo 3 exactly once. Division denotes modular inversion.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-40da8e683c676daf64c221dddd2eedae"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "fixed={\"modulus\":81,\"multiplier\":41,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls={\"initial\":[1,4,7,10,13,16,19,22,25,28,31,34,37,40,43,46,49,52,55,58,61,64,67,70,73,76,79]}"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "computation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For x=0 through 26, (3x+1)/2 modulo 81 yields each of the 27 classes congruent to 2 modulo 3 exactly once. Division denotes modular inversion."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-40da8e683c676daf64c221dddd2eedae"
+          ],
+          "source_ids": [
+            "s-40da8e683c676daf64c221dddd2eedae"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "computation",
+            "inputs": [
+              "fixed = {\"modulus\":81,\"multiplier\":41,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls = {\"initial\":[1,4,7,10,13,16,19,22,25,28,31,34,37,40,43,46,49,52,55,58,61,64,67,70,73,76,79]}"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-40da8e683c676daf64c221dddd2eedae",
+      "kind": "simulation",
+      "summary": "computation simulation of state",
+      "source_ids": [
+        "s-40da8e683c676daf64c221dddd2eedae"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation.",
+        "Replay checks the calculation, not the interpretation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s-40da8e683c676daf64c221dddd2eedae",
+      "kind": "simulation",
+      "title": "computation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:40da8e683c676daf64c221dddd2eedae21ec6ce639443b59d7f07bb496cc616f",
+      "excerpt": "{\"coverage\":{\"budget\":10000,\"cardinalities\":{\"initial\":27},\"coverage\":\"exact\",\"covered_points\":27,\"cutoff_pairs_per_case\":{},\"evaluations\":27,\"exact_evaluations\":27,\"logical_points\":27,\"mode\":\"exact\",\"model_calls_upper_bound\":27,\"seed\":0,\"within_budget\":true},\"covered_points\":27,\"displays\":{\"state\":\"final remainder\"},\"evaluations\":27,\"model_calls\":27,\"omitted_rows\":0,\"remaining_rows\":3,\"roles\":{\"controlled\":[\"initial\"],\"fixed\":[\"modulus\",\"multiplier\",\"symbols\",\"width\",\"word\"],\"uncertain\":[]},\"rows\":[{\"controls\":{\"initial\":1},\"index\":0,\"inputs\":{\"initial\":1},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":41}},\"ticks\":{\"initial\":0}},{\"controls\":{\"initial\":4},\"index\":1,\"inputs\":{\"initial\":4},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":2}},\"ticks\":{\"initial\":1}},{\"controls\":{\"initial\":7},\"index\":2,\"inputs\":{\"initial\":7},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":44}},\"ticks\":{\"initial\":2}},{\"controls\":{\"initial\":10},\"index\":3,\"inputs\":{\"initial\":10},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":5}},\"ticks\":{\"initial\":3}},{\"controls\":{\"initial\":13},\"index\":4,\"inputs\":{\"initial\":13},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":47}},\"ticks\":{\"initial\":4}},{\"controls\":{\"initial\":16},\"index\":5,\"inputs\":{\"initial\":16},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":8}},\"ticks\":{\"initial\":5}},{\"controls\":{\"initial\":19},\"index\":6,\"inputs\":{\"initial\":19},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":50}},\"ticks\":{\"initial\":6}},{\"controls\":{\"initial\":22},\"index\":7,\"inputs\":{\"initial\":22},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":11}},\"ticks\":{\"initial\":7}},{\"controls\":{\"initial\":25},\"index\":8,\"inputs\":{\"initial\":25},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":53}},\"ticks\":{\"initial\":8}},{\"controls\":{\"initial\":28},\"index\":9,\"inputs\":{\"initial\":28},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":14}},\"ticks\":{\"initial\":9}},{\"controls\":{\"initial\":31},\"index\":10,\"inputs\":{\"initial\":31},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":56}},\"ticks\":{\"initial\":10}},{\"controls\":{\"initial\":34},\"index\":11,\"inputs\":{\"initial\":34},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":17}},\"ticks\":{\"initial\":11}},{\"controls\":{\"initial\":37},\"index\":12,\"inputs\":{\"initial\":37},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":59}},\"ticks\":{\"initial\":12}},{\"controls\":{\"initial\":40},\"index\":13,\"inputs\":{\"initial\":40},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":20}},\"ticks\":{\"initial\":13}},{\"controls\":{\"initial\":43},\"index\":14,\"inputs\":{\"initial\":43},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":62}},\"ticks\":{\"initial\":14}},{\"controls\":{\"initial\":46},\"index\":15,\"inputs\":{\"initial\":46},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":23}},\"ticks\":{\"initial\":15}},{\"controls\":{\"initial\":49},\"index\":16,\"inputs\":{\"initial\":49},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":65}},\"ticks\":{\"initial\":16}},{\"controls\":{\"initial\":52},\"index\":17,\"inputs\":{\"initial\":52},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":26}},\"ticks\":{\"initial\":17}},{\"controls\":{\"initial\":55},\"index\":18,\"inputs\":{\"initial\":55},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":68}},\"ticks\":{\"initial\":18}},{\"controls\":{\"initial\":58},\"index\":19,\"inputs\":{\"initial\":58},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":29}},\"ticks\":{\"initial\":19}},{\"controls\":{\"initial\":61},\"index\":20,\"inputs\":{\"initial\":61},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":71}},\"ticks\":{\"initial\":20}},{\"controls\":{\"initial\":64},\"index\":21,\"inputs\":{\"initial\":64},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":32}},\"ticks\":{\"initial\":21}},{\"controls\":{\"initial\":67},\"index\":22,\"inputs\":{\"initial\":67},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":74}},\"ticks\":{\"initial\":22}},{\"controls\":{\"initial\":70},\"index\":23,\"inputs\":{\"initial\":70},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":35}},\"ticks\":{\"initial\":23}}],\"run_id\":\"sha256:c74fcc99405f41979210aee1142b578a31d6161ece88a42ec7bf1169fbf19dba\",\"surfaces\":{\"baseline\":{\"boundaries\":[],\"boundary_count\":null,\"count\":27,\"effect_basis\":\"first_to_last_at_first_point\",\"hits\":null,\"interactions\":[],\"minimum_region_size\":null,\"near_target\":{},\"observed_cutoffs\":{\"state\":{\"count\":27,\"levels\":[{\"hits\":1,\"threshold\":80},{\"hits\":2,\"threshold\":77},{\"hits\":3,\"threshold\":74},{\"hits\":4,\"threshold\":71},{\"hits\":5,\"threshold\":68},{\"hits\":6,\"threshold\":65},{\"hits\":7,\"threshold\":62},{\"hits\":8,\"threshold\":59},{\"hits\":9,\"threshold\":56},{\"hits\":10,\"threshold\":53},{\"hits\":11,\"threshold\":50},{\"hits\":12,\"threshold\":47},{\"hits\":13,\"threshold\":44},{\"hits\":14,\"threshold\":41},{\"hits\":15,\"threshold\":38},{\"hits\":16,\"threshold\":35},{\"hits\":17,\"threshold\":32},{\"hits\":18,\"threshold\":29},{\"hits\":19,\"threshold\":26},{\"hits\":20,\"threshold\":23},{\"hits\":21,\"threshold\":20},{\"hits\":22,\"threshold\":17},{\"hits\":23,\"threshold\":14},{\"hits\":24,\"threshold\":11},{\"hits\":25,\"threshold\":8},{\"hits\":26,\"threshold\":5},{\"hits\":27,\"threshold\":2}],\"omitted\":0}},\"omitted_pairs\":0,\"ranges\":{\"state\":{\"max\":{\"controls\":{\"initial\":79},\"index\":26,\"value\":80},\"min\":{\"controls\":{\"initial\":4},\"index\":1,\"value\":2}}},\"reference\":{\"controls\":{\"initial\":1},\"index\":0},\"region_count\":null,\"regions\":[],\"scan_axis\":null,\"scan_basis\":null,\"sensitivity\":{\"initial\":{\"delta\":{\"state\":39},\"from\":1,\"to\":79}},\"trend_axis\":\"initial\",\"trends\":{\"state\":{\"falls\":13,\"reversals\":25,\"rises\":13,\"ties\":0}}}}}",
+      "access": "inspected"
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "next",
+      "question": "Which controls are useful for a reciprocal-height bound?",
+      "claim_ids": []
+    }
+  ],
+  "handoff": {
+    "summary": "Milfoil thread snapshot with 1 active checks.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Which controls are useful for a reciprocal-height bound?"
+    ]
+  },
+  "method_metadata": {
+    "spec_id": "milfoil/inquiry",
+    "spec_version": "v1",
+    "run_id": "sha256:72482e58831a7ec604300eb3e94f0a6cb6595f6607abf8b61648258a7804ee88",
+    "parameters": {
+      "sha256:40da8e683c676daf64c221dddd2eedae21ec6ce639443b59d7f07bb496cc616f": {
+        "version": "milfoil/v1",
+        "operation": "experiment",
+        "action": "run",
+        "document": {
+          "version": "milfoil/experiment/v1",
+          "model": "computation",
+          "stated": true,
+          "question": "Which residues modulo 81 equal (3x+1)/2 for 0<=x<27, using the invertible factor 41?",
+          "fixed": {
+            "modulus": 81,
+            "multiplier": 41,
+            "word": 0,
+            "width": 1,
+            "symbols": 2
+          },
+          "controls": {
+            "initial": [
+              1,
+              4,
+              7,
+              10,
+              13,
+              16,
+              19,
+              22,
+              25,
+              28,
+              31,
+              34,
+              37,
+              40,
+              43,
+              46,
+              49,
+              52,
+              55,
+              58,
+              61,
+              64,
+              67,
+              70,
+              73,
+              76,
+              79
+            ]
+          },
+          "displays": [
+            "state"
+          ],
+          "sweep": {
+            "mode": "exact",
+            "retain": 27
+          }
+        }
+      }
+    },
+    "thread": "7def7521d16ed072657d71ab"
+  },
+  "id": "RUN-62649619d813e673bc5857be0963a741"
+}

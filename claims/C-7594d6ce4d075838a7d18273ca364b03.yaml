@@ -1,0 +1,37 @@
+id: C-7594d6ce4d075838a7d18273ca364b03
+class: derived_inference
+statement: For x=0 through 26, (3x+1)/2 modulo 81 yields each of the 27 classes congruent
+  to 2 modulo 3 exactly once. Division denotes modular inversion.
+uncertainty: medium
+evidence_ids:
+- E-c692bd3874ab5f7bb4497f5e48b7582f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"modulus":81,"multiplier":41,"symbols":2,"width":1,"word":0}
+      - controls={"initial":[1,4,7,10,13,16,19,22,25,28,31,34,37,40,43,46,49,52,55,58,61,64,67,70,73,76,79]}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For x=0 through 26, (3x+1)/2 modulo 81 yields each of the 27 classes congruent
+        to 2 modulo 3 exactly once. Division denotes modular inversion.
+  provenance:
+    evidence_ids:
+    - E-c692bd3874ab5f7bb4497f5e48b7582f
+    source_ids:
+    - S-11b2725f211158e6b7215f1f47fb7391
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"modulus":81,"multiplier":41,"symbols":2,"width":1,"word":0}
+      - controls = {"initial":[1,4,7,10,13,16,19,22,25,28,31,34,37,40,43,46,49,52,55,58,61,64,67,70,73,76,79]}
+edition:
+  submission_id: RUN-62649619d813e673bc5857be0963a741
+  number: 1
