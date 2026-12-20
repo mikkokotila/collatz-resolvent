@@ -1,0 +1,124 @@
+id: C-a8ded9a61d15554a8cf33dbba34cf270
+class: observed_fact
+statement: 'Krasikov–Lagarias (2002), proof of Theorem 6.1, derive the bound #{1≤n≤x:
+  T^j(n)=a for some finite j≥0}≥x^0.84, for each fixed positive integer a not divisible
+  by 3 and every sufficiently large x≥x0(a), under the positive Collatz map T(n)=(3n+1)/2
+  for odd n and n/2 for even n, by applying their feasible-solution growth Theorem
+  2.2 to a computed positive feasible solution of the k=11 linear program.'
+uncertainty: medium
+evidence_ids:
+- E-1bd7d8bab16d5bf583296aca176fc619
+- E-2f07a071589a5c9d9fff45ac0f02f9bc
+- E-3768d496f9725289939a6780a45fee2e
+- E-4a4c188c2b0b55578043a745180a30b2
+- E-53a98446b1a45d3896154ff9f3440370
+- E-563393ff8fad529b987b6f2274af138f
+- E-7a10cf8bba22526f86465bf4c7be1040
+- E-8437946c7e4e5333b191674ae2cc91bd
+- E-889633dff17d5a0ab1d8875a37cfb01a
+- E-8d9449cd28b95360853a3bf600a27557
+- E-9e657b8f756c527ca43a4e7bf2552b62
+- E-a3d2569bd81258e5baf0849ff5027327
+- E-aa9528997b1453a99e7dd79427cbf490
+- E-aeed95e09b1b573782087da255478a08
+- E-b2960b2f5558515b8e924cb3d33fcd8c
+- E-b312f53c24a05946a2054916d146ae4a
+- E-eaea82d838945bea93972aca925208a5
+- E-ffcabd887c645144aa522f4d7407c93c
+state: active
+envelope:
+  assertion:
+    relation: descriptive
+    value:
+      text: For the halved odd-step positive Collatz map, the target-counting bound
+        is π_a(x)≥x^0.84 for each fixed positive integer a not divisible by three
+        and every sufficiently large x≥x0(a), where π_a(x) counts starts 1≤n≤x eventually
+        reaching a. Theorem 2.2 provides a growth bound from a feasible solution.
+        The proof of Theorem 6.1 uses a computed positive feasible solution at k=11
+        and λ=1.7922310, reporting γ=log₂λ≈0.84175; Table 2 lists γ_11=0.8417560.
+        The theorem itself states the conservative exponent 0.84.
+      type: qualitative
+  assessments:
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no risk-of-bias assessment was recorded.'
+      state: unknown
+    kind: study_bias
+    method:
+      state: unknown
+    study_id: T-7f183631185a5ed48b8d1ac452079eae
+  design:
+    study_ids:
+    - T-7f183631185a5ed48b8d1ac452079eae
+  outcome:
+    metric: Asymptotic lower bound for the counting function
+    name:
+      note: 'The study results record different values for the outcome: A method proving
+        that the number of positive starts n≤x whose forward T-orbit reaches the fixed
+        admissible target a is at least x^0.84, above the target-dependent cutoff.;
+        Count of starts reaching 1.'
+      state: unknown
+    time_point:
+      note: Recorded as not applying.
+      state: not_applicable
+    unit: positive integers
+  provenance:
+    evidence_ids:
+    - E-ffcabd887c645144aa522f4d7407c93c
+    - E-563393ff8fad529b987b6f2274af138f
+    - E-9e657b8f756c527ca43a4e7bf2552b62
+    - E-b2960b2f5558515b8e924cb3d33fcd8c
+    - E-3768d496f9725289939a6780a45fee2e
+    - E-889633dff17d5a0ab1d8875a37cfb01a
+    - E-a3d2569bd81258e5baf0849ff5027327
+    - E-aeed95e09b1b573782087da255478a08
+    - E-aa9528997b1453a99e7dd79427cbf490
+    - E-2f07a071589a5c9d9fff45ac0f02f9bc
+    - E-b312f53c24a05946a2054916d146ae4a
+    - E-eaea82d838945bea93972aca925208a5
+    - E-4a4c188c2b0b55578043a745180a30b2
+    - E-8d9449cd28b95360853a3bf600a27557
+    - E-1bd7d8bab16d5bf583296aca176fc619
+    - E-7a10cf8bba22526f86465bf4c7be1040
+    - E-8437946c7e4e5333b191674ae2cc91bd
+    - E-53a98446b1a45d3896154ff9f3440370
+    source_ids:
+    - S-9ef99ef8a76451c2acb04ed89890961a
+  scope:
+    asserted:
+      conditions:
+      - Each fixed positive integer target a not divisible by 3
+      - Every sufficiently large x≥x0(a)
+      - Attainment at some finite j≥0
+      interventions:
+      - Iterate T(n)=(3n+1)/2 for odd n and n/2 for even n
+      - Apply feasible-solution growth Theorem 2.2 to a computed positive feasible
+        solution of the k=11 linear program
+      population: Positive integer starting values n with 1≤n≤x
+      setting: Proof of Theorem 6.1
+    observed:
+      comparators:
+        note: Recorded as not applying.
+        state: not_applicable
+      conditions:
+      - Each fixed positive integer target a not divisible by three; positive starts
+        n with 1≤n≤x; every sufficiently large cutoff x≥x0(a); attainment at some
+        finite forward iterate. Reported computer-aided proof using a computed positive
+        feasible solution at k=11; no independent recomputation of the full feasible-solution
+        certificate in this run.
+      - Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent
+        threshold; positive starting values.
+      interventions:
+        note: Recorded as not applying.
+        state: not_applicable
+      population: Positive starts bounded by a cutoff and each fixed positive target
+        not divisible by three.
+      setting: Positive-integer dynamics of the halved odd-step 3x+1 map and inverse
+        target counting.
+      time:
+        note: Recorded as not applying.
+        state: not_applicable
+edition:
+  submission_id: RUN-57bc19ac7361c09e13fe0724d4b14f09
+  number: 1

@@ -1,0 +1,3542 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-57bc19ac7361c09e13fe0724d4b14f09",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T21:57:44.991140+00:00",
+  "researcher": "Codex literature synthesis using Canary 0.36.0",
+  "title": "Collatz | density literature review",
+  "scope": "For positive Collatz orbits, what do Tao and Krasikov–Lagarias establish about attaining small values and about the number reaching 1? Identify the precise quantifiers, density and what remains open.",
+  "origin": {
+    "mode": "retrospective",
+    "coverage": "partial",
+    "limitations": [
+      "Selected source material from a Canary review of a bounded local corpus. Producer grades remain in metadata. This separate synthesis uses at least medium uncertainty because passages from a single study are not independent replications. It omits machine paths, full-text files and unselected material. Audit support is source fidelity, not independent mathematical replication. The counting and threshold results explain different notions of reaching a target. The two papers alone do not settle density-one convergence. No causal dependency on earlier cycle-bound results is asserted."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The counting and threshold results explain different notions of reaching a target. The two papers alone do not settle density-one convergence. No causal dependency on earlier cycle-bound results is asserted.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Selected source material from a Canary review of a bounded local corpus. Producer grades remain in metadata. This separate synthesis uses at least medium uncertainty because passages from a single study are not independent replications. It omits machine paths, full-text files and unselected material. Audit support is source fidelity, not independent mathematical replication. The counting and threshold results explain different notions of reaching a target. The two papers alone do not settle density-one convergence. No causal dependency on earlier cycle-bound results is asserted."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-1",
+      "kind": "publication",
+      "title": "Bounds for the 3x+1 Problem using Difference Inequalities",
+      "uri": "https://arxiv.org/abs/math/0205002",
+      "date": null,
+      "locator": "Text SHA256 432e469c5a64813e26233c473408a22ab7ca756095052ba6dd197aad21450d11. Paragraph spans indexed in the review metadata.",
+      "excerpt": "1. Introduction The 3x + 1 problem concerns the iteration of the",
+      "access": "inspected"
+    },
+    {
+      "id": "s-2",
+      "kind": "publication",
+      "title": "Almost all orbits of the Collatz map attain almost bounded values",
+      "uri": "https://arxiv.org/abs/1909.03562",
+      "date": null,
+      "locator": "Text SHA256 0e7eb393c6fd9a564f3fa22c8e4432288a73a789f6867ca2f9432681a05d1394. Paragraph spans indexed in the review metadata.",
+      "excerpt": "1.2. Syracuse formulation. We now discuss the methods of proof of Theorem",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-1",
+      "kind": "derivation",
+      "summary": "Krasikov–Lagarias define the halved odd-step map. Tao identifies this same acceleration and explicitly states equality of its orbit minimum with the ordinary Collatz minimum; attaining the minimum value one is therefore equivalent.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1"
+      ]
+    },
+    {
+      "id": "e-2",
+      "kind": "derivation",
+      "summary": "Krasikov–Lagarias define the halved odd-step map. Tao identifies this same acceleration and explicitly states equality of its orbit minimum with the ordinary Collatz minimum; attaining the minimum value one is therefore equivalent.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1"
+      ]
+    },
+    {
+      "id": "e-3",
+      "kind": "external",
+      "summary": "Definition 1.2 assigns weight proportional to the reciprocal of the starting integer, and defines density by a limit of normalized harmonic sums.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-4",
+      "kind": "derivation",
+      "summary": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-7",
+        "c-10",
+        "c-12"
+      ]
+    },
+    {
+      "id": "e-5",
+      "kind": "derivation",
+      "summary": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-7",
+        "c-10",
+        "c-12"
+      ]
+    },
+    {
+      "id": "e-6",
+      "kind": "derivation",
+      "summary": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-7",
+        "c-10",
+        "c-12"
+      ]
+    },
+    {
+      "id": "e-7",
+      "kind": "derivation",
+      "summary": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-7",
+        "c-10",
+        "c-12"
+      ]
+    },
+    {
+      "id": "e-8",
+      "kind": "derivation",
+      "summary": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-7",
+        "c-10",
+        "c-12"
+      ]
+    },
+    {
+      "id": "e-9",
+      "kind": "derivation",
+      "summary": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-7",
+        "c-10",
+        "c-12"
+      ]
+    },
+    {
+      "id": "e-10",
+      "kind": "external",
+      "summary": "Section 2 defines unrestricted forward target counting separately from path-capped counting. Theorem 6.1, Section 6, asserts the power lower bound for each fixed positive target not divisible by three, above a target-dependent cutoff.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-11",
+      "kind": "external",
+      "summary": "Section 2 defines unrestricted forward target counting separately from path-capped counting. Theorem 6.1, Section 6, asserts the power lower bound for each fixed positive target not divisible by three, above a target-dependent cutoff.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-12",
+      "kind": "external",
+      "summary": "Section 2 defines unrestricted forward target counting separately from path-capped counting. Theorem 6.1, Section 6, asserts the power lower bound for each fixed positive target not divisible by three, above a target-dependent cutoff.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-13",
+      "kind": "external",
+      "summary": "Section 2 defines unrestricted forward target counting separately from path-capped counting. Theorem 6.1, Section 6, asserts the power lower bound for each fixed positive target not divisible by three, above a target-dependent cutoff.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-14",
+      "kind": "external",
+      "summary": "Section 2 defines unrestricted forward target counting separately from path-capped counting. Theorem 6.1, Section 6, asserts the power lower bound for each fixed positive target not divisible by three, above a target-dependent cutoff.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-15",
+      "kind": "external",
+      "summary": "Section 2 defines unrestricted forward target counting separately from path-capped counting. Theorem 6.1, Section 6, asserts the power lower bound for each fixed positive target not divisible by three, above a target-dependent cutoff.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-16",
+      "kind": "external",
+      "summary": "Section 2 defines unrestricted forward target counting separately from path-capped counting. Theorem 6.1, Section 6, asserts the power lower bound for each fixed positive target not divisible by three, above a target-dependent cutoff.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-17",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-18",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-19",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-20",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-21",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-22",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-23",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-24",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-25",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-26",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-27",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-28",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-29",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-30",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-31",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-32",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-33",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-34",
+      "kind": "external",
+      "summary": "Section 1 defines the halved odd-step positive Collatz map, and Section 2 defines the count of positive starts up to x whose forward orbit reaches a fixed target. Theorem 6.1 states the lower bound x^0.84 for each fixed positive target not divisible by three, above a target-dependent cutoff. Its proof explicitly applies the feasible-solution growth Theorem 2.2 using a computed positive feasible solution at k=11. Table 2 retains the finer numerical growth parameter separately from the conservative theorem exponent. These direct source passages identify the scientific scope of the method without relying on another claim for the theorem definition.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-35",
+      "kind": "derivation",
+      "summary": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-8",
+        "c-9"
+      ]
+    },
+    {
+      "id": "e-36",
+      "kind": "derivation",
+      "summary": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-8",
+        "c-9"
+      ]
+    },
+    {
+      "id": "e-37",
+      "kind": "derivation",
+      "summary": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-8",
+        "c-9"
+      ]
+    },
+    {
+      "id": "e-38",
+      "kind": "derivation",
+      "summary": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-8",
+        "c-9"
+      ]
+    },
+    {
+      "id": "e-39",
+      "kind": "derivation",
+      "summary": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-8",
+        "c-9"
+      ]
+    },
+    {
+      "id": "e-40",
+      "kind": "derivation",
+      "summary": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-8",
+        "c-9"
+      ]
+    },
+    {
+      "id": "e-41",
+      "kind": "derivation",
+      "summary": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-8",
+        "c-9"
+      ]
+    },
+    {
+      "id": "e-42",
+      "kind": "external",
+      "summary": "Section 1.1 defines the unaccelerated positive-integer map, its minimum over nonnegative iterates, and the universal convergence conjecture.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-43",
+      "kind": "derivation",
+      "summary": "The exponent is below one. Dividing this lower bound by the cutoff gives a lower bound tending to zero, so it supplies no positive constant lower bound for the natural-density proportion. This is a logical limit of the theorem, not evidence that the actual density is zero.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-44",
+      "kind": "derivation",
+      "summary": "The exponent is below one. Dividing this lower bound by the cutoff gives a lower bound tending to zero, so it supplies no positive constant lower bound for the natural-density proportion. This is a logical limit of the theorem, not evidence that the actual density is zero.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-45",
+      "kind": "derivation",
+      "summary": "The exponent is below one. Dividing this lower bound by the cutoff gives a lower bound tending to zero, so it supplies no positive constant lower bound for the natural-density proportion. This is a logical limit of the theorem, not evidence that the actual density is zero.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-46",
+      "kind": "derivation",
+      "summary": "The exponent is below one. Dividing this lower bound by the cutoff gives a lower bound tending to zero, so it supplies no positive constant lower bound for the natural-density proportion. This is a logical limit of the theorem, not evidence that the actual density is zero.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-47",
+      "kind": "external",
+      "summary": "Remark 1.4 gives the equivalent error-dependent constant formulation; its footnote explains the diagonalization, and Theorem 3.1 supplies a quantitative tail bound. The constant may depend on the tolerated exceptional logarithmic mass.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-48",
+      "kind": "external",
+      "summary": "Remark 1.4 gives the equivalent error-dependent constant formulation; its footnote explains the diagonalization, and Theorem 3.1 supplies a quantitative tail bound. The constant may depend on the tolerated exceptional logarithmic mass.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-49",
+      "kind": "external",
+      "summary": "Remark 1.4 gives the equivalent error-dependent constant formulation; its footnote explains the diagonalization, and Theorem 3.1 supplies a quantitative tail bound. The constant may depend on the tolerated exceptional logarithmic mass.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-50",
+      "kind": "external",
+      "summary": "Remark 1.4 gives the equivalent error-dependent constant formulation; its footnote explains the diagonalization, and Theorem 3.1 supplies a quantitative tail bound. The constant may depend on the tolerated exceptional logarithmic mass.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-51",
+      "kind": "external",
+      "summary": "Remark 1.4 gives the equivalent error-dependent constant formulation; its footnote explains the diagonalization, and Theorem 3.1 supplies a quantitative tail bound. The constant may depend on the tolerated exceptional logarithmic mass.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-52",
+      "kind": "external",
+      "summary": "Remark 1.4 gives the equivalent error-dependent constant formulation; its footnote explains the diagonalization, and Theorem 3.1 supplies a quantitative tail bound. The constant may depend on the tolerated exceptional logarithmic mass.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-53",
+      "kind": "external",
+      "summary": "Tao attributes the convergence counting bound to Krasikov–Lagarias and presents positive logarithmic density of convergence via explicit constants and finite verification only as a possible application, not an established result of his argument.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-54",
+      "kind": "external",
+      "summary": "Tao attributes the convergence counting bound to Krasikov–Lagarias and presents positive logarithmic density of convergence via explicit constants and finite verification only as a possible application, not an established result of his argument.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-55",
+      "kind": "external",
+      "summary": "Remark 1.4 explicitly places the single absolute-constant, logarithmic-almost-all strengthening beyond the methods of the paper. Its discussion of exceptional orbits is heuristic, not a proof of their existence.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-56",
+      "kind": "external",
+      "summary": "Theorem 1.3, page 3, uses a strict inequality, every real-valued threshold tending to positive infinity, and logarithmic almost-all quantification. The exceptional set is indexed by the chosen function; no common iteration horizon is specified.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-57",
+      "kind": "external",
+      "summary": "Theorem 1.3, page 3, uses a strict inequality, every real-valued threshold tending to positive infinity, and logarithmic almost-all quantification. The exceptional set is indexed by the chosen function; no common iteration horizon is specified.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-58",
+      "kind": "external",
+      "summary": "Theorem 1.3, page 3, uses a strict inequality, every real-valued threshold tending to positive infinity, and logarithmic almost-all quantification. The exceptional set is indexed by the chosen function; no common iteration horizon is specified.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-59",
+      "kind": "external",
+      "summary": "Remark 1.4 describes natural density for the new almost-bounded theorem as a plausible refinement. The earlier power-threshold results discussed in Section 1.1 use a different endpoint and must not be substituted for that refinement.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-60",
+      "kind": "external",
+      "summary": "Remark 1.4 describes natural density for the new almost-bounded theorem as a plausible refinement. The earlier power-threshold results discussed in Section 1.1 use a different endpoint and must not be substituted for that refinement.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-61",
+      "kind": "external",
+      "summary": "Remark 1.4 describes natural density for the new almost-bounded theorem as a plausible refinement. The earlier power-threshold results discussed in Section 1.1 use a different endpoint and must not be substituted for that refinement.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-62",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-63",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-64",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-65",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-66",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-67",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-68",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-69",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    },
+    {
+      "id": "e-70",
+      "kind": "derivation",
+      "summary": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-10"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-1",
+      "class": "observed_fact",
+      "statement": "Tao (2019; supplied revision dated 2026), Section 1.1, defines the positive Collatz orbit minimum as m(N)=min_{k≥0} Col^k(N), where Col(n)=3n+1 for odd n and n/2 for even n.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-42"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "note": "The claim rests on no study result.",
+            "state": "not_applicable"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-42"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The minimum includes the starting value, at k=0."
+            ],
+            "interventions": [
+              "Iterate Col(n)=3n+1 for odd n and n/2 for even n"
+            ],
+            "population": "Positive integer starting values N"
+          }
+        }
+      }
+    },
+    {
+      "id": "c-2",
+      "class": "observed_fact",
+      "statement": "Tao (2019; supplied 2026 revision), Theorem 1.3, page 3, proves that for every function f on the positive integers with f(N)→+∞, the set {N≥1: some finite k≥0 satisfies Col^k(N)<f(N)} has logarithmic density 1 for the iteration Col(n)=3n+1 for odd n and n/2 for even n; the exceptional set may depend on f.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-56",
+        "e-57",
+        "e-58"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "centre": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "statistic": "Theorem with threshold quantifiers and density of qualifying initial values",
+            "type": "distributional"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.1909.03562"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        },
+        "outcome": {
+          "comparison": "Tao’s prescribed diverging threshold versus a tolerance-dependent constant and a single absolute constant.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Orbit minimum small-value bound",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-56",
+            "e-57",
+            "e-58"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For every function f on the positive integers with f(N)→+∞",
+              "The exceptional set may depend on f.",
+              "Attainment at some finite k≥0"
+            ],
+            "interventions": [
+              "Iterate Col(n)=3n+1 for odd n and n/2 for even n"
+            ],
+            "population": "Positive integer starting values N"
+          },
+          "observed": {
+            "comparators": {
+              "note": "The study results record different values for comparators: not_applicable (Recorded as not applying); Theorem 1.3 diverging-threshold formulation, stated to be equivalent in Remark 1.4..",
+              "state": "unknown"
+            },
+            "conditions": [
+              "Positive starts; every function tending to positive infinity; no monotonicity hypothesis is imposed; no common iteration horizon is stated.",
+              "Positive starts; each positive tolerated logarithmic exceptional mass; a constant depending on that tolerance."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.",
+            "setting": "Dynamics of the positive-integer Collatz map and its odd-integer Syracuse acceleration.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-3",
+      "class": "observed_fact",
+      "statement": "Tao (2019; supplied 2026 revision), Definition 1.2, page 2, defines logarithmic density of a set A of positive integers as lim_{x→∞} (Σ_{n≤x, n∈A} 1/n)/(Σ_{n≤x} 1/n), when this limit exists.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-3"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "note": "The claim rests on no study result.",
+            "state": "not_applicable"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-3"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "When the limit exists"
+            ],
+            "population": "A set A of positive integers"
+          }
+        }
+      }
+    },
+    {
+      "id": "c-4",
+      "class": "observed_fact",
+      "statement": "Tao (2019; supplied 2026 revision), Remark 1.4, page 3, states the equivalent small-value conclusion: for every δ>0 there exists a finite constant Cδ such that the positive starts whose ordinary Collatz orbit minimum is at most Cδ have lower logarithmic density at least 1−δ.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-47",
+        "e-48",
+        "e-49",
+        "e-50",
+        "e-51",
+        "e-52"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "centre": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "statistic": "Theorem with threshold quantifiers and density of qualifying initial values",
+            "type": "distributional"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.1909.03562"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        },
+        "outcome": {
+          "comparison": "Tao’s prescribed diverging threshold versus a tolerance-dependent constant and a single absolute constant.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Orbit minimum small-value bound",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-47",
+            "e-48",
+            "e-49",
+            "e-50",
+            "e-51",
+            "e-52"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For every δ>0 there exists a finite constant Cδ",
+              "The constant may depend on δ."
+            ],
+            "population": "Positive starts of the ordinary Collatz map"
+          },
+          "observed": {
+            "comparators": {
+              "note": "The study results record different values for comparators: not_applicable (Recorded as not applying); Theorem 1.3 diverging-threshold formulation, stated to be equivalent in Remark 1.4..",
+              "state": "unknown"
+            },
+            "conditions": [
+              "Positive starts; every function tending to positive infinity; no monotonicity hypothesis is imposed; no common iteration horizon is stated.",
+              "Positive starts; each positive tolerated logarithmic exceptional mass; a constant depending on that tolerance."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.",
+            "setting": "Dynamics of the positive-integer Collatz map and its odd-integer Syracuse acceleration.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-5",
+      "class": "observed_fact",
+      "statement": "Tao (2019; supplied 2026 revision), Remark 1.4, page 3, places the assertion that one absolute constant C0 bounds the ordinary Collatz orbit minimum for logarithmically almost every positive start beyond the methods of the paper.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-55"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "text": "Remark 1.4 places a single absolute orbit-minimum bound for logarithmically almost all starts outside the paper’s methods, describes a natural-density strengthening as plausible, and describes positive logarithmic density of convergence from explicit constants plus finite verification only as possible. Section 1.1 keeps universal convergence as a conjecture.",
+            "type": "qualitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.1909.03562"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        },
+        "outcome": {
+          "comparison": "Tao’s established small-value quantifiers versus the fixed-bound, natural-density and convergence applications explicitly left unproved in Remark 1.4.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Limits of the established conclusions",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-55"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "One absolute constant C0",
+              "Logarithmically almost every positive start"
+            ],
+            "population": "Positive starts of the ordinary Collatz map"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "The ordinary positive Collatz map; statements bounded to the inspected source version."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.",
+            "setting": "Dynamics of the positive-integer Collatz map and its odd-integer Syracuse acceleration.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-6",
+      "class": "observed_fact",
+      "statement": "Tao (2019; supplied 2026 revision), Remark 1.4, page 3, describes natural density for the assertion that the ordinary Collatz orbit minimum is below every prescribed diverging function on almost every positive start as a possible refinement, rather than a conclusion proved in the paper.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-59",
+        "e-60",
+        "e-61"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "note": "The claim rests on several study results and a synthesis of them that records no statistics.",
+            "state": "unknown"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.1909.03562"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        },
+        "outcome": {
+          "comparison": "Tao’s established small-value quantifiers versus the fixed-bound, natural-density and convergence applications explicitly left unproved in Remark 1.4.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Limits of the established conclusions",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          }
+        },
+        "provenance": {
+          "derivation": {
+            "inputs": [
+              "R_T_LIMITS"
+            ],
+            "kind": "calculated",
+            "method": "narrative: Source-bound mathematical comparison of theorem statements, hypotheses and quantifier order, with direct attribution and explicit logical premises; no statistical pooling."
+          },
+          "evidence_ids": [
+            "e-59",
+            "e-60",
+            "e-61"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "comparators": [
+              "Natural density versus logarithmic density"
+            ],
+            "conditions": [
+              "Every prescribed function tending to positive infinity"
+            ],
+            "population": "Positive starts of the ordinary Collatz map"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "The ordinary positive Collatz map; statements bounded to the inspected source version.",
+              "Positive starts; every function tending to positive infinity; no monotonicity hypothesis is imposed; no common iteration horizon is stated."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.",
+            "setting": "Dynamics of the positive-integer Collatz map and its odd-integer Syracuse acceleration.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-7",
+      "class": "observed_fact",
+      "statement": "Tao (2019; supplied 2026 revision), Remark 1.4, page 3, presents convergence to 1 for a set of positive Collatz starts of positive logarithmic density only as a possible application of sufficiently explicit proof constants combined with numerical verification.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-53",
+        "e-54"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "text": "Remark 1.4 places a single absolute orbit-minimum bound for logarithmically almost all starts outside the paper’s methods, describes a natural-density strengthening as plausible, and describes positive logarithmic density of convergence from explicit constants plus finite verification only as possible. Section 1.1 keeps universal convergence as a conjecture.",
+            "type": "qualitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.1909.03562"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        },
+        "outcome": {
+          "comparison": "Tao’s established small-value quantifiers versus the fixed-bound, natural-density and convergence applications explicitly left unproved in Remark 1.4.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Limits of the established conclusions",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-53",
+            "e-54"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Sufficiently explicit proof constants combined with numerical verification"
+            ],
+            "population": "Positive Collatz starts"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "The ordinary positive Collatz map; statements bounded to the inspected source version."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.",
+            "setting": "Dynamics of the positive-integer Collatz map and its odd-integer Syracuse acceleration.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-8",
+      "class": "derived_inference",
+      "statement": "The map T(n)=(3n+1)/2 for odd n and n/2 for even n used by Krasikov–Lagarias (2002), Section 1, reaches 1 from exactly the same positive starts as the ordinary Collatz map Col(n)=3n+1 for odd n and n/2 for even n, using Tao’s (2019; supplied 2026 revision) equality of orbit minima in Section 1.2.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-1",
+        "e-2"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "comparative",
+          "value": {
+            "text": "A lower bound on the number of starts reaching the target.",
+            "type": "qualitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.math/0205002"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.math/0205002"
+          ]
+        },
+        "outcome": {
+          "comparison": "The general fixed-target theorem specialized to one and translated between the accelerated and ordinary Collatz maps.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Count of starts reaching 1",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": "positive integers"
+        },
+        "provenance": {
+          "derivation": {
+            "inputs": [
+              "R_K_COUNT"
+            ],
+            "kind": "calculated",
+            "method": "narrative: Source-bound mathematical comparison of theorem statements, hypotheses and quantifier order, with direct attribution and explicit logical premises; no statistical pooling."
+          },
+          "evidence_ids": [
+            "e-1",
+            "e-2"
+          ],
+          "source_ids": [
+            "s-1"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "comparators": [
+              "Col(n)=3n+1 for odd n and n/2 for even n"
+            ],
+            "interventions": [
+              "T(n)=(3n+1)/2 for odd n and n/2 for even n"
+            ],
+            "population": "Positive integer starting values"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent threshold; positive starting values."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "Positive starts bounded by a cutoff and each fixed positive target not divisible by three.",
+            "setting": "Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target counting.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-9",
+      "class": "observed_fact",
+      "statement": "Krasikov–Lagarias (2002), Theorem 6.1, Section 6, prove that for each fixed positive integer a not divisible by 3 there exists x0(a) such that, for every x≥x0(a), π_a(x)=#{1≤n≤x: T^j(n)=a for some finite j≥0}≥x^0.84, where T(n)=(3n+1)/2 for odd n and n/2 for even n.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-10",
+        "e-11",
+        "e-12",
+        "e-13",
+        "e-14",
+        "e-15",
+        "e-16"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "existential",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "number": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "type": "quantitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.math/0205002"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.math/0205002"
+          ]
+        },
+        "outcome": {
+          "comparison": "The general fixed-target theorem specialized to one and translated between the accelerated and ordinary Collatz maps.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Count of starts reaching 1",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": "positive integers"
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-10",
+            "e-11",
+            "e-12",
+            "e-13",
+            "e-14",
+            "e-15",
+            "e-16"
+          ],
+          "source_ids": [
+            "s-1"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Each fixed positive integer target a not divisible by 3",
+              "For every x≥x0(a)",
+              "Some finite j≥0"
+            ],
+            "interventions": [
+              "Iterate T(n)=(3n+1)/2 for odd n and n/2 for even n"
+            ],
+            "population": "Positive integer starting values n with 1≤n≤x"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent threshold; positive starting values."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "Positive starts bounded by a cutoff and each fixed positive target not divisible by three.",
+            "setting": "Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target counting.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-10",
+      "class": "derived_inference",
+      "statement": "Specializing Krasikov–Lagarias (2002), Theorem 6.1, to a=1 proves that, for every sufficiently large x, at least x^0.84 positive starts n≤x eventually reach 1 under the ordinary Collatz map, by the minimum-preserving acceleration identified in Tao (2019; supplied 2026 revision), Section 1.2.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-35",
+        "e-36",
+        "e-37",
+        "e-38",
+        "e-39",
+        "e-40",
+        "e-41"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "existential",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "number": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "type": "quantitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.math/0205002"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.math/0205002"
+          ]
+        },
+        "outcome": {
+          "comparison": "The general fixed-target theorem specialized to one and translated between the accelerated and ordinary Collatz maps.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": "Count of starts reaching 1",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": "positive integers"
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-35",
+            "e-36",
+            "e-37",
+            "e-38",
+            "e-39",
+            "e-40",
+            "e-41"
+          ],
+          "source_ids": [
+            "s-1"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Target a=1",
+              "For every sufficiently large x"
+            ],
+            "interventions": [
+              "The ordinary Collatz map"
+            ],
+            "population": "Positive integer starting values n≤x"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent threshold; positive starting values."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "Positive starts bounded by a cutoff and each fixed positive target not divisible by three.",
+            "setting": "Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target counting.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-11",
+      "class": "observed_fact",
+      "statement": "Krasikov–Lagarias (2002), proof of Theorem 6.1, derive the bound #{1≤n≤x: T^j(n)=a for some finite j≥0}≥x^0.84, for each fixed positive integer a not divisible by 3 and every sufficiently large x≥x0(a), under the positive Collatz map T(n)=(3n+1)/2 for odd n and n/2 for even n, by applying their feasible-solution growth Theorem 2.2 to a computed positive feasible solution of the k=11 linear program.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-17",
+        "e-27",
+        "e-28",
+        "e-29",
+        "e-30",
+        "e-31",
+        "e-32",
+        "e-33",
+        "e-34",
+        "e-18",
+        "e-19",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23",
+        "e-24",
+        "e-25",
+        "e-26"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "text": "For the halved odd-step positive Collatz map, the target-counting bound is π_a(x)≥x^0.84 for each fixed positive integer a not divisible by three and every sufficiently large x≥x0(a), where π_a(x) counts starts 1≤n≤x eventually reaching a. Theorem 2.2 provides a growth bound from a feasible solution. The proof of Theorem 6.1 uses a computed positive feasible solution at k=11 and λ=1.7922310, reporting γ=log₂λ≈0.84175; Table 2 lists γ_11=0.8417560. The theorem itself states the conservative exponent 0.84.",
+            "type": "qualitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.math/0205002"
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.math/0205002"
+          ]
+        },
+        "outcome": {
+          "metric": "Asymptotic lower bound for the counting function",
+          "name": {
+            "note": "The study results record different values for the outcome: A method proving that the number of positive starts n≤x whose forward T-orbit reaches the fixed admissible target a is at least x^0.84, above the target-dependent cutoff.; Count of starts reaching 1.",
+            "state": "unknown"
+          },
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": "positive integers"
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-17",
+            "e-27",
+            "e-28",
+            "e-29",
+            "e-30",
+            "e-31",
+            "e-32",
+            "e-33",
+            "e-34",
+            "e-18",
+            "e-19",
+            "e-20",
+            "e-21",
+            "e-22",
+            "e-23",
+            "e-24",
+            "e-25",
+            "e-26"
+          ],
+          "source_ids": [
+            "s-1"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Each fixed positive integer target a not divisible by 3",
+              "Every sufficiently large x≥x0(a)",
+              "Attainment at some finite j≥0"
+            ],
+            "interventions": [
+              "Iterate T(n)=(3n+1)/2 for odd n and n/2 for even n",
+              "Apply feasible-solution growth Theorem 2.2 to a computed positive feasible solution of the k=11 linear program"
+            ],
+            "population": "Positive integer starting values n with 1≤n≤x",
+            "setting": "Proof of Theorem 6.1"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "Each fixed positive integer target a not divisible by three; positive starts n with 1≤n≤x; every sufficiently large cutoff x≥x0(a); attainment at some finite forward iterate. Reported computer-aided proof using a computed positive feasible solution at k=11; no independent recomputation of the full feasible-solution certificate in this run.",
+              "Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent threshold; positive starting values."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "Positive starts bounded by a cutoff and each fixed positive target not divisible by three.",
+            "setting": "Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target counting.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-12",
+      "class": "derived_inference",
+      "statement": "For positive starts reaching 1, the sublinear counting lower bound in Krasikov–Lagarias (2002), Theorem 6.1, alone does not establish a positive natural-density proportion.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-43",
+        "e-44",
+        "e-45",
+        "e-46"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "text": "Theorem 6.1: for every fixed positive integer a not divisible by 3 there exists x0(a) such that for every x≥x0(a), π_a(x)≥x^0.84, where π_a(x) counts starts n with 1≤n≤x having some forward iterate equal to a. The special case a=1 counts starts eventually reaching one. The theorem does not impose a common time-to-target or a cap on intervening iterates in its definition of π_a.",
+            "type": "qualitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.math/0205002"
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.math/0205002"
+          ]
+        },
+        "outcome": {
+          "metric": "Asymptotic lower bound for the counting function",
+          "name": "Count of starts reaching 1",
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": "positive integers"
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-43",
+            "e-44",
+            "e-45",
+            "e-46"
+          ],
+          "source_ids": [
+            "s-1"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "comparators": [
+              "A sublinear counting lower bound versus a positive natural-density proportion"
+            ],
+            "conditions": [
+              "Theorem 6.1 alone"
+            ],
+            "population": "Positive starts reaching 1"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent threshold; positive starting values."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": "Positive starts bounded by a cutoff and each fixed positive target not divisible by three.",
+            "setting": "Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target counting.",
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-13",
+      "class": "derived_inference",
+      "statement": "For the question whether every positive Collatz orbit reaches 1, the two inspected primary publications—Tao (2019; supplied 2026 revision), Theorem 1.3, and Krasikov–Lagarias (2002), Theorem 6.1—leave universal convergence unresolved.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-62",
+        "e-63",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "text": "Theorem 6.1: for every fixed positive integer a not divisible by 3 there exists x0(a) such that for every x≥x0(a), π_a(x)≥x^0.84, where π_a(x) counts starts n with 1≤n≤x having some forward iterate equal to a. The special case a=1 counts starts eventually reaching one. The theorem does not impose a common time-to-target or a cap on intervening iterates in its definition of π_a.",
+            "type": "qualitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.1909.03562"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.math/0205002"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562",
+            "doi:10.48550/arxiv.math/0205002"
+          ]
+        },
+        "outcome": {
+          "comparison": "Attaining almost bounded values and a convergent-subset count versus density-one or universal convergence to one.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": {
+            "note": "The study results record different values for the outcome: Orbit minimum small-value bound; Limits of the established conclusions; Count of starts reaching 1.",
+            "state": "unknown"
+          },
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": {
+            "note": "The study results record different values for the unit: not_applicable (Recorded as not applying); positive integers.",
+            "state": "unknown"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-62",
+            "e-63",
+            "e-64",
+            "e-65",
+            "e-66",
+            "e-67",
+            "e-68",
+            "e-69",
+            "e-70"
+          ],
+          "source_ids": [
+            "s-2",
+            "s-1"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "population": "Every positive Collatz orbit",
+            "setting": "The two inspected primary publications: Tao and Krasikov–Lagarias"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "Positive starts; every function tending to positive infinity; no monotonicity hypothesis is imposed; no common iteration horizon is stated.",
+              "The ordinary positive Collatz map; statements bounded to the inspected source version.",
+              "Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent threshold; positive starting values.",
+              "The linear-program families underlying the target-counting proof; finite-level data and limiting assertions kept distinct."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": {
+              "note": "The study results record different values for population: All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.; Positive starts bounded by a cutoff and each fixed positive target not divisible by three..",
+              "state": "unknown"
+            },
+            "setting": {
+              "note": "The study results record different values for setting: Dynamics of the positive-integer Collatz map and its odd-integer Syracuse acceleration.; Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target counting..",
+              "state": "unknown"
+            },
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c-14",
+      "class": "derived_inference",
+      "statement": "For the question whether a density-one set of positive Collatz starts reaches 1, the inspected theorems of Tao (2019; supplied 2026 revision), Theorem 1.3, and Krasikov–Lagarias (2002), Theorem 6.1, establish no such conclusion in either logarithmic or natural density.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7",
+        "e-8",
+        "e-9"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "uncertainty": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "value": {
+            "text": "Theorem 6.1: for every fixed positive integer a not divisible by 3 there exists x0(a) such that for every x≥x0(a), π_a(x)≥x^0.84, where π_a(x) counts starts n with 1≤n≤x having some forward iterate equal to a. The special case a=1 counts starts eventually reaching one. The theorem does not impose a common time-to-target or a cap on intervening iterates in its definition of π_a.",
+            "type": "qualitative"
+          }
+        },
+        "assessments": [
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.1909.03562"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no risk-of-bias assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "study_bias",
+            "method": {
+              "state": "unknown"
+            },
+            "study_id": "doi:10.48550/arxiv.math/0205002"
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no missing-results assessment was recorded.",
+              "state": "unknown"
+            },
+            "kind": "missing_results_bias",
+            "method": {
+              "state": "unknown"
+            }
+          },
+          {
+            "decided_by": {
+              "state": "unknown"
+            },
+            "judgement": {
+              "note": "Not assessed: no certainty rating was recorded.",
+              "state": "unknown"
+            },
+            "kind": "certainty",
+            "method": {
+              "state": "unknown"
+            }
+          }
+        ],
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562",
+            "doi:10.48550/arxiv.math/0205002"
+          ]
+        },
+        "outcome": {
+          "comparison": "Attaining almost bounded values and a convergent-subset count versus density-one or universal convergence to one.",
+          "metric": "Formal theorem bounds and logical scope; no empirical effect estimate.",
+          "name": {
+            "note": "The study results record different values for the outcome: Orbit minimum small-value bound; Limits of the established conclusions; Count of starts reaching 1.",
+            "state": "unknown"
+          },
+          "time_point": {
+            "note": "Recorded as not applying.",
+            "state": "not_applicable"
+          },
+          "unit": {
+            "note": "The study results record different values for the unit: not_applicable (Recorded as not applying); positive integers.",
+            "state": "unknown"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-4",
+            "e-5",
+            "e-6",
+            "e-7",
+            "e-8",
+            "e-9"
+          ],
+          "source_ids": [
+            "s-2",
+            "s-1"
+          ]
+        },
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Density-one convergence to 1, in logarithmic or natural density"
+            ],
+            "population": "Positive Collatz starts",
+            "setting": "The inspected Theorems 1.3 of Tao and 6.1 of Krasikov–Lagarias"
+          },
+          "observed": {
+            "comparators": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "conditions": [
+              "Positive starts; every function tending to positive infinity; no monotonicity hypothesis is imposed; no common iteration horizon is stated.",
+              "The ordinary positive Collatz map; statements bounded to the inspected source version.",
+              "Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent threshold; positive starting values.",
+              "The linear-program families underlying the target-counting proof; finite-level data and limiting assertions kept distinct."
+            ],
+            "interventions": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "population": {
+              "note": "The study results record different values for population: All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.; Positive starts bounded by a cutoff and each fixed positive target not divisible by three..",
+              "state": "unknown"
+            },
+            "setting": {
+              "note": "The study results record different values for setting: Dynamics of the positive-integer Collatz map and its odd-integer Syracuse acceleration.; Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target counting..",
+              "state": "unknown"
+            },
+            "time": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-1",
+      "from": "c-8",
+      "to": "c-1",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Krasikov–Lagarias define the halved odd-step map. Tao identifies this same acceleration and explicitly states equality of its orbit minimum with the ordinary Collatz minimum; attaining the minimum value one is therefore equivalent.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-1",
+        "e-2"
+      ]
+    },
+    {
+      "id": "d-2",
+      "from": "c-10",
+      "to": "c-8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-35",
+        "e-36",
+        "e-37",
+        "e-38",
+        "e-39",
+        "e-40",
+        "e-41"
+      ]
+    },
+    {
+      "id": "d-3",
+      "from": "c-10",
+      "to": "c-9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Specialize the target-counting theorem to one, which satisfies the target restriction, and use the minimum-preserving acceleration to express the conclusion for the ordinary Collatz map.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-35",
+        "e-36",
+        "e-37",
+        "e-38",
+        "e-39",
+        "e-40",
+        "e-41"
+      ]
+    },
+    {
+      "id": "d-4",
+      "from": "c-12",
+      "to": "c-10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The exponent is below one. Dividing this lower bound by the cutoff gives a lower bound tending to zero, so it supplies no positive constant lower bound for the natural-density proportion. This is a logical limit of the theorem, not evidence that the actual density is zero.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-43",
+        "e-44",
+        "e-45",
+        "e-46"
+      ]
+    },
+    {
+      "id": "d-5",
+      "from": "c-13",
+      "to": "c-2",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-62",
+        "e-63",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70"
+      ]
+    },
+    {
+      "id": "d-6",
+      "from": "c-13",
+      "to": "c-10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The universal convergence conjecture is explicitly distinguished from the two partial theorems. A function-dependent logarithmic exceptional set and a lower bound on a subset of convergent starts do not establish convergence for every start.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-62",
+        "e-63",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70"
+      ]
+    },
+    {
+      "id": "d-7",
+      "from": "c-14",
+      "to": "c-2",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7",
+        "e-8",
+        "e-9"
+      ]
+    },
+    {
+      "id": "d-8",
+      "from": "c-14",
+      "to": "c-7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7",
+        "e-8",
+        "e-9"
+      ]
+    },
+    {
+      "id": "d-9",
+      "from": "c-14",
+      "to": "c-10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7",
+        "e-8",
+        "e-9"
+      ]
+    },
+    {
+      "id": "d-10",
+      "from": "c-14",
+      "to": "c-12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The logarithmic-density-one set in Tao is defined by a diverging threshold, not by attainment of one. The Krasikov–Lagarias theorem provides a sublinear count, not a density-one conclusion. These endpoint distinctions leave density-one convergence unproved by these two theorems.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7",
+        "e-8",
+        "e-9"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "Which later results justify reaching a fixed target with positive lower density, and what peak control would be needed for a capped count?",
+      "claim_ids": []
+    }
+  ],
+  "handoff": {
+    "summary": "The counting and threshold results explain different notions of reaching a target. The two papers alone do not settle density-one convergence. No causal dependency on earlier cycle-bound results is asserted.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Which later results justify reaching a fixed target with positive lower density, and what peak control would be needed for a capped count?"
+    ]
+  },
+  "method_metadata": {
+    "canary": {
+      "review": "RB-9c08f31666014b80b6e00b344d34deef",
+      "edition": 1,
+      "sealed_sha256": "18b234b51c888dc2c84d99cd0a012b08fc5ffb641a7c1c8e506b5273541b5232",
+      "selection": "supported claims with matching audit statement hashes and all premises",
+      "reviewed": 14,
+      "selected": 14,
+      "audit_supported": 14,
+      "unselected": [],
+      "mapping": {
+        "claims": {
+          "C01": "c-1",
+          "C02": "c-2",
+          "C03": "c-3",
+          "C04": "c-4",
+          "C05": "c-5",
+          "C06": "c-6",
+          "C07": "c-7",
+          "C08": "c-8",
+          "C09": "c-9",
+          "C10": "c-10",
+          "C11": "c-11",
+          "C12": "c-12",
+          "C13": "c-13",
+          "C14": "c-14"
+        },
+        "evidence": {
+          "E_ACCELERATION.1": "e-1",
+          "E_ACCELERATION.2": "e-2",
+          "E_DENSITY": "e-3",
+          "E_DENSITY_CONVERGENCE.1": "e-4",
+          "E_DENSITY_CONVERGENCE.2": "e-5",
+          "E_DENSITY_CONVERGENCE.3": "e-6",
+          "E_DENSITY_CONVERGENCE.4": "e-7",
+          "E_DENSITY_CONVERGENCE.5": "e-8",
+          "E_DENSITY_CONVERGENCE.6": "e-9",
+          "E_K_MAIN.1": "e-10",
+          "E_K_MAIN.2": "e-11",
+          "E_K_MAIN.3": "e-12",
+          "E_K_MAIN.4": "e-13",
+          "E_K_MAIN.5": "e-14",
+          "E_K_MAIN.6": "e-15",
+          "E_K_MAIN.7": "e-16",
+          "E_K_METHOD.1": "e-17",
+          "E_K_METHOD.10": "e-18",
+          "E_K_METHOD.11": "e-19",
+          "E_K_METHOD.12": "e-20",
+          "E_K_METHOD.13": "e-21",
+          "E_K_METHOD.14": "e-22",
+          "E_K_METHOD.15": "e-23",
+          "E_K_METHOD.16": "e-24",
+          "E_K_METHOD.17": "e-25",
+          "E_K_METHOD.18": "e-26",
+          "E_K_METHOD.2": "e-27",
+          "E_K_METHOD.3": "e-28",
+          "E_K_METHOD.4": "e-29",
+          "E_K_METHOD.5": "e-30",
+          "E_K_METHOD.6": "e-31",
+          "E_K_METHOD.7": "e-32",
+          "E_K_METHOD.8": "e-33",
+          "E_K_METHOD.9": "e-34",
+          "E_K_ONE.1": "e-35",
+          "E_K_ONE.2": "e-36",
+          "E_K_ONE.3": "e-37",
+          "E_K_ONE.4": "e-38",
+          "E_K_ONE.5": "e-39",
+          "E_K_ONE.6": "e-40",
+          "E_K_ONE.7": "e-41",
+          "E_MAP": "e-42",
+          "E_SUBLINEAR.1": "e-43",
+          "E_SUBLINEAR.2": "e-44",
+          "E_SUBLINEAR.3": "e-45",
+          "E_SUBLINEAR.4": "e-46",
+          "E_T_CONSTANT.1": "e-47",
+          "E_T_CONSTANT.2": "e-48",
+          "E_T_CONSTANT.3": "e-49",
+          "E_T_CONSTANT.4": "e-50",
+          "E_T_CONSTANT.5": "e-51",
+          "E_T_CONSTANT.6": "e-52",
+          "E_T_CONVERGENCE.1": "e-53",
+          "E_T_CONVERGENCE.2": "e-54",
+          "E_T_FIXED": "e-55",
+          "E_T_MAIN.1": "e-56",
+          "E_T_MAIN.2": "e-57",
+          "E_T_MAIN.3": "e-58",
+          "E_T_NATURAL.1": "e-59",
+          "E_T_NATURAL.2": "e-60",
+          "E_T_NATURAL.3": "e-61",
+          "E_UNIVERSAL.1": "e-62",
+          "E_UNIVERSAL.2": "e-63",
+          "E_UNIVERSAL.3": "e-64",
+          "E_UNIVERSAL.4": "e-65",
+          "E_UNIVERSAL.5": "e-66",
+          "E_UNIVERSAL.6": "e-67",
+          "E_UNIVERSAL.7": "e-68",
+          "E_UNIVERSAL.8": "e-69",
+          "E_UNIVERSAL.9": "e-70"
+        },
+        "sources": {
+          "L0d5217d8c4b0a63791a3d03c": "s-1",
+          "L8a7cddfed966eb79ccf299ac": "s-2"
+        }
+      },
+      "audit": {
+        "c-1": {
+          "statement_sha256": "74315ab9628f664251245c3f21077bb2adb437c6872e25c472f4ec851aba4c53",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Section 1.1 defines the unaccelerated positive-integer map and its minimum over the forward orbit including the start. Standalone: the population, both parity branches and nonnegative iteration index are explicit. Dependencies: this is a direct definition, not an inference; its use in C08 is appropriately recorded by L01. Structure: source_record is appropriate; no empirical result, sample size or calendar endpoint is invented. The asserted scope and descriptive assertion match the definition. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-2": {
+          "statement_sha256": "38f41162b1585a988f8efbbf63b7e6b0947e62aacbc6de1baa198e8b82b0931d",
+          "assessment": "supported",
+          "kind": "reported_finding",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Theorem 1.3 states the strict inequality for each real-valued function tending to positive infinity, with logarithmic almost-all quantification. The minimum definition justifies attainment at a finite nonnegative iterate. The exception set is permitted to depend on the prescribed function; no common set for all functions or uniform iteration deadline is claimed. Standalone: the positive starts, map, threshold and density are specified. Dependencies: L12 correctly supplies the density definition; E_T_MAIN is direct source evidence and needs no derived premise. R_T_SMALL is linked and preserves the theorem endpoint rather than convergence to 1. Structured scope and assertion agree. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-3": {
+          "statement_sha256": "20f7cd4f5f676f46957f2e41d85c000e22ee5524b99b0b7694e1a03d4df7a73e",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Definition 1.2 defines logarithmic density by the limit of reciprocal-weight probabilities on positive starts up to x; expanding its probability notation gives exactly the normalized harmonic sums in C03. Standalone: the set, domain, normalization and existence condition are explicit. Dependencies: this direct definition appropriately precedes the density statements through L12 and L13. Structure: the mathematical weights and limit variable are not empirical counts, sample sizes or calendar follow-up; no study result is required for this source_record. Asserted scope and quantitative descriptive assertion match. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-4": {
+          "statement_sha256": "723d0eed6f0d3d0afe346bad71a218ce4db489226c9360c376b711999ae03455",
+          "assessment": "supported",
+          "kind": "reported_finding",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Remark 1.4 states precisely the error-dependent constant formulation, with lower logarithmic density at least 1 minus the prescribed error. Its footnote explicitly explains the equivalence to Theorem 1.3. Standalone: the positive Collatz starts, orbit-minimum endpoint, tolerance-first quantifiers and lower-density bound are stated. Dependencies: L11 records the source-stated equivalence to C02, and L13 the density definition; neither is an invented relationship from co-occurrence. E_T_CONSTANT is direct source evidence. R_T_CONSTANT is linked. Structured scope preserves an error-dependent constant and does not replace it by a single universal constant. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-5": {
+          "statement_sha256": "2471ec441c61f9ef22a1180f1916a2a606cf7a9816acb9267275f58eb634276a",
+          "assessment": "supported",
+          "kind": "author_interpretation",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Remark 1.4 explicitly places the single absolute-constant bound for logarithmically almost all positive starts beyond the paper methods. C05 does not turn the subsequent heuristic discussion into a proof that exceptional orbits exist. Standalone: the fixed constant, ordinary Collatz minimum, population and density are identified. Dependencies: this is a direct attribution of an author-stated methodological limit; it does not require an unstated derived premise from C04. R_T_LIMITS is linked. The structured scope and qualitative assertion preserve the distinction between one fixed bound and tolerance-dependent constants. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The event-driven policy is defensible for this source-bounded limitation; it makes no current worldwide-status assertion."
+        },
+        "c-6": {
+          "statement_sha256": "995d4d1ad2384e1dea8c483e892c5365031068e245476c1507cb2d1020ec7207",
+          "assessment": "supported",
+          "kind": "author_interpretation",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Remark 1.4 describes replacing logarithmic density by natural density as a plausible refinement, and Remark 1.16 identifies an additional mixing property that is not pursued. Earlier natural-density power-threshold bounds concern a different endpoint and are not substituted for the diverging-threshold result. Standalone: the positive Collatz minimum, each prescribed diverging function, desired density and unproved status are identifiable; the function is prescribed before its almost-all assertion. Dependencies: this is direct author interpretation, not a derived conclusion or independent corroboration from earlier papers. R_T_SMALL and R_T_LIMITS are linked. The structured comparison correctly identifies the density strengthening under discussion. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The event-driven policy is defensible for this source-bounded limitation; it makes no current worldwide-status assertion."
+        },
+        "c-7": {
+          "statement_sha256": "ad36908c633ec3d93f11787764aecfa1f44d306a79ecfd46a97f82a1f5f9a76d",
+          "assessment": "supported",
+          "kind": "author_interpretation",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Remark 1.4 says positive logarithmic density of convergence could in principle follow from sufficiently explicit arguments combined with numerical verification; it does not state that this application was completed. The footnote credits the observation to Ben Green. Standalone: population, convergence endpoint, density and conditional status are clear. Dependencies: the conditional author interpretation is directly sourced; it does not rely on an unrecorded completed verification. Tao historical attribution of the Krasikov-Lagarias count is not a new convergence-density theorem. R_T_LIMITS is linked, and no numerical verification result is asserted without linkage. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The event-driven policy is defensible for this source-bounded limitation; it makes no current worldwide-status assertion."
+        },
+        "c-8": {
+          "statement_sha256": "ef07ab9c354cb0ded7c52bf3e5218a5557f74c1f631e4afd1b9cb312cd8cef62",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Krasikov-Lagarias define the halved odd-step map in Section 1, and Tao Section 1.2 identifies that same acceleration and equality of its minimum with the ordinary Collatz minimum. On positive integer orbits, minimum 1 is equivalent to reaching 1. Standalone: both maps, the positive starts and the common endpoint are explicit. Dependencies: E_ACCELERATION records C01 and L01 has the correct prerequisite direction. No inference about equal iteration times, equality of all orbit values or arbitrary-target correspondence is made. Definitions are source records, not unlinked empirical study results. Asserted scope and comparative assertion match. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-9": {
+          "statement_sha256": "7195557690dd1d9fb1a66d4c9d56df9ae70de9290452e0018d6c66d989ab429d",
+          "assessment": "supported",
+          "kind": "reported_finding",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Theorem 6.1 states the lower bound with exponent 0.84 for every fixed positive target not divisible by 3, for all sufficiently large cutoffs with target-dependent threshold. Section 2 defines unrestricted forward target counting separately from path-capped counting. C09 uses the unrestricted endpoint and imposes no path-height cap or common time-to-target. Standalone: map, admissible target, cutoff, counted population, finite attainment and bound are explicit. Dependencies: L14 records the source proof dependence on the feasible-solution growth argument in C11; E_K_MAIN directly reports the theorem and needs no derived premise. R_K_COUNT is linked. The assertion is an asymptotic mathematical counting bound, not a measured density. Freshness: the inspected edition supports as_of 2002-04-30; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-10": {
+          "statement_sha256": "e63e8e5f65023d1c87eb56cd1c389cb14307616abbc877ebae4b9ca623eeb37c",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: target 1 satisfies the Theorem 6.1 target restriction, so the fixed-target lower bound specializes directly; the explicit minimum-preserving acceleration transfers the reaching-1 endpoint to ordinary Collatz starts. Standalone: the positive starts up to x, sufficiently large cutoff, ordinary map and endpoint are named. Dependencies: E_K_ONE records exactly C08 and C09, with L02 and L03 in the correct direction. The result is a subset count, not a proportion or a statement for every start. R_K_COUNT is linked for the exponent and target specialization; no study-result number is unlinked. Structured scope and existential quantitative assertion agree. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-11": {
+          "statement_sha256": "f0603beb887ce311a5092a44c4d4f5e7f388d5460f10a85d1a2f9f101c913d9a",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: the proof of Theorem 6.1 explicitly applies Theorem 2.2 to a computed positive feasible solution at k=11. The theorem statement supplies the full positive-start, admissible fixed-target, map and target-dependent cutoff scope now written in C11. The finer computed growth parameter is not substituted for the conservative theorem exponent. Standalone: the present sentence identifies the mathematical system, endpoint, population, target restriction and asymptotic range as well as the method. Dependencies: E_K_METHOD is direct source evidence, with no needed premise from another claim; L14 correctly records the method as a source-stated proof prerequisite of C09. R_K_METHOD and R_K_COUNT are both linked for the method parameter and stated counting bound. The structured scope faithfully records the method and theorem conditions. Freshness: the inspected edition supports as_of 2002-04-30; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The historical policy records the named source edition without automatic expiry."
+        },
+        "c-12": {
+          "statement_sha256": "8b94dc79e6bbf0f636c33d2e328afc626f609c5f2f9c41ed63bdb13d363c3b8d",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: the cited theorem supplies only a sublinear lower count. Dividing the bound by x gives x raised to -0.16, which tends to zero; hence this bound alone supplies no positive constant lower bound for the unweighted proportion. This does not imply that the actual density is zero or nonexistent. Standalone: the reaching-1 population, theorem and density endpoint are named. Dependencies: E_SUBLINEAR records C10 and L04 has the correct direction. R_K_COUNT is linked. The stated limitation is distinct from C09/C10 and from universal or density-one convergence claims, despite sharing source results. The structured comparator retains lower-bound insufficiency rather than asserting an adverse density result. Freshness: the inspected edition supports as_of 2002-04-30; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The event-driven policy is defensible for this source-bounded limitation; it makes no current worldwide-status assertion."
+        },
+        "c-13": {
+          "statement_sha256": "ebcd63aeae01a45f44529c4c44eae4692f3146399fc79c1747e943d2c1a3d2a7",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Tao explicitly distinguishes the universal conjecture from its almost-all small-value theorem, and Krasikov-Lagarias distinguish the conjecture from a counted subset of convergent starts. Neither inspected theorem establishes convergence for every positive start. Standalone: C13 states the universal-convergence question and the actual two-publication/theorem inspection scope, with no worldwide absence claim. Dependencies: E_UNIVERSAL records C02 and C10, correctly connected by L05 and L06. This distinct conclusion has its own claim; the executive summary restates it. R_T_SMALL, R_T_LIMITS and R_K_COUNT are linked. The publication count is documentary scope, not an assertion of independent corroborating families. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The event-driven policy is defensible for this source-bounded limitation; it makes no current worldwide-status assertion."
+        },
+        "c-14": {
+          "statement_sha256": "e976893fb9d48d2b94d2b38ea90cedd5f9deace50d6b29914cf6a78945e44448",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: Tao density-one conclusion concerns attainment below a prescribed diverging threshold, not attainment of 1; its convergence-density application is conditional. The Krasikov-Lagarias sublinear target count is not a density-one result in either density notion. Standalone: the convergence endpoint, density-one requirement, two density notions and exact inspected theorems are identified. Dependencies: E_DENSITY_CONVERGENCE records C02, C07, C10 and C12, matching L07-L10 in the correct prerequisite directions. This distinct scoped conclusion is represented as a claim and restated in the summary, rather than left unbound. R_T_SMALL, R_T_LIMITS and R_K_COUNT are linked. No theorem about the true density, later literature or independent corroboration is inferred. Freshness: the inspected edition supports as_of 2026-07-16; review_after is correctly null, and correction/revision triggers and rationale are appropriate. The event-driven policy is defensible for this source-bounded limitation; it makes no current worldwide-status assertion."
+        }
+      },
+      "passages": {
+        "e-1": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0009",
+          "start": 2478,
+          "end": 6462,
+          "sha256": "10a01331fd5d906c5ec5bcb8f9656364d021c41c247ef5e543c5b20532400fb5"
+        },
+        "e-2": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0015",
+          "start": 10631,
+          "end": 12332,
+          "sha256": "b3f8db23275f0a15959e2ca9464263dfa0bdf485e1df1eb007761c7436a52337"
+        },
+        "e-3": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0010",
+          "start": 4430,
+          "end": 6076,
+          "sha256": "ebbb1147ed9bce0b14c0f00b34e2a97353b18899a720868f8d5372bcfb0947e7"
+        },
+        "e-4": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0013",
+          "start": 8433,
+          "end": 8658,
+          "sha256": "af44c14ab7bf0fb8b5da1cf9dcd7b03f9d0354dda8f1c4d4daabb9028ef2bba8"
+        },
+        "e-5": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0014",
+          "start": 8660,
+          "end": 10629,
+          "sha256": "c23426381ddd6a38e71937ab04d990a899f03a8b57fb4fc70bfb2ecb96110f0b"
+        },
+        "e-6": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0096",
+          "start": 60317,
+          "end": 60374,
+          "sha256": "a6f565ee264fec12404a2249cedc56dd5d65a6ca4b1b058dd34dcb3e37a07635"
+        },
+        "e-7": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0097",
+          "start": 60404,
+          "end": 60448,
+          "sha256": "e590ea44fa22854a11d94fcecb44656d3afd9d5f4e553f687083561974946db1"
+        },
+        "e-8": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0098",
+          "start": 60450,
+          "end": 60499,
+          "sha256": "3ab64ab9e141fde79d3ae8bedc094fb7e3a4f4989806d3679e2aa5a411325908"
+        },
+        "e-9": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0099",
+          "start": 60545,
+          "end": 60561,
+          "sha256": "df55c3df7c7ab00bec64301bae7296978a4d1afe8ccbb9b4d2b7d8dc46d7daf4"
+        },
+        "e-10": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0009",
+          "start": 2478,
+          "end": 6462,
+          "sha256": "10a01331fd5d906c5ec5bcb8f9656364d021c41c247ef5e543c5b20532400fb5"
+        },
+        "e-11": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0012",
+          "start": 7732,
+          "end": 8368,
+          "sha256": "a73f0a6ee4332194f0d418b1cecee38c133931b3fc34b7f7e1335c65c0c2823e"
+        },
+        "e-12": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0095",
+          "start": 60172,
+          "end": 60315,
+          "sha256": "340562b9c45eea72334412379403c0ed3082e2f5326034ef6f69efc442babf14"
+        },
+        "e-13": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0096",
+          "start": 60317,
+          "end": 60374,
+          "sha256": "a6f565ee264fec12404a2249cedc56dd5d65a6ca4b1b058dd34dcb3e37a07635"
+        },
+        "e-14": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0097",
+          "start": 60404,
+          "end": 60448,
+          "sha256": "e590ea44fa22854a11d94fcecb44656d3afd9d5f4e553f687083561974946db1"
+        },
+        "e-15": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0098",
+          "start": 60450,
+          "end": 60499,
+          "sha256": "3ab64ab9e141fde79d3ae8bedc094fb7e3a4f4989806d3679e2aa5a411325908"
+        },
+        "e-16": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0099",
+          "start": 60545,
+          "end": 60561,
+          "sha256": "df55c3df7c7ab00bec64301bae7296978a4d1afe8ccbb9b4d2b7d8dc46d7daf4"
+        },
+        "e-17": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0029",
+          "start": 17262,
+          "end": 17575,
+          "sha256": "fb8162e6898400aa6a40e3c9edc4ec78fbb45c36bf074fac6daebdbc65505a7b"
+        },
+        "e-18": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0102",
+          "start": 61084,
+          "end": 62178,
+          "sha256": "44f021c8323593420a7435469ba254ae8c33c79adfbbb0fde70cce1807f18fcb"
+        },
+        "e-19": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0103",
+          "start": 62196,
+          "end": 62254,
+          "sha256": "876290a7332b85d0a19334adaa44a4ce8064b2c398f3aa130ef194d389f7f2e3"
+        },
+        "e-20": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0009",
+          "start": 2478,
+          "end": 6462,
+          "sha256": "10a01331fd5d906c5ec5bcb8f9656364d021c41c247ef5e543c5b20532400fb5"
+        },
+        "e-21": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0012",
+          "start": 7732,
+          "end": 8368,
+          "sha256": "a73f0a6ee4332194f0d418b1cecee38c133931b3fc34b7f7e1335c65c0c2823e"
+        },
+        "e-22": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0095",
+          "start": 60172,
+          "end": 60315,
+          "sha256": "340562b9c45eea72334412379403c0ed3082e2f5326034ef6f69efc442babf14"
+        },
+        "e-23": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0096",
+          "start": 60317,
+          "end": 60374,
+          "sha256": "a6f565ee264fec12404a2249cedc56dd5d65a6ca4b1b058dd34dcb3e37a07635"
+        },
+        "e-24": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0097",
+          "start": 60404,
+          "end": 60448,
+          "sha256": "e590ea44fa22854a11d94fcecb44656d3afd9d5f4e553f687083561974946db1"
+        },
+        "e-25": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0098",
+          "start": 60450,
+          "end": 60499,
+          "sha256": "3ab64ab9e141fde79d3ae8bedc094fb7e3a4f4989806d3679e2aa5a411325908"
+        },
+        "e-26": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0099",
+          "start": 60545,
+          "end": 60561,
+          "sha256": "df55c3df7c7ab00bec64301bae7296978a4d1afe8ccbb9b4d2b7d8dc46d7daf4"
+        },
+        "e-27": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0030",
+          "start": 17614,
+          "end": 17732,
+          "sha256": "34f255bc131517f6955764683ca78e42000bccd77730b80c1f32aae2e7b60d10"
+        },
+        "e-28": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0031",
+          "start": 17734,
+          "end": 18016,
+          "sha256": "e5b4156cebc8667cb13e5372efe5828cb04745309c0500112dc85f89b26b409c"
+        },
+        "e-29": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0090",
+          "start": 57387,
+          "end": 58506,
+          "sha256": "de7d245737ef83a8e0a21941cd2e2fdf2bdd1e5cabe2a4cdff8018e59b215954"
+        },
+        "e-30": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0091",
+          "start": 58508,
+          "end": 58782,
+          "sha256": "d3030abc48fcb0a8b1332e770cdc2376a11ac88fee05bde44392fe06f03ad16b"
+        },
+        "e-31": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0092",
+          "start": 58784,
+          "end": 59288,
+          "sha256": "1a6eb2d32b67c08365cd90e9938292f9cfbb5641e29610c7bfc7f02448481996"
+        },
+        "e-32": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0093",
+          "start": 59290,
+          "end": 59342,
+          "sha256": "aea2c85f188a3cad9aa026fffaf2f360099892dd23f1d5093a2a69fedede4e2e"
+        },
+        "e-33": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0100",
+          "start": 60564,
+          "end": 60987,
+          "sha256": "c9c8648a71af254ef09645cded899989493431ccb5a836d8c25ea7aad53af5c8"
+        },
+        "e-34": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0101",
+          "start": 60989,
+          "end": 61075,
+          "sha256": "eaf65f28efd2e24a3c4aa926ff93a7f42136fea848be9caf06488a6623e28833"
+        },
+        "e-35": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0009",
+          "start": 2478,
+          "end": 6462,
+          "sha256": "10a01331fd5d906c5ec5bcb8f9656364d021c41c247ef5e543c5b20532400fb5"
+        },
+        "e-36": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0095",
+          "start": 60172,
+          "end": 60315,
+          "sha256": "340562b9c45eea72334412379403c0ed3082e2f5326034ef6f69efc442babf14"
+        },
+        "e-37": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0096",
+          "start": 60317,
+          "end": 60374,
+          "sha256": "a6f565ee264fec12404a2249cedc56dd5d65a6ca4b1b058dd34dcb3e37a07635"
+        },
+        "e-38": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0097",
+          "start": 60404,
+          "end": 60448,
+          "sha256": "e590ea44fa22854a11d94fcecb44656d3afd9d5f4e553f687083561974946db1"
+        },
+        "e-39": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0098",
+          "start": 60450,
+          "end": 60499,
+          "sha256": "3ab64ab9e141fde79d3ae8bedc094fb7e3a4f4989806d3679e2aa5a411325908"
+        },
+        "e-40": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0099",
+          "start": 60545,
+          "end": 60561,
+          "sha256": "df55c3df7c7ab00bec64301bae7296978a4d1afe8ccbb9b4d2b7d8dc46d7daf4"
+        },
+        "e-41": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0015",
+          "start": 10631,
+          "end": 12332,
+          "sha256": "b3f8db23275f0a15959e2ca9464263dfa0bdf485e1df1eb007761c7436a52337"
+        },
+        "e-42": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0006",
+          "start": 2529,
+          "end": 3383,
+          "sha256": "3a48bc5be68143c12df01089066062759532004ff70d938125fa738ed8191552"
+        },
+        "e-43": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0096",
+          "start": 60317,
+          "end": 60374,
+          "sha256": "a6f565ee264fec12404a2249cedc56dd5d65a6ca4b1b058dd34dcb3e37a07635"
+        },
+        "e-44": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0097",
+          "start": 60404,
+          "end": 60448,
+          "sha256": "e590ea44fa22854a11d94fcecb44656d3afd9d5f4e553f687083561974946db1"
+        },
+        "e-45": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0098",
+          "start": 60450,
+          "end": 60499,
+          "sha256": "3ab64ab9e141fde79d3ae8bedc094fb7e3a4f4989806d3679e2aa5a411325908"
+        },
+        "e-46": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0099",
+          "start": 60545,
+          "end": 60561,
+          "sha256": "df55c3df7c7ab00bec64301bae7296978a4d1afe8ccbb9b4d2b7d8dc46d7daf4"
+        },
+        "e-47": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0014",
+          "start": 8660,
+          "end": 10629,
+          "sha256": "c23426381ddd6a38e71937ab04d990a899f03a8b57fb4fc70bfb2ecb96110f0b"
+        },
+        "e-48": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0015",
+          "start": 10631,
+          "end": 12332,
+          "sha256": "b3f8db23275f0a15959e2ca9464263dfa0bdf485e1df1eb007761c7436a52337"
+        },
+        "e-49": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0078",
+          "start": 54269,
+          "end": 54709,
+          "sha256": "273df9904ede5ee017d0a7181cddbebf0c4069c192218157c6bbb4bd5d528cf7"
+        },
+        "e-50": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0079",
+          "start": 54711,
+          "end": 55249,
+          "sha256": "9a38df9318936b1435282b9dd4bff5212059e6362b2c387210b109971dffeb4d"
+        },
+        "e-51": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0080",
+          "start": 55251,
+          "end": 55593,
+          "sha256": "7a9adcd7b9086cd5e2fc0226941039821320bde00810ddedf9d46689acf24d8f"
+        },
+        "e-52": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0081",
+          "start": 55595,
+          "end": 55869,
+          "sha256": "0fa3fa9347ac8e254079743107f2b81f32bc85f23490de2cb87f07829ea28daa"
+        },
+        "e-53": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0008",
+          "start": 3617,
+          "end": 4183,
+          "sha256": "3a872aadb4cae6f8d632d9cd43271b09c2eb91413469ed2218e20eca0f0197da"
+        },
+        "e-54": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0014",
+          "start": 8660,
+          "end": 10629,
+          "sha256": "c23426381ddd6a38e71937ab04d990a899f03a8b57fb4fc70bfb2ecb96110f0b"
+        },
+        "e-55": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0014",
+          "start": 8660,
+          "end": 10629,
+          "sha256": "c23426381ddd6a38e71937ab04d990a899f03a8b57fb4fc70bfb2ecb96110f0b"
+        },
+        "e-56": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0006",
+          "start": 2529,
+          "end": 3383,
+          "sha256": "3a48bc5be68143c12df01089066062759532004ff70d938125fa738ed8191552"
+        },
+        "e-57": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0010",
+          "start": 4430,
+          "end": 6076,
+          "sha256": "ebbb1147ed9bce0b14c0f00b34e2a97353b18899a720868f8d5372bcfb0947e7"
+        },
+        "e-58": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0013",
+          "start": 8433,
+          "end": 8658,
+          "sha256": "af44c14ab7bf0fb8b5da1cf9dcd7b03f9d0354dda8f1c4d4daabb9028ef2bba8"
+        },
+        "e-59": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0011",
+          "start": 6080,
+          "end": 7431,
+          "sha256": "a0a349d24ee0eedbabfabc9ba183f394b1793efb9141e150cc23121a9aa64fb0"
+        },
+        "e-60": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0014",
+          "start": 8660,
+          "end": 10629,
+          "sha256": "c23426381ddd6a38e71937ab04d990a899f03a8b57fb4fc70bfb2ecb96110f0b"
+        },
+        "e-61": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0040",
+          "start": 23712,
+          "end": 24468,
+          "sha256": "85f03a62f6fccb627fc200be71814fce980314743f0ba50c63f8fe12bdafad59"
+        },
+        "e-62": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0006",
+          "start": 2529,
+          "end": 3383,
+          "sha256": "3a48bc5be68143c12df01089066062759532004ff70d938125fa738ed8191552"
+        },
+        "e-63": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0008",
+          "start": 3617,
+          "end": 4183,
+          "sha256": "3a872aadb4cae6f8d632d9cd43271b09c2eb91413469ed2218e20eca0f0197da"
+        },
+        "e-64": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0013",
+          "start": 8433,
+          "end": 8658,
+          "sha256": "af44c14ab7bf0fb8b5da1cf9dcd7b03f9d0354dda8f1c4d4daabb9028ef2bba8"
+        },
+        "e-65": {
+          "id": "L8a7cddfed966eb79ccf299ac-p0014",
+          "start": 8660,
+          "end": 10629,
+          "sha256": "c23426381ddd6a38e71937ab04d990a899f03a8b57fb4fc70bfb2ecb96110f0b"
+        },
+        "e-66": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0009",
+          "start": 2478,
+          "end": 6462,
+          "sha256": "10a01331fd5d906c5ec5bcb8f9656364d021c41c247ef5e543c5b20532400fb5"
+        },
+        "e-67": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0096",
+          "start": 60317,
+          "end": 60374,
+          "sha256": "a6f565ee264fec12404a2249cedc56dd5d65a6ca4b1b058dd34dcb3e37a07635"
+        },
+        "e-68": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0097",
+          "start": 60404,
+          "end": 60448,
+          "sha256": "e590ea44fa22854a11d94fcecb44656d3afd9d5f4e553f687083561974946db1"
+        },
+        "e-69": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0098",
+          "start": 60450,
+          "end": 60499,
+          "sha256": "3ab64ab9e141fde79d3ae8bedc094fb7e3a4f4989806d3679e2aa5a411325908"
+        },
+        "e-70": {
+          "id": "L0d5217d8c4b0a63791a3d03c-p0099",
+          "start": 60545,
+          "end": 60561,
+          "sha256": "df55c3df7c7ab00bec64301bae7296978a4d1afe8ccbb9b4d2b7d8dc46d7daf4"
+        }
+      }
+    }
+  },
+  "studies": [
+    {
+      "design": {
+        "funding": "NSF grant DMS-1764034 and a Simons Investigator Award are acknowledged.",
+        "population": "All positive integer starts for the main Collatz statement; odd positive starts in the Syracuse reduction.",
+        "sample_size": {
+          "note": "Recorded as not applying.",
+          "state": "not_applicable"
+        },
+        "type": "Analytic mathematical proof of an almost-all orbit-minimum theorem, with probabilistic distribution estimates."
+      },
+      "id": "doi:10.48550/arxiv.1909.03562",
+      "identifiers": {
+        "registrations": [],
+        "reports": [
+          {
+            "doi": "doi:10.48550/arxiv.1909.03562",
+            "main": true,
+            "source_ids": [
+              "s-2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "design": {
+        "funding": {
+          "state": "unknown"
+        },
+        "population": "Positive starts bounded by a cutoff and each fixed positive target not divisible by three.",
+        "sample_size": {
+          "note": "Recorded as not applying.",
+          "state": "not_applicable"
+        },
+        "type": "Computer-aided mathematical proof using functional difference inequalities and feasible linear-program solutions."
+      },
+      "id": "doi:10.48550/arxiv.math/0205002",
+      "identifiers": {
+        "registrations": [],
+        "reports": [
+          {
+            "doi": "doi:10.48550/arxiv.math/0205002",
+            "main": true,
+            "source_ids": [
+              "s-1"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

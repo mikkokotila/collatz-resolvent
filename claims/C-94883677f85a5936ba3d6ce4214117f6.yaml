@@ -1,0 +1,137 @@
+id: C-94883677f85a5936ba3d6ce4214117f6
+class: derived_inference
+statement: For the question whether every positive Collatz orbit reaches 1, the two
+  inspected primary publications—Tao (2019; supplied 2026 revision), Theorem 1.3,
+  and Krasikov–Lagarias (2002), Theorem 6.1—leave universal convergence unresolved.
+uncertainty: medium
+evidence_ids:
+- E-00118fb4fa8a57349c608452b072197f
+- E-825d980cdcae5c28b61b3b50e479c38a
+- E-898b20eab9685dee97689abab60f15dc
+- E-8adead9e50e654c7b961d73e895e1c4d
+- E-987195ec70c15153ad069378c83d66c8
+- E-a5e8373273de53d2b2854b55d8f56208
+- E-a78b2767dc4b56728d838b388d114bd6
+- E-b172dfacbc57543885d237507d009336
+- E-b205fa8eca7257e1abc421bf65a826f7
+state: active
+envelope:
+  assertion:
+    relation: descriptive
+    uncertainty:
+      note: Recorded as not applying.
+      state: not_applicable
+    value:
+      text: 'Theorem 6.1: for every fixed positive integer a not divisible by 3 there
+        exists x0(a) such that for every x≥x0(a), π_a(x)≥x^0.84, where π_a(x) counts
+        starts n with 1≤n≤x having some forward iterate equal to a. The special case
+        a=1 counts starts eventually reaching one. The theorem does not impose a common
+        time-to-target or a cap on intervening iterates in its definition of π_a.'
+      type: qualitative
+  assessments:
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no risk-of-bias assessment was recorded.'
+      state: unknown
+    kind: study_bias
+    method:
+      state: unknown
+    study_id: T-028985a5b9f45b2699ec65aba6e8f3cf
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no risk-of-bias assessment was recorded.'
+      state: unknown
+    kind: study_bias
+    method:
+      state: unknown
+    study_id: T-7f183631185a5ed48b8d1ac452079eae
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no missing-results assessment was recorded.'
+      state: unknown
+    kind: missing_results_bias
+    method:
+      state: unknown
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no certainty rating was recorded.'
+      state: unknown
+    kind: certainty
+    method:
+      state: unknown
+  design:
+    study_ids:
+    - T-028985a5b9f45b2699ec65aba6e8f3cf
+    - T-7f183631185a5ed48b8d1ac452079eae
+  outcome:
+    comparison: Attaining almost bounded values and a convergent-subset count versus
+      density-one or universal convergence to one.
+    metric: Formal theorem bounds and logical scope; no empirical effect estimate.
+    name:
+      note: 'The study results record different values for the outcome: Orbit minimum
+        small-value bound; Limits of the established conclusions; Count of starts
+        reaching 1.'
+      state: unknown
+    time_point:
+      note: Recorded as not applying.
+      state: not_applicable
+    unit:
+      note: 'The study results record different values for the unit: not_applicable
+        (Recorded as not applying); positive integers.'
+      state: unknown
+  provenance:
+    evidence_ids:
+    - E-b172dfacbc57543885d237507d009336
+    - E-898b20eab9685dee97689abab60f15dc
+    - E-a78b2767dc4b56728d838b388d114bd6
+    - E-825d980cdcae5c28b61b3b50e479c38a
+    - E-a5e8373273de53d2b2854b55d8f56208
+    - E-987195ec70c15153ad069378c83d66c8
+    - E-8adead9e50e654c7b961d73e895e1c4d
+    - E-00118fb4fa8a57349c608452b072197f
+    - E-b205fa8eca7257e1abc421bf65a826f7
+    source_ids:
+    - S-7f45583752a357b689815fe3827551d2
+    - S-9ef99ef8a76451c2acb04ed89890961a
+  scope:
+    asserted:
+      population: Every positive Collatz orbit
+      setting: 'The two inspected primary publications: Tao and Krasikov–Lagarias'
+    observed:
+      comparators:
+        note: Recorded as not applying.
+        state: not_applicable
+      conditions:
+      - Positive starts; every function tending to positive infinity; no monotonicity
+        hypothesis is imposed; no common iteration horizon is stated.
+      - The ordinary positive Collatz map; statements bounded to the inspected source
+        version.
+      - Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent
+        threshold; positive starting values.
+      - The linear-program families underlying the target-counting proof; finite-level
+        data and limiting assertions kept distinct.
+      interventions:
+        note: Recorded as not applying.
+        state: not_applicable
+      population:
+        note: 'The study results record different values for population: All positive
+          integer starts for the main Collatz statement; odd positive starts in the
+          Syracuse reduction.; Positive starts bounded by a cutoff and each fixed
+          positive target not divisible by three..'
+        state: unknown
+      setting:
+        note: 'The study results record different values for setting: Dynamics of
+          the positive-integer Collatz map and its odd-integer Syracuse acceleration.;
+          Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target
+          counting..'
+        state: unknown
+      time:
+        note: Recorded as not applying.
+        state: not_applicable
+edition:
+  submission_id: RUN-57bc19ac7361c09e13fe0724d4b14f09
+  number: 1

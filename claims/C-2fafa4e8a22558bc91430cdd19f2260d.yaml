@@ -1,0 +1,134 @@
+id: C-2fafa4e8a22558bc91430cdd19f2260d
+class: derived_inference
+statement: For the question whether a density-one set of positive Collatz starts reaches
+  1, the inspected theorems of Tao (2019; supplied 2026 revision), Theorem 1.3, and
+  Krasikov–Lagarias (2002), Theorem 6.1, establish no such conclusion in either logarithmic
+  or natural density.
+uncertainty: medium
+evidence_ids:
+- E-26606b3194975f5f8ad6d8561a5694f3
+- E-356fd23d713d5ba4acf4ccec1309dbad
+- E-aa281ad2301f53239b336c689397e963
+- E-d0f2d33af1c65823aa84706a65cee71b
+- E-e66b48baca545219bc64737339b2a974
+- E-f473fe24e4ec57fdaaf2de7ed7dce9c1
+state: active
+envelope:
+  assertion:
+    relation: descriptive
+    uncertainty:
+      note: Recorded as not applying.
+      state: not_applicable
+    value:
+      text: 'Theorem 6.1: for every fixed positive integer a not divisible by 3 there
+        exists x0(a) such that for every x≥x0(a), π_a(x)≥x^0.84, where π_a(x) counts
+        starts n with 1≤n≤x having some forward iterate equal to a. The special case
+        a=1 counts starts eventually reaching one. The theorem does not impose a common
+        time-to-target or a cap on intervening iterates in its definition of π_a.'
+      type: qualitative
+  assessments:
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no risk-of-bias assessment was recorded.'
+      state: unknown
+    kind: study_bias
+    method:
+      state: unknown
+    study_id: T-028985a5b9f45b2699ec65aba6e8f3cf
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no risk-of-bias assessment was recorded.'
+      state: unknown
+    kind: study_bias
+    method:
+      state: unknown
+    study_id: T-7f183631185a5ed48b8d1ac452079eae
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no missing-results assessment was recorded.'
+      state: unknown
+    kind: missing_results_bias
+    method:
+      state: unknown
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no certainty rating was recorded.'
+      state: unknown
+    kind: certainty
+    method:
+      state: unknown
+  design:
+    study_ids:
+    - T-028985a5b9f45b2699ec65aba6e8f3cf
+    - T-7f183631185a5ed48b8d1ac452079eae
+  outcome:
+    comparison: Attaining almost bounded values and a convergent-subset count versus
+      density-one or universal convergence to one.
+    metric: Formal theorem bounds and logical scope; no empirical effect estimate.
+    name:
+      note: 'The study results record different values for the outcome: Orbit minimum
+        small-value bound; Limits of the established conclusions; Count of starts
+        reaching 1.'
+      state: unknown
+    time_point:
+      note: Recorded as not applying.
+      state: not_applicable
+    unit:
+      note: 'The study results record different values for the unit: not_applicable
+        (Recorded as not applying); positive integers.'
+      state: unknown
+  provenance:
+    evidence_ids:
+    - E-26606b3194975f5f8ad6d8561a5694f3
+    - E-d0f2d33af1c65823aa84706a65cee71b
+    - E-e66b48baca545219bc64737339b2a974
+    - E-356fd23d713d5ba4acf4ccec1309dbad
+    - E-f473fe24e4ec57fdaaf2de7ed7dce9c1
+    - E-aa281ad2301f53239b336c689397e963
+    source_ids:
+    - S-7f45583752a357b689815fe3827551d2
+    - S-9ef99ef8a76451c2acb04ed89890961a
+  scope:
+    asserted:
+      conditions:
+      - Density-one convergence to 1, in logarithmic or natural density
+      population: Positive Collatz starts
+      setting: The inspected Theorems 1.3 of Tao and 6.1 of Krasikov–Lagarias
+    observed:
+      comparators:
+        note: Recorded as not applying.
+        state: not_applicable
+      conditions:
+      - Positive starts; every function tending to positive infinity; no monotonicity
+        hypothesis is imposed; no common iteration horizon is stated.
+      - The ordinary positive Collatz map; statements bounded to the inspected source
+        version.
+      - Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent
+        threshold; positive starting values.
+      - The linear-program families underlying the target-counting proof; finite-level
+        data and limiting assertions kept distinct.
+      interventions:
+        note: Recorded as not applying.
+        state: not_applicable
+      population:
+        note: 'The study results record different values for population: All positive
+          integer starts for the main Collatz statement; odd positive starts in the
+          Syracuse reduction.; Positive starts bounded by a cutoff and each fixed
+          positive target not divisible by three..'
+        state: unknown
+      setting:
+        note: 'The study results record different values for setting: Dynamics of
+          the positive-integer Collatz map and its odd-integer Syracuse acceleration.;
+          Positive-integer dynamics of the halved odd-step 3x+1 map and inverse target
+          counting..'
+        state: unknown
+      time:
+        note: Recorded as not applying.
+        state: not_applicable
+edition:
+  submission_id: RUN-57bc19ac7361c09e13fe0724d4b14f09
+  number: 1

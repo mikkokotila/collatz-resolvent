@@ -1,0 +1,79 @@
+id: C-f4995ddb876b56c3aec0562ba3708b7f
+class: derived_inference
+statement: For positive starts reaching 1, the sublinear counting lower bound in Krasikov–Lagarias
+  (2002), Theorem 6.1, alone does not establish a positive natural-density proportion.
+uncertainty: medium
+evidence_ids:
+- E-491f9c8c6ed85665861c0efe5a95631d
+- E-5dbbbd0343d55bcdabc9850e8dcf55a2
+- E-b217c9ccf6965566af8dfceca5e0f891
+- E-b71710c58ddf5b6ba1484b91c7d584d5
+state: active
+envelope:
+  assertion:
+    relation: descriptive
+    uncertainty:
+      note: Recorded as not applying.
+      state: not_applicable
+    value:
+      text: 'Theorem 6.1: for every fixed positive integer a not divisible by 3 there
+        exists x0(a) such that for every x≥x0(a), π_a(x)≥x^0.84, where π_a(x) counts
+        starts n with 1≤n≤x having some forward iterate equal to a. The special case
+        a=1 counts starts eventually reaching one. The theorem does not impose a common
+        time-to-target or a cap on intervening iterates in its definition of π_a.'
+      type: qualitative
+  assessments:
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no risk-of-bias assessment was recorded.'
+      state: unknown
+    kind: study_bias
+    method:
+      state: unknown
+    study_id: T-7f183631185a5ed48b8d1ac452079eae
+  design:
+    study_ids:
+    - T-7f183631185a5ed48b8d1ac452079eae
+  outcome:
+    metric: Asymptotic lower bound for the counting function
+    name: Count of starts reaching 1
+    time_point:
+      note: Recorded as not applying.
+      state: not_applicable
+    unit: positive integers
+  provenance:
+    evidence_ids:
+    - E-b217c9ccf6965566af8dfceca5e0f891
+    - E-b71710c58ddf5b6ba1484b91c7d584d5
+    - E-5dbbbd0343d55bcdabc9850e8dcf55a2
+    - E-491f9c8c6ed85665861c0efe5a95631d
+    source_ids:
+    - S-9ef99ef8a76451c2acb04ed89890961a
+  scope:
+    asserted:
+      comparators:
+      - A sublinear counting lower bound versus a positive natural-density proportion
+      conditions:
+      - Theorem 6.1 alone
+      population: Positive starts reaching 1
+    observed:
+      comparators:
+        note: Recorded as not applying.
+        state: not_applicable
+      conditions:
+      - Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent
+        threshold; positive starting values.
+      interventions:
+        note: Recorded as not applying.
+        state: not_applicable
+      population: Positive starts bounded by a cutoff and each fixed positive target
+        not divisible by three.
+      setting: Positive-integer dynamics of the halved odd-step 3x+1 map and inverse
+        target counting.
+      time:
+        note: Recorded as not applying.
+        state: not_applicable
+edition:
+  submission_id: RUN-57bc19ac7361c09e13fe0724d4b14f09
+  number: 1
