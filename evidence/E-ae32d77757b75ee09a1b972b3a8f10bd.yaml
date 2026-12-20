@@ -1,0 +1,22 @@
+id: E-ae32d77757b75ee09a1b972b3a8f10bd
+kind: derivation
+summary: Remark 31 excludes Corollary 29 from automatic scaling. With residue r modulo
+  2^t and factor h, the code uses r + 2^t max(0, ceil((S/h − r)/2^t)). Multiplying
+  S by a factor does not generally multiply this representative by the same factor.
+  For the two-odd prefix the code has r = 3 modulo 4 and h = 1, so at S divisible
+  by 4 its representative is S + 3. The target in line 36 stays fixed. The corrigendum
+  concerns Theorem 21.
+source_ids:
+- S-cc0f902492e255f3b5ad77de1a581577
+- S-6f9af73f65f859598b4e16f2a9c2d852
+- S-420eedae3a825feb8a1dd116b9883a5e
+- S-23da09599a0450fd81a5a06cfe29c595
+- S-3f23f41cb036581181a96cc90e175b4d
+independent: false
+limitations:
+- Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor
+  computation. Quoted computer-assisted results retain all of their computational
+  assumptions.
+premise_claim_ids: []
+claim_ids:
+- C-0c446e9e9553518a8107468659d97a61

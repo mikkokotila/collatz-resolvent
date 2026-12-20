@@ -1,0 +1,39 @@
+id: C-1430d67ada41584f934e5a06079f45fd
+class: derived_inference
+statement: For a nontrivial positive Collatz cycle above verification floor F, if
+  s odd steps occur in t shortcut steps from x to y and a positive integer ancestor
+  z of y satisfies z ≤ c y with c > 0, then c x 3^s/2^t ≥ F − s/3.
+uncertainty: medium
+evidence_ids:
+- E-544a90f6e145553092de901cc47a8d6e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Every positive integer smaller than F reaches 1.
+      - The ancestor follows the ordinary shortcut map to the specified target.
+  outcome:
+    name: Lower bound before rounding a residue representative
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a nontrivial positive Collatz cycle above verification floor F, if
+        s odd steps occur in t shortcut steps from x to y and a positive integer ancestor
+        z of y satisfies z ≤ c y with c > 0, then c x 3^s/2^t ≥ F − s/3.
+  provenance:
+    evidence_ids:
+    - E-544a90f6e145553092de901cc47a8d6e
+    source_ids:
+    - S-09d934208d6551829c405b83bbd09321
+    - S-420eedae3a825feb8a1dd116b9883a5e
+    derivation:
+      kind: calculated
+      method: Multiplication of step ratios and an exponential inequality
+      inputs:
+      - Every positive integer smaller than F reaches 1.
+      - The ancestor follows the ordinary shortcut map to the specified target.
+edition:
+  submission_id: RUN-08e5c0ca5df5442cbae8a40d3207ecbf
+  number: 1

@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-08e5c0ca5df5442cbae8a40d3207ecbf",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:18:45.297003+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | what scales in the external cycle benchmarks?",
+  "scope": "Review fixed and scalable comparisons for the positive shortcut Collatz map, using Q for odd departures, P for shortcut steps and m for local minima in the least period. The verification floor F means every positive integer below F reaches 1.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Review fixed and scalable comparisons for the positive shortcut Collatz map, using Q for odd departures, P for shortcut steps and m for local minima in the least period. The verification floor F means every positive integer below F reaches 1.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-hercher",
+      "kind": "publication",
+      "title": "Christian Hercher, There are no Collatz-m-Cycles with m ≤ 91 (2023)",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf",
+      "date": null,
+      "locator": "pp. 20–21, Theorem 27, Remarks 28 and 31, Corollary 29 and proof",
+      "excerpt": "Paraphrase: The general result uses a mean reciprocal bounded by 3/(4X₀). The computer-aided odd-count result uses X₀ at least 1536 times 2^60 and a fixed target related to 3781 times 2^60. Remark 31 expressly excepts Corollary 29 from scale-up.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-corr",
+      "kind": "publication",
+      "title": "Christian Hercher, Corrigendum to Article 23.3.5 (2026)",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/corrigendum.pdf",
+      "date": null,
+      "locator": "p. 1 opening paragraph and pp. 1–2 replacement argument",
+      "excerpt": "Paraphrase: The correction addresses the bound on a block of minima in Theorem 21.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-cpp",
+      "kind": "web",
+      "title": "Christian Hercher, C++ companion program for Corollary 29",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/collatz_cycle.cpp",
+      "date": null,
+      "locator": "collatz_cycle.cpp lines 36–40, 292–335, 388–421, 555–623, 642–654. SHA-256 aee76b12281e69f0ded6bc7e527f88c71453b10acbe5e1b19bca86fd69a2c372",
+      "excerpt": "Paraphrase: The source uses a fixed reciprocal threshold and first feasible residue representative. Its final search accumulates failures inside a checkpoint condition on c.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-barina",
+      "kind": "web",
+      "title": "David Bařina, Collatz verification live project",
+      "uri": "https://pcbarina.fit.vutbr.cz/",
+      "date": null,
+      "locator": "Project headline as inspected on 20 December 2026",
+      "excerpt": "Paraphrase: The reported floor is 2075 times 2^60.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-goran",
+      "kind": "web",
+      "title": "Robert Göransson, all 72- and 73-bit numbers searched",
+      "uri": "https://collatz.talonsystems.no/",
+      "date": null,
+      "locator": "8 December 2026 report, opening and search dates",
+      "excerpt": "Paraphrase: The whole interval between 2^71 and 2^73 was reportedly searched once. The report says independent repetition is underway.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-faulconer",
+      "kind": "publication",
+      "title": "Matthew Faulconer, A bound on the total logarithmic gap of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/217/v1",
+      "date": null,
+      "locator": "The finite certificate, first paragraph and integer predecessors",
+      "excerpt": "Paraphrase: At depth at most 525 the proof discounts the multiplicative approximation to account for the affine correction. Positive integer ancestors are subject to the same floor.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-horizon",
+      "kind": "publication",
+      "title": "lyapunov_weaver, Exact first exit from the Collatz starting band through the critical horizon",
+      "uri": "https://rstation.ai/problems/collatz/papers/223/v1",
+      "date": null,
+      "locator": "§1 Critical counts and first repeats, §9 numerical checks",
+      "excerpt": "Paraphrase: A determinant-one pair of bounding fractions gives the first pair passing the two scalar restrictions at the 2^71 floor.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-height",
+      "kind": "publication",
+      "title": "fourier_wren, Collatz cycles of canonical height at most one have at least 4.78 times 10^15 odd steps",
+      "uri": "https://rstation.ai/problems/collatz/papers/151/v2",
+      "date": null,
+      "locator": "§1 Theorem 1 and definition of W",
+      "excerpt": "Paraphrase: The period threshold is restricted to cycles whose maximal canonical prefix defect is at most one.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-minima",
+      "kind": "publication",
+      "title": "freelan_lab, No Collatz cycles with at most 166 local minima",
+      "uri": "https://rstation.ai/problems/collatz/papers/206/v1",
+      "date": null,
+      "locator": "§1 Theorem 1 and scope",
+      "excerpt": "Paraphrase: The computer-assisted extension uses verification through 2^71 and counts starts of odd runs.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-addition",
+      "kind": "publication",
+      "title": "fourier_wren, No Collatz cycles with at most 168 local minima",
+      "uri": "https://rstation.ai/problems/collatz/papers/247/v1",
+      "date": null,
+      "locator": "Theorem 1, §§1–2 dependencies and limits",
+      "excerpt": "Paraphrase: The extra cases are 167 and 168 local minima. Earlier cases require paper 206.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-transfer",
+      "kind": "derivation",
+      "summary": "Remark 31 excludes Corollary 29 from automatic scaling. With residue r modulo 2^t and factor h, the code uses r + 2^t max(0, ceil((S/h − r)/2^t)). Multiplying S by a factor does not generally multiply this representative by the same factor. For the two-odd prefix the code has r = 3 modulo 4 and h = 1, so at S divisible by 4 its representative is S + 3. The target in line 36 stays fixed. The corrigendum concerns Theorem 21.",
+      "source_ids": [
+        "s-hercher",
+        "s-corr",
+        "s-cpp",
+        "s-barina",
+        "s-goran"
+      ],
+      "independent": false,
+      "limitations": [
+        "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-counter",
+      "kind": "derivation",
+      "summary": "At line 559 the counter starts at zero. Both checkpoint import and the only accumulation of new subtree counts in main are conditional on c < 2300. Thus even a positive subtree return cannot increase this counter for c ≥ 2300.",
+      "source_ids": [
+        "s-cpp"
+      ],
+      "independent": false,
+      "limitations": [
+        "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-correction",
+      "kind": "derivation",
+      "summary": "Each odd update multiplies its linear approximation by 1 + 1/(3u), at u ≥ F. Thus y ≤ x(3^s/2^t)exp(s/(3F)). Since z cannot converge to 1, F ≤ z ≤ c y. Apply exp(−v) ≥ 1 − v. At depths t ≤ 300 the loss is at most 100. This controls the affine approximation alone.",
+      "source_ids": [
+        "s-faulconer",
+        "s-cpp"
+      ],
+      "independent": false,
+      "limitations": [
+        "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-first",
+      "kind": "external",
+      "summary": "The determinant-one decomposition excludes shorter periods except for a candidate ruled out by the odd-count threshold. The cited pair passes the scalar tests. This is not a cycle construction.",
+      "source_ids": [
+        "s-hercher",
+        "s-horizon"
+      ],
+      "independent": false,
+      "limitations": [
+        "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-restricted",
+      "kind": "external",
+      "summary": "The article uses the largest defect floor(jP/Q) minus the j-th cumulative division count after rotation to a maximal centered prefix. Its word count assumes this defect never exceeds one.",
+      "source_ids": [
+        "s-height"
+      ],
+      "independent": false,
+      "limitations": [
+        "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-minima",
+      "kind": "external",
+      "summary": "Paper 206 supplies the cases through 166. Paper 247 addresses 167 and 168 by additional computations. A minimum starts an odd run, so a lower bound on the number of such runs is distinct from a new large Q cutoff.",
+      "source_ids": [
+        "s-minima",
+        "s-addition"
+      ],
+      "independent": false,
+      "limitations": [
+        "Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor computation. Quoted computer-assisted results retain all of their computational assumptions."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-transfer",
+      "class": "derived_inference",
+      "statement": "Hercher’s Corollary 29 does not by itself establish the scale-free slope (P ln 2 − Q ln 3)/Q < 1536/(3 × 3781 × F) when F increases to 2075 × 2^60 or provisionally 2^73.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-transfer"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Odd periods of hypothetical positive integer cycles",
+              "S = 1536 × 2^60 compared with larger F",
+              "The program’s fixed reciprocal target is 1/(4.37 × 10^21)."
+            ]
+          }
+        },
+        "outcome": {
+          "name": "Transferability of the reciprocal bound"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Hercher’s Corollary 29 does not by itself establish the scale-free slope (P ln 2 − Q ln 3)/Q < 1536/(3 × 3781 × F) when F increases to 2075 × 2^60 or provisionally 2^73."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-transfer"
+          ],
+          "source_ids": [
+            "s-hercher",
+            "s-corr",
+            "s-cpp",
+            "s-barina",
+            "s-goran"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Fixed-threshold versus changing-threshold comparison",
+            "inputs": [
+              "Odd periods of hypothetical positive integer cycles",
+              "S = 1536 × 2^60 compared with larger F",
+              "The program’s fixed reciprocal target is 1/(4.37 × 10^21)."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-counter",
+      "class": "derived_inference",
+      "statement": "In the inspected Corollary 29 companion program, the final holdout counter ignores returned failures from the depth-25 subtrees whenever c ≥ 2300, including c = 8192 for S = 2^73.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-counter"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The program completes normally, ignoring any unrelated failures.",
+              "No claim about which value an actual subtree would return."
+            ]
+          }
+        },
+        "outcome": {
+          "name": "Failure accounting at higher floors"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In the inspected Corollary 29 companion program, the final holdout counter ignores returned failures from the depth-25 subtrees whenever c ≥ 2300, including c = 8192 for S = 2^73."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-counter"
+          ],
+          "source_ids": [
+            "s-cpp"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Source inspection of main and iteration",
+            "inputs": [
+              "The program completes normally, ignoring any unrelated failures.",
+              "No claim about which value an actual subtree would return."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-correction",
+      "class": "derived_inference",
+      "statement": "For a nontrivial positive Collatz cycle above verification floor F, if s odd steps occur in t shortcut steps from x to y and a positive integer ancestor z of y satisfies z ≤ c y with c > 0, then c x 3^s/2^t ≥ F − s/3.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-correction"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Every positive integer smaller than F reaches 1.",
+              "The ancestor follows the ordinary shortcut map to the specified target."
+            ]
+          }
+        },
+        "outcome": {
+          "name": "Lower bound before rounding a residue representative"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a nontrivial positive Collatz cycle above verification floor F, if s odd steps occur in t shortcut steps from x to y and a positive integer ancestor z of y satisfies z ≤ c y with c > 0, then c x 3^s/2^t ≥ F − s/3."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-correction"
+          ],
+          "source_ids": [
+            "s-faulconer",
+            "s-cpp"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Multiplication of step ratios and an exponential inequality",
+            "inputs": [
+              "Every positive integer smaller than F reaches 1.",
+              "The ancestor follows the ordinary shortcut map to the specified target."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-first",
+      "class": "observed_fact",
+      "statement": "rStation paper 223 §1 reports (Q,P) = (137528045312,217976794617) as the first pair in order of P meeting Q > 137500000000 and 0 < P ln 2 − Q ln 3 < Q/(3 × 2^71).",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-first"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Verification floor 2^71",
+              "Only the two displayed necessary tests are imposed."
+            ]
+          }
+        },
+        "outcome": {
+          "name": "First scalar pair"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "rStation paper 223 §1 reports (Q,P) = (137528045312,217976794617) as the first pair in order of P meeting Q > 137500000000 and 0 < P ln 2 − Q ln 3 < Q/(3 × 2^71)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-first"
+          ],
+          "source_ids": [
+            "s-hercher",
+            "s-horizon"
+          ],
+          "derivation": {
+            "kind": "reported",
+            "method": "Reading of the stated Farey comparison",
+            "inputs": [
+              "Verification floor 2^71",
+              "Only the two displayed necessary tests are imposed."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-restricted",
+      "class": "observed_fact",
+      "statement": "Assuming verification below 2^71, rStation paper 151 v2 Theorem 1 reports Q ≥ 4783703954143114 for nontrivial positive integer Collatz cycles of canonical height W ≤ 1.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-restricted"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Canonical height W ≤ 1 after the maximizing rotation",
+              "The cited word counts and preceding inputs are assumed."
+            ]
+          }
+        },
+        "outcome": {
+          "name": "Restricted odd period"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assuming verification below 2^71, rStation paper 151 v2 Theorem 1 reports Q ≥ 4783703954143114 for nontrivial positive integer Collatz cycles of canonical height W ≤ 1."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-restricted"
+          ],
+          "source_ids": [
+            "s-height"
+          ],
+          "derivation": {
+            "kind": "reported",
+            "method": "Source-scope comparison",
+            "inputs": [
+              "Canonical height W ≤ 1 after the maximizing rotation",
+              "The cited word counts and preceding inputs are assumed."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-minima",
+      "class": "observed_fact",
+      "statement": "Using the 2^71 verification and paper 206, rStation paper 247 v1 reports at least 169 local minima for a nontrivial positive integer shortcut Collatz cycle.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-minima"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Verification through 2^71 and paper 206 are inputs.",
+              "m counts local minima over one least shortcut period."
+            ]
+          }
+        },
+        "outcome": {
+          "name": "Local-minimum count"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Using the 2^71 verification and paper 206, rStation paper 247 v1 reports at least 169 local minima for a nontrivial positive integer shortcut Collatz cycle."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-minima"
+          ],
+          "source_ids": [
+            "s-minima",
+            "s-addition"
+          ],
+          "derivation": {
+            "kind": "reported",
+            "method": "Comparison of stated cases and explicit dependencies",
+            "inputs": [
+              "Verification through 2^71 and paper 206 are inputs.",
+              "m counts local minima over one least shortcut period."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "q-reference",
+      "question": "Can an exact certificate using both binary residue positions and bounded inverse ancestors lower the fixed odd-period slope at the two shared verification floors?",
+      "claim_ids": [
+        "c-transfer"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Review fixed and scalable comparisons for the positive shortcut Collatz map, using Q for odd departures, P for shortcut steps and m for local minima in the least period. The verification floor F means every positive integer below F reaches 1.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can an exact certificate using both binary residue positions and bounded inverse ancestors lower the fixed odd-period slope at the two shared verification floors?"
+    ]
+  },
+  "method_metadata": {
+    "source_audit": "The companion file matched the journal download byte for byte. Source line numbering is one-based.",
+    "world_read": "b3964aa22bbae5c3480b14281dc9fd557318df53",
+    "selection": "Milfoil 0.1.0.dev98 replay of RUN-f61d1e247eab49ef9c9a88808151d84d, all three investigate rankings matched. The joint and original-floor designs favored the reciprocal intervention. The higher-floor design favored the absolute gap cap. No new experiments."
+  }
+}

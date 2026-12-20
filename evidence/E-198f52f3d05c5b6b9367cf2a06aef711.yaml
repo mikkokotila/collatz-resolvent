@@ -1,0 +1,15 @@
+id: E-198f52f3d05c5b6b9367cf2a06aef711
+kind: derivation
+summary: At line 559 the counter starts at zero. Both checkpoint import and the only
+  accumulation of new subtree counts in main are conditional on c < 2300. Thus even
+  a positive subtree return cannot increase this counter for c ≥ 2300.
+source_ids:
+- S-420eedae3a825feb8a1dd116b9883a5e
+independent: false
+limitations:
+- Literature and source-code audit only. No cycle enumeration, search rerun or verification-floor
+  computation. Quoted computer-assisted results retain all of their computational
+  assumptions.
+premise_claim_ids: []
+claim_ids:
+- C-304f1b0959235a3798f636ed49c0fbfc
