@@ -1,0 +1,114 @@
+schema_version: '1.3'
+id: BC-1d6043432ca24abe9378c464ee5f2e61
+submission_id: RUN-1d6043432ca24abe9378c464ee5f2e61
+input_method: source_material
+submission_sha256: 5052ef262d1485591901f9fe64fec4845057ef0a4050323db2bf366286bb2064
+completed_at: '2026-12-20T23:05:48.950391Z'
+claim_dispositions:
+- candidate_id: c-packed
+  disposition: created
+  claim_id: C-f18f8629228f562e9079450c62b19954
+  reason: The finite transfer supplies a lower count with explicit score rounding.
+    The distinction between marked and unmarked intervals is essential.
+- candidate_id: c-90d6763daba7f26d4e17f97fc49117b3
+  disposition: created
+  claim_id: C-ee14219dc8ba5c1ba81c46360b969ff5
+  reason: The conditional counting margin passed two Milfoil calls using Z3.
+created:
+  claims:
+  - claims/C-ee14219dc8ba5c1ba81c46360b969ff5.yaml
+  - claims/C-f18f8629228f562e9079450c62b19954.yaml
+  evidence:
+  - evidence/E-1a320e6a828e50febcaa57fdb89505f9.yaml
+  - evidence/E-4db59c5fc04c5e58a94b4618934da9a9.yaml
+  sources:
+  - sources/S-1952686cf18355fd999d8e21d5b450fc.yaml
+  - sources/S-7b96914ed84150ce9330fdd3ba419a00.yaml
+  - sources/S-b8cd7f564b7559a498af1387f834ad84.yaml
+  graph:
+  - graph/R-7a651c076b0352478b8d81b44ce882ad.yaml
+  - graph/R-c781eaf282c254aebb7008320d3a3731.yaml
+  questions:
+  - questions/Q-f579d6a516b35ef5bc772af7a34d1cf8.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-ee14219dc8ba5c1ba81c46360b969ff5.yaml
+- claims/C-f18f8629228f562e9079450c62b19954.yaml
+- evidence/E-1a320e6a828e50febcaa57fdb89505f9.yaml
+- evidence/E-4db59c5fc04c5e58a94b4618934da9a9.yaml
+- graph/R-7a651c076b0352478b8d81b44ce882ad.yaml
+- graph/R-c781eaf282c254aebb7008320d3a3731.yaml
+- questions/Q-f579d6a516b35ef5bc772af7a34d1cf8.yaml
+- sources/S-1952686cf18355fd999d8e21d5b450fc.yaml
+- sources/S-7b96914ed84150ce9330fdd3ba419a00.yaml
+- sources/S-b8cd7f564b7559a498af1387f834ad84.yaml
+connection_review:
+- considered_claim_ids:
+  - C-f18f8629228f562e9079450c62b19954
+  outcome: no_justified_connection
+  reason: This check assumes the numerical inputs and cannot validate the source counts.
+  candidate_id: c-90d6763daba7f26d4e17f97fc49117b3
+- considered_claim_ids:
+  - C-a0326bf37e315ec4a4de457a76da91cd
+  - C-64659683fd0f5291a4d4e801950f0920
+  - C-f8683ac973c35e3286a581496e56031e
+  - C-3f951c91b57b5c0aacba8b003aa054af
+  outcome: linked
+  reason: The recorded tie supplies the target gap. The integer prefix and the flexible-period
+    rational example motivate tests but do not supply premises for the new construction.
+    Both constructions give rational controls at this exact pair. Distinct disjoint
+    histories and the small-prime tests have been checked in separate constructions.
+    Their joint satisfaction is not inferred.
+  candidate_id: c-packed
+follow_up_gaps: []
+counts:
+  created_claims: 2
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 2
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: fc260a25b1e55a80db9021f78cd2e69a295a1355b5d0228427f1d5ad9bf07115
+model_decisions_sha256: 9b8d9aae13bb54fb54146cca0a2d3cdbc0f1c15c68d1fec4ef767708bf355c15
+admission_decisions:
+  claims:
+    c-packed:
+      action: accept
+      reason: The finite transfer supplies a lower count with explicit score rounding.
+        The distinction between marked and unmarked intervals is essential.
+    c-90d6763daba7f26d4e17f97fc49117b3:
+      action: accept
+      reason: The conditional counting margin passed two Milfoil calls using Z3.
+  connection_review:
+    c-packed:
+      considered_claim_ids:
+      - C-a0326bf37e315ec4a4de457a76da91cd
+      - C-64659683fd0f5291a4d4e801950f0920
+      - C-f8683ac973c35e3286a581496e56031e
+      - C-3f951c91b57b5c0aacba8b003aa054af
+      outcome: linked
+      reason: The recorded tie supplies the target gap. The integer prefix and the
+        flexible-period rational example motivate tests but do not supply premises
+        for the new construction. Both constructions give rational controls at this
+        exact pair. Distinct disjoint histories and the small-prime tests have been
+        checked in separate constructions. Their joint satisfaction is not inferred.
+    c-90d6763daba7f26d4e17f97fc49117b3:
+      considered_claim_ids:
+      - c-packed
+      outcome: no_justified_connection
+      reason: This check assumes the numerical inputs and cannot validate the source
+        counts.
+  follow_up_gaps: []
+edition: 1

@@ -1,0 +1,55 @@
+id: C-f18f8629228f562e9079450c62b19954
+class: derived_inference
+statement: At Q=930159797213, P=1474268398261 and F=2075 times 2^60 there exists a
+  positive odd rational Collatz cycle of least odd period Q with 20,670,217,715 distinct
+  consecutive disjoint 45-step valuation histories. Every inverse path integral at
+  three through nine odd steps stays above F, every segment has sum of F/x−0.541 below
+  128, and the cycle mean exceeds 0.474664646943. The orbit fails integrality on unmarked
+  windows.
+uncertainty: medium
+evidence_ids:
+- E-1a320e6a828e50febcaa57fdb89505f9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary odd Collatz equation on positive odd rationals of exact period 930159797213
+        with 1474268398261 divisions. Use F=2075 times 2^60. Check disjoint 45-step
+        valuation histories, normalized reciprocal means, segment bounds and inverse
+        paths through nine odd steps.
+      - The orbit is proved nonintegral. The disjoint histories do not enforce sliding-window
+        distinctness or test whether the integer residue lies in the required real
+        interval. No integer period is excluded. Computer-assisted proof subject to
+        review.
+    observed: {}
+  outcome:
+    name: Finite disjoint-history packing on a closed rational cycle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q=930159797213, P=1474268398261 and F=2075 times 2^60 there exists
+        a positive odd rational Collatz cycle of least odd period Q with 20,670,217,715
+        distinct consecutive disjoint 45-step valuation histories. Every inverse path
+        integral at three through nine odd steps stays above F, every segment has
+        sum of F/x−0.541 below 128, and the cycle mean exceeds 0.474664646943. The
+        orbit fails integrality on unmarked windows.
+  provenance:
+    evidence_ids:
+    - E-1a320e6a828e50febcaa57fdb89505f9
+    source_ids:
+    - S-1952686cf18355fd999d8e21d5b450fc
+    - S-b8cd7f564b7559a498af1387f834ad84
+    derivation:
+      kind: calculated
+      method: Integer transfer with phase cells and exact affine lift
+      inputs:
+      - F=2075 times 2^60
+      - P=1474268398261
+      - Q=930159797213
+      - depth 9
+      - 45-step disjoint histories
+edition:
+  submission_id: RUN-1d6043432ca24abe9378c464ee5f2e61
+  number: 1
