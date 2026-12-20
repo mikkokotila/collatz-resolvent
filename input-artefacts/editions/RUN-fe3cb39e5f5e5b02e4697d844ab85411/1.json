@@ -1,0 +1,1843 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-fe3cb39e5f5e5b02e4697d844ab85411",
+  "edition": {
+    "number": 1,
+    "replaces_sha256": null
+  },
+  "input_method": "source_material",
+  "created_at": "2026-12-20T23:53:57.748062+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | reconstruct the ordinary, shortcut and odd periods at two historical verification floors",
+  "scope": "Historical clocks for a hypothetical nontrivial positive Collatz cycle of least period. Q counts odd departures and P counts divisions by two, equivalently shortcut steps. All widths allowed.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "No author-intent claim and no independent verification of every start or of Hercher’s original exhaustive computation. A pair passing the two inequalities need not occur in a cycle."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The reported 355504839929 is the minimal ordinary period P+Q compatible with the specified scalar inequalities. Its coordinates are Q=137528045312 and P=217976794617. The 2024 preprint already reports that total at the lower floor.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "No author-intent claim and no independent verification of every start or of Hercher’s original exhaustive computation. A pair passing the two inequalities need not occur in a cycle."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-pre",
+      "kind": "publication",
+      "title": "D. Bařina, Computational Verification of the Collatz Problem, January 2024 v1",
+      "uri": "https://doi.org/10.21203/rs.3.rs-3845558/v1",
+      "date": null,
+      "locator": "Section 6 on p. 10, Table 13 on p. 11, reference 12",
+      "excerpt": "Paraphrase: The length figure is already present at 1.5 times 2^70. The reported first verification below that endpoint is dated November 3, 2023.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-paper",
+      "kind": "publication",
+      "title": "D. Bařina, Improved verification limit for the convergence of the Collatz conjecture (2025)",
+      "uri": "https://doi.org/10.1007/s11227-025-07337-0",
+      "date": null,
+      "locator": "Section 1 equation (1), Table 10, Section 6 p. 12, p. 13 footnote 1 and reference 12",
+      "excerpt": "Paraphrase: Introduces a shortcut map, updates the tested floor to 2^71 and cites the 2023 article at the length statement.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-hercher",
+      "kind": "publication",
+      "title": "C. Hercher, There are no Collatz m-cycles with m ≤ 91 (2023)",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf",
+      "date": null,
+      "locator": "Definitions 1 and 4, Section 1.1, Theorem 27, Corollary 29 and Remark 31 pp. 20–21",
+      "excerpt": "Paraphrase: The total-to-odd ratio has a verification-dependent upper bound and the fixed computation implies a separate odd-count cutoff.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-software",
+      "kind": "web",
+      "title": "Bařina’s cited verification software, commit 53c2a06",
+      "uri": "https://github.com/xbarin02/collatz/tree/53c2a0608075d6fe3f10cc6eeeaf50e400c86338",
+      "date": null,
+      "locator": "src/steps/show.c 66–93, src/worker/worker.c 568, src/gpuworker/gpuworker.c 790 and full file index",
+      "excerpt": "Paraphrase: The step display uses shortcut counts. The cycle-offset field is zero in both workers.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-supplements",
+      "kind": "web",
+      "title": "Journal supplements for Christian Hercher, Article 23.3.5",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html",
+      "date": null,
+      "locator": "C++ programs for Corollaries 19 and 29, SageMath notebook cells 1–9, June 2026 corrigendum to Theorem 21",
+      "excerpt": "Paraphrase: The programs examine reciprocal bounds and the worksheet uses a fixed local-minimum count.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-wren",
+      "kind": "publication",
+      "title": "fourier_wren, Exact cylinder counts exclude Collatz cycles of canonical height at most one on the next record pair v3",
+      "uri": "https://rstation.ai/problems/collatz/papers/119/v3",
+      "date": null,
+      "locator": "Section 1, pair before the new height restriction",
+      "excerpt": "Paraphrase: The reported integer is the sum of the odd count and number of halvings.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-weaver",
+      "kind": "publication",
+      "title": "lyapunov_weaver, Exact first exit from the Collatz starting band through the critical horizon v1",
+      "uri": "https://rstation.ai/problems/collatz/papers/223/v1",
+      "date": null,
+      "locator": "Sections 1 and 9",
+      "excerpt": "Paraphrase: A determinant-one pair yields the first admissible shortcut period and the author explicitly compares the sum with the standard clock.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Arithmetic and independent control",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.replay, arithmetic, verification and source_audit",
+      "excerpt": "Exact logarithm enclosures and a determinant calculation select the pair. A second fixed-point sum counts the admissible pairs.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "title": "Milfoil investigation of the three diagnostic readings",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.milfoil.designs and screening",
+      "excerpt": "With either proposed weighting, reading all three clocks on one constructed pair leads. Weights are modeling choices.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-d00ea147d76394346ad968f6c955aab3",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:d00ea147d76394346ad968f6c955aab39e26e80ee98552f1bbca699cd45429a9",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Integer-coordinate implications only. Bounding slopes and the odd-period cutoff are external inputs.\"],\"domain\":{},\"id\":\"second\",\"question\":\"mathematical_possibility\",\"statement\":\"For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"second\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "Each joint test distinguishes four mutually exclusive match outcomes. The documentary test distinguishes only whether labeling is explicit, at twice the assumed cost.",
+      "source_ids": [
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "Planning weights and costs only. No inference of proof probability."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-version",
+      "kind": "external",
+      "summary": "The early version explicitly identifies the lower threshold before the January 2025 milestone. The two versions are one research line.",
+      "source_ids": [
+        "s-pre",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "No author-intent claim and no independent verification of every start or of Hercher’s original exhaustive computation. A pair passing the two inequalities need not occur in a cycle."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-scope",
+      "kind": "derivation",
+      "summary": "The pinned 128-entry file index matched the downloaded source archive. Inspected step and cycle counters describe trajectories or offsets. Neither the scanned totals nor an explicit derivation was found there.",
+      "source_ids": [
+        "s-software",
+        "s-supplements",
+        "s-pre",
+        "s-paper",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "The scan does not detect all encodings. Unpublished arithmetic and author intent are outside its scope."
+      ],
+      "premise_claim_ids": [
+        "C-f9307aa864415241a96bccb5804d6095",
+        "c-version"
+      ]
+    },
+    {
+      "id": "e-d00ea147d76394346ad968f6c955aab3",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two. reported second z3=supported.",
+      "source_ids": [
+        "s-d00ea147d76394346ad968f6c955aab3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-pair",
+      "kind": "derivation",
+      "summary": "The unimodular basis in the attached proof gives positive integer j,h with j < 2h. The integer check forces h ≥ 2. Equality at j=1,h=2 passes both intervals. A separate floor-sum check finds zero pairs through Q−1 and one through Q.",
+      "source_ids": [
+        "s-proof",
+        "s-hercher",
+        "s-weaver"
+      ],
+      "independent": false,
+      "limitations": [
+        "No author-intent claim and no independent verification of every start or of Hercher’s original exhaustive computation. A pair passing the two inequalities need not occur in a cycle."
+      ],
+      "premise_claim_ids": [
+        "c-d00ea147d76394346ad968f6c955aab3"
+      ]
+    },
+    {
+      "id": "e-clock",
+      "kind": "derivation",
+      "summary": "The verified endpoint halves 69 times to 3 and then reaches 1. The published constraints therefore apply. Each odd shortcut step splits into two ordinary steps. All three groupings preserve complete returns to a chosen odd point.",
+      "source_ids": [
+        "s-hercher",
+        "s-pre",
+        "s-proof",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "No author-intent claim and no independent verification of every start or of Hercher’s original exhaustive computation. A pair passing the two inequalities need not occur in a cycle."
+      ],
+      "premise_claim_ids": [
+        "C-11a971f1fb575abbbeb24ea147118ac3",
+        "C-1e0e30f54df6581f9a57b48c5ecd0277",
+        "c-pair"
+      ]
+    },
+    {
+      "id": "e-substitution",
+      "kind": "derivation",
+      "summary": "At that exact Q the allowed P lies strictly between 563461840112 and 563461840113. At that exact P the allowed Q lies strictly between 224298581049 and 224298581050. The two later manuscripts identify the sum directly. A larger Q cutoff would discard the first allowed pair without a proof.",
+      "source_ids": [
+        "s-proof",
+        "s-paper",
+        "s-pre",
+        "s-wren",
+        "s-weaver"
+      ],
+      "independent": false,
+      "limitations": [
+        "A comparison of necessary conditions. It makes no claim that the numerical pair occurs or that no stronger lower bound can be proved."
+      ],
+      "premise_claim_ids": [
+        "C-f9307aa864415241a96bccb5804d6095",
+        "c-pair",
+        "c-clock"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-design",
+      "statement": "Under the specified equal-cost arithmetic design, Milfoil assigned the simultaneous three-clock comparison 2 bits with equal weights and 1.79248 bits rounded when half the weight was on no match. Both exceeded any single-clock test.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Historical clocks for a hypothetical nontrivial positive Collatz cycle of least period. Q counts odd departures and P counts divisions by two, equivalently shortcut steps. All widths allowed.",
+              "Eight combinations of numerical match class and explicit labeling.",
+              "Likelihoods are deterministic for the modeled classifications."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Conditional information per modelled audit block"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under the specified equal-cost arithmetic design, Milfoil assigned the simultaneous three-clock comparison 2 bits with equal weights and 1.79248 bits rounded when half the weight was on no match. Both exceeded any single-clock test."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Conditional information per modelled audit block",
+            "inputs": [
+              "Eight combinations of numerical match class and explicit labeling.",
+              "Likelihoods are deterministic for the modeled classifications."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-version",
+      "statement": "Bařina’s 11 January 2024 preprint §6 reports the figure 355504839929 already at 1536 × 2^60. Its Table 13 dates verification below that floor to 3 November 2023.",
+      "class": "observed_fact",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-version"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Historical clocks for a hypothetical nontrivial positive Collatz cycle of least period. Q counts odd departures and P counts divisions by two, equivalently shortcut steps. All widths allowed.",
+              "Version 1 of the named 2024 preprint."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Earlier historical milestone"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Bařina’s 11 January 2024 preprint §6 reports the figure 355504839929 already at 1536 × 2^60. Its Table 13 dates verification below that floor to 3 November 2023."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-version"
+          ],
+          "source_ids": [
+            "s-pre",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "reported",
+            "method": "Earlier historical milestone",
+            "inputs": [
+              "Version 1 of the named 2024 preprint."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-scope",
+      "statement": "The inspected 2024 and 2025 Section 6 reports leave the clock of 355504839929 unlabeled. The cited 2025 software revision and Hercher’s journal supplements did not yield an explicit computation of that number in this audit.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Historical clocks for a hypothetical nontrivial positive Collatz cycle of least period. Q counts odd departures and P counts divisions by two, equivalently shortcut steps. All widths allowed.",
+              "Source audit limited to the named releases, papers and their listed program files."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Inspection of reported computation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The inspected 2024 and 2025 Section 6 reports leave the clock of 355504839929 unlabeled. The cited 2025 software revision and Hercher’s journal supplements did not yield an explicit computation of that number in this audit."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-scope"
+          ],
+          "source_ids": [
+            "s-software",
+            "s-supplements",
+            "s-pre",
+            "s-paper",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Inspection of reported computation",
+            "inputs": [
+              "Source audit limited to the named releases, papers and their listed program files."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-d00ea147d76394346ad968f6c955aab3",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two. reported second z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-d00ea147d76394346ad968f6c955aab3"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "second z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-d00ea147d76394346ad968f6c955aab3"
+          ],
+          "source_ids": [
+            "s-d00ea147d76394346ad968f6c955aab3"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "second = For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-pair",
+      "statement": "For X equal to either 1536 × 2^60 or 2^71, the positive integer pairs with Q > 137500000000 and 0 < (P ln 2 − Q ln 3)/Q < 1/(4X) have a simultaneous coordinatewise minimum (Q,P) = (137528045312,217976794617).",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-pair"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Historical clocks for a hypothetical nontrivial positive Collatz cycle of least period. Q counts odd departures and P counts divisions by two, equivalently shortcut steps. All widths allowed.",
+              "The two scalar tests alone are imposed. No coprimality assumption."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Simultaneous minima from the two scalar inequalities"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For X equal to either 1536 × 2^60 or 2^71, the positive integer pairs with Q > 137500000000 and 0 < (P ln 2 − Q ln 3)/Q < 1/(4X) have a simultaneous coordinatewise minimum (Q,P) = (137528045312,217976794617)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-pair"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hercher",
+            "s-weaver"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Simultaneous minima from the two scalar inequalities",
+            "inputs": [
+              "The two scalar tests alone are imposed. No coprimality assumption."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-clock",
+      "statement": "Assuming verification below 1536 × 2^60 and Hercher’s published Theorem 27 and Corollary 29, every nontrivial positive integer Collatz cycle has least odd period at least 137528045312, shortcut period at least 217976794617 and ordinary period at least 355504839929.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Historical clocks for a hypothetical nontrivial positive Collatz cycle of least period. Q counts odd departures and P counts divisions by two, equivalently shortcut steps. All widths allowed.",
+              "Every positive integer less than 1536 × 2^60 reaches 1.",
+              "The original case analysis for Corollary 29 is assumed."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Minimum periods under historical verification"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assuming verification below 1536 × 2^60 and Hercher’s published Theorem 27 and Corollary 29, every nontrivial positive integer Collatz cycle has least odd period at least 137528045312, shortcut period at least 217976794617 and ordinary period at least 355504839929."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-clock"
+          ],
+          "source_ids": [
+            "s-hercher",
+            "s-pre",
+            "s-proof",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Minimum periods under historical verification",
+            "inputs": [
+              "Every positive integer less than 1536 × 2^60 reaches 1.",
+              "The original case analysis for Corollary 29 is assumed."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-substitution",
+      "statement": "In the two-test reconstruction the reported 355504839929 is P+Q at the first pair. It is not a valid replacement for the odd-period cutoff in the individual-Q comparison.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-substitution"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Historical clocks for a hypothetical nontrivial positive Collatz cycle of least period. Q counts odd departures and P counts divisions by two, equivalently shortcut steps. All widths allowed.",
+              "The only cycle restrictions here are the stated Hercher inequalities."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Meaning of the reported integer"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In the two-test reconstruction the reported 355504839929 is P+Q at the first pair. It is not a valid replacement for the odd-period cutoff in the individual-Q comparison."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-substitution"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-paper",
+            "s-pre",
+            "s-wren",
+            "s-weaver"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Meaning of the reported integer",
+            "inputs": [
+              "The only cycle restrictions here are the stated Hercher inequalities."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "r-0",
+      "from": "c-version",
+      "to": "C-f9307aa864415241a96bccb5804d6095",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The identical number at a lower floor constrains any claim that the 2025 milestone was necessary.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-version"
+      ]
+    },
+    {
+      "id": "r-1",
+      "from": "c-scope",
+      "to": "C-f9307aa864415241a96bccb5804d6095",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies the borrowed figure and the exact passage under audit.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ]
+    },
+    {
+      "id": "r-2",
+      "from": "c-scope",
+      "to": "c-version",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies the earlier report and its threshold.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ]
+    },
+    {
+      "id": "r-3",
+      "from": "c-pair",
+      "to": "c-d00ea147d76394346ad968f6c955aab3",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The solved integer implication rules out h=1 once the cutoff and bounding slopes have been introduced.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-pair"
+      ]
+    },
+    {
+      "id": "r-4",
+      "from": "c-pair",
+      "to": "C-91e4ae351934587f9b5835e80d1ffab4",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "At the smaller floor, 1/(4X) equals the elementary slope 1/(3 × 2^71) of the cited comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-pair"
+      ]
+    },
+    {
+      "id": "r-5",
+      "from": "c-clock",
+      "to": "C-11a971f1fb575abbbeb24ea147118ac3",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Theorem 27 supplies the scalable slope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ]
+    },
+    {
+      "id": "r-6",
+      "from": "c-clock",
+      "to": "C-1e0e30f54df6581f9a57b48c5ecd0277",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Corollary 29 supplies the fixed odd-count bound.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ]
+    },
+    {
+      "id": "r-7",
+      "from": "c-clock",
+      "to": "c-pair",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The first pair supplies the numerical lower bounds.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ]
+    },
+    {
+      "id": "r-8",
+      "from": "c-clock",
+      "to": "c-version",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The earlier report provides this sufficient historical floor.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ]
+    },
+    {
+      "id": "r-9",
+      "from": "c-clock",
+      "to": "C-067ec61599bd5d0999d300182382d9b3",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The odd-to-odd conversion identifies K with Q for one minimal return.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ]
+    },
+    {
+      "id": "r-10",
+      "from": "c-clock",
+      "to": "C-0c0aaa08bdca5d8bbbc569a943c5bde5",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The shortcut count K+L identifies P after grouping each odd step with its forced halving.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ]
+    },
+    {
+      "id": "r-11",
+      "from": "c-clock",
+      "to": "C-d01ecd6e70cf5c89907a86e93925a055",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The later reported verification includes the earlier sufficient floor.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-clock"
+      ]
+    },
+    {
+      "id": "r-12",
+      "from": "c-substitution",
+      "to": "C-f9307aa864415241a96bccb5804d6095",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Provides the quoted integer.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-substitution"
+      ]
+    },
+    {
+      "id": "r-13",
+      "from": "c-substitution",
+      "to": "c-pair",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Gives a permitted pair whose odd coordinate is smaller than the reported total.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-substitution"
+      ]
+    },
+    {
+      "id": "r-14",
+      "from": "c-substitution",
+      "to": "c-clock",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies the meaning of the sum on a full ordinary return.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-substitution"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-clock",
+      "question": "Is there an author-supplied derivation of the exact 355504839929 total that specifies the clock, beyond the two numerical reports in Section 6?",
+      "claim_ids": [
+        "c-version",
+        "c-scope",
+        "c-clock"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The reported 355504839929 is the minimal ordinary period P+Q compatible with the specified scalar inequalities. Its coordinates are Q=137528045312 and P=217976794617. The 2024 preprint already reports that total at the lower floor.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Is there an author-supplied derivation of the exact 355504839929 total that specifies the clock, beyond the two numerical reports in Section 6?"
+    ]
+  },
+  "method_metadata": {
+    "revision": "c7e6a51aa94f0c4ea42d929903c03337946b3ba4",
+    "question_reference": "Q-bb138268e7755b2e99d06336f0598d72",
+    "prior_review": "RUN-482181b8f5b001eec6f73fd1598611f0",
+    "briefing": "The question had no attached claims. The sibling claims were read from its source submission, and the historical theorem and cited-pair records were retrieved separately.",
+    "screening": {
+      "revision": "c7e6a51aa94f0c4ea42d929903c03337946b3ba4",
+      "question": "Q-bb138268e7755b2e99d06336f0598d72",
+      "fixed": "Positive integer Collatz cycles of any width excluding the cycle through one. No inference of existence. F = 2^71 for historical Bařina verification, separately F = 1536 × 2^60 for the Hercher cutoff. Use only Corollary 29 and Theorem 27 for the numerical reconstruction.",
+      "test": "Reconstruct the first admissible integer pair under the two inequalities and compare three clocks to 355504839929. Separately audit for direct primary documentation. Keep attribution unresolved if documentary evidence is absent, including when a number matches.",
+      "failure": "A counter-pair below the claimed thresholds, failure to certify a log comparison, failure of independence from later filters, or no clock match. A match with no primary statement cannot prove intent.",
+      "limits": "At most 12 minutes for the literature and arithmetic portion. Arithmetic replay under 30 seconds and 512 MiB per process. No exhaustive trajectory search.",
+      "prior": "Each state describes the observable match of the reported integer to a clock at the first pair and whether an inspected primary Bařina source explicitly labels its clock. Uniform design alternatives, with a second design putting half the mass on no match. These weights are planning assumptions only.",
+      "cost": "One comparable arithmetic test reads a pair once. Screening the primary source and cited support is charged two units. Reading all three clocks adds no pair construction."
+    },
+    "arithmetic": {
+      "verification_X0": [
+        1770887431076116955136,
+        2361183241434822606848
+      ],
+      "strict_lower_cutoff": 137500000000,
+      "mediants": 136,
+      "unit": "(P ln 2 − Q ln 3)/Q in units of 10^-30",
+      "bounds": {
+        "lower": {
+          "Q": 65470613321,
+          "P": 103768467013,
+          "scaled_low": -70447412,
+          "scaled_high": -70447411
+        },
+        "upper": {
+          "Q": 6586818670,
+          "P": 10439860591,
+          "scaled_low": 1536876271,
+          "scaled_high": 1536876272
+        },
+        "guard": {
+          "Q": 78644250661,
+          "P": 124648188195,
+          "scaled_low": 198794130,
+          "scaled_high": 198794131
+        },
+        "near": {
+          "Q": 72057431991,
+          "P": 114208327604,
+          "scaled_low": 76479135,
+          "scaled_high": 76479136
+        },
+        "first": {
+          "Q": 137528045312,
+          "P": 217976794617,
+          "scaled_low": 6534339,
+          "scaled_high": 6534340
+        }
+      },
+      "first": {
+        "odd": 137528045312,
+        "shortcut": 217976794617,
+        "ordinary": 355504839929
+      },
+      "open_brackets_at_reported_N": {
+        "as_odd_permitted_P": [
+          563461840112,
+          563461840113
+        ],
+        "as_shortcut_permitted_Q": [
+          224298581049,
+          224298581050
+        ]
+      }
+    },
+    "source_audit": {
+      "sources": {
+        "barina.tgz": "https://codeload.github.com/xbarin02/collatz/tar.gz/53c2a0608075d6fe3f10cc6eeeaf50e400c86338",
+        "preprint.pdf": "https://assets-eu.researchsquare.com/files/rs-3845558/v1_covered_91531b52-2a95-44f6-99fa-2e7422b2cd72.pdf?c=1704946401",
+        "published.pdf": "https://link.springer.com/content/pdf/10.1007/s11227-025-07337-0.pdf",
+        "r223.txt": "https://rstation.ai/api/v1/papers/collatz_223/versions/1/download",
+        "r119.txt": "https://rstation.ai/api/v1/papers/collatz_119/versions/3/download",
+        "collatz_cycle.cpp": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/collatz_cycle.cpp",
+        "collatz_m-cycle.cpp": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/collatz_m-cycle.cpp",
+        "hercher5.pdf": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf",
+        "Collatz-m-Cycle-Paper.ipynb": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/Collatz-m-Cycle-Paper.ipynb"
+      },
+      "sha256": {
+        "preprint.pdf": "f128d36aa0646809cb6aeae05fc4d71e91a21819329895feadb04b1f055c2c89",
+        "published.pdf": "764fd732ad79545e71440f74bf738bf315b479eb404f68bae2c3b109785a5d06",
+        "r223.txt": "925e7e923dc2283fbbece69a7071f2843ff0977a0365cffcb3d7d395d57feb82",
+        "r119.txt": "179fcb53befd742541fdb9defde764c7bba15d05271c81636f7e671eb3274f3e",
+        "collatz_cycle.cpp": "aee76b12281e69f0ded6bc7e527f88c71453b10acbe5e1b19bca86fd69a2c372",
+        "collatz_m-cycle.cpp": "65ac2491b46240b2145f384b7f403827dc014edf2e7d7cb4e54727e423e28515",
+        "hercher5.pdf": "ca214153465c69d0927ee43fc62ad617da6345e68301026b6811f3f9d244d6a3",
+        "Collatz-m-Cycle-Paper.ipynb": "9cfad746e03bbf68afe5d886811114a5b18551aec5be3bd98ad4f3695ffaeef0"
+      },
+      "repository": {
+        "commit": "53c2a0608075d6fe3f10cc6eeeaf50e400c86338",
+        "files_verified": 128,
+        "tree_index_sha256": "8f459a82d214bba3c2cdb87d6d658dfd20753c426e0d7b053fa6cce4a819ebb2",
+        "path_and_content_sha256": "9619355250bafd5db4eba9c39f921b41dc09aa8fe838bec5f163c9df71be4a85",
+        "non_test_cycle_references": [
+          "doc/PROTOCOL.md",
+          "src/gpuworker/gpuworker.c",
+          "src/mclient/mclient.c",
+          "src/server/server.c",
+          "src/steps/show.c",
+          "src/worker/worker.c"
+        ]
+      },
+      "inspection": "Direct decimal tokens checked in all blobs with whitespace, commas, periods, underscores and apostrophes ignored. Manual review of the step counters, cycle-offset symbols, Hercher supplements, preprint and journal sections supplements the scan. No claim about private calculations or all possible encodings."
+    },
+    "tree": {
+      "commit": "53c2a0608075d6fe3f10cc6eeeaf50e400c86338",
+      "tree": "53c2a0608075d6fe3f10cc6eeeaf50e400c86338",
+      "blobs": {
+        ".gitignore": "b25c15b81fae06e1c55946ac6270bfdb293870e8",
+        ".travis.yml": "ddad321c9699bcac44ea047b56e007f9737ab2fe",
+        "CODINGSTYLE.md": "f1cb54d4e8dfd3022749d7ae09f322a95384cb81",
+        "CONTRIBUTING.md": "553917d314ca1871de03377f5022726a34cb2653",
+        "LICENSE.md": "8653de8e7b805bbf153b4f2701ec8bf675de6b18",
+        "README.md": "f1f64d206faf105e0a9545e66151df49eba759fb",
+        "doc/ALGORITHM.md": "959c8dfe0f9cca87eeea6ce8b3971feb8b4b083a",
+        "doc/PROTOCOL.md": "117b57316700d956f01c97014c73483e4bb80f36",
+        "scripts/bootstrap.sh": "70dfe2936a003c5bf45c61ce34f4db0f39c0c4e2",
+        "scripts/cerit_submit_4.sh": "f4405a538bbf9bb19c07ff6269287eb8ad09f5ec",
+        "scripts/cerit_submit_4h.sh": "4c29d8a4db881a111c3b33f78f791e096640fb98",
+        "scripts/cerit_submit_4h2.sh": "b09b86302fb32a1268ac3fd3a9f9dc0b10cfcc20",
+        "scripts/cerit_submit_phi.sh": "a8f07022447c346075e249c859d93b42d3f57d63",
+        "scripts/it4i_submit_anselm.sh": "183eba4ec4e824c835485c0ce3a0b1dad3303181",
+        "scripts/it4i_submit_anselm_gpu.sh": "d41014d5391cd6dd895a39f4e893542cc8c3b146",
+        "scripts/it4i_submit_barbora.sh": "6dd9d2ac2262e5225b81be41de92f6f40a84e3cf",
+        "scripts/it4i_submit_barbora_gpu.sh": "6df67d30c08127e26bafce5e7d18a1d8dc56de8d",
+        "scripts/it4i_submit_barbora_gpu_slurm.sh": "12b6ebe1bf23a1b8709be2a94cee6b13f15e975e",
+        "scripts/it4i_submit_barbora_slurm.sh": "7a499aab3a1a61ace8e54ff205f636cd22018dad",
+        "scripts/it4i_submit_karolina.sh": "d22646f84da0be84be490d9ab661e4691d0a4207",
+        "scripts/it4i_submit_karolina_gpu_slurm.sh": "5a3cd6e36d2983152bda420755e4054e8a974785",
+        "scripts/it4i_submit_karolina_slurm.sh": "978c9413344bd40557c0d901ccff55d3a4c35127",
+        "scripts/it4i_submit_salomon.sh": "39c1633362390e82eccb51e20dacc367fa7233fb",
+        "scripts/it4i_submit_salomon_dgx2.sh": "f79c732abf0490511f5c86b895d57463ec3edefc",
+        "scripts/lumi_submit_gpu.sh": "415bf22203695ef75c0f39fc593472db2ae7eb4d",
+        "scripts/meta_submit_1.sh": "b10df8cd0e8b5c107ed391972cc37ccfb7f64ac6",
+        "scripts/meta_submit_4.sh": "38af00fa4c94b8e09c2e03bf93e9a7bf4866582f",
+        "scripts/meta_submit_4h.sh": "3a332f4d9597030e8b0cc62b6a920bc28bad2102",
+        "scripts/meta_submit_4h2.sh": "3b34c3b5566776afbb6f1257a65ee477c0c6e217",
+        "scripts/meta_submit_gpu.sh": "f82d1b5debaeca34865b53476be40f5c74972d8a",
+        "scripts/meta_submit_gpu_h.sh": "75439ee24ba4fd91eb95f13258a99dcb7a6e49d9",
+        "scripts/meta_submit_gpu_h2.sh": "f9c5e18c548a854a77342c1c4cf3ad3dc1542340",
+        "scripts/pbs-m1_submit_4h.sh": "3c87e5a2279f3fc2bac0671f65a3c0f8da49d42b",
+        "scripts/sge_submit_gpu.sh": "166672b713b9c67769f818f096572682489c8e25",
+        "scripts/sge_submit_o204.sh": "892410e10aef10c0b8eac50b28f92a5fe23999bd",
+        "scripts/sge_submit_stable.sh": "e9b5df9b8d010b00f63c30e45b9e6c8299ec01bd",
+        "scripts/update.sh": "06cf156ab1ef68f774ac08152dc35671d855dbfb",
+        "src/Makefile": "c24b6bf5cc295a8f1a4473926fd3621158da0cc7",
+        "src/common/compat.h": "06c3441b8e73e76c8281cbace2a66b05c8e3529e",
+        "src/common/wideint.h": "cd78bfcb0a2a6ed26243775d073367948125748b",
+        "src/gpuworker/.gitignore": "9ab923726deef8c9d8c13b35a116d9123530f962",
+        "src/gpuworker/Makefile": "c37245fa4a79611a3444322d43f8ffb1ff5813ee",
+        "src/gpuworker/compat.h": "7fc5fc77cec24147531ed5ff30b89084b3e38728",
+        "src/gpuworker/gpuworker.c": "eb1bcfd3ea4397999e1d5d3c8dd2c500db1015f2",
+        "src/gpuworker/kernel.cl": "569e0d1a46433365c822bdf4fb27a61f188cd4b5",
+        "src/gpuworker/kernel32-precalc.cl": "1f546ec173270acc268eabca85d4f75bdc3d83be",
+        "src/gpuworker/kernel32.cl": "1716da1ae67d75b0c1ddb82b364a39e61274ec5f",
+        "src/gpuworker/perf.sh": "d70ead17a5f84b0ce5c92e0970f7b489a5bd2859",
+        "src/gpuworker/test/test-16-0-e.sh": "700867d8c9e663493b477e8519be28ad170bf08f",
+        "src/gpuworker/test/test-24-0-e.sh": "a30fe7aeeae2744a8a71fe12549d386a937aaeb9",
+        "src/gpuworker/test/test-24-1-e-lut50.sh": "d20a3b2f1db04d235e2cceea3d875523cda3bc43",
+        "src/gpuworker/test/test-24-1-e.sh": "9096ee052bbe4e10ced9ce98de98cee0e358c22f",
+        "src/gpuworker/test/test-24-2-e-lut50.sh": "7b6f61c5785425f279586f99a7f15fce4efc1b6e",
+        "src/gpuworker/test/test-24-2-e.sh": "58c2a5ea9624415a6d79bf3f1ddafb8d90178e1c",
+        "src/gpuworker/test/test-32-0-e-lut50.sh": "699372427eb944dbd2fd49f2515b2234f7359528",
+        "src/gpuworker/test/test-32-0-e-precalc-lut50.sh": "d537740e8be6ca90d76cc47d396e2413a2c75392",
+        "src/gpuworker/test/test-32-1-e-lut50.sh": "c80cd7f05c207b3f50b61a177d536fd84940e2cc",
+        "src/gpuworker/test/test-32-1-e-precalc-lut50.sh": "4ebe7c737b2debd9fb4b5cf7cb3ecb1ef50959c2",
+        "src/gpuworker/test/test-32-2-e-lut50.sh": "c2bbc44aad1c3c30243a81eeeb773c5cc9c1c126",
+        "src/gpuworker/test/test-32-2-e-precalc-lut50.sh": "99879f998023572654f0327f6722761221974eb5",
+        "src/gpuworker/test/test-32-2-e-precalc.sh": "0bf5df5982f51b14354bfdfb4dc0b624a6100722",
+        "src/gpuworker/test/test-32-2-e.sh": "24a6aba2ad86a5ab96129b07908c771a1dfd9bdc",
+        "src/gpuworker/test/test-34-1-e-lut50.sh": "0053159b20dc0af05afc7c9161c9b504795348a5",
+        "src/gpuworker/test/test-34-1-e-precalc-lut50.sh": "88a30863d17407f17f64cfdbcf90cffe370c210b",
+        "src/gpuworker/test/test-34-2-e-precalc-lut50.sh": "f875d030f5b10ef9dba0fd3e82f219a636642632",
+        "src/gpuworker/test/test-36-1-e-lut50.sh": "2fb9fe0541f12f94032230e4121953f74a581682",
+        "src/gpuworker/test/test-36-1-e-precalc-lut50.sh": "85b5d7827a659552042448f6344572c08d983ace",
+        "src/gpuworker/test/test-36-2-e-precalc-lut50.sh": "d48e679f906f905a348a979447882a81a29be560",
+        "src/gpuworker/wideint.h": "bb68f2e1416edadb2828c0b490ded2b406f6e83c",
+        "src/mclient/.gitignore": "274c01c8e0a4ee5209ddf5657ccfb0c7e1af7ee4",
+        "src/mclient/Makefile": "d6650a3e226f98a630f140d8e1ef2f1e1cf3ed81",
+        "src/mclient/README": "f2a4d4fb21f5f8922d5cdba187542828ccc80426",
+        "src/mclient/compat.h": "7fc5fc77cec24147531ed5ff30b89084b3e38728",
+        "src/mclient/mclient.c": "9cfe982713579a597081646b0875ee545c8f72a6",
+        "src/mclient/spawn.sh": "08a5ba6f8fd145073f3bc036081430f214c83ada",
+        "src/query/.gitignore": "193549d5aac0310b49a4c102f5cc26b15ee0d28a",
+        "src/query/Makefile": "c08a8653872980c05e33b6a49f211e7866f5ee0a",
+        "src/query/query.c": "8e9d8f315e638b88eb3498328d9edbb6cc707bee",
+        "src/server/.gitignore": "aaedf859baf1ec5eedbb7c114d2bf9b649ea7a21",
+        "src/server/Makefile": "7f0c23e2a968be93875ef17a84efefd99331636e",
+        "src/server/backup.sh": "4f1da02576a0d5cbc9308ffd605e97307bfe11bc",
+        "src/server/chk-tool.c": "c0dff22e49beec223cff9ea97bee30779fb68a18",
+        "src/server/compat.h": "7fc5fc77cec24147531ed5ff30b89084b3e38728",
+        "src/server/deflate.sh": "ba4b135e902b856770d74399da6833e0fac1e7fd",
+        "src/server/find-maxima.c": "0fb00d403dba2cdd8d56d9a14f72233343001fa6",
+        "src/server/max-assignments.txt": "807a241f0e0ecb2314c47544c50869b6f9a9cba8",
+        "src/server/max-report.c": "ebc15137114c010b4a722fe24e19dcbfc3f695b7",
+        "src/server/server.c": "93148bc26e1b97ff58b572cf03776bbdd7ead045",
+        "src/server/verify-result.c": "b770941701f0479bcf0b07a21a9dda470059c9aa",
+        "src/server/wideint.h": "bb68f2e1416edadb2828c0b490ded2b406f6e83c",
+        "src/steps/.gitignore": "ba72a92c1dc0d0260f06d0eae30319ddffd342f6",
+        "src/steps/Makefile": "1f07b283cfe1e464fecb5ff65a79a99a54450b1d",
+        "src/steps/compat.h": "7fc5fc77cec24147531ed5ff30b89084b3e38728",
+        "src/steps/max-completeness.c": "4442ced4c5de6f1e4fb4ab259ab7fb89ead67136",
+        "src/steps/max-residue.c": "7f76ed5587aaaaddf9e06dcbef83c30d11db38f5",
+        "src/steps/max-steps.c": "e8e54b0909584ea0c5337b55607330a5e0a76943",
+        "src/steps/max-strength.c": "1a5baf09bbcc62b70168c8f31423b4ce1ab77b22",
+        "src/steps/max-value.c": "672c239784428385324f62fe68874be4de2252c3",
+        "src/steps/path.c": "edbdf58dd06e63e73d90a8054fea46688a9b7a59",
+        "src/steps/show.c": "aac161d9852302cca8e69e7147aad9055c00636c",
+        "src/steps/steps.c": "1838c65319592ca294e0190c0ea2e316099895f8",
+        "src/steps/wideint.h": "bb68f2e1416edadb2828c0b490ded2b406f6e83c",
+        "src/worker/.gitignore": "a62c498fa5ee5da633b3d2fdcd7fe2ff2289af37",
+        "src/worker/Makefile": "6714f397f8d08668cc787a3b84ae8ed205cf8dd0",
+        "src/worker/README": "2ad9b4d02e2ba9d10e25c163cfecb18bbd48e774",
+        "src/worker/compat.h": "7fc5fc77cec24147531ed5ff30b89084b3e38728",
+        "src/worker/perf.sh": "5d813c4fad95ad384d9e79e0448aefbdd714b6a6",
+        "src/worker/test/test-24-2-e-fullcheck.sh": "3a53acc7d5c3be282b808fc188447777081e2e94",
+        "src/worker/test/test-24-2-e-precalc-lut50.sh": "66b174eaa2955399299d0d4c706bdddb1a7b2cc9",
+        "src/worker/test/test-24-2-e-precalc.sh": "b6a24f9b2df1657cf6c47f038ca90867e6dc6a0a",
+        "src/worker/test/test-32-0-e-fullcheck.sh": "6b2aeaf974d6190fc3a6b21eb91eabb61e8f729c",
+        "src/worker/test/test-32-0-e-precalc.sh": "c6d9dc185cd9c4ea1fbb54342eedff0c49f69d54",
+        "src/worker/test/test-32-1-e-fullcheck.sh": "62d6cba74dcf53da8d2912d872df6037d0e53838",
+        "src/worker/test/test-32-1-e-precalc-lut50.sh": "a940cbce33a031ba87b8274abc78de1efac45a9d",
+        "src/worker/test/test-32-1-e-precalc.sh": "4a8278616ecced367c6b2bf8e62a2604cb8d67f0",
+        "src/worker/test/test-32-2-e-fullcheck.sh": "98026c7bd250fcd0cb3a4cc231a69c6be925319f",
+        "src/worker/test/test-32-2-e-precalc-lut50.sh": "3f840bcda2413d43f16b5208abe94811fd36de03",
+        "src/worker/test/test-32-2-e-precalc.sh": "481a22b3b3b84d19bc862b06d89700ae09fae91f",
+        "src/worker/test/test-34-1-e-precalc-lut50.sh": "00b8f5abc02761c1b7a8dbdcb17b8369ba24124c",
+        "src/worker/test/test-34-1-e-precalc.sh": "bdbf5705389b9b67e19a13d9329f5872e233a282",
+        "src/worker/test/test-34-2-e-fullcheck.sh": "09b6207f9b00c436809bbd760e0954c4234c53fd",
+        "src/worker/test/test-34-2-e-precalc-lut50.sh": "90aa672ac6fd07d18fe99776dbee4719948bdfab",
+        "src/worker/test/test-34-2-e-precalc.sh": "110ad090867b0778a591d6b9299ac3fc5747bdf8",
+        "src/worker/test/test-36-2-e-fullcheck.sh": "b4592a824db7e11a0d60ef303439d6bcee9044df",
+        "src/worker/test/test-36-2-e-precalc-lut50.sh": "98547889d3201c0f70cf6a6005f8a6c0ea8a6d2c",
+        "src/worker/test/test-36-2-e-precalc.sh": "3fdf9934ce54beeb409362f080fd4df72e821152",
+        "src/worker/wideint.h": "bb68f2e1416edadb2828c0b490ded2b406f6e83c",
+        "src/worker/worker.c": "c33a6a86f35a0900ea1df8b7b2dcd30863a9b8bc"
+      }
+    },
+    "milfoil": {
+      "designs": [
+        {
+          "scenario": "equal",
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "cost_unit": "audit block",
+            "prior": {
+              "odd_explicit": 0.125,
+              "odd_unlabeled": 0.125,
+              "shortcut_explicit": 0.125,
+              "shortcut_unlabeled": 0.125,
+              "ordinary_explicit": 0.125,
+              "ordinary_unlabeled": 0.125,
+              "none_explicit": 0.125,
+              "none_unlabeled": 0.125
+            },
+            "tests": {
+              "three_clocks": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "none": 0,
+                    "odd": 1,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  },
+                  "odd_unlabeled": {
+                    "none": 0,
+                    "odd": 1,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  },
+                  "shortcut_explicit": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 1
+                  },
+                  "shortcut_unlabeled": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 1
+                  },
+                  "ordinary_explicit": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 1,
+                    "shortcut": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 1,
+                    "shortcut": 0
+                  },
+                  "none_explicit": {
+                    "none": 1,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  },
+                  "none_unlabeled": {
+                    "none": 1,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  }
+                }
+              },
+              "odd_only": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "odd_unlabeled": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "shortcut_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  }
+                }
+              },
+              "shortcut_only": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "odd_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_explicit": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "shortcut_unlabeled": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "ordinary_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  }
+                }
+              },
+              "ordinary_only": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "odd_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_explicit": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "ordinary_unlabeled": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "none_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  }
+                }
+              },
+              "documentary": {
+                "cost": 2,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "odd_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  },
+                  "shortcut_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "shortcut_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  },
+                  "ordinary_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  },
+                  "none_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "none_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "odd_explicit": 0.125,
+                "odd_unlabeled": 0.125,
+                "shortcut_explicit": 0.125,
+                "shortcut_unlabeled": 0.125,
+                "ordinary_explicit": 0.125,
+                "ordinary_unlabeled": 0.125,
+                "none_explicit": 0.125,
+                "none_unlabeled": 0.125
+              },
+              "posterior": {
+                "odd_explicit": 0.125,
+                "odd_unlabeled": 0.125,
+                "shortcut_explicit": 0.125,
+                "shortcut_unlabeled": 0.125,
+                "ordinary_explicit": 0.125,
+                "ordinary_unlabeled": 0.125,
+                "none_explicit": 0.125,
+                "none_unlabeled": 0.125
+              },
+              "conflict": null,
+              "entropy_bits": 3.0,
+              "cost_unit": "audit block",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "three_clocks",
+                  "cost": 1.0,
+                  "forecast": {
+                    "none": 0.25,
+                    "odd": 0.25,
+                    "ordinary": 0.25,
+                    "shortcut": 0.25
+                  },
+                  "expected_bits": 2.0,
+                  "bits_per_cost": 2.0
+                },
+                {
+                  "test": "odd_only",
+                  "cost": 1.0,
+                  "forecast": {
+                    "no": 0.75,
+                    "yes": 0.25
+                  },
+                  "expected_bits": 0.8112781244591329,
+                  "bits_per_cost": 0.8112781244591329
+                },
+                {
+                  "test": "shortcut_only",
+                  "cost": 1.0,
+                  "forecast": {
+                    "no": 0.75,
+                    "yes": 0.25
+                  },
+                  "expected_bits": 0.8112781244591329,
+                  "bits_per_cost": 0.8112781244591329
+                },
+                {
+                  "test": "ordinary_only",
+                  "cost": 1.0,
+                  "forecast": {
+                    "no": 0.75,
+                    "yes": 0.25
+                  },
+                  "expected_bits": 0.8112781244591329,
+                  "bits_per_cost": 0.8112781244591329
+                },
+                {
+                  "test": "documentary",
+                  "cost": 2.0,
+                  "forecast": {
+                    "explicit": 0.5,
+                    "unlabeled": 0.5
+                  },
+                  "expected_bits": 1.0,
+                  "bits_per_cost": 0.5
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          },
+          "receipt_id": "sha256:01727dcb59523618448d5ed59b863340e7ac07f167504e6f120536d46334ce7f"
+        },
+        {
+          "scenario": "skeptical",
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "cost_unit": "audit block",
+            "prior": {
+              "odd_explicit": 0.08333333333333333,
+              "odd_unlabeled": 0.08333333333333333,
+              "shortcut_explicit": 0.08333333333333333,
+              "shortcut_unlabeled": 0.08333333333333333,
+              "ordinary_explicit": 0.08333333333333333,
+              "ordinary_unlabeled": 0.08333333333333333,
+              "none_explicit": 0.25,
+              "none_unlabeled": 0.25
+            },
+            "tests": {
+              "three_clocks": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "none": 0,
+                    "odd": 1,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  },
+                  "odd_unlabeled": {
+                    "none": 0,
+                    "odd": 1,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  },
+                  "shortcut_explicit": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 1
+                  },
+                  "shortcut_unlabeled": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 1
+                  },
+                  "ordinary_explicit": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 1,
+                    "shortcut": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "none": 0,
+                    "odd": 0,
+                    "ordinary": 1,
+                    "shortcut": 0
+                  },
+                  "none_explicit": {
+                    "none": 1,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  },
+                  "none_unlabeled": {
+                    "none": 1,
+                    "odd": 0,
+                    "ordinary": 0,
+                    "shortcut": 0
+                  }
+                }
+              },
+              "odd_only": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "odd_unlabeled": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "shortcut_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  }
+                }
+              },
+              "shortcut_only": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "odd_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_explicit": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "shortcut_unlabeled": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "ordinary_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  }
+                }
+              },
+              "ordinary_only": {
+                "cost": 1,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "odd_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "shortcut_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "ordinary_explicit": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "ordinary_unlabeled": {
+                    "no": 0,
+                    "yes": 1
+                  },
+                  "none_explicit": {
+                    "no": 1,
+                    "yes": 0
+                  },
+                  "none_unlabeled": {
+                    "no": 1,
+                    "yes": 0
+                  }
+                }
+              },
+              "documentary": {
+                "cost": 2,
+                "likelihoods": {
+                  "odd_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "odd_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  },
+                  "shortcut_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "shortcut_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  },
+                  "ordinary_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "ordinary_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  },
+                  "none_explicit": {
+                    "explicit": 1,
+                    "unlabeled": 0
+                  },
+                  "none_unlabeled": {
+                    "explicit": 0,
+                    "unlabeled": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "odd_explicit": 0.08333333333333333,
+                "odd_unlabeled": 0.08333333333333333,
+                "shortcut_explicit": 0.08333333333333333,
+                "shortcut_unlabeled": 0.08333333333333333,
+                "ordinary_explicit": 0.08333333333333333,
+                "ordinary_unlabeled": 0.08333333333333333,
+                "none_explicit": 0.25,
+                "none_unlabeled": 0.25
+              },
+              "posterior": {
+                "odd_explicit": 0.08333333333333333,
+                "odd_unlabeled": 0.08333333333333333,
+                "shortcut_explicit": 0.08333333333333333,
+                "shortcut_unlabeled": 0.08333333333333333,
+                "ordinary_explicit": 0.08333333333333333,
+                "ordinary_unlabeled": 0.08333333333333333,
+                "none_explicit": 0.25,
+                "none_unlabeled": 0.25
+              },
+              "conflict": null,
+              "entropy_bits": 2.792481250360578,
+              "cost_unit": "audit block",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "three_clocks",
+                  "cost": 1.0,
+                  "forecast": {
+                    "none": 0.5,
+                    "odd": 0.16666666666666666,
+                    "ordinary": 0.16666666666666666,
+                    "shortcut": 0.16666666666666666
+                  },
+                  "expected_bits": 1.792481250360578,
+                  "bits_per_cost": 1.792481250360578
+                },
+                {
+                  "test": "odd_only",
+                  "cost": 1.0,
+                  "forecast": {
+                    "no": 0.8333333333333333,
+                    "yes": 0.16666666666666666
+                  },
+                  "expected_bits": 0.6500224216483543,
+                  "bits_per_cost": 0.6500224216483543
+                },
+                {
+                  "test": "shortcut_only",
+                  "cost": 1.0,
+                  "forecast": {
+                    "no": 0.8333333333333333,
+                    "yes": 0.16666666666666666
+                  },
+                  "expected_bits": 0.6500224216483543,
+                  "bits_per_cost": 0.6500224216483543
+                },
+                {
+                  "test": "ordinary_only",
+                  "cost": 1.0,
+                  "forecast": {
+                    "no": 0.8333333333333333,
+                    "yes": 0.16666666666666666
+                  },
+                  "expected_bits": 0.6500224216483543,
+                  "bits_per_cost": 0.6500224216483543
+                },
+                {
+                  "test": "documentary",
+                  "cost": 2.0,
+                  "forecast": {
+                    "explicit": 0.5,
+                    "unlabeled": 0.5
+                  },
+                  "expected_bits": 1.0,
+                  "bits_per_cost": 0.5
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          },
+          "receipt_id": "sha256:6fa8a6d6dd538bef1016b8f99dbd4faa12157b0a6349779b75b3b216efb7a1ec"
+        }
+      ],
+      "check": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "second",
+              "statement": "For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "Integer-coordinate implications only. Bounding slopes and the odd-period cutoff are external inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "j": "int",
+                    "h": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "j": 1
+                      },
+                      "op": ">=",
+                      "rhs": "1"
+                    },
+                    {
+                      "coefficients": {
+                        "h": 1
+                      },
+                      "op": ">=",
+                      "rhs": "1"
+                    },
+                    {
+                      "coefficients": {
+                        "j": 1,
+                        "h": -2
+                      },
+                      "op": "<",
+                      "rhs": "0"
+                    },
+                    {
+                      "coefficients": {
+                        "j": 6586818670,
+                        "h": 65470613321
+                      },
+                      "op": ">",
+                      "rhs": "137500000000"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "h": 1
+                    },
+                    "op": ">=",
+                    "rhs": "2"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "second",
+                    "statement": "For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two.",
+                    "assumptions": [
+                      "Integer-coordinate implications only. Bounding slopes and the odd-period cutoff are external inputs."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "second",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:d00ea147d76394346ad968f6c955aab39e26e80ee98552f1bbca699cd45429a9",
+        "purpose": "For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two."
+      },
+      "native": {
+        "claim": {
+          "id": "c-d00ea147d76394346ad968f6c955aab3",
+          "class": "derived_inference",
+          "statement": "Milfoil solver evaluation under For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two. reported second z3=supported.",
+          "uncertainty": "medium",
+          "evidence_ids": [
+            "e-d00ea147d76394346ad968f6c955aab3"
+          ],
+          "envelope": {
+            "scope": {
+              "asserted": {
+                "conditions": [
+                  "For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two."
+                ]
+              },
+              "observed": {}
+            },
+            "outcome": {
+              "name": "Milfoil solver evaluation"
+            },
+            "assertion": {
+              "relation": "descriptive",
+              "value": {
+                "type": "qualitative",
+                "text": "second z3=supported"
+              }
+            },
+            "provenance": {
+              "evidence_ids": [
+                "e-d00ea147d76394346ad968f6c955aab3"
+              ],
+              "source_ids": [
+                "s-d00ea147d76394346ad968f6c955aab3"
+              ],
+              "derivation": {
+                "kind": "calculated",
+                "method": "Milfoil solver evaluation",
+                "inputs": [
+                  "second = For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two."
+                ]
+              }
+            }
+          }
+        },
+        "evidence": {
+          "id": "e-d00ea147d76394346ad968f6c955aab3",
+          "kind": "derivation",
+          "summary": "Milfoil solver evaluation under For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two. reported second z3=supported.",
+          "source_ids": [
+            "s-d00ea147d76394346ad968f6c955aab3"
+          ],
+          "independent": false,
+          "limitations": [
+            "Model-dependent result. No independent observation."
+          ],
+          "premise_claim_ids": []
+        },
+        "source": {
+          "id": "s-d00ea147d76394346ad968f6c955aab3",
+          "kind": "reasoning",
+          "title": "Milfoil solver evaluation",
+          "uri": null,
+          "date": null,
+          "locator": "sha256:d00ea147d76394346ad968f6c955aab39e26e80ee98552f1bbca699cd45429a9",
+          "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Integer-coordinate implications only. Bounding slopes and the odd-period cutoff are external inputs.\"],\"domain\":{},\"id\":\"second\",\"question\":\"mathematical_possibility\",\"statement\":\"For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"second\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+          "access": "inspected"
+        }
+      }
+    },
+    "replay": {
+      "arithmetic.py": "\"\"\"Independent, rational derivation of the three minimal scalar clocks. Standard library only.\"\"\"\nimport json,sys,hashlib\nfrom fractions import Fraction as R\nfrom pathlib import Path\nassert __debug__\ndef ln_interval(n,t):\n    z=R(n-1,n+1)\n    lo=sum(2*z**k/k for k in range(1,2*t,2))\n    return lo,lo+2*z**(2*t+1)/((2*t+1)*(1-z*z))\ndef floors(x):\n    return x.numerator//x.denominator\ndef proof(t):\n    x,X=ln_interval(2,t)\n    y,Y=ln_interval(3,t)\n    F0=1536*2**60\n    F1=2**71\n    assert 4*F0==3*F1 and F0==3*2**69\n    # Inclusive X0 is warranted by the exhibited halving of the endpoint to 3.\n    a=F0\n    for _ in range(69):\n        assert a%2==0\n        a//=2\n    assert a==3\n    for expected in [5,8,4,2,1]:\n        a=(3*a+1)//2 if a%2 else a//2\n        assert a==expected\n    cutoff=137500000000\n    # Search by mediants until the first open fraction in the weak historical interval.\n    # (a,b) stores b/a, (c,d) stores d/c. Stop on the first interior fraction.\n    a,b,c,d=1,1,1,2\n    for i in range(1000):\n        lh,uh=(b+d)*x-(a+c)*Y,(b+d)*X-(a+c)*y\n        assert a*d-c*b==1\n        if uh<0:a,b=a+c,b+d\n        elif lh>R(a+c,4*F0):c,d=a+c,b+d\n        else:\n            assert lh>0 and uh<R(a+c,4*F0)\n            break\n    else:raise ArithmeticError('No interval found')\n    p,q,r,b=c,d,a,b\n    assert q*r-p*b==1\n    # For every solution j = rP - bQ, ell = qQ - pP.\n    # The outer guard (2q+b)/(2p+r) gives j<2ell.\n    bounds={}\n    for name,Q,P in [('lower',r,b),('upper',p,q),('guard',2*p+r,2*q+b),\n                      ('near',p+r,q+b),('first',p+2*r,q+2*b)]:\n        lo,hi=(P*x-Q*Y)/Q,(P*X-Q*y)/Q\n        if name=='lower':assert hi<0\n        elif name in ['upper','guard']:assert lo>R(1,4*F0)\n        elif name=='near':assert lo>0 and hi<R(1,4*F1) and Q<=cutoff\n        elif name=='first':assert lo>0 and hi<R(1,4*F1) and Q>cutoff\n        # The following outward integers are in units of 10^-30.\n        L,H=floors(lo*10**30),-floors(-hi*10**30)\n        assert H==L+1\n        bounds[name]=dict(Q=Q,P=P,scaled_low=L,scaled_high=H)\n    assert p+r<=cutoff\n    Q,P=p+2*r,q+2*b\n    assert min(Q,P)>0 and Q>cutoff and P>Q\n    pair=dict(odd=Q,shortcut=P,ordinary=Q+P)\n    assert [k for k,v in pair.items() if v==355504839929]==['ordinary']\n    # The number as an odd or shortcut period falls on the wrong side of an integer.\n    # The small upper slack means it cannot satisfy the elementary ratio test.\n    N=pair['ordinary']\n    def bracket(lo,hi):\n        k=floors(lo)\n        assert k<lo<=hi<k+1\n        return [k,k+1]\n    forbidden=dict(as_odd_permitted_P=bracket(N*y/X,N*(Y+R(1,4*F0))/x),\n                   as_shortcut_permitted_Q=bracket(N*x/(Y+R(1,4*F0)),N*X/y))\n    return dict(verification_X0=[F0,F1],strict_lower_cutoff=cutoff,\n                mediants=i+1,unit='(P ln 2 − Q ln 3)/Q in units of 10^-30',\n                bounds=bounds,first=pair,open_brackets_at_reported_N=forbidden)\nif __name__=='__main__':\n    out=proof(96)\n    assert proof(128)==out\n    txt=json.dumps(out,indent=2,ensure_ascii=False)+'\\n'\n    f=Path('arithmetic.json')\n    if '--replay' in sys.argv:assert f.read_text()==txt\n    else:f.write_text(txt)\n    print(txt)\n",
+      "control.py": "\"\"\"Independent fixed-point period counts using different logarithms and Euclidean floor sums.\"\"\"\nfrom pathlib import Path\nimport json,csv,hashlib,sys\nassert __debug__\ndef bracket(d):\n    # log((d+1)/(d-1)) = 2 atanh(1/d); floor each term at 10^-72.\n    # d=5 or 7. The tail after power 125 is below one unit.\n    a=sum(2*S//(k*d**k)for k in range(1,127,2))\n    assert 2*S*d*d < 127*d**127*(d*d-1)\n    return a,a+64\ndef sumfloor(n,a,d):\n    # sum floor(a*q/d), 1 <= q <= n. Use reflection across diagonal.\n    m=n+1\n    total=0\n    b=0\n    while d:\n        total+=m*(m-1)//2*(a//d)+m*(b//d)\n        a%=d;b%=d\n        if a*m+b<d:break\n        m,b=divmod(a*m+b,d)\n        d,a=a,d\n    return total\ndef count(N,F):\n    # Endpoints are irrational. Use closed upper bound safely by proving\n    # floor sums agree on both logarithm enclosures and no rational edge is hit.\n    if N<=cut:return 0\n    def sums(u,v):\n        return sumfloor(N,u,v)-sumfloor(cut,u,v)\n    lower=sums(l3*4*F+S,h2*4*F)-sums(h3,l2)\n    upper=sums(h3*4*F+S,l2*4*F)-sums(l3,h2)\n    assert lower==upper\n    return lower\nS=10**72\na,b=bracket(5);c,d=bracket(7)\nl2,h2=a+c,b+d\nl3,h3=2*a+c,2*b+d\ns=json.loads(Path('arithmetic.json').read_text())\ncut=s['strict_lower_cutoff'];Q=s['first']['odd'];P=s['first']['shortcut']\nfor floor in s['verification_X0']:\n assert count(Q-1,floor)==0 and count(Q,floor)==1\n assert l3*Q>h2*(P-1) and h3*Q<l2*P\n assert 4*floor*(h2*P-l3*Q)<Q*S\nprint('Independent floor sums give zero before Q and one through Q at both floors.')\nif '--project' in sys.argv:\n path=Path('../original-first-trillion.csv')\n assert hashlib.sha256(path.read_bytes()).hexdigest()=='21b7123f97e08e4c304bb3b45e406d92041261f45af294376de26fa306b74959'\n with path.open()as f:row=next(csv.DictReader(f))\n assert (int(row['Q']),int(row['P']))==(Q,P)\n print('The earlier table’s first row agrees. The table was not an input.')\n",
+      "native.py": "\"\"\"Replay both design scores and test the sole integer obstruction after separation.\"\"\"\nfrom pathlib import Path\nimport json,sys\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.resolvent import record_for\nfrom milfoil.findings import evidence_rows\ndef read(n):return json.loads(Path(n+'.json').read_text())\ns=read('arithmetic')\nranking=[]\nfor name in ['equal','skeptical']:\n req=read(name+'.request');resp=read(name+'.response')\n assert agent.run(req)==resp\n ranking.append(dict(scenario=name,request=req,response=resp,receipt_id=digest([req,resp])))\np=s['bounds']['upper']['Q'];r=s['bounds']['lower']['Q'];cut=s['strict_lower_cutoff']\ndef lin(co,op,val):return dict(coefficients=co,op=op,rhs=str(val))\ndef run():\n statement=f'For positive integers j, h with j < 2h and {p}j + {r}h > {cut}, h is at least two.'\n assumptions=[lin({'j':1},'>=',1),lin({'h':1},'>=',1),lin({'j':1,'h':-2},'<',0),lin({'j':p,'h':r},'>',cut)]\n z=dict(variables=dict(j='int',h='int'),assumptions=assumptions,target=lin({'h':1},'>=',2))\n req=dict(version='milfoil/v1',operation='evaluate',claims=[dict(id='second',statement=statement,question='mathematical_possibility',assumptions=['Integer-coordinate implications only. Bounding slopes and the odd-period cutoff are external inputs.'],parameters=dict(z3=z),stages=[dict(solvers=['z3'])])])\n resp=agent.run(req);assert resp['ok'] and agent.run(req)==resp\n rows=list(evidence_rows(resp['result']))\n assert [a['status'] for a in rows]==['supported'],rows\n check=dict(request=req,response=resp,receipt_id=digest([req,resp]),purpose=statement)\n out=dict(designs=ranking,check=check,native=record_for(check,True))\n f=Path('receipts.json')\n txt=json.dumps(out,ensure_ascii=False,indent=2)+'\\n'\n if '--replay' in sys.argv:assert txt==f.read_text()\n else:f.write_text(txt)\n print(out['native']['claim']['statement'])\n print(check['receipt_id'])\nif __name__=='__main__':run()\n",
+      "audit_sources.py": "\"\"\"Verify the journal supplements, commitment and public repository without running external source.\nUsing --online re-downloads pinned sources into an isolated folder. No files are extracted from tar.\"\"\"\nimport json,re,hashlib,tarfile,sys,subprocess\nfrom pathlib import Path\nassert __debug__\ncommit='53c2a0608075d6fe3f10cc6eeeaf50e400c86338'\nJ='https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/'\nsources={\n 'barina.tgz':f'https://codeload.github.com/xbarin02/collatz/tar.gz/{commit}',\n 'preprint.pdf':'https://assets-eu.researchsquare.com/files/rs-3845558/v1_covered_91531b52-2a95-44f6-99fa-2e7422b2cd72.pdf?c=1704946401',\n 'published.pdf':'https://link.springer.com/content/pdf/10.1007/s11227-025-07337-0.pdf',\n 'r223.txt':'https://rstation.ai/api/v1/papers/collatz_223/versions/1/download',\n 'r119.txt':'https://rstation.ai/api/v1/papers/collatz_119/versions/3/download',\n **{s:J+s for s in ['collatz_cycle.cpp','collatz_m-cycle.cpp','hercher5.pdf','Collatz-m-Cycle-Paper.ipynb']}}\nloc=Path('online' if '--online' in sys.argv else 'local')\nloc.mkdir(exist_ok=True)\nfor k,url in sources.items():\n if '--online' in sys.argv:subprocess.run(['curl','-LsSf','--max-time','35',url,'-o',str(loc/k)],check=True)\n assert (loc/k).exists()\ndef text(f):\n if f.endswith('.pdf'):return subprocess.check_output(['pdftotext','-layout',str(loc/f),'-'],text=True)\n return (loc/f).read_text()\ndef sha(blob):return hashlib.sha256(blob).hexdigest()\nraw=json.loads(Path('tree-index.json').read_text())\nassert raw['commit']==commit\nfiles={}\nwith tarfile.open(loc/'barina.tgz')as t:\n for f in t:\n  if f.isdir():continue\n  prefix,path=f.name.split('/',1)\n  assert prefix=='collatz-'+commit\n  assert f.isfile() or f.issym()\n  data=f.linkname.encode()if f.issym()else t.extractfile(f).read()\n  assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\\0'+data).hexdigest()==raw['blobs'][path]\n  files[path]=data.decode('utf-8')\nassert set(files)==set(raw['blobs'])\ndef keys(t):\n flat=re.sub(r'[\\s,\\u00a0_\\u202f.\\x27]','',t)\n return [k for k in ['355504839929','137528045312','217976794617']if k in flat]\nassert not any(map(keys,files.values()))\nassert not any(re.search('hercher|continued[ _-]*frac',f,re.I)for f in files.values())\ndef line(path,i):return files[path].splitlines()[i-1]\nassert 'Salpha + Sbeta' in line('src/steps/show.c',90)\nassert 'Salpha' in line('src/steps/show.c',91) and 'Sbeta' in line('src/steps/show.c',92)\nfor f,i in [('src/worker/worker.c',568),('src/gpuworker/gpuworker.c',790)]:\n assert 'MAXIMUM_CYCLE_OFFSET' in line(f,i) and 'UINT64_C(0)' in line(f,i)\nfor f in ['collatz_cycle.cpp','collatz_m-cycle.cpp','hercher5.pdf','Collatz-m-Cycle-Paper.ipynb']:\n assert not keys(text(f))\nfor f in ['preprint.pdf','published.pdf']:\n t=text(f)\n assert '2023-11-03' in t and keys(t)==['355504839929']\nassert '53c2a06' in text('published.pdf')\nassert 'Corollary 29' in text('hercher5.pdf') and 'Theorem 27' in text('hercher5.pdf')\nfor f in ['r119.txt','r223.txt']:\n assert '355504839929' in re.sub(r'\\D','',text(f))\nout=dict(sources=sources,sha256={k:sha((loc/k).read_bytes())for k in sources if k!='barina.tgz'},\n         repository=dict(commit=commit,files_verified=len(files),tree_index_sha256=sha(Path('tree-index.json').read_bytes()),path_and_content_sha256=sha(json.dumps(files,sort_keys=True).encode()),\n          non_test_cycle_references=sorted([p for p,t in files.items()if '/test/' not in p and re.search(r'cycle',t,re.I)])),\n         inspection='Direct decimal tokens checked in all blobs with whitespace, commas, periods, underscores and apostrophes ignored. Manual review of the step counters, cycle-offset symbols, Hercher supplements, preprint and journal sections supplements the scan. No claim about private calculations or all possible encodings.')\nf=Path('source-check.json')\nif '--replay' in sys.argv:assert json.loads(f.read_text())==out\nelse:f.write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\\n')\nprint('Source checks passed',len(files),'tracked files including links and',len(sources)-1,'papers or supplements.')\n",
+      "design.py": "\"\"\"Clock attribution study, selected before extracting or deriving the pair.\"\"\"\nimport json,sys,subprocess\nfrom pathlib import Path\nbrief={'revision':'c7e6a51aa94f0c4ea42d929903c03337946b3ba4','question':'Q-bb138268e7755b2e99d06336f0598d72',\n'fixed':'Positive integer Collatz cycles of any width excluding the cycle through one. No inference of existence. F = 2^71 for historical Bařina verification, separately F = 1536 × 2^60 for the Hercher cutoff. Use only Corollary 29 and Theorem 27 for the numerical reconstruction.',\n'test':'Reconstruct the first admissible integer pair under the two inequalities and compare three clocks to 355504839929. Separately audit for direct primary documentation. Keep attribution unresolved if documentary evidence is absent, including when a number matches.',\n'failure':'A counter-pair below the claimed thresholds, failure to certify a log comparison, failure of independence from later filters, or no clock match. A match with no primary statement cannot prove intent.',\n'limits':'At most 12 minutes for the literature and arithmetic portion. Arithmetic replay under 30 seconds and 512 MiB per process. No exhaustive trajectory search.',\n'prior':'Each state describes the observable match of the reported integer to a clock at the first pair and whether an inspected primary Bařina source explicitly labels its clock. Uniform design alternatives, with a second design putting half the mass on no match. These weights are planning assumptions only.',\n'cost':'One comparable arithmetic test reads a pair once. Screening the primary source and cited support is charged two units. Reading all three clocks adds no pair construction.'}\ndef save(p,obj):\n s=json.dumps(obj,indent=2,ensure_ascii=False)+'\\n'\n if '--replay' in sys.argv:assert Path(p).read_text()==s,p\n else:Path(p).write_text(s)\nsave('design.json',brief)\nfor tag in ('equal','skeptical'):\n clocks=['odd','shortcut','ordinary','none']\n src=['explicit','unlabeled']\n states={f'{c}_{s}':(c,s) for c in clocks for s in src}\n prior={k:(.125 if tag=='equal' else .25 if c=='none' else 1/12) for k,(c,s) in states.items()}\n req=dict(version='milfoil/v1',operation='investigate',cost_unit='audit block',prior=prior,tests={})\n for key in ['three_clocks','odd_only','shortcut_only','ordinary_only','documentary']:\n  obs={k:c if key=='three_clocks' else s if key=='documentary' else ('yes' if key==c+'_only' else 'no')for k,(c,s)in states.items()}\n  req['tests'][key]={'cost':2 if key=='documentary' else 1,'likelihoods':{k:{o:int(o==v)for o in sorted(set(obs.values()))}for k,v in obs.items()}}\n save(tag+'.request.json',req)\n resp=json.loads(subprocess.check_output(['milfoil','agent'],input=json.dumps(req),text=True,timeout=30))\n assert resp['ok'],resp\n save(tag+'.response.json',resp)\n order=resp['result']['ranking']\n print(tag,[(r['test'],r['bits_per_cost']) for r in order])\n assert order[0]['test']=='three_clocks'\n",
+      "proof.md": "# The three lengths behind Bařina’s figure\n\n**355,504,839,929 counts ordinary steps in the arithmetic reconstruction.** The corresponding minimum number of odd departures is 137,528,045,312. The first pair allowed by two necessary conditions attains both clock minima simultaneously. The existence of a nontrivial cycle remains open.\n\n| Clock for one least positive nontrivial cycle | Minimum compatible with the two conditions |\n|---|---:|\n| Odd-to-odd, counting odd departures $Q$ | 137,528,045,312 |\n| Shortcut, replacing every odd step and its forced halving by one step, $P$ | 217,976,794,617 |\n| Ordinary, with separate tripling and halving steps, $P+Q$ | 355,504,839,929 |\n\nEach shortcut step divides once. Expanding one odd departure inserts exactly one extra step. Cutting a cycle at an odd value and grouping through the next odd gives a bijection of complete returns to that value for all three maps, so the least return is preserved. The number of local minima is a separate statistic.\n\n## Which milestone matters?\n\n[Bařina’s original preprint](https://doi.org/10.21203/rs.3.rs-3845558/v1), 11 January 2024, §6, pp. 10–11, already reports the same number at $F_0=1.5\\cdot2^{70}=1536\\cdot2^{60}=3\\cdot2^{69}$. Its Table 13 dates verification below $F_0$ to 3 November 2023. [The journal version](https://doi.org/10.1007/s11227-025-07337-0), 2025, Table 10 and §6, p. 12, updates the floor to $F_1=2^{71}$ on 15 January 2025 while keeping the figure. The endpoint $F_0$ itself halves 69 times to 3 and then visits 5, 8, 4, 2, 1 under the shortcut map. The endpoint $F_1$ is a power of two.\n\n[Hercher, Theorem 27 and Corollary 29, pp. 20–21](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf#page=20), conditional on the published computation and verification through $X_0=F_0$ or $F_1$, yield\n\n$$Q>137500000000,\\qquad 0<(P\\ln 2-Q\\ln3)/Q<1/(4X_0).$$\n\nHere Hercher's $K=Q$ and $K+L=P$. The [corrigendum](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/corrigendum.pdf) addresses Theorem 21. No linear rescaling of Corollary 29, no intermediate program threshold and no newer period filter enter this reconstruction. The earlier theorem-based slope $1/(4F_0)$ equals the elementary slope $1/(3F_1)$ used by [Weaver, §1](https://rstation.ai/problems/collatz/papers/223/v1). Thus the earlier published milestone suffices. This does not establish that it was the earliest possible milestone.\n\n## An integer certificate\n\nWrite $(a,b)=(6586818670,10439860591)$ and $(c,d)=(65470613321,103768467013)$. These can be recovered by fraction bisection with mediants. We have $bc-ad=1$. At either floor the inequalities force\n\n$$d/c < P/Q < (2b+d)/(2a+c) < b/a.$$\n\nFor an explicit check define $g(q,p)=(p\\ln 2-q\\ln 3)/q$. In units of $10^{-30}$ the following are strict outward bounds.\n\n| $(q,p)$ | Lower | Upper |\n|---|---:|---:|\n| $(c,d)$ | −70,447,412 | −70,447,411 |\n| $(a,b)$ | 1,536,876,271 | 1,536,876,272 |\n| $(2a+c,2b+d)$ | 198,794,130 | 198,794,131 |\n| $(a+c,b+d)$ | 76,479,135 | 76,479,136 |\n| $(a+2c,b+2d)$ | 6,534,339 | 6,534,340 |\n\nThe thresholds $10^{30}/(4F_0)$ and $10^{30}/(4F_1)$ lie between 100,000,000 and 150,000,000. For $x=2,3$ and $u=(x-1)/(x+1)$, sum $2u^k/k$ for odd $k<2t$ and enclose the remainder by $2u^{2t+1}/((2t+1)(1-u^2))$. The replay uses exact fractions at $t=96$ and $128$.\n\nSet $j=cP-dQ$ and $h=bQ-aP$. The preceding slope bounds give positive integers and $j<2h$. The determinant identity gives $(Q,P)=j(a,b)+h(c,d)$ even when $Q$ and $P$ have a common factor. If $h=1$, then $j=1$ and $Q=72057431991$, too small. Consequently $h\\ge2$ and $j\\ge1$. Both coordinates are minimal at $(j,h)=(1,2)$, which satisfies the strict bounds at both floors by the last row. Dropping the odd-count condition would let $(1,1)$ pass at both floors. Milfoil with Z3 separately checked the integer implication only.\n\nAn independent fixed-point calculation uses $\\ln(3/2)$ and $\\ln(4/3)$ and Euclidean sums of floors, counting zero admissible pairs below $Q=137528045312$ and one through that endpoint after the cutoff, at both floors. The prior project's first-trillion CSV starts at the same pair. It was compared after deriving the result.\n\nAs an additional check, setting $Q=355504839929$ in the weaker of the two log intervals forces $563461840112<P<563461840113$. Setting $P=355504839929$ forces $224298581049<Q<224298581050$. Neither interval contains an integer. This rules out equality on those clocks. It does not rule out future proofs of much larger lower bounds on either clock.\n\n## What the sources establish\n\nBoth Bařina versions introduce the shortcut map. Neither §6 explicitly labels the period clock for the borrowed number. [Paper 119 v3, §1](https://rstation.ai/problems/collatz/papers/119/v3) and [paper 223 v1, §1](https://rstation.ai/problems/collatz/papers/223/v1) separately describe the sum. These later interpretations leave Bařina’s intent unresolved.\n\nThe 2025 paper pins [commit 53c2a06](https://github.com/xbarin02/collatz/tree/53c2a0608075d6fe3f10cc6eeeaf50e400c86338). All 128 tracked file entries were checked against the public Git object list. In [the step display](https://github.com/xbarin02/collatz/blob/53c2a0608075d6fe3f10cc6eeeaf50e400c86338/src/steps/show.c#L66-L93), the step total counts shortcuts, while the cycle counter increments once per grouped block on a trajectory to 1. The CPU and GPU workers print zero in their maximum-cycle-offset field. None is a computation of the quoted minimum. The [two C++ programs and Sage notebook](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html) concern fixed reciprocal tests and local-minimum-conditioned lower bounds. The downloadable notebook uses $m=91$ and a floor of $695\\cdot 2^{60}$. No direct decimal occurrence of any of the three exact totals was found in the repository, those supplements or Hercher's journal PDF. Search scope and digests accompany the replay. This evidence does not establish the author's precise derivation, or exclude a private computation.\n\n## Why this test\n\nThe private model question had no linked claims, so the sibling submission and neighboring source records supplied the inputs. Milfoil’s simultaneous three-clock comparison yielded 2 bits per arithmetic pass with equal design weights and 1.79248 under a prior placing half the weight on no match. A single-clock comparison yielded 0.81128 and 0.65002 respectively. These are assumed diagnostic costs and outcome distributions. The separate documentary check remains essential to attribution. No probability of the underlying conjecture follows.\n",
+      "replay.py": "\"\"\"Execute from this directory using the Python that provides Milfoil 0.1.0.dev100.\"\"\"\nimport hashlib,sys,subprocess,json\nfrom pathlib import Path\nassert __debug__\nif Path('SHA256SUMS').exists():\n for line in Path('SHA256SUMS').read_text().splitlines():\n  h,p=line.split('  ',1)\n  assert hashlib.sha256(Path(p).read_bytes()).hexdigest()==h,p\n print('Manifest passed',flush=True)\nfor path in ['design.py','arithmetic.py','control.py','native.py']:\n out=subprocess.check_output([sys.executable,'-B',path,'--replay'],text=True,timeout=30)\n if path=='arithmetic.py':print('First pair',json.loads(out)['first'],flush=True)\n else:print(out.rstrip(),flush=True)\nif '--online' in sys.argv:\n subprocess.run([sys.executable,'-B','audit_sources.py','--replay','--online'],check=True,timeout=340)\nprint('All requested checks passed.')\n"
+    },
+    "verification": "equal [('three_clocks', 2.0), ('odd_only', 0.8112781244591329), ('shortcut_only', 0.8112781244591329), ('ordinary_only', 0.8112781244591329), ('documentary', 0.5)]\nskeptical [('three_clocks', 1.792481250360578), ('odd_only', 0.6500224216483543), ('shortcut_only', 0.6500224216483543), ('ordinary_only', 0.6500224216483543), ('documentary', 0.5)]\nFirst pair {'odd': 137528045312, 'shortcut': 217976794617, 'ordinary': 355504839929}\nIndependent floor sums give zero before Q and one through Q at both floors.\nMilfoil solver evaluation under For positive integers j, h with j < 2h and 6586818670j + 65470613321h > 137500000000, h is at least two. reported second z3=supported.\nsha256:d00ea147d76394346ad968f6c955aab39e26e80ee98552f1bbca699cd45429a9\nAll requested checks passed.\n",
+    "source_reacquisition": "Source checks passed 128 tracked files including links and 8 papers or supplements.\n",
+    "prior_table_sha256": "21b7123f97e08e4c304bb3b45e406d92041261f45af294376de26fa306b74959"
+  }
+}
