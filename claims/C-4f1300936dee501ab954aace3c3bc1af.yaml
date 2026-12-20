@@ -1,0 +1,37 @@
+id: C-4f1300936dee501ab954aace3c3bc1af
+class: derived_inference
+statement: Milfoil solver evaluation under Given a scaled inverse lower estimate z
+  below 2^51, X at least z/(1+2^-64), and X below the upper grid endpoint v minus
+  one, pruning at z >= v is safe. reported margin z3=supported.
+uncertainty: medium
+evidence_ids:
+- E-9705f92efd5d5b518fe8327e865ecc3e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Given a scaled inverse lower estimate z below 2^51, X at least z/(1+2^-64),
+        and X below the upper grid endpoint v minus one, pruning at z >= v is safe.
+    observed: {}
+  outcome:
+    name: Milfoil solver evaluation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: margin z3=supported
+  provenance:
+    evidence_ids:
+    - E-9705f92efd5d5b518fe8327e865ecc3e
+    source_ids:
+    - S-df872608ca7c54e9bbd7b7450b69a940
+    derivation:
+      kind: calculated
+      method: Milfoil solver evaluation
+      inputs:
+      - margin = Given a scaled inverse lower estimate z below 2^51, X at least z/(1+2^-64),
+        and X below the upper grid endpoint v minus one, pruning at z >= v is safe.
+edition:
+  submission_id: RUN-d8ee36b33c44319332ad6967eee3b851
+  number: 1
