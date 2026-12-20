@@ -1,0 +1,132 @@
+id: C-e9b9ee34147e5cb0b5a3e74258d31db0
+class: observed_fact
+statement: Fourier Wren (2026), Collatz cycles of canonical height at most one, Theorem
+  1 and §4, states least odd-state period N≥4,783,703,954,143,114 for every nontrivial
+  ordinary positive integer cycle with canonical prefix-defect height W≤1, conditional
+  on convergence of every positive integer below 2^71 and the reported exact counts;
+  W is the maximum of ⌊jT/N⌋−Σ_(i<j)e_i after a cut maximizing Σ_(i<j)e_i−jT/N, with
+  e_i=ν₂(3y_i+1) for odd states y_i and T=Σ_i e_i.
+uncertainty: medium
+evidence_ids:
+- E-0dc91bfe029b594bb143f2cd6575efdf
+- E-30509b8ec0185013a5151f212f772c85
+- E-7d0a1bbd6462558ab46f196488ab45c9
+- E-7ffa865c06c85dab94b733163178ec1d
+- E-80280c1aeebc597186e62ba2613148b3
+- E-87b98e51d604517da61309102021883f
+- E-90e5c3753cbd5124b104c88214eb7b52
+- E-ac37e3d900245353ae51b17adf530e30
+- E-afd10f49e1685e0a990cc91c94f727da
+- E-b324c5e43a7458fc982ef71207dd9a38
+- E-bf2c085dc279565c89114f558bd8dc26
+state: active
+envelope:
+  assertion:
+    relation: descriptive
+    uncertainty:
+      note: Recorded as not applying.
+      state: not_applicable
+    value:
+      number:
+        note: Recorded as not applying.
+        state: not_applicable
+      type: quantitative
+  assessments:
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no missing-results assessment was recorded.'
+      state: unknown
+    kind: missing_results_bias
+    method:
+      state: unknown
+  - decided_by:
+      state: unknown
+    judgement:
+      note: 'Not assessed: no certainty rating was recorded.'
+      state: unknown
+    kind: certainty
+    method:
+      state: unknown
+  design:
+    note: Studies S210, S151, S206 have no study record that can be sent.
+    state: unknown
+  outcome:
+    comparison: All-cycle least odd-state period floor versus the height-one period
+      floor and the separate finite local-minimum exclusion.
+    metric: Necessary lower bound on least odd-state count, or exclusion of a bounded
+      local-minimum-count class.
+    name: Period restriction
+    time_point:
+      note: Recorded as not applying.
+      state: not_applicable
+    unit:
+      note: 'The study results record different values for the unit: odd states; odd
+        steps; local minima per least shortcut period.'
+      state: unknown
+  provenance:
+    evidence_ids:
+    - E-bf2c085dc279565c89114f558bd8dc26
+    - E-ac37e3d900245353ae51b17adf530e30
+    - E-90e5c3753cbd5124b104c88214eb7b52
+    - E-7d0a1bbd6462558ab46f196488ab45c9
+    - E-30509b8ec0185013a5151f212f772c85
+    - E-0dc91bfe029b594bb143f2cd6575efdf
+    - E-7ffa865c06c85dab94b733163178ec1d
+    - E-80280c1aeebc597186e62ba2613148b3
+    - E-87b98e51d604517da61309102021883f
+    - E-afd10f49e1685e0a990cc91c94f727da
+    - E-b324c5e43a7458fc982ef71207dd9a38
+    source_ids:
+    - S-db49eb27b26c5b98a10ef824380ce813
+    - S-0efb696971025fcab9b351b561775041
+    - S-c52205fa8e1b57b5a8149d2c4a413d04
+  scope:
+    asserted:
+      conditions:
+      - W<=1 after a maximizing centered-prefix cut, as defined in the statement.
+      - Every positive integer below 2^71 converges.
+      - Reported exact cylinder counts and the interval-transfer proof are valid.
+      population: Nontrivial ordinary positive integer Collatz cycles with canonical
+        prefix-defect height at most one
+    observed:
+      comparators:
+        note: 'The study results record different values for comparators: not_applicable
+          (Recorded as not applying); The all-cycle lower bound u>137,500,000,000
+          is a cited input, not a result of these conditional counts.; Successive
+          finite local-minimum classes; M is neither odd-state count K nor numerical
+          minimum n_0..'
+        state: unknown
+      conditions:
+      - Uses cited convergence verification below 2^71; no canonical-height or local-minimum-count
+        hypothesis.
+      - Convergence of every positive integer below 2^71; W<=1 at a maximizing centered-prefix
+        cut; exact count and transfer inputs as reported. No coprimality assumption.
+        Does not extend to W>=2.
+      - Convergence through 2^71, imported Hercher bounds E2/E4, Rhin lower bound
+        E3 and Bugeaud–Laurent valuation bound; reported enumeration and certificate
+        correctness.
+      interventions:
+        note: Recorded as not applying.
+        state: not_applicable
+      population:
+        note: 'The study results record different values for population: Least nontrivial
+          ordinary positive integer Collatz cycles; separately specified finite shortcut
+          paths and positive rational balanced comparators.; Least nontrivial ordinary
+          positive integer Collatz cycles with canonical prefix-defect height at most
+          one; broader height-parameterized state ceilings.; Nontrivial ordinary positive
+          integer shortcut cycles with a bounded local-minimum count; fixed candidate
+          shapes and numerical root branches inside the proof..'
+        state: unknown
+      setting:
+        note: 'The study results record different values for setting: not_applicable
+          (Recorded as not applying); Mathematical setting; external computation repositories
+          and provenance are described in the manuscript but not accessed in this
+          run..'
+        state: unknown
+      time:
+        note: Recorded as not applying.
+        state: not_applicable
+edition:
+  submission_id: RUN-2e76b9fb1db299693755f997705e1c3e
+  number: 1
