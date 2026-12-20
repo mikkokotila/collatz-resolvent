@@ -1,0 +1,128 @@
+schema_version: '1.3'
+id: BC-4b478bec14294183a79762b7085e6126
+submission_id: RUN-4b478bec14294183a79762b7085e6126
+input_method: source_material
+submission_sha256: 59fcce70834a2ae153cd91a6fe78a9e4b4a94b18b7a3292e9f5ccbd792522cf3
+completed_at: '2026-12-20T23:27:17.933689Z'
+claim_dispositions:
+- candidate_id: c-weighted
+  disposition: created
+  claim_id: C-38417338b2ca5b9680924ee2e10705f1
+  reason: The occupancy deductions use disjoint bins, the coefficients are directed
+    outward, and the threshold sum is checked. The assumption of convergence below
+    F remains explicit.
+- candidate_id: c-returns
+  disposition: created
+  claim_id: C-78bd0a5809315295bcc20acdc9aeb83e
+  reason: The cyclic multiplicity is exact. The same phase capacity and mixed congruences
+    apply to all eligible low anchors. The computed integer count uses the weighted
+    minimum cap.
+created:
+  claims:
+  - claims/C-38417338b2ca5b9680924ee2e10705f1.yaml
+  - claims/C-78bd0a5809315295bcc20acdc9aeb83e.yaml
+  evidence:
+  - evidence/E-37db85bfa3dc58c1b8dde4ca1e078218.yaml
+  - evidence/E-98bbd2f6861750278df0bce9a1d36b43.yaml
+  sources:
+  - sources/S-4cfbdc5b24875c74b31f4f997ad9eda4.yaml
+  - sources/S-684c4894cf2951e3a2d9fc99e098e995.yaml
+  - sources/S-92673ba867e5519cb822b004f10ea713.yaml
+  - sources/S-dfdd77e11db15717b305ac7f2b2aeecd.yaml
+  graph:
+  - graph/R-16d1c58c8f7c59d583f4065a9c61f2d5.yaml
+  - graph/R-3aff846bb6c7518bab6dc37665424c99.yaml
+  - graph/R-70d91228067c538799bbbb8e3093a08c.yaml
+  - graph/R-af24814d3a615d73831d396e08729d21.yaml
+  - graph/R-e4ea7ad20d3255a2bae5145b895707d4.yaml
+  questions:
+  - questions/Q-df16055665405f6a933de5783f428291.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-38417338b2ca5b9680924ee2e10705f1.yaml
+- claims/C-78bd0a5809315295bcc20acdc9aeb83e.yaml
+- evidence/E-37db85bfa3dc58c1b8dde4ca1e078218.yaml
+- evidence/E-98bbd2f6861750278df0bce9a1d36b43.yaml
+- graph/R-16d1c58c8f7c59d583f4065a9c61f2d5.yaml
+- graph/R-3aff846bb6c7518bab6dc37665424c99.yaml
+- graph/R-70d91228067c538799bbbb8e3093a08c.yaml
+- graph/R-af24814d3a615d73831d396e08729d21.yaml
+- graph/R-e4ea7ad20d3255a2bae5145b895707d4.yaml
+- questions/Q-df16055665405f6a933de5783f428291.yaml
+- sources/S-4cfbdc5b24875c74b31f4f997ad9eda4.yaml
+- sources/S-684c4894cf2951e3a2d9fc99e098e995.yaml
+- sources/S-92673ba867e5519cb822b004f10ea713.yaml
+- sources/S-dfdd77e11db15717b305ac7f2b2aeecd.yaml
+connection_review:
+- considered_claim_ids:
+  - C-9e08fece2dff5dd0a3541938ca49ccf5
+  - C-a0326bf37e315ec4a4de457a76da91cd
+  - C-38417338b2ca5b9680924ee2e10705f1
+  outcome: linked
+  reason: Supplies the high count used to initialize the chain of bounds on M. Supplies
+    the selected pair and numerical coefficient. The logarithm interval was independently
+    enclosed. Supplies the smaller cap on M used in the return count.
+  candidate_id: c-returns
+- considered_claim_ids:
+  - C-9e08fece2dff5dd0a3541938ca49ccf5
+  - C-a0326bf37e315ec4a4de457a76da91cd
+  outcome: linked
+  reason: Supplies the high count used to initialize the chain of bounds on M. Supplies
+    the selected pair and numerical coefficient. The logarithm interval was independently
+    enclosed.
+  candidate_id: c-weighted
+follow_up_gaps: []
+counts:
+  created_claims: 2
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 5
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: c28df6d7274462f1b8baa9bf6c20d317b2c0723e8ee03d9da5ae572739e4a3e2
+model_decisions_sha256: 9a41c454457c454f82f20ed0cfb043d7c991afae9430985ccef1b87d33521819
+admission_decisions:
+  claims:
+    c-weighted:
+      action: accept
+      reason: The occupancy deductions use disjoint bins, the coefficients are directed
+        outward, and the threshold sum is checked. The assumption of convergence below
+        F remains explicit.
+    c-returns:
+      action: accept
+      reason: The cyclic multiplicity is exact. The same phase capacity and mixed
+        congruences apply to all eligible low anchors. The computed integer count
+        uses the weighted minimum cap.
+  connection_review:
+    c-weighted:
+      considered_claim_ids:
+      - C-9e08fece2dff5dd0a3541938ca49ccf5
+      - C-a0326bf37e315ec4a4de457a76da91cd
+      outcome: linked
+      reason: Supplies the high count used to initialize the chain of bounds on M.
+        Supplies the selected pair and numerical coefficient. The logarithm interval
+        was independently enclosed.
+    c-returns:
+      considered_claim_ids:
+      - C-9e08fece2dff5dd0a3541938ca49ccf5
+      - C-a0326bf37e315ec4a4de457a76da91cd
+      - c-weighted
+      outcome: linked
+      reason: Supplies the high count used to initialize the chain of bounds on M.
+        Supplies the selected pair and numerical coefficient. The logarithm interval
+        was independently enclosed. Supplies the smaller cap on M used in the return
+        count.
+  follow_up_gaps: []
+edition: 1

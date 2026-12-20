@@ -1,0 +1,54 @@
+id: C-78bd0a5809315295bcc20acdc9aeb83e
+class: derived_inference
+statement: Consider a nontrivial ordinary positive cycle of least odd period Q=930159797213
+  and total divisions P=1474268398261. Assume all positive starts below F=2075 times
+  2^60 reach one. Write M for the minimum and H for the number of odd states x at
+  least 2M. The 26th-subsequent-low calculation gives 44H≥18Q−1023720903574, hence
+  H≥357253532870 and H/Q>38.407758%.
+uncertainty: medium
+evidence_ids:
+- E-37db85bfa3dc58c1b8dde4ca1e078218
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Consider a nontrivial ordinary positive cycle of least odd period Q=930159797213
+        and total divisions P=1474268398261. Assume all positive starts below F=2075
+        times 2^60 reach one. Write M for the minimum and H for the number of odd
+        states x at least 2M.
+      - Use the same distinct odd states in every window. The low interval is [M,2M).
+    observed: {}
+  outcome:
+    name: High odd dates in one least period
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Consider a nontrivial ordinary positive cycle of least odd period Q=930159797213
+        and total divisions P=1474268398261. Assume all positive starts below F=2075
+        times 2^60 reach one. Write M for the minimum and H for the number of odd
+        states x at least 2M. The 26th-subsequent-low calculation gives 44H≥18Q−1023720903574,
+        hence H≥357253532870 and H/Q>38.407758%.
+  provenance:
+    evidence_ids:
+    - E-37db85bfa3dc58c1b8dde4ca1e078218
+    source_ids:
+    - S-684c4894cf2951e3a2d9fc99e098e995
+    - S-dfdd77e11db15717b305ac7f2b2aeecd
+    - S-92673ba867e5519cb822b004f10ea713
+    - S-4cfbdc5b24875c74b31f4f997ad9eda4
+    derivation:
+      kind: calculated
+      method: For each low state, the walk to the 26th next low visits r highs in
+        26+r steps. Each high is counted 26 times. With the new M cap, depth eight
+        and five starting ternary digits, counting low-to-low words through 43 steps
+        gives total positive deficit below 18 of at most 1023720903574. Thus 26H≥18(Q−H)−1023720903574.
+      inputs:
+      - The candidate pair and independently bracketed 3Fδ/Q.
+      - Earlier H≥343774145568.
+      - All subfloor starts reach one.
+      - Weighted cap M≤2860518386168207884289 from this contribution.
+edition:
+  submission_id: RUN-4b478bec14294183a79762b7085e6126
+  number: 1

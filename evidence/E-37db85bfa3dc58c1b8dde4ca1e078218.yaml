@@ -1,0 +1,23 @@
+id: E-37db85bfa3dc58c1b8dde4ca1e078218
+kind: derivation
+summary: For each low state, the walk to the 26th next low visits r highs in 26+r
+  steps. Each high is counted 26 times. With the new M cap, depth eight and five starting
+  ternary digits, counting low-to-low words through 43 steps gives total positive
+  deficit below 18 of at most 1023720903574. Thus 26H≥18(Q−H)−1023720903574.
+source_ids:
+- S-684c4894cf2951e3a2d9fc99e098e995
+- S-dfdd77e11db15717b305ac7f2b2aeecd
+- S-92673ba867e5519cb822b004f10ea713
+- S-4cfbdc5b24875c74b31f4f997ad9eda4
+independent: false
+limitations:
+- Conditional on the specific pair and below-floor verification. The results constrain
+  a hypothetical cycle but exclude no period. Exact replays share the counting program.
+  The independent small-word audit tests 45127 histogram entries and all 9840 gain
+  entries, without giving a second full enumeration.
+premise_claim_ids:
+- C-9e08fece2dff5dd0a3541938ca49ccf5
+- C-a0326bf37e315ec4a4de457a76da91cd
+- C-38417338b2ca5b9680924ee2e10705f1
+claim_ids:
+- C-78bd0a5809315295bcc20acdc9aeb83e
