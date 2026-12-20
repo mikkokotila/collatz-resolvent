@@ -1,0 +1,47 @@
+id: C-d1e273a8188158c7ad1c4be55e7565b5
+class: derived_inference
+statement: Under verification below 2^71, the 96-layer computation at precision 512
+  and the stated tail certificate imply that the sum of P ln 2 − Q ln 3 over distinct
+  nontrivial positive shortcut cycles is at most 14796553482899141197/660602880000000000000.
+  P counts shortcut steps and Q counts odd departures.
+uncertainty: medium
+evidence_ids:
+- E-5b2fbe54d015505b94cab494cd9846ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The ordinary positive Collatz problem, with shortcut odd branch (3x+1)/2.
+        Sum the positive logarithmic gaps over distinct least cycles other than the
+        one through 1.
+      - Assume all positive integers below 2^71 reach 1, and the specified finite
+        recurrence and tail calculations. This is a computer-assisted bound. The solver
+        checks only the last linear implication. Equal-weight ablations quantify sensitivity
+        of the arithmetic, not confidence in the proof.
+    observed: {}
+  outcome:
+    name: Upper bound on the sum of logarithmic gaps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under verification below 2^71, the 96-layer computation at precision 512
+        and the stated tail certificate imply that the sum of P ln 2 − Q ln 3 over
+        distinct nontrivial positive shortcut cycles is at most 14796553482899141197/660602880000000000000.
+        P counts shortcut steps and Q counts odd departures.
+  provenance:
+    evidence_ids:
+    - E-5b2fbe54d015505b94cab494cd9846ee
+    source_ids:
+    - S-43f3dcbcb76a5982b5accf4e9db0f4dc
+    derivation:
+      kind: calculated
+      method: Nonnegative charge and endpoint decomposition
+      inputs:
+      - finite = 36363944331/549755813888
+      - tail = 595797/5000000000000
+      - divisor = 189/64
+edition:
+  submission_id: RUN-6ccba89eeabb49378412a86ca509aa01
+  number: 1
