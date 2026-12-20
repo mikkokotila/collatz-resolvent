@@ -1,0 +1,44 @@
+id: C-25886422c8c55d43a6560aacfad72ba9
+class: derived_inference
+statement: The specified nonnegative reciprocal-potential iteration returned no certificate
+  at 0.546 or 0.405 on the tested depths. Refining states by reciprocal-height bins
+  at 0.546 did not reach a fixed point in the stated runs.
+uncertainty: medium
+evidence_ids:
+- E-9b35dd49645e50d4ab89e894d03f270b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Residue depths 6, 4, 8, 9, 10, 11, stopping at maximum coefficient above 100000
+        or 3000 iterations.
+      - Height grids of 96 bins at 4,6,8,9 and 192,512,2048 at 6 for 250 iterations.
+        Grid of 512 at 9,10,11 for 180 iterations.
+    observed: {}
+  outcome:
+    name: Finite potential-search diagnostics
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The specified nonnegative reciprocal-potential iteration returned no certificate
+        at 0.546 or 0.405 on the tested depths. Refining states by reciprocal-height
+        bins at 0.546 did not reach a fixed point in the stated runs.
+  provenance:
+    evidence_ids:
+    - E-9b35dd49645e50d4ab89e894d03f270b
+    source_ids:
+    - S-3d5a0d694f6f58918178607b23a7a9cd
+    - S-f8c0c9401c6a5474a5cbd8d5eafdac14
+    derivation:
+      kind: calculated
+      method: Finite potential-search diagnostics
+      inputs:
+      - Residue depths 6, 4, 8, 9, 10, 11, stopping at maximum coefficient above 100000
+        or 3000 iterations.
+      - Height grids of 96 bins at 4,6,8,9 and 192,512,2048 at 6 for 250 iterations.
+        Grid of 512 at 9,10,11 for 180 iterations.
+edition:
+  submission_id: RUN-f59d8298a4db448792b580688618be0f
+  number: 1

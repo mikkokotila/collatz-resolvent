@@ -1,0 +1,40 @@
+id: C-2d48cdeb55a45ca7934739386ddc05a0
+class: derived_inference
+statement: At F = 2075 times 2^60 and inverse depth 12, the truncated integer-prefix
+  search did not certify 0.546 or 0.405 within its 50-million-node budget.
+uncertainty: medium
+evidence_ids:
+- E-640d846b48d15ac2b63893dd2f9d1459
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut word lifting modulo 2^k, depth limit 94 or 79 odd steps.
+      - The corrected search uses 128-bit products. The earlier product-width error
+        disqualifies the preliminary run.
+    observed: {}
+  outcome:
+    name: Truncated integer search
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F = 2075 times 2^60 and inverse depth 12, the truncated integer-prefix
+        search did not certify 0.546 or 0.405 within its 50-million-node budget.
+  provenance:
+    evidence_ids:
+    - E-640d846b48d15ac2b63893dd2f9d1459
+    source_ids:
+    - S-3d5a0d694f6f58918178607b23a7a9cd
+    - S-531a2e2c27d7508e8db70f364fcf9ca9
+    derivation:
+      kind: calculated
+      method: Truncated integer search
+      inputs:
+      - Shortcut word lifting modulo 2^k, depth limit 94 or 79 odd steps.
+      - The corrected search uses 128-bit products. The earlier product-width error
+        disqualifies the preliminary run.
+edition:
+  submission_id: RUN-f59d8298a4db448792b580688618be0f
+  number: 1

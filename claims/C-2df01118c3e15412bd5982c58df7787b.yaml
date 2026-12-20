@@ -1,0 +1,42 @@
+id: C-2df01118c3e15412bd5982c58df7787b
+class: derived_inference
+statement: At all 16 homogeneous endpoints 3^j/2^floor(j log₂ 3) for j from 0 to 15,
+  every inverse branch through at most 15 odd steps compatible with the balanced suffix
+  residue has homogeneous height at least one.
+uncertainty: medium
+evidence_ids:
+- E-cd6d094aed145e59ae7d45097d886b2b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Endpoints in [1,2), with reverse exponents 2 below 3/2 and 1 otherwise.
+      - Recover the terminal residue modulo 3^15 from the forward affine law. Each
+        competing reverse division must remain integral at 3.
+    observed: {}
+  outcome:
+    name: Exhaustive suffix check
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At all 16 homogeneous endpoints 3^j/2^floor(j log₂ 3) for j from 0 to
+        15, every inverse branch through at most 15 odd steps compatible with the
+        balanced suffix residue has homogeneous height at least one.
+  provenance:
+    evidence_ids:
+    - E-cd6d094aed145e59ae7d45097d886b2b
+    source_ids:
+    - S-fa01245244ba5a1184a3faf91b2e1555
+    - S-e3917803acf051a680c61aadfc3bdaae
+    derivation:
+      kind: calculated
+      method: Exhaustive suffix check
+      inputs:
+      - Endpoints in [1,2), with reverse exponents 2 below 3/2 and 1 otherwise.
+      - Recover the terminal residue modulo 3^15 from the forward affine law. Each
+        competing reverse division must remain integral at 3.
+edition:
+  submission_id: RUN-f59d8298a4db448792b580688618be0f
+  number: 1
