@@ -1,0 +1,48 @@
+id: C-758aa332431f5fb08ac9a80be4bca09c
+class: derived_inference
+statement: Under verification below 2^71 and the depth-525 finite charge bound 9601633043/137438953472,
+  the sum of P ln 2 − Q ln 3 over all nontrivial positive shortcut Collatz cycles
+  is at most 11720763452323281679/495452160000000000000. P counts shortcut steps and
+  Q counts odd inputs per least period.
+uncertainty: medium
+evidence_ids:
+- E-9829f01cfb3e59a488e1a993d180113d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All positive starts below 2^71 converge to 1.
+      - Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64
+        and K=321/64.
+      - The original finite charge is at most 9601633043/137438953472.
+    observed: {}
+  outcome:
+    name: Sum of logarithmic gaps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under verification below 2^71 and the depth-525 finite charge bound 9601633043/137438953472,
+        the sum of P ln 2 − Q ln 3 over all nontrivial positive shortcut Collatz cycles
+        is at most 11720763452323281679/495452160000000000000. P counts shortcut steps
+        and Q counts odd inputs per least period.
+  provenance:
+    evidence_ids:
+    - E-9829f01cfb3e59a488e1a993d180113d
+    source_ids:
+    - S-6694308ce9695cbe94a41f4d0ceabad1
+    - S-c1fdc415a0725bc5926be1d619428528
+    - S-f3dd30e3857e55b69207aa3e3b1efdb4
+    - S-084b5f8786b85d97b8605d4bb2dd486a
+    derivation:
+      kind: calculated
+      method: Ternary occupation, clipped parity sums and exact rational arithmetic
+      inputs:
+      - All positive starts below 2^71 converge to 1.
+      - Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64
+        and K=321/64.
+      - The original finite charge is at most 9601633043/137438953472.
+edition:
+  submission_id: RUN-f46149e1645245ee9a0777050c1cf0f5
+  number: 1

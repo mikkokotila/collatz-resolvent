@@ -1,0 +1,39 @@
+id: C-0417c8e4662a5728aaa6a9e970bbabd1
+class: derived_inference
+statement: For any finite union A of positive shortcut Collatz cycles, the reciprocal
+  sum over members x in [3^k,2·3^k) with k=floor(log_3 x) is bounded by the sum of
+  reciprocals over odd members of A.
+uncertainty: medium
+evidence_ids:
+- E-ae26ab2203e8526eae4e391f90ba61d4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - A is a finite union of positive integer cycles of T(x)=x/2 or (3x+1)/2 according
+        to parity.
+    observed: {}
+  outcome:
+    name: Reciprocal mass of canonical endpoint bands
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any finite union A of positive shortcut Collatz cycles, the reciprocal
+        sum over members x in [3^k,2·3^k) with k=floor(log_3 x) is bounded by the
+        sum of reciprocals over odd members of A.
+  provenance:
+    evidence_ids:
+    - E-ae26ab2203e8526eae4e391f90ba61d4
+    source_ids:
+    - S-f3dd30e3857e55b69207aa3e3b1efdb4
+    derivation:
+      kind: calculated
+      method: Telescoping the inverse ternary scale under permutation
+      inputs:
+      - A is a finite union of positive integer cycles of T(x)=x/2 or (3x+1)/2 according
+        to parity.
+edition:
+  submission_id: RUN-f46149e1645245ee9a0777050c1cf0f5
+  number: 1

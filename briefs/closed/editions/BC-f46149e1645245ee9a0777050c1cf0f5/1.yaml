@@ -1,0 +1,157 @@
+schema_version: '1.3'
+id: BC-f46149e1645245ee9a0777050c1cf0f5
+submission_id: RUN-f46149e1645245ee9a0777050c1cf0f5
+input_method: source_material
+submission_sha256: 6c687ee351f4c4e669be6f3471ab0cbd9152df5a859f1aa922711dcb2b70b0de
+completed_at: '2026-12-20T22:25:24.440804Z'
+claim_dispositions:
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-1f13383569625bf696538ed7e83b49b5
+  reason: The numerical outputs directly support the design comparison.
+- candidate_id: c-band
+  disposition: created
+  claim_id: C-0417c8e4662a5728aaa6a9e970bbabd1
+  reason: Integer endpoint cuts include the additive correction and the finite telescoping
+    identity is exact.
+- candidate_id: c-tail
+  disposition: created
+  claim_id: C-bb93af027bb251bab4792a627e744ee1
+  reason: The exact arithmetic is included with an independent implementation of the
+    binomial evaluation.
+- candidate_id: c-cap
+  disposition: created
+  claim_id: C-758aa332431f5fb08ac9a80be4bca09c
+  reason: The two distinct estimates are joint premises with the unchanged finite
+    certificate.
+created:
+  claims:
+  - claims/C-0417c8e4662a5728aaa6a9e970bbabd1.yaml
+  - claims/C-1f13383569625bf696538ed7e83b49b5.yaml
+  - claims/C-758aa332431f5fb08ac9a80be4bca09c.yaml
+  - claims/C-bb93af027bb251bab4792a627e744ee1.yaml
+  evidence:
+  - evidence/E-2092a16f9158545da46dd07958bb2aa3.yaml
+  - evidence/E-8e5f7753f6b65d8995350de1cc0d06ab.yaml
+  - evidence/E-9829f01cfb3e59a488e1a993d180113d.yaml
+  - evidence/E-ae26ab2203e8526eae4e391f90ba61d4.yaml
+  sources:
+  - sources/S-084b5f8786b85d97b8605d4bb2dd486a.yaml
+  - sources/S-6694308ce9695cbe94a41f4d0ceabad1.yaml
+  - sources/S-a09592b5403a5d7096cf31ef6d00a099.yaml
+  - sources/S-c1fdc415a0725bc5926be1d619428528.yaml
+  - sources/S-f3dd30e3857e55b69207aa3e3b1efdb4.yaml
+  graph: []
+  questions:
+  - questions/Q-c6c07d01cb6d534cb1e975603877b7c9.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-0417c8e4662a5728aaa6a9e970bbabd1.yaml
+- claims/C-1f13383569625bf696538ed7e83b49b5.yaml
+- claims/C-758aa332431f5fb08ac9a80be4bca09c.yaml
+- claims/C-bb93af027bb251bab4792a627e744ee1.yaml
+- evidence/E-2092a16f9158545da46dd07958bb2aa3.yaml
+- evidence/E-8e5f7753f6b65d8995350de1cc0d06ab.yaml
+- evidence/E-9829f01cfb3e59a488e1a993d180113d.yaml
+- evidence/E-ae26ab2203e8526eae4e391f90ba61d4.yaml
+- questions/Q-c6c07d01cb6d534cb1e975603877b7c9.yaml
+- sources/S-084b5f8786b85d97b8605d4bb2dd486a.yaml
+- sources/S-6694308ce9695cbe94a41f4d0ceabad1.yaml
+- sources/S-a09592b5403a5d7096cf31ef6d00a099.yaml
+- sources/S-c1fdc415a0725bc5926be1d619428528.yaml
+- sources/S-f3dd30e3857e55b69207aa3e3b1efdb4.yaml
+connection_review:
+- considered_claim_ids:
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: A cyclic identity about all endpoints adds a different constraint from the
+    individual minimum estimate.
+  candidate_id: c-band
+- considered_claim_ids:
+  - C-0417c8e4662a5728aaa6a9e970bbabd1
+  - C-bb93af027bb251bab4792a627e744ee1
+  outcome: linked
+  reason: Both the endpoint occupation inequality and the clipped tail bound are used
+    together in this consequence.
+  candidate_id: c-cap
+- considered_claim_ids:
+  - C-2dae6c37d0fe59d197526c199cc258b4
+  outcome: no_justified_connection
+  reason: The older design ranked filters across period ranges. This ranking pertains
+    to truncation alone.
+  candidate_id: c-design
+- considered_claim_ids:
+  - C-2dae6c37d0fe59d197526c199cc258b4
+  - C-1f13383569625bf696538ed7e83b49b5
+  outcome: no_justified_connection
+  reason: The design supplies a computational depth, not a mathematical premise for
+    the inequality.
+  candidate_id: c-tail
+follow_up_gaps: []
+counts:
+  created_claims: 4
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 0
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 87c5196371fe94dca49e79a664bb0ef6a11e0ff169799b9a3edd67d81f17c970
+model_decisions_sha256: db2894193078f5534589e703882fa6d7f510b5cfbd00d91c889b8c79ae33dd55
+admission_decisions:
+  claims:
+    c-design:
+      action: accept
+      reason: The numerical outputs directly support the design comparison.
+    c-band:
+      action: accept
+      reason: Integer endpoint cuts include the additive correction and the finite
+        telescoping identity is exact.
+    c-tail:
+      action: accept
+      reason: The exact arithmetic is included with an independent implementation
+        of the binomial evaluation.
+    c-cap:
+      action: accept
+      reason: The two distinct estimates are joint premises with the unchanged finite
+        certificate.
+  connection_review:
+    c-design:
+      considered_claim_ids:
+      - C-2dae6c37d0fe59d197526c199cc258b4
+      outcome: no_justified_connection
+      reason: The older design ranked filters across period ranges. This ranking pertains
+        to truncation alone.
+    c-band:
+      considered_claim_ids:
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: A cyclic identity about all endpoints adds a different constraint from
+        the individual minimum estimate.
+    c-tail:
+      considered_claim_ids:
+      - C-2dae6c37d0fe59d197526c199cc258b4
+      - c-design
+      outcome: no_justified_connection
+      reason: The design supplies a computational depth, not a mathematical premise
+        for the inequality.
+    c-cap:
+      considered_claim_ids:
+      - c-band
+      - c-tail
+      outcome: linked
+      reason: Both the endpoint occupation inequality and the clipped tail bound are
+        used together in this consequence.
+  follow_up_gaps: []
+edition: 1
