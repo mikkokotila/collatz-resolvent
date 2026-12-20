@@ -1,0 +1,755 @@
+{
+  "schema_version": "1.5",
+  "input_method": "simulation",
+  "created_at": "2026-12-20T21:40:00.418491+00:00",
+  "researcher": "Milfoil",
+  "title": "Collatz divisibility and width | finite controls from turns 188–190 only, excluding general conjectures",
+  "scope": "Collatz divisibility and width | finite controls from turns 188–190 only, excluding general conjectures",
+  "origin": {
+    "mode": "retrospective",
+    "coverage": "partial",
+    "limitations": [
+      "Local model results only. Review the saved receipts and assumptions before reuse.",
+      "The active research state excludes records that exceeded its size limit."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Milfoil thread snapshot with 3 active checks.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Local model results only. Review the saved receipts and assumptions before reuse.",
+      "The active research state excludes records that exceeded its size limit."
+    ],
+    "artifacts": []
+  },
+  "claims": [
+    {
+      "id": "c-218cf9df661409f2ba921938c4ca9ea5",
+      "class": "derived_inference",
+      "statement": "All 81 residues were tested. The unique solution of 128z=4 modulo 81 is 38. The full affine offset gives the same residue.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-218cf9df661409f2ba921938c4ca9ea5"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "fixed={\"modulus\":81,\"multiplier\":47,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls={\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80]}"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "computation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "All 81 residues were tested. The unique solution of 128z=4 modulo 81 is 38. The full affine offset gives the same residue."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-218cf9df661409f2ba921938c4ca9ea5"
+          ],
+          "source_ids": [
+            "s-218cf9df661409f2ba921938c4ca9ea5"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "computation",
+            "inputs": [
+              "fixed = {\"modulus\":81,\"multiplier\":47,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls = {\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80]}"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-34c3fc82790e1707342016362cf67dfd",
+      "class": "derived_inference",
+      "statement": "All 256 residues occur exactly once for step 151 modulo 256, and exactly 151 points wrap on the next step.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-34c3fc82790e1707342016362cf67dfd"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "fixed={\"modulus\":256,\"multiplier\":151,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls={\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255]}"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "computation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "All 256 residues occur exactly once for step 151 modulo 256, and exactly 151 points wrap on the next step."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-34c3fc82790e1707342016362cf67dfd"
+          ],
+          "source_ids": [
+            "s-34c3fc82790e1707342016362cf67dfd"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "computation",
+            "inputs": [
+              "fixed = {\"modulus\":256,\"multiplier\":151,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls = {\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255]}"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-dc2ef9292bdacfe037ef617003b9a3a7",
+      "class": "derived_inference",
+      "statement": "All 64 residues were checked. Exactly x=59 has 17x=43 modulo 64. Direct iteration gives the same singleton for 110110. This finite control checks an anchor identity only.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-dc2ef9292bdacfe037ef617003b9a3a7"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "fixed={\"modulus\":64,\"multiplier\":17,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls={\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63]}"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "computation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "All 64 residues were checked. Exactly x=59 has 17x=43 modulo 64. Direct iteration gives the same singleton for 110110. This finite control checks an anchor identity only."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-dc2ef9292bdacfe037ef617003b9a3a7"
+          ],
+          "source_ids": [
+            "s-dc2ef9292bdacfe037ef617003b9a3a7"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "computation",
+            "inputs": [
+              "fixed = {\"modulus\":64,\"multiplier\":17,\"symbols\":2,\"width\":1,\"word\":0}",
+              "controls = {\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63]}"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-218cf9df661409f2ba921938c4ca9ea5",
+      "kind": "simulation",
+      "summary": "computation simulation of state",
+      "source_ids": [
+        "s-218cf9df661409f2ba921938c4ca9ea5"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation.",
+        "Replay checks the calculation, not the interpretation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-34c3fc82790e1707342016362cf67dfd",
+      "kind": "simulation",
+      "summary": "computation simulation of state",
+      "source_ids": [
+        "s-34c3fc82790e1707342016362cf67dfd"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation.",
+        "Replay checks the calculation, not the interpretation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-dc2ef9292bdacfe037ef617003b9a3a7",
+      "kind": "simulation",
+      "summary": "computation simulation of state",
+      "source_ids": [
+        "s-dc2ef9292bdacfe037ef617003b9a3a7"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation.",
+        "Replay checks the calculation, not the interpretation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s-218cf9df661409f2ba921938c4ca9ea5",
+      "kind": "simulation",
+      "title": "computation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:218cf9df661409f2ba921938c4ca9ea5b5bd14f87d5da2ef6dfa97b0d574114d",
+      "excerpt": "{\"coverage\":{\"budget\":10000,\"cardinalities\":{\"initial\":81},\"coverage\":\"exact\",\"covered_points\":81,\"cutoff_pairs_per_case\":{},\"evaluations\":81,\"exact_evaluations\":81,\"logical_points\":81,\"mode\":\"exact\",\"model_calls_upper_bound\":81,\"seed\":0,\"within_budget\":true},\"covered_points\":81,\"displays\":{\"state\":\"final remainder\"},\"evaluations\":81,\"model_calls\":81,\"omitted_rows\":0,\"remaining_rows\":57,\"roles\":{\"controlled\":[\"initial\"],\"fixed\":[\"modulus\",\"multiplier\",\"symbols\",\"width\",\"word\"],\"uncertain\":[]},\"rows\":[{\"controls\":{\"initial\":0},\"index\":0,\"inputs\":{\"initial\":0},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":0}},\"ticks\":{\"initial\":0}},{\"controls\":{\"initial\":1},\"index\":1,\"inputs\":{\"initial\":1},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":47}},\"ticks\":{\"initial\":1}},{\"controls\":{\"initial\":2},\"index\":2,\"inputs\":{\"initial\":2},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":13}},\"ticks\":{\"initial\":2}},{\"controls\":{\"initial\":3},\"index\":3,\"inputs\":{\"initial\":3},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":60}},\"ticks\":{\"initial\":3}},{\"controls\":{\"initial\":4},\"index\":4,\"inputs\":{\"initial\":4},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":26}},\"ticks\":{\"initial\":4}},{\"controls\":{\"initial\":5},\"index\":5,\"inputs\":{\"initial\":5},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":73}},\"ticks\":{\"initial\":5}},{\"controls\":{\"initial\":6},\"index\":6,\"inputs\":{\"initial\":6},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":39}},\"ticks\":{\"initial\":6}},{\"controls\":{\"initial\":7},\"index\":7,\"inputs\":{\"initial\":7},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":5}},\"ticks\":{\"initial\":7}},{\"controls\":{\"initial\":8},\"index\":8,\"inputs\":{\"initial\":8},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":52}},\"ticks\":{\"initial\":8}},{\"controls\":{\"initial\":9},\"index\":9,\"inputs\":{\"initial\":9},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":18}},\"ticks\":{\"initial\":9}},{\"controls\":{\"initial\":10},\"index\":10,\"inputs\":{\"initial\":10},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":65}},\"ticks\":{\"initial\":10}},{\"controls\":{\"initial\":11},\"index\":11,\"inputs\":{\"initial\":11},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":31}},\"ticks\":{\"initial\":11}},{\"controls\":{\"initial\":12},\"index\":12,\"inputs\":{\"initial\":12},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":78}},\"ticks\":{\"initial\":12}},{\"controls\":{\"initial\":13},\"index\":13,\"inputs\":{\"initial\":13},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":44}},\"ticks\":{\"initial\":13}},{\"controls\":{\"initial\":14},\"index\":14,\"inputs\":{\"initial\":14},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":10}},\"ticks\":{\"initial\":14}},{\"controls\":{\"initial\":15},\"index\":15,\"inputs\":{\"initial\":15},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":57}},\"ticks\":{\"initial\":15}},{\"controls\":{\"initial\":16},\"index\":16,\"inputs\":{\"initial\":16},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":23}},\"ticks\":{\"initial\":16}},{\"controls\":{\"initial\":17},\"index\":17,\"inputs\":{\"initial\":17},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":70}},\"ticks\":{\"initial\":17}},{\"controls\":{\"initial\":18},\"index\":18,\"inputs\":{\"initial\":18},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":36}},\"ticks\":{\"initial\":18}},{\"controls\":{\"initial\":19},\"index\":19,\"inputs\":{\"initial\":19},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":2}},\"ticks\":{\"initial\":19}},{\"controls\":{\"initial\":20},\"index\":20,\"inputs\":{\"initial\":20},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":49}},\"ticks\":{\"initial\":20}},{\"controls\":{\"initial\":21},\"index\":21,\"inputs\":{\"initial\":21},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":15}},\"ticks\":{\"initial\":21}},{\"controls\":{\"initial\":22},\"index\":22,\"inputs\":{\"initial\":22},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":62}},\"ticks\":{\"initial\":22}},{\"controls\":{\"initial\":23},\"index\":23,\"inputs\":{\"initial\":23},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":28}},\"ticks\":{\"initial\":23}}],\"run_id\":\"sha256:dbc2c8304bba65965095d60fac4f91004b259989e58558cdd59f540374070259\",\"surfaces\":{\"baseline\":{\"boundaries\":[],\"boundary_count\":null,\"count\":81,\"effect_basis\":\"first_to_last_at_first_point\",\"hits\":null,\"interactions\":[],\"minimum_region_size\":null,\"near_target\":{},\"observed_cutoffs\":{\"state\":{\"count\":81,\"levels\":[{\"hits\":1,\"threshold\":80},{\"hits\":2,\"threshold\":79},{\"hits\":3,\"threshold\":78},{\"hits\":4,\"threshold\":77},{\"hits\":5,\"threshold\":76},{\"hits\":6,\"threshold\":75},{\"hits\":7,\"threshold\":74},{\"hits\":8,\"threshold\":73},{\"hits\":9,\"threshold\":72},{\"hits\":10,\"threshold\":71},{\"hits\":11,\"threshold\":70},{\"hits\":12,\"threshold\":69},{\"hits\":13,\"threshold\":68},{\"hits\":14,\"threshold\":67},{\"hits\":15,\"threshold\":66},{\"hits\":16,\"threshold\":65},{\"hits\":17,\"threshold\":64},{\"hits\":18,\"threshold\":63},{\"hits\":19,\"threshold\":62},{\"hits\":20,\"threshold\":61},{\"hits\":21,\"threshold\":60},{\"hits\":22,\"threshold\":59},{\"hits\":23,\"threshold\":58},{\"hits\":24,\"threshold\":57},{\"hits\":25,\"threshold\":56},{\"hits\":26,\"threshold\":55},{\"hits\":27,\"threshold\":54},{\"hits\":28,\"threshold\":53},{\"hits\":29,\"threshold\":52},{\"hits\":30,\"threshold\":51},{\"hits\":31,\"threshold\":50},{\"hits\":32,\"threshold\":49},{\"hits\":33,\"threshold\":48},{\"hits\":34,\"threshold\":47},{\"hits\":35,\"threshold\":46},{\"hits\":36,\"threshold\":45},{\"hits\":37,\"threshold\":44},{\"hits\":38,\"threshold\":43},{\"hits\":39,\"threshold\":42},{\"hits\":40,\"threshold\":41},{\"hits\":41,\"threshold\":40},{\"hits\":42,\"threshold\":39},{\"hits\":43,\"threshold\":38},{\"hits\":44,\"threshold\":37},{\"hits\":45,\"threshold\":36},{\"hits\":46,\"threshold\":35},{\"hits\":47,\"threshold\":34},{\"hits\":48,\"threshold\":33},{\"hits\":49,\"threshold\":32},{\"hits\":50,\"threshold\":31},{\"hits\":51,\"threshold\":30},{\"hits\":52,\"threshold\":29},{\"hits\":53,\"threshold\":28},{\"hits\":54,\"threshold\":27},{\"hits\":55,\"threshold\":26},{\"hits\":56,\"threshold\":25},{\"hits\":57,\"threshold\":24},{\"hits\":58,\"threshold\":23},{\"hits\":59,\"threshold\":22},{\"hits\":60,\"threshold\":21},{\"hits\":61,\"threshold\":20},{\"hits\":62,\"threshold\":19},{\"hits\":63,\"threshold\":18},{\"hits\":64,\"threshold\":17},{\"hits\":65,\"threshold\":16},{\"hits\":66,\"threshold\":15},{\"hits\":67,\"threshold\":14},{\"hits\":68,\"threshold\":13},{\"hits\":69,\"threshold\":12},{\"hits\":70,\"threshold\":11},{\"hits\":71,\"threshold\":10},{\"hits\":72,\"threshold\":9},{\"hits\":73,\"threshold\":8},{\"hits\":74,\"threshold\":7},{\"hits\":75,\"threshold\":6},{\"hits\":76,\"threshold\":5},{\"hits\":77,\"threshold\":4},{\"hits\":78,\"threshold\":3},{\"hits\":79,\"threshold\":2},{\"hits\":80,\"threshold\":1},{\"hits\":81,\"threshold\":0}],\"omitted\":0}},\"omitted_pairs\":0,\"ranges\":{\"state\":{\"max\":{\"controls\":{\"initial\":31},\"index\":31,\"value\":80},\"min\":{\"controls\":{\"initial\":0},\"index\":0,\"value\":0}}},\"reference\":{\"controls\":{\"initial\":0},\"index\":0},\"region_count\":null,\"regions\":[],\"scan_axis\":null,\"scan_basis\":null,\"sensitivity\":{\"initial\":{\"delta\":{\"state\":34},\"from\":0,\"to\":80}},\"trend_axis\":\"initial\",\"trends\":{\"state\":{\"falls\":46,\"reversals\":67,\"rises\":34,\"ties\":0}}}}}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-34c3fc82790e1707342016362cf67dfd",
+      "kind": "simulation",
+      "title": "computation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:34c3fc82790e1707342016362cf67dfd49ea979b4bf7c2a8f967f072a64a2153",
+      "excerpt": "{\"coverage\":{\"budget\":10000,\"cardinalities\":{\"initial\":256},\"coverage\":\"exact\",\"covered_points\":256,\"cutoff_pairs_per_case\":{},\"evaluations\":256,\"exact_evaluations\":256,\"logical_points\":256,\"mode\":\"exact\",\"model_calls_upper_bound\":256,\"seed\":0,\"within_budget\":true},\"covered_points\":256,\"displays\":{\"state\":\"final remainder\"},\"evaluations\":256,\"model_calls\":256,\"omitted_rows\":0,\"remaining_rows\":232,\"roles\":{\"controlled\":[\"initial\"],\"fixed\":[\"modulus\",\"multiplier\",\"symbols\",\"width\",\"word\"],\"uncertain\":[]},\"rows\":[{\"controls\":{\"initial\":0},\"index\":0,\"inputs\":{\"initial\":0},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":0}},\"ticks\":{\"initial\":0}},{\"controls\":{\"initial\":1},\"index\":1,\"inputs\":{\"initial\":1},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":151}},\"ticks\":{\"initial\":1}},{\"controls\":{\"initial\":2},\"index\":2,\"inputs\":{\"initial\":2},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":46}},\"ticks\":{\"initial\":2}},{\"controls\":{\"initial\":3},\"index\":3,\"inputs\":{\"initial\":3},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":197}},\"ticks\":{\"initial\":3}},{\"controls\":{\"initial\":4},\"index\":4,\"inputs\":{\"initial\":4},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":92}},\"ticks\":{\"initial\":4}},{\"controls\":{\"initial\":5},\"index\":5,\"inputs\":{\"initial\":5},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":243}},\"ticks\":{\"initial\":5}},{\"controls\":{\"initial\":6},\"index\":6,\"inputs\":{\"initial\":6},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":138}},\"ticks\":{\"initial\":6}},{\"controls\":{\"initial\":7},\"index\":7,\"inputs\":{\"initial\":7},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":33}},\"ticks\":{\"initial\":7}},{\"controls\":{\"initial\":8},\"index\":8,\"inputs\":{\"initial\":8},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":184}},\"ticks\":{\"initial\":8}},{\"controls\":{\"initial\":9},\"index\":9,\"inputs\":{\"initial\":9},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":79}},\"ticks\":{\"initial\":9}},{\"controls\":{\"initial\":10},\"index\":10,\"inputs\":{\"initial\":10},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":230}},\"ticks\":{\"initial\":10}},{\"controls\":{\"initial\":11},\"index\":11,\"inputs\":{\"initial\":11},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":125}},\"ticks\":{\"initial\":11}},{\"controls\":{\"initial\":12},\"index\":12,\"inputs\":{\"initial\":12},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":20}},\"ticks\":{\"initial\":12}},{\"controls\":{\"initial\":13},\"index\":13,\"inputs\":{\"initial\":13},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":171}},\"ticks\":{\"initial\":13}},{\"controls\":{\"initial\":14},\"index\":14,\"inputs\":{\"initial\":14},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":66}},\"ticks\":{\"initial\":14}},{\"controls\":{\"initial\":15},\"index\":15,\"inputs\":{\"initial\":15},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":217}},\"ticks\":{\"initial\":15}},{\"controls\":{\"initial\":16},\"index\":16,\"inputs\":{\"initial\":16},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":112}},\"ticks\":{\"initial\":16}},{\"controls\":{\"initial\":17},\"index\":17,\"inputs\":{\"initial\":17},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":7}},\"ticks\":{\"initial\":17}},{\"controls\":{\"initial\":18},\"index\":18,\"inputs\":{\"initial\":18},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":158}},\"ticks\":{\"initial\":18}},{\"controls\":{\"initial\":19},\"index\":19,\"inputs\":{\"initial\":19},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":53}},\"ticks\":{\"initial\":19}},{\"controls\":{\"initial\":20},\"index\":20,\"inputs\":{\"initial\":20},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":204}},\"ticks\":{\"initial\":20}},{\"controls\":{\"initial\":21},\"index\":21,\"inputs\":{\"initial\":21},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":99}},\"ticks\":{\"initial\":21}},{\"controls\":{\"initial\":22},\"index\":22,\"inputs\":{\"initial\":22},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":250}},\"ticks\":{\"initial\":22}},{\"controls\":{\"initial\":23},\"index\":23,\"inputs\":{\"initial\":23},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":145}},\"ticks\":{\"initial\":23}}],\"run_id\":\"sha256:df91c0eb8c218f422e195cf1a58c977ad6bc4ff57178486f449ee1037c6dd0ef\",\"surfaces\":{\"baseline\":{\"boundaries\":[],\"boundary_count\":null,\"count\":256,\"effect_basis\":\"first_to_last_at_first_point\",\"hits\":null,\"interactions\":[],\"minimum_region_size\":null,\"near_target\":{},\"observed_cutoffs\":{\"state\":{\"count\":256,\"levels\":[{\"hits\":1,\"threshold\":255},{\"hits\":2,\"threshold\":254},{\"hits\":3,\"threshold\":253},{\"hits\":4,\"threshold\":252},{\"hits\":5,\"threshold\":251},{\"hits\":6,\"threshold\":250},{\"hits\":7,\"threshold\":249},{\"hits\":8,\"threshold\":248},{\"hits\":9,\"threshold\":247},{\"hits\":10,\"threshold\":246},{\"hits\":11,\"threshold\":245},{\"hits\":12,\"threshold\":244},{\"hits\":13,\"threshold\":243},{\"hits\":14,\"threshold\":242},{\"hits\":15,\"threshold\":241},{\"hits\":16,\"threshold\":240},{\"hits\":17,\"threshold\":239},{\"hits\":18,\"threshold\":238},{\"hits\":19,\"threshold\":237},{\"hits\":20,\"threshold\":236},{\"hits\":21,\"threshold\":235},{\"hits\":22,\"threshold\":234},{\"hits\":23,\"threshold\":233},{\"hits\":24,\"threshold\":232},{\"hits\":25,\"threshold\":231},{\"hits\":26,\"threshold\":230},{\"hits\":27,\"threshold\":229},{\"hits\":28,\"threshold\":228},{\"hits\":29,\"threshold\":227},{\"hits\":30,\"threshold\":226},{\"hits\":31,\"threshold\":225},{\"hits\":32,\"threshold\":224},{\"hits\":33,\"threshold\":223},{\"hits\":34,\"threshold\":222},{\"hits\":35,\"threshold\":221},{\"hits\":36,\"threshold\":220},{\"hits\":37,\"threshold\":219},{\"hits\":38,\"threshold\":218},{\"hits\":39,\"threshold\":217},{\"hits\":40,\"threshold\":216},{\"hits\":41,\"threshold\":215},{\"hits\":42,\"threshold\":214},{\"hits\":43,\"threshold\":213},{\"hits\":44,\"threshold\":212},{\"hits\":45,\"threshold\":211},{\"hits\":46,\"threshold\":210},{\"hits\":47,\"threshold\":209},{\"hits\":48,\"threshold\":208},{\"hits\":49,\"threshold\":207},{\"hits\":50,\"threshold\":206},{\"hits\":51,\"threshold\":205},{\"hits\":52,\"threshold\":204},{\"hits\":53,\"threshold\":203},{\"hits\":54,\"threshold\":202},{\"hits\":55,\"threshold\":201},{\"hits\":56,\"threshold\":200},{\"hits\":57,\"threshold\":199},{\"hits\":58,\"threshold\":198},{\"hits\":59,\"threshold\":197},{\"hits\":60,\"threshold\":196},{\"hits\":61,\"threshold\":195},{\"hits\":62,\"threshold\":194},{\"hits\":63,\"threshold\":193},{\"hits\":64,\"threshold\":192},{\"hits\":65,\"threshold\":191},{\"hits\":66,\"threshold\":190},{\"hits\":67,\"threshold\":189},{\"hits\":68,\"threshold\":188},{\"hits\":69,\"threshold\":187},{\"hits\":70,\"threshold\":186},{\"hits\":71,\"threshold\":185},{\"hits\":72,\"threshold\":184},{\"hits\":73,\"threshold\":183},{\"hits\":74,\"threshold\":182},{\"hits\":75,\"threshold\":181},{\"hits\":76,\"threshold\":180},{\"hits\":77,\"threshold\":179},{\"hits\":78,\"threshold\":178},{\"hits\":79,\"threshold\":177},{\"hits\":80,\"threshold\":176},{\"hits\":81,\"threshold\":175},{\"hits\":82,\"threshold\":174},{\"hits\":83,\"threshold\":173},{\"hits\":84,\"threshold\":172},{\"hits\":85,\"threshold\":171},{\"hits\":86,\"threshold\":170},{\"hits\":87,\"threshold\":169},{\"hits\":88,\"threshold\":168},{\"hits\":89,\"threshold\":167},{\"hits\":90,\"threshold\":166},{\"hits\":91,\"threshold\":165},{\"hits\":92,\"threshold\":164},{\"hits\":93,\"threshold\":163},{\"hits\":94,\"threshold\":162},{\"hits\":95,\"threshold\":161},{\"hits\":96,\"threshold\":160},{\"hits\":97,\"threshold\":159},{\"hits\":98,\"threshold\":158},{\"hits\":99,\"threshold\":157},{\"hits\":100,\"threshold\":156},{\"hits\":101,\"threshold\":155},{\"hits\":102,\"threshold\":154},{\"hits\":103,\"threshold\":153},{\"hits\":104,\"threshold\":152},{\"hits\":105,\"threshold\":151},{\"hits\":106,\"threshold\":150},{\"hits\":107,\"threshold\":149},{\"hits\":108,\"threshold\":148},{\"hits\":109,\"threshold\":147},{\"hits\":110,\"threshold\":146},{\"hits\":111,\"threshold\":145},{\"hits\":112,\"threshold\":144},{\"hits\":113,\"threshold\":143},{\"hits\":114,\"threshold\":142},{\"hits\":115,\"threshold\":141},{\"hits\":116,\"threshold\":140},{\"hits\":117,\"threshold\":139},{\"hits\":118,\"threshold\":138},{\"hits\":119,\"threshold\":137},{\"hits\":120,\"threshold\":136},{\"hits\":121,\"threshold\":135},{\"hits\":122,\"threshold\":134},{\"hits\":123,\"threshold\":133},{\"hits\":124,\"threshold\":132},{\"hits\":125,\"threshold\":131},{\"hits\":126,\"threshold\":130},{\"hits\":127,\"threshold\":129},{\"hits\":128,\"threshold\":128},{\"hits\":129,\"threshold\":127},{\"hits\":130,\"threshold\":126},{\"hits\":131,\"threshold\":125},{\"hits\":132,\"threshold\":124},{\"hits\":133,\"threshold\":123},{\"hits\":134,\"threshold\":122},{\"hits\":135,\"threshold\":121},{\"hits\":136,\"threshold\":120},{\"hits\":137,\"threshold\":119},{\"hits\":138,\"threshold\":118},{\"hits\":139,\"threshold\":117},{\"hits\":140,\"threshold\":116},{\"hits\":141,\"threshold\":115},{\"hits\":142,\"threshold\":114},{\"hits\":143,\"threshold\":113},{\"hits\":144,\"threshold\":112},{\"hits\":145,\"threshold\":111},{\"hits\":146,\"threshold\":110},{\"hits\":147,\"threshold\":109},{\"hits\":148,\"threshold\":108},{\"hits\":149,\"threshold\":107},{\"hits\":150,\"threshold\":106},{\"hits\":151,\"threshold\":105},{\"hits\":152,\"threshold\":104},{\"hits\":153,\"threshold\":103},{\"hits\":154,\"threshold\":102},{\"hits\":155,\"threshold\":101},{\"hits\":156,\"threshold\":100},{\"hits\":157,\"threshold\":99},{\"hits\":158,\"threshold\":98},{\"hits\":159,\"threshold\":97},{\"hits\":160,\"threshold\":96},{\"hits\":161,\"threshold\":95},{\"hits\":162,\"threshold\":94},{\"hits\":163,\"threshold\":93},{\"hits\":164,\"threshold\":92},{\"hits\":165,\"threshold\":91},{\"hits\":166,\"threshold\":90},{\"hits\":167,\"threshold\":89},{\"hits\":168,\"threshold\":88},{\"hits\":169,\"threshold\":87},{\"hits\":170,\"threshold\":86},{\"hits\":171,\"threshold\":85},{\"hits\":172,\"threshold\":84},{\"hits\":173,\"threshold\":83},{\"hits\":174,\"threshold\":82},{\"hits\":175,\"threshold\":81},{\"hits\":176,\"threshold\":80},{\"hits\":177,\"threshold\":79},{\"hits\":178,\"threshold\":78},{\"hits\":179,\"threshold\":77},{\"hits\":180,\"threshold\":76},{\"hits\":181,\"threshold\":75},{\"hits\":182,\"threshold\":74},{\"hits\":183,\"threshold\":73},{\"hits\":184,\"threshold\":72},{\"hits\":185,\"threshold\":71},{\"hits\":186,\"threshold\":70},{\"hits\":187,\"threshold\":69},{\"hits\":188,\"threshold\":68},{\"hits\":189,\"threshold\":67},{\"hits\":190,\"threshold\":66},{\"hits\":191,\"threshold\":65},{\"hits\":192,\"threshold\":64},{\"hits\":193,\"threshold\":63},{\"hits\":194,\"threshold\":62},{\"hits\":195,\"threshold\":61},{\"hits\":196,\"threshold\":60},{\"hits\":197,\"threshold\":59},{\"hits\":198,\"threshold\":58},{\"hits\":199,\"threshold\":57},{\"hits\":200,\"threshold\":56},{\"hits\":201,\"threshold\":55},{\"hits\":202,\"threshold\":54},{\"hits\":203,\"threshold\":53},{\"hits\":204,\"threshold\":52},{\"hits\":205,\"threshold\":51},{\"hits\":206,\"threshold\":50},{\"hits\":207,\"threshold\":49},{\"hits\":208,\"threshold\":48},{\"hits\":209,\"threshold\":47},{\"hits\":210,\"threshold\":46},{\"hits\":211,\"threshold\":45},{\"hits\":212,\"threshold\":44},{\"hits\":213,\"threshold\":43},{\"hits\":214,\"threshold\":42},{\"hits\":215,\"threshold\":41},{\"hits\":216,\"threshold\":40},{\"hits\":217,\"threshold\":39},{\"hits\":218,\"threshold\":38},{\"hits\":219,\"threshold\":37},{\"hits\":220,\"threshold\":36},{\"hits\":221,\"threshold\":35},{\"hits\":222,\"threshold\":34},{\"hits\":223,\"threshold\":33},{\"hits\":224,\"threshold\":32},{\"hits\":225,\"threshold\":31},{\"hits\":226,\"threshold\":30},{\"hits\":227,\"threshold\":29},{\"hits\":228,\"threshold\":28},{\"hits\":229,\"threshold\":27},{\"hits\":230,\"threshold\":26},{\"hits\":231,\"threshold\":25},{\"hits\":232,\"threshold\":24},{\"hits\":233,\"threshold\":23},{\"hits\":234,\"threshold\":22},{\"hits\":235,\"threshold\":21},{\"hits\":236,\"threshold\":20},{\"hits\":237,\"threshold\":19},{\"hits\":238,\"threshold\":18},{\"hits\":239,\"threshold\":17},{\"hits\":240,\"threshold\":16},{\"hits\":241,\"threshold\":15},{\"hits\":242,\"threshold\":14},{\"hits\":243,\"threshold\":13},{\"hits\":244,\"threshold\":12},{\"hits\":245,\"threshold\":11},{\"hits\":246,\"threshold\":10},{\"hits\":247,\"threshold\":9},{\"hits\":248,\"threshold\":8},{\"hits\":249,\"threshold\":7},{\"hits\":250,\"threshold\":6},{\"hits\":251,\"threshold\":5},{\"hits\":252,\"threshold\":4},{\"hits\":253,\"threshold\":3},{\"hits\":254,\"threshold\":2},{\"hits\":255,\"threshold\":1},{\"hits\":256,\"threshold\":0}],\"omitted\":0}},\"omitted_pairs\":0,\"ranges\":{\"state\":{\"max\":{\"controls\":{\"initial\":217},\"index\":217,\"value\":255},\"min\":{\"controls\":{\"initial\":0},\"index\":0,\"value\":0}}},\"reference\":{\"controls\":{\"initial\":0},\"index\":0},\"region_count\":null,\"regions\":[],\"scan_axis\":null,\"scan_basis\":null,\"sensitivity\":{\"initial\":{\"delta\":{\"state\":105},\"from\":0,\"to\":255}},\"trend_axis\":\"initial\",\"trends\":{\"state\":{\"falls\":150,\"reversals\":209,\"rises\":105,\"ties\":0}}}}}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-dc2ef9292bdacfe037ef617003b9a3a7",
+      "kind": "simulation",
+      "title": "computation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:dc2ef9292bdacfe037ef617003b9a3a74e45a75a9e9f2b27a3b59ff03c7f2e32",
+      "excerpt": "{\"coverage\":{\"budget\":10000,\"cardinalities\":{\"initial\":64},\"coverage\":\"exact\",\"covered_points\":64,\"cutoff_pairs_per_case\":{},\"evaluations\":64,\"exact_evaluations\":64,\"logical_points\":64,\"mode\":\"exact\",\"model_calls_upper_bound\":64,\"seed\":0,\"within_budget\":true},\"covered_points\":64,\"displays\":{\"state\":\"final remainder\"},\"evaluations\":64,\"model_calls\":64,\"omitted_rows\":0,\"remaining_rows\":40,\"roles\":{\"controlled\":[\"initial\"],\"fixed\":[\"modulus\",\"multiplier\",\"symbols\",\"width\",\"word\"],\"uncertain\":[]},\"rows\":[{\"controls\":{\"initial\":0},\"index\":0,\"inputs\":{\"initial\":0},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":0}},\"ticks\":{\"initial\":0}},{\"controls\":{\"initial\":1},\"index\":1,\"inputs\":{\"initial\":1},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":17}},\"ticks\":{\"initial\":1}},{\"controls\":{\"initial\":2},\"index\":2,\"inputs\":{\"initial\":2},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":34}},\"ticks\":{\"initial\":2}},{\"controls\":{\"initial\":3},\"index\":3,\"inputs\":{\"initial\":3},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":51}},\"ticks\":{\"initial\":3}},{\"controls\":{\"initial\":4},\"index\":4,\"inputs\":{\"initial\":4},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":4}},\"ticks\":{\"initial\":4}},{\"controls\":{\"initial\":5},\"index\":5,\"inputs\":{\"initial\":5},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":21}},\"ticks\":{\"initial\":5}},{\"controls\":{\"initial\":6},\"index\":6,\"inputs\":{\"initial\":6},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":38}},\"ticks\":{\"initial\":6}},{\"controls\":{\"initial\":7},\"index\":7,\"inputs\":{\"initial\":7},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":55}},\"ticks\":{\"initial\":7}},{\"controls\":{\"initial\":8},\"index\":8,\"inputs\":{\"initial\":8},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":8}},\"ticks\":{\"initial\":8}},{\"controls\":{\"initial\":9},\"index\":9,\"inputs\":{\"initial\":9},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":25}},\"ticks\":{\"initial\":9}},{\"controls\":{\"initial\":10},\"index\":10,\"inputs\":{\"initial\":10},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":42}},\"ticks\":{\"initial\":10}},{\"controls\":{\"initial\":11},\"index\":11,\"inputs\":{\"initial\":11},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":59}},\"ticks\":{\"initial\":11}},{\"controls\":{\"initial\":12},\"index\":12,\"inputs\":{\"initial\":12},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":12}},\"ticks\":{\"initial\":12}},{\"controls\":{\"initial\":13},\"index\":13,\"inputs\":{\"initial\":13},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":29}},\"ticks\":{\"initial\":13}},{\"controls\":{\"initial\":14},\"index\":14,\"inputs\":{\"initial\":14},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":46}},\"ticks\":{\"initial\":14}},{\"controls\":{\"initial\":15},\"index\":15,\"inputs\":{\"initial\":15},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":63}},\"ticks\":{\"initial\":15}},{\"controls\":{\"initial\":16},\"index\":16,\"inputs\":{\"initial\":16},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":16}},\"ticks\":{\"initial\":16}},{\"controls\":{\"initial\":17},\"index\":17,\"inputs\":{\"initial\":17},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":33}},\"ticks\":{\"initial\":17}},{\"controls\":{\"initial\":18},\"index\":18,\"inputs\":{\"initial\":18},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":50}},\"ticks\":{\"initial\":18}},{\"controls\":{\"initial\":19},\"index\":19,\"inputs\":{\"initial\":19},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":3}},\"ticks\":{\"initial\":19}},{\"controls\":{\"initial\":20},\"index\":20,\"inputs\":{\"initial\":20},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":20}},\"ticks\":{\"initial\":20}},{\"controls\":{\"initial\":21},\"index\":21,\"inputs\":{\"initial\":21},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":37}},\"ticks\":{\"initial\":21}},{\"controls\":{\"initial\":22},\"index\":22,\"inputs\":{\"initial\":22},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":54}},\"ticks\":{\"initial\":22}},{\"controls\":{\"initial\":23},\"index\":23,\"inputs\":{\"initial\":23},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":7}},\"ticks\":{\"initial\":23}}],\"run_id\":\"sha256:acce6e767042ba732d973db03b421f8d9c7b8cd91212506b2be3e202d8620b23\",\"surfaces\":{\"baseline\":{\"boundaries\":[],\"boundary_count\":null,\"count\":64,\"effect_basis\":\"first_to_last_at_first_point\",\"hits\":null,\"interactions\":[],\"minimum_region_size\":null,\"near_target\":{},\"observed_cutoffs\":{\"state\":{\"count\":64,\"levels\":[{\"hits\":1,\"threshold\":63},{\"hits\":2,\"threshold\":62},{\"hits\":3,\"threshold\":61},{\"hits\":4,\"threshold\":60},{\"hits\":5,\"threshold\":59},{\"hits\":6,\"threshold\":58},{\"hits\":7,\"threshold\":57},{\"hits\":8,\"threshold\":56},{\"hits\":9,\"threshold\":55},{\"hits\":10,\"threshold\":54},{\"hits\":11,\"threshold\":53},{\"hits\":12,\"threshold\":52},{\"hits\":13,\"threshold\":51},{\"hits\":14,\"threshold\":50},{\"hits\":15,\"threshold\":49},{\"hits\":16,\"threshold\":48},{\"hits\":17,\"threshold\":47},{\"hits\":18,\"threshold\":46},{\"hits\":19,\"threshold\":45},{\"hits\":20,\"threshold\":44},{\"hits\":21,\"threshold\":43},{\"hits\":22,\"threshold\":42},{\"hits\":23,\"threshold\":41},{\"hits\":24,\"threshold\":40},{\"hits\":25,\"threshold\":39},{\"hits\":26,\"threshold\":38},{\"hits\":27,\"threshold\":37},{\"hits\":28,\"threshold\":36},{\"hits\":29,\"threshold\":35},{\"hits\":30,\"threshold\":34},{\"hits\":31,\"threshold\":33},{\"hits\":32,\"threshold\":32},{\"hits\":33,\"threshold\":31},{\"hits\":34,\"threshold\":30},{\"hits\":35,\"threshold\":29},{\"hits\":36,\"threshold\":28},{\"hits\":37,\"threshold\":27},{\"hits\":38,\"threshold\":26},{\"hits\":39,\"threshold\":25},{\"hits\":40,\"threshold\":24},{\"hits\":41,\"threshold\":23},{\"hits\":42,\"threshold\":22},{\"hits\":43,\"threshold\":21},{\"hits\":44,\"threshold\":20},{\"hits\":45,\"threshold\":19},{\"hits\":46,\"threshold\":18},{\"hits\":47,\"threshold\":17},{\"hits\":48,\"threshold\":16},{\"hits\":49,\"threshold\":15},{\"hits\":50,\"threshold\":14},{\"hits\":51,\"threshold\":13},{\"hits\":52,\"threshold\":12},{\"hits\":53,\"threshold\":11},{\"hits\":54,\"threshold\":10},{\"hits\":55,\"threshold\":9},{\"hits\":56,\"threshold\":8},{\"hits\":57,\"threshold\":7},{\"hits\":58,\"threshold\":6},{\"hits\":59,\"threshold\":5},{\"hits\":60,\"threshold\":4},{\"hits\":61,\"threshold\":3},{\"hits\":62,\"threshold\":2},{\"hits\":63,\"threshold\":1},{\"hits\":64,\"threshold\":0}],\"omitted\":0}},\"omitted_pairs\":0,\"ranges\":{\"state\":{\"max\":{\"controls\":{\"initial\":15},\"index\":15,\"value\":63},\"min\":{\"controls\":{\"initial\":0},\"index\":0,\"value\":0}}},\"reference\":{\"controls\":{\"initial\":0},\"index\":0},\"region_count\":null,\"regions\":[],\"scan_axis\":null,\"scan_basis\":null,\"sensitivity\":{\"initial\":{\"delta\":{\"state\":47},\"from\":0,\"to\":63}},\"trend_axis\":\"initial\",\"trends\":{\"state\":{\"falls\":16,\"reversals\":32,\"rises\":47,\"ties\":0}}}}}",
+      "access": "inspected"
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "next",
+      "question": "Which constraints on division patterns persist for arbitrary least odd periods?",
+      "claim_ids": []
+    }
+  ],
+  "handoff": {
+    "summary": "Milfoil thread snapshot with 3 active checks.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Which constraints on division patterns persist for arbitrary least odd periods?"
+    ]
+  },
+  "method_metadata": {
+    "spec_id": "milfoil/inquiry",
+    "spec_version": "v1",
+    "run_id": "sha256:196d1fb74a548d952506b6e7e9411e801bc9eada068e7624a426ed78a3934733",
+    "parameters": {
+      "sha256:dc2ef9292bdacfe037ef617003b9a3a74e45a75a9e9f2b27a3b59ff03c7f2e32": {
+        "action": "run",
+        "document": {
+          "controls": {
+            "initial": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63
+            ]
+          },
+          "displays": [
+            "state"
+          ],
+          "fixed": {
+            "modulus": 64,
+            "multiplier": 17,
+            "symbols": 2,
+            "width": 1,
+            "word": 0
+          },
+          "model": "computation",
+          "question": "Which initial residues x modulo 64 have 17x equal to 43 modulo 64, so that the shortcut parity word is 110110?",
+          "stated": true,
+          "sweep": {
+            "mode": "exact",
+            "retain": 64
+          },
+          "version": "milfoil/experiment/v1"
+        },
+        "operation": "experiment",
+        "version": "milfoil/v1"
+      },
+      "sha256:34c3fc82790e1707342016362cf67dfd49ea979b4bf7c2a8f967f072a64a2153": {
+        "action": "run",
+        "document": {
+          "controls": {
+            "initial": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155,
+              156,
+              157,
+              158,
+              159,
+              160,
+              161,
+              162,
+              163,
+              164,
+              165,
+              166,
+              167,
+              168,
+              169,
+              170,
+              171,
+              172,
+              173,
+              174,
+              175,
+              176,
+              177,
+              178,
+              179,
+              180,
+              181,
+              182,
+              183,
+              184,
+              185,
+              186,
+              187,
+              188,
+              189,
+              190,
+              191,
+              192,
+              193,
+              194,
+              195,
+              196,
+              197,
+              198,
+              199,
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208,
+              209,
+              210,
+              211,
+              212,
+              213,
+              214,
+              215,
+              216,
+              217,
+              218,
+              219,
+              220,
+              221,
+              222,
+              223,
+              224,
+              225,
+              226,
+              227,
+              228,
+              229,
+              230,
+              231,
+              232,
+              233,
+              234,
+              235,
+              236,
+              237,
+              238,
+              239,
+              240,
+              241,
+              242,
+              243,
+              244,
+              245,
+              246,
+              247,
+              248,
+              249,
+              250,
+              251,
+              252,
+              253,
+              254,
+              255
+            ]
+          },
+          "displays": [
+            "state"
+          ],
+          "fixed": {
+            "modulus": 256,
+            "multiplier": 151,
+            "symbols": 2,
+            "width": 1,
+            "word": 0
+          },
+          "model": "computation",
+          "question": "Which phases occur on the length 256 comparison grid?",
+          "stated": true,
+          "sweep": {
+            "mode": "exact",
+            "retain": 256
+          },
+          "version": "milfoil/experiment/v1"
+        },
+        "operation": "experiment",
+        "version": "milfoil/v1"
+      },
+      "sha256:218cf9df661409f2ba921938c4ca9ea5b5bd14f87d5da2ef6dfa97b0d574114d": {
+        "action": "run",
+        "document": {
+          "controls": {
+            "initial": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80
+            ]
+          },
+          "displays": [
+            "state"
+          ],
+          "fixed": {
+            "modulus": 81,
+            "multiplier": 47,
+            "symbols": 2,
+            "width": 1,
+            "word": 0
+          },
+          "model": "computation",
+          "question": "Which residues z modulo 81 satisfy the necessary suffix condition 128z=4 modulo 81 for divisions 2,2,2,7?",
+          "stated": true,
+          "sweep": {
+            "mode": "exact",
+            "retain": 81
+          },
+          "version": "milfoil/experiment/v1"
+        },
+        "operation": "experiment",
+        "version": "milfoil/v1"
+      }
+    },
+    "thread": "3e0b18990d9eaf162c406f3d"
+  },
+  "id": "RUN-12663b11d63218b82320378d44835ed1"
+}

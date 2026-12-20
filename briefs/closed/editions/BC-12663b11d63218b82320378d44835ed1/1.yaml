@@ -1,0 +1,126 @@
+schema_version: '1.3'
+id: BC-12663b11d63218b82320378d44835ed1
+submission_id: RUN-12663b11d63218b82320378d44835ed1
+input_method: simulation
+submission_sha256: e29821eb3968e9ef2f4f0c6cf445e28fd276ffc76dc27f9fdb1c13d12da24506
+completed_at: '2026-12-20T22:06:38.731998Z'
+claim_dispositions:
+- candidate_id: c-218cf9df661409f2ba921938c4ca9ea5
+  disposition: created
+  claim_id: C-12d169ec36c65634bc9f2f0933030f0a
+  reason: The offset 175 is congruent to 64 times 4 modulo 81. Cancelling 64 in 8192z
+    = 175 modulo 81 gives the reported equation and unique residue 38.
+- candidate_id: c-34c3fc82790e1707342016362cf67dfd
+  disposition: created
+  claim_id: C-62721167d9ec51bc8a867f67de838c4f
+  reason: Coprimality yields a permutation and counting endpoints at least 105 gives
+    151 wraps. This is a grid check only.
+- candidate_id: c-dc2ef9292bdacfe037ef617003b9a3a7
+  disposition: created
+  claim_id: C-13902bbd6eea5613a23b294327d148e6
+  reason: Enumeration of six shortcut parities and the linear congruence both give
+    the singleton 59.
+created:
+  claims:
+  - claims/C-12d169ec36c65634bc9f2f0933030f0a.yaml
+  - claims/C-13902bbd6eea5613a23b294327d148e6.yaml
+  - claims/C-62721167d9ec51bc8a867f67de838c4f.yaml
+  evidence:
+  - evidence/E-a8732cb70c3f59be96031e77daaaf1c7.yaml
+  - evidence/E-caf3bfe1e6f7506096b9c17f222618bb.yaml
+  - evidence/E-d1564397a2035ab6b18e54c57a457ef3.yaml
+  sources:
+  - sources/S-81855cb4b58250cdafd337035d9fe701.yaml
+  - sources/S-c144858423a255259e122d12a1328a77.yaml
+  - sources/S-dfb19d3adc91515ab6483613c23065c8.yaml
+  graph: []
+  questions:
+  - questions/Q-6a9ff967287b542fba001dfa5ac226bf.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-12d169ec36c65634bc9f2f0933030f0a.yaml
+- claims/C-13902bbd6eea5613a23b294327d148e6.yaml
+- claims/C-62721167d9ec51bc8a867f67de838c4f.yaml
+- evidence/E-a8732cb70c3f59be96031e77daaaf1c7.yaml
+- evidence/E-caf3bfe1e6f7506096b9c17f222618bb.yaml
+- evidence/E-d1564397a2035ab6b18e54c57a457ef3.yaml
+- questions/Q-6a9ff967287b542fba001dfa5ac226bf.yaml
+- sources/S-81855cb4b58250cdafd337035d9fe701.yaml
+- sources/S-c144858423a255259e122d12a1328a77.yaml
+- sources/S-dfb19d3adc91515ab6483613c23065c8.yaml
+connection_review:
+- considered_claim_ids:
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: This finite arithmetic example neither establishes a period-uniform lower
+    bound on M nor changes the logarithmic inequality.
+  candidate_id: c-218cf9df661409f2ba921938c4ca9ea5
+- considered_claim_ids:
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: This finite arithmetic example neither establishes a period-uniform lower
+    bound on M nor changes the logarithmic inequality.
+  candidate_id: c-34c3fc82790e1707342016362cf67dfd
+- considered_claim_ids:
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: This finite arithmetic example neither establishes a period-uniform lower
+    bound on M nor changes the logarithmic inequality.
+  candidate_id: c-dc2ef9292bdacfe037ef617003b9a3a7
+follow_up_gaps: []
+counts:
+  created_claims: 3
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 0
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 5c0ba7365d82266f6d3aa7657695574248d2b55760a80efafc0a1075b70f6789
+model_decisions_sha256: d76f4dceb105d0e446b7c9df34d19f46966020adb3be97eb379c38ee4b6d49f5
+admission_decisions:
+  claims:
+    c-218cf9df661409f2ba921938c4ca9ea5:
+      action: accept
+      reason: The offset 175 is congruent to 64 times 4 modulo 81. Cancelling 64 in
+        8192z = 175 modulo 81 gives the reported equation and unique residue 38.
+    c-34c3fc82790e1707342016362cf67dfd:
+      action: accept
+      reason: Coprimality yields a permutation and counting endpoints at least 105
+        gives 151 wraps. This is a grid check only.
+    c-dc2ef9292bdacfe037ef617003b9a3a7:
+      action: accept
+      reason: Enumeration of six shortcut parities and the linear congruence both
+        give the singleton 59.
+  connection_review:
+    c-218cf9df661409f2ba921938c4ca9ea5:
+      considered_claim_ids:
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: This finite arithmetic example neither establishes a period-uniform
+        lower bound on M nor changes the logarithmic inequality.
+    c-34c3fc82790e1707342016362cf67dfd:
+      considered_claim_ids:
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: This finite arithmetic example neither establishes a period-uniform
+        lower bound on M nor changes the logarithmic inequality.
+    c-dc2ef9292bdacfe037ef617003b9a3a7:
+      considered_claim_ids:
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: This finite arithmetic example neither establishes a period-uniform
+        lower bound on M nor changes the logarithmic inequality.
+  follow_up_gaps: []
+edition: 1
