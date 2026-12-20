@@ -1,0 +1,6577 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-1554c89fc229408e925c810aab5a2aa9",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:18:45.662495+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | limitation of a homogeneous inverse-ancestor prefix bound",
+  "scope": "For the 192-step ordinary Collatz prefix test with at most 15 inverse ancestors in depth, there exists a valuation word whose minimum ideal prefix weight average divided by its maximum inverse-adjusted weight is above 0.700. This test alone leaves a branch open at every lower threshold, including 0.548.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Finite relaxation only. This word need not start within any fixed height window, close a cycle, or occur in an actual counterexample."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "For the 192-step ordinary Collatz prefix test with at most 15 inverse ancestors in depth, there exists a valuation word whose minimum ideal prefix weight average divided by its maximum inverse-adjusted weight is above 0.700. This test alone leaves a branch open at every lower threshold, including 0.548.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Finite relaxation only. This word need not start within any fixed height window, close a cycle, or occur in an actual counterexample."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-ref",
+      "kind": "publication",
+      "title": "Hercher 2023",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html",
+      "date": null,
+      "locator": "pp. 20–21, Corollary 29 and Remark 31",
+      "excerpt": "Paraphrase: The fixed verification window permits a dyadic starting-value test, excluded here.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-run",
+      "kind": "simulation",
+      "uri": null,
+      "title": "Inverse prefix DFS and independent rational word check",
+      "date": null,
+      "locator": "method_metadata, settings and witness code",
+      "excerpt": "All 12 tested settings yielded an open branch. Direct rational evaluation of the length-192 word for depth 15 and threshold 0.700 gives a ratio above 0.70003. The comparison with depth zero also leaves a branch open. Milfoil selected 0.500 as the first bracket at one bit under a uniform prior on 24 grid outcomes.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-prefix",
+      "kind": "simulation",
+      "summary": "All 12 tested settings yielded an open branch. Direct rational evaluation of the length-192 word for depth 15 and threshold 0.700 gives a ratio above 0.70003. The comparison with depth zero also leaves a branch open. Milfoil selected 0.500 as the first bracket at one bit under a uniform prior on 24 grid outcomes.",
+      "source_ids": [
+        "s-run"
+      ],
+      "independent": false,
+      "limitations": [
+        "Finite relaxation only. This word need not start within any fixed height window, close a cycle, or occur in an actual counterexample."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-prefix",
+      "class": "derived_inference",
+      "statement": "For the 192-step ordinary Collatz prefix test with at most 15 inverse ancestors in depth, there exists a valuation word whose minimum ideal prefix weight average divided by its maximum inverse-adjusted weight is above 0.700. This test alone leaves a branch open at every lower threshold, including 0.548.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-prefix"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Use positive exponents v_j and w_i=2^(v_1+...+v_i)/3^i with w_0=1. Compute r_i=(3r_(i-1)+1)2^(-v_i) mod 3^min(i,D) from r_0=0.",
+              "G_0=1. G_k(r) is the maximum of 1 and (3/2^v)G_(k-1)((2^v r-1)/3 mod 3^(k-1)) over positive v with 2^v r=1 mod 3. Exponents with 2^v >= 3^k cannot improve the maximum.",
+              "At length H compare min over 1<=j<=H of (w_0+...+w_(j-1))/j against c times max over 0<=i<=H of w_i G_min(i,D)(r_i). D=15,H=192,c=0.700 for the strongest open branch. No dyadic constraint on the starting height."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Existence of a surviving relaxed word"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the 192-step ordinary Collatz prefix test with at most 15 inverse ancestors in depth, there exists a valuation word whose minimum ideal prefix weight average divided by its maximum inverse-adjusted weight is above 0.700. This test alone leaves a branch open at every lower threshold, including 0.548."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-prefix"
+          ],
+          "source_ids": [
+            "s-run"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Integer branch search followed by direct fraction evaluation",
+            "inputs": [
+              "Use positive exponents v_j and w_i=2^(v_1+...+v_i)/3^i with w_0=1. Compute r_i=(3r_(i-1)+1)2^(-v_i) mod 3^min(i,D) from r_0=0.",
+              "G_0=1. G_k(r) is the maximum of 1 and (3/2^v)G_(k-1)((2^v r-1)/3 mod 3^(k-1)) over positive v with 2^v r=1 mod 3. Exponents with 2^v >= 3^k cannot improve the maximum.",
+              "At length H compare min over 1<=j<=H of (w_0+...+w_(j-1))/j against c times max over 0<=i<=H of w_i G_min(i,D)(r_i). D=15,H=192,c=0.700 for the strongest open branch. No dyadic constraint on the starting height."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "q-openpaths",
+      "question": "Can an exact dyadic residue of the start, intersected with [F,F/c], eliminate all open prefixes for the selected verification floors?",
+      "claim_ids": [
+        "c-prefix"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "For the 192-step ordinary Collatz prefix test with at most 15 inverse ancestors in depth, there exists a valuation word whose minimum ideal prefix weight average divided by its maximum inverse-adjusted weight is above 0.700. This test alone leaves a branch open at every lower threshold, including 0.548.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can an exact dyadic residue of the start, intersected with [F,F/c], eliminate all open prefixes for the selected verification floors?"
+    ]
+  },
+  "method_metadata": {
+    "preregistration": {
+      "model": "b3964aa22bbae5c3480b14281dc9fd557318df53",
+      "aim": "Upper-bound average F/x over a hypothetical positive nontrivial Collatz cycle for every verified F>=2^71.",
+      "estimand": "Smallest c/1000 for which every initial valuation path has a prefix with idealized normalized reciprocal average at most c/1000. Inflate by 10^-12 to cover the +1 term.",
+      "scope": "A closure proves the bound, an open branch is inconclusive. The identical arithmetic is used across settings.",
+      "causal_contrast": "Ablate inverse ancestors while holding the prefix arithmetic and cutoff fixed. Change in the existence of an open valuation word is an effect on this proof procedure only.",
+      "design": "Uniform weights on the candidate minimum passing grid indices including none. One equally priced finite screen per threshold, no claim of equal real runtimes or success probabilities.",
+      "levels": [
+        0,
+        3,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cutoffs": [
+        380,
+        400,
+        405,
+        420,
+        430,
+        440,
+        450,
+        460,
+        470,
+        480,
+        490,
+        500,
+        510,
+        520,
+        530,
+        540,
+        545,
+        548,
+        560,
+        580,
+        600,
+        650,
+        700
+      ],
+      "depth": [
+        48,
+        72,
+        96,
+        144,
+        192
+      ],
+      "strategy": "Begin near the highest-ranked threshold at inverse depth 12 or more. Bracket by upward or downward scans. Compare with smaller depths and no inverse at common threshold. Increase depth adaptively if the frontier stays tractable. Report all executed settings. Stop after a useful success and a stronger lower grid pressure test, or budget exhaustion.",
+      "budget": "One core, under 450 MiB, 100 million active prefixes per call, up to 100 calls. Integer-only DFS or equivalent dynamic compression.",
+      "control": "Use Milfoil computation sweep on the core modular inverse step to confirm endpoint residues, and compare the final proof with a second implementation or direct exact prefix enumeration when tractable.",
+      "alternatives": "No built-in Milfoil operation recursively branches on all positive valuations and composes prefix certificates. Use native investigate for ranking and computation for the modular control. External arithmetic via documented, replayable integer DFS.",
+      "rank": {
+        "version": "milfoil/v1",
+        "operation": "investigate",
+        "cost_unit": "one ideal bracket test",
+        "prior": {
+          "c380": 0.041666666666666664,
+          "c400": 0.041666666666666664,
+          "c405": 0.041666666666666664,
+          "c420": 0.041666666666666664,
+          "c430": 0.041666666666666664,
+          "c440": 0.041666666666666664,
+          "c450": 0.041666666666666664,
+          "c460": 0.041666666666666664,
+          "c470": 0.041666666666666664,
+          "c480": 0.041666666666666664,
+          "c490": 0.041666666666666664,
+          "c500": 0.041666666666666664,
+          "c510": 0.041666666666666664,
+          "c520": 0.041666666666666664,
+          "c530": 0.041666666666666664,
+          "c540": 0.041666666666666664,
+          "c545": 0.041666666666666664,
+          "c548": 0.041666666666666664,
+          "c560": 0.041666666666666664,
+          "c580": 0.041666666666666664,
+          "c600": 0.041666666666666664,
+          "c650": 0.041666666666666664,
+          "c700": 0.041666666666666664,
+          "c999": 0.041666666666666664
+        },
+        "tests": {
+          "t380": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 0,
+                "open": 1
+              },
+              "c405": {
+                "closed": 0,
+                "open": 1
+              },
+              "c420": {
+                "closed": 0,
+                "open": 1
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t400": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 0,
+                "open": 1
+              },
+              "c420": {
+                "closed": 0,
+                "open": 1
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t405": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 0,
+                "open": 1
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t420": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t430": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t440": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t450": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t460": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t470": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t480": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t490": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t500": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t510": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t520": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t530": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t540": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t545": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t548": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t560": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t580": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 1,
+                "open": 0
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t600": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 1,
+                "open": 0
+              },
+              "c600": {
+                "closed": 1,
+                "open": 0
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t650": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 1,
+                "open": 0
+              },
+              "c600": {
+                "closed": 1,
+                "open": 0
+              },
+              "c650": {
+                "closed": 1,
+                "open": 0
+              },
+              "c700": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t700": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 1,
+                "open": 0
+              },
+              "c600": {
+                "closed": 1,
+                "open": 0
+              },
+              "c650": {
+                "closed": 1,
+                "open": 0
+              },
+              "c700": {
+                "closed": 1,
+                "open": 0
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "ranking": {
+      "test": "t500",
+      "cost": 1.0,
+      "forecast": {
+        "closed": 0.5,
+        "open": 0.5
+      },
+      "expected_bits": 1.0,
+      "bits_per_cost": 1.0
+    },
+    "settings": [
+      {
+        "D": 12,
+        "H": 96,
+        "C": 500,
+        "status": "open",
+        "visited": 167,
+        "skipped": 70,
+        "tails": 8,
+        "deepest": 96,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          4,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "C": 520,
+        "status": "open",
+        "visited": 176,
+        "skipped": 79,
+        "tails": 12,
+        "deepest": 96,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          4,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "C": 545,
+        "status": "open",
+        "visited": 161,
+        "skipped": 64,
+        "tails": 5,
+        "deepest": 96,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "C": 548,
+        "status": "open",
+        "visited": 161,
+        "skipped": 63,
+        "tails": 5,
+        "deepest": 96,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "D": 15,
+        "H": 192,
+        "C": 548,
+        "status": "open",
+        "visited": 332,
+        "skipped": 137,
+        "tails": 14,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "D": 15,
+        "H": 192,
+        "C": 560,
+        "status": "open",
+        "visited": 364,
+        "skipped": 169,
+        "tails": 30,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "D": 15,
+        "H": 192,
+        "C": 580,
+        "status": "open",
+        "visited": 342,
+        "skipped": 147,
+        "tails": 19,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "D": 15,
+        "H": 192,
+        "C": 600,
+        "status": "open",
+        "visited": 344,
+        "skipped": 146,
+        "tails": 20,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "D": 15,
+        "H": 192,
+        "C": 650,
+        "status": "open",
+        "visited": 336,
+        "skipped": 132,
+        "tails": 16,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "D": 15,
+        "H": 192,
+        "C": 700,
+        "status": "open",
+        "visited": 416,
+        "skipped": 166,
+        "tails": 62,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          4,
+          4,
+          5,
+          4,
+          4,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          4,
+          4,
+          2,
+          4,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3,
+          4,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          4,
+          4,
+          5,
+          4,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          4,
+          4,
+          4,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "path": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "D": 0,
+        "H": 192,
+        "C": 548,
+        "status": "open",
+        "visited": 306,
+        "skipped": 112,
+        "tails": 1,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "D": 0,
+        "H": 192,
+        "C": 700,
+        "status": "open",
+        "visited": 398,
+        "skipped": 154,
+        "tails": 51,
+        "deepest": 192,
+        "counts": [
+          1,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          1,
+          3,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          1,
+          3,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          4,
+          4,
+          2,
+          2,
+          3,
+          2,
+          3,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          4,
+          4,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          4,
+          4,
+          6,
+          5,
+          3,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          4,
+          4,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "path": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    ],
+    "witness_code": "from functools import lru_cache\nfrom fractions import Fraction as R\nfrom pathlib import Path\nimport json\n@lru_cache(maxsize=100000)\ndef G(k,r):\n # Storing exact 2^27*gain. Any maximizing inverse from k<=15 with gain>1 has total exponent <24.\n best=1<<27\n if k and r%3:\n  v=2 if r%3==1 else 1\n  while (1<<v) < 3**k:\n   y=((r<<v)-1)//3 % (3**(k-1))\n   best=max(best,(3*G(k-1,y))>>v)\n   v+=2\n return best\ndef verify(row):\n assert row['status']=='open'\n d,h=row['D'],row['H']\n assert len(row['path'])==h\n r=0;s=0;z=R(1);m=R(1);a=R(0)\n for j,v in enumerate(row['path'],1):\n  a+=R(2**s,3**(j-1))\n  m=min(m,a/j)\n  s+=v;k=min(j,d);q=3**k\n  r=(3*r+1)*pow(2,-v,q)%q\n  z=max(z,R(2**s,3**j)*R(G(k,r),1<<27))\n assert m/z>R(row['C'],1000)\n print(d,h,row['C'],float(m/z))\nif __name__=='__main__':\n for line in Path('log.ndjson').read_text().splitlines():\n  verify(json.loads(line))\n"
+  }
+}
