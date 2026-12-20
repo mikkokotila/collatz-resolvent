@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-f46149e1645245ee9a0777050c1cf0f5
 submission_id: RUN-f46149e1645245ee9a0777050c1cf0f5
 input_method: source_material
-submission_sha256: 6c687ee351f4c4e669be6f3471ab0cbd9152df5a859f1aa922711dcb2b70b0de
-completed_at: '2026-12-20T22:25:24.440804Z'
+submission_sha256: fdc16d1b163400a932a9fe989cec8ecdc56ce37c469a2cf7f67dfe52142b3fff
+completed_at: '2026-12-20T22:36:21.728907Z'
 claim_dispositions:
 - candidate_id: c-design
   disposition: created
@@ -41,7 +41,9 @@ created:
   - sources/S-a09592b5403a5d7096cf31ef6d00a099.yaml
   - sources/S-c1fdc415a0725bc5926be1d619428528.yaml
   - sources/S-f3dd30e3857e55b69207aa3e3b1efdb4.yaml
-  graph: []
+  graph:
+  - graph/R-65776447aab455859eda92c64607a8e4.yaml
+  - graph/R-d0af355110175b6ba43a9304e0bfc315.yaml
   questions:
   - questions/Q-c6c07d01cb6d534cb1e975603877b7c9.yaml
   studies: []
@@ -63,6 +65,8 @@ touched_files:
 - evidence/E-8e5f7753f6b65d8995350de1cc0d06ab.yaml
 - evidence/E-9829f01cfb3e59a488e1a993d180113d.yaml
 - evidence/E-ae26ab2203e8526eae4e391f90ba61d4.yaml
+- graph/R-65776447aab455859eda92c64607a8e4.yaml
+- graph/R-d0af355110175b6ba43a9304e0bfc315.yaml
 - questions/Q-c6c07d01cb6d534cb1e975603877b7c9.yaml
 - sources/S-084b5f8786b85d97b8605d4bb2dd486a.yaml
 - sources/S-6694308ce9695cbe94a41f4d0ceabad1.yaml
@@ -80,8 +84,8 @@ connection_review:
   - C-0417c8e4662a5728aaa6a9e970bbabd1
   - C-bb93af027bb251bab4792a627e744ee1
   outcome: linked
-  reason: Both the endpoint occupation inequality and the clipped tail bound are used
-    together in this consequence.
+  reason: The improved denominator uses the ternary band inequality for distinct endpoints.
+    All charges beyond depth 525 are bounded by the certified tail.
   candidate_id: c-cap
 - considered_claim_ids:
   - C-2dae6c37d0fe59d197526c199cc258b4
@@ -102,13 +106,13 @@ counts:
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 0
+  created_connectors: 2
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
-model_base_sha256: 87c5196371fe94dca49e79a664bb0ef6a11e0ff169799b9a3edd67d81f17c970
-model_decisions_sha256: db2894193078f5534589e703882fa6d7f510b5cfbd00d91c889b8c79ae33dd55
+model_base_sha256: debd444e15ec8bec5ec06f0b39abc7b45612565c4969ba435d70d933d14fbe24
+model_decisions_sha256: d00ec444a14f09a7d318cf573a223a6a4dda04caa4f90ffbc23f8c27641dd6ca
 admission_decisions:
   claims:
     c-design:
@@ -151,7 +155,7 @@ admission_decisions:
       - c-band
       - c-tail
       outcome: linked
-      reason: Both the endpoint occupation inequality and the clipped tail bound are
-        used together in this consequence.
+      reason: The improved denominator uses the ternary band inequality for distinct
+        endpoints. All charges beyond depth 525 are bounded by the certified tail.
   follow_up_gaps: []
 edition: 1

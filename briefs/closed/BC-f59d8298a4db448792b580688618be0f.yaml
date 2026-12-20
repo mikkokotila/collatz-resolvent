@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-f59d8298a4db448792b580688618be0f
 submission_id: RUN-f59d8298a4db448792b580688618be0f
 input_method: source_material
-submission_sha256: 3d3bce0907170a77b7adb7dfbde53c80e367da4d2eac3360c5c4ce9143090fe0
-completed_at: '2026-12-20T22:24:27.420034Z'
+submission_sha256: f2c9470052419e5c15f4fd5a3ecf79ef6da308b0d0b38af117c3be42f38158e7
+completed_at: '2026-12-20T22:36:13.314780Z'
 claim_dispositions:
 - candidate_id: c-design
   disposition: created
@@ -39,12 +39,12 @@ created:
   - claims/C-db401a852fa05f5ca80580445a2681f2.yaml
   - claims/C-f8683ac973c35e3286a581496e56031e.yaml
   evidence:
+  - evidence/E-5dd89432cbca5eddbe87a86efcfbe966.yaml
   - evidence/E-640d846b48d15ac2b63893dd2f9d1459.yaml
-  - evidence/E-7b23907a756b599a8b0fc36d64319b56.yaml
   - evidence/E-9b35dd49645e50d4ab89e894d03f270b.yaml
   - evidence/E-9b9453b4b0c75d38be96d1c69adf1f9e.yaml
+  - evidence/E-ba84f395ec545e36be5bf8eda8673423.yaml
   - evidence/E-cd6d094aed145e59ae7d45097d886b2b.yaml
-  - evidence/E-cdae5aabcfd5519cb16b951c64e7ccca.yaml
   sources:
   - sources/S-049fcabcea2556988306a08b832edb15.yaml
   - sources/S-22477ddc9a8b5ff7becd2ad65e55fa16.yaml
@@ -53,7 +53,9 @@ created:
   - sources/S-e3917803acf051a680c61aadfc3bdaae.yaml
   - sources/S-f8c0c9401c6a5474a5cbd8d5eafdac14.yaml
   - sources/S-fa01245244ba5a1184a3faf91b2e1555.yaml
-  graph: []
+  graph:
+  - graph/R-4ec2844cb5525e26bb168bc6a4a49ef5.yaml
+  - graph/R-c0d3d212674f554aaefefbbbbfce6c46.yaml
   questions:
   - questions/Q-506bf22884fb531bba17b9eb16bb3e4e.yaml
   studies: []
@@ -73,12 +75,14 @@ touched_files:
 - claims/C-7742458bc41c50e0b0c5a867c680b45a.yaml
 - claims/C-db401a852fa05f5ca80580445a2681f2.yaml
 - claims/C-f8683ac973c35e3286a581496e56031e.yaml
+- evidence/E-5dd89432cbca5eddbe87a86efcfbe966.yaml
 - evidence/E-640d846b48d15ac2b63893dd2f9d1459.yaml
-- evidence/E-7b23907a756b599a8b0fc36d64319b56.yaml
 - evidence/E-9b35dd49645e50d4ab89e894d03f270b.yaml
 - evidence/E-9b9453b4b0c75d38be96d1c69adf1f9e.yaml
+- evidence/E-ba84f395ec545e36be5bf8eda8673423.yaml
 - evidence/E-cd6d094aed145e59ae7d45097d886b2b.yaml
-- evidence/E-cdae5aabcfd5519cb16b951c64e7ccca.yaml
+- graph/R-4ec2844cb5525e26bb168bc6a4a49ef5.yaml
+- graph/R-c0d3d212674f554aaefefbbbbfce6c46.yaml
 - questions/Q-506bf22884fb531bba17b9eb16bb3e4e.yaml
 - sources/S-049fcabcea2556988306a08b832edb15.yaml
 - sources/S-22477ddc9a8b5ff7becd2ad65e55fa16.yaml
@@ -91,16 +95,18 @@ connection_review:
 - considered_claim_ids:
   - C-2dae6c37d0fe59d197526c199cc258b4
   - C-aaa6a81fbd1253f29a24e589587430dc
-  outcome: no_justified_connection
-  reason: The sensitivity ranking motivated this test but is not a premise or consequence.
-    The minimum inequality remains compatible with the finding.
+  - C-f8683ac973c35e3286a581496e56031e
+  outcome: linked
+  reason: The period restriction further specializes the rational construction with
+    the same admissible inverse paths.
   candidate_id: c-cap
 - considered_claim_ids:
   - C-2dae6c37d0fe59d197526c199cc258b4
   - C-aaa6a81fbd1253f29a24e589587430dc
-  outcome: no_justified_connection
-  reason: The sensitivity ranking motivated this test but is not a premise or consequence.
-    The minimum inequality remains compatible with the finding.
+  - C-2df01118c3e15412bd5982c58df7787b
+  outcome: linked
+  reason: The rational trajectories use the full depth-15 inverse check at each of
+    the sixteen phase endpoints.
   candidate_id: c-cycle
 - considered_claim_ids:
   - C-2dae6c37d0fe59d197526c199cc258b4
@@ -136,13 +142,13 @@ counts:
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 0
+  created_connectors: 2
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: 59a9cce558e4c31892e2f38ad46969a95d586bb74b78c5ad665177c9171e5874
-model_decisions_sha256: 5c1552b233ef734730bb4ff6590a6fb8d65d743529bae61b1dd0065427dbaee9
+model_decisions_sha256: ffe0fe409d7e33b0f9ffcbfe5fa22615c8ed4079cdb20c87643fee9bfe03169e
 admission_decisions:
   claims:
     c-design:
@@ -197,15 +203,17 @@ admission_decisions:
       considered_claim_ids:
       - C-2dae6c37d0fe59d197526c199cc258b4
       - C-aaa6a81fbd1253f29a24e589587430dc
-      outcome: no_justified_connection
-      reason: The sensitivity ranking motivated this test but is not a premise or
-        consequence. The minimum inequality remains compatible with the finding.
+      - c-suffix
+      outcome: linked
+      reason: The rational trajectories use the full depth-15 inverse check at each
+        of the sixteen phase endpoints.
     c-cap:
       considered_claim_ids:
       - C-2dae6c37d0fe59d197526c199cc258b4
       - C-aaa6a81fbd1253f29a24e589587430dc
-      outcome: no_justified_connection
-      reason: The sensitivity ranking motivated this test but is not a premise or
-        consequence. The minimum inequality remains compatible with the finding.
+      - c-cycle
+      outcome: linked
+      reason: The period restriction further specializes the rational construction
+        with the same admissible inverse paths.
   follow_up_gaps: []
 edition: 1

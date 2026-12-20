@@ -334,7 +334,32 @@
       }
     }
   ],
-  "connectors": [],
+  "connectors": [
+    {
+      "id": "d-cap-band",
+      "from": "c-cap",
+      "to": "c-band",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The improved denominator uses the ternary band inequality for distinct endpoints.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ]
+    },
+    {
+      "id": "d-cap-tail",
+      "from": "c-cap",
+      "to": "c-tail",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "All charges beyond depth 525 are bounded by the certified tail.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "q-grid",

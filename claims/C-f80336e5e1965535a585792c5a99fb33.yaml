@@ -1,0 +1,44 @@
+id: C-f80336e5e1965535a585792c5a99fb33
+class: derived_inference
+statement: For the original floor 2075 times 2^60, imposing the 25 selected bounds
+  in addition to the 0.541 comparator reduces the count of candidate odd periods through
+  10^13 from 5427 to 5173. Both retain 49 through 10^12.
+uncertainty: medium
+evidence_ids:
+- E-0fc8f3fe68bd57c9a8d189dd03924f71
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Require Q > 137500000000, a positive integer P, and the same original floor.
+      - The comparator is the strict inequality 3F(P ln 2−Q ln 3) < 0.541 Q. It is
+        an input.
+    observed: {}
+  outcome:
+    name: Count individual odd-period candidates
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the original floor 2075 times 2^60, imposing the 25 selected bounds
+        in addition to the 0.541 comparator reduces the count of candidate odd periods
+        through 10^13 from 5427 to 5173. Both retain 49 through 10^12.
+  provenance:
+    evidence_ids:
+    - E-0fc8f3fe68bd57c9a8d189dd03924f71
+    source_ids:
+    - S-0fdba0a586595ee28ae91fe96327ca1f
+    - S-16442e90772656eeb6280c5a775cec3a
+    - S-e1fc7d75437954b08270e39fc5a8f680
+    - S-d42a214ec62e551488f5741c2828a020
+    derivation:
+      kind: calculated
+      method: Count individual odd-period candidates
+      inputs:
+      - Require Q > 137500000000, a positive integer P, and the same original floor.
+      - The comparator is the strict inequality 3F(P ln 2−Q ln 3) < 0.541 Q. It is
+        an input.
+edition:
+  submission_id: RUN-1fcdeb7fc9c241fd822d4bd923c6626b
+  number: 1

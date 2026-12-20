@@ -1,0 +1,3195 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-1fcdeb7fc9c241fd822d4bd923c6626b",
+  "input_method": "simulation",
+  "created_at": "2026-12-20T22:34:57.686374+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | counting the residual contribution of positive-prefix starts",
+  "scope": "Positive integer Collatz cycles of least odd period Q. Bound the mean of F/x over their Q odd states through the sum of clipped positive-prefix charges. Treat two verification floors separately.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Every bound assumes all positive starts below the chosen floor reach one. The higher floor is provisional. No integer cycle or counterexample is asserted.",
+      "The 0.541 line is a benchmark input, not a result of this experiment. No count is presented as an optimal record.",
+      "The two programs implement related mathematical recurrences. Their agreement checks the implementation and does not provide independent validation of the proof."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Count clipped charges of unresolved starts instead of requiring an empty survivor set. Two integer implementations agree on 53 bounds. With the original floor and a common 0.541 comparator, 5173 odd periods through 10^13 remain versus 5427 with the comparator alone. There is no gain through 10^12.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Every bound assumes all positive starts below the chosen floor reach one. The higher floor is provisional. No integer cycle or counterexample is asserted.",
+      "The 0.541 line is a benchmark input, not a result of this experiment. No count is presented as an optimal record.",
+      "The two programs implement related mathematical recurrences. Their agreement checks the implementation and does not provide independent validation of the proof."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "title": "Milfoil investigate, crossover order",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.parameters.design and preregistration",
+      "excerpt": "Four equally weighted first-crossing bins with two cost schedules.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-screen",
+      "kind": "simulation",
+      "title": "Integer positive-prefix histograms",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.parameters.selected, forward and screens, plus the two replay programs",
+      "excerpt": "Compare the reverse deficit distribution against a separately implemented forward balance distribution. Every reported bound uses exact integer totals.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Clipped prefix charge proof",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.parameters.proof",
+      "excerpt": "The contribution of a start is the clipped minimum future sum, bounded by the rounded minimum over the available horizon.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-count",
+      "kind": "simulation",
+      "title": "Piecewise strip counts by rational Euclidean floor sums",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.parameters.counts and files bench.py, validate.py",
+      "excerpt": "The outward and inward counts agree at each reported endpoint.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-gap",
+      "kind": "publication",
+      "title": "A bound on the total logarithmic gap of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/217/v1",
+      "date": null,
+      "locator": "Residue weights and the reciprocal sum",
+      "excerpt": "Paraphrase: The proof uses a future-minimum telescoping charge over a repeated cycle and lower bounds on ancestors.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-integer",
+      "kind": "publication",
+      "title": "Hercher, cycle-length computation",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html",
+      "date": null,
+      "locator": "Corollary 29 and surrounding discussion",
+      "excerpt": "Paraphrase: The computational argument restricts starts by congruence and averages reciprocal charges over finite segments.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-c1ab8291544b78b4bf2c698c07cbf765",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:c1ab8291544b78b4bf2c698c07cbf76534d31a777864844ecaecde062541ff0d",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The listed integer coefficients are inputs to this arithmetic comparison.\"],\"domain\":{},\"id\":\"cross2075\",\"question\":\"mathematical_possibility\",\"statement\":\"For every integer Q \\u2265 1009499771462, the line (523Q + 18170995886313)/1000 is strictly below 0.541 Q in the F = 2075 times 2^60 test.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"cross2075\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-e75bc914e00d16eb1af8b1c184c6fefe",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:e75bc914e00d16eb1af8b1c184c6fefef8e06bfe0824aa716b6dca8ca1bca513",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The listed integer coefficients are inputs to this arithmetic comparison.\"],\"domain\":{},\"id\":\"cross8192\",\"question\":\"mathematical_possibility\",\"statement\":\"For every integer Q \\u2265 4213509607509, the line (52Q + 8848370175767)/100 is strictly below 0.541 Q in the F = 8192 times 2^60 test.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"cross8192\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "The middle screen splits the four alternatives in half and returns 1 bit at equal cost. Its information per unit remains highest with the stated surcharge.",
+      "source_ids": [
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "Design weights are not empirical estimates."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-sum",
+      "kind": "derivation",
+      "summary": "When the total surplus is positive, cumulative sums drift upward. The future minimum exists. Its increments are the clipped all-future prefix minima and sum to the surplus. Truncation only increases their sum. For nonpositive surplus the bound is immediate.",
+      "source_ids": [
+        "s-proof",
+        "s-gap"
+      ],
+      "independent": false,
+      "limitations": [
+        "The identity alone gives no estimate of the remainder."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-matched",
+      "kind": "simulation",
+      "summary": "The reverse recurrence propagates the histogram of suffix deficits. The forward program counts the initial charges that can be paid while the balance stays positive. The matched rows and code are attached.",
+      "source_ids": [
+        "s-screen"
+      ],
+      "independent": false,
+      "limitations": [
+        "They use the same mathematical reduction."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-old",
+      "kind": "derivation",
+      "summary": "One start per length-J parity word in each interval of width 2^J. A conservative inverse-ancestor test excludes impossible states. Upward integer charges bound the residual sum. The two exact totals agree. The proof and row-level bounds are included.",
+      "source_ids": [
+        "s-screen",
+        "s-proof",
+        "s-gap",
+        "s-integer"
+      ],
+      "independent": false,
+      "limitations": [
+        "No optimality or existence claim. The 8192 floor is provisional."
+      ],
+      "premise_claim_ids": [
+        "c-sum",
+        "c-matched"
+      ]
+    },
+    {
+      "id": "e-high",
+      "kind": "derivation",
+      "summary": "One start per length-J parity word in each interval of width 2^J. A conservative inverse-ancestor test excludes impossible states. Upward integer charges bound the residual sum. The two exact totals agree. The proof and row-level bounds are included.",
+      "source_ids": [
+        "s-screen",
+        "s-proof",
+        "s-gap",
+        "s-integer"
+      ],
+      "independent": false,
+      "limitations": [
+        "No optimality or existence claim. The 8192 floor is provisional."
+      ],
+      "premise_claim_ids": [
+        "c-sum",
+        "c-matched"
+      ]
+    },
+    {
+      "id": "e-compare",
+      "kind": "derivation",
+      "summary": "Partition by active affine lines. Count pairs with 0 < P ln 2 − Q ln 3 < min(CQ+T)/(3FU) using inward and outward rational floor sums. The two counts agree. Through 10^12 the largest live required slope lies between 0.47466464694 and 0.47466464695 at Q=930159797213.",
+      "source_ids": [
+        "s-screen",
+        "s-proof",
+        "s-count",
+        "s-integer"
+      ],
+      "independent": false,
+      "limitations": [
+        "A surviving Q does not imply a cycle. The result is a comparison of specified filters."
+      ],
+      "premise_claim_ids": [
+        "c-old"
+      ]
+    },
+    {
+      "id": "e-c1ab8291544b78b4bf2c698c07cbf765",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For every integer Q ≥ 1009499771462, the line (523Q + 18170995886313)/1000 is strictly below 0.541 Q in the F = 2075 times 2^60 test. reported cross2075 z3=supported.",
+      "source_ids": [
+        "s-c1ab8291544b78b4bf2c698c07cbf765"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-e75bc914e00d16eb1af8b1c184c6fefe",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For every integer Q ≥ 4213509607509, the line (52Q + 8848370175767)/100 is strictly below 0.541 Q in the F = 8192 times 2^60 test. reported cross8192 z3=supported.",
+      "source_ids": [
+        "s-e75bc914e00d16eb1af8b1c184c6fefe"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-design",
+      "class": "derived_inference",
+      "statement": "With the four stipulated equally weighted crossover bins, Milfoil ranked the 10^14 screen first under both cost schedules.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "First crossing by 10^12, by 10^14, by 10^16 or later.",
+              "One screen per threshold, costs 1,1,1 or 1.2,1.1,1."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil investigate design sensitivity"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "With the four stipulated equally weighted crossover bins, Milfoil ranked the 10^14 screen first under both cost schedules."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil investigate design sensitivity",
+            "inputs": [
+              "First crossing by 10^12, by 10^14, by 10^16 or later.",
+              "One screen per threshold, costs 1,1,1 or 1.2,1.1,1."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-sum",
+      "class": "derived_inference",
+      "statement": "For a primitive positive cycle with Q odd states, b_i=F/x_i−c and D_i the positive part of the minimum of the next J shortcut-prefix sums from odd x_i, using zeros on even states, one has F∑1/x_i ≤ cQ+∑D_i for every positive integer J.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Q counts odd states, with the cycle continued across lap boundaries.",
+              "Charges use the same fixed F and c throughout."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Truncated future-minimum identity"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a primitive positive cycle with Q odd states, b_i=F/x_i−c and D_i the positive part of the minimum of the next J shortcut-prefix sums from odd x_i, using zeros on even states, one has F∑1/x_i ≤ cQ+∑D_i for every positive integer J."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-sum"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-gap"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Truncated future-minimum identity",
+            "inputs": [
+              "Q counts odd states, with the cycle continued across lap boundaries.",
+              "Charges use the same fixed F and c throughout."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-matched",
+      "class": "derived_inference",
+      "statement": "For the 53 selected rows the forward and reverse integer dynamic programs returned identical scaled residual totals T.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-matched"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "K,C,U,d,J,B,n,T as in selected.txt.",
+              "25 rows use K=2075 and 28 rows use K=8192."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Exact integer replay"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the 53 selected rows the forward and reverse integer dynamic programs returned identical scaled residual totals T."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-matched"
+          ],
+          "source_ids": [
+            "s-screen"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Exact integer replay",
+            "inputs": [
+              "K,C,U,d,J,B,n,T as in selected.txt.",
+              "25 rows use K=2075 and 28 rows use K=8192."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-old",
+      "class": "derived_inference",
+      "statement": "Assuming all positive starts below F=2075 times 2^60 reach one, every nontrivial positive cycle of least odd period Q satisfies F∑1/x ≤ min (CQ+T)/U over the 25 selected rows for this floor, including (488Q + 191191783525524)/1000. The sum is over odd states.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-old"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "F=2075 times 2^60, all positive integers below F converge.",
+              "All rows for this floor have horizon J equal to the exponent of the bin width. The verification floor and test parameters are exact."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Upper bound by counted unresolved starts"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assuming all positive starts below F=2075 times 2^60 reach one, every nontrivial positive cycle of least odd period Q satisfies F∑1/x ≤ min (CQ+T)/U over the 25 selected rows for this floor, including (488Q + 191191783525524)/1000. The sum is over odd states."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-old"
+          ],
+          "source_ids": [
+            "s-screen",
+            "s-proof",
+            "s-gap",
+            "s-integer"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Upper bound by counted unresolved starts",
+            "inputs": [
+              "F=2075 times 2^60, all positive integers below F converge.",
+              "All rows for this floor have horizon J equal to the exponent of the bin width. The verification floor and test parameters are exact."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-high",
+      "class": "derived_inference",
+      "statement": "Assuming all positive starts below F=8192 times 2^60 reach one, every nontrivial positive cycle of least odd period Q satisfies F∑1/x ≤ min (CQ+T)/U over the 28 selected rows for this floor, including (52Q + 8848370175767)/100. The sum is over odd states.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-high"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "F=8192 times 2^60, all positive integers below F converge.",
+              "All rows for this floor have horizon J equal to the exponent of the bin width. The verification floor and test parameters are exact."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Upper bound by counted unresolved starts"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assuming all positive starts below F=8192 times 2^60 reach one, every nontrivial positive cycle of least odd period Q satisfies F∑1/x ≤ min (CQ+T)/U over the 28 selected rows for this floor, including (52Q + 8848370175767)/100. The sum is over odd states."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-high"
+          ],
+          "source_ids": [
+            "s-screen",
+            "s-proof",
+            "s-gap",
+            "s-integer"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Upper bound by counted unresolved starts",
+            "inputs": [
+              "F=8192 times 2^60, all positive integers below F converge.",
+              "All rows for this floor have horizon J equal to the exponent of the bin width. The verification floor and test parameters are exact."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-compare",
+      "class": "derived_inference",
+      "statement": "For the original floor 2075 times 2^60, imposing the 25 selected bounds in addition to the 0.541 comparator reduces the count of candidate odd periods through 10^13 from 5427 to 5173. Both retain 49 through 10^12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-compare"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Require Q > 137500000000, a positive integer P, and the same original floor.",
+              "The comparator is the strict inequality 3F(P ln 2−Q ln 3) < 0.541 Q. It is an input."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Count individual odd-period candidates"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the original floor 2075 times 2^60, imposing the 25 selected bounds in addition to the 0.541 comparator reduces the count of candidate odd periods through 10^13 from 5427 to 5173. Both retain 49 through 10^12."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-compare"
+          ],
+          "source_ids": [
+            "s-screen",
+            "s-proof",
+            "s-count",
+            "s-integer"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Count individual odd-period candidates",
+            "inputs": [
+              "Require Q > 137500000000, a positive integer P, and the same original floor.",
+              "The comparator is the strict inequality 3F(P ln 2−Q ln 3) < 0.541 Q. It is an input."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-c1ab8291544b78b4bf2c698c07cbf765",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For every integer Q ≥ 1009499771462, the line (523Q + 18170995886313)/1000 is strictly below 0.541 Q in the F = 2075 times 2^60 test. reported cross2075 z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-c1ab8291544b78b4bf2c698c07cbf765"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For every integer Q ≥ 1009499771462, the line (523Q + 18170995886313)/1000 is strictly below 0.541 Q in the F = 2075 times 2^60 test."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "cross2075 z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-c1ab8291544b78b4bf2c698c07cbf765"
+          ],
+          "source_ids": [
+            "s-c1ab8291544b78b4bf2c698c07cbf765"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "cross2075 = For every integer Q ≥ 1009499771462, the line (523Q + 18170995886313)/1000 is strictly below 0.541 Q in the F = 2075 times 2^60 test."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-e75bc914e00d16eb1af8b1c184c6fefe",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For every integer Q ≥ 4213509607509, the line (52Q + 8848370175767)/100 is strictly below 0.541 Q in the F = 8192 times 2^60 test. reported cross8192 z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-e75bc914e00d16eb1af8b1c184c6fefe"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For every integer Q ≥ 4213509607509, the line (52Q + 8848370175767)/100 is strictly below 0.541 Q in the F = 8192 times 2^60 test."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "cross8192 z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-e75bc914e00d16eb1af8b1c184c6fefe"
+          ],
+          "source_ids": [
+            "s-e75bc914e00d16eb1af8b1c184c6fefe"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "cross8192 = For every integer Q ≥ 4213509607509, the line (52Q + 8848370175767)/100 is strictly below 0.541 Q in the F = 8192 times 2^60 test."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-old-sum",
+      "from": "c-old",
+      "to": "c-sum",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The prefix charge bounds the excess above a proposed slope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-old"
+      ]
+    },
+    {
+      "id": "d-old-matched",
+      "from": "c-old",
+      "to": "c-matched",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The original floor uses the first 25 numerical bounds.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-old"
+      ]
+    },
+    {
+      "id": "d-high-sum",
+      "from": "c-high",
+      "to": "c-sum",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The same prefix-charge argument is applied at the larger verification floor.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-high"
+      ]
+    },
+    {
+      "id": "d-high-matched",
+      "from": "c-high",
+      "to": "c-matched",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The conditional floor uses the remaining 28 matched numerical bounds.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-high"
+      ]
+    },
+    {
+      "id": "d-compare-old",
+      "from": "c-compare",
+      "to": "c-old",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The comparison uses the 25 original-floor affine inequalities together with an explicitly assumed slope of 0.541.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-compare"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-lift",
+      "question": "Can joint constraints on the integer lifts lower the effective coefficient below 0.47466464694 at odd period 930159797213 at the original floor?",
+      "claim_ids": [
+        "c-old",
+        "c-compare"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Count clipped charges of unresolved starts instead of requiring an empty survivor set. Two integer implementations agree on 53 bounds. With the original floor and a common 0.541 comparator, 5173 odd periods through 10^13 remain versus 5427 with the comparator alone. There is no gain through 10^12.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can joint constraints on the integer lifts lower the effective coefficient below 0.47466464694 at odd period 930159797213 at the original floor?"
+    ]
+  },
+  "method_metadata": {
+    "spec_id": "collatz/positive-prefix-survivors",
+    "spec_version": "1",
+    "run_id": "ac112cd66a4420eef90145ee3dd8c6abfdd9632120748962706451f33548ef02",
+    "parameters": {
+      "research_base": "de5a986",
+      "tool": "Milfoil 0.1.0.dev98",
+      "preregistration": "# Positive prefix survivor correction\n\nAt Resolvent research base de5a986 the model contains the finite prefix bound 0.650, a depth-15 rational obstruction to residue-only arguments, the separate charge method, and an open question on extending the certified reciprocal bound. The common verification floors are 2075 times 2^60 and 8192 times 2^60, the latter provisional. The ordered targets are an effective mean below 0.541 at Q≥10^13 or the earliest provable crossover, and below 0.474664 at Q=10^12 if possible.\n\nFor odd state x let b=F/x−c. A positive cycle total is exactly the sum of clipped minimum prefix charges over all starts. Test an upper bound on this residual by a dynamic program over parity words. A length-J shortcut word selects one start residue modulo 2^J. Partition the uncertain initial range into dyadic intervals of length 2^J, one representative per word. Accumulate lower constraints from verified inverse ancestors. Bound observed prefixes with a histogram of rounded additive charges, with an exponential-moment count as a fallback if needed. This is a fixed deterministic grid with upper rounding, not trajectory sampling.\n\nMilfoil investigate orders tests with four equally weighted design states. They represent the first decade in which c plus the residual divided by Q beats .541 at a pilot slope, grouped as by 10^12, by 10^14, by 10^16 or later. These planning bins have no empirical probability interpretation. Compare equal charges per test with a 10% surcharge at smaller Q to reflect tighter precision. The residual is independent of Q, so calculate all three thresholds from the first selected screen and extend the same comparative round adaptively.\n\nScreen c near .54, .52, .47 and lower as useful. Sweep J near 70 to 76 and shorter grids when the bin width requires. Compare inverse depths by a paired removal at the same resolution. Increase precision and depth where marginal benefit warrants. Respect the one-thread budget. Include failed cases, qualifications, dependence on verification and separately checked integer evidence. Milfoil's ranking does not supply the large path-counting dynamic program. Use external integer arithmetic and exact finite replay as in the previous handoff.\n",
+      "design": [
+        {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "cost_unit": "residual screen",
+            "prior": {
+              "first_12": 0.25,
+              "first_14": 0.25,
+              "first_16": 0.25,
+              "first_17": 0.25
+            },
+            "tests": {
+              "q12": {
+                "cost": 1,
+                "likelihoods": {
+                  "first_12": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_14": {
+                    "cross": 0,
+                    "miss": 1
+                  },
+                  "first_16": {
+                    "cross": 0,
+                    "miss": 1
+                  },
+                  "first_17": {
+                    "cross": 0,
+                    "miss": 1
+                  }
+                }
+              },
+              "q14": {
+                "cost": 1,
+                "likelihoods": {
+                  "first_12": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_14": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_16": {
+                    "cross": 0,
+                    "miss": 1
+                  },
+                  "first_17": {
+                    "cross": 0,
+                    "miss": 1
+                  }
+                }
+              },
+              "q16": {
+                "cost": 1,
+                "likelihoods": {
+                  "first_12": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_14": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_16": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_17": {
+                    "cross": 0,
+                    "miss": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "first_12": 0.25,
+                "first_14": 0.25,
+                "first_16": 0.25,
+                "first_17": 0.25
+              },
+              "posterior": {
+                "first_12": 0.25,
+                "first_14": 0.25,
+                "first_16": 0.25,
+                "first_17": 0.25
+              },
+              "conflict": null,
+              "entropy_bits": 2.0,
+              "cost_unit": "residual screen",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "q14",
+                  "cost": 1.0,
+                  "forecast": {
+                    "cross": 0.5,
+                    "miss": 0.5
+                  },
+                  "expected_bits": 1.0,
+                  "bits_per_cost": 1.0
+                },
+                {
+                  "test": "q12",
+                  "cost": 1.0,
+                  "forecast": {
+                    "cross": 0.25,
+                    "miss": 0.75
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.8112781244591327
+                },
+                {
+                  "test": "q16",
+                  "cost": 1.0,
+                  "forecast": {
+                    "cross": 0.75,
+                    "miss": 0.25
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.8112781244591327
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        },
+        {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "cost_unit": "residual screen",
+            "prior": {
+              "first_12": 0.25,
+              "first_14": 0.25,
+              "first_16": 0.25,
+              "first_17": 0.25
+            },
+            "tests": {
+              "q12": {
+                "cost": 1.2,
+                "likelihoods": {
+                  "first_12": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_14": {
+                    "cross": 0,
+                    "miss": 1
+                  },
+                  "first_16": {
+                    "cross": 0,
+                    "miss": 1
+                  },
+                  "first_17": {
+                    "cross": 0,
+                    "miss": 1
+                  }
+                }
+              },
+              "q14": {
+                "cost": 1.1,
+                "likelihoods": {
+                  "first_12": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_14": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_16": {
+                    "cross": 0,
+                    "miss": 1
+                  },
+                  "first_17": {
+                    "cross": 0,
+                    "miss": 1
+                  }
+                }
+              },
+              "q16": {
+                "cost": 1,
+                "likelihoods": {
+                  "first_12": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_14": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_16": {
+                    "cross": 1,
+                    "miss": 0
+                  },
+                  "first_17": {
+                    "cross": 0,
+                    "miss": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "first_12": 0.25,
+                "first_14": 0.25,
+                "first_16": 0.25,
+                "first_17": 0.25
+              },
+              "posterior": {
+                "first_12": 0.25,
+                "first_14": 0.25,
+                "first_16": 0.25,
+                "first_17": 0.25
+              },
+              "conflict": null,
+              "entropy_bits": 2.0,
+              "cost_unit": "residual screen",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "q14",
+                  "cost": 1.1,
+                  "forecast": {
+                    "cross": 0.5,
+                    "miss": 0.5
+                  },
+                  "expected_bits": 1.0,
+                  "bits_per_cost": 0.9090909090909091
+                },
+                {
+                  "test": "q16",
+                  "cost": 1.0,
+                  "forecast": {
+                    "cross": 0.75,
+                    "miss": 0.25
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.8112781244591327
+                },
+                {
+                  "test": "q12",
+                  "cost": 1.2,
+                  "forecast": {
+                    "cross": 0.25,
+                    "miss": 0.75
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.676065103715944
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        }
+      ],
+      "proof": "# A survivor correction to the odd-period slope\n\n**Result.** Assume every positive integer below \\(F=2075\\cdot2^{60}\\) reaches 1. For a nontrivial positive integer cycle with least odd period \\(Q\\), shortcut period \\(P\\), and \\(\\delta=P\\ln2-Q\\ln3\\), the finite computation gives\n\\[\n 3F\\delta < F\\sum_{x\\ {\\rm odd}}\\frac1x\n \\le \\min_{(C,U,T)}\\frac{CQ+T}{U}.\n\\]\nSelect the rows for the stated floor in selected.txt. For the provisional higher floor \\(F=8192\\cdot2^{60}=2^{73}\\), use the other rows and assume the stronger verification separately. Every row is an upper bound. The minimum does not assume that any row is optimal.\n\nFor example, the original floor rows include\n\\[\n \\frac{523 Q+18170995886313}{1000},\\quad\n \\frac{505 Q+68627688941015}{1000},\\quad\n \\frac{488 Q+191191783525524}{1000}.\n\\]\nThe first beats \\(0.541 Q\\) for \\(Q\\ge1\\,009\\,499\\,771\\,462\\). At \\(Q=10^{13}\\) the effective coefficient from the third is below 0.507120. A lower coefficient can cost more in the constant term.\n\n### Why unresolved starts are useful\n\nWrite \\(b_i=F/x_i-c\\) along the odd states in cyclic order, where \\(c=C/U\\). Let \\(B=\\sum b_i\\). If \\(B\\le0\\), the claimed upper bound follows directly. Otherwise unwrap the cycle with \\(S_{i+1}-S_i=b_i\\) and set \\(m_i=\\min_{k\\ge i}S_k\\). These minima exist since \\(B>0\\). Then\n\\[\n m_{i+Q}=m_i+B,\\qquad\n D_i=m_{i+1}-m_i\n   = \\left[\\min_{k\\ge1}\\sum_{a=0}^{k-1}b_{i+a}\\right]_+ .\n\\]\nThus \\(B=\\sum D_i\\). A finite prefix gives an upper bound on the clipped minimum. The sum of such bounds can be extended to every potential positive start without double counting any actual cycle point, because the odd states in a least cycle are distinct. Only odd starts in \\([F,F/c)\\) can have \\(D_i>0\\). This telescoping device is related to [Faulconer's charge method](https://rstation.ai/problems/collatz/papers/217/v1). The subtraction by \\(c\\) per odd visit targets each individual period. The first strict inequality follows from the cycle product and \\(\\ln(1+t)<t\\) for \\(t>0\\).\n\n### Upper bound for a single starting bin\n\nEach retained row contains \\(K,C,U,d,J,B_0,n,T\\), all integers. Use \\(F=K2^{60}\\). The panel takes \\(B_0=J\\). Split \\([F,F/c)\\) into \\(n\\) bins \\([L2^{60},R2^{60})\\) of width \\(2^J\\), including the full last bin. A word of \\(J\\) shortcut parity bits gives at most one start per bin. Indeed, after \\(j\\) bits there is exactly one class modulo \\(2^j\\), with current value increasing by \\(3^s\\) on a shift of \\(2^j\\) in the start, where \\(s\\) counts the odd steps. The next bit therefore selects exactly one lift. Only words starting odd are used.\n\nAt date \\(j\\) let \\(y_j\\) be the current shortcut state and \\(u_j=2^j/3^s\\). Then\n\\[\n y_j = \\frac{x_0}{u_j}\\prod_{\\substack{k<j\\\\ y_k\\ {\\rm odd}}}(1+1/(3y_k)).\n\\]\nFor \\(J\\le76\\) the product lies between 1 and \\(1+2^{-40}\\) by the floor and \\(\\exp t\\le1/(1-t)\\) for \\(0\\le t<1\\). On an odd step round its scaled charge upward to the integer\n\\[\n w_{j,s}=\\min(U,\\lceil UKu_j/L\\rceil)-C.\n\\]\nEven steps have zero charge. Inserted zeros after the initial odd step do not change a minimum except by shortening the horizon in odd time.\n\nFor a cycle point \\(y\\equiv r\\bmod 3^h\\), set \\(G_0=1\\) and\n\\[\n G_h(r)=\\max\\left(1,\\max_v\\frac3{2^v}\n G_{h-1}\\left(\\frac{2^v r-1}3\\bmod 3^{h-1}\\right)\\right)\n\\]\nover \\(v\\ge1\\) making the numerator divisible by 3. The corresponding positive odd ancestor is \\((2^v y-1)/3\\), also when \\(y\\) is even. Each such ancestor reaches the cycle, so it is at least \\(F\\). Induction gives \\(y\\ge F G_h(r)\\). Exponents exceeding \\(2h\\) cannot increase the maximum. At date \\(j\\) carry the residue modulo \\(3^h\\) with \\(h=\\min(d,s)\\). Update by \\(r/2\\) at even steps and \\((3r+1)/2\\) at odd steps using modular division. The odd branch gains one ternary digit until the depth cap. This uses the inverse principle in [Hercher's Corollary 29](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html) and [the residue-weight argument](https://rstation.ai/problems/collatz/papers/217/v1).\n\nReject a state if \\(Ku_j/R>2\\), or if\n\\[\n  \\lfloor 2^{24} K u_j/R\\rfloor\\,g_h(r)>2^{24+2d},\\quad\n  g_h(r)=2^{2d} G_h(r).\n\\]\nEvery maximizing inverse path with value above 1 has total exponent \\(<2d\\), so the scaled maximum is integral. Even downward rounding is safe for this cutoff. The product test exceeds one by at least \\(2^{-24-2d}\\ge2^{-40}\\) after scaling. This contradicts the preceding upper bound on the orbit's multiplicative correction. The state at \\(J\\) is tested too.\n\n### Two ways of summing all the charges\n\nThe reverse implementation first computes the largest positive running balance attainable at each \\((j,s,r)\\) without a nonpositive prefix. In reverse it counts suffixes by their deficit, the negative part of the smallest suffix prefix sum, including an empty prefix. A terminal suffix has deficit zero. At an edge of weight \\(w\\) the new deficit is \\(\\max(0,d'-w)\\), with \\(d'\\) the child's deficit. A deficit at least the maximum arriving balance cannot give positive clipped charge and may be dropped. At the root the word contributes \\((w_0-d')_+\\).\n\nThe separate forward implementation counts each integer \\(h=1,\\ldots,w_0\\) that the path can afford. Start the balance at \\(w_0-h+1\\), add subsequent integer weights, and drop nonpositive balances. A word surviving to the end contributes its positive minimum prefix exactly once per affordable unit. It builds inverse maxima by direct traversal of exponent lists. Both algorithms therefore sum the same integer \\(T\\). The formula for \\(B\\) gives \\(B\\le T/U\\). No estimate of the probability of passing a test is used.\n\nFor these rows \\(J\\le76,d\\le7,U\\le1000,C/U\\ge0.04\\). Powers beyond \\(3^{60}\\) in charge and cutoff ratios are clamped at that denominator only when \\(s>60\\). Then the charge before subtracting C is 1 and the cutoff never fires for either the true or clamped ratio. The largest power used directly is \\(3^{76}<2^{121}\\). The bin endpoints in units of \\(2^{60}\\) are below \\(2^{19}\\). Products used in ratios are below \\(2^{117}\\). A histogram entry is bounded by \\(2^{76}U\\) and the number of bins is below \\(2^{19}\\), so all totals fit unsigned 128 bits. Balance indices are below \\(76U+1\\). The inverse recursion coefficients are at most \\(3^7\\cdot2^{14}\\). All screening, rounding and counting use integers.\n\n### Comparison\n\nThe initial baseline of 0.541 is an input for comparison. It is not needed to prove any of the rows. The counts below assume \\(Q>137{,}500{,}000{,}000\\) and the original verification floor. Each row counts possible Q, with no width restriction. These periods are necessary candidates only.\n\n| Maximum Q | 0.541 comparison | New bounds alone | Combined |\n|---:|---:|---:|---:|\n| \\(10^{12}\\) | 49 | 56 | 49 |\n| \\(10^{13}\\) | 5,427 | 5,180 | 5,173 |\n| \\(10^{14}\\) | 543,738 | 481,544 | 481,537 |\n| \\(10^{15}\\) | 54,375,419 | 44,850,422 | 44,850,415 |\n\nFor the first trillion, the largest required slope among the 49 candidates is between 0.47466464694 and 0.47466464695, at \\(Q=930159797213\\). Even the best tested line at \\(10^{12}\\) gives 0.541170995886313, and all line coefficients including their intercept divided by Q can only increase at a smaller Q. The missing gain is explicit. For the provisional floor the 28 standalone lines leave 14 through \\(10^{12}\\) and 1,359 through \\(10^{13}\\). No separate total-gap cap is active at these scales.\n\nTo count periods, intersect the affine lines to partition the integer range, then use Euclidean floor sums for the endpoints of the strip \\(Q\\ln3<P\\ln2<Q\\ln3+(CQ+T)/(3FU)\\). Lower and upper rational enclosures from the positive series for \\(\\ln2,\\ln3\\) give identical counts. The lower count uses a rational upper endpoint strictly inside the strip, so equality at the true upper endpoint could not inflate that count. None of these computations identifies an actual cycle.\n",
+      "selected": [
+        [
+          "2075",
+          "530",
+          "1000",
+          "5",
+          "65",
+          "65",
+          "58",
+          "11848979379375"
+        ],
+        [
+          "2075",
+          "523",
+          "1000",
+          "7",
+          "65",
+          "65",
+          "60",
+          "18170995886313"
+        ],
+        [
+          "2075",
+          "520",
+          "1000",
+          "5",
+          "65",
+          "65",
+          "60",
+          "24251146732070"
+        ],
+        [
+          "2075",
+          "505",
+          "1000",
+          "5",
+          "65",
+          "65",
+          "64",
+          "68627688941015"
+        ],
+        [
+          "2075",
+          "488",
+          "1000",
+          "7",
+          "65",
+          "65",
+          "69",
+          "191191783525524"
+        ],
+        [
+          "2075",
+          "237",
+          "500",
+          "5",
+          "64",
+          "64",
+          "144",
+          "294157795706748"
+        ],
+        [
+          "2075",
+          "455",
+          "1000",
+          "7",
+          "65",
+          "65",
+          "78",
+          "1472738532077343"
+        ],
+        [
+          "2075",
+          "224",
+          "500",
+          "5",
+          "64",
+          "64",
+          "160",
+          "1443481849591734"
+        ],
+        [
+          "2075",
+          "218",
+          "500",
+          "5",
+          "64",
+          "64",
+          "168",
+          "2913607915505347"
+        ],
+        [
+          "2075",
+          "84",
+          "200",
+          "4",
+          "65",
+          "65",
+          "90",
+          "3883844981467365"
+        ],
+        [
+          "2075",
+          "80",
+          "200",
+          "4",
+          "65",
+          "65",
+          "98",
+          "11519444674093753"
+        ],
+        [
+          "2075",
+          "75",
+          "200",
+          "4",
+          "65",
+          "65",
+          "109",
+          "41710185939396954"
+        ],
+        [
+          "2075",
+          "70",
+          "200",
+          "4",
+          "65",
+          "65",
+          "121",
+          "139856135840057458"
+        ],
+        [
+          "2075",
+          "65",
+          "200",
+          "4",
+          "65",
+          "65",
+          "135",
+          "435699424618124612"
+        ],
+        [
+          "2075",
+          "60",
+          "200",
+          "4",
+          "65",
+          "65",
+          "152",
+          "1265734193821109251"
+        ],
+        [
+          "2075",
+          "55",
+          "200",
+          "4",
+          "65",
+          "65",
+          "171",
+          "3445439433929266792"
+        ],
+        [
+          "2075",
+          "50",
+          "200",
+          "4",
+          "65",
+          "65",
+          "195",
+          "8806712298288612729"
+        ],
+        [
+          "2075",
+          "22",
+          "100",
+          "3",
+          "68",
+          "68",
+          "29",
+          "20262161971492797376"
+        ],
+        [
+          "2075",
+          "19",
+          "100",
+          "3",
+          "68",
+          "68",
+          "35",
+          "46592424471492882260"
+        ],
+        [
+          "2075",
+          "16",
+          "100",
+          "3",
+          "68",
+          "68",
+          "43",
+          "102350134891818015343"
+        ],
+        [
+          "2075",
+          "13",
+          "100",
+          "3",
+          "68",
+          "68",
+          "55",
+          "216966986410782762369"
+        ],
+        [
+          "2075",
+          "10",
+          "100",
+          "3",
+          "68",
+          "68",
+          "73",
+          "450494704441559211690"
+        ],
+        [
+          "2075",
+          "8",
+          "100",
+          "3",
+          "68",
+          "68",
+          "94",
+          "735377561432279953913"
+        ],
+        [
+          "2075",
+          "6",
+          "100",
+          "3",
+          "68",
+          "68",
+          "127",
+          "1231196973248487479702"
+        ],
+        [
+          "2075",
+          "4",
+          "100",
+          "3",
+          "68",
+          "68",
+          "195",
+          "2236933574185005376553"
+        ],
+        [
+          "8192",
+          "58",
+          "100",
+          "4",
+          "67",
+          "67",
+          "47",
+          "74961506003"
+        ],
+        [
+          "8192",
+          "56",
+          "100",
+          "4",
+          "67",
+          "67",
+          "51",
+          "403976248484"
+        ],
+        [
+          "8192",
+          "54",
+          "100",
+          "4",
+          "67",
+          "67",
+          "55",
+          "1974957108870"
+        ],
+        [
+          "8192",
+          "52",
+          "100",
+          "4",
+          "67",
+          "67",
+          "60",
+          "8848370175767"
+        ],
+        [
+          "8192",
+          "50",
+          "100",
+          "4",
+          "67",
+          "67",
+          "64",
+          "36615903636841"
+        ],
+        [
+          "8192",
+          "48",
+          "100",
+          "4",
+          "67",
+          "67",
+          "70",
+          "141175409478614"
+        ],
+        [
+          "8192",
+          "46",
+          "100",
+          "4",
+          "67",
+          "67",
+          "76",
+          "510164659082341"
+        ],
+        [
+          "8192",
+          "44",
+          "100",
+          "4",
+          "67",
+          "67",
+          "82",
+          "1733512425158746"
+        ],
+        [
+          "8192",
+          "42",
+          "100",
+          "4",
+          "67",
+          "67",
+          "89",
+          "5558415660552540"
+        ],
+        [
+          "8192",
+          "40",
+          "100",
+          "4",
+          "67",
+          "67",
+          "96",
+          "16869531522684193"
+        ],
+        [
+          "8192",
+          "38",
+          "100",
+          "4",
+          "67",
+          "67",
+          "105",
+          "48573393457893340"
+        ],
+        [
+          "8192",
+          "36",
+          "100",
+          "4",
+          "67",
+          "67",
+          "114",
+          "132905552166884137"
+        ],
+        [
+          "8192",
+          "34",
+          "100",
+          "4",
+          "67",
+          "67",
+          "125",
+          "346251899338981965"
+        ],
+        [
+          "8192",
+          "32",
+          "100",
+          "4",
+          "67",
+          "67",
+          "136",
+          "860443975910325289"
+        ],
+        [
+          "8192",
+          "30",
+          "100",
+          "4",
+          "67",
+          "67",
+          "150",
+          "2043862823793832465"
+        ],
+        [
+          "8192",
+          "28",
+          "100",
+          "4",
+          "67",
+          "67",
+          "165",
+          "4653126239148102084"
+        ],
+        [
+          "8192",
+          "26",
+          "100",
+          "3",
+          "70",
+          "70",
+          "23",
+          "19491320514934478454"
+        ],
+        [
+          "8192",
+          "24",
+          "100",
+          "3",
+          "70",
+          "70",
+          "26",
+          "36432409223387243445"
+        ],
+        [
+          "8192",
+          "22",
+          "100",
+          "3",
+          "70",
+          "70",
+          "29",
+          "66180131698819632581"
+        ],
+        [
+          "8192",
+          "20",
+          "100",
+          "3",
+          "70",
+          "70",
+          "32",
+          "117276407146453407157"
+        ],
+        [
+          "8192",
+          "18",
+          "100",
+          "3",
+          "70",
+          "70",
+          "37",
+          "203201210685985046213"
+        ],
+        [
+          "8192",
+          "16",
+          "100",
+          "3",
+          "70",
+          "70",
+          "42",
+          "345219025568453618902"
+        ],
+        [
+          "8192",
+          "14",
+          "100",
+          "3",
+          "70",
+          "70",
+          "50",
+          "577291508703782514911"
+        ],
+        [
+          "8192",
+          "12",
+          "100",
+          "3",
+          "70",
+          "70",
+          "59",
+          "952912710024877963784"
+        ],
+        [
+          "8192",
+          "10",
+          "100",
+          "3",
+          "70",
+          "70",
+          "72",
+          "1561645129160702653848"
+        ],
+        [
+          "8192",
+          "8",
+          "100",
+          "3",
+          "70",
+          "70",
+          "92",
+          "2567000452812524261692"
+        ],
+        [
+          "8192",
+          "6",
+          "100",
+          "3",
+          "70",
+          "70",
+          "126",
+          "4323918900458549180496"
+        ],
+        [
+          "8192",
+          "4",
+          "100",
+          "3",
+          "70",
+          "70",
+          "192",
+          "7891311685261884015499"
+        ]
+      ],
+      "forward": [
+        [
+          "2075",
+          "530",
+          "1000",
+          "5",
+          "65",
+          "65",
+          "11848979379375"
+        ],
+        [
+          "2075",
+          "523",
+          "1000",
+          "7",
+          "65",
+          "65",
+          "18170995886313"
+        ],
+        [
+          "2075",
+          "520",
+          "1000",
+          "5",
+          "65",
+          "65",
+          "24251146732070"
+        ],
+        [
+          "2075",
+          "505",
+          "1000",
+          "5",
+          "65",
+          "65",
+          "68627688941015"
+        ],
+        [
+          "2075",
+          "488",
+          "1000",
+          "7",
+          "65",
+          "65",
+          "191191783525524"
+        ],
+        [
+          "2075",
+          "237",
+          "500",
+          "5",
+          "64",
+          "64",
+          "294157795706748"
+        ],
+        [
+          "2075",
+          "455",
+          "1000",
+          "7",
+          "65",
+          "65",
+          "1472738532077343"
+        ],
+        [
+          "2075",
+          "224",
+          "500",
+          "5",
+          "64",
+          "64",
+          "1443481849591734"
+        ],
+        [
+          "2075",
+          "218",
+          "500",
+          "5",
+          "64",
+          "64",
+          "2913607915505347"
+        ],
+        [
+          "2075",
+          "84",
+          "200",
+          "4",
+          "65",
+          "65",
+          "3883844981467365"
+        ],
+        [
+          "2075",
+          "80",
+          "200",
+          "4",
+          "65",
+          "65",
+          "11519444674093753"
+        ],
+        [
+          "2075",
+          "75",
+          "200",
+          "4",
+          "65",
+          "65",
+          "41710185939396954"
+        ],
+        [
+          "2075",
+          "70",
+          "200",
+          "4",
+          "65",
+          "65",
+          "139856135840057458"
+        ],
+        [
+          "2075",
+          "65",
+          "200",
+          "4",
+          "65",
+          "65",
+          "435699424618124612"
+        ],
+        [
+          "2075",
+          "60",
+          "200",
+          "4",
+          "65",
+          "65",
+          "1265734193821109251"
+        ],
+        [
+          "2075",
+          "55",
+          "200",
+          "4",
+          "65",
+          "65",
+          "3445439433929266792"
+        ],
+        [
+          "2075",
+          "50",
+          "200",
+          "4",
+          "65",
+          "65",
+          "8806712298288612729"
+        ],
+        [
+          "2075",
+          "22",
+          "100",
+          "3",
+          "68",
+          "68",
+          "20262161971492797376"
+        ],
+        [
+          "2075",
+          "19",
+          "100",
+          "3",
+          "68",
+          "68",
+          "46592424471492882260"
+        ],
+        [
+          "2075",
+          "16",
+          "100",
+          "3",
+          "68",
+          "68",
+          "102350134891818015343"
+        ],
+        [
+          "2075",
+          "13",
+          "100",
+          "3",
+          "68",
+          "68",
+          "216966986410782762369"
+        ],
+        [
+          "2075",
+          "10",
+          "100",
+          "3",
+          "68",
+          "68",
+          "450494704441559211690"
+        ],
+        [
+          "2075",
+          "8",
+          "100",
+          "3",
+          "68",
+          "68",
+          "735377561432279953913"
+        ],
+        [
+          "2075",
+          "6",
+          "100",
+          "3",
+          "68",
+          "68",
+          "1231196973248487479702"
+        ],
+        [
+          "2075",
+          "4",
+          "100",
+          "3",
+          "68",
+          "68",
+          "2236933574185005376553"
+        ],
+        [
+          "8192",
+          "58",
+          "100",
+          "4",
+          "67",
+          "67",
+          "74961506003"
+        ],
+        [
+          "8192",
+          "56",
+          "100",
+          "4",
+          "67",
+          "67",
+          "403976248484"
+        ],
+        [
+          "8192",
+          "54",
+          "100",
+          "4",
+          "67",
+          "67",
+          "1974957108870"
+        ],
+        [
+          "8192",
+          "52",
+          "100",
+          "4",
+          "67",
+          "67",
+          "8848370175767"
+        ],
+        [
+          "8192",
+          "50",
+          "100",
+          "4",
+          "67",
+          "67",
+          "36615903636841"
+        ],
+        [
+          "8192",
+          "48",
+          "100",
+          "4",
+          "67",
+          "67",
+          "141175409478614"
+        ],
+        [
+          "8192",
+          "46",
+          "100",
+          "4",
+          "67",
+          "67",
+          "510164659082341"
+        ],
+        [
+          "8192",
+          "44",
+          "100",
+          "4",
+          "67",
+          "67",
+          "1733512425158746"
+        ],
+        [
+          "8192",
+          "42",
+          "100",
+          "4",
+          "67",
+          "67",
+          "5558415660552540"
+        ],
+        [
+          "8192",
+          "40",
+          "100",
+          "4",
+          "67",
+          "67",
+          "16869531522684193"
+        ],
+        [
+          "8192",
+          "38",
+          "100",
+          "4",
+          "67",
+          "67",
+          "48573393457893340"
+        ],
+        [
+          "8192",
+          "36",
+          "100",
+          "4",
+          "67",
+          "67",
+          "132905552166884137"
+        ],
+        [
+          "8192",
+          "34",
+          "100",
+          "4",
+          "67",
+          "67",
+          "346251899338981965"
+        ],
+        [
+          "8192",
+          "32",
+          "100",
+          "4",
+          "67",
+          "67",
+          "860443975910325289"
+        ],
+        [
+          "8192",
+          "30",
+          "100",
+          "4",
+          "67",
+          "67",
+          "2043862823793832465"
+        ],
+        [
+          "8192",
+          "28",
+          "100",
+          "4",
+          "67",
+          "67",
+          "4653126239148102084"
+        ],
+        [
+          "8192",
+          "26",
+          "100",
+          "3",
+          "70",
+          "70",
+          "19491320514934478454"
+        ],
+        [
+          "8192",
+          "24",
+          "100",
+          "3",
+          "70",
+          "70",
+          "36432409223387243445"
+        ],
+        [
+          "8192",
+          "22",
+          "100",
+          "3",
+          "70",
+          "70",
+          "66180131698819632581"
+        ],
+        [
+          "8192",
+          "20",
+          "100",
+          "3",
+          "70",
+          "70",
+          "117276407146453407157"
+        ],
+        [
+          "8192",
+          "18",
+          "100",
+          "3",
+          "70",
+          "70",
+          "203201210685985046213"
+        ],
+        [
+          "8192",
+          "16",
+          "100",
+          "3",
+          "70",
+          "70",
+          "345219025568453618902"
+        ],
+        [
+          "8192",
+          "14",
+          "100",
+          "3",
+          "70",
+          "70",
+          "577291508703782514911"
+        ],
+        [
+          "8192",
+          "12",
+          "100",
+          "3",
+          "70",
+          "70",
+          "952912710024877963784"
+        ],
+        [
+          "8192",
+          "10",
+          "100",
+          "3",
+          "70",
+          "70",
+          "1561645129160702653848"
+        ],
+        [
+          "8192",
+          "8",
+          "100",
+          "3",
+          "70",
+          "70",
+          "2567000452812524261692"
+        ],
+        [
+          "8192",
+          "6",
+          "100",
+          "3",
+          "70",
+          "70",
+          "4323918900458549180496"
+        ],
+        [
+          "8192",
+          "4",
+          "100",
+          "3",
+          "70",
+          "70",
+          "7891311685261884015499"
+        ]
+      ],
+      "counts": [
+        {
+          "floor": 2075,
+          "crossover": 1009499771462,
+          "counts": [
+            [
+              12,
+              49,
+              56,
+              49
+            ],
+            [
+              13,
+              5427,
+              5180,
+              5173
+            ],
+            [
+              14,
+              543738,
+              481544,
+              481537
+            ],
+            [
+              15,
+              54375419,
+              44850422,
+              44850415
+            ],
+            [
+              16,
+              5437543092,
+              4088113125,
+              4088113118
+            ],
+            [
+              18,
+              54375431054321,
+              30546345074378,
+              30546345074371
+            ]
+          ],
+          "largest_required_slope": {
+            "Q": 930159797213,
+            "interval": [
+              "0.47466464694",
+              "0.47466464695"
+            ]
+          }
+        },
+        {
+          "floor": 8192,
+          "crossover": 4213509607509,
+          "counts": [
+            [
+              12,
+              14,
+              14,
+              14
+            ],
+            [
+              13,
+              1375,
+              1359,
+              1357
+            ],
+            [
+              14,
+              137729,
+              127921,
+              127919
+            ],
+            [
+              15,
+              13773075,
+              11875109,
+              11875107
+            ],
+            [
+              16,
+              1377307364,
+              1085879025,
+              1085879023
+            ],
+            [
+              18,
+              13773073661827,
+              8459467631158,
+              8459467631156
+            ]
+          ]
+        }
+      ],
+      "screens": {
+        "first1.log": [
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "71",
+            "71",
+            "1",
+            "3216102352510242587"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "70",
+            "70",
+            "2",
+            "198155196223518463"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "69",
+            "69",
+            "4",
+            "8709467833509039"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "68",
+            "68",
+            "8",
+            "1426156333231396"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "67",
+            "67",
+            "15",
+            "396924195998353"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "66",
+            "66",
+            "30",
+            "242820376774080"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "65",
+            "65",
+            "60",
+            "211948980565740"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "64",
+            "64",
+            "120",
+            "193124191783826"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "63",
+            "63",
+            "240",
+            "254268892029706"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "62",
+            "62",
+            "479",
+            "304303955096566"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "61",
+            "61",
+            "958",
+            "371184035115341"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "0",
+            "60",
+            "60",
+            "1916",
+            "524334888959146"
+          ]
+        ],
+        "step2.log": [
+          [
+            "2075",
+            "520",
+            "1000",
+            "0",
+            "65",
+            "65",
+            "60",
+            "1544655751397127"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "1",
+            "65",
+            "65",
+            "60",
+            "86535197924370"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "2",
+            "65",
+            "65",
+            "60",
+            "86498653759588"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "3",
+            "65",
+            "65",
+            "60",
+            "59438600776123"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "4",
+            "65",
+            "65",
+            "60",
+            "30561690059198"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "5",
+            "65",
+            "65",
+            "60",
+            "24251146732070"
+          ]
+        ],
+        "step3.log": [
+          [
+            "2075",
+            "505",
+            "1000",
+            "5",
+            "64",
+            "64",
+            "128",
+            "74632320152897"
+          ],
+          [
+            "2075",
+            "505",
+            "1000",
+            "5",
+            "65",
+            "65",
+            "64",
+            "68627688941015"
+          ],
+          [
+            "2075",
+            "505",
+            "1000",
+            "5",
+            "66",
+            "66",
+            "32",
+            "79107777781548"
+          ],
+          [
+            "2075",
+            "505",
+            "1000",
+            "5",
+            "67",
+            "67",
+            "16",
+            "124488358968589"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "5",
+            "64",
+            "64",
+            "120",
+            "26325992377761"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "5",
+            "65",
+            "65",
+            "60",
+            "24251146732070"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "5",
+            "66",
+            "66",
+            "30",
+            "28580741284790"
+          ],
+          [
+            "2075",
+            "520",
+            "1000",
+            "5",
+            "67",
+            "67",
+            "15",
+            "47049905299416"
+          ],
+          [
+            "2075",
+            "530",
+            "1000",
+            "5",
+            "64",
+            "64",
+            "116",
+            "12842704594510"
+          ],
+          [
+            "2075",
+            "530",
+            "1000",
+            "5",
+            "65",
+            "65",
+            "58",
+            "11848979379375"
+          ],
+          [
+            "2075",
+            "530",
+            "1000",
+            "5",
+            "66",
+            "66",
+            "29",
+            "14189099932400"
+          ],
+          [
+            "2075",
+            "530",
+            "1000",
+            "5",
+            "67",
+            "67",
+            "15",
+            "24160222162006"
+          ]
+        ],
+        "step4.log": [
+          [
+            "2075",
+            "523",
+            "1000",
+            "7",
+            "65",
+            "65",
+            "60",
+            "18170995886313"
+          ],
+          [
+            "2075",
+            "488",
+            "1000",
+            "7",
+            "65",
+            "65",
+            "69",
+            "191191783525524"
+          ],
+          [
+            "2075",
+            "455",
+            "1000",
+            "7",
+            "65",
+            "65",
+            "78",
+            "1472738532077343"
+          ]
+        ],
+        "step5.log": [
+          [
+            "2075",
+            "106",
+            "200",
+            "4",
+            "65",
+            "65",
+            "58",
+            "3435898734515"
+          ],
+          [
+            "2075",
+            "103",
+            "200",
+            "4",
+            "65",
+            "65",
+            "62",
+            "10099100083537"
+          ],
+          [
+            "2075",
+            "100",
+            "200",
+            "4",
+            "65",
+            "65",
+            "65",
+            "28460235380618"
+          ],
+          [
+            "2075",
+            "97",
+            "200",
+            "4",
+            "65",
+            "65",
+            "69",
+            "77150977179643"
+          ],
+          [
+            "2075",
+            "94",
+            "200",
+            "4",
+            "65",
+            "65",
+            "74",
+            "201488800492288"
+          ],
+          [
+            "2075",
+            "91",
+            "200",
+            "4",
+            "65",
+            "65",
+            "78",
+            "508383985657295"
+          ],
+          [
+            "2075",
+            "88",
+            "200",
+            "4",
+            "65",
+            "65",
+            "83",
+            "1241131621743234"
+          ],
+          [
+            "2075",
+            "84",
+            "200",
+            "4",
+            "65",
+            "65",
+            "90",
+            "3883844981467365"
+          ],
+          [
+            "2075",
+            "80",
+            "200",
+            "4",
+            "65",
+            "65",
+            "98",
+            "11519444674093753"
+          ],
+          [
+            "2075",
+            "75",
+            "200",
+            "4",
+            "65",
+            "65",
+            "109",
+            "41710185939396954"
+          ],
+          [
+            "2075",
+            "70",
+            "200",
+            "4",
+            "65",
+            "65",
+            "121",
+            "139856135840057458"
+          ],
+          [
+            "2075",
+            "65",
+            "200",
+            "4",
+            "65",
+            "65",
+            "135",
+            "435699424618124612"
+          ],
+          [
+            "2075",
+            "60",
+            "200",
+            "4",
+            "65",
+            "65",
+            "152",
+            "1265734193821109251"
+          ],
+          [
+            "2075",
+            "55",
+            "200",
+            "4",
+            "65",
+            "65",
+            "171",
+            "3445439433929266792"
+          ],
+          [
+            "2075",
+            "50",
+            "200",
+            "4",
+            "65",
+            "65",
+            "195",
+            "8806712298288612729"
+          ]
+        ],
+        "step6.log": [
+          [
+            "2075",
+            "25",
+            "100",
+            "3",
+            "68",
+            "68",
+            "25",
+            "8338490980855843822"
+          ],
+          [
+            "2075",
+            "22",
+            "100",
+            "3",
+            "68",
+            "68",
+            "29",
+            "20262161971492797376"
+          ],
+          [
+            "2075",
+            "19",
+            "100",
+            "3",
+            "68",
+            "68",
+            "35",
+            "46592424471492882260"
+          ],
+          [
+            "2075",
+            "16",
+            "100",
+            "3",
+            "68",
+            "68",
+            "43",
+            "102350134891818015343"
+          ],
+          [
+            "2075",
+            "13",
+            "100",
+            "3",
+            "68",
+            "68",
+            "55",
+            "216966986410782762369"
+          ],
+          [
+            "2075",
+            "10",
+            "100",
+            "3",
+            "68",
+            "68",
+            "73",
+            "450494704441559211690"
+          ],
+          [
+            "2075",
+            "8",
+            "100",
+            "3",
+            "68",
+            "68",
+            "94",
+            "735377561432279953913"
+          ],
+          [
+            "2075",
+            "6",
+            "100",
+            "3",
+            "68",
+            "68",
+            "127",
+            "1231196973248487479702"
+          ],
+          [
+            "2075",
+            "4",
+            "100",
+            "3",
+            "68",
+            "68",
+            "195",
+            "2236933574185005376553"
+          ]
+        ],
+        "step7.log": [
+          [
+            "8192",
+            "58",
+            "100",
+            "4",
+            "67",
+            "67",
+            "47",
+            "74961506003"
+          ],
+          [
+            "8192",
+            "56",
+            "100",
+            "4",
+            "67",
+            "67",
+            "51",
+            "403976248484"
+          ],
+          [
+            "8192",
+            "54",
+            "100",
+            "4",
+            "67",
+            "67",
+            "55",
+            "1974957108870"
+          ],
+          [
+            "8192",
+            "52",
+            "100",
+            "4",
+            "67",
+            "67",
+            "60",
+            "8848370175767"
+          ],
+          [
+            "8192",
+            "50",
+            "100",
+            "4",
+            "67",
+            "67",
+            "64",
+            "36615903636841"
+          ],
+          [
+            "8192",
+            "48",
+            "100",
+            "4",
+            "67",
+            "67",
+            "70",
+            "141175409478614"
+          ],
+          [
+            "8192",
+            "46",
+            "100",
+            "4",
+            "67",
+            "67",
+            "76",
+            "510164659082341"
+          ],
+          [
+            "8192",
+            "44",
+            "100",
+            "4",
+            "67",
+            "67",
+            "82",
+            "1733512425158746"
+          ],
+          [
+            "8192",
+            "42",
+            "100",
+            "4",
+            "67",
+            "67",
+            "89",
+            "5558415660552540"
+          ],
+          [
+            "8192",
+            "40",
+            "100",
+            "4",
+            "67",
+            "67",
+            "96",
+            "16869531522684193"
+          ],
+          [
+            "8192",
+            "38",
+            "100",
+            "4",
+            "67",
+            "67",
+            "105",
+            "48573393457893340"
+          ],
+          [
+            "8192",
+            "36",
+            "100",
+            "4",
+            "67",
+            "67",
+            "114",
+            "132905552166884137"
+          ],
+          [
+            "8192",
+            "34",
+            "100",
+            "4",
+            "67",
+            "67",
+            "125",
+            "346251899338981965"
+          ],
+          [
+            "8192",
+            "32",
+            "100",
+            "4",
+            "67",
+            "67",
+            "136",
+            "860443975910325289"
+          ],
+          [
+            "8192",
+            "30",
+            "100",
+            "4",
+            "67",
+            "67",
+            "150",
+            "2043862823793832465"
+          ],
+          [
+            "8192",
+            "28",
+            "100",
+            "4",
+            "67",
+            "67",
+            "165",
+            "4653126239148102084"
+          ],
+          [
+            "8192",
+            "26",
+            "100",
+            "3",
+            "70",
+            "70",
+            "23",
+            "19491320514934478454"
+          ],
+          [
+            "8192",
+            "24",
+            "100",
+            "3",
+            "70",
+            "70",
+            "26",
+            "36432409223387243445"
+          ],
+          [
+            "8192",
+            "22",
+            "100",
+            "3",
+            "70",
+            "70",
+            "29",
+            "66180131698819632581"
+          ],
+          [
+            "8192",
+            "20",
+            "100",
+            "3",
+            "70",
+            "70",
+            "32",
+            "117276407146453407157"
+          ],
+          [
+            "8192",
+            "18",
+            "100",
+            "3",
+            "70",
+            "70",
+            "37",
+            "203201210685985046213"
+          ],
+          [
+            "8192",
+            "16",
+            "100",
+            "3",
+            "70",
+            "70",
+            "42",
+            "345219025568453618902"
+          ],
+          [
+            "8192",
+            "14",
+            "100",
+            "3",
+            "70",
+            "70",
+            "50",
+            "577291508703782514911"
+          ],
+          [
+            "8192",
+            "12",
+            "100",
+            "3",
+            "70",
+            "70",
+            "59",
+            "952912710024877963784"
+          ],
+          [
+            "8192",
+            "10",
+            "100",
+            "3",
+            "70",
+            "70",
+            "72",
+            "1561645129160702653848"
+          ],
+          [
+            "8192",
+            "8",
+            "100",
+            "3",
+            "70",
+            "70",
+            "92",
+            "2567000452812524261692"
+          ],
+          [
+            "8192",
+            "6",
+            "100",
+            "3",
+            "70",
+            "70",
+            "126",
+            "4323918900458549180496"
+          ],
+          [
+            "8192",
+            "4",
+            "100",
+            "3",
+            "70",
+            "70",
+            "192",
+            "7891311685261884015499"
+          ]
+        ],
+        "step8.log": [
+          [
+            "2075",
+            "52",
+            "100",
+            "3",
+            "70",
+            "70",
+            "2",
+            "21090260356536728"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "3",
+            "71",
+            "71",
+            "1",
+            "653302170959917023"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "3",
+            "72",
+            "72",
+            "1",
+            "16083682298462672561"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "3",
+            "73",
+            "73",
+            "1",
+            "195238958696179600314"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "3",
+            "74",
+            "74",
+            "1",
+            "1246550956280964794867"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "3",
+            "75",
+            "75",
+            "1",
+            "5801606441975163202483"
+          ],
+          [
+            "2075",
+            "52",
+            "100",
+            "3",
+            "76",
+            "76",
+            "1",
+            "22065993875744034383396"
+          ]
+        ],
+        "step9.log": [
+          [
+            "2075",
+            "261",
+            "500",
+            "5",
+            "64",
+            "64",
+            "119",
+            "11842345065974"
+          ],
+          [
+            "2075",
+            "255",
+            "500",
+            "5",
+            "64",
+            "64",
+            "125",
+            "27433500510490"
+          ],
+          [
+            "2075",
+            "250",
+            "500",
+            "5",
+            "64",
+            "64",
+            "130",
+            "54161691128870"
+          ],
+          [
+            "2075",
+            "245",
+            "500",
+            "5",
+            "64",
+            "64",
+            "135",
+            "105161765086345"
+          ],
+          [
+            "2075",
+            "237",
+            "500",
+            "5",
+            "64",
+            "64",
+            "144",
+            "294157795706748"
+          ],
+          [
+            "2075",
+            "230",
+            "500",
+            "5",
+            "64",
+            "64",
+            "153",
+            "701090665750611"
+          ],
+          [
+            "2075",
+            "224",
+            "500",
+            "5",
+            "64",
+            "64",
+            "160",
+            "1443481849591734"
+          ],
+          [
+            "2075",
+            "218",
+            "500",
+            "5",
+            "64",
+            "64",
+            "168",
+            "2913607915505347"
+          ]
+        ]
+      },
+      "exclusions": "Initial smoke test had uninitialized offset index zero. It was halted and superseded before the numerical panel. Only runs with explicit zero initialization are used.",
+      "arithmetic": {
+        "sha256:c1ab8291544b78b4bf2c698c07cbf76534d31a777864844ecaecde062541ff0d": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "cross2075",
+              "statement": "For every integer Q ≥ 1009499771462, the line (523Q + 18170995886313)/1000 is strictly below 0.541 Q in the F = 2075 times 2^60 test.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The listed integer coefficients are inputs to this arithmetic comparison."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "Q": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "Q": 1
+                      },
+                      "op": ">=",
+                      "rhs": "1009499771462"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "Q": 18000
+                    },
+                    "op": ">=",
+                    "rhs": "18170995886313001"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "sha256:e75bc914e00d16eb1af8b1c184c6fefef8e06bfe0824aa716b6dca8ca1bca513": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "cross8192",
+              "statement": "For every integer Q ≥ 4213509607509, the line (52Q + 8848370175767)/100 is strictly below 0.541 Q in the F = 8192 times 2^60 test.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The listed integer coefficients are inputs to this arithmetic comparison."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "Q": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "Q": 1
+                      },
+                      "op": ">=",
+                      "rhs": "4213509607509"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "Q": 2100
+                    },
+                    "op": ">=",
+                    "rhs": "8848370175767001"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "replay_files": {
+        "survive.cpp": "// Positive-prefix histogram bound, integer arithmetic throughout.\n#include <cstdint>\n#include <cassert>\n#include <vector>\n#include <algorithm>\n#include <iostream>\n#include <string>\n#include <chrono>\nusing namespace std;\nusing Z=__uint128_t;\nusing I=uint64_t;\nstruct Node {\n    int b=0,one=-1,zero=-1;\n    int cap=0;\n};\nstruct Row {\n    vector<Z> a;\n};\nstring dec(Z x){return x<10?string(1,'0'+x):dec(x/10)+char('0'+x%10);}\nconst int H=24;\nstruct Screen{\n int J,D,K,U,C,E,m3[10],offset[80];\n Z powers[80];\n vector<int> G[10];\n vector<Node> nodes,prev;\n vector<Row> rows,next;\n I visits=0;\n int id(int s,int r){return offset[s]+r;}\n void init(){\n  assert(0<=D&&D<=8&&J<=76&&J>=40&&U>=10&&U<=10000&&C>=U/25&&C<=U*9/10&&(K==2075||K==8192));\n  offset[0]=0; E=1<<(2*D);m3[0]=1; G[0]={E};powers[0]=1;\n  for(int d=1;d<=D;d++){\n   int m=m3[d]=m3[d-1]*3;\n   G[d].resize(m,E);\n   for(int r=1;r<m;r++)if(r%3)for(int v=2;v<2*m;v*=2){\n    int z=v*r-1;\n    if(z%3==0)G[d][r]=max(G[d][r],3*G[d-1][z/3%m3[d-1]]/v);\n   }\n  }\n  for(int s=0;s<=J;s++){\n   if(s)powers[s]=powers[s-1]*3;\n   offset[s+1]=offset[s]+m3[min(s,D)];\n  }\n }\n Z bin(int L,int R,int B){\n  // F=K*2^60, [L,R)*2^B represented here by L,R after rescaling to 2^60.\n  // J shortcut bits. For each word there are at most ceil(2^B/2^J) starts.\n  vector<vector<Node>> T(J+1);\n  int rootCharge=0;\n  for(int j=0;j<=J;j++){\n   T[j].resize(offset[j+1]);\n   auto &stage=T[j];\n   if(j==0)stage[0].cap=1;\n   else{\n    for(auto &z:T[j-1])if(z.cap>0){\n     if(z.zero>=0)stage[z.zero].cap=max(stage[z.zero].cap,z.cap);\n     if(z.one>=0)stage[z.one].cap=max(stage[z.one].cap,j==1?z.b:z.cap+z.b);\n    }\n   }\n   bool any=false;\n   for(int s=j?1:0;s<=j;s++){\n    int d=min(D,s),m=m3[d],m1=m3[min(s+1,D)];\n    Z num=Z(K)<<j;\n    Z den=powers[min(s,60)]*R;\n    if(num>2*den) {\n     for(int r=0;r<m;r++)stage[id(s,r)].cap=0;\n     continue;\n    }\n    I a=(num<<H)/den;\n    int wt=int(1+(num*U-1)/(powers[min(s,60)]*L))-C;\n    if(!j)rootCharge=wt;\n    for(int r=0;r<m;r++){\n     auto &z=stage[id(s,r)];\n     if(z.cap<=0)continue;\n     if(a*G[d][r]>(I(E)<<H)){z.cap=0;continue;}\n     z.b=min(U-C,wt);\n     any=true;\n     if(j==J)continue;\n     if(j)z.zero=id(s,(r+(r%2)*m)/2);\n     if((!j&&z.b>0)||(j&&z.cap+z.b>0)){\n      int y=3*r+1;\n      z.one=id(s+1,(y+(y%2)*m1)/2%m1);\n     }\n    }\n   }\n   if(!any)return 0;\n  }\n  // h[d] counts suffixes whose largest negative-prefix deficit is d.\n  vector<Row> next(offset[J+1]),now(offset[J+1]);\n  for(int j=J;j>=1;j--){\n   auto &stage=T[j];\n   for(int s=1;s<=j;s++){\n    int m=m3[min(s,D)];\n    for(int r=0;r<m;r++){\n     const int idx=id(s,r);\n     auto &z=stage[idx]; auto &h=now[idx].a;h.clear();\n     if(!z.cap)continue;\n     if(j==J){h={1};continue;}\n     if(z.zero>=0){\n      auto &k=next[z.zero].a;\n      h.assign(k.begin(),k.begin()+min(z.cap,int(k.size())));\n     }\n     if(z.one>=0){\n      auto &k=next[z.one].a;\n      int e=min(z.cap+z.b,int(k.size()));\n      if(e>0){\n       int c=max(1,e-z.b);\n       if(int(h.size())<c)h.resize(c);\n       for(int a=0;a<e;a++)h[max(0,a-z.b)]+=k[a];\n       visits+=e;\n      }\n     }\n     while(!h.empty()&&!h.back())h.pop_back();\n    }\n   }\n   swap(next,now);\n  }\n  if(T[0][0].one<0)return 0;\n  Z sum=0;\n  auto &h=next[T[0][0].one].a;\n  for(int a=0;a<min(rootCharge,int(h.size()));a++)sum+=Z(rootCharge-a)*h[a];\n  return sum<<max(0,B-J);\n }\n void run(int B){\n  init();\n  assert(60<=B&&B<=76);\n  int width=1<<(B-60);\n  auto start=chrono::steady_clock::now();\n  Z total=0;int n=0;\n  for(int L=K;L*C<K*U;L+=width){\n   int R=L+width;\n   total+=bin(L,R,B);\n   n++;\n  }\n  auto secs=chrono::duration<double>(chrono::steady_clock::now()-start).count();\n  cout<<K<<\" \"<<C<<\" \"<<U<<\" \"<<D<<\" \"<<J<<\" \"<<B<<\" \"<<n<<\" \"<<dec(total)<<\" \"<<double(total)/U<<\" \"<<visits<<\" \"<<secs<<endl;\n }\n};\nint main(int argc,char**argv){\n assert(argc>=7);\n Screen x{};x.K=stoi(argv[1]);x.C=stoi(argv[2]);x.U=stoi(argv[3]);x.D=stoi(argv[4]);x.J=stoi(argv[5]);x.run(stoi(argv[6]));\n}\n",
+        "forward.cpp": "// Independent forward replay. Propagate all initial integer charges h that\n// remain payable by every observed prefix of each word. Inline integer powers.\n#include <cstdint>\n#include <vector>\n#include <iostream>\n#include <string>\n#include <algorithm>\n#include <cassert>\nusing namespace std;\nusing Wide=__uint128_t;\nusing List=vector<Wide>;\nstruct State {vector<List> t;};\nint mod3[10];\nWide power[80];\nint gain[10][6600];\nint lift(int residue,int depth,int q,int offset,int divs){\n int result=(mod3[q]*offset)>>divs;\n if(depth==q)return result;\n for(int k=1; divs+k<=2*depth;k++) {\n   int a=(residue<<k)-1;\n   if(a%3==0)result=max(result,lift((a/3)%mod3[depth-q-1],depth,q+1,offset,divs+k));\n }\n return result;\n}\nvoid push(List& out,const List& from,int add){\n const int len=int(from.size())+add;\n if(len<=0)return;\n if(len>int(out.size()))out.resize(len);\n for(int i=max(0,-add);i<(int)from.size();i++)out[i+add]+=from[i];\n}\nstring to_dec(Wide n){string s;do{s=char('0'+n%10)+s;n/=10;}while(n);return s;}\nint main(int argc,char**argv){\n assert(argc>=7);\n int F=stoi(argv[1]),pen=stoi(argv[2]),scale=stoi(argv[3]),D=stoi(argv[4]),J=stoi(argv[5]),B=stoi(argv[6]);\n assert(D<=8&&D>=0&&J<=76&&B>=60&&B<=76&&pen*25>=scale&&scale<=10000);\n mod3[0]=1;for(int e=1;e<=D;e++)mod3[e]=3*mod3[e-1];\n power[0]=1;for(int j=1;j<=J;j++)power[j]=3*power[j-1];\n const int factor=1<<(2*D);\n for(int d=0;d<=D;d++)for(int x=0;x<mod3[d];x++)gain[d][x]=lift(x,d,0,factor,0);\n vector<State>a(J+1),b(J+1);\n for(int s=0;s<=J;s++){\n   int m=mod3[min(s,D)];\n   a[s].t.resize(m);\n   b[s].t.resize(m);\n }\n int W=1<<(B-60);\n Wide sum=0;\n for(int L=F;L*pen<scale*F;L+=W){\n  for(auto& col:a)for(auto& x:col.t)x.clear();\n  int upper=(scale*F+L-1)/L-pen;\n  a[1].t[2%mod3[min(1,D)]].assign(upper,1);\n  for(int j=1;j<=J;j++){\n   for(int s=1;s<=min(j+1,J);s++)for(auto& e:b[s].t)e.clear();\n   for(int s=1;s<=j;s++){\n     auto &states=a[s].t;int d=min(s,D);int m=mod3[d],mplus=mod3[min(s+1,D)];\n     Wide top=Wide(F)<<j;Wide lower=power[min(s,60)]*(L+W);\n     if(top>2*lower)continue;\n     int charge= min(scale,int(1+(top*scale-1)/(power[min(s,60)]*L)))-pen;\n     Wide q=(top*(1<<24))/lower;\n     for(int r=0;r<m;r++){\n       List& z=states[r];\n       if(z.empty()||q*gain[d][r]>Wide(factor)*(1<<24))continue;\n       if(j==J){for(auto v:z)sum+=v;continue;}\n       int ev=r*((m+1)/2)%m;\n       int od=(3*r+1)*((mplus+1)/2)%mplus;\n       push(b[s].t[ev],z,0);\n       push(b[s+1].t[od],z,charge);\n     }\n   }\n   swap(a,b);\n  }\n }\n cout<<F<<\" \"<<pen<<\" \"<<scale<<\" \"<<D<<\" \"<<J<<\" \"<<B<<\" \"<<to_dec(sum<<max(B-J,0))<<endl;\n}\n",
+        "rank.py": "import json,subprocess\nfrom pathlib import Path\nout=[]\nfor costs in [[1,1,1],[1.2,1.1,1]]:\n tests={}\n for d,cost in zip([12,14,16],costs):\n  tests[f'q{d}']=dict(cost=cost,likelihoods={f'first_{s}':dict(cross=int(s<=d),miss=int(s>d)) for s in [12,14,16,17]})\n q=dict(version='milfoil/v1',operation='investigate',cost_unit='residual screen',prior={k:0.25 for k in tests['q12']['likelihoods']},tests=tests)\n r=json.loads(subprocess.run(['milfoil','agent'],input=json.dumps(q),text=True,capture_output=True).stdout)\n assert r['ok'],r\n print([(j['test'],j['bits_per_cost']) for j in r['result']['ranking']])\n out.append(dict(request=q,response=r))\nPath('rank.json').write_text(json.dumps(out,indent=2)+'\\n')\n",
+        "arithmetic.py": "from fractions import Fraction as F\nimport json\nfrom pathlib import Path\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.resolvent import record_for\nfrom milfoil.findings import evidence_rows\n\ndef solve(floor):\n rows=[tuple(map(int,t.split()))for t in Path('selected.txt').read_text().splitlines() if int(t.split()[0])==floor]\n candidates=[]\n for K,C,U,D,J,B,n,T in rows:\n  if 541*U>1000*C:candidates.append((1+1000*T//(541*U-1000*C),C,U,T))\n q,c,u,t=min(candidates)\n assert (541*u-1000*c)*(q-1)<=1000*t\n statement=f'For every integer Q ≥ {q}, the line ({c}Q + {t})/{u} is strictly below 0.541 Q in the F = {floor} times 2^60 test.'\n z=dict(variables=dict(Q='int'),assumptions=[dict(coefficients=dict(Q=1),op='>=',rhs=str(q))],target=dict(coefficients=dict(Q=541*u-1000*c),op='>=',rhs=str(1000*t+1)))\n claim=dict(id='cross'+str(floor),statement=statement,question='mathematical_possibility',assumptions=['The listed integer coefficients are inputs to this arithmetic comparison.'],parameters=dict(z3=z),stages=[dict(solvers=['z3'])])\n req=dict(version='milfoil/v1',operation='evaluate',claims=[claim])\n resp=agent.run(req)\n assert resp['ok'],str(resp)[:210]\n rec=list(evidence_rows(resp['result']))\n print(q,rec[0]['status'])\n assert len(rec)==1 and rec[0]['status']=='supported' and agent.run(req)==resp\n chk=dict(request=req,response=resp,receipt_id=digest([req,resp]),purpose=statement)\n return dict(check=chk,native=record_for(chk,True))\nresult=[solve(floor) for floor in [2075,8192]]\nf=Path('arithmetic.json')\nif f.exists():assert json.loads(f.read_text())==result\nelse:f.write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\\n')\n",
+        "bench.py": "from pathlib import Path\nimport sys\nfrom fractions import Fraction as F\ndef logs(b,t=130):\n    r=F(b-1,b+1)\n    bot=sum(2*r**i/i for i in range(1,2*t,2))\n    return bot,bot+2*r**(2*t+1)/(2*t+1)/(1-r*r)\nx,X=logs(2); y,Y=logs(3)\ndef run(n,m,a,b):\n    # sum from i=0 to n-1 of floor((a*i+b)/m)\n    t=0\n    while n:\n        q,a=divmod(a,m)\n        k,b=divmod(b,m)\n        t+=q*n*(n-1)//2+k*n\n        n,b=divmod(a*n+b,m)\n        a,m=m,a\n    return t\ndef count(N,bot,top):\n    return sumfloor(N,top)-sumfloor(N,bot)\ndef sumfloor(N,rate):\n    return run(N+1,rate.denominator,rate.numerator,0)\nM=2075*2**60\nH=137500000000\ndef affine(N,a,b):\n from math import lcm\n D=lcm(a.denominator,b.denominator)\n return run(N,D,int(a*D),int((a+b)*D))\n\ndef lines(floor=2075):\n t=[(F(541,1000),F(0))]\n for f in Path('.').glob('step*.log'):\n  for l in f.read_text().splitlines():\n   k,c,u,d,j,b,m,v=map(int,l.split()[:8])\n   if k==floor:t.append((F(c,u),F(v,u)))\n return t\ndef total(n,lines,floor=2075):\n denominator=3*floor*2**60\n r=0\n # Deduplicate dominated slopes\n t=[(c,min(v for k,v in lines if k==c)) for c in set(k for k,v in lines)]\n for c,b in t:\n  lo=H+1;hi=n\n  for a,h in t:\n   if a>c:lo=max(lo,1+((b-h)/(a-c))//1)\n   if a<c:hi=min(hi,((h-b)/(c-a))//1)\n  if lo>hi:continue\n  def terms(n):\n   z=affine(n,(y+c/denominator)/X,b/(X*denominator))-sumfloor(n,Y/x)\n   w=affine(n,(Y+c/denominator)/x,b/(x*denominator))-sumfloor(n,y/X)\n   assert z==w\n   return z\n  r+=terms(hi)-terms(lo-1)\n return r\nif __name__=='__main__':\n t=lines()\n for n in (10**12,10**13,10**14,10**15,10**16,10**18):\n  print(n,total(n,t[:1]),total(n,t),float(min(c+b/n for c,b in t)))\n if 'gaps' in sys.argv:\n  for i in range(1,total(10**12,t[:1])+1):\n   a=H;b=10**12\n   while b-a>1:\n    c=(a+b)//2\n    if total(c,t[:1])>=i:b=c\n    else:a=c\n   p=int(b*y/X)+1\n   print(b,float(3*M*(p*x-b*Y)/b),float(min(c+v/b for c,v in t)))\n",
+        "replay.sh": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\nexport PYTHONDONTWRITEBYTECODE=1\nexport OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1\nmkdir -p repeated\ncp rank.py repeated/\nif command -v milfoil >/dev/null; then\n (cd repeated && python3 rank.py)\n cmp repeated/rank.json rank.json\n # Set MILFOIL_PYTHON to the interpreter with Milfoil when it differs from python3.\n \"${MILFOIL_PYTHON:-python3}\" arithmetic.py\nfi\nfor method in survive forward; do\n c++ -std=c++20 -O3 \"$method.cpp\" -o \"repeated/$method\"\n while read -r k c u d j b n t; do\n   \"repeated/$method\" \"$k\" \"$c\" \"$u\" \"$d\" \"$j\" \"$b\" |awk 'NF==7 {print} NF>7 {print $1,$2,$3,$4,$5,$6,$8}'\n done <selected.txt > \"repeated/$method.log\"\ndone\npython3 validate.py repeated/survive.log repeated/forward.log\n",
+        "validate.py": "from bench import *\nimport json\nrows=[list(map(int,l.split())) for l in Path('selected.txt').read_text().splitlines()]\nexpected=[row[:6]+[row[-1]] for row in rows]\nassert len(expected)==53\nfor name in sys.argv[1:] or ['forward.log']:\n found=[list(map(int,l.split())) for l in Path(name).read_text().splitlines()]\n if len(found[0])>7:found=[row[:6]+[row[7]]for row in found]\n assert expected==found,name\nprint(\"Matched 53 integer bounds\")\ndef compare(floor):\n trial=[(F(c,u),F(t,u)) for k,c,u,d,j,b,n,t in rows if k==floor]\n baseline=[(F(541,1000),F(0))]\n combined=baseline+trial\n cross=min(1+b//(F(541,1000)-c) for c,b in trial if c<F(541,1000))\n res=dict(floor=floor,crossover=cross,counts=[])\n for j in [12,13,14,15,16,18]:\n  n=10**j\n  counts=[total(n,terms,floor)for terms in [baseline,trial,combined]]\n  res['counts'].append([j,*counts])\n if floor==2075:\n  assert res['counts'][:4]==[[12,49,56,49],[13,5427,5180,5173],[14,543738,481544,481537],[15,54375419,44850422,44850415]]\n  best=F(0)\n  for i in range(1,50):\n   a=H;b=10**12\n   while b-a>1:\n    c=(a+b)//2\n    if total(c,baseline,floor)>=i:b=c\n    else:a=c\n   p=int(b*y/X)+1\n   assert int(b*Y/x)+1==p\n   top=3*M*(p*X-b*y)/b\n   if top>best:\n    best=top;q=b;least=3*M*(p*x-b*Y)/b\n  assert q==930159797213 and F(47466464694,10**11)<least<best<F(47466464695,10**11)\n  assert min(c+b/10**12 for c,b in trial)==F(541170995886313,10**15)\n  res['largest_required_slope']=dict(Q=q,interval=['0.47466464694','0.47466464695'])\n else:assert [x[2] for x in res['counts'][:2]]==[14,1359]\n return res\nout=[compare(k)for k in (2075,8192)]\nprint(json.dumps(out))\nf=Path('counts.json')\nif f.exists():assert out==json.loads(f.read_text())\nelse:f.write_text(json.dumps(out,indent=2)+'\\n')\n",
+        "select_lines.py": "from bench import *\nimport json\ndef active(floor):\n by={}\n for f in [Path('first1.log')]+sorted(Path('.').glob('step*.log')):\n  for l in f.read_text().splitlines():\n   K,C,U,D,J,B,n,T=map(int,l.split()[:8])\n   if K!=floor:continue\n   c=F(C,U); intercept=F(T,U)\n   if c not in by or by[c][0]>intercept:\n    by[c]=(intercept,[K,C,U,D,J,B,n,T])\n out=[]\n for c,(v,row) in sorted(by.items(),reverse=True):\n  lo=H+1;hi=10**30\n  for k,(w,t) in by.items():\n   if k>c:lo=max(lo,1+(v-w)//(k-c))\n   if k<c:hi=min(hi,(w-v)//(c-k))\n  if lo<=hi:out.append(row)\n return out\nif __name__=='__main__':\n allrows=active(2075)+active(8192)\n Path('selected.txt').write_text(''.join(' '.join(map(str,row))+'\\n' for row in allrows))\n for k in (2075,8192):\n  rows=active(k)\n  t=[(F(c,u),F(v,u))for _,c,u,_,_,_,_,v in rows]\n  print(k,len(rows),[(float(c),round(float(b))) for c,b in t[:5]])\n  for n in (10**12,10**13,10**14,10**15,10**16,10**18):\n   print(n,total(n,[(F(541,1000),F(0))],k),total(n,t,k),total(n,t+[(F(541,1000),F(0))],k),float(min(c+b/n for c,b in t)))\n  print('cross 541',min(1+b//(F(541,1000)-c) for c,b in t if c<F(541,1000)))\n"
+      }
+    }
+  }
+}

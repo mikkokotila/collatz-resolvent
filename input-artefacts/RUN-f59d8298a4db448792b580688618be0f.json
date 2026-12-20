@@ -168,7 +168,9 @@
       "limitations": [
         "This cannot be used to claim an integer cycle or to disprove an integer-only bound."
       ],
-      "premise_claim_ids": []
+      "premise_claim_ids": [
+        "c-suffix"
+      ]
     },
     {
       "id": "e-cap",
@@ -182,7 +184,9 @@
       "limitations": [
         "No effective starting floor for a given list is asserted."
       ],
-      "premise_claim_ids": []
+      "premise_claim_ids": [
+        "c-cycle"
+      ]
     }
   ],
   "claims": [
@@ -469,7 +473,32 @@
       }
     }
   ],
-  "connectors": [],
+  "connectors": [
+    {
+      "id": "d-cycle-suffix",
+      "from": "c-cycle",
+      "to": "c-suffix",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The rational trajectories use the full depth-15 inverse check at each of the sixteen phase endpoints.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cycle"
+      ]
+    },
+    {
+      "id": "d-cap-cycle",
+      "from": "c-cap",
+      "to": "c-cycle",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The period restriction further specializes the rational construction with the same admissible inverse paths.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "q-lift",

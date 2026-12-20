@@ -113,7 +113,9 @@
       "limitations": [
         "Conditional computer-assisted result. The 2^71 verification and the published analytic reduction remain external. No new Lean certification. Z3 checks only the arithmetic after layer numerators are supplied."
       ],
-      "premise_claim_ids": []
+      "premise_claim_ids": [
+        "c-finite"
+      ]
     },
     {
       "id": "e-2f9fe91dc6d2ab370ae0ba5a4ad8448d",
@@ -388,7 +390,20 @@
       }
     }
   ],
-  "connectors": [],
+  "connectors": [
+    {
+      "id": "d-bound-finite",
+      "from": "c-bound",
+      "to": "c-finite",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The numerical upper bound uses the checked finite subtotal at 96 layers and precision 512.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "q-finite",
