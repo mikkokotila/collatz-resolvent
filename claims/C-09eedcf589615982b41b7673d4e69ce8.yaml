@@ -1,0 +1,45 @@
+id: C-09eedcf589615982b41b7673d4e69ce8
+class: observed_fact
+statement: The 128-bit sample checker’s documented relaxation was insufficient for
+  a full replay. In the 33 completed pilot outcomes, six parts hit the depth cap and
+  one used the fallback despite matching the reference counts.
+uncertainty: medium
+evidence_ids:
+- E-20ee64bb161e53eb9d3703b8c557fc71
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - F=2075 times 2^60, D=9, H=128, c=0.541. Prefix rank modulo 512 at depth 17.
+        Maximum 1500000000 visits per part.
+      - Only the first 33 saved pilot outcomes, excluding processes running at diagnostic
+        interruption.
+    observed: {}
+  outcome:
+    name: Replay outcomes for 128-bit pilot
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The 128-bit sample checker’s documented relaxation was insufficient for
+        a full replay. In the 33 completed pilot outcomes, six parts hit the depth
+        cap and one used the fallback despite matching the reference counts.
+  provenance:
+    evidence_ids:
+    - E-20ee64bb161e53eb9d3703b8c557fc71
+    source_ids:
+    - S-018c6ef83ad75874b61fbe99a8dba11b
+    - S-cbecc58a04c95c2baa62d69ecfe03ed5
+    derivation:
+      kind: calculated
+      method: Inspection of assertion exits, completed comparisons and late-state
+        counts before the diagnostic stop.
+      inputs:
+      - F=2075 times 2^60, D=9, H=128, c=0.541. Prefix rank modulo 512 at depth 17.
+        Maximum 1500000000 visits per part.
+      - Only the first 33 saved pilot outcomes, excluding processes running at diagnostic
+        interruption.
+edition:
+  submission_id: RUN-6ca14cb4c1064162b202b128e831bbcd
+  number: 1
