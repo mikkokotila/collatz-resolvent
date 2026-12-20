@@ -1,0 +1,197 @@
+schema_version: '1.3'
+id: BC-17cc988bce014235a49697a8a4930b38
+submission_id: RUN-17cc988bce014235a49697a8a4930b38
+input_method: simulation
+submission_sha256: c80f44a44c7aae3444d2da05e4dc4206503890d31b2447f7401551f87a1424dd
+completed_at: '2026-12-20T22:24:51.092709Z'
+claim_dispositions:
+- candidate_id: c-finite
+  disposition: created
+  claim_id: C-f1fadf53f11c502abb2ab6bd1ff60c86
+  reason: Ordered numerator equality and rational summation are auditable. This is
+    a calculation with common mathematical assumptions.
+- candidate_id: c-bound
+  disposition: created
+  claim_id: C-6ecb80588ac4574892c23a5766bd70bd
+  reason: All altered parameters preserve the upper-sum and rounding direction. The
+    result remains conditional on the floor and computation.
+- candidate_id: c-2f9fe91dc6d2ab370ae0ba5a4ad8448d
+  disposition: created
+  claim_id: C-566c243bf9285b47a521de53d419db74
+  reason: Milfoil verified the arithmetic from the listed inputs. The inference does
+    not independently verify the recurrence.
+- candidate_id: c-43e2d00fe38518895c92ddbf4032b722
+  disposition: created
+  claim_id: C-9c22bb9126d1520cafd8a273afea7cb9
+  reason: Milfoil verified the arithmetic from the listed inputs. The inference does
+    not independently verify the recurrence.
+- candidate_id: c-f95864c6ec795ee7ea8b9d89492b0a53
+  disposition: created
+  claim_id: C-37120cdb429d5e8bbaadd1ae12da632d
+  reason: Milfoil verified the arithmetic from the listed inputs. The inference does
+    not independently verify the recurrence.
+created:
+  claims:
+  - claims/C-37120cdb429d5e8bbaadd1ae12da632d.yaml
+  - claims/C-566c243bf9285b47a521de53d419db74.yaml
+  - claims/C-6ecb80588ac4574892c23a5766bd70bd.yaml
+  - claims/C-9c22bb9126d1520cafd8a273afea7cb9.yaml
+  - claims/C-f1fadf53f11c502abb2ab6bd1ff60c86.yaml
+  evidence:
+  - evidence/E-212c2af2702c5eeabd7e006725c0d766.yaml
+  - evidence/E-78c253e5dd455c64bb814a2ea7fa11eb.yaml
+  - evidence/E-80e628d0d2795aaeabbd7883fdeb4018.yaml
+  - evidence/E-8644959eb9fa57dcbbca43ab991f4ede.yaml
+  - evidence/E-a48a9c75a9f5507285804b7c29a7260a.yaml
+  sources:
+  - sources/S-1a0dd5ff753557968ea8c120000192bd.yaml
+  - sources/S-4b6966805c1b5642acca38f3ab663f8f.yaml
+  - sources/S-5524936c961f57cca77d74bbbed6d739.yaml
+  - sources/S-ab4dba0780ea515790fa420a95985526.yaml
+  - sources/S-c5afee5a363c5b06995b4d87cad7a299.yaml
+  - sources/S-d06d890e04be54ecbcb999965a9e432d.yaml
+  graph: []
+  questions:
+  - questions/Q-09f1f70e28f55846b1584de44af46035.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-37120cdb429d5e8bbaadd1ae12da632d.yaml
+- claims/C-566c243bf9285b47a521de53d419db74.yaml
+- claims/C-6ecb80588ac4574892c23a5766bd70bd.yaml
+- claims/C-9c22bb9126d1520cafd8a273afea7cb9.yaml
+- claims/C-f1fadf53f11c502abb2ab6bd1ff60c86.yaml
+- evidence/E-212c2af2702c5eeabd7e006725c0d766.yaml
+- evidence/E-78c253e5dd455c64bb814a2ea7fa11eb.yaml
+- evidence/E-80e628d0d2795aaeabbd7883fdeb4018.yaml
+- evidence/E-8644959eb9fa57dcbbca43ab991f4ede.yaml
+- evidence/E-a48a9c75a9f5507285804b7c29a7260a.yaml
+- questions/Q-09f1f70e28f55846b1584de44af46035.yaml
+- sources/S-1a0dd5ff753557968ea8c120000192bd.yaml
+- sources/S-4b6966805c1b5642acca38f3ab663f8f.yaml
+- sources/S-5524936c961f57cca77d74bbbed6d739.yaml
+- sources/S-ab4dba0780ea515790fa420a95985526.yaml
+- sources/S-c5afee5a363c5b06995b4d87cad7a299.yaml
+- sources/S-d06d890e04be54ecbcb999965a9e432d.yaml
+connection_review:
+- considered_claim_ids:
+  - C-2dae6c37d0fe59d197526c199cc258b4
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: The earlier design identified a cap as useful but is not evidence that a
+    tighter cap holds. This computation does not test the minimum-versus-period implication.
+  candidate_id: c-2f9fe91dc6d2ab370ae0ba5a4ad8448d
+- considered_claim_ids:
+  - C-2dae6c37d0fe59d197526c199cc258b4
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: The earlier design identified a cap as useful but is not evidence that a
+    tighter cap holds. This computation does not test the minimum-versus-period implication.
+  candidate_id: c-43e2d00fe38518895c92ddbf4032b722
+- considered_claim_ids:
+  - C-2dae6c37d0fe59d197526c199cc258b4
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: The earlier design identified a cap as useful but is not evidence that a
+    tighter cap holds. This computation does not test the minimum-versus-period implication.
+  candidate_id: c-bound
+- considered_claim_ids:
+  - C-2dae6c37d0fe59d197526c199cc258b4
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: The earlier design identified a cap as useful but is not evidence that a
+    tighter cap holds. This computation does not test the minimum-versus-period implication.
+  candidate_id: c-f95864c6ec795ee7ea8b9d89492b0a53
+- considered_claim_ids:
+  - C-2dae6c37d0fe59d197526c199cc258b4
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: no_justified_connection
+  reason: The earlier design identified a cap as useful but is not evidence that a
+    tighter cap holds. This computation does not test the minimum-versus-period implication.
+  candidate_id: c-finite
+follow_up_gaps: []
+counts:
+  created_claims: 5
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 0
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: a2ced120204226f0d84cd9986d2159b9d85ffd752e1fbb324fa7235e01a0d65f
+model_decisions_sha256: 78affc33fefa5d6ee48314b4b18f461861acadaff04a04b2eb236294d907307f
+admission_decisions:
+  claims:
+    c-finite:
+      action: accept
+      reason: Ordered numerator equality and rational summation are auditable. This
+        is a calculation with common mathematical assumptions.
+    c-bound:
+      action: accept
+      reason: All altered parameters preserve the upper-sum and rounding direction.
+        The result remains conditional on the floor and computation.
+    c-2f9fe91dc6d2ab370ae0ba5a4ad8448d:
+      action: accept
+      reason: Milfoil verified the arithmetic from the listed inputs. The inference
+        does not independently verify the recurrence.
+    c-43e2d00fe38518895c92ddbf4032b722:
+      action: accept
+      reason: Milfoil verified the arithmetic from the listed inputs. The inference
+        does not independently verify the recurrence.
+    c-f95864c6ec795ee7ea8b9d89492b0a53:
+      action: accept
+      reason: Milfoil verified the arithmetic from the listed inputs. The inference
+        does not independently verify the recurrence.
+  connection_review:
+    c-finite:
+      considered_claim_ids:
+      - C-2dae6c37d0fe59d197526c199cc258b4
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: The earlier design identified a cap as useful but is not evidence that
+        a tighter cap holds. This computation does not test the minimum-versus-period
+        implication.
+    c-bound:
+      considered_claim_ids:
+      - C-2dae6c37d0fe59d197526c199cc258b4
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: The earlier design identified a cap as useful but is not evidence that
+        a tighter cap holds. This computation does not test the minimum-versus-period
+        implication.
+    c-2f9fe91dc6d2ab370ae0ba5a4ad8448d:
+      considered_claim_ids:
+      - C-2dae6c37d0fe59d197526c199cc258b4
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: The earlier design identified a cap as useful but is not evidence that
+        a tighter cap holds. This computation does not test the minimum-versus-period
+        implication.
+    c-43e2d00fe38518895c92ddbf4032b722:
+      considered_claim_ids:
+      - C-2dae6c37d0fe59d197526c199cc258b4
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: The earlier design identified a cap as useful but is not evidence that
+        a tighter cap holds. This computation does not test the minimum-versus-period
+        implication.
+    c-f95864c6ec795ee7ea8b9d89492b0a53:
+      considered_claim_ids:
+      - C-2dae6c37d0fe59d197526c199cc258b4
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: no_justified_connection
+      reason: The earlier design identified a cap as useful but is not evidence that
+        a tighter cap holds. This computation does not test the minimum-versus-period
+        implication.
+  follow_up_gaps: []
+edition: 1

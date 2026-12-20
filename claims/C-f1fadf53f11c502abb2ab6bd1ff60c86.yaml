@@ -1,0 +1,45 @@
+id: C-f1fadf53f11c502abb2ab6bd1ff60c86
+class: derived_inference
+statement: Both implementations returned identical ordered layer numerators for every
+  panel. The finite subtotals for (layers, precision) = (24,128), (48,128), (96,512)
+  were respectively 9601633043/137438953472, 19147948373/274877906944 and 36363944331/549755813888.
+uncertainty: medium
+evidence_ids:
+- E-80e628d0d2795aaeabbd7883fdeb4018
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut map with odd branch (3x+1)/2. Exclude the cycle through 1.
+      - F=2^71, B=27, horizon=525, inverse depths 6 and 2, maximum charge 321/64,
+        debit 1/64, fee scale 2^38.
+      - Equal charge layers and upward grid rounding. Panels (24,128), (48,128), (96,512).
+    observed: {}
+  outcome:
+    name: Finite subtotal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both implementations returned identical ordered layer numerators for every
+        panel. The finite subtotals for (layers, precision) = (24,128), (48,128),
+        (96,512) were respectively 9601633043/137438953472, 19147948373/274877906944
+        and 36363944331/549755813888.
+  provenance:
+    evidence_ids:
+    - E-80e628d0d2795aaeabbd7883fdeb4018
+    source_ids:
+    - S-d06d890e04be54ecbcb999965a9e432d
+    - S-ab4dba0780ea515790fa420a95985526
+    derivation:
+      kind: calculated
+      method: Integer recurrence and exact rational comparison
+      inputs:
+      - Shortcut map with odd branch (3x+1)/2. Exclude the cycle through 1.
+      - F=2^71, B=27, horizon=525, inverse depths 6 and 2, maximum charge 321/64,
+        debit 1/64, fee scale 2^38.
+      - Equal charge layers and upward grid rounding. Panels (24,128), (48,128), (96,512).
+edition:
+  submission_id: RUN-17cc988bce014235a49697a8a4930b38
+  number: 1

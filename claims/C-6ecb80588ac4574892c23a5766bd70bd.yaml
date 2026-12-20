@@ -1,0 +1,47 @@
+id: C-6ecb80588ac4574892c23a5766bd70bd
+class: derived_inference
+statement: Assuming all positive starts below 2^71 reach 1, the 96-layer, precision-512
+  recurrence bounds the sum over distinct nontrivial positive shortcut Collatz cycles
+  of p ln 2 − k ln 3 by 3339591797873196400640/147967483129915550029141, where p is
+  least shortcut period and k counts odd steps per period.
+uncertainty: medium
+evidence_ids:
+- E-78c253e5dd455c64bb814a2ea7fa11eb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut map with odd branch (3x+1)/2. Exclude the cycle through 1.
+      - F=2^71, B=27, horizon=525, inverse depths 6 and 2, maximum charge 321/64,
+        debit 1/64, fee scale 2^38.
+      - Equal charge layers and upward grid rounding. Panels (24,128), (48,128), (96,512).
+    observed: {}
+  outcome:
+    name: Upper bound on the sum of positive cycle gaps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assuming all positive starts below 2^71 reach 1, the 96-layer, precision-512
+        recurrence bounds the sum over distinct nontrivial positive shortcut Collatz
+        cycles of p ln 2 − k ln 3 by 3339591797873196400640/147967483129915550029141,
+        where p is least shortcut period and k counts odd steps per period.
+  provenance:
+    evidence_ids:
+    - E-78c253e5dd455c64bb814a2ea7fa11eb
+    source_ids:
+    - S-c5afee5a363c5b06995b4d87cad7a299
+    - S-d06d890e04be54ecbcb999965a9e432d
+    - S-ab4dba0780ea515790fa420a95985526
+    derivation:
+      kind: calculated
+      method: Integer recurrence and exact rational comparison
+      inputs:
+      - Shortcut map with odd branch (3x+1)/2. Exclude the cycle through 1.
+      - F=2^71, B=27, horizon=525, inverse depths 6 and 2, maximum charge 321/64,
+        debit 1/64, fee scale 2^38.
+      - Equal charge layers and upward grid rounding. Panels (24,128), (48,128), (96,512).
+edition:
+  submission_id: RUN-17cc988bce014235a49697a8a4930b38
+  number: 1
