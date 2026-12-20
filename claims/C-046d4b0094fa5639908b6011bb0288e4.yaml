@@ -1,0 +1,43 @@
+id: C-046d4b0094fa5639908b6011bb0288e4
+class: derived_inference
+statement: Milfoil chose a threshold of 2071768355 for the minimum under a uniform
+  prior and 2071768369 when weights rose linearly from 1 to 56. Both probes were met.
+uncertainty: medium
+evidence_ids:
+- E-b738883ca2c2595daa5bb4eb34909338
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The tested integer range was 2071768327 through 2071768382.
+      - One unit per threshold check and deterministic observations at each internal
+        bin boundary.
+    observed: {}
+  outcome:
+    name: Threshold sensitivity of the investigation design
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil chose a threshold of 2071768355 for the minimum under a uniform
+        prior and 2071768369 when weights rose linearly from 1 to 56. Both probes
+        were met.
+  provenance:
+    evidence_ids:
+    - E-b738883ca2c2595daa5bb4eb34909338
+    source_ids:
+    - S-120dbcc873c55b34bd86c7945e2153bd
+    - S-76877f7880b45820a0a4231a6c23e6a5
+    - S-3a90829857c7511382ae61965169a68b
+    derivation:
+      kind: calculated
+      method: Milfoil investigate under two stipulated design priors followed by threshold
+        comparisons
+      inputs:
+      - The tested integer range was 2071768327 through 2071768382.
+      - One unit per threshold check and deterministic observations at each internal
+        bin boundary.
+edition:
+  submission_id: RUN-4cce5f31cc649fd176041e72accede21
+  number: 1

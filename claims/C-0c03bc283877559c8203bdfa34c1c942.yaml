@@ -1,0 +1,49 @@
+id: C-0c03bc283877559c8203bdfa34c1c942
+class: derived_inference
+statement: For any positive finite block length N under these fixed caps, the sharp
+  gains are the minimum of M_j and one plus the maximum of M_j. The extrema of M_j,
+  the occupancy immediately after the j-th point, are computable by first-return induction
+  with at most five cells at each stage.
+uncertainty: medium
+evidence_ids:
+- E-a8ae3304ec7c511abb768b6aeb871938
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - Both filters are at their constant caps. Q counts odd departures and the N
+        integer candidates run from q through q+N−1.
+      - Points are indexed by j=0 through N−1 before circular sorting.
+    observed: {}
+  outcome:
+    name: Finite rotation algorithm
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any positive finite block length N under these fixed caps, the sharp
+        gains are the minimum of M_j and one plus the maximum of M_j. The extrema
+        of M_j, the occupancy immediately after the j-th point, are computable by
+        first-return induction with at most five cells at each stage.
+  provenance:
+    evidence_ids:
+    - E-a8ae3304ec7c511abb768b6aeb871938
+    source_ids:
+    - S-76877f7880b45820a0a4231a6c23e6a5
+    - S-fa056ee927835d75a7428199348489e5
+    derivation:
+      kind: calculated
+      method: a signed rotation word and a first-return partition with concatenated
+        prefix summaries
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - Both filters are at their constant caps. Q counts odd departures and the N
+        integer candidates run from q through q+N−1.
+      - Points are indexed by j=0 through N−1 before circular sorting.
+edition:
+  submission_id: RUN-4cce5f31cc649fd176041e72accede21
+  number: 1

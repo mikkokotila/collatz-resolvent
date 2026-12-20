@@ -1,0 +1,3460 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-4cce5f31cc649fd176041e72accede21",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T23:41:38.385819+00:00",
+  "researcher": "Codex",
+  "title": "Ordinary Collatz | exact improvement in late blocks of odd periods",
+  "scope": "All widths and both frozen verification floors. Compare the earlier and revised filters once both gap thresholds are constant. Q is the number of odd inputs per least positive shortcut period.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Every late block of a trillion consecutive Q gains 2071768371 to 2071768398 exclusions under the fixed comparison. Both extremes and all intermediate gains occur arbitrarily late. The lower bound rises by 44.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-pinned",
+      "kind": "model",
+      "title": "Frozen two-cap comparison and earlier finite controls",
+      "uri": null,
+      "date": null,
+      "locator": "Revision c7bd453bbd295fdb5cbe40be1964bfe2e20c737e, RUN-1ab1e0777a82a167ba3d03f3d4f9188a and its premises.",
+      "excerpt": "Old and revised rational caps control all sufficiently late candidate odd periods. The previous bounds on the trillion-term minimum left a difference of 55.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "First returns and signed occupation differences",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.replay.report.md and method_metadata.replay.induce.py",
+      "excerpt": "A moving arc changes occupancy by unit steps. Prefix extrema of a signed rotation word give the sharp range.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-check",
+      "kind": "simulation",
+      "title": "Symbolic run calculation, direct controls and integer witnesses",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.results, runs, witnesses and support",
+      "excerpt": "A second rotation calculation and integer floor sums check the claimed extrema using the same fixed constants.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-milfoil",
+      "kind": "simulation",
+      "title": "Milfoil investigation of minimum occupancy",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.milfoil, uniform and tilted priors",
+      "excerpt": "A single binary threshold check costs one unit in either design.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-134eea19f4f3f26aaf5958739cb934ac",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:134eea19f4f3f26aaf5958739cb934ac101aedd36fcc8978062b2fbe9df0d9f0",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"high\",\"question\":\"mathematical_possibility\",\"statement\":\"If D/2<a<D and 0\\u2264x<D\\u2212a, the two-step return x+2a\\u2212D is strictly positive.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"high\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-c7770d20ad81973947618d2e3c9e2f1a",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:c7770d20ad81973947618d2e3c9e2f1a8078eb51f49ec0c55e5d3903186e39e8",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"low\",\"question\":\"mathematical_possibility\",\"statement\":\"If 0<a<D/2 and D\\u22122a\\u2264x<D\\u2212a, the two-step return x+2a\\u2212D is strictly below D\\u2212a.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"low\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "Eight consecutive bins each cover seven possible values of the minimum. The top probes earn 1 bit and about 0.987475 bit respectively. The exact minimum meets both thresholds.",
+      "source_ids": [
+        "s-milfoil",
+        "s-pinned",
+        "s-check"
+      ],
+      "independent": false,
+      "limitations": [
+        "The weights measure design sensitivity and give no mathematical probability."
+      ],
+      "premise_claim_ids": [
+        "C-b5e460ee973155e4a748d087794939d0",
+        "c-sharp"
+      ]
+    },
+    {
+      "id": "e-discard",
+      "kind": "derivation",
+      "summary": "The first step reaches 6, outside the return interval. The second reaches 2. The corrected step is 2a−D.",
+      "source_ids": [
+        "s-proof",
+        "s-check"
+      ],
+      "independent": false,
+      "limitations": [
+        "Only the rejected update rule is refuted."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-method",
+      "kind": "derivation",
+      "summary": "The difference M_(j+1)−M_j is a difference of two shifted indicators. The initial zero and four endpoint cuts include the natural rotation cut. Under induction the natural cut stays or projects to its successor, so the cell count cannot increase. Integer floor brackets stabilize because the logarithmic forms cannot equal the rational width.",
+      "source_ids": [
+        "s-pinned",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+      ],
+      "premise_claim_ids": [
+        "C-0d6d5c4a76bc52a7b131300e0d5af26e",
+        "C-668f416ef810551493c0126659007e04"
+      ]
+    },
+    {
+      "id": "e-sharp",
+      "kind": "derivation",
+      "summary": "Both reductions give M_0=2071768378. The minimum prefix is −7 at index 818828574773 and the maximum is +19 at index 37325057032. The upper endpoint includes one further count just before a downward step. The phases visit every open constant-count cell arbitrarily late.",
+      "source_ids": [
+        "s-pinned",
+        "s-proof",
+        "s-check"
+      ],
+      "independent": false,
+      "limitations": [
+        "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+      ],
+      "premise_claim_ids": [
+        "c-method"
+      ]
+    },
+    {
+      "id": "e-gain",
+      "kind": "derivation",
+      "summary": "Subtract 2071768327 from 2071768371. The floor of 10^12 times (G0−G1)/ln 2 is 2071768382.",
+      "source_ids": [
+        "s-pinned",
+        "s-proof",
+        "s-check"
+      ],
+      "independent": false,
+      "limitations": [
+        "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+      ],
+      "premise_claim_ids": [
+        "C-b5e460ee973155e4a748d087794939d0",
+        "c-sharp"
+      ]
+    },
+    {
+      "id": "e-table",
+      "kind": "derivation",
+      "summary": "Direct sorting confirms the extrema at every length from 1 through 1200 and at all seven previous controls. The two reductions agree on the minimum, maximum, first attaining indices, initial occupancy and total change for every listed length.",
+      "source_ids": [
+        "s-proof",
+        "s-check",
+        "s-pinned"
+      ],
+      "independent": false,
+      "limitations": [
+        "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+      ],
+      "premise_claim_ids": [
+        "c-method"
+      ]
+    },
+    {
+      "id": "e-activation",
+      "kind": "derivation",
+      "summary": "Take ceilings of the earlier cap divided by its slope and of the differences between the revised cap and each intercept divided by its positive slope. The last revised activation dominates both earlier slope variants.",
+      "source_ids": [
+        "s-pinned",
+        "s-proof",
+        "s-check"
+      ],
+      "independent": false,
+      "limitations": [
+        "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+      ],
+      "premise_claim_ids": [
+        "C-0d6d5c4a76bc52a7b131300e0d5af26e",
+        "C-d1e273a8188158c7ad1c4be55e7565b5",
+        "C-64659683fd0f5291a4d4e801950f0920",
+        "C-9d23c605ae1f50b9a7aa6b5453f6d3d5",
+        "C-cc64be8b855a5bf0bfc81c8c92c23e36",
+        "C-c7f867a7ced85552b2a075119f9c57c9"
+      ]
+    },
+    {
+      "id": "e-witness",
+      "kind": "derivation",
+      "summary": "The earlier and revised survivors at those two starts are respectively (34386060329,32314291958) and (34386060353,32314291955). For all 54 starts the two outward floor sums agree separately at zero and both caps.",
+      "source_ids": [
+        "s-pinned",
+        "s-proof",
+        "s-check"
+      ],
+      "independent": false,
+      "limitations": [
+        "Cycle interpretation is conditional on the recorded verification and computer-assisted certificates. The 2^73 floor is provisional. No inference about existence or convergence follows from the count of surviving periods."
+      ],
+      "premise_claim_ids": [
+        "c-sharp",
+        "c-table",
+        "c-activation"
+      ]
+    },
+    {
+      "id": "e-134eea19f4f3f26aaf5958739cb934ac",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive. reported high z3=supported.",
+      "source_ids": [
+        "s-134eea19f4f3f26aaf5958739cb934ac"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-c7770d20ad81973947618d2e3c9e2f1a",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a. reported low z3=supported.",
+      "source_ids": [
+        "s-c7770d20ad81973947618d2e3c9e2f1a"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-design",
+      "class": "derived_inference",
+      "statement": "Milfoil chose a threshold of 2071768355 for the minimum under a uniform prior and 2071768369 when weights rose linearly from 1 to 56. Both probes were met.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The tested integer range was 2071768327 through 2071768382.",
+              "One unit per threshold check and deterministic observations at each internal bin boundary."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Threshold sensitivity of the investigation design"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Milfoil chose a threshold of 2071768355 for the minimum under a uniform prior and 2071768369 when weights rose linearly from 1 to 56. Both probes were met."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-milfoil",
+            "s-pinned",
+            "s-check"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil investigate under two stipulated design priors followed by threshold comparisons",
+            "inputs": [
+              "The tested integer range was 2071768327 through 2071768382.",
+              "One unit per threshold check and deterministic observations at each internal bin boundary."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-discard",
+      "class": "derived_inference",
+      "statement": "For D=10, a=6 and x=0, reducing the original step modulo the new circumference 6 gives 0 but the first return to [0,6) lands at 2.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-discard"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Rotation of step a on [0,D).",
+              "Induce on [0,max(a,D−a))."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Rejected high-step induction rule"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For D=10, a=6 and x=0, reducing the original step modulo the new circumference 6 gives 0 but the first return to [0,6) lands at 2."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-discard"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-check"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "a direct two-step integer counterexample retained in support.py",
+            "inputs": [
+              "Rotation of step a on [0,D).",
+              "Induce on [0,max(a,D−a))."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-method",
+      "class": "derived_inference",
+      "statement": "For any positive finite block length N under these fixed caps, the sharp gains are the minimum of M_j and one plus the maximum of M_j. The extrema of M_j, the occupancy immediately after the j-th point, are computable by first-return induction with at most five cells at each stage.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-method"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "Points are indexed by j=0 through N−1 before circular sorting."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Finite rotation algorithm"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For any positive finite block length N under these fixed caps, the sharp gains are the minimum of M_j and one plus the maximum of M_j. The extrema of M_j, the occupancy immediately after the j-th point, are computable by first-return induction with at most five cells at each stage."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-method"
+          ],
+          "source_ids": [
+            "s-pinned",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "a signed rotation word and a first-return partition with concatenated prefix summaries",
+            "inputs": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "Points are indexed by j=0 through N−1 before circular sorting."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-sharp",
+      "class": "derived_inference",
+      "statement": "On the constant-cap plateau every block of 10^12 consecutive odd counts Q gains between 2071768371 and 2071768398 exclusions under G1 versus G0. Every integer between these endpoints occurs arbitrarily late.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sharp"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "N=10^12."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Exact trillion-block gain"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "On the constant-cap plateau every block of 10^12 consecutive odd counts Q gains between 2071768371 and 2071768398 exclusions under G1 versus G0. Every integer between these endpoints occurs arbitrarily late."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-sharp"
+          ],
+          "source_ids": [
+            "s-pinned",
+            "s-proof",
+            "s-check"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "integer first-return induction and separate monotone-run grouping with independent logarithm enclosures",
+            "inputs": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "N=10^12."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-gain",
+      "class": "derived_inference",
+      "statement": "For a trillion consecutive Q on the plateau the exact minimum improves the earlier guarantee by 44 and falls 11 below the floor of mean occupancy.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-gain"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "N=10^12."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Change in the guaranteed gain"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a trillion consecutive Q on the plateau the exact minimum improves the earlier guarantee by 44 and falls 11 below the floor of mean occupancy."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-gain"
+          ],
+          "source_ids": [
+            "s-pinned",
+            "s-proof",
+            "s-check"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "exact subtraction and outward rounding of the occupancy mean",
+            "inputs": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "N=10^12."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-table",
+      "class": "derived_inference",
+      "statement": "The sharp minimum gains for lengths 10^6, 10^9, 10^18 and 10^21 are 2067, 2071758, 2071768382076383 and 2071768382076396577. Both reductions agree on all 27 listed lengths through 10^29, including all seven earlier small controls.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-table"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "Listed lengths in method_metadata.results.induced, with separate controls as recorded in support."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Finite length controls and extensions"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The sharp minimum gains for lengths 10^6, 10^9, 10^18 and 10^21 are 2067, 2071758, 2071768382076383 and 2071768382076396577. Both reductions agree on all 27 listed lengths through 10^29, including all seven earlier small controls."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-table"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-check",
+            "s-pinned"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "independent run grouping of the same word and direct short-length sorting",
+            "inputs": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "Listed lengths in method_metadata.results.induced, with separate controls as recorded in support."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-activation",
+      "class": "derived_inference",
+      "statement": "For F=2075×2^60 both frozen comparator variants reach the common constant-cap regime by Q=3459592666730348013372. For F=2^73 they reach it by Q=13893303686292192580085. The sharp lower bounds already apply once G0 alone is active.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-activation"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "For each floor separately assume convergence of all starts below that floor.",
+              "The exact slope menu and affine rows are those of RUN-1ab1e0777a82a167ba3d03f3d4f9188a."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Applicable starts for full-filter comparisons"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For F=2075×2^60 both frozen comparator variants reach the common constant-cap regime by Q=3459592666730348013372. For F=2^73 they reach it by Q=13893303686292192580085. The sharp lower bounds already apply once G0 alone is active."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-activation"
+          ],
+          "source_ids": [
+            "s-pinned",
+            "s-proof",
+            "s-check"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "rational activation thresholds for the prior frozen comparison",
+            "inputs": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "For each floor separately assume convergence of all starts below that floor.",
+              "The exact slope menu and affine rows are those of RUN-1ab1e0777a82a167ba3d03f3d4f9188a."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-witness",
+      "class": "derived_inference",
+      "statement": "For length 10^12 the integer starts 13893398639521744543778 and 13893374669334187826233 attain the respective minimum and maximum under either full frozen comparison. Each of the 27 listed lengths has two checked extremizing starts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-witness"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "Every listed start is at least 13893303686292192580085.",
+              "Assume the corresponding floor and affine inputs when applying to full filters."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Attainment at integer starting periods"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For length 10^12 the integer starts 13893398639521744543778 and 13893374669334187826233 attain the respective minimum and maximum under either full frozen comparison. Each of the 27 listed lengths has two checked extremizing starts."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-witness"
+          ],
+          "source_ids": [
+            "s-pinned",
+            "s-proof",
+            "s-check"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "continued-fraction proposals checked by exact outward floor sums for each integer block",
+            "inputs": [
+              "G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.",
+              "Conditional on verification below 2^71 and the finite cap calculations.",
+              "Both filters are at their constant caps. Q counts odd departures and the N integer candidates run from q through q+N−1.",
+              "Every listed start is at least 13893303686292192580085.",
+              "Assume the corresponding floor and affine inputs when applying to full filters."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-134eea19f4f3f26aaf5958739cb934ac",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive. reported high z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-134eea19f4f3f26aaf5958739cb934ac"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "high z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-134eea19f4f3f26aaf5958739cb934ac"
+          ],
+          "source_ids": [
+            "s-134eea19f4f3f26aaf5958739cb934ac"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "high = If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-c7770d20ad81973947618d2e3c9e2f1a",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a. reported low z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-c7770d20ad81973947618d2e3c9e2f1a"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "low z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-c7770d20ad81973947618d2e3c9e2f1a"
+          ],
+          "source_ids": [
+            "s-c7770d20ad81973947618d2e3c9e2f1a"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "low = If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "dep0",
+      "from": "c-design",
+      "to": "C-b5e460ee973155e4a748d087794939d0",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the prior lower endpoint used in the test design.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ]
+    },
+    {
+      "id": "dep1",
+      "from": "c-design",
+      "to": "c-sharp",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the observed outcomes, separately from the design.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ]
+    },
+    {
+      "id": "dep2",
+      "from": "c-method",
+      "to": "C-0d6d5c4a76bc52a7b131300e0d5af26e",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the rational caps and the period clock.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-method"
+      ]
+    },
+    {
+      "id": "dep3",
+      "from": "c-method",
+      "to": "C-668f416ef810551493c0126659007e04",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the phase translation and open-arc interpretation used here.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-method"
+      ]
+    },
+    {
+      "id": "dep4",
+      "from": "c-sharp",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the prefix formulas, full range and finite return algorithm.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sharp"
+      ]
+    },
+    {
+      "id": "dep5",
+      "from": "c-gain",
+      "to": "C-b5e460ee973155e4a748d087794939d0",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Gives the earlier certified lower bound.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-gain"
+      ]
+    },
+    {
+      "id": "dep6",
+      "from": "c-gain",
+      "to": "c-sharp",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Gives the sharp minimum in the same late-block comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-gain"
+      ]
+    },
+    {
+      "id": "dep7",
+      "from": "c-table",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the sharp endpoint interpretation and the first calculation.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-table"
+      ]
+    },
+    {
+      "id": "dep8",
+      "from": "c-activation",
+      "to": "C-0d6d5c4a76bc52a7b131300e0d5af26e",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies both cap values.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-activation"
+      ]
+    },
+    {
+      "id": "dep9",
+      "from": "c-activation",
+      "to": "C-d1e273a8188158c7ad1c4be55e7565b5",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Justifies applying G1 for every individual cycle.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-activation"
+      ]
+    },
+    {
+      "id": "dep10",
+      "from": "c-activation",
+      "to": "C-64659683fd0f5291a4d4e801950f0920",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the lower-floor prefix.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-activation"
+      ]
+    },
+    {
+      "id": "dep11",
+      "from": "c-activation",
+      "to": "C-9d23c605ae1f50b9a7aa6b5453f6d3d5",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the 25 lower-floor affine inequalities.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-activation"
+      ]
+    },
+    {
+      "id": "dep12",
+      "from": "c-activation",
+      "to": "C-cc64be8b855a5bf0bfc81c8c92c23e36",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the higher-floor prefix.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-activation"
+      ]
+    },
+    {
+      "id": "dep13",
+      "from": "c-activation",
+      "to": "C-c7f867a7ced85552b2a075119f9c57c9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the 28 higher-floor affine inequalities.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-activation"
+      ]
+    },
+    {
+      "id": "dep14",
+      "from": "c-witness",
+      "to": "c-sharp",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Gives the sharp range at a trillion.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-witness"
+      ]
+    },
+    {
+      "id": "dep15",
+      "from": "c-witness",
+      "to": "c-table",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Gives the additional finite controls and extrema table.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-witness"
+      ]
+    },
+    {
+      "id": "dep16",
+      "from": "c-witness",
+      "to": "c-activation",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Ensures every proposed start lies in the constant-cap regime.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-witness"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-arc",
+      "question": "Can a further necessary condition on actual odd periods remove a positive fraction of the constant-cap survivors in every sufficiently long late block?",
+      "claim_ids": [
+        "c-sharp"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Every late block of a trillion consecutive Q gains 2071768371 to 2071768398 exclusions under the fixed comparison. Both extremes and all intermediate gains occur arbitrarily late. The lower bound rises by 44.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can a further necessary condition on actual odd periods remove a positive fraction of the constant-cap survivors in every sufficiently long late block?"
+    ]
+  },
+  "method_metadata": {
+    "revision": "c7bd453bbd295fdb5cbe40be1964bfe2e20c737e",
+    "preflight": {
+      "source_revision": "c7bd453bbd295fdb5cbe40be1964bfe2e20c737e",
+      "input_tree_sha256": "81a797ca5c4be9c3063d7d6b0ef1f7b81b7f17454c92ed7c0d2734849db2e151",
+      "manifest_sha256": "85d613c97844173b93bf4a07ca68fd0a85e4d15b887a961d87a8b4396cb61a96",
+      "research_index_sha256": "22905e84cdd0ec3174771111e0bd7b4d326f6b745fe08571645835610300cbff"
+    },
+    "question_reference": "Q-d2b43e3b88235266af32c8fa5d89c1b4",
+    "replay": {
+      "induce.py": "\"\"\"Exact occupancy by two-step first-return induction on a circle.\nAll comparisons use integers. No real logarithm call or sampled phase.\n\"\"\"\nfrom pathlib import Path\nfrom fractions import Fraction as R\nfrom bisect import bisect_right\nfrom hashlib import sha256\nimport json\nG0=R(10580237664102933069824,443902449389746650087423)\nG1=R(14796553482899141197,660602880000000000000)\ndelta=G0-G1\ndef logs(x,precision):\n    scale=10**precision\n    r=R(x-1,x+1)\n    terms=2*precision\n    lo=sum(2*r**j/j for j in range(1,2*terms,2))\n    tail=2*r**(2*terms+1)/((2*terms+1)*(1-r*r))\n    return (lo*scale)//1, -((-(lo+tail)*scale)//1)\ndef floors(n,m,a,b):\n    # i=0,...,n-1\n    out=0\n    while n:\n        q,a=divmod(a,m);z,b=divmod(b,m)\n        out+=q*n*(n-1)//2+z*n\n        n,b=divmod(a*n+b,m)\n        m,a=a,m\n    return out\ndef certify(Nmax,precision=96):\n    while True:\n        S=10**precision\n        u,U=logs(2,precision);v,V=logs(3,precision)\n        d=delta*S//1;D=d+1\n        assert 0<d<D<u<U<v<V\n        rows=[]\n        for sign,x,y in [(-1,-D,-d),(0,0,0),(1,d,D)]:\n            # Sums over k=1,...,Nmax. Numerators positive for all k.\n            a=floors(Nmax,U,v,v+x)\n            b=floors(Nmax,u,V,V+y)\n            assert a<=b\n            rows.append([sign,a,b])\n        if all(a==b for _,a,b in rows):\n            return dict(precision=precision,Nmax=Nmax,u=u,U=U,v=v,V=V,d=d,D=D,floor_sums=rows)\n        precision*=2\n\nclass Word:\n    __slots__=('length','total','minus','least','first','greatest','last','children')\n    def __init__(self,pos,neg):\n        z=pos-neg\n        self.length=1;self.total=z;self.minus=neg\n        self.least=min(0,z);self.first=int(z<0)\n        self.greatest=max(0,z);self.last=int(z>0)\n        self.children=None\n    def output(self):return (self.length,self.total,self.minus,self.least,self.first,self.greatest,self.last)\ndef joint(x,y):\n    if x is None:return y\n    if y is None:return x\n    z=Word.__new__(Word)\n    z.length=x.length+y.length\n    z.total=x.total+y.total\n    z.minus=x.minus+y.minus\n    if x.least<=x.total+y.least:z.least=x.least;z.first=x.first\n    else:z.least=x.total+y.least;z.first=x.length+y.first\n    if x.greatest>=x.total+y.greatest:z.greatest=x.greatest;z.last=x.last\n    else:z.greatest=x.total+y.greatest;z.last=x.length+y.last\n    z.children=x,y\n    return z\ndef truncate(z,cnt):\n    assert 0<cnt<=z.length\n    built=None\n    while z.length>cnt:\n        x,y=z.children\n        if cnt<=x.length:z=x\n        else:built=joint(built,x);cnt-=x.length;z=y\n    return joint(built,z)\n\ndef phase(N,D,a,h):\n    b=(1-N)*a%D\n    cuts=sorted({0,-a%D,(h-a)%D,-b%D,(h-b)%D})\n    return cuts,[Word(int((t+a)%D<h),int((t+b)%D<h)) for t in cuts]\ndef induce(N,cert):\n    assert 1<=N<=cert['Nmax']\n    if N==1:\n        return dict(N=1,minimum=0,maximum=1,argmin=0,argmax=0,initial=0,total=0,\n                    returns=0,max_cells=0,chain=sha256().hexdigest())\n    D=cert['u'];a=(-cert['v'])%D;h=cert['d']\n    cuts,values=phase(N,D,a,h)\n    steps=0;slots=len(cuts)\n    transcript=sha256()\n    while values[0].length<N-1:\n        assert 0<a<D\n        D1=max(a,D-a);a1=(2*a-D)%D1 if a>=D-a else a\n        split={0,D1-a,D-a}\n        for t in cuts:\n            split.add(t if t<D1 else t-a)\n        split.discard(D1)\n        nodes=sorted(split);out=[]\n        assert nodes[0]==0 and nodes[-1]<D1 and len(nodes)<=len(cuts)<=5\n        assert not a1 or D1-a1 in nodes\n        for t in nodes:\n            first=values[bisect_right(cuts,t)-1]\n            y=(t+a)%D\n            if y>=D1:\n                second=values[bisect_right(cuts,y)-1]\n                first=joint(first,second)\n                y=(y+a)%D\n            assert y<D1 and y==(t+a1)%D1\n            out.append(first)\n        transcript.update(repr((D,a,nodes,[x.output() for x in out])).encode())\n        D,a,cuts,values=D1,a1,nodes,out\n        steps+=1;slots=max(slots,len(cuts))\n    z=truncate(values[0],N-1)\n    assert z.length==N-1\n    return dict(N=N,minimum=z.minus+z.least,maximum=z.minus+z.greatest+1,\n        argmin=z.first,argmax=z.last,initial=z.minus,total=z.total,\n        returns=steps,max_cells=slots,chain=transcript.hexdigest())\ndef control(N,cert):\n    u=cert['u'];v=cert['v'];d=cert['d']\n    positions=sorted(k*v%u for k in range(N))\n    ordered=positions+[z+u for z in positions]\n    counts=[]\n    for j in range(N):\n        end=bisect_right(ordered,positions[j]+d)\n        assert ordered[end-1]!=positions[j]+d\n        counts.append(end-j-1)\n    return min(counts),max(counts)+1\ndef main():\n    des=json.loads(Path('design.json').read_text())\n    lengths=[664,665,1000,2000,5000,10000,100000,10**6,10**9]+[10**k for k in range(12,30)]\n    cert=certify(max(lengths))\n    first=induce(10**12,cert)\n    print('Primary probe',des['probe'],first,first['minimum']>=des['probe'],flush=True)\n    data=[]\n    for n in lengths:\n        r=induce(n,cert)\n        if n<=100000:assert control(n,cert)==(r['minimum'],r['maximum'])\n        if n==10**12:assert r==first\n        data.append(r)\n        print(n,r['minimum'],r['maximum'],r['returns'],r['max_cells'])\n    target={664:0,665:1,1000:1,2000:3,5000:7,10000:15,100000:203}\n    assert all(t['minimum']==target[t['N']]for t in data if t['N']in target)\n    Path('induced.json').write_text(json.dumps(dict(bounds=cert,rows=data),indent=2)+'\\n')\nif __name__=='__main__':main()\n",
+      "runs.py": "\"\"\"Independent check by grouping whole increasing runs.\nActual points are integer triples in ln(2), ln(3), delta, not grid samples.\nAll comparisons decide with outward intervals or identical triples.\n\"\"\"\nfrom pathlib import Path\nfrom fractions import Fraction\nfrom functools import cmp_to_key\nimport json\ndigest=10**124\ndef series(base):\n    # ln(base) = sum (1-1/base)^j/j over positive j.\n    u=v=1\n    s=0\n    for j in range(1,801):\n        u*=base-1;v*=base\n        s+=digest*u//(j*v)\n    assert digest*base*u*(base-1)<v*base*801\n    return s,s+801\nA=series(2);B=series(3)\nG=Fraction(10580237664102933069824,443902449389746650087423)\ng=Fraction(14796553482899141197,660602880000000000000)\nH=(int((G-g)*digest),int((G-g)*digest)+1)\nLO=(A[0],B[0],H[0]);HI=(A[1],B[1],H[1])\nzero=(0,0,0)\nU=(1,0,0)\nV=(0,1,0)\nW=(0,0,1)\ndef add(x,y,t=1):return (x[0]+y[0]*t,x[1]+y[1]*t,x[2]+y[2]*t)\ndef times(x,k):return add(zero,x,k)\ndef sign(x):\n    if x==zero:return 0\n    if sum(v*(LO[i]if v>=0 else HI[i])for i,v in enumerate(x))>0:return 1\n    assert sum(v*(HI[i]if v>=0 else LO[i])for i,v in enumerate(x))<0,'increase precision'\n    return -1\ndef cmp(x,y):return sign(add(x,y,-1))\ndef ratio(x,y):\n    # floor of the ratio. Verify with two signed differences.\n    a=sum(x[i]*(LO[i]+HI[i])for i in range(3))\n    b=sum(y[i]*(LO[i]+HI[i])for i in range(3))\n    assert b>0\n    q=a//b\n    z=add(x,y,-q)\n    assert sign(z)>=0 and cmp(z,y)<0\n    return q\ndef residue(x,y):return add(x,y,-ratio(x,y))\ndef ceiling(x,y):return -ratio(times(x,-1),y)\ndef sort(cuts):return sorted(set(cuts),key=cmp_to_key(cmp))\nidentity=(0,0,0,0,0,0,0)\ndef merge(X,Y):\n    n,b,d,i,e,j,h=X\n    m,c,f,k,g,l,r=Y\n    return (n+m,b+c,min(d,b+f),i if d<=b+f else n+k,max(e,b+g),j if e>=b+g else n+l,h+r)\ndef repeat(X,k):\n    if k==0:return identity\n    n,b,d,i,e,j,h=X\n    a=k-1 if b<0 else 0\n    z=k-1 if b>0 else 0\n    return (k*n,b*k,d+a*b,i+a*n,e+z*b,j+z*n,h*k)\ndef run(y,a,intervals,words,sz=None):\n    state=identity\n    prev=0\n    for t,X in zip(intervals[1:],words):\n        z=ceiling(add(t,y,-1),a)\n        if sz is not None:z=min(z,sz)\n        assert prev<=z\n        state=merge(state,repeat(X,z-prev))\n        prev=z\n    if sz is not None:assert prev==sz\n    return state\ndef model(N):\n    D=U\n    a=add(times(U,2),V,-1)\n    b=times(a,1-N)\n    edges=[zero]+[residue(add(z,x,-1),D)for z in (zero,W)for x in (a,b)]\n    C=sort(edges)+[D]\n    def color(x):\n        p=int(cmp(residue(add(x,a),D),W)<0)\n        q=int(cmp(residue(add(x,b),D),W)<0)\n        return (1,p-q,min(p-q,0),int(p<q),max(p-q,0),int(p>q),q)\n    words=[color(x)for x in C[:-1]]\n    n=N-1\n    end=identity\n    steps=size=0\n    while n:\n        size=max(size,len(words))\n        m=ratio(times(a,n),D)\n        k=n-ceiling(times(D,m),a)\n        y=residue(times(D,-m),a)\n        suffix=run(y,a,C,words,k)\n        end=merge(suffix,end)\n        if not m:break\n        assert 0<m<n\n        cuts=sort([residue(u,a)for u in C])\n        words=[run(t,a,C,words)for t in cuts]\n        C=cuts+[a]\n        D,a=a,residue(times(D,-1),a)\n        n=m;steps+=1\n    count,total,low,left,high,right,initial=end\n    assert count==N-1\n    return dict(N=N,minimum=initial+low,maximum=initial+high+1,argmin=left,argmax=right,initial=initial,total=total,reductions=steps,max_slots=size)\nif __name__=='__main__':\n    data=[]\n    for r in json.loads(Path('induced.json').read_text())['rows']:\n        s=model(r['N'])\n        assert all(s[k]==r[k]for k in r.keys()&s.keys()),(r,s)\n        data.append(s)\n        print(s['N'],s['minimum'],s['maximum'],s['reductions'],s['max_slots'])\n    Path('runs.json').write_text(json.dumps(data,indent=2)+'\\n')\n",
+      "witness.py": "\"\"\"Produce integer starting blocks for both extrema, check counts directly.\"\"\"\nfrom pathlib import Path\nfrom fractions import Fraction\nfrom induce import floors,G0,G1\nimport json\nCOMMON=13893303686292192580085\ndef convergent(a,b,min_size):\n    p,q,r,s=1,0,0,1\n    while b:\n        c,z=divmod(a,b)\n        p,q,r,s=p*c+r,q*c+s,p,q\n        a,b=b,z\n        if q>=min_size:return p,q\n    raise ArithmeticError('increase precision')\ndef count(n,q,B):\n    S=10**B['precision']\n    u,v,U,V=(B[t]for t in ('u','v','U','V'))\n    def check(cap):\n        x=(cap*S)//1\n        low=floors(n,U,v,q*v+x)\n        high=floors(n,u,V,q*V+x+1)\n        assert low==high\n        return high\n    old,new,base=check(G0),check(G1),check(0)\n    assert 0<=new-base<=old-base<=n\n    return dict(start=q,old_survivors=old-base,new_survivors=new-base,gain=old-new,\n        floor_sum_zero=base,floor_sum_old_cap=old,floor_sum_new_cap=new)\ndef witness(row,tag,B):\n    N=row['N'];isleast=tag=='minimum'\n    j=row['argmin' if isleast else 'argmax']\n    u,v,S=B['u'],B['v'],10**B['precision']\n    den=10000*N\n    for _ in range(10):\n        p,r=convergent(v,u,10*den)\n        target=G0+Fraction(1 if isleast else -1,den)\n        y=round((-(COMMON+j)*v-target*S)*r/u)\n        k=(pow(p,-1,r)*y)%r\n        ret=count(N,COMMON+k,B)\n        if ret['gain']==row[tag]:return ret\n        den*=10\n    raise AssertionError('No witness')\nif __name__=='__main__':\n    data=json.loads(Path('induced.json').read_text())\n    rows=[]\n    for row in data['rows']:\n        ret=dict(N=row['N'])\n        for t in ('minimum','maximum'):\n            ret[t]=witness(row,t,data['bounds'])\n        print(ret['N'],ret['minimum']['start'],ret['maximum']['start'])\n        rows.append(ret)\n    Path('witnesses.json').write_text(json.dumps(rows,indent=2)+'\\n')\n",
+      "support.py": "\"\"\"Control calculations under the frozen affine inputs of RUN-1ab1e077...\"\"\"\nfrom fractions import Fraction as R\nfrom pathlib import Path\nfrom math import ceil\nfrom induce import G0,G1,delta,induce,control\nfrom witness import COMMON\nfrom runs import model\nimport json\ndef thresholds(F):\n    A=R(541 if F==2075*2**60 else 650,3000*F)\n    rows=[(A,0)]\n    for line in Path('affine.txt').read_text().splitlines():\n        f,c,b,_,_,_,_,t=map(int,line.split())\n        if f*2**60==F:\n            rows.append((R(c,3*F*b),R(t,3*F*b)))\n    assert len(rows)==(26 if F==2075*2**60 else 29)\n    cap=max(ceil((G1-t)/m) for m,t in rows)\n    assert min(m*cap+t for m,t in rows)>=G1>min(m*(cap-1)+t for m,t in rows)\n    w=R(239405721417628923673537068706798201151902188639525251817511,10**60*F)\n    earlier=[ceil(G0/min(w,h))for h in (R(1,3*3781*2**60),R(1,3*437*10**19))]\n    assert max(earlier)<cap\n    return dict(floor=F,previous_paper=earlier[0],previous_program=earlier[1],revised=cap)\nif __name__=='__main__':\n    data=json.loads(Path('induced.json').read_text())\n    b=data['bounds']\n    entries=[thresholds(F) for F in (2075*2**60,2**73)]\n    assert max(x['revised']for x in entries)==COMMON\n    previous={6:2058,9:2071757,12:2071768327,18:2071768382076316,21:2071768382076396514}\n    rows=[]\n    for e,lo in previous.items():\n        n=10**e\n        row=next(z for z in data['rows']if z['N']==n)\n        avg=delta*n*10**b['precision']\n        hi=avg//b['U']\n        assert hi==avg//b['u']\n        assert lo<=row['minimum']<=hi<row['maximum']\n        rows.append(dict(N=n,old_lower=lo,average_floor=hi,new_lower=row['minimum'],gain=row['minimum']-lo))\n    # Counterexample to the discarded high-step update a % D1.\n    D,a,x=10,6,0\n    D1=max(a,D-a)\n    assert (x+a)%D>=D1\n    bad=a%D1\n    true=(x+2*a)%D\n    assert (x+bad)%D1!=true==(x+2*a-D)%D1\n    discarded=dict(D=D,a=a,x=x,incorrect=bad,first_return=true)\n    # This includes the small-N cases where two of the five cuts coincide.\n    for n in range(1,1201):\n        r=induce(n,b)\n        assert control(n,b)==(r['minimum'],r['maximum'])\n        t=model(n)\n        assert all(r[k]==t[k]for k in r.keys()&t.keys())\n    probes=[]\n    design=json.loads(Path('design.json').read_text())\n    for test in ('uniform','tilted'):\n        probe=design[test]['response']['result']['ranking'][0]\n        threshold=int(probe['test'].removeprefix('atleast'))\n        probes.append(dict(scenario=test,threshold=threshold,bits=probe['expected_bits'],outcome=rows[2]['new_lower']>=threshold))\n    out=dict(activation=entries,comparisons=rows,small_control='Every integer length from 1 through 1200 inclusive',discarded_high_step=discarded,probes=probes)\n    print(out)\n    Path('support.json').write_text(json.dumps(out,indent=2)+'\\n')\n",
+      "affine.txt": "2075 530 1000 5 65 65 58 11848979379375\n2075 523 1000 7 65 65 60 18170995886313\n2075 520 1000 5 65 65 60 24251146732070\n2075 505 1000 5 65 65 64 68627688941015\n2075 488 1000 7 65 65 69 191191783525524\n2075 237 500 5 64 64 144 294157795706748\n2075 455 1000 7 65 65 78 1472738532077343\n2075 224 500 5 64 64 160 1443481849591734\n2075 218 500 5 64 64 168 2913607915505347\n2075 84 200 4 65 65 90 3883844981467365\n2075 80 200 4 65 65 98 11519444674093753\n2075 75 200 4 65 65 109 41710185939396954\n2075 70 200 4 65 65 121 139856135840057458\n2075 65 200 4 65 65 135 435699424618124612\n2075 60 200 4 65 65 152 1265734193821109251\n2075 55 200 4 65 65 171 3445439433929266792\n2075 50 200 4 65 65 195 8806712298288612729\n2075 22 100 3 68 68 29 20262161971492797376\n2075 19 100 3 68 68 35 46592424471492882260\n2075 16 100 3 68 68 43 102350134891818015343\n2075 13 100 3 68 68 55 216966986410782762369\n2075 10 100 3 68 68 73 450494704441559211690\n2075 8 100 3 68 68 94 735377561432279953913\n2075 6 100 3 68 68 127 1231196973248487479702\n2075 4 100 3 68 68 195 2236933574185005376553\n8192 58 100 4 67 67 47 74961506003\n8192 56 100 4 67 67 51 403976248484\n8192 54 100 4 67 67 55 1974957108870\n8192 52 100 4 67 67 60 8848370175767\n8192 50 100 4 67 67 64 36615903636841\n8192 48 100 4 67 67 70 141175409478614\n8192 46 100 4 67 67 76 510164659082341\n8192 44 100 4 67 67 82 1733512425158746\n8192 42 100 4 67 67 89 5558415660552540\n8192 40 100 4 67 67 96 16869531522684193\n8192 38 100 4 67 67 105 48573393457893340\n8192 36 100 4 67 67 114 132905552166884137\n8192 34 100 4 67 67 125 346251899338981965\n8192 32 100 4 67 67 136 860443975910325289\n8192 30 100 4 67 67 150 2043862823793832465\n8192 28 100 4 67 67 165 4653126239148102084\n8192 26 100 3 70 70 23 19491320514934478454\n8192 24 100 3 70 70 26 36432409223387243445\n8192 22 100 3 70 70 29 66180131698819632581\n8192 20 100 3 70 70 32 117276407146453407157\n8192 18 100 3 70 70 37 203201210685985046213\n8192 16 100 3 70 70 42 345219025568453618902\n8192 14 100 3 70 70 50 577291508703782514911\n8192 12 100 3 70 70 59 952912710024877963784\n8192 10 100 3 70 70 72 1561645129160702653848\n8192 8 100 3 70 70 92 2567000452812524261692\n8192 6 100 3 70 70 126 4323918900458549180496\n8192 4 100 3 70 70 192 7891311685261884015499\n",
+      "report.md": "# Exact extra exclusions in late blocks of odd periods\n\n**Every sufficiently late block of a trillion consecutive odd counts gains between 2,071,768,371 and 2,071,768,398 exclusions.** Every integer in this range occurs arbitrarily late. The earlier lower bound improves by 44. This resolves the 55-count uncertainty in the minimum for the two fixed caps. It leaves the caps themselves unchanged.\n\n| Start of trillion-count block | Earlier survivors | Revised survivors | Extra exclusions |\n|---:|---:|---:|---:|\n| 13,893,398,639,521,744,543,778 | 34,386,060,329 | 32,314,291,958 | 2,071,768,371 |\n| 13,893,374,669,334,187,826,233 | 34,386,060,353 | 32,314,291,955 | 2,071,768,398 |\n\nHere \\(Q\\) counts odd inputs in one least period of a hypothetical nontrivial positive shortcut cycle of any width. The shortcut map divides by two on even inputs and takes \\((3x+1)/2\\) on odd inputs. All intervals are \\([q,q+N-1]\\) on the **Q** clock. The surviving counts are arithmetic candidates. These calculations give no trajectory or probability of existence. They concern late blocks and say nothing new about the first trillion counts.\n\n## Frozen comparison\n\nUse the constants at private model revision c7bd453bbd295fdb5cbe40be1964bfe2e20c737e. The [earlier exact bound](https://rstation.ai/problems/collatz/papers/217/v1) and the project’s 96-layer bound at precision 512 give the respective caps\n\\[\n G_0=\\frac{10580237664102933069824}{443902449389746650087423},\n \\qquad G_1=\\frac{14796553482899141197}{660602880000000000000}.\n\\]\nInterpretation as cycle exclusions assumes verification below \\(2^{71}\\) and the recorded computer-assisted certificates. Extending to the full earlier and revised filters assumes convergence below the corresponding floor and their recorded affine bounds. The higher floor is provisional. The arc calculation itself uses only the constants.\n\n| Verification floor | Earlier slope | Earlier cap active from | Both caps active from |\n|---|---|---:|---:|\n| \\(2075\\cdot 2^{60}\\) | Hercher paper | 311,699,104,014,086,316,207 | 3,459,592,666,730,348,013,372 |\n| \\(2075\\cdot 2^{60}\\) | Hercher program | 312,471,616,155,928,634,900 | 3,459,592,666,730,348,013,372 |\n| \\(2^{73}\\) | Weaver, either variant | 940,292,647,681,009,790,954 | 13,893,303,686,292,192,580,085 |\n\nThe first threshold column gives sufficient starts from activation of \\(G_0\\). Earlier starts can also work. The revised filter already imposes at least the restriction \\(G_1\\) at that stage. Once both filters are constant the upper bound applies too. For earlier slope \\(s\\) and rising revised lines \\(m_iQ+t_i\\), the two activation thresholds are \\(\\lceil G_0/s\\rceil\\) and \\(\\max_i\\lceil(G_1-t_i)/m_i\\rceil\\). The support calculation uses the slope choices and rows preserved from RUN-1ab1e0777a82a167ba3d03f3d4f9188a.\n\n## Proof by rotation\n\nSet \\(u=\\log 2\\), \\(v=\\log 3\\), \\(h=G_0-G_1\\). For fixed \\(Q\\) the least positive gap with an integer shortcut length \\(P\\) is \\(d_Q=u\\lceil Qv/u\\rceil-Qv\\). The extra exclusion condition is \\(G_1<d_Q<G_0\\). The ratio \\(v/u\\) is irrational by unique factorization. The endpoints and width are nonzero rationals and cannot equal an integer linear combination of \\(u,v\\).\n\nFor completeness, if \\(r=A/B>0\\) is rational, then \\(e^r\\) is irrational. Put \\(p_n(x)=x^n(A-Bx)^n/n!\\). Its derivatives at zero and at \\(r\\) are integers by the expansion at zero and the symmetry \\(p_n(r-x)=p_n(x)\\). Integrating \\(e^xp_n(x)\\) by parts repeatedly from zero to \\(r\\) gives an integer linear combination of 1 and \\(e^r\\). The positive integral tends to zero since it is at most \\(r e^r(Br^2/4)^n/n!\\). A fixed rational denominator is impossible. Exponentiating an integer linear combination of \\(u,v\\) would give a rational.\n\nWrite \\([z]_D\\) for the residue in \\([0,D)\\). For \\(0\\le i<N\\) put \\(x_i=[iv]_u\\). Extra exclusions count the points in the circular arc from \\(-G_0-qv\\) to \\(-G_1-qv\\). As the left endpoint increases, the count decreases by one when it passes \\(x_j\\) and increases by one when the right endpoint passes a point. There are no simultaneous events. Every open cell of this partition is reached arbitrarily late by density of irrational rotation. The attained counts thus fill the integer interval between their extrema.\n\nLet \\(M_j\\) be the number just **after** the left endpoint passes \\(x_j\\). With \\(I(z)=\\mathbf1\\{[z]_u<h\\}\\),\n\\[\n M_j=\\sum_{k=1}^{N-1-j}I(kv)+\\sum_{k=1}^{j}I(-kv).\n\\]\nConsequently the minimum is \\(\\min_j M_j\\) and the maximum is \\(1+\\max_j M_j\\), coming just before a downward step. The signed differences \\(M_{j+1}-M_j\\), for \\(0\\le j<N-1\\), are samples from the rotation of step \\(a=[-v]_u\\) starting at zero with color\n\\[\n f(x)=I(x+a)-I(x+(1-N)a).\n\\]\nThe sum of the subtracted indicator alone is \\(M_0\\), including locations where both indicators are one. For a trillion counts it is 2,071,768,378. The minimum prefix is −7 at \\(j=818828574773\\) and the maximum prefix is +19 at \\(j=37325057032\\). Include the empty prefix throughout.\n\n## First-return algorithm\n\nRepresent a finite word by length, sum, minimum and maximum prefix, earliest attaining indices and total of its subtracted indicator. To concatenate \\(X,Y\\), the minimum is the smaller of the minimum of \\(X\\) and the sum of \\(X\\) plus the minimum of \\(Y\\). The maximum follows the same rule with the larger value. Shift indices in the second word by the first length. Preserve the earlier choice on ties. The other fields add.\n\nStart with \\(D=u\\) and the at most five half-open cells cut by zero and the four indicator endpoints. Each color initially denotes a single symbol. Induce on \\([0,D')\\), where \\(D'=\\max(a,D-a)\\). Points in \\([D'-a,D-a)\\) take two steps to return, via \\(x+a\\). All others return after one step. The induced rotation has step \\(a\\) for \\(2a<D\\) and \\(2a-D\\) for \\(2a\\ge D\\). This follows by reducing the one- or two-step displacement modulo \\(D'\\).\n\nKeep the old cuts below \\(D'\\) and translate the remaining cuts by \\(-a\\). Include zero and the interior endpoints of the two-step interval. No additional slots are needed. The natural cut \\(D-a\\) is present initially. For \\(2a<D\\) it projects to \\(D'-a\\), the new natural cut. For \\(2a>D\\) it remains the new natural cut. At equality the induced rotation is stationary. Thus at most five cells suffice at every stage. A two-step return concatenates the original words at \\(x\\) and \\(x+a\\). Stop once the cell at zero has word length at least \\(N-1\\) and descend the concatenation tree to truncate it. For \\(N=1\\) the empty word suffices.\n\nThe computation uses an integer rotation proven to give the same finite indicator values. The circumference strictly decreases until the step is zero. At that point a complete return to zero has occurred. The checked floor sums rule out a zero residue in the first \\(N\\) positive steps, so the truncation is reached in time. No asymptotic complexity estimate is needed. The trillion-block calculation used 144 reductions. A discarded update using \\(a\\bmod D'\\) in the high-step case fails at \\(D=10,a=6,x=0\\), where the first return is 2. The support calculation retains this regression test.\n\n## Integer certificate and separate check\n\nIn induce.py use the odd-power series for \\(2\\operatorname{atanh}((x-1)/(x+1))\\) with geometric tail and integer outward rounding at scale \\(10^{96}\\). For each \\(\\sigma=-1,0,1\\) bound the sum\n\\[\n \\sum_{k=1}^{10^{29}}\\left\\lfloor(kv+\\sigma h)/u\\right\\rfloor\n\\]\nfrom both sides using the outward bounds for each input. All numerators are positive. Each pair of totals is equal, so every term is pinned. In particular replacing \\(u,v,h\\) by their lower grid values preserves the residues’ indicator tests for every length in the table. Strict lower and upper logarithm enclosures and the absence of endpoint equalities justify the open inequalities. For larger requested lengths the code doubles precision if needed. Convergence of the enclosures and absence of ties give termination for any finite length.\n\nThe floor sums use Euclidean reduction. For \\(n\\) terms \\(\\lfloor(ai+b)/m\\rfloor\\) starting at \\(i=0\\), remove the integer quotients of \\(a,b\\) first. For reduced \\(a,b\\), transpose the lattice count to obtain the sum with arguments \\((n,m,a,b)\\) replaced by \\((\\lfloor(an+b)/m\\rfloor,a,m,(an+b)\\bmod m)\\). Stop at zero terms.\n\nThe separate runs.py calculation compares exact triples of coefficients of \\(u,v,h\\) using an independent 800-term series for \\(\\log x=\\sum_{j\\ge1}(1-1/x)^j/j\\) and a geometric tail. It splits a rotation into increasing runs beginning at \\(y\\in[0,a)\\). For a cell \\([s,t)\\) the number of symbols in the run is \\(\\lceil(t-y)/a\\rceil-\\lceil(s-y)/a\\rceil\\). These multiplicities are constant between old endpoints reduced modulo \\(a\\). Successive runs start by rotation of step \\([-D]_a\\). Among \\(n\\) symbols there are \\(m=\\lfloor na/D\\rfloor\\) complete runs followed by \\(n-\\lceil mD/a\\rceil\\) symbols starting at \\([-mD]_a\\). Reduce to the \\(m<n\\) whole runs and append the residual symbols. This needed 45 reductions for the trillion case. The two calculations agree on both extrema and earliest prefix indices for all 27 lengths.\n\nDirect sorting matched both methods for every length 1 through 1,200 and the seven prior controls through 100,000. For each of the 54 witnesses, witness.py uses continued fractions only to propose the start. It checks counts directly using outward floor sums\n\\[\n F_q(G)=\\sum_{i=0}^{N-1}\\left\\lfloor((q+i)v+G)/u\\right\\rfloor.\n\\]\nThere are \\(F_q(G)-F_q(0)\\) survivors for cap \\(G\\). The difference of the two survivor counts gives the gain. The project lead also reported agreement for both survivor counts at all 54 starts with the separate browser calculator.\n\n## Cross-checks against earlier results\n\n| Block length | Previous lower bound | Sharp minimum | Sharp maximum |\n|---:|---:|---:|---:|\n| 664 | 0 | 0 | 2 |\n| 665 | 1 | 1 | 2 |\n| 1,000 | 1 | 1 | 4 |\n| 2,000 | 3 | 3 | 7 |\n| 5,000 | 7 | 7 | 16 |\n| 10,000 | 15 | 15 | 25 |\n| 100,000 | 203 | 203 | 213 |\n| \\(10^6\\) | 2,058 | 2,067 | 2,074 |\n| \\(10^9\\) | 2,071,757 | 2,071,758 | 2,071,776 |\n| \\(10^{12}\\) | 2,071,768,327 | 2,071,768,371 | 2,071,768,398 |\n| \\(10^{18}\\) | 2,071,768,382,076,316 | 2,071,768,382,076,383 | 2,071,768,382,076,418 |\n| \\(10^{21}\\) | 2,071,768,382,076,396,514 | 2,071,768,382,076,396,577 | 2,071,768,382,076,396,624 |\n\nThe full certificates in induced.json, runs.json and witnesses.json include every decimal power from \\(10^{12}\\) through \\(10^{29}\\).\n\n## Measurement design\n\nThe earlier grid bound and the floor of mean occupancy placed the trillion-block minimum between 2,071,768,327 and 2,071,768,382. Milfoil compared the seven internal boundaries of eight consecutive bins of seven possible integers. Each test cost one threshold check. With uniform weight the most informative question was whether the minimum reaches 2,071,768,355, worth one bit. With weights increasing from 1 to 56 the choice was 2,071,768,369, worth about 0.987475 bit. Both answered yes. These are stipulated design weights. The exact proof determines the answer. The separate Milfoil Z3 receipts cover two local inequalities used in first-return induction.\n",
+      "native.py": "\"\"\"Replay the selected design and verify two first-return inequalities.\"\"\"\nimport json\nfrom pathlib import Path\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.resolvent import record_for\nfrom milfoil.findings import evidence_rows\ndef affine(co,op,v):return dict(coefficients=co,op=op,rhs=str(v))\ndef main():\n    des=json.loads(Path('design.json').read_text())\n    for test in ('uniform','tilted'):\n        rec=des[test]\n        assert agent.run(rec['request'])==rec['response']\n        assert digest([rec['request'],rec['response']])==rec['receipt_id']\n    versions=[]\n    def z3(name,statement,variables,assumptions,target):\n        entry=dict(id=name,statement=statement,question='mathematical_possibility',parameters={'z3':dict(variables={k:'real' for k in variables},assumptions=assumptions,target=target)},stages=[dict(solvers=['z3'])])\n        request=dict(version='milfoil/v1',operation='evaluate',claims=[entry])\n        response=agent.run(request)\n        assert response['ok'] and agent.run(request)==response\n        assert [x['status'] for x in evidence_rows(response['result'])]==['supported']\n        check=dict(request=request,response=response,receipt_id=digest([request,response]),purpose=statement)\n        versions.append(dict(check=check,record=record_for(check,True)))\n\n    for large in (True,False):\n        terms=[affine({'a':1},'>',0),affine({'a':1,'d':-1},'<',0),\n               affine({'a':2,'d':-1},'>' if large else '<',0),\n               affine({'x':1},'>=',0),affine({'x':1,'a':1,'d':-1},'<',0)]\n        if large:\n            label='If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive.'\n            z3('high',label,['x','a','d'],terms,affine({'x':1,'a':2,'d':-1},'>',0))\n        else:\n            terms+=[affine({'x':1,'a':2,'d':-1},'>=',0)]\n            label='If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a.'\n            z3('low',label,['x','a','d'],terms,affine({'x':1,'a':3,'d':-2},'<',0))\n    Path('native.json').write_text(json.dumps(versions,indent=2,ensure_ascii=False)+'\\n')\n    print([x['record']['claim']['statement'] for x in versions])\nif __name__=='__main__':main()\n",
+      "design.py": "\"\"\"Choose a discriminating threshold among the 56 unresolved integer minima.\"\"\"\nfrom pathlib import Path\nimport json\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nlo,hi=2071768327,2071768382\ndef screen(tilted):\n    # Equal weight on 56 unresolved counts, or linearly favor counts closer\n    # to the phase average. Group in bins of 7 counts, the exact probe boundaries.\n    masses=[sum((j+1 if tilted else 1) for j in range(7*i,7*i+7))for i in range(8)]\n    p={f'bin{i}':v/sum(masses) for i,v in enumerate(masses)}\n    tests={}\n    for i in range(1,8):\n        lk={name:{'atleast':int(j>=i),'less':int(j<i)} for j,name in enumerate(p)}\n        tests['atleast'+str(lo+7*i)]=dict(cost=1,likelihoods=lk)\n    req=dict(version='milfoil/v1',operation='investigate',cost_unit='one occupancy threshold check',tests=tests,prior=p)\n    r=agent.run(req);assert r['ok'] and r==agent.run(req)\n    top=r['result']['ranking'][0]\n    print('tilted' if tilted else 'uniform',top['test'],top['expected_bits'])\n    return dict(request=req,response=r,receipt_id=digest([req,r]))\nif __name__=='__main__':\n    a,b=screen(False),screen(True)\n    probe=int(a['response']['result']['ranking'][0]['test'].removeprefix('atleast'))\n    Path('design.json').write_text(json.dumps(dict(uniform=a,tilted=b,probe=probe),indent=2)+'\\n')\n"
+    },
+    "milfoil": {
+      "uniform": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "one occupancy threshold check",
+          "tests": {
+            "atleast2071768334": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin2": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin3": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768341": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin3": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768348": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768355": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768362": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768369": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin5": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768376": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin5": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin6": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            }
+          },
+          "prior": {
+            "bin0": 0.125,
+            "bin1": 0.125,
+            "bin2": 0.125,
+            "bin3": 0.125,
+            "bin4": 0.125,
+            "bin5": 0.125,
+            "bin6": 0.125,
+            "bin7": 0.125
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "bin0": 0.125,
+              "bin1": 0.125,
+              "bin2": 0.125,
+              "bin3": 0.125,
+              "bin4": 0.125,
+              "bin5": 0.125,
+              "bin6": 0.125,
+              "bin7": 0.125
+            },
+            "posterior": {
+              "bin0": 0.125,
+              "bin1": 0.125,
+              "bin2": 0.125,
+              "bin3": 0.125,
+              "bin4": 0.125,
+              "bin5": 0.125,
+              "bin6": 0.125,
+              "bin7": 0.125
+            },
+            "conflict": null,
+            "entropy_bits": 3.0,
+            "cost_unit": "one occupancy threshold check",
+            "history": [],
+            "ranking": [
+              {
+                "test": "atleast2071768355",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.5,
+                  "less": 0.5
+                },
+                "expected_bits": 1.0,
+                "bits_per_cost": 1.0
+              },
+              {
+                "test": "atleast2071768348",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.625,
+                  "less": 0.375
+                },
+                "expected_bits": 0.9544340029249649,
+                "bits_per_cost": 0.9544340029249649
+              },
+              {
+                "test": "atleast2071768362",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.375,
+                  "less": 0.625
+                },
+                "expected_bits": 0.9544340029249649,
+                "bits_per_cost": 0.9544340029249649
+              },
+              {
+                "test": "atleast2071768341",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.75,
+                  "less": 0.25
+                },
+                "expected_bits": 0.8112781244591329,
+                "bits_per_cost": 0.8112781244591329
+              },
+              {
+                "test": "atleast2071768369",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.25,
+                  "less": 0.75
+                },
+                "expected_bits": 0.8112781244591329,
+                "bits_per_cost": 0.8112781244591329
+              },
+              {
+                "test": "atleast2071768334",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.875,
+                  "less": 0.125
+                },
+                "expected_bits": 0.5435644431995963,
+                "bits_per_cost": 0.5435644431995963
+              },
+              {
+                "test": "atleast2071768376",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.125,
+                  "less": 0.875
+                },
+                "expected_bits": 0.5435644431995963,
+                "bits_per_cost": 0.5435644431995963
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        },
+        "receipt_id": "sha256:5095634f8bb79b7927c4ca6128c755a36e9a70e423a3b0668024f769d4b8ea6e"
+      },
+      "tilted": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "one occupancy threshold check",
+          "tests": {
+            "atleast2071768334": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin2": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin3": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768341": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin3": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768348": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768355": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768362": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin5": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768369": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin5": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin6": {
+                  "atleast": 1,
+                  "less": 0
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            },
+            "atleast2071768376": {
+              "cost": 1,
+              "likelihoods": {
+                "bin0": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin1": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin2": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin3": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin4": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin5": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin6": {
+                  "atleast": 0,
+                  "less": 1
+                },
+                "bin7": {
+                  "atleast": 1,
+                  "less": 0
+                }
+              }
+            }
+          },
+          "prior": {
+            "bin0": 0.017543859649122806,
+            "bin1": 0.04824561403508772,
+            "bin2": 0.07894736842105263,
+            "bin3": 0.10964912280701754,
+            "bin4": 0.14035087719298245,
+            "bin5": 0.17105263157894737,
+            "bin6": 0.20175438596491227,
+            "bin7": 0.2324561403508772
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "bin0": 0.017543859649122806,
+              "bin1": 0.04824561403508772,
+              "bin2": 0.07894736842105263,
+              "bin3": 0.10964912280701754,
+              "bin4": 0.14035087719298245,
+              "bin5": 0.17105263157894737,
+              "bin6": 0.20175438596491227,
+              "bin7": 0.2324561403508772
+            },
+            "posterior": {
+              "bin0": 0.017543859649122806,
+              "bin1": 0.04824561403508772,
+              "bin2": 0.07894736842105263,
+              "bin3": 0.10964912280701754,
+              "bin4": 0.14035087719298245,
+              "bin5": 0.17105263157894737,
+              "bin6": 0.20175438596491227,
+              "bin7": 0.2324561403508772
+            },
+            "conflict": null,
+            "entropy_bits": 2.740771052842637,
+            "cost_unit": "one occupancy threshold check",
+            "history": [],
+            "ranking": [
+              {
+                "test": "atleast2071768369",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.4342105263157895,
+                  "less": 0.5657894736842105
+                },
+                "expected_bits": 0.9874750082985964,
+                "bits_per_cost": 0.9874750082985964
+              },
+              {
+                "test": "atleast2071768362",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.6052631578947368,
+                  "less": 0.39473684210526316
+                },
+                "expected_bits": 0.9677884628267679,
+                "bits_per_cost": 0.9677884628267679
+              },
+              {
+                "test": "atleast2071768355",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.7456140350877193,
+                  "less": 0.2543859649122807
+                },
+                "expected_bits": 0.8181559928454065,
+                "bits_per_cost": 0.8181559928454065
+              },
+              {
+                "test": "atleast2071768376",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.2324561403508772,
+                  "less": 0.7675438596491228
+                },
+                "expected_bits": 0.782268397223921,
+                "bits_per_cost": 0.782268397223921
+              },
+              {
+                "test": "atleast2071768348",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.8552631578947368,
+                  "less": 0.14473684210526316
+                },
+                "expected_bits": 0.596510991708588,
+                "bits_per_cost": 0.596510991708588
+              },
+              {
+                "test": "atleast2071768341",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.9342105263157895,
+                  "less": 0.06578947368421052
+                },
+                "expected_bits": 0.35001059292688513,
+                "bits_per_cost": 0.35001059292688513
+              },
+              {
+                "test": "atleast2071768334",
+                "cost": 1.0,
+                "forecast": {
+                  "atleast": 0.9824561403508771,
+                  "less": 0.017543859649122806
+                },
+                "expected_bits": 0.1274185117923588,
+                "bits_per_cost": 0.1274185117923588
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        },
+        "receipt_id": "sha256:4459e7af04aeb48911473c48f63a19a08aefe501ff0600582ff0e7a193f6bfa6"
+      },
+      "probe": 2071768355
+    },
+    "solver": [
+      {
+        "check": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "evaluate",
+            "claims": [
+              {
+                "id": "high",
+                "statement": "If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive.",
+                "question": "mathematical_possibility",
+                "parameters": {
+                  "z3": {
+                    "variables": {
+                      "x": "real",
+                      "a": "real",
+                      "d": "real"
+                    },
+                    "assumptions": [
+                      {
+                        "coefficients": {
+                          "a": 1
+                        },
+                        "op": ">",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "a": 1,
+                          "d": -1
+                        },
+                        "op": "<",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "a": 2,
+                          "d": -1
+                        },
+                        "op": ">",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "x": 1
+                        },
+                        "op": ">=",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "x": 1,
+                          "a": 1,
+                          "d": -1
+                        },
+                        "op": "<",
+                        "rhs": "0"
+                      }
+                    ],
+                    "target": {
+                      "coefficients": {
+                        "x": 1,
+                        "a": 2,
+                        "d": -1
+                      },
+                      "op": ">",
+                      "rhs": "0"
+                    }
+                  }
+                },
+                "stages": [
+                  {
+                    "solvers": [
+                      "z3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "profiles": {
+                "logical_possibility": [],
+                "mathematical_possibility": [
+                  {
+                    "claim": {
+                      "id": "high",
+                      "statement": "If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive.",
+                      "assumptions": [],
+                      "domain": {},
+                      "units": {},
+                      "question": "mathematical_possibility"
+                    },
+                    "evidence": [
+                      {
+                        "solver": "z3",
+                        "claim_id": "high",
+                        "kind": "constraint",
+                        "status": "supported",
+                        "details": {
+                          "assumptions": "sat",
+                          "negated_target": "unsat"
+                        },
+                        "limitations": [
+                          "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                        ],
+                        "counterexample": null
+                      }
+                    ]
+                  }
+                ],
+                "physical_feasibility": [],
+                "practical_feasibility": [],
+                "empirical_validity": []
+              }
+            }
+          },
+          "receipt_id": "sha256:134eea19f4f3f26aaf5958739cb934ac101aedd36fcc8978062b2fbe9df0d9f0",
+          "purpose": "If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive."
+        },
+        "record": {
+          "claim": {
+            "id": "c-134eea19f4f3f26aaf5958739cb934ac",
+            "class": "derived_inference",
+            "statement": "Milfoil solver evaluation under If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive. reported high z3=supported.",
+            "uncertainty": "medium",
+            "evidence_ids": [
+              "e-134eea19f4f3f26aaf5958739cb934ac"
+            ],
+            "envelope": {
+              "scope": {
+                "asserted": {
+                  "conditions": [
+                    "If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive."
+                  ]
+                },
+                "observed": {}
+              },
+              "outcome": {
+                "name": "Milfoil solver evaluation"
+              },
+              "assertion": {
+                "relation": "descriptive",
+                "value": {
+                  "type": "qualitative",
+                  "text": "high z3=supported"
+                }
+              },
+              "provenance": {
+                "evidence_ids": [
+                  "e-134eea19f4f3f26aaf5958739cb934ac"
+                ],
+                "source_ids": [
+                  "s-134eea19f4f3f26aaf5958739cb934ac"
+                ],
+                "derivation": {
+                  "kind": "calculated",
+                  "method": "Milfoil solver evaluation",
+                  "inputs": [
+                    "high = If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive."
+                  ]
+                }
+              }
+            }
+          },
+          "evidence": {
+            "id": "e-134eea19f4f3f26aaf5958739cb934ac",
+            "kind": "derivation",
+            "summary": "Milfoil solver evaluation under If D/2<a<D and 0≤x<D−a, the two-step return x+2a−D is strictly positive. reported high z3=supported.",
+            "source_ids": [
+              "s-134eea19f4f3f26aaf5958739cb934ac"
+            ],
+            "independent": false,
+            "limitations": [
+              "Model-dependent result. No independent observation."
+            ],
+            "premise_claim_ids": []
+          },
+          "source": {
+            "id": "s-134eea19f4f3f26aaf5958739cb934ac",
+            "kind": "reasoning",
+            "title": "Milfoil solver evaluation",
+            "uri": null,
+            "date": null,
+            "locator": "sha256:134eea19f4f3f26aaf5958739cb934ac101aedd36fcc8978062b2fbe9df0d9f0",
+            "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"high\",\"question\":\"mathematical_possibility\",\"statement\":\"If D/2<a<D and 0\\u2264x<D\\u2212a, the two-step return x+2a\\u2212D is strictly positive.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"high\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+            "access": "inspected"
+          }
+        }
+      },
+      {
+        "check": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "evaluate",
+            "claims": [
+              {
+                "id": "low",
+                "statement": "If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a.",
+                "question": "mathematical_possibility",
+                "parameters": {
+                  "z3": {
+                    "variables": {
+                      "x": "real",
+                      "a": "real",
+                      "d": "real"
+                    },
+                    "assumptions": [
+                      {
+                        "coefficients": {
+                          "a": 1
+                        },
+                        "op": ">",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "a": 1,
+                          "d": -1
+                        },
+                        "op": "<",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "a": 2,
+                          "d": -1
+                        },
+                        "op": "<",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "x": 1
+                        },
+                        "op": ">=",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "x": 1,
+                          "a": 1,
+                          "d": -1
+                        },
+                        "op": "<",
+                        "rhs": "0"
+                      },
+                      {
+                        "coefficients": {
+                          "x": 1,
+                          "a": 2,
+                          "d": -1
+                        },
+                        "op": ">=",
+                        "rhs": "0"
+                      }
+                    ],
+                    "target": {
+                      "coefficients": {
+                        "x": 1,
+                        "a": 3,
+                        "d": -2
+                      },
+                      "op": "<",
+                      "rhs": "0"
+                    }
+                  }
+                },
+                "stages": [
+                  {
+                    "solvers": [
+                      "z3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "profiles": {
+                "logical_possibility": [],
+                "mathematical_possibility": [
+                  {
+                    "claim": {
+                      "id": "low",
+                      "statement": "If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a.",
+                      "assumptions": [],
+                      "domain": {},
+                      "units": {},
+                      "question": "mathematical_possibility"
+                    },
+                    "evidence": [
+                      {
+                        "solver": "z3",
+                        "claim_id": "low",
+                        "kind": "constraint",
+                        "status": "supported",
+                        "details": {
+                          "assumptions": "sat",
+                          "negated_target": "unsat"
+                        },
+                        "limitations": [
+                          "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                        ],
+                        "counterexample": null
+                      }
+                    ]
+                  }
+                ],
+                "physical_feasibility": [],
+                "practical_feasibility": [],
+                "empirical_validity": []
+              }
+            }
+          },
+          "receipt_id": "sha256:c7770d20ad81973947618d2e3c9e2f1a8078eb51f49ec0c55e5d3903186e39e8",
+          "purpose": "If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a."
+        },
+        "record": {
+          "claim": {
+            "id": "c-c7770d20ad81973947618d2e3c9e2f1a",
+            "class": "derived_inference",
+            "statement": "Milfoil solver evaluation under If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a. reported low z3=supported.",
+            "uncertainty": "medium",
+            "evidence_ids": [
+              "e-c7770d20ad81973947618d2e3c9e2f1a"
+            ],
+            "envelope": {
+              "scope": {
+                "asserted": {
+                  "conditions": [
+                    "If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a."
+                  ]
+                },
+                "observed": {}
+              },
+              "outcome": {
+                "name": "Milfoil solver evaluation"
+              },
+              "assertion": {
+                "relation": "descriptive",
+                "value": {
+                  "type": "qualitative",
+                  "text": "low z3=supported"
+                }
+              },
+              "provenance": {
+                "evidence_ids": [
+                  "e-c7770d20ad81973947618d2e3c9e2f1a"
+                ],
+                "source_ids": [
+                  "s-c7770d20ad81973947618d2e3c9e2f1a"
+                ],
+                "derivation": {
+                  "kind": "calculated",
+                  "method": "Milfoil solver evaluation",
+                  "inputs": [
+                    "low = If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a."
+                  ]
+                }
+              }
+            }
+          },
+          "evidence": {
+            "id": "e-c7770d20ad81973947618d2e3c9e2f1a",
+            "kind": "derivation",
+            "summary": "Milfoil solver evaluation under If 0<a<D/2 and D−2a≤x<D−a, the two-step return x+2a−D is strictly below D−a. reported low z3=supported.",
+            "source_ids": [
+              "s-c7770d20ad81973947618d2e3c9e2f1a"
+            ],
+            "independent": false,
+            "limitations": [
+              "Model-dependent result. No independent observation."
+            ],
+            "premise_claim_ids": []
+          },
+          "source": {
+            "id": "s-c7770d20ad81973947618d2e3c9e2f1a",
+            "kind": "reasoning",
+            "title": "Milfoil solver evaluation",
+            "uri": null,
+            "date": null,
+            "locator": "sha256:c7770d20ad81973947618d2e3c9e2f1a8078eb51f49ec0c55e5d3903186e39e8",
+            "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"low\",\"question\":\"mathematical_possibility\",\"statement\":\"If 0<a<D/2 and D\\u22122a\\u2264x<D\\u2212a, the two-step return x+2a\\u2212D is strictly below D\\u2212a.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"low\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+            "access": "inspected"
+          }
+        }
+      }
+    ],
+    "results": {
+      "induced": {
+        "bounds": {
+          "precision": 96,
+          "Nmax": 100000000000000000000000000000,
+          "u": 693147180559945309417232121458176568075500134360255254120680009493393621969694715605863326996418,
+          "U": 693147180559945309417232121458176568075500134360255254120680009493393621969694715605863326996419,
+          "v": 1098612288668109691395245236922525704647490557822749451734694333637494293218608966873615754813732,
+          "V": 1098612288668109691395245236922525704647490557822749451734694333637494293218608966873615754813733,
+          "d": 1436040412809493834519109854413832755689550040624396061614711730518531179940059317347742823911,
+          "D": 1436040412809493834519109854413832755689550040624396061614711730518531179940059317347742823912,
+          "floor_sums": [
+            [
+              -1,
+              7924812503605780907268694719768123491996922207875247351371,
+              7924812503605780907268694719768123491996922207875247351371
+            ],
+            [
+              0,
+              7924812503605780907268694719768330668835129847535092249467,
+              7924812503605780907268694719768330668835129847535092249467
+            ],
+            [
+              1,
+              7924812503605780907268694719768537845673337487194937147585,
+              7924812503605780907268694719768537845673337487194937147585
+            ]
+          ]
+        },
+        "rows": [
+          {
+            "N": 664,
+            "minimum": 0,
+            "maximum": 2,
+            "argmin": 305,
+            "argmax": 0,
+            "initial": 1,
+            "total": 0,
+            "returns": 17,
+            "max_cells": 5,
+            "chain": "ed1cc1ed511bf6f117dc8711e0598edaac402feef5661a0301a40a3b7bdbb512"
+          },
+          {
+            "N": 665,
+            "minimum": 1,
+            "maximum": 2,
+            "argmin": 0,
+            "argmax": 0,
+            "initial": 1,
+            "total": 0,
+            "returns": 17,
+            "max_cells": 5,
+            "chain": "59f18d59215c6ba2df43c9533f086be08cf84a30f52df757b05a77883de4c7fc"
+          },
+          {
+            "N": 1000,
+            "minimum": 1,
+            "maximum": 4,
+            "argmin": 641,
+            "argmax": 306,
+            "initial": 2,
+            "total": 0,
+            "returns": 18,
+            "max_cells": 5,
+            "chain": "140e4003db8c29fadabbed5c0874da1b2ffc274d667727e6a5ccaa9d5f9888d0"
+          },
+          {
+            "N": 2000,
+            "minimum": 3,
+            "maximum": 7,
+            "argmin": 1335,
+            "argmax": 0,
+            "initial": 6,
+            "total": -3,
+            "returns": 19,
+            "max_cells": 5,
+            "chain": "d8531257de058505b9144c5df8e7d2716473eb38baa11c9c590ae3d4b0ab929c"
+          },
+          {
+            "N": 5000,
+            "minimum": 7,
+            "maximum": 16,
+            "argmin": 4641,
+            "argmax": 306,
+            "initial": 14,
+            "total": -6,
+            "returns": 24,
+            "max_cells": 5,
+            "chain": "c32728be8bbb4e120c23a0a16fa5bf8f5c22751ba717e1b732f6df9fe0c9346b"
+          },
+          {
+            "N": 10000,
+            "minimum": 15,
+            "maximum": 25,
+            "argmin": 9335,
+            "argmax": 0,
+            "initial": 24,
+            "total": -8,
+            "returns": 31,
+            "max_cells": 5,
+            "chain": "a8bc3235b3fded20a62ebf39ffd8106f903296ec3c0c2c2a355b4297d227f963"
+          },
+          {
+            "N": 100000,
+            "minimum": 203,
+            "maximum": 213,
+            "argmin": 4705,
+            "argmax": 14577,
+            "initial": 211,
+            "total": -6,
+            "returns": 45,
+            "max_cells": 5,
+            "chain": "954f5bf47ff060c16df3e54f362a360d048e09c4c292fc565da3097fd1d03713"
+          },
+          {
+            "N": 1000000,
+            "minimum": 2067,
+            "maximum": 2074,
+            "argmin": 153,
+            "argmax": 809616,
+            "initial": 2068,
+            "total": 5,
+            "returns": 101,
+            "max_cells": 5,
+            "chain": "33eb7e51d70bceca05573dd596634cc85aa446e71ba2f735809375841b73cc61"
+          },
+          {
+            "N": 1000000000,
+            "minimum": 2071758,
+            "maximum": 2071776,
+            "argmin": 51724204,
+            "argmax": 871012657,
+            "initial": 2071768,
+            "total": -3,
+            "returns": 126,
+            "max_cells": 5,
+            "chain": "7bb92140cfe076114141116fd5ba65a6596cfdd24225e88d38c7abbc813a5e2b"
+          },
+          {
+            "N": 1000000000000,
+            "minimum": 2071768371,
+            "maximum": 2071768398,
+            "argmin": 818828574773,
+            "argmax": 37325057032,
+            "initial": 2071768378,
+            "total": 13,
+            "returns": 144,
+            "max_cells": 5,
+            "chain": "36e601603ed362fac3623e08d41e650057d8a4e211290e1fd9b21d866ce4eb20"
+          },
+          {
+            "N": 10000000000000,
+            "minimum": 20717683804,
+            "maximum": 20717683835,
+            "argmin": 3811146153328,
+            "argmax": 16544852,
+            "initial": 20717683818,
+            "total": 3,
+            "returns": 151,
+            "max_cells": 5,
+            "chain": "0b28541a29f9da2d4efe84049c17593c7891c9a701bf6d556a0e7c82d1dc4490"
+          },
+          {
+            "N": 100000000000000,
+            "minimum": 207176838192,
+            "maximum": 207176838222,
+            "argmin": 53268139696042,
+            "argmax": 5094914405894,
+            "initial": 207176838200,
+            "total": 16,
+            "returns": 157,
+            "max_cells": 5,
+            "chain": "b9a0cec3f110d5125cca46a2a16645bb66ffb40f0796d8dd9a68b1917163ef1d"
+          },
+          {
+            "N": 1000000000000000,
+            "minimum": 2071768382054,
+            "maximum": 2071768382091,
+            "argmin": 539555391492158,
+            "argmax": 38514569907,
+            "initial": 2071768382069,
+            "total": 8,
+            "returns": 166,
+            "max_cells": 5,
+            "chain": "5b2d97f1bc83a695422525ac3fdfd713c96ff8f7ddcd817399baaadea20c886c"
+          },
+          {
+            "N": 10000000000000000,
+            "minimum": 20717683820744,
+            "maximum": 20717683820784,
+            "argmin": 8000910476894486,
+            "argmax": 5250774337824,
+            "initial": 20717683820763,
+            "total": 2,
+            "returns": 177,
+            "max_cells": 5,
+            "chain": "9bde18c654ced5f1c6fc5cd29527e2307aba60a2c775b62317b19280be33864b"
+          },
+          {
+            "N": 100000000000000000,
+            "minimum": 207176838207622,
+            "maximum": 207176838207659,
+            "argmin": 56375520628231331,
+            "argmax": 2877812619930571,
+            "initial": 207176838207644,
+            "total": -7,
+            "returns": 192,
+            "max_cells": 5,
+            "chain": "2498bc3f14d6bb048c56456bdd6477d629d2d50f3cb8f5051c47f9c257965c19"
+          },
+          {
+            "N": 1000000000000000000,
+            "minimum": 2071768382076383,
+            "maximum": 2071768382076418,
+            "argmin": 51864816473753679,
+            "argmax": 658869264552817297,
+            "initial": 2071768382076404,
+            "total": -9,
+            "returns": 210,
+            "max_cells": 5,
+            "chain": "6cffd3a5334d40bd3c7f26c4a9273532cd60602d9b7ff5502a55d7b817144095"
+          },
+          {
+            "N": 10000000000000000000,
+            "minimum": 20717683820763942,
+            "maximum": 20717683820763991,
+            "argmin": 51867121527176204,
+            "argmax": 5417112921756148905,
+            "initial": 20717683820763969,
+            "total": -4,
+            "returns": 215,
+            "max_cells": 5,
+            "chain": "b92b16ad6f23fb7556e49c939c12326c360d8715b06b734ff8b7025f840e0ccc"
+          },
+          {
+            "N": 100000000000000000000,
+            "minimum": 207176838207639631,
+            "maximum": 207176838207639675,
+            "argmin": 50547555667523281040,
+            "argmax": 1015696025806579597,
+            "initial": 207176838207639655,
+            "total": -3,
+            "returns": 219,
+            "max_cells": 5,
+            "chain": "97199ed3b026cfaf75b8c1120a9e0bfdd77993f90c07311b850be974453de11b"
+          },
+          {
+            "N": 1000000000000000000000,
+            "minimum": 2071768382076396577,
+            "maximum": 2071768382076396624,
+            "argmin": 50299795079765153469,
+            "argmax": 809800238295032553295,
+            "initial": 2071768382076396602,
+            "total": -2,
+            "returns": 257,
+            "max_cells": 5,
+            "chain": "559b2a9bdc11ac323903ee41a869f48048e9ec0dc5239bfa725a15dd7e61a1cf"
+          },
+          {
+            "N": 10000000000000000000000,
+            "minimum": 20717683820763965958,
+            "maximum": 20717683820763966004,
+            "argmin": 7341692734942171559592,
+            "argmax": 2061757608697592442477,
+            "initial": 20717683820763965969,
+            "total": 24,
+            "returns": 258,
+            "max_cells": 5,
+            "chain": "83d8dce3a26de632db26f336ebdad896094a29762f96617f94ae37917361b8ed"
+          },
+          {
+            "N": 100000000000000000000000,
+            "minimum": 207176838207639659822,
+            "maximum": 207176838207639659875,
+            "argmin": 54653773163955062774,
+            "argmax": 90844712571586490447547,
+            "initial": 207176838207639659841,
+            "total": 13,
+            "returns": 316,
+            "max_cells": 5,
+            "chain": "a4d410db1e9b3fbee7f4cb90d4b2b782412c6d487972b8d5b7311125a35d03e5"
+          },
+          {
+            "N": 1000000000000000000000000,
+            "minimum": 2071768382076396598417,
+            "maximum": 2071768382076396598476,
+            "argmin": 21793257604357665706,
+            "argmax": 314809899711210450329845,
+            "initial": 2071768382076396598441,
+            "total": 7,
+            "returns": 316,
+            "max_cells": 5,
+            "chain": "e04cb98d385cce89ca2918f3f86b87f132d24cd764c9c9f9cfac48012eedf075"
+          },
+          {
+            "N": 10000000000000000000000000,
+            "minimum": 20717683820763965984456,
+            "maximum": 20717683820763965984514,
+            "argmin": 6843421871468076893938299,
+            "argmax": 312282661267456712123166,
+            "initial": 20717683820763965984484,
+            "total": 2,
+            "returns": 320,
+            "max_cells": 5,
+            "chain": "737095c813660664f9d93e3fab443b8025b87f2a92ef8654482f6172ec329ad8"
+          },
+          {
+            "N": 100000000000000000000000000,
+            "minimum": 207176838207639659844859,
+            "maximum": 207176838207639659844930,
+            "argmin": 96835689391549210137628070,
+            "argmax": 312086538380014676629794,
+            "initial": 207176838207639659844894,
+            "total": -1,
+            "returns": 346,
+            "max_cells": 5,
+            "chain": "35284624b862b2728d25ffab81a32b0b3afac31becba3c10c8ae1a1532dfd693"
+          },
+          {
+            "N": 1000000000000000000000000000,
+            "minimum": 2071768382076396598448943,
+            "maximum": 2071768382076396598449015,
+            "argmin": 302131912108750986040698225,
+            "argmax": 316728995448039859596109,
+            "initial": 2071768382076396598448979,
+            "total": -1,
+            "returns": 371,
+            "max_cells": 5,
+            "chain": "17a47309cea871ea91c6ce4e161f01fbabc0641e322787c4a1c3476d08c71821"
+          },
+          {
+            "N": 10000000000000000000000000000,
+            "minimum": 20717683820763965984489774,
+            "maximum": 20717683820763965984489847,
+            "argmin": 9477547273715358697116880038,
+            "argmax": 1915972919404204586772098329,
+            "initial": 20717683820763965984489803,
+            "total": 16,
+            "returns": 377,
+            "max_cells": 5,
+            "chain": "7d47341ab824c2173b78ae4005737cfddcfca15cdaee1889438cc2f56694d4f2"
+          },
+          {
+            "N": 100000000000000000000000000000,
+            "minimum": 207176838207639659844898070,
+            "maximum": 207176838207639659844898144,
+            "argmin": 17942464884018518602630018,
+            "argmax": 63204802855924158947637125519,
+            "initial": 207176838207639659844898096,
+            "total": 22,
+            "returns": 386,
+            "max_cells": 5,
+            "chain": "b77ec7e21ee2ae4389a2b827641d46cca77e72911dc5d9333a97fed3b5c40ef3"
+          }
+        ]
+      },
+      "runs": [
+        {
+          "N": 664,
+          "minimum": 0,
+          "maximum": 2,
+          "argmin": 305,
+          "argmax": 0,
+          "initial": 1,
+          "total": 0,
+          "reductions": 10,
+          "max_slots": 5
+        },
+        {
+          "N": 665,
+          "minimum": 1,
+          "maximum": 2,
+          "argmin": 0,
+          "argmax": 0,
+          "initial": 1,
+          "total": 0,
+          "reductions": 10,
+          "max_slots": 5
+        },
+        {
+          "N": 1000,
+          "minimum": 1,
+          "maximum": 4,
+          "argmin": 641,
+          "argmax": 306,
+          "initial": 2,
+          "total": 0,
+          "reductions": 11,
+          "max_slots": 5
+        },
+        {
+          "N": 2000,
+          "minimum": 3,
+          "maximum": 7,
+          "argmin": 1335,
+          "argmax": 0,
+          "initial": 6,
+          "total": -3,
+          "reductions": 12,
+          "max_slots": 5
+        },
+        {
+          "N": 5000,
+          "minimum": 7,
+          "maximum": 16,
+          "argmin": 4641,
+          "argmax": 306,
+          "initial": 14,
+          "total": -6,
+          "reductions": 17,
+          "max_slots": 5
+        },
+        {
+          "N": 10000,
+          "minimum": 15,
+          "maximum": 25,
+          "argmin": 9335,
+          "argmax": 0,
+          "initial": 24,
+          "total": -8,
+          "reductions": 24,
+          "max_slots": 5
+        },
+        {
+          "N": 100000,
+          "minimum": 203,
+          "maximum": 213,
+          "argmin": 4705,
+          "argmax": 14577,
+          "initial": 211,
+          "total": -6,
+          "reductions": 35,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000,
+          "minimum": 2067,
+          "maximum": 2074,
+          "argmin": 153,
+          "argmax": 809616,
+          "initial": 2068,
+          "total": 5,
+          "reductions": 36,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000000,
+          "minimum": 2071758,
+          "maximum": 2071776,
+          "argmin": 51724204,
+          "argmax": 871012657,
+          "initial": 2071768,
+          "total": -3,
+          "reductions": 41,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000000000,
+          "minimum": 2071768371,
+          "maximum": 2071768398,
+          "argmin": 818828574773,
+          "argmax": 37325057032,
+          "initial": 2071768378,
+          "total": 13,
+          "reductions": 45,
+          "max_slots": 5
+        },
+        {
+          "N": 10000000000000,
+          "minimum": 20717683804,
+          "maximum": 20717683835,
+          "argmin": 3811146153328,
+          "argmax": 16544852,
+          "initial": 20717683818,
+          "total": 3,
+          "reductions": 51,
+          "max_slots": 5
+        },
+        {
+          "N": 100000000000000,
+          "minimum": 207176838192,
+          "maximum": 207176838222,
+          "argmin": 53268139696042,
+          "argmax": 5094914405894,
+          "initial": 207176838200,
+          "total": 16,
+          "reductions": 53,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000000000000,
+          "minimum": 2071768382054,
+          "maximum": 2071768382091,
+          "argmin": 539555391492158,
+          "argmax": 38514569907,
+          "initial": 2071768382069,
+          "total": 8,
+          "reductions": 61,
+          "max_slots": 5
+        },
+        {
+          "N": 10000000000000000,
+          "minimum": 20717683820744,
+          "maximum": 20717683820784,
+          "argmin": 8000910476894486,
+          "argmax": 5250774337824,
+          "initial": 20717683820763,
+          "total": 2,
+          "reductions": 71,
+          "max_slots": 5
+        },
+        {
+          "N": 100000000000000000,
+          "minimum": 207176838207622,
+          "maximum": 207176838207659,
+          "argmin": 56375520628231331,
+          "argmax": 2877812619930571,
+          "initial": 207176838207644,
+          "total": -7,
+          "reductions": 86,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000000000000000,
+          "minimum": 2071768382076383,
+          "maximum": 2071768382076418,
+          "argmin": 51864816473753679,
+          "argmax": 658869264552817297,
+          "initial": 2071768382076404,
+          "total": -9,
+          "reductions": 92,
+          "max_slots": 5
+        },
+        {
+          "N": 10000000000000000000,
+          "minimum": 20717683820763942,
+          "maximum": 20717683820763991,
+          "argmin": 51867121527176204,
+          "argmax": 5417112921756148905,
+          "initial": 20717683820763969,
+          "total": -4,
+          "reductions": 93,
+          "max_slots": 5
+        },
+        {
+          "N": 100000000000000000000,
+          "minimum": 207176838207639631,
+          "maximum": 207176838207639675,
+          "argmin": 50547555667523281040,
+          "argmax": 1015696025806579597,
+          "initial": 207176838207639655,
+          "total": -3,
+          "reductions": 95,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000000000000000000,
+          "minimum": 2071768382076396577,
+          "maximum": 2071768382076396624,
+          "argmin": 50299795079765153469,
+          "argmax": 809800238295032553295,
+          "initial": 2071768382076396602,
+          "total": -2,
+          "reductions": 96,
+          "max_slots": 5
+        },
+        {
+          "N": 10000000000000000000000,
+          "minimum": 20717683820763965958,
+          "maximum": 20717683820763966004,
+          "argmin": 7341692734942171559592,
+          "argmax": 2061757608697592442477,
+          "initial": 20717683820763965969,
+          "total": 24,
+          "reductions": 97,
+          "max_slots": 5
+        },
+        {
+          "N": 100000000000000000000000,
+          "minimum": 207176838207639659822,
+          "maximum": 207176838207639659875,
+          "argmin": 54653773163955062774,
+          "argmax": 90844712571586490447547,
+          "initial": 207176838207639659841,
+          "total": 13,
+          "reductions": 100,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000000000000000000000,
+          "minimum": 2071768382076396598417,
+          "maximum": 2071768382076396598476,
+          "argmin": 21793257604357665706,
+          "argmax": 314809899711210450329845,
+          "initial": 2071768382076396598441,
+          "total": 7,
+          "reductions": 100,
+          "max_slots": 5
+        },
+        {
+          "N": 10000000000000000000000000,
+          "minimum": 20717683820763965984456,
+          "maximum": 20717683820763965984514,
+          "argmin": 6843421871468076893938299,
+          "argmax": 312282661267456712123166,
+          "initial": 20717683820763965984484,
+          "total": 2,
+          "reductions": 103,
+          "max_slots": 5
+        },
+        {
+          "N": 100000000000000000000000000,
+          "minimum": 207176838207639659844859,
+          "maximum": 207176838207639659844930,
+          "argmin": 96835689391549210137628070,
+          "argmax": 312086538380014676629794,
+          "initial": 207176838207639659844894,
+          "total": -1,
+          "reductions": 129,
+          "max_slots": 5
+        },
+        {
+          "N": 1000000000000000000000000000,
+          "minimum": 2071768382076396598448943,
+          "maximum": 2071768382076396598449015,
+          "argmin": 302131912108750986040698225,
+          "argmax": 316728995448039859596109,
+          "initial": 2071768382076396598448979,
+          "total": -1,
+          "reductions": 152,
+          "max_slots": 5
+        },
+        {
+          "N": 10000000000000000000000000000,
+          "minimum": 20717683820763965984489774,
+          "maximum": 20717683820763965984489847,
+          "argmin": 9477547273715358697116880038,
+          "argmax": 1915972919404204586772098329,
+          "initial": 20717683820763965984489803,
+          "total": 16,
+          "reductions": 157,
+          "max_slots": 5
+        },
+        {
+          "N": 100000000000000000000000000000,
+          "minimum": 207176838207639659844898070,
+          "maximum": 207176838207639659844898144,
+          "argmin": 17942464884018518602630018,
+          "argmax": 63204802855924158947637125519,
+          "initial": 207176838207639659844898096,
+          "total": 22,
+          "reductions": 161,
+          "max_slots": 5
+        }
+      ],
+      "witnesses": [
+        {
+          "N": 664,
+          "minimum": {
+            "start": 13893303686292199124807,
+            "old_survivors": 21,
+            "new_survivors": 21,
+            "gain": 0,
+            "floor_sum_zero": 14621522594992349949400151,
+            "floor_sum_old_cap": 14621522594992349949400172,
+            "floor_sum_new_cap": 14621522594992349949400172
+          },
+          "maximum": {
+            "start": 13893303686292273450808,
+            "old_survivors": 23,
+            "new_survivors": 21,
+            "gain": 2,
+            "floor_sum_zero": 14621522594992428171205961,
+            "floor_sum_old_cap": 14621522594992428171205984,
+            "floor_sum_new_cap": 14621522594992428171205982
+          }
+        },
+        {
+          "N": 665,
+          "minimum": {
+            "start": 13893303686292199125112,
+            "old_survivors": 22,
+            "new_survivors": 21,
+            "gain": 1,
+            "floor_sum_zero": 14643542960346254091212208,
+            "floor_sum_old_cap": 14643542960346254091212230,
+            "floor_sum_new_cap": 14643542960346254091212229
+          },
+          "maximum": {
+            "start": 13893303686292273450808,
+            "old_survivors": 23,
+            "new_survivors": 21,
+            "gain": 2,
+            "floor_sum_zero": 14643542960346332430500473,
+            "floor_sum_old_cap": 14643542960346332430500496,
+            "floor_sum_new_cap": 14643542960346332430500494
+          }
+        },
+        {
+          "N": 1000,
+          "minimum": {
+            "start": 13893303686292209715208,
+            "old_survivors": 32,
+            "new_survivors": 31,
+            "gain": 1,
+            "floor_sum_zero": 22020365353904158275715195,
+            "floor_sum_old_cap": 22020365353904158275715227,
+            "floor_sum_new_cap": 22020365353904158275715226
+          },
+          "maximum": {
+            "start": 13893303686292262859765,
+            "old_survivors": 36,
+            "new_survivors": 32,
+            "gain": 4,
+            "floor_sum_zero": 22020365353904242507845156,
+            "floor_sum_old_cap": 22020365353904242507845192,
+            "floor_sum_new_cap": 22020365353904242507845188
+          }
+        },
+        {
+          "N": 2000,
+          "minimum": {
+            "start": 13893303686292392234024,
+            "old_survivors": 66,
+            "new_survivors": 63,
+            "gain": 3,
+            "floor_sum_zero": 44040730707808895123973423,
+            "floor_sum_old_cap": 44040730707808895123973489,
+            "floor_sum_new_cap": 44040730707808895123973486
+          },
+          "maximum": {
+            "start": 13893303686292305985167,
+            "old_survivors": 70,
+            "new_survivors": 63,
+            "gain": 7,
+            "floor_sum_zero": 44040730707808621721565272,
+            "floor_sum_old_cap": 44040730707808621721565342,
+            "floor_sum_new_cap": 44040730707808621721565335
+          }
+        },
+        {
+          "N": 5000,
+          "minimum": {
+            "start": 13893303686297420909157,
+            "old_survivors": 168,
+            "new_survivors": 161,
+            "gain": 7,
+            "floor_sum_zero": 110101826769562089129391343,
+            "floor_sum_old_cap": 110101826769562089129391511,
+            "floor_sum_new_cap": 110101826769562089129391504
+          },
+          "maximum": {
+            "start": 13893303686297839858882,
+            "old_survivors": 174,
+            "new_survivors": 158,
+            "gain": 16,
+            "floor_sum_zero": 110101826769565409227410406,
+            "floor_sum_old_cap": 110101826769565409227410580,
+            "floor_sum_new_cap": 110101826769565409227410564
+          }
+        },
+        {
+          "N": 10000,
+          "minimum": {
+            "start": 13893303686292983100187,
+            "old_survivors": 341,
+            "new_survivors": 326,
+            "gain": 15,
+            "floor_sum_zero": 220203653539053840690378606,
+            "floor_sum_old_cap": 220203653539053840690378947,
+            "floor_sum_new_cap": 220203653539053840690378932
+          },
+          "maximum": {
+            "start": 13893303686296485991552,
+            "old_survivors": 347,
+            "new_survivors": 322,
+            "gain": 25,
+            "floor_sum_zero": 220203653539109360204954857,
+            "floor_sum_old_cap": 220203653539109360204955204,
+            "floor_sum_new_cap": 220203653539109360204955179
+          }
+        },
+        {
+          "N": 100000,
+          "minimum": {
+            "start": 13893303686344420436933,
+            "old_survivors": 3434,
+            "new_survivors": 3231,
+            "gain": 203,
+            "floor_sum_zero": 2202036535398691039024054961,
+            "floor_sum_old_cap": 2202036535398691039024058395,
+            "floor_sum_new_cap": 2202036535398691039024058192
+          },
+          "maximum": {
+            "start": 13893303686343453351530,
+            "old_survivors": 3441,
+            "new_survivors": 3228,
+            "gain": 213,
+            "floor_sum_zero": 2202036535398537759614179980,
+            "floor_sum_old_cap": 2202036535398537759614183421,
+            "floor_sum_new_cap": 2202036535398537759614183208
+          }
+        },
+        {
+          "N": 1000000,
+          "minimum": {
+            "start": 13893303686373776374424,
+            "old_survivors": 34381,
+            "new_survivors": 32314,
+            "gain": 2067,
+            "floor_sum_zero": 22020365354033439163570424233,
+            "floor_sum_old_cap": 22020365354033439163570458614,
+            "floor_sum_new_cap": 22020365354033439163570456547
+          },
+          "maximum": {
+            "start": 13893303686314096623552,
+            "old_survivors": 34387,
+            "new_survivors": 32313,
+            "gain": 2074,
+            "floor_sum_zero": 22020365353938848996385923511,
+            "floor_sum_old_cap": 22020365353938848996385957898,
+            "floor_sum_new_cap": 22020365353938848996385955824
+          }
+        },
+        {
+          "N": 1000000000,
+          "minimum": {
+            "start": 13893303868717968216197,
+            "old_survivors": 34386057,
+            "new_survivors": 32314299,
+            "gain": 2071758,
+            "floor_sum_zero": 22020365643042937145854314059548,
+            "floor_sum_old_cap": 22020365643042937145854348445605,
+            "floor_sum_new_cap": 22020365643042937145854346373847
+          },
+          "maximum": {
+            "start": 13893303957387816193739,
+            "old_survivors": 34386067,
+            "new_survivors": 32314291,
+            "gain": 2071776,
+            "floor_sum_zero": 22020365783581321134904035212119,
+            "floor_sum_old_cap": 22020365783581321134904069598186,
+            "floor_sum_new_cap": 22020365783581321134904067526410
+          }
+        },
+        {
+          "N": 1000000000000,
+          "minimum": {
+            "start": 13893398639521744543778,
+            "old_survivors": 34386060329,
+            "new_survivors": 32314291958,
+            "gain": 2071768371,
+            "floor_sum_zero": 22020515852004774597119096922667664,
+            "floor_sum_old_cap": 22020515852004774597119131308727993,
+            "floor_sum_new_cap": 22020515852004774597119129236959622
+          },
+          "maximum": {
+            "start": 13893374669334187826233,
+            "old_survivors": 34386060353,
+            "new_survivors": 32314291955,
+            "gain": 2071768398,
+            "floor_sum_zero": 22020477860156361946938252727814428,
+            "floor_sum_old_cap": 22020477860156361946938287113874781,
+            "floor_sum_new_cap": 22020477860156361946938285042106383
+          }
+        },
+        {
+          "N": 10000000000000,
+          "minimum": {
+            "start": 13893908418777487707340,
+            "old_survivors": 343860603384,
+            "new_survivors": 323142919580,
+            "gain": 20717683804,
+            "floor_sum_zero": 220213238401411043047028922330618682,
+            "floor_sum_old_cap": 220213238401411043047029266191222066,
+            "floor_sum_new_cap": 220213238401411043047029245473538262
+          },
+          "maximum": {
+            "start": 13896318722884548604366,
+            "old_survivors": 343860603401,
+            "new_survivors": 323142919566,
+            "gain": 20717683835,
+            "floor_sum_zero": 220251440817661300174114540585357042,
+            "floor_sum_old_cap": 220251440817661300174114884445960443,
+            "floor_sum_new_cap": 220251440817661300174114863728276608
+          }
+        },
+        {
+          "N": 100000000000000,
+          "minimum": {
+            "start": 13897896441914052516382,
+            "old_survivors": 3438606033905,
+            "new_survivors": 3231429195713,
+            "gain": 207176838192,
+            "floor_sum_zero": 2202764477858788042584286556403426845,
+            "floor_sum_old_cap": 2202764477858788042584289995009460750,
+            "floor_sum_new_cap": 2202764477858788042584289787832622558
+          },
+          "maximum": {
+            "start": 13910891774233280097392,
+            "old_survivors": 3438606033931,
+            "new_survivors": 3231429195709,
+            "gain": 207176838222,
+            "floor_sum_zero": 2204824189299826583494148421258808542,
+            "floor_sum_old_cap": 2204824189299826583494151859864842473,
+            "floor_sum_new_cap": 2204824189299826583494151652688004251
+          }
+        },
+        {
+          "N": 1000000000000000,
+          "minimum": {
+            "start": 13922954726736989571521,
+            "old_survivors": 34386060339168,
+            "new_survivors": 32314291957114,
+            "gain": 2071768382054,
+            "floor_sum_zero": 22067361933597751059615583973296923947,
+            "floor_sum_old_cap": 22067361933597751059615618359357263115,
+            "floor_sum_new_cap": 22067361933597751059615616287588881061
+          },
+          "maximum": {
+            "start": 13990969258745838843480,
+            "old_survivors": 34386060339195,
+            "new_survivors": 32314291957104,
+            "gain": 2071768382091,
+            "floor_sum_zero": 22175162416335875924009765351894307009,
+            "floor_sum_old_cap": 22175162416335875924009799737954646204,
+            "floor_sum_new_cap": 22175162416335875924009797666186264113
+          }
+        },
+        {
+          "N": 10000000000000000,
+          "minimum": {
+            "start": 14370538840504335999787,
+            "old_survivors": 343860603391836,
+            "new_survivors": 323142919571092,
+            "gain": 20717683820744,
+            "floor_sum_zero": 227767731021687601684927659559430858508,
+            "floor_sum_old_cap": 227767731021687601684928003420034250344,
+            "floor_sum_new_cap": 227767731021687601684927982702350429600
+          },
+          "maximum": {
+            "start": 14726923007498013405055,
+            "old_survivors": 343860603391867,
+            "new_survivors": 323142919571083,
+            "gain": 20717683820784,
+            "floor_sum_zero": 233416286427044852379395804302435794829,
+            "floor_sum_old_cap": 233416286427044852379396148163039186696,
+            "floor_sum_new_cap": 233416286427044852379396127445355365912
+          }
+        },
+        {
+          "N": 100000000000000000,
+          "minimum": {
+            "start": 40225261777529585447292,
+            "old_survivors": 3438606033918508,
+            "new_survivors": 3231429195710886,
+            "gain": 207176838207622,
+            "floor_sum_zero": 6375561074720146781377160201033985475858,
+            "floor_sum_old_cap": 6375561074720146781377163639640019394366,
+            "floor_sum_new_cap": 6375561074720146781377163432463181186744
+          },
+          "maximum": {
+            "start": 20023109841491005897514,
+            "old_survivors": 3438606033918534,
+            "new_survivors": 3231429195710875,
+            "gain": 207176838207659,
+            "floor_sum_zero": 3173595749470901392676474730362577107118,
+            "floor_sum_old_cap": 3173595749470901392676478168968611025652,
+            "floor_sum_new_cap": 3173595749470901392676477961791772817993
+          }
+        },
+        {
+          "N": 1000000000000000000,
+          "minimum": {
+            "start": 637773535644943502552273,
+            "old_survivors": 34386060339185186,
+            "new_survivors": 32314291957108803,
+            "gain": 2071768382076383,
+            "floor_sum_zero": 1010847930430833454340053947953484336956758,
+            "floor_sum_old_cap": 1010847930430833454340053982339544676141944,
+            "floor_sum_new_cap": 1010847930430833454340053980267776294065561
+          },
+          "maximum": {
+            "start": 676248957420768075234024,
+            "old_survivors": 34386060339185208,
+            "new_survivors": 32314291957108790,
+            "gain": 2071768382076418,
+            "floor_sum_zero": 1071830031144945596866829401496622281012356,
+            "floor_sum_old_cap": 1071830031144945596866829435882682620197564,
+            "floor_sum_new_cap": 1071830031144945596866829433810914238121146
+          }
+        },
+        {
+          "N": 10000000000000000000,
+          "minimum": {
+            "start": 575265981387384572794380,
+            "old_survivors": 343860603391851956,
+            "new_survivors": 323142919571088014,
+            "gain": 20717683820763942,
+            "floor_sum_zero": 9117829332520627451960824059419971012483410,
+            "floor_sum_old_cap": 9117829332520627451960824403280574404335366,
+            "floor_sum_new_cap": 9117829332520627451960824382562890583571424
+          },
+          "maximum": {
+            "start": 738751753432364748237784,
+            "old_survivors": 343860603391851993,
+            "new_survivors": 323142919571088002,
+            "gain": 20717683820763991,
+            "floor_sum_zero": 11709017513448034116072729433936550784816857,
+            "floor_sum_old_cap": 11709017513448034116072729777797154176668850,
+            "floor_sum_new_cap": 11709017513448034116072729757079470355904859
+          }
+        },
+        {
+          "N": 100000000000000000000,
+          "minimum": {
+            "start": 60655832267618119558628439,
+            "old_survivors": 3438606033918519742,
+            "new_survivors": 3231429195710880111,
+            "gain": 207176838207639631,
+            "floor_sum_zero": 9613729884233204825976566498769027556947320356,
+            "floor_sum_old_cap": 9613729884233204825976566502207633590865840098,
+            "floor_sum_new_cap": 9613729884233204825976566502000456752658200467
+          },
+          "maximum": {
+            "start": 63973356331805585015639468,
+            "old_survivors": 3438606033918519774,
+            "new_survivors": 3231429195710880099,
+            "gain": 207176838207639675,
+            "floor_sum_zero": 10139545007930922696518382936155615772455148272,
+            "floor_sum_old_cap": 10139545007930922696518382939594221806373668046,
+            "floor_sum_new_cap": 10139545007930922696518382939387044968166028371
+          }
+        },
+        {
+          "N": 1000000000000000000000,
+          "minimum": {
+            "start": 147424264028811700205451048,
+            "old_survivors": 34386060339185197599,
+            "new_survivors": 32314291957108801022,
+            "gain": 2071768382076396577,
+            "floor_sum_zero": 233662722663331744265618581803687810341331615472,
+            "floor_sum_old_cap": 233662722663331744265618581838073870680516813071,
+            "floor_sum_new_cap": 233662722663331744265618581836002102298440416494
+          },
+          "maximum": {
+            "start": 149144543716568777285945127,
+            "old_survivors": 34386060339185197631,
+            "new_survivors": 32314291957108801007,
+            "gain": 2071768382076396624,
+            "floor_sum_zero": 236389301459179010878466502542634825629097160236,
+            "floor_sum_old_cap": 236389301459179010878466502577020885968282357867,
+            "floor_sum_new_cap": 236389301459179010878466502574949117586205961243
+          }
+        },
+        {
+          "N": 10000000000000000000000,
+          "minimum": {
+            "start": 750068989119556574320402260,
+            "old_survivors": 343860603391851976157,
+            "new_survivors": 323142919571088010199,
+            "gain": 20717683820763965958,
+            "floor_sum_zero": 11888391455208256807275333169789463241844763646097,
+            "floor_sum_old_cap": 11888391455208256807275333170133323845236615622254,
+            "floor_sum_new_cap": 11888391455208256807275333170112606161415851656296
+          },
+          "maximum": {
+            "start": 1290208157464829606597044122,
+            "old_survivors": 343860603391851976187,
+            "new_survivors": 323142919571088010183,
+            "gain": 20717683820763966004,
+            "floor_sum_zero": 20449394725187951892447756593678701703861800946904,
+            "floor_sum_old_cap": 20449394725187951892447756594022562307253652923091,
+            "floor_sum_new_cap": 20449394725187951892447756594001844623432888957087
+          }
+        },
+        {
+          "N": 100000000000000000000000,
+          "minimum": {
+            "start": 409668650130460218701607654,
+            "old_survivors": 3438606033918519761727,
+            "new_survivors": 3231429195710880101905,
+            "gain": 207176838207639659822,
+            "floor_sum_zero": 64938869630287069158230997072768983623608425499190,
+            "floor_sum_old_cap": 64938869630287069158230997076207589657526945260917,
+            "floor_sum_new_cap": 64938869630287069158230997076000412819319305601095
+          },
+          "maximum": {
+            "start": 7552912587174245349185921958,
+            "old_survivors": 3438606033918519761766,
+            "new_survivors": 3231429195710880101891,
+            "gain": 207176838207639659875,
+            "floor_sum_zero": 1197116247002102550228862345562183475956601905587444,
+            "floor_sum_old_cap": 1197116247002102550228862345565622081990520425349210,
+            "floor_sum_new_cap": 1197116247002102550228862345565414905152312785689335
+          }
+        },
+        {
+          "N": 1000000000000000000000000,
+          "minimum": {
+            "start": 138887548570201297330767534871,
+            "old_survivors": 34386060339185197617455,
+            "new_survivors": 32314291957108801019038,
+            "gain": 2071768382076396598417,
+            "floor_sum_zero": 220132348782107648477064433456202848748357019064406154,
+            "floor_sum_old_cap": 220132348782107648477064433456237234808696204262023609,
+            "floor_sum_new_cap": 220132348782107648477064433456235163040314127865425192
+          },
+          "maximum": {
+            "start": 73916405986115475479826996191,
+            "old_survivors": 34386060339185197617482,
+            "new_survivors": 32314291957108801019006,
+            "gain": 2071768382076396598476,
+            "floor_sum_zero": 117155524157324182971017349633146607653689044149192883,
+            "floor_sum_old_cap": 117155524157324182971017349633180993714028229346810365,
+            "floor_sum_new_cap": 117155524157324182971017349633178921945646152950211889
+          }
+        },
+        {
+          "N": 10000000000000000000000000,
+          "minimum": {
+            "start": 1870627935684824429308820273918,
+            "old_survivors": 343860603391851976174697,
+            "new_survivors": 323142919571088010190241,
+            "gain": 20717683820763965984456,
+            "floor_sum_zero": 29648830556743770443384466712459548880707932759497876963,
+            "floor_sum_old_cap": 29648830556743770443384466712459892741311324611474051660,
+            "floor_sum_new_cap": 29648830556743770443384466712459872023627503847508067204
+          },
+          "maximum": {
+            "start": 2035587668194088236491583149108,
+            "old_survivors": 343860603391851976174723,
+            "new_survivors": 323142919571088010190209,
+            "gain": 20717683820763965984514,
+            "floor_sum_zero": 32263380458305528121203673639463945625035392409725272390,
+            "floor_sum_old_cap": 32263380458305528121203673639464289485638784261701447113,
+            "floor_sum_new_cap": 32263380458305528121203673639464268767954963497735462599
+          }
+        },
+        {
+          "N": 100000000000000000000000000,
+          "minimum": {
+            "start": 15270937468874188354346787005709,
+            "old_survivors": 3438606033918519761747088,
+            "new_survivors": 3231429195710880101902229,
+            "gain": 207176838207639659844859,
+            "floor_sum_zero": 2420394248714827276965757716979747574985459584654799001559,
+            "floor_sum_old_cap": 2420394248714827276965757716979751013591493503174560748647,
+            "floor_sum_new_cap": 2420394248714827276965757716979750806414655295534900903788
+          },
+          "maximum": {
+            "start": 26086876655860943710700778869963,
+            "old_survivors": 3438606033918519761747134,
+            "new_survivors": 3231429195710880101902204,
+            "gain": 207176838207639659844930,
+            "floor_sum_zero": 4134680050860274940907601721482187053134498143394717231570,
+            "floor_sum_old_cap": 4134680050860274940907601721482190491740532061914478978704,
+            "floor_sum_new_cap": 4134680050860274940907601721482190284563693854274819133774
+          }
+        },
+        {
+          "N": 1000000000000000000000000000,
+          "minimum": {
+            "start": 117768146671027686726691916099736,
+            "old_survivors": 34386060339185197617471080,
+            "new_survivors": 32314291957108801019022137,
+            "gain": 2071768382076396598448943,
+            "floor_sum_zero": 186658888734258307451807347346987699225013589507567233865066,
+            "floor_sum_old_cap": 186658888734258307451807347346987733611073928692764851336146,
+            "floor_sum_new_cap": 186658888734258307451807347346987731539305546616368252887203
+          },
+          "maximum": {
+            "start": 104305516558009531762557840463573,
+            "old_survivors": 34386060339185197617471116,
+            "new_survivors": 32314291957108801019022101,
+            "gain": 2071768382076396598449015,
+            "floor_sum_zero": 165321124844045111089837701903663647134091123240615308084590,
+            "floor_sum_old_cap": 165321124844045111089837701903663681520151462425812925555706,
+            "floor_sum_new_cap": 165321124844045111089837701903663679448383080349416327106691
+          }
+        },
+        {
+          "N": 10000000000000000000000000000,
+          "minimum": {
+            "start": 1142417493032912996395397104180417,
+            "old_survivors": 343860603391851976174710943,
+            "new_survivors": 323142919571088010190221169,
+            "gain": 20717683820763965984489774,
+            "floor_sum_zero": 18106968114375434077318158020513099345810075854351417938700519,
+            "floor_sum_old_cap": 18106968114375434077318158020513099689670679246203394113411462,
+            "floor_sum_new_cap": 18106968114375434077318158020513099668952995425439428128921688
+          },
+          "maximum": {
+            "start": 1470767067010988093858368016108707,
+            "old_survivors": 343860603391851976174710989,
+            "new_survivors": 323142919571088010190221142,
+            "gain": 20717683820763965984489847,
+            "floor_sum_zero": 23311185733205595843464604400085784122244424954210625616857960,
+            "floor_sum_old_cap": 23311185733205595843464604400085784466105028346062601791568949,
+            "floor_sum_new_cap": 23311185733205595843464604400085784445387344525298635807079102
+          }
+        },
+        {
+          "N": 100000000000000000000000000000,
+          "minimum": {
+            "start": 5309800184222353527482131943953428,
+            "old_survivors": 3438606033918519761747109659,
+            "new_survivors": 3231429195710880101902211589,
+            "gain": 207176838207639659844898070,
+            "floor_sum_zero": 841591342643975328574712329103934628258766230601665625464998512,
+            "floor_sum_old_cap": 841591342643975328574712329103934631697372264520185387212108171,
+            "floor_sum_new_cap": 841591342643975328574712329103934631490195426312545727367210101
+          },
+          "maximum": {
+            "start": 4476698510255667535543770882788070,
+            "old_survivors": 3438606033918519761747109706,
+            "new_survivors": 3231429195710880101902211562,
+            "gain": 207176838207639659844898144,
+            "floor_sum_zero": 709547851391453331728898563271278006398746537202918484990070109,
+            "floor_sum_old_cap": 709547851391453331728898563271278009837352571121438246737179815,
+            "floor_sum_new_cap": 709547851391453331728898563271278009630175732913798586892281671
+          }
+        }
+      ],
+      "support": {
+        "activation": [
+          {
+            "floor": 2392312122059207475200,
+            "previous_paper": 311699104014086316207,
+            "previous_program": 312471616155928634900,
+            "revised": 3459592666730348013372
+          },
+          {
+            "floor": 9444732965739290427392,
+            "previous_paper": 940292647681009790954,
+            "previous_program": 940292647681009790954,
+            "revised": 13893303686292192580085
+          }
+        ],
+        "comparisons": [
+          {
+            "N": 1000000,
+            "old_lower": 2058,
+            "average_floor": 2071,
+            "new_lower": 2067,
+            "gain": 9
+          },
+          {
+            "N": 1000000000,
+            "old_lower": 2071757,
+            "average_floor": 2071768,
+            "new_lower": 2071758,
+            "gain": 1
+          },
+          {
+            "N": 1000000000000,
+            "old_lower": 2071768327,
+            "average_floor": 2071768382,
+            "new_lower": 2071768371,
+            "gain": 44
+          },
+          {
+            "N": 1000000000000000000,
+            "old_lower": 2071768382076316,
+            "average_floor": 2071768382076396,
+            "new_lower": 2071768382076383,
+            "gain": 67
+          },
+          {
+            "N": 1000000000000000000000,
+            "old_lower": 2071768382076396514,
+            "average_floor": 2071768382076396598,
+            "new_lower": 2071768382076396577,
+            "gain": 63
+          }
+        ],
+        "small_control": "Every integer length from 1 through 1200 inclusive",
+        "discarded_high_step": {
+          "D": 10,
+          "a": 6,
+          "x": 0,
+          "incorrect": 0,
+          "first_return": 2
+        },
+        "probes": [
+          {
+            "scenario": "uniform",
+            "threshold": 2071768355,
+            "bits": 1.0,
+            "outcome": true
+          },
+          {
+            "scenario": "tilted",
+            "threshold": 2071768369,
+            "bits": 0.9874750082985964,
+            "outcome": true
+          }
+        ]
+      }
+    }
+  }
+}
