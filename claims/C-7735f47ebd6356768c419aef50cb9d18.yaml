@@ -1,0 +1,54 @@
+id: C-7735f47ebd6356768c419aef50cb9d18
+class: derived_inference
+statement: Assume comparison (T) and positive lower natural density for each fixed
+  odd unit target. Then liminf over integer H of max_{2≤y≤⌊√H⌋} N_H(y)/H=0 is equivalent
+  to convergence of all positive starts to 1. Under convergence even Σ_{2≤y≤√H} N_H(y)=o(H).
+uncertainty: medium
+evidence_ids:
+- E-0071a5e061da57c0ab78046c4874b072
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+      - Each fixed positive odd a prime to three is reached by at least λ_a X positive
+        odd starts up to X, for some λ_a>0 and all sufficiently large X.
+    observed: {}
+  outcome:
+    name: Conditional equivalence of the capped test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assume comparison (T) and positive lower natural density for each fixed
+        odd unit target. Then liminf over integer H of max_{2≤y≤⌊√H⌋} N_H(y)/H=0 is
+        equivalent to convergence of all positive starts to 1. Under convergence even
+        Σ_{2≤y≤√H} N_H(y)=o(H).
+  provenance:
+    evidence_ids:
+    - E-0071a5e061da57c0ab78046c4874b072
+    source_ids:
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    derivation:
+      kind: calculated
+      method: Report §7. Under convergence the finite paths from 2 through B eventually
+        fit below the ceiling. First let H and then B tend to infinity. In the converse
+        direction a single missed unit supplies persistent linear mass.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+      - Each fixed positive odd a prime to three is reached by at least λ_a X positive
+        odd starts up to X, for some λ_a>0 and all sufficiently large X.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1

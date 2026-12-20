@@ -1,0 +1,51 @@
+id: C-8648c99dd3075a9aa814675ee49a03ec
+class: derived_inference
+statement: Assume comparison (T). Uniformly for large B and X≥B², the chance that
+  unrestricted first odd entry at X^r is absent or that the shortcut path from that
+  entry fails to reach an odd value ≤B under ceiling X is O((log B)^(−γ)). The initial
+  path before that entry is excluded.
+uncertainty: medium
+evidence_ids:
+- E-eac487be9c6657839765f20abb1cfb32
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+    observed: {}
+  outcome:
+    name: Post-entry failure under a fixed ceiling
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assume comparison (T). Uniformly for large B and X≥B², the chance that
+        unrestricted first odd entry at X^r is absent or that the shortcut path from
+        that entry fails to reach an odd value ≤B under ceiling X is O((log B)^(−γ)).
+        The initial path before that entry is excluded.
+  provenance:
+    evidence_ids:
+    - E-eac487be9c6657839765f20abb1cfb32
+    source_ids:
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    derivation:
+      kind: calculated
+      method: Report §6. The bad-entry set depends on X and B. Transfer its probability
+        to Y under (T), then control early exits down to Y^r with D=X/Y. Sum the remaining
+        geometric sequence of errors to the first X_j^r≤B.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1

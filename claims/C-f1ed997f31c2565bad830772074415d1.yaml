@@ -1,0 +1,42 @@
+id: C-f1ed997f31c2565bad830772074415d1
+class: derived_inference
+statement: For U_X uniform on odd positive integers up to X, r=1.001^(−3) and D≥2,
+  the chance of failing to enter the odd integers up to X^r before exceeding DX under
+  T is O(D^(−1)+X^(−ε)) for some ε>0, uniformly for large X.
+uncertainty: medium
+evidence_ids:
+- E-e76c3344cfe55aa0a183daae24cb8afa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+    observed: {}
+  outcome:
+    name: Initial maximum and entry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For U_X uniform on odd positive integers up to X, r=1.001^(−3) and D≥2,
+        the chance of failing to enter the odd integers up to X^r before exceeding
+        DX under T is O(D^(−1)+X^(−ε)) for some ε>0, uniformly for large X.
+  provenance:
+    evidence_ids:
+    - E-e76c3344cfe55aa0a183daae24cb8afa
+    source_ids:
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    - S-eb64b1b244ec5b929ab5cd82aee15827
+    derivation:
+      kind: calculated
+      method: Report §§3, 6. The parity law to half the base-two logarithm of X has
+        power-small error. Truncate the slope martingale and use the .55 binomial
+        tail with the affine additive error bounded by (3/2)^m−1.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1

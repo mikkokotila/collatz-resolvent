@@ -1,0 +1,50 @@
+id: C-f0d2bfff98ad56e28c9ee4ca43a6fa49
+class: derived_inference
+statement: Under Lau’s counted-source construction, for each fixed t coprime to six
+  the proportion divided by H of odd starts up to H reaching t under the shortcut
+  ceiling H has lower limit at least 2c_t/3.
+uncertainty: medium
+evidence_ids:
+- E-f954910924ae5294a876b48b67d73b1b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+    observed: {}
+  outcome:
+    name: Asymptotic ceiling count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under Lau’s counted-source construction, for each fixed t coprime to six
+        the proportion divided by H of odd starts up to H reaching t under the shortcut
+        ceiling H has lower limit at least 2c_t/3.
+  provenance:
+    evidence_ids:
+    - E-f954910924ae5294a876b48b67d73b1b
+    source_ids:
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    derivation:
+      kind: calculated
+      method: Report §4. Put X=⌊(2H−1)/3⌋. Every first shortcut peak from the retained
+        family is at most H.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1
