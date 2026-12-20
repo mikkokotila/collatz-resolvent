@@ -1,0 +1,49 @@
+id: C-83391ae52fff580ea7265234de33ea11
+class: derived_inference
+statement: With F=2^73 and the old comparisons retained, the affine family has the
+  largest six-order mean marginal gain through 10^j for j=12 to 23 and the gap cap
+  leads for j=24 to 29, also under the stronger program comparator.
+uncertainty: medium
+evidence_ids:
+- E-6879b252508056429d2c71bcfdde0f09
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Candidate odd periods Q of positive Collatz cycles beyond the known one, unrestricted
+        width, Q > 137500000000. At each floor keep all frozen comparator tests as
+        fallback for all eight subsets of prefix, affine and total-gap improvements.
+        Test the necessity of the fallback separately.
+      - The two floors and computer-assisted bounds are assumptions from the pinned
+        input. The higher floor is provisional. Attribution measures deterministic
+        filter effects and does not model actual orbits. Minimum size is relative
+        to the stated finite menu, with the Q cutoff fixed.
+      - The menu includes the selected individual affine lines, prefix, both Hercher
+        slopes, the finite height estimate and both gap caps, conditional on the common
+        Q cutoff.
+    observed: {}
+  outcome:
+    name: Marginal gains
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With F=2^73 and the old comparisons retained, the affine family has the
+        largest six-order mean marginal gain through 10^j for j=12 to 23 and the gap
+        cap leads for j=24 to 29, also under the stronger program comparator.
+  provenance:
+    evidence_ids:
+    - E-6879b252508056429d2c71bcfdde0f09
+    source_ids:
+    - S-4e1556461a285ad2a6ae1cf944f5bbb9
+    - S-dc6cb485dfef558bafef861d22bc781b
+    derivation:
+      kind: calculated
+      method: Integer interval counts, inclusion and permutation averages
+      inputs:
+      - pinned run = RUN-07a8fe6829304d7584e5541e0185fa76
+      - input digest = b83529d68b59e46965c75dc409b1e73dde53b459f2902a28b80a6675e7915720
+edition:
+  submission_id: RUN-2c5c8f7837c74e26b49ee7becccf46e4
+  number: 1
