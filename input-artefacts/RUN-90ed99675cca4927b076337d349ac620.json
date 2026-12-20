@@ -1,0 +1,3711 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-90ed99675cca4927b076337d349ac620",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:24:31.385362+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | dyadic integer prefix proof at two floors",
+  "scope": "For F=2075×2^60 or F=2^73, conditional on every positive start below that F reaching 1, the computer-assisted prefix check bounds the mean of F/x over odd states x of any nontrivial ordinary positive Collatz cycle by 0.650.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Two specific floors only. The higher verification floor is provisional. Milfoil checked a residue and ranked the ideal grid. The prefix proof uses separate code and is subject to independent review. The smaller-threshold budget runs do not exclude any cycles."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "For F=2075×2^60 or F=2^73, conditional on every positive start below that F reaching 1, the computer-assisted prefix check bounds the mean of F/x over odd states x of any nontrivial ordinary positive Collatz cycle by 0.650.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Two specific floors only. The higher verification floor is provisional. Milfoil checked a residue and ranked the ideal grid. The prefix proof uses separate code and is subject to independent review. The smaller-threshold budget runs do not exclude any cycles."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-ref",
+      "kind": "publication",
+      "title": "Hercher 2023",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html",
+      "date": null,
+      "locator": "pp. 20–21, Corollary 29 and Remark 31",
+      "excerpt": "Paraphrase: The fixed verification window permits a dyadic starting-value test.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-run",
+      "kind": "simulation",
+      "uri": null,
+      "title": "Integer prefix check, single-part exact dyadic sweeps",
+      "date": null,
+      "locator": "method_metadata, proof and program, shards entries with bins=1",
+      "excerpt": "Depth-9 inverse checks with exact dyadic progression intersection closed all branches in 5078019 and 7520458 nodes respectively. The longest visited depths were 57 and 60, both below the 96-step horizon. Positive average excess would permit a start with strictly positive excess at every prefix, contradicting closure.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-fixed",
+      "kind": "derivation",
+      "summary": "Depth-9 inverse checks with exact dyadic progression intersection closed all branches in 5078019 and 7520458 nodes respectively. The longest visited depths were 57 and 60, both below the 96-step horizon. Positive average excess would permit a start with strictly positive excess at every prefix, contradicting closure.",
+      "source_ids": [
+        "s-run"
+      ],
+      "independent": false,
+      "limitations": [
+        "Two specific floors only. The higher verification floor is provisional. Milfoil checked a residue and ranked the ideal grid. The prefix proof uses separate code and is subject to independent review. The smaller-threshold budget runs do not exclude any cycles."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-fixed",
+      "class": "derived_inference",
+      "statement": "For F=2075×2^60 or F=2^73, conditional on every positive start below that F reaching 1, the computer-assisted prefix check bounds the mean of F/x over odd states x of any nontrivial ordinary positive Collatz cycle by 0.650.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-fixed"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Verification below the selected F is assumed. The two coverage tests are separate.",
+              "Take a nontrivial positive cycle of the ordinary Collatz map, using only the odd dates.",
+              "Use D=9, H=96, c=0.650 and one part. Closure requires exhausting the prefix tree without any depth-limit or resource-limit exit."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Upper bound on the normalized mean reciprocal"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For F=2075×2^60 or F=2^73, conditional on every positive start below that F reaching 1, the computer-assisted prefix check bounds the mean of F/x over odd states x of any nontrivial ordinary positive Collatz cycle by 0.650."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-fixed"
+          ],
+          "source_ids": [
+            "s-run"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Integer branch search with outward-rounded prefix averages and dyadic progression intersection",
+            "inputs": [
+              "Verification below the selected F is assumed. The two coverage tests are separate.",
+              "Take a nontrivial positive cycle of the ordinary Collatz map, using only the odd dates.",
+              "Use D=9, H=96, c=0.650 and one part. Closure requires exhausting the prefix tree without any depth-limit or resource-limit exit."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "q-fixed",
+      "question": "How far below 0.650 can dyadic prefix certificates reach for F=2075×2^60 with computation sharded by initial word?",
+      "claim_ids": [
+        "c-fixed"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "For F=2075×2^60 or F=2^73, conditional on every positive start below that F reaching 1, the computer-assisted prefix check bounds the mean of F/x over odd states x of any nontrivial ordinary positive Collatz cycle by 0.650.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "How far below 0.650 can dyadic prefix certificates reach for F=2075×2^60 with computation sharded by initial word?"
+    ]
+  },
+  "method_metadata": {
+    "preregistration": {
+      "model": "7f7e6bb5842d144c430c6c7351c2cca8dbfd1675",
+      "question": "Q-a2663a2575355c999c2a8dcd79a7c477",
+      "aim": "Upper-bound the mean F/x over the odd elements of any nontrivial ordinary positive Collatz cycle conditional on verification below F.",
+      "estimand": "Smallest c/1000 for which every initial valuation path has a prefix with idealized normalized reciprocal average at most c/1000 for F=M*2^60.",
+      "scope": "A closure proves the bound, an open branch or node cutoff is inconclusive. The same proof is used across settings.",
+      "causal_contrast": "Intersect each prefix with the dyadic starting class while holding the valuation rule and ancestor constraints fixed. Control without the dyadic class uses the prior round. Compare sensitivity to F.",
+      "design": "Uniform weights on the candidate minimum passing grid indices including none. One equally priced finite screen per threshold, no claim of equal real runtimes or success probabilities.",
+      "levels": [
+        0,
+        3,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cutoffs": [
+        380,
+        400,
+        405,
+        420,
+        430,
+        440,
+        450,
+        460,
+        470,
+        480,
+        490,
+        500,
+        510,
+        520,
+        530,
+        540,
+        545,
+        547,
+        548,
+        560,
+        580,
+        600,
+        650
+      ],
+      "depth": [
+        48,
+        64,
+        72,
+        80,
+        96,
+        112,
+        128,
+        144,
+        192
+      ],
+      "floors": [
+        2075,
+        8192,
+        2048
+      ],
+      "strategy": "Begin near the highest-ranked threshold at inverse depth 12 or more. Check a weaker target 547/1000 for fast diagnosis near the previous benchmark. Adapt the depth and thresholds to prefix budget and probe stronger thresholds. Compare two requested floors, adding 2048 if feasible. Include a resource-bound result as inconclusive. Keep a second verifier for successful settings if tractable.",
+      "budget": "One core per DFS, under 450 MiB memory per checker, up to 5 billion active prefixes per call, up to 75 settings including exploratory bounded-node and confirmation runs. Integer-only DFS or equivalent dynamic compression.",
+      "control": "Native Milfoil modular sweep on the dyadic starting residue rule 3x+1=0 mod 256 checks the all-even suffix of a single odd step. Compare odd-residue dynamic recursion and an independent congruence-based implementation when tractable.",
+      "alternatives": "No built-in Milfoil operation recursively branches on all positive valuations and composes prefix certificates. Use native investigate for ranking and computation for the modular control. External arithmetic via documented, replayable integer DFS.",
+      "rank": {
+        "version": "milfoil/v1",
+        "operation": "investigate",
+        "cost_unit": "one ideal bracket test",
+        "prior": {
+          "c380": 0.041666666666666664,
+          "c400": 0.041666666666666664,
+          "c405": 0.041666666666666664,
+          "c420": 0.041666666666666664,
+          "c430": 0.041666666666666664,
+          "c440": 0.041666666666666664,
+          "c450": 0.041666666666666664,
+          "c460": 0.041666666666666664,
+          "c470": 0.041666666666666664,
+          "c480": 0.041666666666666664,
+          "c490": 0.041666666666666664,
+          "c500": 0.041666666666666664,
+          "c510": 0.041666666666666664,
+          "c520": 0.041666666666666664,
+          "c530": 0.041666666666666664,
+          "c540": 0.041666666666666664,
+          "c545": 0.041666666666666664,
+          "c547": 0.041666666666666664,
+          "c548": 0.041666666666666664,
+          "c560": 0.041666666666666664,
+          "c580": 0.041666666666666664,
+          "c600": 0.041666666666666664,
+          "c650": 0.041666666666666664,
+          "c999": 0.041666666666666664
+        },
+        "tests": {
+          "t380": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 0,
+                "open": 1
+              },
+              "c405": {
+                "closed": 0,
+                "open": 1
+              },
+              "c420": {
+                "closed": 0,
+                "open": 1
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t400": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 0,
+                "open": 1
+              },
+              "c420": {
+                "closed": 0,
+                "open": 1
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t405": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 0,
+                "open": 1
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t420": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 0,
+                "open": 1
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t430": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 0,
+                "open": 1
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t440": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 0,
+                "open": 1
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t450": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 0,
+                "open": 1
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t460": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 0,
+                "open": 1
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t470": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 0,
+                "open": 1
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t480": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 0,
+                "open": 1
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t490": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 0,
+                "open": 1
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t500": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 0,
+                "open": 1
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t510": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 0,
+                "open": 1
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t520": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 0,
+                "open": 1
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t530": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 0,
+                "open": 1
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t540": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 0,
+                "open": 1
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t545": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c547": {
+                "closed": 0,
+                "open": 1
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t547": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c547": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 0,
+                "open": 1
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t548": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c547": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 0,
+                "open": 1
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t560": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c547": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 0,
+                "open": 1
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t580": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c547": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 1,
+                "open": 0
+              },
+              "c600": {
+                "closed": 0,
+                "open": 1
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t600": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c547": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 1,
+                "open": 0
+              },
+              "c600": {
+                "closed": 1,
+                "open": 0
+              },
+              "c650": {
+                "closed": 0,
+                "open": 1
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          },
+          "t650": {
+            "cost": 1,
+            "likelihoods": {
+              "c380": {
+                "closed": 1,
+                "open": 0
+              },
+              "c400": {
+                "closed": 1,
+                "open": 0
+              },
+              "c405": {
+                "closed": 1,
+                "open": 0
+              },
+              "c420": {
+                "closed": 1,
+                "open": 0
+              },
+              "c430": {
+                "closed": 1,
+                "open": 0
+              },
+              "c440": {
+                "closed": 1,
+                "open": 0
+              },
+              "c450": {
+                "closed": 1,
+                "open": 0
+              },
+              "c460": {
+                "closed": 1,
+                "open": 0
+              },
+              "c470": {
+                "closed": 1,
+                "open": 0
+              },
+              "c480": {
+                "closed": 1,
+                "open": 0
+              },
+              "c490": {
+                "closed": 1,
+                "open": 0
+              },
+              "c500": {
+                "closed": 1,
+                "open": 0
+              },
+              "c510": {
+                "closed": 1,
+                "open": 0
+              },
+              "c520": {
+                "closed": 1,
+                "open": 0
+              },
+              "c530": {
+                "closed": 1,
+                "open": 0
+              },
+              "c540": {
+                "closed": 1,
+                "open": 0
+              },
+              "c545": {
+                "closed": 1,
+                "open": 0
+              },
+              "c547": {
+                "closed": 1,
+                "open": 0
+              },
+              "c548": {
+                "closed": 1,
+                "open": 0
+              },
+              "c560": {
+                "closed": 1,
+                "open": 0
+              },
+              "c580": {
+                "closed": 1,
+                "open": 0
+              },
+              "c600": {
+                "closed": 1,
+                "open": 0
+              },
+              "c650": {
+                "closed": 1,
+                "open": 0
+              },
+              "c999": {
+                "closed": 0,
+                "open": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "ranking": {
+      "test": "t500",
+      "cost": 1.0,
+      "forecast": {
+        "closed": 0.5,
+        "open": 0.5
+      },
+      "expected_bits": 1.0,
+      "bits_per_cost": 1.0
+    },
+    "screens": [
+      {
+        "D": 12,
+        "H": 96,
+        "F": 2075,
+        "budget": 20000000,
+        "C": 500,
+        "status": "budget",
+        "visited": 20000001,
+        "dyadic": 17538775,
+        "skipped": 9623664,
+        "tails": 15997413,
+        "deepest": 77,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          4,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          9,
+          11,
+          15,
+          22,
+          37,
+          53,
+          84,
+          119,
+          200,
+          353,
+          577,
+          1008,
+          1632,
+          2942,
+          4717,
+          8296,
+          15305,
+          25719,
+          47395,
+          77297,
+          141602,
+          270830,
+          470639,
+          872274,
+          1432225,
+          2531154,
+          3734964,
+          3777297,
+          2622873,
+          1586233,
+          955103,
+          561985,
+          336901,
+          206191,
+          124104,
+          75092,
+          44517,
+          26938,
+          16781,
+          10359,
+          6299,
+          3854,
+          2388,
+          1444,
+          883,
+          512,
+          297,
+          188,
+          104,
+          59,
+          28,
+          22,
+          12,
+          7,
+          4,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "F": 2075,
+        "budget": 20000000,
+        "C": 547,
+        "status": "budget",
+        "visited": 20000001,
+        "dyadic": 14588282,
+        "skipped": 9977291,
+        "tails": 15656073,
+        "deepest": 69,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          10,
+          14,
+          19,
+          32,
+          45,
+          74,
+          123,
+          183,
+          306,
+          457,
+          755,
+          1282,
+          2014,
+          3424,
+          5158,
+          8909,
+          12749,
+          21505,
+          37426,
+          58453,
+          100661,
+          150699,
+          261570,
+          463496,
+          740870,
+          1287377,
+          1960935,
+          3259932,
+          4070533,
+          3273642,
+          1925470,
+          1055012,
+          585702,
+          313360,
+          175207,
+          98464,
+          54737,
+          30646,
+          16745,
+          9497,
+          5365,
+          3024,
+          1770,
+          987,
+          579,
+          325,
+          203,
+          103,
+          56,
+          32,
+          16,
+          9,
+          5,
+          2,
+          1,
+          1,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "F": 2075,
+        "budget": 20000000,
+        "C": 580,
+        "status": "budget",
+        "visited": 20000001,
+        "dyadic": 12824855,
+        "skipped": 9263055,
+        "tails": 15322741,
+        "deepest": 67,
+        "counts": [
+          1,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          3,
+          4,
+          6,
+          10,
+          14,
+          20,
+          32,
+          43,
+          72,
+          102,
+          156,
+          266,
+          393,
+          643,
+          875,
+          1428,
+          2347,
+          3486,
+          5793,
+          8302,
+          13942,
+          21305,
+          33555,
+          56595,
+          84586,
+          142967,
+          200837,
+          334913,
+          569840,
+          863947,
+          1449936,
+          2059613,
+          2990943,
+          3581771,
+          3235189,
+          2040086,
+          1079706,
+          580260,
+          295863,
+          159147,
+          85659,
+          44969,
+          23855,
+          12134,
+          6577,
+          3590,
+          1911,
+          1065,
+          547,
+          292,
+          163,
+          99,
+          56,
+          30,
+          19,
+          10,
+          5,
+          5,
+          3,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "F": 2075,
+        "budget": 20000000,
+        "C": 650,
+        "status": "closed",
+        "visited": 5766683,
+        "dyadic": 2325165,
+        "skipped": 2381400,
+        "tails": 4114233,
+        "deepest": 59,
+        "counts": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          11,
+          16,
+          26,
+          32,
+          47,
+          67,
+          84,
+          125,
+          168,
+          251,
+          331,
+          429,
+          618,
+          852,
+          1203,
+          1644,
+          2234,
+          3102,
+          4112,
+          6103,
+          8242,
+          11399,
+          15451,
+          20583,
+          30291,
+          40680,
+          57940,
+          78381,
+          106504,
+          150716,
+          199246,
+          293674,
+          391918,
+          536380,
+          710217,
+          861316,
+          947785,
+          671417,
+          337735,
+          150192,
+          68038,
+          31364,
+          14095,
+          6534,
+          2852,
+          1303,
+          540,
+          240,
+          104,
+          44,
+          15,
+          7,
+          3,
+          1,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "F": 8192,
+        "budget": 250000000,
+        "C": 650,
+        "status": "closed",
+        "visited": 8547157,
+        "dyadic": 3421919,
+        "skipped": 3494592,
+        "tails": 6081498,
+        "deepest": 61,
+        "counts": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          11,
+          16,
+          26,
+          32,
+          47,
+          67,
+          84,
+          125,
+          168,
+          251,
+          331,
+          429,
+          618,
+          852,
+          1203,
+          1644,
+          2234,
+          3102,
+          4112,
+          6103,
+          8242,
+          11399,
+          15451,
+          20583,
+          30291,
+          40680,
+          57940,
+          78381,
+          106507,
+          150729,
+          199309,
+          293988,
+          393236,
+          543311,
+          737556,
+          951794,
+          1290381,
+          1390520,
+          1125933,
+          586771,
+          267252,
+          123738,
+          55644,
+          25729,
+          11254,
+          5101,
+          2255,
+          1000,
+          434,
+          177,
+          65,
+          19,
+          4,
+          3,
+          2,
+          2,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "F": 8192,
+        "budget": 250000000,
+        "C": 600,
+        "status": "budget",
+        "visited": 250000001,
+        "dyadic": 144740561,
+        "skipped": 105016347,
+        "tails": 185875878,
+        "deepest": 69,
+        "counts": [
+          1,
+          1,
+          2,
+          3,
+          6,
+          8,
+          12,
+          17,
+          23,
+          38,
+          53,
+          82,
+          136,
+          187,
+          306,
+          413,
+          642,
+          994,
+          1505,
+          2461,
+          3462,
+          5646,
+          8213,
+          12865,
+          21146,
+          30834,
+          50886,
+          71016,
+          116317,
+          183083,
+          276428,
+          456254,
+          648011,
+          1075186,
+          1575829,
+          2480558,
+          4116101,
+          5992978,
+          9917147,
+          13763723,
+          22128376,
+          33746015,
+          43489916,
+          45384028,
+          30332549,
+          16771397,
+          8443074,
+          4343718,
+          2247102,
+          1124213,
+          581913,
+          286730,
+          149177,
+          77992,
+          39621,
+          20421,
+          10179,
+          5382,
+          2729,
+          1427,
+          753,
+          357,
+          196,
+          87,
+          36,
+          22,
+          10,
+          5,
+          1,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 13,
+        "H": 96,
+        "F": 2075,
+        "budget": 500000000,
+        "C": 600,
+        "status": "budget",
+        "visited": 500000001,
+        "dyadic": 300569818,
+        "skipped": 217411300,
+        "tails": 375888563,
+        "deepest": 69,
+        "counts": [
+          1,
+          2,
+          3,
+          6,
+          10,
+          16,
+          23,
+          36,
+          55,
+          86,
+          131,
+          201,
+          327,
+          495,
+          776,
+          1175,
+          1777,
+          2843,
+          4327,
+          6887,
+          10585,
+          16379,
+          25898,
+          39042,
+          63339,
+          97389,
+          152929,
+          237827,
+          361531,
+          587398,
+          893210,
+          1429101,
+          2207304,
+          3404644,
+          5420237,
+          8177934,
+          13315692,
+          20342571,
+          31658459,
+          48189765,
+          68269653,
+          90763689,
+          86264743,
+          57047454,
+          29885688,
+          15190483,
+          7812855,
+          3954177,
+          2045594,
+          1036056,
+          528858,
+          269566,
+          136577,
+          70813,
+          35968,
+          18376,
+          9398,
+          4739,
+          2424,
+          1198,
+          623,
+          303,
+          155,
+          93,
+          52,
+          31,
+          16,
+          5,
+          1,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 13,
+        "H": 96,
+        "F": 2075,
+        "budget": 500000000,
+        "C": 580,
+        "status": "budget",
+        "visited": 500000001,
+        "dyadic": 332506351,
+        "skipped": 219304623,
+        "tails": 382272185,
+        "deepest": 72,
+        "counts": [
+          1,
+          1,
+          2,
+          3,
+          6,
+          7,
+          11,
+          18,
+          25,
+          37,
+          63,
+          94,
+          149,
+          218,
+          372,
+          525,
+          862,
+          1342,
+          2094,
+          3531,
+          5245,
+          8787,
+          13248,
+          21406,
+          36388,
+          55073,
+          93838,
+          138769,
+          233445,
+          381680,
+          599605,
+          1023797,
+          1524758,
+          2605023,
+          3993217,
+          6520203,
+          11198936,
+          17002304,
+          28810367,
+          41709284,
+          65543798,
+          89887530,
+          90542540,
+          63888950,
+          34531230,
+          18677848,
+          9772104,
+          5225928,
+          2810101,
+          1469160,
+          788348,
+          406485,
+          218671,
+          118495,
+          62441,
+          33647,
+          17518,
+          9535,
+          5048,
+          2744,
+          1477,
+          779,
+          404,
+          218,
+          128,
+          61,
+          37,
+          20,
+          7,
+          6,
+          5,
+          2,
+          1
+        ],
+        "path": []
+      },
+      {
+        "D": 13,
+        "H": 96,
+        "F": 2075,
+        "budget": 500000000,
+        "C": 547,
+        "status": "budget",
+        "visited": 500000001,
+        "dyadic": 384118323,
+        "skipped": 226110968,
+        "tails": 390256679,
+        "deepest": 75,
+        "counts": [
+          1,
+          1,
+          1,
+          2,
+          4,
+          5,
+          7,
+          8,
+          12,
+          15,
+          21,
+          34,
+          49,
+          75,
+          120,
+          179,
+          290,
+          442,
+          724,
+          1244,
+          1935,
+          3353,
+          5137,
+          8817,
+          15544,
+          25051,
+          44129,
+          68613,
+          121220,
+          195978,
+          331963,
+          592313,
+          944144,
+          1674450,
+          2619977,
+          4582866,
+          8283011,
+          13505747,
+          23958205,
+          36922010,
+          61885252,
+          87886195,
+          92472336,
+          69667778,
+          41079799,
+          23417860,
+          12862045,
+          7299318,
+          4172231,
+          2333791,
+          1321668,
+          726993,
+          413587,
+          238528,
+          135570,
+          77800,
+          43690,
+          25097,
+          14001,
+          7972,
+          4610,
+          2627,
+          1502,
+          856,
+          502,
+          295,
+          173,
+          97,
+          62,
+          30,
+          18,
+          10,
+          6,
+          2,
+          1,
+          1
+        ],
+        "path": []
+      }
+    ],
+    "screen_scope": "Exploratory runs using intersect.cpp require inflating c by (1+10^-12). Only the separate single-part guarded shard.cpp tests establish the stated exact c.",
+    "shards": [
+      {
+        "D": 9,
+        "H": 96,
+        "F": 2075,
+        "budget": 180000000,
+        "C": 547,
+        "status": "closed",
+        "visited": 41833526,
+        "dyadic": 38623586,
+        "skipped": 21296631,
+        "tails": 36329184,
+        "deepest": 81,
+        "counts": [
+          1,
+          2,
+          4,
+          7,
+          13,
+          22,
+          41,
+          63,
+          111,
+          187,
+          309,
+          528,
+          881,
+          1510,
+          2600,
+          4482,
+          7615,
+          26,
+          53,
+          100,
+          162,
+          249,
+          425,
+          687,
+          1210,
+          2079,
+          3489,
+          6002,
+          9931,
+          17377,
+          29080,
+          49751,
+          85644,
+          143281,
+          252061,
+          417616,
+          729751,
+          1232143,
+          2084635,
+          3549263,
+          5437254,
+          7538016,
+          7498421,
+          5403299,
+          3191997,
+          1798087,
+          1021600,
+          570084,
+          323240,
+          181539,
+          102780,
+          58312,
+          32640,
+          18667,
+          10440,
+          5897,
+          3333,
+          1912,
+          1101,
+          629,
+          359,
+          200,
+          124,
+          72,
+          46,
+          33,
+          16,
+          10,
+          7,
+          4,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "path": [],
+        "part": 0,
+        "bins": 512,
+        "level17": 13207,
+        "selected": 26,
+        "deep": 41815124
+      },
+      {
+        "D": 12,
+        "H": 96,
+        "F": 2075,
+        "budget": 180000000,
+        "C": 547,
+        "status": "closed",
+        "visited": 41822702,
+        "dyadic": 38607021,
+        "skipped": 21299758,
+        "tails": 36320476,
+        "deepest": 81,
+        "counts": [
+          1,
+          2,
+          4,
+          7,
+          13,
+          22,
+          41,
+          63,
+          111,
+          187,
+          309,
+          528,
+          881,
+          1510,
+          2600,
+          4482,
+          7615,
+          26,
+          53,
+          100,
+          162,
+          249,
+          425,
+          687,
+          1210,
+          2079,
+          3489,
+          6002,
+          9931,
+          17377,
+          29079,
+          49747,
+          85635,
+          143261,
+          252017,
+          417538,
+          729579,
+          1231859,
+          2084063,
+          3548309,
+          5435800,
+          7536137,
+          7496769,
+          5401977,
+          3191173,
+          1797515,
+          1021246,
+          569840,
+          323068,
+          181443,
+          102730,
+          58285,
+          32622,
+          18659,
+          10435,
+          5893,
+          3331,
+          1910,
+          1100,
+          629,
+          359,
+          200,
+          124,
+          72,
+          46,
+          33,
+          16,
+          10,
+          7,
+          4,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "path": [],
+        "part": 0,
+        "bins": 512,
+        "level17": 13207,
+        "selected": 26,
+        "deep": 41804300
+      },
+      {
+        "D": 9,
+        "H": 96,
+        "F": 2075,
+        "budget": 32000000,
+        "C": 650,
+        "status": "closed",
+        "visited": 5078019,
+        "dyadic": 2422216,
+        "skipped": 2331262,
+        "tails": 3968369,
+        "deepest": 57,
+        "counts": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          11,
+          16,
+          26,
+          32,
+          47,
+          67,
+          84,
+          125,
+          168,
+          251,
+          331,
+          429,
+          618,
+          852,
+          1203,
+          1644,
+          2234,
+          3102,
+          4112,
+          6103,
+          8242,
+          11399,
+          15451,
+          20583,
+          30291,
+          40680,
+          57940,
+          78383,
+          106508,
+          150734,
+          199327,
+          294097,
+          390852,
+          530781,
+          689696,
+          792018,
+          762327,
+          468528,
+          225395,
+          100055,
+          45363,
+          20905,
+          9325,
+          4332,
+          1844,
+          841,
+          355,
+          165,
+          79,
+          31,
+          11,
+          5,
+          1
+        ],
+        "path": [],
+        "part": 0,
+        "bins": 1,
+        "level17": 618,
+        "selected": 618,
+        "deep": 5075794
+      },
+      {
+        "D": 9,
+        "H": 96,
+        "F": 8192,
+        "budget": 32000000,
+        "C": 650,
+        "status": "closed",
+        "visited": 7520458,
+        "dyadic": 3568200,
+        "skipped": 3405749,
+        "tails": 5852831,
+        "deepest": 60,
+        "counts": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          11,
+          16,
+          26,
+          32,
+          47,
+          67,
+          84,
+          125,
+          168,
+          251,
+          331,
+          429,
+          618,
+          852,
+          1203,
+          1644,
+          2234,
+          3102,
+          4112,
+          6103,
+          8242,
+          11399,
+          15451,
+          20583,
+          30291,
+          40680,
+          57940,
+          78383,
+          106508,
+          150734,
+          199327,
+          294097,
+          393062,
+          541969,
+          730723,
+          929823,
+          1201894,
+          1160337,
+          804999,
+          392727,
+          178801,
+          82727,
+          37394,
+          17329,
+          7539,
+          3411,
+          1510,
+          662,
+          269,
+          114,
+          42,
+          12,
+          1,
+          1,
+          1,
+          1
+        ],
+        "path": [],
+        "part": 0,
+        "bins": 1,
+        "level17": 618,
+        "selected": 618,
+        "deep": 7518233
+      }
+    ],
+    "proof": "# Fixed-floor reciprocal bound\n\nAssume every positive integer below F reaches 1, for F=2075 times 2^60 or F=8192 times 2^60. For every other positive cycle the mean of F/x over its Q odd states is at most c=0.650. This is a finite computational result, conditional on the floor, subject to independent review. It does not assert such cycles exist.\n\nSuppose the mean exceeds c. Rotate the cycle of F/x−c just after a minimum of its cumulative sum, choosing the last minimum in one period. All nonempty forward partial sums are positive, even across repeated laps. Let x_i be the resulting sequence of odd states, v_i>=1 the exponent from x_(i−1) to x_i, S_i their cumulative sum, and w_i=2^S_i/3^i with w_0=1. Exactly x_i=x_0 A_i/w_i for A_i the product of 1+1/(3x_l) over l<i. Thus 1≤A_i≤exp(i/(3F)). The positive-prefix condition forces\n\nx_0/F < min over k=1,...,j of (sum of w_0,...,w_(k−1))/(ck).\n\nEvery positive ancestor of a cycle point is ≥F, because otherwise that point reaches 1. For a state y of residue r modulo 3^k define G_0=1. G_k(r) is the maximum of 1 and (3/2^v)G_(k−1)((2^v r−1)/3 mod 3^(k−1)) over positive v giving an integer predecessor. Exponents above 2k cannot improve the maximum as 3^k < 2^(2k). Each integer predecessor is positive and odd, so y/F≥G_k(r) by induction. At date i we know x_i modulo 3^min(i,D) from the exponents alone. Consequently x_0/F≥ w_i G_min(i,D)(x_i)/A_i.\n\nThe checker uses U=2^40. It divides the integer weights floor(U w_i) by U, adding 1 before division for upper bounds. The table saturates at 8U, used only for tail pruning. G is rounded down in units of 2^−27 at each recursion. The integer z is a lower bound for U times the maximum w_i G_i. The integer vmin is the minimum over upper prefix estimates rounded up in units of 1/U, plus one extra integer unit. For i≤192, exp(i/(3F))−1 < 2^−64, while z is below 3U times (3/2)^15 < 2^51 because larger weights are already pruned. Thus a surviving x_0 must satisfy\n\nmax(U,z−1) F/U ≤ x_0 < (vmin−1) F/U.\n\nIf z≥vmin the branch ends. If a candidate floor weight is ≥vmin then this and all larger exponents fail since G≥1. For the dyadic intersection we weaken the upper endpoint to vmin F/U. The floor is divisible by U, so these are integer endpoints.\n\nAfter i steps the starts have form x_0=b+2^(S_i+1)k with 1≤b<2^(S_i+1), and x_i=x+2·3^i k. Initially b=x=1. For v≥1, ongoing candidates give (3x_i+1)/2^v=a+3^(i+1)l, x_0=b+2^(S_i+v)l. Split l by parity. The odd output gives the next step, the even output continues with one further division. This exactly enumerates each valuation. For S_i+v≥75, the integer l must be zero since x_0<3F<2^75. Intersect each branch at modulus 2^t for t≥59 with its integer window and reject starts divisible by 3 (every cycle point is a unit modulo 3). The first two candidates in this progression cannot both be multiples of three. For t<59 the checker accepts unconditionally, a relaxation.\n\nThe C++ checker uses unsigned arithmetic. Each active weight is below 3U. The sum times 1000 is below 192·1000·(3U+1)<2^60. G multiplications use 128 bits. The initial progression uses 128-bit b,x values. Powers of three are indexed only before the start is fixed, at exponents at most 75. At that stage x≤2·3^i+O((3/2)^i), and 3x+1 fits. Once fixed the explicit assertion x<2^126 checks before multiplication. The sole intentional wrap is b−lo modulo 2^128 masked to a smaller power of two. Keep all assertions enabled.\n\nReplay in this folder with python3 table.py > weights and clang++ -O3 -std=c++17 shard.cpp -o shards. Run ./shards 9 96 2075 32000000 1 0 650 <weights and replace 2075 by 8192 for the other floor. Both runs close before reaching depth 96, refuting the supposed positive-prefix start. Node counts are 5,078,019 and 7,520,458 respectively. The product identity gives δ=sum log(1+1/(3x))<c Q/(3F). These two finite statements do not imply a threshold at any other F.\n",
+    "checker": "// Check any positive odd-step exponent word by a finite prefix cover.\n// Compile with clang++ -O3 -std=c++17.  Input produced by table.py.\n#include <cstdint>\n#include <vector>\n#include <algorithm>\n#include <cstdio>\n#include <cassert>\n#include <cstdlib>\nusing I=uint64_t;\nusing Wide=__uint128_t;\nconstexpr I U=1ull<<40, B=1ull<<27;\nconstexpr int MAX=192, W=325;\nI weight[MAX+1][W];        // min(8, 2^s/3^i) rounded down in units U\nstd::vector<I> gain[16];  // lower bound on 2^27 times max inverse gain\nint M[16],D,H,C;\nint addr(int r,int mod) {return (r+(r%2?mod:0))/2;}\n// For y=r (mod 3^k), a predecessor exponent v exists if 2^v r=1 (mod 3).\n// That odd predecessor then equals floor(((2^v r) mod 3^k)/3) mod 3^(k-1).\nvoid inverse() {\n M[0]=1;gain[0]={B};\n for(int k=1;k<=D;k++) {\n  int m=M[k]=3*M[k-1];\n  gain[k].assign(m,B);\n  for(int r=1;r<m;r++) if(r%3!=0){\n   I best=B;\n   int t=r;\n   for(int v=1;v<=2*k;v++){\n    t+=t; if(t>=m)t-=m;\n    if(t%3==1)best=std::max(best, (3*gain[k-1][t/3])>>v);\n   }\n   gain[k][r]=best;\n  }\n }\n}\nI visited, skipped, tails, dyadic, count_by_depth[MAX+1], limit;\nI unit;\nint bins,part;\nI expanded, count, deeper, samples;\nbool eligible(Wide b,int t,I lower,I upper){\n Wide lo=Wide(std::max(U,lower-1))*unit, hi=Wide(upper)*unit;\n if(t>=75) return lo<=b && b<hi;\n return ((b-lo)&((Wide(1)<<t)-1)) < hi-lo;\n}\nconstexpr I mask=65535;\nWide pow3[77]; // 3^76 fits. Needed only up to i=74.\nint deepest;\nint path[MAX+1], status;\nbool intersects(Wide b,int t,I lower,I upper){\n if(t<59)return true;\n Wide lo=Wide(std::max(U,lower-1))*unit, hi=Wide(upper)*unit;\n if(t>=75)return lo<=b && b<hi && b%3;\n Wide delta=Wide(1)<<t;\n Wide first=lo+((b-lo)&(delta-1));\n if(first>=hi)return false;\n if(first+2*delta<hi)return true;\n return first%3||(first+delta<hi&&(first+delta)%3);\n}\nvoid visit(int i,int s,Wide b,Wide x,int r,I sum,I vmin,I zmax){\n // x0=b+2^(s+1)k, xi=x+2*3^i*k. Once s>=74, k=0 is forced.\n if(status)return;\n if(i==17){\n   // Deterministic disjoint prefix classes, ranked in DFS order.\n   if((count++)%bins!=I(part))return;\n   samples++;\n }\n if(i>17)deeper++;\n if(++visited>limit){status=2;return;}\n deepest=std::max(deepest,i);count_by_depth[i]++;\n if(i==H){status=1;return;}\n assert(s>=0 && s<W && weight[i][s]<3*U);\n sum+=weight[i][s]+1;\n I den=I(i+1)*C;\n vmin=std::min(vmin,(1000*sum+den-1)/den+1);\n if(vmin<=zmax){skipped++;return;}\n \n int k=std::min(i+1,D),m=M[k];\n int y=(3*r+1)%m;\n assert((x>>126)==0);\n Wide a=(3*x+1)/2;\n for(int v=1;;v++) {\n  int t=s+v;\n  assert(t<W);\n  I w=weight[i+1][t];\n  if(w>=vmin){tails++;return;}\n  y=addr(y,m);\n  I z=std::max(zmax,I(Wide(w)*gain[k][y]>>27));\n  // Candidates divisible by 2^v have y'=a+3^(i+1)l and x0=b+2^t*l.\n  // l=0 or 1 to get the least odd y' or to continue with the even one.\n  bool odd=a&1;\n  bool fixed=t>=75;\n  if(odd||!fixed){\n   if(vmin<=z){skipped++;}\n   else{\n    Wide b1=odd?b:b+(Wide(1)<<t);\n    if(intersects(b1,t+1,z,vmin)){\n     path[i]=v;\n     visit(i+1,t,b1,odd?a:a+pow3[i+1],y,sum,vmin,z);\n     if(status)return;\n    }else dyadic++;\n   }\n  }\n  if(odd){\n   if(fixed)return;\n   b+=Wide(1)<<t;\n   a+=pow3[i+1];\n  }\n  a>>=1;\n }\n}\nint main(int argc,char** argv){\n assert(argc>=8);bins=atoi(argv[5]);part=atoi(argv[6]);assert(bins>=1&&part>=0&&part<bins);D=atoi(argv[1]);H=atoi(argv[2]);\n I factor=atoi(argv[3]);limit=strtoull(argv[4],nullptr,10);\n assert(D>=0&&D<=15&&H>=1&&H<=MAX&&factor>=2048&&factor<=8192);\n unit=factor<<20;\n pow3[0]=1;for(int j=1;j<=76;j++)pow3[j]=pow3[j-1]*3;\n for(auto &row:weight)for(auto &w:row){\n  unsigned long long num;\n  assert(scanf(\"%llu\",&num)==1&&num<=8*U);w=num;\n }\n inverse();\n for(int q=7;q<argc;q++) {\n  C=atoi(argv[q]);assert(C>=380 && C<=700);\n  count=deeper=samples=visited=skipped=tails=dyadic=deepest=status=0;std::fill(count_by_depth,count_by_depth+MAX+1,0);\n  visit(0,0,1,1,0,0,4*U,U);\n  printf(\"{\\\"D\\\":%d,\\\"H\\\":%d,\\\"F\\\":%d,\\\"budget\\\":%llu,\\\"C\\\":%d,\\\"status\\\":\\\"%s\\\",\\\"visited\\\":%llu,\\\"dyadic\\\":%llu,\\\"skipped\\\":%llu,\\\"tails\\\":%llu,\\\"deepest\\\":%d,\\\"counts\\\":[\",D,H,int(factor),(unsigned long long)limit,C,status==1?\"open\":status==2?\"budget\":\"closed\",(unsigned long long)visited,(unsigned long long)dyadic,(unsigned long long)skipped,(unsigned long long)tails,deepest);\n  for(int i=0;i<=deepest;i++)printf(\"%s%llu\",i?\",\":\"\",(unsigned long long)count_by_depth[i]);\n  printf(\"],\\\"path\\\":[\");\n  if(status==1)for(int i=0;i<H;i++)printf(\"%s%d\",i?\",\":\"\",path[i]);\n  printf(\"],\\\"part\\\":%d,\\\"bins\\\":%d,\\\"level17\\\":%llu,\\\"selected\\\":%llu,\\\"deep\\\":%llu}\\n\",part,bins,(unsigned long long)count,(unsigned long long)samples,(unsigned long long)deeper);fflush(stdout);\n }\n}\n",
+    "table": "for i in range(193):\n print(' '.join(str(min(8<<40,(1<<(40+s))//3**i)) for s in range(325)))\n",
+    "screen_checker": "// Check any positive odd-step exponent word by a finite prefix cover.\n// Compile with clang++ -O3 -std=c++17.  Input produced by table.py.\n#include <cstdint>\n#include <vector>\n#include <algorithm>\n#include <cstdio>\n#include <cassert>\n#include <cstdlib>\nusing I=uint64_t;\nusing Wide=__uint128_t;\nconstexpr I U=1ull<<40, B=1ull<<27;\nconstexpr int MAX=192, W=325;\nI weight[MAX+1][W];        // min(8, 2^s/3^i) rounded down in units U\nstd::vector<I> gain[16];  // lower bound on 2^27 times max inverse gain\nint M[16],D,H,C;\nint addr(int r,int mod) {return (r+(r%2?mod:0))/2;}\n// For y=r (mod 3^k), a predecessor exponent v exists if 2^v r=1 (mod 3).\n// That odd predecessor then equals floor(((2^v r) mod 3^k)/3) mod 3^(k-1).\nvoid inverse() {\n M[0]=1;gain[0]={B};\n for(int k=1;k<=D;k++) {\n  int m=M[k]=3*M[k-1];\n  gain[k].assign(m,B);\n  for(int r=1;r<m;r++) if(r%3!=0){\n   I best=B;\n   int t=r;\n   for(int v=1;v<=2*k;v++){\n    t+=t; if(t>=m)t-=m;\n    if(t%3==1)best=std::max(best, (3*gain[k-1][t/3])>>v);\n   }\n   gain[k][r]=best;\n  }\n }\n}\nI visited, skipped, tails, dyadic, count_by_depth[MAX+1], limit;\nI unit;\nWide pow3[77]; // 3^76 fits. Needed only up to i=74.\nint deepest;\nint path[MAX+1], status;\nbool intersects(Wide b,int t,I lower,I upper){\n Wide lo=Wide(std::max(U,lower-1))*unit, hi=Wide(upper)*unit;\n if(t>=75)return lo<=b && b<hi;  // 3F<=3*2^73 < 2^75\n return ((b-lo)&((Wide(1)<<t)-1)) < hi-lo;\n}\nvoid visit(int i,int s,Wide b,Wide x,int r,I sum,I vmin,I zmax){\n // x0=b+2^(s+1)k, xi=x+2*3^i*k. Once s>=74, k=0 is forced.\n if(status)return;\n if(++visited>limit){status=2;return;}\n deepest=std::max(deepest,i);count_by_depth[i]++;\n if(i==H){status=1;return;}\n assert(s>=0 && s<W && weight[i][s]<3*U);\n sum+=weight[i][s]+1;\n I den=I(i+1)*C;\n vmin=std::min(vmin,(1000*sum+den-1)/den);\n if(vmin<=zmax){skipped++;return;}\n if(!intersects(b,s+1,zmax,vmin)){dyadic++;return;}\n int k=std::min(i+1,D),m=M[k];\n int y=(3*r+1)%m;\n assert((x>>126)==0);\n Wide a=(3*x+1)/2;\n for(int v=1;;v++) {\n  int t=s+v;\n  assert(t<W);\n  I w=weight[i+1][t];\n  if(w>=vmin){tails++;return;}\n  y=addr(y,m);\n  I z=std::max(zmax,I(Wide(w)*gain[k][y]>>27));\n  // Candidates divisible by 2^v have y'=a+3^(i+1)l and x0=b+2^t*l.\n  // l=0 or 1 to get the least odd y' or to continue with the even one.\n  bool odd=a&1;\n  bool fixed=t>=75;\n  if(odd||!fixed){\n   if(vmin<=z){skipped++;}\n   else{\n    Wide b1=odd?b:b+(Wide(1)<<t);\n    if(intersects(b1,t+1,z,vmin)){\n     path[i]=v;\n     visit(i+1,t,b1,odd?a:a+pow3[i+1],y,sum,vmin,z);\n     if(status)return;\n    }else dyadic++;\n   }\n  }\n  if(odd){\n   if(fixed)return;\n   b+=Wide(1)<<t;\n   a+=pow3[i+1];\n  }\n  a>>=1;\n }\n}\nint main(int argc,char** argv){\n assert(argc>=6);D=atoi(argv[1]);H=atoi(argv[2]);\n I factor=atoi(argv[3]);limit=strtoull(argv[4],nullptr,10);\n assert(D>=0&&D<=15&&H>=1&&H<=MAX&&factor>=2048&&factor<=8192);\n unit=factor<<20;\n pow3[0]=1;for(int j=1;j<=76;j++)pow3[j]=pow3[j-1]*3;\n for(auto &row:weight)for(auto &w:row){\n  unsigned long long num;\n  assert(scanf(\"%llu\",&num)==1&&num<=8*U);w=num;\n }\n inverse();\n for(int q=5;q<argc;q++) {\n  C=atoi(argv[q]);assert(C>=380 && C<=700);\n  visited=skipped=tails=dyadic=deepest=status=0;std::fill(count_by_depth,count_by_depth+MAX+1,0);\n  visit(0,0,1,1,0,0,4*U,U);\n  printf(\"{\\\"D\\\":%d,\\\"H\\\":%d,\\\"F\\\":%d,\\\"budget\\\":%llu,\\\"C\\\":%d,\\\"status\\\":\\\"%s\\\",\\\"visited\\\":%llu,\\\"dyadic\\\":%llu,\\\"skipped\\\":%llu,\\\"tails\\\":%llu,\\\"deepest\\\":%d,\\\"counts\\\":[\",D,H,int(factor),(unsigned long long)limit,C,status==1?\"open\":status==2?\"budget\":\"closed\",(unsigned long long)visited,(unsigned long long)dyadic,(unsigned long long)skipped,(unsigned long long)tails,deepest);\n  for(int i=0;i<=deepest;i++)printf(\"%s%llu\",i?\",\":\"\",(unsigned long long)count_by_depth[i]);\n  printf(\"],\\\"path\\\":[\");\n  if(status==1)for(int i=0;i<H;i++)printf(\"%s%d\",i?\",\":\"\",path[i]);\n  puts(\"]}\");fflush(stdout);\n }\n}\n"
+  }
+}

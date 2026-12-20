@@ -1,0 +1,75 @@
+schema_version: '1.3'
+id: BC-90ed99675cca4927b076337d349ac620
+submission_id: RUN-90ed99675cca4927b076337d349ac620
+input_method: source_material
+submission_sha256: 553a56e7209c01e39d56cb0f1a0d03b244c83e56d4a1cf6d8f5d36ae1de94aec
+completed_at: '2026-12-20T22:24:48.812304Z'
+claim_dispositions:
+- candidate_id: c-fixed
+  disposition: created
+  claim_id: C-cc64be8b855a5bf0bfc81c8c92c23e36
+  reason: The finite proof uses outward rounding, guards against overflows and has
+    an explicit contradiction for every branch. The claim is conditional at both floors.
+created:
+  claims:
+  - claims/C-cc64be8b855a5bf0bfc81c8c92c23e36.yaml
+  evidence:
+  - evidence/E-c9067fc9962851498d99f3247c057db5.yaml
+  sources:
+  - sources/S-1a65262feece509e87ce0958924441dc.yaml
+  - sources/S-8ee893dd9b615e37b0076bc9ae5a686c.yaml
+  graph: []
+  questions:
+  - questions/Q-2cd02b9739605e46bac84b58bb56ad9b.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-cc64be8b855a5bf0bfc81c8c92c23e36.yaml
+- evidence/E-c9067fc9962851498d99f3247c057db5.yaml
+- questions/Q-2cd02b9739605e46bac84b58bb56ad9b.yaml
+- sources/S-1a65262feece509e87ce0958924441dc.yaml
+- sources/S-8ee893dd9b615e37b0076bc9ae5a686c.yaml
+connection_review:
+- considered_claim_ids:
+  - C-a8b464aae30d54c5ade3a1f048127440
+  outcome: no_justified_connection
+  reason: The open-path result omits the dyadic condition. It motivates this experiment,
+    but it does not support or rule out the separate finite closure.
+  candidate_id: c-fixed
+follow_up_gaps: []
+counts:
+  created_claims: 1
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 0
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 27ec1e1a0390196bb23dcc92be7ee118e29659ece92b2355b71448221949f3b6
+model_decisions_sha256: c46e894aa2eb61c5ea65646711fee135a031097d4a916167f464ca39614c3f86
+admission_decisions:
+  claims:
+    c-fixed:
+      action: accept
+      reason: The finite proof uses outward rounding, guards against overflows and
+        has an explicit contradiction for every branch. The claim is conditional at
+        both floors.
+  connection_review:
+    c-fixed:
+      considered_claim_ids:
+      - C-a8b464aae30d54c5ade3a1f048127440
+      outcome: no_justified_connection
+      reason: The open-path result omits the dyadic condition. It motivates this experiment,
+        but it does not support or rule out the separate finite closure.
+  follow_up_gaps: []
+edition: 1
