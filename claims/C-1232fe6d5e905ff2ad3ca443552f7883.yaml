@@ -16,56 +16,12 @@ state: active
 envelope:
   assertion:
     relation: descriptive
-    uncertainty:
-      note: Recorded as not applying.
-      state: not_applicable
     value:
-      centre:
-        note: Recorded as not applying.
-        state: not_applicable
-      statistic: Theorem with threshold quantifiers and density of qualifying initial
-        values
-      type: distributional
-  assessments:
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no risk-of-bias assessment was recorded.'
-      state: unknown
-    kind: study_bias
-    method:
-      state: unknown
-    study_id: T-028985a5b9f45b2699ec65aba6e8f3cf
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no missing-results assessment was recorded.'
-      state: unknown
-    kind: missing_results_bias
-    method:
-      state: unknown
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no certainty rating was recorded.'
-      state: unknown
-    kind: certainty
-    method:
-      state: unknown
-  design:
-    study_ids:
-    - T-028985a5b9f45b2699ec65aba6e8f3cf
-  outcome:
-    comparison: Tao’s prescribed diverging threshold versus a tolerance-dependent
-      constant and a single absolute constant.
-    metric: Formal theorem bounds and logical scope; no empirical effect estimate.
-    name: Orbit minimum small-value bound
-    time_point:
-      note: Recorded as not applying.
-      state: not_applicable
-    unit:
-      note: Recorded as not applying.
-      state: not_applicable
+      type: qualitative
+      text: 'Tao (2019; supplied 2026 revision), Remark 1.4, page 3, states the equivalent
+        small-value conclusion: for every δ>0 there exists a finite constant Cδ such
+        that the positive starts whose ordinary Collatz orbit minimum is at most Cδ
+        have lower logarithmic density at least 1−δ.'
   provenance:
     evidence_ids:
     - E-97fb51bb36905dbebce51622ed830858
@@ -76,33 +32,9 @@ envelope:
     - E-24e2f96705b85067a2a04726fb5aff60
     source_ids:
     - S-7f45583752a357b689815fe3827551d2
-  scope:
-    asserted:
-      conditions:
-      - For every δ>0 there exists a finite constant Cδ
-      - The constant may depend on δ.
-      population: Positive starts of the ordinary Collatz map
-    observed:
-      comparators:
-        note: 'The study results record different values for comparators: not_applicable
-          (Recorded as not applying); Theorem 1.3 diverging-threshold formulation,
-          stated to be equivalent in Remark 1.4..'
-        state: unknown
-      conditions:
-      - Positive starts; every function tending to positive infinity; no monotonicity
-        hypothesis is imposed; no common iteration horizon is stated.
-      - Positive starts; each positive tolerated logarithmic exceptional mass; a constant
-        depending on that tolerance.
-      interventions:
-        note: Recorded as not applying.
-        state: not_applicable
-      population: All positive integer starts for the main Collatz statement; odd
-        positive starts in the Syracuse reduction.
-      setting: Dynamics of the positive-integer Collatz map and its odd-integer Syracuse
-        acceleration.
-      time:
-        note: Recorded as not applying.
-        state: not_applicable
+  design:
+    study_ids:
+    - T-028985a5b9f45b2699ec65aba6e8f3cf
 edition:
   submission_id: RUN-57bc19ac7361c09e13fe0724d4b14f09
   number: 1

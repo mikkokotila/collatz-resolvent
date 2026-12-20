@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-2e76b9fb1db299693755f997705e1c3e
 submission_id: RUN-2e76b9fb1db299693755f997705e1c3e
 input_method: source_material
-submission_sha256: 3527abfcb01e550ad48713401e06f2e217ddb7b368b5428b8bf1817fc0235378
-completed_at: '2026-12-20T22:58:31.104965Z'
+submission_sha256: 2cf742a31e75f3d48351aa64bc65f4b1d89036d0a58a9016b3a0b931e469ad26
+completed_at: '2026-12-20T23:02:21.362682Z'
 claim_dispositions:
 - candidate_id: c-1
   disposition: created
@@ -323,7 +323,10 @@ created:
   - sources/S-c52205fa8e1b57b5a8149d2c4a413d04.yaml
   - sources/S-db49eb27b26c5b98a10ef824380ce813.yaml
   graph:
+  - graph/R-22eac6fa57a05083b0a353e400b39b20.yaml
   - graph/R-6bc6c580f6e45677ab29b6acc9105113.yaml
+  - graph/R-9eca812254415ca0b5ada7c70f8cf972.yaml
+  - graph/R-a8933e41f3645c2481321b913ea1a61c.yaml
   - graph/R-d5780dcf36025251896166d4d9ac92a4.yaml
   - graph/R-f6d34d452508544d973eda56b8c3354a.yaml
   - graph/R-fbd46e8d91f15970b9fd8b8e5a3571ad.yaml
@@ -472,7 +475,10 @@ touched_files:
 - evidence/E-eed419508a40549b8d3064a38cc491a6.yaml
 - evidence/E-fc64d1bee230522dbe95d517f2930288.yaml
 - evidence/E-fc9844a12cb256dcb29d056dde7a6f08.yaml
+- graph/R-22eac6fa57a05083b0a353e400b39b20.yaml
 - graph/R-6bc6c580f6e45677ab29b6acc9105113.yaml
+- graph/R-9eca812254415ca0b5ada7c70f8cf972.yaml
+- graph/R-a8933e41f3645c2481321b913ea1a61c.yaml
 - graph/R-d5780dcf36025251896166d4d9ac92a4.yaml
 - graph/R-f6d34d452508544d973eda56b8c3354a.yaml
 - graph/R-fbd46e8d91f15970b9fd8b8e5a3571ad.yaml
@@ -490,13 +496,16 @@ connection_review:
     and the bound on local minima uses a different count. Shared verification inputs
     are retained as conditions.
   candidate_id: c-1
-- considered_claim_ids: []
-  outcome: no_justified_connection
+- considered_claim_ids:
+  - C-09776fa0229e554cae2ae835324affe2
+  outcome: linked
   reason: Only inequalities uniform in the period and free of extra word restrictions
     can enter the all-width table. Weaver’s 1% occupation statement is uniform under
     its inputs. The stronger height-one threshold requires a separate restriction,
     and the bound on local minima uses a different count. Shared verification inputs
-    are retained as conditions.
+    are retained as conditions. Paper 247 builds its later cutoff on the exclusions
+    through 166 reported by paper 206. The two cutoffs share computations and refer
+    to different ranges.
   candidate_id: c-10
 - considered_claim_ids: []
   outcome: no_justified_connection
@@ -546,21 +555,27 @@ connection_review:
     and the bound on local minima uses a different count. Shared verification inputs
     are retained as conditions.
   candidate_id: c-6
-- considered_claim_ids: []
-  outcome: no_justified_connection
+- considered_claim_ids:
+  - C-91e4ae351934587f9b5835e80d1ffab4
+  outcome: linked
   reason: Only inequalities uniform in the period and free of extra word restrictions
     can enter the all-width table. Weaver’s 1% occupation statement is uniform under
     its inputs. The stronger height-one threshold requires a separate restriction,
     and the bound on local minima uses a different count. Shared verification inputs
-    are retained as conditions.
+    are retained as conditions. The first admissible pair in paper 223 uses precisely
+    this lower cutoff on odd count. Agreement on that cutoff shares Hercher as the
+    source. It does not reproduce the pair calculation.
   candidate_id: c-7
-- considered_claim_ids: []
-  outcome: no_justified_connection
+- considered_claim_ids:
+  - C-ecc443d62cee514e9bb373c0acc79689
+  outcome: linked
   reason: Only inequalities uniform in the period and free of extra word restrictions
     can enter the all-width table. Weaver’s 1% occupation statement is uniform under
     its inputs. The stronger height-one threshold requires a separate restriction,
     and the bound on local minima uses a different count. Shared verification inputs
-    are retained as conditions.
+    are retained as conditions. The numerical bound and height condition come from
+    the same theorem in paper 151. Keep the more explicit conditions on the exact
+    counts in this envelope separately. No independent replication is implied.
   candidate_id: c-8
 - considered_claim_ids: []
   outcome: no_justified_connection
@@ -576,13 +591,13 @@ counts:
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 4
+  created_connectors: 7
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
-model_base_sha256: 67f18b5ea8c87431139a0df3f25b965529fe3cc92f87cf98077e822f6de437a0
-model_decisions_sha256: 1a2b4877e321067f074d1f979db6c5e09b922b94ebad8bbf3c6961953da0865f
+model_base_sha256: 6f32dad57323e4c3400b6cffb539dc0d51f6ce8e675014b5a6b0c749f5b994ed
+model_decisions_sha256: fa97121f4cc7ad4e295c8b729a15b50b9ae5b01d71773e0d495850d98b7479c4
 admission_decisions:
   claims:
     c-1:
@@ -800,21 +815,28 @@ admission_decisions:
         and the bound on local minima uses a different count. Shared verification
         inputs are retained as conditions.
     c-7:
-      considered_claim_ids: []
-      outcome: no_justified_connection
+      considered_claim_ids:
+      - C-91e4ae351934587f9b5835e80d1ffab4
+      outcome: linked
       reason: Only inequalities uniform in the period and free of extra word restrictions
         can enter the all-width table. Weaver’s 1% occupation statement is uniform
         under its inputs. The stronger height-one threshold requires a separate restriction,
         and the bound on local minima uses a different count. Shared verification
-        inputs are retained as conditions.
+        inputs are retained as conditions. The first admissible pair in paper 223
+        uses precisely this lower cutoff on odd count. Agreement on that cutoff shares
+        Hercher as the source. It does not reproduce the pair calculation.
     c-8:
-      considered_claim_ids: []
-      outcome: no_justified_connection
+      considered_claim_ids:
+      - C-ecc443d62cee514e9bb373c0acc79689
+      outcome: linked
       reason: Only inequalities uniform in the period and free of extra word restrictions
         can enter the all-width table. Weaver’s 1% occupation statement is uniform
         under its inputs. The stronger height-one threshold requires a separate restriction,
         and the bound on local minima uses a different count. Shared verification
-        inputs are retained as conditions.
+        inputs are retained as conditions. The numerical bound and height condition
+        come from the same theorem in paper 151. Keep the more explicit conditions
+        on the exact counts in this envelope separately. No independent replication
+        is implied.
     c-9:
       considered_claim_ids: []
       outcome: no_justified_connection
@@ -824,13 +846,16 @@ admission_decisions:
         and the bound on local minima uses a different count. Shared verification
         inputs are retained as conditions.
     c-10:
-      considered_claim_ids: []
-      outcome: no_justified_connection
+      considered_claim_ids:
+      - C-09776fa0229e554cae2ae835324affe2
+      outcome: linked
       reason: Only inequalities uniform in the period and free of extra word restrictions
         can enter the all-width table. Weaver’s 1% occupation statement is uniform
         under its inputs. The stronger height-one threshold requires a separate restriction,
         and the bound on local minima uses a different count. Shared verification
-        inputs are retained as conditions.
+        inputs are retained as conditions. Paper 247 builds its later cutoff on the
+        exclusions through 166 reported by paper 206. The two cutoffs share computations
+        and refer to different ranges.
     c-11:
       considered_claim_ids: []
       outcome: no_justified_connection

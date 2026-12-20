@@ -21,47 +21,14 @@ state: active
 envelope:
   assertion:
     relation: descriptive
-    uncertainty:
-      note: Recorded as not applying.
-      state: not_applicable
     value:
-      number:
-        note: Recorded as not applying.
-        state: not_applicable
-      type: quantitative
-  assessments:
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no missing-results assessment was recorded.'
-      state: unknown
-    kind: missing_results_bias
-    method:
-      state: unknown
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no certainty rating was recorded.'
-      state: unknown
-    kind: certainty
-    method:
-      state: unknown
-  design:
-    note: Studies S210, S151, S206 have no study record that can be sent.
-    state: unknown
-  outcome:
-    comparison: All-cycle least odd-state period floor versus the height-one period
-      floor and the separate finite local-minimum exclusion.
-    metric: Necessary lower bound on least odd-state count, or exclusion of a bounded
-      local-minimum-count class.
-    name: Period restriction
-    time_point:
-      note: Recorded as not applying.
-      state: not_applicable
-    unit:
-      note: 'The study results record different values for the unit: odd states; odd
-        steps; local minima per least shortcut period.'
-      state: unknown
+      type: qualitative
+      text: Lyapunov Weaver (2026), Odd heights of positive Collatz cycles, §1, reports
+        Hercher’s Corollary 29 and Remark 30 as giving least odd-state count N≥137,500,000,001
+        for every nontrivial ordinary positive integer cycle using the cited verification
+        below 2^71; Fourier Wren (2026), Collatz cycles of canonical height at most
+        one, §2 input (I2), attributes the corresponding strict lower bound to Hercher’s
+        Corollary 29.
   provenance:
     evidence_ids:
     - E-58aefd74ed575e4e9f2a6ca52b55889f
@@ -76,51 +43,6 @@ envelope:
     source_ids:
     - S-db49eb27b26c5b98a10ef824380ce813
     - S-0efb696971025fcab9b351b561775041
-    - S-c52205fa8e1b57b5a8149d2c4a413d04
-  scope:
-    asserted:
-      conditions:
-      - The cited verification below 2^71 is used.
-      - N counts least-period odd states.
-      population: Every nontrivial ordinary positive integer Collatz cycle
-    observed:
-      comparators:
-        note: 'The study results record different values for comparators: not_applicable
-          (Recorded as not applying); The all-cycle lower bound u>137,500,000,000
-          is a cited input, not a result of these conditional counts.; Successive
-          finite local-minimum classes; M is neither odd-state count K nor numerical
-          minimum n_0..'
-        state: unknown
-      conditions:
-      - Uses cited convergence verification below 2^71; no canonical-height or local-minimum-count
-        hypothesis.
-      - Convergence of every positive integer below 2^71; W<=1 at a maximizing centered-prefix
-        cut; exact count and transfer inputs as reported. No coprimality assumption.
-        Does not extend to W>=2.
-      - Convergence through 2^71, imported Hercher bounds E2/E4, Rhin lower bound
-        E3 and Bugeaud–Laurent valuation bound; reported enumeration and certificate
-        correctness.
-      interventions:
-        note: Recorded as not applying.
-        state: not_applicable
-      population:
-        note: 'The study results record different values for population: Least nontrivial
-          ordinary positive integer Collatz cycles; separately specified finite shortcut
-          paths and positive rational balanced comparators.; Least nontrivial ordinary
-          positive integer Collatz cycles with canonical prefix-defect height at most
-          one; broader height-parameterized state ceilings.; Nontrivial ordinary positive
-          integer shortcut cycles with a bounded local-minimum count; fixed candidate
-          shapes and numerical root branches inside the proof..'
-        state: unknown
-      setting:
-        note: 'The study results record different values for setting: not_applicable
-          (Recorded as not applying); Mathematical setting; external computation repositories
-          and provenance are described in the manuscript but not accessed in this
-          run..'
-        state: unknown
-      time:
-        note: Recorded as not applying.
-        state: not_applicable
 edition:
   submission_id: RUN-2e76b9fb1db299693755f997705e1c3e
   number: 1

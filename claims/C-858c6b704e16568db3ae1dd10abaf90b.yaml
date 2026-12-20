@@ -21,44 +21,14 @@ state: active
 envelope:
   assertion:
     relation: descriptive
-    uncertainty:
-      note: Recorded as not applying.
-      state: not_applicable
     value:
-      number:
-        note: Recorded as not applying.
-        state: not_applicable
-      type: quantitative
-  assessments:
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no missing-results assessment was recorded.'
-      state: unknown
-    kind: missing_results_bias
-    method:
-      state: unknown
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no certainty rating was recorded.'
-      state: unknown
-    kind: certainty
-    method:
-      state: unknown
-  design:
-    note: Studies S210, S113, S206 have no study record that can be sent.
-    state: unknown
-  outcome:
-    comparison: Uniform limiting normalized logarithmic height versus explicitly small-exponential-slack
-      sequences and local-minimum reciprocal identities.
-    metric: Exact normalized inequalities, limit superior and normalization equivalence;
-      no empirical effect size.
-    name: Reciprocal-height restriction
-    time_point:
-      note: Recorded as not applying.
-      state: not_applicable
-    unit: dimensionless
+      type: qualitative
+      text: Lyapunov Weaver (2026), Odd heights of positive Collatz cycles, Theorem
+        2 and §5 following (14), gives limsup mΔ/N ≤ 1/(6 ln 2) − 5(2^(127/4000)−1)/(24
+        ln 2) < 0.233761269 along every sequence of nontrivial ordinary positive integer
+        Collatz cycles with least odd-state count N→∞, where m is the least element
+        and Δ=T ln 2−N ln 3=Σ_i ln(1+1/(3y_i)) for shortcut period T and odd states
+        y_i, using the cited logarithmic-form bound.
   provenance:
     evidence_ids:
     - E-b86477ed205453418f0d4815dfc40b62
@@ -72,51 +42,6 @@ envelope:
     - E-b7d257c9fd8d5dd7a49f7a48d1509460
     source_ids:
     - S-db49eb27b26c5b98a10ef824380ce813
-    - S-31c661aad5365d4995273f24e5b14f64
-    - S-c52205fa8e1b57b5a8149d2c4a413d04
-  scope:
-    asserted:
-      comparators:
-      - Mechanical limiting baseline 1/(6 ln 2)
-      conditions:
-      - Least odd-state count N tends to infinity.
-      - Delta=T ln 2-N ln 3 is the full-cycle logarithmic reciprocal sum.
-      - The cited logarithmic-form bound is an input.
-      population: Sequences of nontrivial ordinary positive integer Collatz cycles
-    observed:
-      comparators:
-      - The mechanical limiting baseline 1/(6 ln 2), with logarithmic slack and exponential
-        slack kept distinct until the limiting equivalence is proved.
-      - Mechanical limiting baseline 1/(6 ln 2).
-      - Local-minimum reciprocal sum and a common lower bound X on all cycle elements.
-      conditions:
-      - For cycles, least-period distinct odd states and full closure; for paths,
-        3^N/2^T<1 and nondecreasing endpoint. Uniform limiting assertions as N increases;
-        imported logarithmic-form bound. No height-band or fixed-local-minimum condition.
-      - Fixed computable B>=1 satisfying 2^a-3^b>2^a*a^(-B) when 2^a>3^b, a>=2. Explicit
-        sequence condition eta -> 0. No numerical B is supplied.
-      - M is a local-minimum count; the sum is over block minima, not all odd states.
-        E4 is an attributed Hercher input.
-      interventions:
-        note: Recorded as not applying.
-        state: not_applicable
-      population:
-        note: 'The study results record different values for population: Least nontrivial
-          ordinary positive integer Collatz cycles; separately specified finite shortcut
-          paths and positive rational balanced comparators.; Least nontrivial positive
-          integer Collatz cycles, with generalized 3x+c controls kept separate.; Nontrivial
-          ordinary positive integer shortcut cycles with a bounded local-minimum count;
-          fixed candidate shapes and numerical root branches inside the proof..'
-        state: unknown
-      setting:
-        note: 'The study results record different values for setting: not_applicable
-          (Recorded as not applying); Mathematical setting; external computation repositories
-          and provenance are described in the manuscript but not accessed in this
-          run..'
-        state: unknown
-      time:
-        note: Recorded as not applying.
-        state: not_applicable
 edition:
   submission_id: RUN-2e76b9fb1db299693755f997705e1c3e
   number: 1

@@ -11,85 +11,24 @@ evidence_ids:
 state: active
 envelope:
   assertion:
-    relation: comparative
+    relation: descriptive
     value:
-      text: A lower bound on the number of starts reaching the target.
       type: qualitative
-  assessments:
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no risk-of-bias assessment was recorded.'
-      state: unknown
-    kind: study_bias
-    method:
-      state: unknown
-    study_id: T-7f183631185a5ed48b8d1ac452079eae
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no missing-results assessment was recorded.'
-      state: unknown
-    kind: missing_results_bias
-    method:
-      state: unknown
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no certainty rating was recorded.'
-      state: unknown
-    kind: certainty
-    method:
-      state: unknown
-  design:
-    study_ids:
-    - T-7f183631185a5ed48b8d1ac452079eae
-  outcome:
-    comparison: The general fixed-target theorem specialized to one and translated
-      between the accelerated and ordinary Collatz maps.
-    metric: Formal theorem bounds and logical scope; no empirical effect estimate.
-    name: Count of starts reaching 1
-    time_point:
-      note: Recorded as not applying.
-      state: not_applicable
-    unit: positive integers
+      text: The map T(n)=(3n+1)/2 for odd n and n/2 for even n used by Krasikov–Lagarias
+        (2002), Section 1, reaches 1 from exactly the same positive starts as the
+        ordinary Collatz map Col(n)=3n+1 for odd n and n/2 for even n, using Tao’s
+        (2019; supplied 2026 revision) equality of orbit minima in Section 1.2.
   provenance:
-    derivation:
-      inputs:
-      - R_K_COUNT
-      kind: calculated
-      method: 'narrative: Source-bound mathematical comparison of theorem statements,
-        hypotheses and quantifier order, with direct attribution and explicit logical
-        premises; no statistical pooling.'
     evidence_ids:
     - E-1ad96dd63be55ee0b35cee4d583ecd33
     - E-bd120b60fc345b388d8899ddd9eaadf4
     source_ids:
     - S-9ef99ef8a76451c2acb04ed89890961a
-  scope:
-    asserted:
-      comparators:
-      - Col(n)=3n+1 for odd n and n/2 for even n
-      interventions:
-      - T(n)=(3n+1)/2 for odd n and n/2 for even n
-      population: Positive integer starting values
-    observed:
-      comparators:
-        note: Recorded as not applying.
-        state: not_applicable
-      conditions:
-      - Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent
-        threshold; positive starting values.
-      interventions:
-        note: Recorded as not applying.
-        state: not_applicable
-      population: Positive starts bounded by a cutoff and each fixed positive target
-        not divisible by three.
-      setting: Positive-integer dynamics of the halved odd-step 3x+1 map and inverse
-        target counting.
-      time:
-        note: Recorded as not applying.
-        state: not_applicable
+    - S-7f45583752a357b689815fe3827551d2
+  design:
+    study_ids:
+    - T-028985a5b9f45b2699ec65aba6e8f3cf
+    - T-7f183631185a5ed48b8d1ac452079eae
 edition:
   submission_id: RUN-57bc19ac7361c09e13fe0724d4b14f09
   number: 1

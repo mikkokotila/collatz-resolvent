@@ -16,53 +16,13 @@ evidence_ids:
 state: active
 envelope:
   assertion:
-    relation: existential
-    uncertainty:
-      note: Recorded as not applying.
-      state: not_applicable
+    relation: descriptive
     value:
-      number:
-        note: Recorded as not applying.
-        state: not_applicable
-      type: quantitative
-  assessments:
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no risk-of-bias assessment was recorded.'
-      state: unknown
-    kind: study_bias
-    method:
-      state: unknown
-    study_id: T-7f183631185a5ed48b8d1ac452079eae
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no missing-results assessment was recorded.'
-      state: unknown
-    kind: missing_results_bias
-    method:
-      state: unknown
-  - decided_by:
-      state: unknown
-    judgement:
-      note: 'Not assessed: no certainty rating was recorded.'
-      state: unknown
-    kind: certainty
-    method:
-      state: unknown
-  design:
-    study_ids:
-    - T-7f183631185a5ed48b8d1ac452079eae
-  outcome:
-    comparison: The general fixed-target theorem specialized to one and translated
-      between the accelerated and ordinary Collatz maps.
-    metric: Formal theorem bounds and logical scope; no empirical effect estimate.
-    name: Count of starts reaching 1
-    time_point:
-      note: Recorded as not applying.
-      state: not_applicable
-    unit: positive integers
+      type: qualitative
+      text: Specializing Krasikov–Lagarias (2002), Theorem 6.1, to a=1 proves that,
+        for every sufficiently large x, at least x^0.84 positive starts n≤x eventually
+        reach 1 under the ordinary Collatz map, by the minimum-preserving acceleration
+        identified in Tao (2019; supplied 2026 revision), Section 1.2.
   provenance:
     evidence_ids:
     - E-465a902856885af6a24ed659eded9844
@@ -74,31 +34,11 @@ envelope:
     - E-a19f8052aec9534fb60a57b9f8a5d02f
     source_ids:
     - S-9ef99ef8a76451c2acb04ed89890961a
-  scope:
-    asserted:
-      conditions:
-      - Target a=1
-      - For every sufficiently large x
-      interventions:
-      - The ordinary Collatz map
-      population: Positive integer starting values n≤x
-    observed:
-      comparators:
-        note: Recorded as not applying.
-        state: not_applicable
-      conditions:
-      - Each fixed positive target a not divisible by 3; all cutoffs above a target-dependent
-        threshold; positive starting values.
-      interventions:
-        note: Recorded as not applying.
-        state: not_applicable
-      population: Positive starts bounded by a cutoff and each fixed positive target
-        not divisible by three.
-      setting: Positive-integer dynamics of the halved odd-step 3x+1 map and inverse
-        target counting.
-      time:
-        note: Recorded as not applying.
-        state: not_applicable
+    - S-7f45583752a357b689815fe3827551d2
+  design:
+    study_ids:
+    - T-028985a5b9f45b2699ec65aba6e8f3cf
+    - T-7f183631185a5ed48b8d1ac452079eae
 edition:
   submission_id: RUN-57bc19ac7361c09e13fe0724d4b14f09
   number: 1
