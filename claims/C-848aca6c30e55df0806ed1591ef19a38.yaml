@@ -1,0 +1,52 @@
+id: C-848aca6c30e55df0806ed1591ef19a38
+class: derived_inference
+statement: At verification floor F=2^73, the earliest start from which every 665 consecutive
+  Q yield at least one extra exclusion over both comparators using the Weaver slope
+  is 59888917172393809600 under the frozen filters at revision 491c72e. The preceding
+  start leaves one survivor in each test.
+uncertainty: medium
+evidence_ids:
+- E-9ab202bc36d65d43af6a37c69d0939c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - All starts below F=2^73 reach 1.
+      - Use the fixed slope menu and affine rows at revision 491c72e, with Q counting
+        odd inputs.
+    observed: {}
+  outcome:
+    name: Earliest permanent gain at a fixed floor
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At verification floor F=2^73, the earliest start from which every 665
+        consecutive Q yield at least one extra exclusion over both comparators using
+        the Weaver slope is 59888917172393809600 under the frozen filters at revision
+        491c72e. The preceding start leaves one survivor in each test.
+  provenance:
+    evidence_ids:
+    - E-9ab202bc36d65d43af6a37c69d0939c5
+    source_ids:
+    - S-624a5d848a0c5fbdaadca90358265eaf
+    - S-21ca902293c6593d8cb5ae589b34018a
+    - S-2691f9ecebf057d1b2cb74b7956b5c5f
+    - S-54061770aaf55ac781c5859847cf4433
+    - S-3092dca0798a5fad94b330ca252a8bb3
+    - S-7cf225229d65500fb650a15e0ac307e4
+    derivation:
+      kind: calculated
+      method: an outward floor-sum count and a separate determinant sieve
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - All starts below F=2^73 reach 1.
+      - Use the fixed slope menu and affine rows at revision 491c72e, with Q counting
+        odd inputs.
+edition:
+  submission_id: RUN-1ab1e0777a82a167ba3d03f3d4f9188a
+  number: 1
