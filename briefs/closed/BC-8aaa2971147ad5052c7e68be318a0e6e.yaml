@@ -1,0 +1,1829 @@
+schema_version: '1.3'
+id: BC-8aaa2971147ad5052c7e68be318a0e6e
+submission_id: RUN-8aaa2971147ad5052c7e68be318a0e6e
+input_method: source_material
+submission_sha256: 7c0847538b7b0e1c8499c58e7cffe66c7c8c6a96913dd94a49f904e31ca6397a
+completed_at: '2026-12-20T23:08:14.081620Z'
+claim_dispositions:
+- candidate_id: c-1
+  disposition: created
+  claim_id: C-88f33837c95b5333bc2bdd325b35f42c
+  reason: Selected for the scoped literature review. Definition 1 specifies exactly
+    the stated positive shortcut map, including the halving in the odd branch. This
+    is one piecewise-map definition; the odd operation is not the unaccelerated 3n+1
+    operation.
+- candidate_id: c-2
+  disposition: created
+  claim_id: C-094fc489ac6153d1aebc8809b80ad319
+  reason: Selected for the scoped literature review. Definition 5 defines an m-cycle
+    by its number of local minima in a nontrivial positive cycle. Definition 6 supplies
+    the consecutive increasing/decreasing blocks, confirming that m does not count
+    all odd inputs.
+- candidate_id: c-3
+  disposition: created
+  claim_id: C-55b4670e0409535da9118a8774fa3ba8
+  reason: Selected for the scoped literature review. Definition 6 counts the exact
+    odd-run lengths beginning with the local minima, and the proof of Theorem 16 explicitly
+    sums those lengths to K. The claim preserves odd shortcut inputs as the counted
+    quantity.
+- candidate_id: c-4
+  disposition: created
+  claim_id: C-025a73ba62695e2bae278757ac886039
+  reason: Selected for the scoped literature review. Each branch of Definition 1 contains
+    one halving. Consequently K odd inputs and L even inputs contribute K+L divisions
+    in one shortcut circuit. The recorded C_MAP and C_K premises support this conversion;
+    L alone is not the total division count.
+- candidate_id: c-5
+  disposition: created
+  claim_id: C-e7947312f94f5a2fb34cc33d8977c697
+  reason: Selected for the scoped literature review. Definition 6 places a nonempty
+    odd run after each local minimum, and the Theorem 16 proof sums those lengths
+    to K. Summing positive lengths yields m≤K, with C_M and C_K correctly recorded
+    as premises.
+- candidate_id: c-6
+  disposition: created
+  claim_id: C-e649e2d644995b3fb9fe16db714beefe
+  reason: Selected for the scoped literature review. Theorem 16 multiplies successor-to-input
+    ratios around the cycle and gives 2^(K+L)=product(3+1/n) over odd members. Replacing
+    K+L by the defined total-division counter D is exact. The argument also covers
+    the trivial positive cycle, so the broader positive-cycle wording is valid.
+- candidate_id: c-7
+  disposition: created
+  claim_id: C-db198bb91cf2559bb9a1b6e7ce598dba
+  reason: Selected for the scoped literature review. Theorem 16 explicitly derives
+    3^K<2^(K+L), and Faulconer also states the standard positive-gap identity as source
+    context. Taking logarithms gives the claimed strict lower ratio. C_PRODUCT is
+    the recorded mathematical premise; the second report is not counted as an independent
+    replication.
+- candidate_id: c-8
+  disposition: created
+  claim_id: C-6eb02af4007e5775930bf86b158abae9
+  reason: Selected for the scoped literature review. Lemma 8 proves n≡−1 modulo 2^k
+    and n≥2^k−1 for a positive start with k successive odd inputs. The logarithmic
+    rearrangement is explicit again in the Theorem 21 proof. The claim concerns a
+    single increasing run, not the cycle’s entire odd-step count.
+- candidate_id: c-9
+  disposition: created
+  claim_id: C-c3ba290ed459582291b36e2204cc257e
+  reason: Selected for the scoped literature review. Theorem 23 first assumes m≤91
+    and then invokes K<1.4784mδ^m; Definition 15 identifies δ=ln 3/ln 2, and reference
+    [12] identifies the 2010 Simons–de Weger text. The current statement confines
+    the invocation to that inspected application and does not claim the unacquired
+    theorem’s full domain or unconditionality.
+- candidate_id: c-10
+  disposition: created
+  claim_id: C-c4916ccf23885f4b8b906c57652e2eb2
+  reason: Selected for the scoped literature review. Theorem 23 explicitly invokes
+    Theorem 3 of reference [12] for K>7·10^11 after assuming m≤91. The stated restricted-m
+    starting bound is not confused with the smaller universal Table 1 bound.
+- candidate_id: c-11
+  disposition: created
+  claim_id: C-8b2e60970210514c8df49637be08bddd
+  reason: Selected for the scoped literature review. Corollary 17 gives precisely
+    the displayed two-sided ratio with coefficient 97/54; Remark 31 supplies the sufficient
+    X0>765 condition. Definition 4 establishes the meaning of the convergence floor.
+    The product-derived inequality is correctly recorded as a dependency.
+- candidate_id: c-12
+  disposition: created
+  claim_id: C-e809db471c635680a0d3431153f74878
+  reason: Selected for the scoped literature review. Definition 4 states the inclusive
+    floor 704·2^60, the surrounding introduction attributes the input to Barina, and
+    reference [2] identifies the cited 2023 verification source. This is a report
+    of Hercher’s input, not a new verification or a current-world record.
+- candidate_id: c-13
+  disposition: created
+  claim_id: C-cf1a55d03cd653068c2b17fe3096bcc3
+  reason: Selected for the scoped literature review. Theorem 23 excludes m≤91 using
+    X0=704·2^60, its imported starting and upper bounds, and the Theorem 21 estimate.
+    The supplied corrigendum identifies and replaces the relevant proof step without
+    changing the aggregate target. The current claim states the verification input
+    and correction context; its C_H_FLOOR, C_UPPER, C_SEED and C_CORRECTED prerequisites
+    are recorded.
+- candidate_id: c-14
+  disposition: created
+  claim_id: C-9cb071a93c28535786453dcf494085a6
+  reason: Selected for the scoped literature review. Table 1’s all-m row states 7.20·10^10,
+    and its caption supplies the strict K> inequality. The Corollary 24 proof attributes
+    that row to earlier work using Definition 4’s floor. The sentence correctly reports
+    the row without restricting m or asserting that local-minimum restrictions are
+    necessary for stronger bounds.
+- candidate_id: c-15
+  disposition: created
+  claim_id: C-0e27f69e539d559788325d09a0011d2e
+  reason: Selected for the scoped literature review. Corollary 24 and Table 1 pair
+    m≤98 with the strict bound K>7.76·10^19 at Definition 4’s floor. The proof explicitly
+    derives this first row from Theorem 21. Both the floor dependency and the correction
+    dependency are present in the claim graph; the statement is a source-attributed
+    row, not an unrestricted odd-step bound.
+- candidate_id: c-16
+  disposition: created
+  claim_id: C-881519e9ce695697824cf00240056158
+  reason: Selected for the scoped literature review. Corollary 24 and Table 1 pair
+    m≤117 with the strict bound K>2.74·10^19 at Definition 4’s floor. The proof explicitly
+    derives this second row from Theorem 21. The recorded floor and correction dependencies
+    preserve that proof ancestry.
+- candidate_id: c-17
+  disposition: created
+  claim_id: C-a9d02485006650b59d00d2cd55196fb6
+  reason: Selected for the scoped literature review. Corollary 24 and Table 1 pair
+    m≤1.34·10^10 with K>1.37·10^11, retaining the two different counters and the strict
+    inequality. The proof assigns intermediate rows to Corollary 19; that dependency
+    and the floor dependency are recorded.
+- candidate_id: c-18
+  disposition: created
+  claim_id: C-11a971f1fb575abbbeb24ea147118ac3
+  reason: Selected for the scoped literature review. Theorem 27 gives δ<D/K<δ+(3/4)/(3X0
+    ln 2), which simplifies to the claimed 1/(4X0 ln 2) excess. Lemma 26 and Remark
+    31 support X0>765. Local-minimum count disappears from the formula, while the
+    convergence-floor condition remains.
+- candidate_id: c-19
+  disposition: created
+  claim_id: C-fe76b41b661d5e74a39d6ba78133a604
+  reason: Selected for the scoped literature review. Remark 28 explicitly compares
+    the sufficient floors 3781·2^60 and 2836·2^60 for the same K>1.375·10^11 target.
+    It attributes the reduction to Theorem 27. The claim reports a sufficient-floor
+    comparison and does not say either convergence range was actually verified.
+- candidate_id: c-20
+  disposition: created
+  claim_id: C-1e0e30f54df6581f9a57b48c5ecd0277
+  reason: Selected for the scoped literature review. Corollary 29 states precisely
+    the inclusive floor 1536·2^60=3·2^69 and the strict K>1.375·10^11 conclusion.
+    Its proof and Remark 30 distinguish the C++ sufficient-floor analysis from the
+    separate verification of all starting values. The conditional wording is correct.
+- candidate_id: c-21
+  disposition: created
+  claim_id: C-1fd25350a7565507bb37995ebf572ba8
+  reason: Selected for the scoped literature review. The Corollary 29 proof describes
+    the C++ residue-class analysis, and the following paragraph reports five weeks
+    on an 11th-generation i9 with eight cores. The sentence correctly assigns this
+    duration to establishing the sufficient-floor estimate, rather than to convergence
+    checking. Its duration is recorded as a quantity, not a follow-up endpoint.
+- candidate_id: c-22
+  disposition: created
+  claim_id: C-f20dbb31c66f589a83585a5ea955aad3
+  reason: Selected for the scoped literature review. Corollary 19 uses X0≥704·2^60
+    and exactly the claimed fixed-floor upper ratio. Its proof states that the C++
+    program considers partial sums of up to 60 consecutive T(ni) terms. The claim
+    preserves the local-minimum blocks and does not reinterpret 60 as an odd-step
+    or sample-size bound.
+- candidate_id: c-23
+  disposition: created
+  claim_id: C-2d7a123fa82356469112d0bfc542aa5f
+  reason: Selected for the scoped literature review. The corrigendum explicitly identifies
+    an error in the derivation of the termwise T bounds at the bottom of page 14 in
+    Theorem 21. The targeted display occurs in the acquired primary text. This is
+    a documentary statement identifying the proof correction, not an assertion that
+    the final numerical exclusion is false.
+- candidate_id: c-24
+  disposition: created
+  claim_id: C-af267e25b32d545ca88c628ec03ffb01
+  reason: Selected for the scoped literature review. The corrigendum defines logarithmic
+    coordinates, selects a maximal block and invokes convexity and active constraints
+    to recover the same aggregate bound displayed in the original Theorem 21. The
+    sentence describes this replacement and its unchanged target; it does not assert
+    a new unconditional numerical cycle bound. C_ERROR and the invoked run-length
+    result C_RUN are recorded premises.
+- candidate_id: c-25
+  disposition: created
+  claim_id: C-7a384801691d50ab817df14dfebb9685
+  reason: Selected for the scoped literature review. The general-case Theorem 21 statement
+    displays +73, while its concluding proof display shows +1. Both corresponding
+    result rows are linked. Theorem 14 supports the provenance of the +73 expression,
+    but the claim correctly limits itself to the discrepancy in the supplied text
+    and does not decide whether it originated in publication or extraction.
+- candidate_id: c-26
+  disposition: created
+  claim_id: C-67ddd7139a755f299a0dfaa41d04f291
+  reason: Selected for the scoped literature review. Hercher’s introduction attributes
+    m≥68 to Simons and de Weger, and reference [11] identifies the 2005 publication.
+    The sentence is explicitly retrospective and does not present that unacquired
+    proof as a newly reviewed independent result.
+- candidate_id: c-27
+  disposition: created
+  claim_id: C-f025fd0b24fb5726ad12b4cdb5174d6f
+  reason: Selected for the scoped literature review. Hercher’s introduction states
+    that the 2010 update used a then-new X0 to obtain m≥76; reference [12] identifies
+    the update. The claim preserves this historical and verification-dependent attribution
+    without inventing the old floor.
+- candidate_id: c-28
+  disposition: created
+  claim_id: C-5a013df141615895be27ebfbd2b3fb36
+  reason: Selected for the scoped literature review. Hercher’s introduction attributes
+    m≥77 to his 2018 work using his then-new floor, and references [4] and [5] identify
+    the two reports. These reports are not counted as two independently reviewed studies
+    in the current accounting.
+- candidate_id: c-29
+  disposition: created
+  claim_id: C-9b0eacaf761756e98bbe61fe9f550342
+  reason: Selected for the scoped literature review. The introduction reports Simons
+    and de Weger’s suggestion that their methods could prove m≥83 with the current
+    floor; the footnote identifies a September 2021 private communication. Read as
+    the stated retrospective methodological attribution, the claim is supported and
+    does not report a separately acquired completed proof.
+- candidate_id: c-30
+  disposition: created
+  claim_id: C-e1ff62b630885244b1872e9f0d248979
+  reason: Selected for the scoped literature review. Hercher’s introduction attributes
+    K>10^7 odd steps to Eliahou using the convergence floor then known, and reference
+    [3] supplies the 1993 identity. The claim preserves odd steps as the endpoint
+    and does not supply an invented historical numerical floor.
+- candidate_id: c-31
+  disposition: created
+  claim_id: C-b28855d034865aedae5c88166f8f3a9d
+  reason: Selected for the scoped literature review. Faulconer defines p as least
+    shortcut period and k as odd inputs per period using the same two branches as
+    Hercher. Every shortcut step contains one division, so p=D and k=K under the stated
+    convention. C_MAP, C_K and C_D are recorded premises of this counter translation.
+- candidate_id: c-32
+  disposition: created
+  claim_id: C-cac7e6397a095a53a68dab7f93758e46
+  reason: Selected for the scoped literature review. Faulconer’s theorem expressly
+    assumes convergence below 2^71 and cites Bařina; reference [4] identifies the
+    2025 paper and Section 6. The reproducibility section repeats the hypothesis and
+    says the verification was not reproduced by Lean. The claim is correctly framed
+    as a supplied-source assumption and citation.
+- candidate_id: c-33
+  disposition: created
+  claim_id: C-5a1103a591865d42a7edc264b263c49e
+  reason: Selected for the scoped literature review. The finite-certificate section
+    gives the cutoff m≤525, the exact-finite-result paragraph states 9601633043/137438953472,
+    and the reproducibility section identifies that computation with recurrenceBound.
+    The claim reports the author’s finite numerical bound without claiming a completed
+    kernel evaluation.
+- candidate_id: c-34
+  disposition: created
+  claim_id: C-2a2ef86d09e35a9c9fec475c5c30d92d
+  reason: Selected for the scoped literature review. The theorem states the sum over
+    distinct nontrivial cycles, the definitions identify the logarithmic gap, and
+    the reproducibility section supplies the two explicit hypotheses. The current
+    sentence and asserted_scope include the exact recurrenceBound inequality and depth
+    525; R_F_FINITE is linked as well as R_F_SUM. The published finite-plus-tail arithmetic
+    reproduces the displayed aggregate rational, which is strictly below 0.023835.
+    The floor and finite-certificate dependencies are recorded.
+- candidate_id: c-35
+  disposition: created
+  claim_id: C-d3db802fab8756b28e919867ae93f69e
+  reason: Selected for the scoped literature review. The reproducibility section says
+    Lean checks the proof from two hypotheses and that kernel reduction of the recurrence
+    inequality exceeded available memory. It also says the external verification was
+    not reproduced. The sentence accurately reports this formal-proof status without
+    implying that native evaluation is kernel evaluation.
+- candidate_id: c-36
+  disposition: created
+  claim_id: C-f421548871ce54f9af989e4c80e8bd3c
+  reason: Selected for the scoped literature review. The reproducibility section reports
+    that native Lean and Python agreed on all 24 layer numerators and all 738 inverse-gain
+    entries. R_F_CROSSCHECK is linked. The sentence states author-reported implementation
+    agreement, not independent study-family replication or successful kernel evaluation.
+- candidate_id: c-37
+  disposition: created
+  claim_id: C-ccead62ec3c95b8693edd55599cc672c
+  reason: Selected for the scoped literature review. Faulconer’s corollary proof derives
+    k≤floor(p log_3 2) from the positive gap. With the recorded C_RATIO and C_F_PERIOD_MAP
+    premises, the stated K,D inequality is exact and also holds for the trivial positive
+    cycle. It does not need the numerical all-cycle gap bound.
+- candidate_id: c-38
+  disposition: created
+  claim_id: C-f688b58baaba5d42973547fe40be4fe4
+  reason: Selected for the scoped literature review. Each gap is positive and no larger
+    than the claimed sum of positive gaps. Rearranging 0<D ln 2−K ln 3<0.023835 yields
+    exactly the strict interval in the sentence. Both hypotheses, including recurrenceBound’s
+    exact bound and cutoff, are now explicit in prose and asserted_scope, and R_F_FINITE
+    is linked. The recorded C_RATIO, C_F_SUM and C_F_PERIOD_MAP premises support the
+    derivation.
+- candidate_id: c-39
+  disposition: created
+  claim_id: C-39c3c74e441a5ed99a9352cd2fdeb057
+  reason: Selected for the scoped literature review. The corollary excludes least
+    period p when p ln 2−floor(p log_3 2) ln 3≥0.024. Counter translation gives the
+    stated total-division condition. The current claim explicitly includes convergence
+    below 2^71 and the exact depth-525 recurrenceBound hypothesis, with R_F_PERIOD
+    and R_F_FINITE linked. C_F_SUM, C_F_ODD and C_F_PERIOD_MAP correctly record the
+    reasoning.
+- candidate_id: c-40
+  disposition: created
+  claim_id: C-a82ec332b66f5b7dbce7433d5c5f7524
+  reason: Selected for the scoped literature review. Splitting each shortcut odd step
+    into a 3n+1 operation and a halving adds K operations to the D shortcut steps.
+    The unaccelerated period is therefore K+D. The stated convention and C_MAP, C_K
+    and C_D premises prevent confusion with shortcut period D.
+- candidate_id: c-41
+  disposition: created
+  claim_id: C-ea637c6ceaa05bc9a954887cbbe880fa
+  reason: Selected for the scoped literature review. The claimed Faulconer range is
+    strict n<2^71, whereas Hercher’s sufficient range is inclusive n≤3·2^69. Exact
+    integer arithmetic gives 2^71−1>3·2^69. Both numerical-result rows and the C_F_FLOOR/C_NEXT_K
+    premises are linked. The claim establishes containment of claimed ranges, not
+    completion of the external verification.
+- candidate_id: c-42
+  disposition: created
+  claim_id: C-539b50939b06573a861c560883ff7ba0
+  reason: Selected for the scoped literature review. The larger claimed verification
+    range contains Corollary 29’s inclusive sufficient range, so accepting the verification
+    attribution and Hercher’s computer-assisted proof gives the stated strict odd-step
+    bound. C_F_COVERAGE, C_NEXT_K and C_F_FLOOR are recorded premises. No Faulconer
+    recurrence certificate or independent corroboration is required by this conditional
+    implication.
+created:
+  claims:
+  - claims/C-025a73ba62695e2bae278757ac886039.yaml
+  - claims/C-094fc489ac6153d1aebc8809b80ad319.yaml
+  - claims/C-0e27f69e539d559788325d09a0011d2e.yaml
+  - claims/C-11a971f1fb575abbbeb24ea147118ac3.yaml
+  - claims/C-1e0e30f54df6581f9a57b48c5ecd0277.yaml
+  - claims/C-1fd25350a7565507bb37995ebf572ba8.yaml
+  - claims/C-2a2ef86d09e35a9c9fec475c5c30d92d.yaml
+  - claims/C-2d7a123fa82356469112d0bfc542aa5f.yaml
+  - claims/C-39c3c74e441a5ed99a9352cd2fdeb057.yaml
+  - claims/C-539b50939b06573a861c560883ff7ba0.yaml
+  - claims/C-55b4670e0409535da9118a8774fa3ba8.yaml
+  - claims/C-5a013df141615895be27ebfbd2b3fb36.yaml
+  - claims/C-5a1103a591865d42a7edc264b263c49e.yaml
+  - claims/C-67ddd7139a755f299a0dfaa41d04f291.yaml
+  - claims/C-6eb02af4007e5775930bf86b158abae9.yaml
+  - claims/C-7a384801691d50ab817df14dfebb9685.yaml
+  - claims/C-881519e9ce695697824cf00240056158.yaml
+  - claims/C-88f33837c95b5333bc2bdd325b35f42c.yaml
+  - claims/C-8b2e60970210514c8df49637be08bddd.yaml
+  - claims/C-9b0eacaf761756e98bbe61fe9f550342.yaml
+  - claims/C-9cb071a93c28535786453dcf494085a6.yaml
+  - claims/C-a82ec332b66f5b7dbce7433d5c5f7524.yaml
+  - claims/C-a9d02485006650b59d00d2cd55196fb6.yaml
+  - claims/C-af267e25b32d545ca88c628ec03ffb01.yaml
+  - claims/C-b28855d034865aedae5c88166f8f3a9d.yaml
+  - claims/C-c3ba290ed459582291b36e2204cc257e.yaml
+  - claims/C-c4916ccf23885f4b8b906c57652e2eb2.yaml
+  - claims/C-cac7e6397a095a53a68dab7f93758e46.yaml
+  - claims/C-ccead62ec3c95b8693edd55599cc672c.yaml
+  - claims/C-cf1a55d03cd653068c2b17fe3096bcc3.yaml
+  - claims/C-d3db802fab8756b28e919867ae93f69e.yaml
+  - claims/C-db198bb91cf2559bb9a1b6e7ce598dba.yaml
+  - claims/C-e1ff62b630885244b1872e9f0d248979.yaml
+  - claims/C-e649e2d644995b3fb9fe16db714beefe.yaml
+  - claims/C-e7947312f94f5a2fb34cc33d8977c697.yaml
+  - claims/C-e809db471c635680a0d3431153f74878.yaml
+  - claims/C-ea637c6ceaa05bc9a954887cbbe880fa.yaml
+  - claims/C-f025fd0b24fb5726ad12b4cdb5174d6f.yaml
+  - claims/C-f20dbb31c66f589a83585a5ea955aad3.yaml
+  - claims/C-f421548871ce54f9af989e4c80e8bd3c.yaml
+  - claims/C-f688b58baaba5d42973547fe40be4fe4.yaml
+  - claims/C-fe76b41b661d5e74a39d6ba78133a604.yaml
+  evidence:
+  - evidence/E-00824cb8ca455191998a91217d23aa15.yaml
+  - evidence/E-00b550b3301b56d8b3224bc4a5bd3320.yaml
+  - evidence/E-01b42f8501805db5ba35b17114dd2a30.yaml
+  - evidence/E-01bb4589d0b957a8b9354af3aaa74e93.yaml
+  - evidence/E-02403fdc7a495289bc9f498cbe722f6e.yaml
+  - evidence/E-04c5bf5b42a05f6aad30e909a98bacc9.yaml
+  - evidence/E-0a87328673b3588ab24f536d11d55bfe.yaml
+  - evidence/E-0b0780a6b7325f86999d6528a393ac73.yaml
+  - evidence/E-0c0ff82b689b50fb8c9558e98a0e458d.yaml
+  - evidence/E-0c6aeb2b97145af0bc9520d478a17cb3.yaml
+  - evidence/E-0f5c0e5b2f3851e09f7bcc5f64fff653.yaml
+  - evidence/E-10399b87cfc45db387b198b665a65e3f.yaml
+  - evidence/E-107d122f03d35e63bc06733c721968fe.yaml
+  - evidence/E-1170340edf07522bad805f62bdfc746d.yaml
+  - evidence/E-12a2adf48b5b565cae78740268e9aa3a.yaml
+  - evidence/E-15e2e927c08d5de49f8391ef88fba419.yaml
+  - evidence/E-16d1790c18ec5eeeb5b1a7c1363c2870.yaml
+  - evidence/E-19b11e149aa05e38ae436c1a36a67d59.yaml
+  - evidence/E-1c10cd36b2165750bba4bc0f2e2c7f1f.yaml
+  - evidence/E-1cb4ff5b2da4593b8474f3c829227935.yaml
+  - evidence/E-1dba5243c32d5cbf9fc2fbd1c74f27a7.yaml
+  - evidence/E-23172d2cf68051938fe3a78bbdc613a4.yaml
+  - evidence/E-239d6003c4a15a22911153037e0db8f0.yaml
+  - evidence/E-254296eb2412565c8bb04b60269b1916.yaml
+  - evidence/E-30c4521bff38574f824ac201a7cfc49d.yaml
+  - evidence/E-3115804b594558239d862ca50ed87e17.yaml
+  - evidence/E-317dbd7b8a625703adc85c564fce99be.yaml
+  - evidence/E-33bd337aa78d5adcb59f97c5b8aa33dd.yaml
+  - evidence/E-33dc5e3b9c8b55d3a07829f9f7cef628.yaml
+  - evidence/E-340245c5e45855dc93b9d7cc59b857fc.yaml
+  - evidence/E-34dc9d9518d65089b9f7a2ae89200fb5.yaml
+  - evidence/E-3522d01511b8538c8f9fa13558013919.yaml
+  - evidence/E-393db0405f975f3896d69922fd01bb20.yaml
+  - evidence/E-395b444583cf58feafbb84104d29e4a7.yaml
+  - evidence/E-3f86bed8651553dc86aa1979dad57b8c.yaml
+  - evidence/E-425553fa918d5905bc10cedc6a79ad9b.yaml
+  - evidence/E-45674504413659c9903f39a0f9034f20.yaml
+  - evidence/E-482dea3d467c55cda33042c240d49fae.yaml
+  - evidence/E-497eae4701a952b7938f03ede4deac94.yaml
+  - evidence/E-4ba032f279dd5d8281719cf948455419.yaml
+  - evidence/E-4cb793c852405bb3a2ff9d80568880c9.yaml
+  - evidence/E-4cc1e0cdc4485fba99a4390b638301e2.yaml
+  - evidence/E-4d9d14c480cb5efdbf3b7b61eb202261.yaml
+  - evidence/E-4dce115d5b015212a5bedf3efa0e9ffa.yaml
+  - evidence/E-529d28c1cc2b5ec9abf4109bec5317a5.yaml
+  - evidence/E-556ede5b33255b98bcde2c604d4c7834.yaml
+  - evidence/E-55ea8401d6bf5b5ab4e31398fa47a4b1.yaml
+  - evidence/E-56783a165dd453d5a5dddf599808645e.yaml
+  - evidence/E-581118b52c8c5187b2b8f07669622921.yaml
+  - evidence/E-58cef139198153b28082e1bff1176278.yaml
+  - evidence/E-59acfe737b9d53d5a543383fd867ebc7.yaml
+  - evidence/E-5a9cedd796035211b74ca4a8cec4da81.yaml
+  - evidence/E-5b4b4ce748e451f18353cb606f34e07c.yaml
+  - evidence/E-5c8a795cf9b55826a4e849c033279f34.yaml
+  - evidence/E-5ec38ac150e35c86974c4556ce458a3e.yaml
+  - evidence/E-60168b41b1d25422878a9ffd61b9fc78.yaml
+  - evidence/E-60e2639180ce56b2bdc4ccc6161081f8.yaml
+  - evidence/E-628b93f3c06f5038a1ab7f2aa5f2cf6e.yaml
+  - evidence/E-628d1a9b9bb557d7ad7ac83d9a450e6e.yaml
+  - evidence/E-62c4d2d5df32539ca261fb21f03f08e4.yaml
+  - evidence/E-63a3f810ce4955bba2e47c5071bb3705.yaml
+  - evidence/E-672f15ebc9bb57b08166fde341c64931.yaml
+  - evidence/E-683ef6d8e700579480d26587b8bf9781.yaml
+  - evidence/E-6a0e442c63fe5bd1bc45910988cb423a.yaml
+  - evidence/E-6aa1f55c84055cef8ad8728cdb559445.yaml
+  - evidence/E-6ce27cfb7ee15de8a0affbcf7a42c0fd.yaml
+  - evidence/E-6f20632a7306505a8eab0b45ded5cee2.yaml
+  - evidence/E-70f972a7d05e500bb3e14744218422ee.yaml
+  - evidence/E-7106ec19517e50b09f918ee2c0d88f9b.yaml
+  - evidence/E-714a88fc8bf15f7894900540baf0f7f4.yaml
+  - evidence/E-71c59ec4a2665fc69a0bd1508ca0ee39.yaml
+  - evidence/E-72d53ac74a7b5be29e9419595f7b46fb.yaml
+  - evidence/E-74386925fd2f5f15a243b896b67f4f9b.yaml
+  - evidence/E-74baa72ff10c5ee0b264f8d9cd806cd5.yaml
+  - evidence/E-74c63a4b1b6e5bf79b4dc632950f3dde.yaml
+  - evidence/E-75b5521bad065b3fafca8fdc5a73803f.yaml
+  - evidence/E-777d33997bee5318b4f32f37d26f6b1a.yaml
+  - evidence/E-7997f715e26b5e319d9adb073acb909e.yaml
+  - evidence/E-7ad9bc0c3a03595a9e9f2446270ac094.yaml
+  - evidence/E-7c1b08d5526b5143ac7ffe2b08d6abc7.yaml
+  - evidence/E-7c460b269bbd58d6bc19d62b67d72e67.yaml
+  - evidence/E-7c7a6bbd8b835775b565dea586a7a56a.yaml
+  - evidence/E-808d535fdf195f6d87c8a0c847c1e9ee.yaml
+  - evidence/E-81a93f351fd45246aaa36a099433a6ec.yaml
+  - evidence/E-81bed55ffdff5fc395b9a246d71c8900.yaml
+  - evidence/E-846cf70c48b25583b0b053d7744b169e.yaml
+  - evidence/E-84c3888aa066556d912aa47f77815019.yaml
+  - evidence/E-87bdc60187335fd692735d4488aafdd7.yaml
+  - evidence/E-8911082ec6af5b728f1204bf9e0bd295.yaml
+  - evidence/E-89c4296af78a51a1b2090397caab366e.yaml
+  - evidence/E-8b97795c4b9f5d2fb4e39b13b904c36b.yaml
+  - evidence/E-8ec19ba534035b5d8feba83418f85cad.yaml
+  - evidence/E-8f6e6252e31d5873a4483b53a2957c00.yaml
+  - evidence/E-8fb14b28b7315e8aac4b933a6e466999.yaml
+  - evidence/E-93bde6df73655fc98903e4ce8275c95a.yaml
+  - evidence/E-947093589c8a5e0795006e7dded449ba.yaml
+  - evidence/E-949b28df45a0550c81ddbd353b63211c.yaml
+  - evidence/E-952cd378c7995037911bb4739026bd64.yaml
+  - evidence/E-95f56ed188b459d6b60c5961edbc0d98.yaml
+  - evidence/E-963205ca2fc352a5a4555b921f1abcd6.yaml
+  - evidence/E-9b8528bb08a55ce2851f9d90d0657cfa.yaml
+  - evidence/E-9be3ee8898405feb8235e04f97d09022.yaml
+  - evidence/E-9d713978499555578f556cfe63be5644.yaml
+  - evidence/E-9f3d588ad4465462959deb82a035f833.yaml
+  - evidence/E-9fe71c05383852ad9278ed899bca2c80.yaml
+  - evidence/E-a0f394a1517951069b04fc96b5ad1bfc.yaml
+  - evidence/E-a1b136e01c0a5bb0be71f27f6bf83bba.yaml
+  - evidence/E-a1c5ed5d6fdd58e68e0152d33304ba27.yaml
+  - evidence/E-a37e9b4e891c5b7e8d8a17fcd52a0c7c.yaml
+  - evidence/E-a79dc2362e225c49b900a1ff222b92f7.yaml
+  - evidence/E-a7fc8ddee2d65a7bbdffa85e5b522245.yaml
+  - evidence/E-a812ebb5c80e5fd0abfe6c6d6c78c89f.yaml
+  - evidence/E-a8b63726fedd5f81ad71a69c30f61a64.yaml
+  - evidence/E-aa25cef361b05e45abcc7ef1f16b6154.yaml
+  - evidence/E-ad82b1b6effa515ba440ce905de16e2c.yaml
+  - evidence/E-ae72a69de2955ea68c4c7133a32df8d3.yaml
+  - evidence/E-aeffd0a468335a3fb92770e20ae68df1.yaml
+  - evidence/E-af6982e148cb562bbfcb7165fe31f354.yaml
+  - evidence/E-b03fa7548d53591395321a06c729bd9d.yaml
+  - evidence/E-b55080f06a405519a8476b713eaee79f.yaml
+  - evidence/E-b6d37b3e350e595692bb9a32cdf80dbd.yaml
+  - evidence/E-b76fbf388e06512f99d5278320d4e214.yaml
+  - evidence/E-b8521888f37d5980ba6da9fc1fef4062.yaml
+  - evidence/E-b974b8918c585e6b80eb06b344727c30.yaml
+  - evidence/E-b9ef40b5f35e52dd90a6a917604099f9.yaml
+  - evidence/E-bfe9d3db747955a1a25635b107c7a984.yaml
+  - evidence/E-bffa9f5afe2d55b3888418ded084e978.yaml
+  - evidence/E-c0558e528db1522ca0f93f1ae08fd16c.yaml
+  - evidence/E-c0a57d5e1e51567eb86a7db0a2f528c4.yaml
+  - evidence/E-c0e6f629b6595da1bde4eb4f43a02393.yaml
+  - evidence/E-c27512235d2853159804fa32fb74277f.yaml
+  - evidence/E-c2d5368694c95f76a88cf94f57eaa0c9.yaml
+  - evidence/E-c373db40afef5254ac473e1834d446fc.yaml
+  - evidence/E-c3a0314baaaf5a86ad09b6a8880b643d.yaml
+  - evidence/E-c40267f21c0b5bbf8e1498dd28d18269.yaml
+  - evidence/E-c53c91baf7b553949646e7c33bc8b2c5.yaml
+  - evidence/E-c5849c99c0f15a76a3fc68b972606cdc.yaml
+  - evidence/E-ca1edf9b0f245e6e91e4c8643316d8f8.yaml
+  - evidence/E-cbc1e63fb3e65554993008f6f63e2a51.yaml
+  - evidence/E-cd6f8678cd44510382eacc26ff778cd1.yaml
+  - evidence/E-ce8fce6515e455298ccafe653534239d.yaml
+  - evidence/E-d092c96245df581c845d1c8dd2257f21.yaml
+  - evidence/E-d1226e15b6885bdfac2c1c58a8028c9f.yaml
+  - evidence/E-d1fb9f7f49a356ada4f5ba0ae2f863dc.yaml
+  - evidence/E-d28ce205e1055a10845f4ee226e81ded.yaml
+  - evidence/E-d54b4b063e1a52979ac334c0bf45ec02.yaml
+  - evidence/E-d670be94dca752338f1ff2ece92fd3d7.yaml
+  - evidence/E-d78e79c159ff54cb85644071e8b46bcf.yaml
+  - evidence/E-d78f9254884c5ddeb117f01c89878d51.yaml
+  - evidence/E-d83a24bad4e75d299e1ac118be2fa894.yaml
+  - evidence/E-d89975764b5e57d39b3778c43251efee.yaml
+  - evidence/E-d96479c1f65e57bcad5fd440b0601a35.yaml
+  - evidence/E-d9cc5b51b4b0594db8c8186fb1872bf4.yaml
+  - evidence/E-da4bbefeac3f5a04af57671ddd806242.yaml
+  - evidence/E-da7720d37d54517f9d33de6bb41f7d9f.yaml
+  - evidence/E-da9051d7b71d5edfa13cf48d7a703070.yaml
+  - evidence/E-df3fe17a8d915f1292048ec1e7692c2d.yaml
+  - evidence/E-e0c26515197d512597fba244504f32a1.yaml
+  - evidence/E-e1954608069653248e98d9c16ab9e012.yaml
+  - evidence/E-e1ccc1f3cd3b5ae0ae0cbe06a7773b24.yaml
+  - evidence/E-e318b4b1a3385daeb3db4d245b68b599.yaml
+  - evidence/E-e437b0f079ff5c1c97eab07b1c17efaf.yaml
+  - evidence/E-e6c555cefba5579c8fdfc4c32f854ec3.yaml
+  - evidence/E-e77fe7fc195753cbb134b9f8d2458d59.yaml
+  - evidence/E-e7a7e44a29315ff197390c77a6288cea.yaml
+  - evidence/E-e99cb070e5935b63b2a10f6ca697cdd9.yaml
+  - evidence/E-ea89d03666985bbcada3c3e01cecb27e.yaml
+  - evidence/E-ecd5c6a93a135bfe9fe16184a3cfacf2.yaml
+  - evidence/E-ed4c2121cef55a1fa442fc96935ca952.yaml
+  - evidence/E-ee64d975898651e8b93202b4df8e645d.yaml
+  - evidence/E-eed29483a7655450a3bf56f8a1ee0f35.yaml
+  - evidence/E-ef79efbb126451e4a91dbf8a9a8a635c.yaml
+  - evidence/E-eff18c767bb5517bafb939e7db64fe90.yaml
+  - evidence/E-f12702e204265af19f0ddd0ffbb19c8c.yaml
+  - evidence/E-f3baeb4c67c35404b557595cbf66a932.yaml
+  - evidence/E-f8468dfb1b8a54bca177dd9a6aa43096.yaml
+  - evidence/E-f9263e2b92ca5a108a6c513f8a1a2c3e.yaml
+  - evidence/E-fafc37e4ce595f41b0a0ef8f684a8007.yaml
+  - evidence/E-fb314ec41340506d803990df7c0cfb9e.yaml
+  - evidence/E-fbeac288383f502eaa79498a71dffdd8.yaml
+  - evidence/E-fc5f260829e5580eba17e18ecb74d1df.yaml
+  - evidence/E-fc895f8d08595ebd8dc2bb08f4b26edf.yaml
+  - evidence/E-fe1b035641bc5145955418e75b2740fe.yaml
+  - evidence/E-fe38d7fc57c75699b7da83140b9e1a70.yaml
+  sources:
+  - sources/S-03cbe06af2565b70abf5fe885abd095f.yaml
+  - sources/S-3f095e614fbc5c6b90d4eaba783d1593.yaml
+  - sources/S-c07c20ce5f9c5302b6048bb5ee0965bb.yaml
+  graph:
+  - graph/R-02ad3b0bb1405d2094ad3bbe9a71a18b.yaml
+  - graph/R-06e66a8fd0da57f5bc70fd666bbc5030.yaml
+  - graph/R-08857a5fae5651ef8efb20b97af6dfb9.yaml
+  - graph/R-09961184c2d3575f81a253f9a4ed796d.yaml
+  - graph/R-1033c59caa7e511081f7f27f5693a0a9.yaml
+  - graph/R-130afbed7b785ffa9ae51e24f6b589a7.yaml
+  - graph/R-1e2a52e607ec57a59698a230a0a5dca0.yaml
+  - graph/R-25be3d698c39517ebcc1d37c1ef88bfc.yaml
+  - graph/R-25ea373b0539570997097396b298a8bb.yaml
+  - graph/R-29f9de38d937563babb6898f8d9cef1d.yaml
+  - graph/R-2b58bbab9aa3513ab09c0207e50931bf.yaml
+  - graph/R-31681e066dc556c9986f419a415e265f.yaml
+  - graph/R-3607dfdaed7051b0bdabe33627b8bfb9.yaml
+  - graph/R-38d5f3cdee9c5b2dba030e6a2b4514be.yaml
+  - graph/R-3a2d32fc991c55c3a76f876ee737b8db.yaml
+  - graph/R-441b65ad23e95ae7b4f5c3b8bd219183.yaml
+  - graph/R-4c7eba651d8857c88539eb86475781e1.yaml
+  - graph/R-4d6b169368b353f1a8969c2bbb7cf960.yaml
+  - graph/R-4f0f442430795d739d6fc3577f499418.yaml
+  - graph/R-51759efc520c5621a619c2bfb5fc30c5.yaml
+  - graph/R-5192ea9a6a775743ba2093cce285f7db.yaml
+  - graph/R-5341929bdeb15d6a8eb7650b5249888c.yaml
+  - graph/R-54ce832157fc58f9a69ce4af7705108a.yaml
+  - graph/R-55d383e616895e0fbc7e184c327eb0ce.yaml
+  - graph/R-5afcdc16f0795fd68b691075c146105b.yaml
+  - graph/R-5e155e9341dd518bb44ef0452edb977d.yaml
+  - graph/R-6e99a3d58282581f8b3d87a66c238f9b.yaml
+  - graph/R-6ff7ee7083965cd9beef294b73707d97.yaml
+  - graph/R-8d07a30cf2e95db68b6cbff9ffb496cd.yaml
+  - graph/R-966bd62c5665516785e1c8ee29b7b02a.yaml
+  - graph/R-a6aef170e55d5864862efea23a1f6ef9.yaml
+  - graph/R-a76a077df9c15d369184fa55a42fa5ac.yaml
+  - graph/R-bd9fdde092ca5c59a6b5c848d21b32fd.yaml
+  - graph/R-c8ae88d61992539aa86e442aaf918346.yaml
+  - graph/R-cfb18410078d5818808714d13887906d.yaml
+  - graph/R-d92ce8ed990a58248dd240c7723adc8e.yaml
+  - graph/R-dae7893d2c785d86921c8a3ad5de28b1.yaml
+  - graph/R-e7704b44caea5148be1b838b72362b4a.yaml
+  - graph/R-ee5c2d501fd3567288b5f9b2881bb8f4.yaml
+  - graph/R-f3308ed4d0fc5636973ed8649b37fb67.yaml
+  - graph/R-f4739f2f41f65e539e25a605e977b2fd.yaml
+  - graph/R-fc4cb6648d405482a479a1a3c425c55a.yaml
+  questions:
+  - questions/Q-47d39cb5151557a494f2bab7d158c868.yaml
+  studies:
+  - studies/T-1bfe5c01c2aa5877ae8176df08ae353b.yaml
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-025a73ba62695e2bae278757ac886039.yaml
+- claims/C-094fc489ac6153d1aebc8809b80ad319.yaml
+- claims/C-0e27f69e539d559788325d09a0011d2e.yaml
+- claims/C-11a971f1fb575abbbeb24ea147118ac3.yaml
+- claims/C-1e0e30f54df6581f9a57b48c5ecd0277.yaml
+- claims/C-1fd25350a7565507bb37995ebf572ba8.yaml
+- claims/C-2a2ef86d09e35a9c9fec475c5c30d92d.yaml
+- claims/C-2d7a123fa82356469112d0bfc542aa5f.yaml
+- claims/C-39c3c74e441a5ed99a9352cd2fdeb057.yaml
+- claims/C-539b50939b06573a861c560883ff7ba0.yaml
+- claims/C-55b4670e0409535da9118a8774fa3ba8.yaml
+- claims/C-5a013df141615895be27ebfbd2b3fb36.yaml
+- claims/C-5a1103a591865d42a7edc264b263c49e.yaml
+- claims/C-67ddd7139a755f299a0dfaa41d04f291.yaml
+- claims/C-6eb02af4007e5775930bf86b158abae9.yaml
+- claims/C-7a384801691d50ab817df14dfebb9685.yaml
+- claims/C-881519e9ce695697824cf00240056158.yaml
+- claims/C-88f33837c95b5333bc2bdd325b35f42c.yaml
+- claims/C-8b2e60970210514c8df49637be08bddd.yaml
+- claims/C-9b0eacaf761756e98bbe61fe9f550342.yaml
+- claims/C-9cb071a93c28535786453dcf494085a6.yaml
+- claims/C-a82ec332b66f5b7dbce7433d5c5f7524.yaml
+- claims/C-a9d02485006650b59d00d2cd55196fb6.yaml
+- claims/C-af267e25b32d545ca88c628ec03ffb01.yaml
+- claims/C-b28855d034865aedae5c88166f8f3a9d.yaml
+- claims/C-c3ba290ed459582291b36e2204cc257e.yaml
+- claims/C-c4916ccf23885f4b8b906c57652e2eb2.yaml
+- claims/C-cac7e6397a095a53a68dab7f93758e46.yaml
+- claims/C-ccead62ec3c95b8693edd55599cc672c.yaml
+- claims/C-cf1a55d03cd653068c2b17fe3096bcc3.yaml
+- claims/C-d3db802fab8756b28e919867ae93f69e.yaml
+- claims/C-db198bb91cf2559bb9a1b6e7ce598dba.yaml
+- claims/C-e1ff62b630885244b1872e9f0d248979.yaml
+- claims/C-e649e2d644995b3fb9fe16db714beefe.yaml
+- claims/C-e7947312f94f5a2fb34cc33d8977c697.yaml
+- claims/C-e809db471c635680a0d3431153f74878.yaml
+- claims/C-ea637c6ceaa05bc9a954887cbbe880fa.yaml
+- claims/C-f025fd0b24fb5726ad12b4cdb5174d6f.yaml
+- claims/C-f20dbb31c66f589a83585a5ea955aad3.yaml
+- claims/C-f421548871ce54f9af989e4c80e8bd3c.yaml
+- claims/C-f688b58baaba5d42973547fe40be4fe4.yaml
+- claims/C-fe76b41b661d5e74a39d6ba78133a604.yaml
+- evidence/E-00824cb8ca455191998a91217d23aa15.yaml
+- evidence/E-00b550b3301b56d8b3224bc4a5bd3320.yaml
+- evidence/E-01b42f8501805db5ba35b17114dd2a30.yaml
+- evidence/E-01bb4589d0b957a8b9354af3aaa74e93.yaml
+- evidence/E-02403fdc7a495289bc9f498cbe722f6e.yaml
+- evidence/E-04c5bf5b42a05f6aad30e909a98bacc9.yaml
+- evidence/E-0a87328673b3588ab24f536d11d55bfe.yaml
+- evidence/E-0b0780a6b7325f86999d6528a393ac73.yaml
+- evidence/E-0c0ff82b689b50fb8c9558e98a0e458d.yaml
+- evidence/E-0c6aeb2b97145af0bc9520d478a17cb3.yaml
+- evidence/E-0f5c0e5b2f3851e09f7bcc5f64fff653.yaml
+- evidence/E-10399b87cfc45db387b198b665a65e3f.yaml
+- evidence/E-107d122f03d35e63bc06733c721968fe.yaml
+- evidence/E-1170340edf07522bad805f62bdfc746d.yaml
+- evidence/E-12a2adf48b5b565cae78740268e9aa3a.yaml
+- evidence/E-15e2e927c08d5de49f8391ef88fba419.yaml
+- evidence/E-16d1790c18ec5eeeb5b1a7c1363c2870.yaml
+- evidence/E-19b11e149aa05e38ae436c1a36a67d59.yaml
+- evidence/E-1c10cd36b2165750bba4bc0f2e2c7f1f.yaml
+- evidence/E-1cb4ff5b2da4593b8474f3c829227935.yaml
+- evidence/E-1dba5243c32d5cbf9fc2fbd1c74f27a7.yaml
+- evidence/E-23172d2cf68051938fe3a78bbdc613a4.yaml
+- evidence/E-239d6003c4a15a22911153037e0db8f0.yaml
+- evidence/E-254296eb2412565c8bb04b60269b1916.yaml
+- evidence/E-30c4521bff38574f824ac201a7cfc49d.yaml
+- evidence/E-3115804b594558239d862ca50ed87e17.yaml
+- evidence/E-317dbd7b8a625703adc85c564fce99be.yaml
+- evidence/E-33bd337aa78d5adcb59f97c5b8aa33dd.yaml
+- evidence/E-33dc5e3b9c8b55d3a07829f9f7cef628.yaml
+- evidence/E-340245c5e45855dc93b9d7cc59b857fc.yaml
+- evidence/E-34dc9d9518d65089b9f7a2ae89200fb5.yaml
+- evidence/E-3522d01511b8538c8f9fa13558013919.yaml
+- evidence/E-393db0405f975f3896d69922fd01bb20.yaml
+- evidence/E-395b444583cf58feafbb84104d29e4a7.yaml
+- evidence/E-3f86bed8651553dc86aa1979dad57b8c.yaml
+- evidence/E-425553fa918d5905bc10cedc6a79ad9b.yaml
+- evidence/E-45674504413659c9903f39a0f9034f20.yaml
+- evidence/E-482dea3d467c55cda33042c240d49fae.yaml
+- evidence/E-497eae4701a952b7938f03ede4deac94.yaml
+- evidence/E-4ba032f279dd5d8281719cf948455419.yaml
+- evidence/E-4cb793c852405bb3a2ff9d80568880c9.yaml
+- evidence/E-4cc1e0cdc4485fba99a4390b638301e2.yaml
+- evidence/E-4d9d14c480cb5efdbf3b7b61eb202261.yaml
+- evidence/E-4dce115d5b015212a5bedf3efa0e9ffa.yaml
+- evidence/E-529d28c1cc2b5ec9abf4109bec5317a5.yaml
+- evidence/E-556ede5b33255b98bcde2c604d4c7834.yaml
+- evidence/E-55ea8401d6bf5b5ab4e31398fa47a4b1.yaml
+- evidence/E-56783a165dd453d5a5dddf599808645e.yaml
+- evidence/E-581118b52c8c5187b2b8f07669622921.yaml
+- evidence/E-58cef139198153b28082e1bff1176278.yaml
+- evidence/E-59acfe737b9d53d5a543383fd867ebc7.yaml
+- evidence/E-5a9cedd796035211b74ca4a8cec4da81.yaml
+- evidence/E-5b4b4ce748e451f18353cb606f34e07c.yaml
+- evidence/E-5c8a795cf9b55826a4e849c033279f34.yaml
+- evidence/E-5ec38ac150e35c86974c4556ce458a3e.yaml
+- evidence/E-60168b41b1d25422878a9ffd61b9fc78.yaml
+- evidence/E-60e2639180ce56b2bdc4ccc6161081f8.yaml
+- evidence/E-628b93f3c06f5038a1ab7f2aa5f2cf6e.yaml
+- evidence/E-628d1a9b9bb557d7ad7ac83d9a450e6e.yaml
+- evidence/E-62c4d2d5df32539ca261fb21f03f08e4.yaml
+- evidence/E-63a3f810ce4955bba2e47c5071bb3705.yaml
+- evidence/E-672f15ebc9bb57b08166fde341c64931.yaml
+- evidence/E-683ef6d8e700579480d26587b8bf9781.yaml
+- evidence/E-6a0e442c63fe5bd1bc45910988cb423a.yaml
+- evidence/E-6aa1f55c84055cef8ad8728cdb559445.yaml
+- evidence/E-6ce27cfb7ee15de8a0affbcf7a42c0fd.yaml
+- evidence/E-6f20632a7306505a8eab0b45ded5cee2.yaml
+- evidence/E-70f972a7d05e500bb3e14744218422ee.yaml
+- evidence/E-7106ec19517e50b09f918ee2c0d88f9b.yaml
+- evidence/E-714a88fc8bf15f7894900540baf0f7f4.yaml
+- evidence/E-71c59ec4a2665fc69a0bd1508ca0ee39.yaml
+- evidence/E-72d53ac74a7b5be29e9419595f7b46fb.yaml
+- evidence/E-74386925fd2f5f15a243b896b67f4f9b.yaml
+- evidence/E-74baa72ff10c5ee0b264f8d9cd806cd5.yaml
+- evidence/E-74c63a4b1b6e5bf79b4dc632950f3dde.yaml
+- evidence/E-75b5521bad065b3fafca8fdc5a73803f.yaml
+- evidence/E-777d33997bee5318b4f32f37d26f6b1a.yaml
+- evidence/E-7997f715e26b5e319d9adb073acb909e.yaml
+- evidence/E-7ad9bc0c3a03595a9e9f2446270ac094.yaml
+- evidence/E-7c1b08d5526b5143ac7ffe2b08d6abc7.yaml
+- evidence/E-7c460b269bbd58d6bc19d62b67d72e67.yaml
+- evidence/E-7c7a6bbd8b835775b565dea586a7a56a.yaml
+- evidence/E-808d535fdf195f6d87c8a0c847c1e9ee.yaml
+- evidence/E-81a93f351fd45246aaa36a099433a6ec.yaml
+- evidence/E-81bed55ffdff5fc395b9a246d71c8900.yaml
+- evidence/E-846cf70c48b25583b0b053d7744b169e.yaml
+- evidence/E-84c3888aa066556d912aa47f77815019.yaml
+- evidence/E-87bdc60187335fd692735d4488aafdd7.yaml
+- evidence/E-8911082ec6af5b728f1204bf9e0bd295.yaml
+- evidence/E-89c4296af78a51a1b2090397caab366e.yaml
+- evidence/E-8b97795c4b9f5d2fb4e39b13b904c36b.yaml
+- evidence/E-8ec19ba534035b5d8feba83418f85cad.yaml
+- evidence/E-8f6e6252e31d5873a4483b53a2957c00.yaml
+- evidence/E-8fb14b28b7315e8aac4b933a6e466999.yaml
+- evidence/E-93bde6df73655fc98903e4ce8275c95a.yaml
+- evidence/E-947093589c8a5e0795006e7dded449ba.yaml
+- evidence/E-949b28df45a0550c81ddbd353b63211c.yaml
+- evidence/E-952cd378c7995037911bb4739026bd64.yaml
+- evidence/E-95f56ed188b459d6b60c5961edbc0d98.yaml
+- evidence/E-963205ca2fc352a5a4555b921f1abcd6.yaml
+- evidence/E-9b8528bb08a55ce2851f9d90d0657cfa.yaml
+- evidence/E-9be3ee8898405feb8235e04f97d09022.yaml
+- evidence/E-9d713978499555578f556cfe63be5644.yaml
+- evidence/E-9f3d588ad4465462959deb82a035f833.yaml
+- evidence/E-9fe71c05383852ad9278ed899bca2c80.yaml
+- evidence/E-a0f394a1517951069b04fc96b5ad1bfc.yaml
+- evidence/E-a1b136e01c0a5bb0be71f27f6bf83bba.yaml
+- evidence/E-a1c5ed5d6fdd58e68e0152d33304ba27.yaml
+- evidence/E-a37e9b4e891c5b7e8d8a17fcd52a0c7c.yaml
+- evidence/E-a79dc2362e225c49b900a1ff222b92f7.yaml
+- evidence/E-a7fc8ddee2d65a7bbdffa85e5b522245.yaml
+- evidence/E-a812ebb5c80e5fd0abfe6c6d6c78c89f.yaml
+- evidence/E-a8b63726fedd5f81ad71a69c30f61a64.yaml
+- evidence/E-aa25cef361b05e45abcc7ef1f16b6154.yaml
+- evidence/E-ad82b1b6effa515ba440ce905de16e2c.yaml
+- evidence/E-ae72a69de2955ea68c4c7133a32df8d3.yaml
+- evidence/E-aeffd0a468335a3fb92770e20ae68df1.yaml
+- evidence/E-af6982e148cb562bbfcb7165fe31f354.yaml
+- evidence/E-b03fa7548d53591395321a06c729bd9d.yaml
+- evidence/E-b55080f06a405519a8476b713eaee79f.yaml
+- evidence/E-b6d37b3e350e595692bb9a32cdf80dbd.yaml
+- evidence/E-b76fbf388e06512f99d5278320d4e214.yaml
+- evidence/E-b8521888f37d5980ba6da9fc1fef4062.yaml
+- evidence/E-b974b8918c585e6b80eb06b344727c30.yaml
+- evidence/E-b9ef40b5f35e52dd90a6a917604099f9.yaml
+- evidence/E-bfe9d3db747955a1a25635b107c7a984.yaml
+- evidence/E-bffa9f5afe2d55b3888418ded084e978.yaml
+- evidence/E-c0558e528db1522ca0f93f1ae08fd16c.yaml
+- evidence/E-c0a57d5e1e51567eb86a7db0a2f528c4.yaml
+- evidence/E-c0e6f629b6595da1bde4eb4f43a02393.yaml
+- evidence/E-c27512235d2853159804fa32fb74277f.yaml
+- evidence/E-c2d5368694c95f76a88cf94f57eaa0c9.yaml
+- evidence/E-c373db40afef5254ac473e1834d446fc.yaml
+- evidence/E-c3a0314baaaf5a86ad09b6a8880b643d.yaml
+- evidence/E-c40267f21c0b5bbf8e1498dd28d18269.yaml
+- evidence/E-c53c91baf7b553949646e7c33bc8b2c5.yaml
+- evidence/E-c5849c99c0f15a76a3fc68b972606cdc.yaml
+- evidence/E-ca1edf9b0f245e6e91e4c8643316d8f8.yaml
+- evidence/E-cbc1e63fb3e65554993008f6f63e2a51.yaml
+- evidence/E-cd6f8678cd44510382eacc26ff778cd1.yaml
+- evidence/E-ce8fce6515e455298ccafe653534239d.yaml
+- evidence/E-d092c96245df581c845d1c8dd2257f21.yaml
+- evidence/E-d1226e15b6885bdfac2c1c58a8028c9f.yaml
+- evidence/E-d1fb9f7f49a356ada4f5ba0ae2f863dc.yaml
+- evidence/E-d28ce205e1055a10845f4ee226e81ded.yaml
+- evidence/E-d54b4b063e1a52979ac334c0bf45ec02.yaml
+- evidence/E-d670be94dca752338f1ff2ece92fd3d7.yaml
+- evidence/E-d78e79c159ff54cb85644071e8b46bcf.yaml
+- evidence/E-d78f9254884c5ddeb117f01c89878d51.yaml
+- evidence/E-d83a24bad4e75d299e1ac118be2fa894.yaml
+- evidence/E-d89975764b5e57d39b3778c43251efee.yaml
+- evidence/E-d96479c1f65e57bcad5fd440b0601a35.yaml
+- evidence/E-d9cc5b51b4b0594db8c8186fb1872bf4.yaml
+- evidence/E-da4bbefeac3f5a04af57671ddd806242.yaml
+- evidence/E-da7720d37d54517f9d33de6bb41f7d9f.yaml
+- evidence/E-da9051d7b71d5edfa13cf48d7a703070.yaml
+- evidence/E-df3fe17a8d915f1292048ec1e7692c2d.yaml
+- evidence/E-e0c26515197d512597fba244504f32a1.yaml
+- evidence/E-e1954608069653248e98d9c16ab9e012.yaml
+- evidence/E-e1ccc1f3cd3b5ae0ae0cbe06a7773b24.yaml
+- evidence/E-e318b4b1a3385daeb3db4d245b68b599.yaml
+- evidence/E-e437b0f079ff5c1c97eab07b1c17efaf.yaml
+- evidence/E-e6c555cefba5579c8fdfc4c32f854ec3.yaml
+- evidence/E-e77fe7fc195753cbb134b9f8d2458d59.yaml
+- evidence/E-e7a7e44a29315ff197390c77a6288cea.yaml
+- evidence/E-e99cb070e5935b63b2a10f6ca697cdd9.yaml
+- evidence/E-ea89d03666985bbcada3c3e01cecb27e.yaml
+- evidence/E-ecd5c6a93a135bfe9fe16184a3cfacf2.yaml
+- evidence/E-ed4c2121cef55a1fa442fc96935ca952.yaml
+- evidence/E-ee64d975898651e8b93202b4df8e645d.yaml
+- evidence/E-eed29483a7655450a3bf56f8a1ee0f35.yaml
+- evidence/E-ef79efbb126451e4a91dbf8a9a8a635c.yaml
+- evidence/E-eff18c767bb5517bafb939e7db64fe90.yaml
+- evidence/E-f12702e204265af19f0ddd0ffbb19c8c.yaml
+- evidence/E-f3baeb4c67c35404b557595cbf66a932.yaml
+- evidence/E-f8468dfb1b8a54bca177dd9a6aa43096.yaml
+- evidence/E-f9263e2b92ca5a108a6c513f8a1a2c3e.yaml
+- evidence/E-fafc37e4ce595f41b0a0ef8f684a8007.yaml
+- evidence/E-fb314ec41340506d803990df7c0cfb9e.yaml
+- evidence/E-fbeac288383f502eaa79498a71dffdd8.yaml
+- evidence/E-fc5f260829e5580eba17e18ecb74d1df.yaml
+- evidence/E-fc895f8d08595ebd8dc2bb08f4b26edf.yaml
+- evidence/E-fe1b035641bc5145955418e75b2740fe.yaml
+- evidence/E-fe38d7fc57c75699b7da83140b9e1a70.yaml
+- graph/R-02ad3b0bb1405d2094ad3bbe9a71a18b.yaml
+- graph/R-06e66a8fd0da57f5bc70fd666bbc5030.yaml
+- graph/R-08857a5fae5651ef8efb20b97af6dfb9.yaml
+- graph/R-09961184c2d3575f81a253f9a4ed796d.yaml
+- graph/R-1033c59caa7e511081f7f27f5693a0a9.yaml
+- graph/R-130afbed7b785ffa9ae51e24f6b589a7.yaml
+- graph/R-1e2a52e607ec57a59698a230a0a5dca0.yaml
+- graph/R-25be3d698c39517ebcc1d37c1ef88bfc.yaml
+- graph/R-25ea373b0539570997097396b298a8bb.yaml
+- graph/R-29f9de38d937563babb6898f8d9cef1d.yaml
+- graph/R-2b58bbab9aa3513ab09c0207e50931bf.yaml
+- graph/R-31681e066dc556c9986f419a415e265f.yaml
+- graph/R-3607dfdaed7051b0bdabe33627b8bfb9.yaml
+- graph/R-38d5f3cdee9c5b2dba030e6a2b4514be.yaml
+- graph/R-3a2d32fc991c55c3a76f876ee737b8db.yaml
+- graph/R-441b65ad23e95ae7b4f5c3b8bd219183.yaml
+- graph/R-4c7eba651d8857c88539eb86475781e1.yaml
+- graph/R-4d6b169368b353f1a8969c2bbb7cf960.yaml
+- graph/R-4f0f442430795d739d6fc3577f499418.yaml
+- graph/R-51759efc520c5621a619c2bfb5fc30c5.yaml
+- graph/R-5192ea9a6a775743ba2093cce285f7db.yaml
+- graph/R-5341929bdeb15d6a8eb7650b5249888c.yaml
+- graph/R-54ce832157fc58f9a69ce4af7705108a.yaml
+- graph/R-55d383e616895e0fbc7e184c327eb0ce.yaml
+- graph/R-5afcdc16f0795fd68b691075c146105b.yaml
+- graph/R-5e155e9341dd518bb44ef0452edb977d.yaml
+- graph/R-6e99a3d58282581f8b3d87a66c238f9b.yaml
+- graph/R-6ff7ee7083965cd9beef294b73707d97.yaml
+- graph/R-8d07a30cf2e95db68b6cbff9ffb496cd.yaml
+- graph/R-966bd62c5665516785e1c8ee29b7b02a.yaml
+- graph/R-a6aef170e55d5864862efea23a1f6ef9.yaml
+- graph/R-a76a077df9c15d369184fa55a42fa5ac.yaml
+- graph/R-bd9fdde092ca5c59a6b5c848d21b32fd.yaml
+- graph/R-c8ae88d61992539aa86e442aaf918346.yaml
+- graph/R-cfb18410078d5818808714d13887906d.yaml
+- graph/R-d92ce8ed990a58248dd240c7723adc8e.yaml
+- graph/R-dae7893d2c785d86921c8a3ad5de28b1.yaml
+- graph/R-e7704b44caea5148be1b838b72362b4a.yaml
+- graph/R-ee5c2d501fd3567288b5f9b2881bb8f4.yaml
+- graph/R-f3308ed4d0fc5636973ed8649b37fb67.yaml
+- graph/R-f4739f2f41f65e539e25a605e977b2fd.yaml
+- graph/R-fc4cb6648d405482a479a1a3c425c55a.yaml
+- questions/Q-47d39cb5151557a494f2bab7d158c868.yaml
+- sources/S-03cbe06af2565b70abf5fe885abd095f.yaml
+- sources/S-3f095e614fbc5c6b90d4eaba783d1593.yaml
+- sources/S-c07c20ce5f9c5302b6048bb5ee0965bb.yaml
+- studies/T-1bfe5c01c2aa5877ae8176df08ae353b.yaml
+connection_review:
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-1
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-10
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-11
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-12
+- considered_claim_ids:
+  - C-af267e25b32d545ca88c628ec03ffb01
+  - C-e809db471c635680a0d3431153f74878
+  - C-c4916ccf23885f4b8b906c57652e2eb2
+  - C-c3ba290ed459582291b36e2204cc257e
+  - C-09776fa0229e554cae2ae835324affe2
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group. The cutoffs
+    through 91 and 168 refer to the same local minimum count under different chains
+    of computational inputs. The later result reuses prior restrictions.
+  candidate_id: c-13
+- considered_claim_ids:
+  - C-e809db471c635680a0d3431153f74878
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-14
+- considered_claim_ids:
+  - C-e809db471c635680a0d3431153f74878
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-15
+- considered_claim_ids:
+  - C-e809db471c635680a0d3431153f74878
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-16
+- considered_claim_ids:
+  - C-e809db471c635680a0d3431153f74878
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-17
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-18
+- considered_claim_ids:
+  - C-11a971f1fb575abbbeb24ea147118ac3
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-19
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-2
+- considered_claim_ids:
+  - C-e966e6255055588489723bb6dbda1a5e
+  - C-0c446e9e9553518a8107468659d97a61
+  outcome: linked
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument. The two statements are assessments of the same Corollary 29 threshold.
+    One records the original sufficient verification input and the other the later
+    attribution under a higher floor. The finite verification threshold motivates
+    the separate audit of the scaling exception. It gives no extra justification for
+    rescaling the intermediate inequality.
+  candidate_id: c-20
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-21
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-22
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-23
+- considered_claim_ids:
+  - C-2d7a123fa82356469112d0bfc542aa5f
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-24
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-25
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-26
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-27
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-28
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-29
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-3
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-30
+- considered_claim_ids:
+  - C-025a73ba62695e2bae278757ac886039
+  - C-55b4670e0409535da9118a8774fa3ba8
+  - C-88f33837c95b5333bc2bdd325b35f42c
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-31
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-32
+- considered_claim_ids:
+  - C-f1fadf53f11c502abb2ab6bd1ff60c86
+  outcome: linked
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument. The original layer calculation is the control for the 96-layer
+    computation. The original source reports 24 layers. The project includes that
+    comparison in its panel.
+  candidate_id: c-33
+- considered_claim_ids:
+  - C-5a1103a591865d42a7edc264b263c49e
+  - C-cac7e6397a095a53a68dab7f93758e46
+  - C-d1e273a8188158c7ad1c4be55e7565b5
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group. The project
+    reuses the charge argument while replacing its finite term, tail and endpoint
+    allowance. The older upper bound alone does not establish the tighter one.
+  candidate_id: c-34
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-35
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-36
+- considered_claim_ids:
+  - C-b28855d034865aedae5c88166f8f3a9d
+  - C-db198bb91cf2559bb9a1b6e7ce598dba
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-37
+- considered_claim_ids:
+  - C-b28855d034865aedae5c88166f8f3a9d
+  - C-2a2ef86d09e35a9c9fec475c5c30d92d
+  - C-db198bb91cf2559bb9a1b6e7ce598dba
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-38
+- considered_claim_ids:
+  - C-ccead62ec3c95b8693edd55599cc672c
+  - C-b28855d034865aedae5c88166f8f3a9d
+  - C-2a2ef86d09e35a9c9fec475c5c30d92d
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-39
+- considered_claim_ids:
+  - C-55b4670e0409535da9118a8774fa3ba8
+  - C-88f33837c95b5333bc2bdd325b35f42c
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-4
+- considered_claim_ids:
+  - C-025a73ba62695e2bae278757ac886039
+  - C-55b4670e0409535da9118a8774fa3ba8
+  - C-88f33837c95b5333bc2bdd325b35f42c
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-40
+- considered_claim_ids:
+  - C-cac7e6397a095a53a68dab7f93758e46
+  - C-1e0e30f54df6581f9a57b48c5ecd0277
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-41
+- considered_claim_ids:
+  - C-ea637c6ceaa05bc9a954887cbbe880fa
+  - C-cac7e6397a095a53a68dab7f93758e46
+  - C-1e0e30f54df6581f9a57b48c5ecd0277
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-42
+- considered_claim_ids:
+  - C-55b4670e0409535da9118a8774fa3ba8
+  - C-094fc489ac6153d1aebc8809b80ad319
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-5
+- considered_claim_ids:
+  - C-aaa6a81fbd1253f29a24e589587430dc
+  outcome: linked
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument. Taking logarithms of this cycle product is the first step of
+    the numerical minimum inequality.
+  candidate_id: c-6
+- considered_claim_ids:
+  - C-e649e2d644995b3fb9fe16db714beefe
+  outcome: linked
+  reason: The prerequisite assertions are retained with their passage group.
+  candidate_id: c-7
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-8
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Hercher counts local minima separately from odd visits. The corrected convexity
+    argument and the absolute odd-period cutoff have distinct dependencies. Faulconer’s
+    total-gap proof requires both the verification floor and the explicitly stated
+    upper bound on the finite recurrence. The corrigendum and main text are parts
+    of one argument.
+  candidate_id: c-9
+follow_up_gaps: []
+counts:
+  created_claims: 42
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 42
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: c9d3fd3734200ede77cdb3bc4e0d43412e4939e1f1c4f1a9be20a428193d2e49
+model_decisions_sha256: e3d4b9814900db9589e654fff8d113dcf3bc6ba1a3edf0e337a1ac0f6b8dae95
+admission_decisions:
+  claims:
+    c-1:
+      action: accept
+      reason: Selected for the scoped literature review. Definition 1 specifies exactly
+        the stated positive shortcut map, including the halving in the odd branch.
+        This is one piecewise-map definition; the odd operation is not the unaccelerated
+        3n+1 operation.
+    c-2:
+      action: accept
+      reason: Selected for the scoped literature review. Definition 5 defines an m-cycle
+        by its number of local minima in a nontrivial positive cycle. Definition 6
+        supplies the consecutive increasing/decreasing blocks, confirming that m does
+        not count all odd inputs.
+    c-3:
+      action: accept
+      reason: Selected for the scoped literature review. Definition 6 counts the exact
+        odd-run lengths beginning with the local minima, and the proof of Theorem
+        16 explicitly sums those lengths to K. The claim preserves odd shortcut inputs
+        as the counted quantity.
+    c-4:
+      action: accept
+      reason: Selected for the scoped literature review. Each branch of Definition
+        1 contains one halving. Consequently K odd inputs and L even inputs contribute
+        K+L divisions in one shortcut circuit. The recorded C_MAP and C_K premises
+        support this conversion; L alone is not the total division count.
+    c-5:
+      action: accept
+      reason: Selected for the scoped literature review. Definition 6 places a nonempty
+        odd run after each local minimum, and the Theorem 16 proof sums those lengths
+        to K. Summing positive lengths yields m≤K, with C_M and C_K correctly recorded
+        as premises.
+    c-6:
+      action: accept
+      reason: Selected for the scoped literature review. Theorem 16 multiplies successor-to-input
+        ratios around the cycle and gives 2^(K+L)=product(3+1/n) over odd members.
+        Replacing K+L by the defined total-division counter D is exact. The argument
+        also covers the trivial positive cycle, so the broader positive-cycle wording
+        is valid.
+    c-7:
+      action: accept
+      reason: Selected for the scoped literature review. Theorem 16 explicitly derives
+        3^K<2^(K+L), and Faulconer also states the standard positive-gap identity
+        as source context. Taking logarithms gives the claimed strict lower ratio.
+        C_PRODUCT is the recorded mathematical premise; the second report is not counted
+        as an independent replication.
+    c-8:
+      action: accept
+      reason: Selected for the scoped literature review. Lemma 8 proves n≡−1 modulo
+        2^k and n≥2^k−1 for a positive start with k successive odd inputs. The logarithmic
+        rearrangement is explicit again in the Theorem 21 proof. The claim concerns
+        a single increasing run, not the cycle’s entire odd-step count.
+    c-9:
+      action: accept
+      reason: Selected for the scoped literature review. Theorem 23 first assumes
+        m≤91 and then invokes K<1.4784mδ^m; Definition 15 identifies δ=ln 3/ln 2,
+        and reference [12] identifies the 2010 Simons–de Weger text. The current statement
+        confines the invocation to that inspected application and does not claim the
+        unacquired theorem’s full domain or unconditionality.
+    c-10:
+      action: accept
+      reason: Selected for the scoped literature review. Theorem 23 explicitly invokes
+        Theorem 3 of reference [12] for K>7·10^11 after assuming m≤91. The stated
+        restricted-m starting bound is not confused with the smaller universal Table
+        1 bound.
+    c-11:
+      action: accept
+      reason: Selected for the scoped literature review. Corollary 17 gives precisely
+        the displayed two-sided ratio with coefficient 97/54; Remark 31 supplies the
+        sufficient X0>765 condition. Definition 4 establishes the meaning of the convergence
+        floor. The product-derived inequality is correctly recorded as a dependency.
+    c-12:
+      action: accept
+      reason: Selected for the scoped literature review. Definition 4 states the inclusive
+        floor 704·2^60, the surrounding introduction attributes the input to Barina,
+        and reference [2] identifies the cited 2023 verification source. This is a
+        report of Hercher’s input, not a new verification or a current-world record.
+    c-13:
+      action: accept
+      reason: Selected for the scoped literature review. Theorem 23 excludes m≤91
+        using X0=704·2^60, its imported starting and upper bounds, and the Theorem
+        21 estimate. The supplied corrigendum identifies and replaces the relevant
+        proof step without changing the aggregate target. The current claim states
+        the verification input and correction context; its C_H_FLOOR, C_UPPER, C_SEED
+        and C_CORRECTED prerequisites are recorded.
+    c-14:
+      action: accept
+      reason: Selected for the scoped literature review. Table 1’s all-m row states
+        7.20·10^10, and its caption supplies the strict K> inequality. The Corollary
+        24 proof attributes that row to earlier work using Definition 4’s floor. The
+        sentence correctly reports the row without restricting m or asserting that
+        local-minimum restrictions are necessary for stronger bounds.
+    c-15:
+      action: accept
+      reason: Selected for the scoped literature review. Corollary 24 and Table 1
+        pair m≤98 with the strict bound K>7.76·10^19 at Definition 4’s floor. The
+        proof explicitly derives this first row from Theorem 21. Both the floor dependency
+        and the correction dependency are present in the claim graph; the statement
+        is a source-attributed row, not an unrestricted odd-step bound.
+    c-16:
+      action: accept
+      reason: Selected for the scoped literature review. Corollary 24 and Table 1
+        pair m≤117 with the strict bound K>2.74·10^19 at Definition 4’s floor. The
+        proof explicitly derives this second row from Theorem 21. The recorded floor
+        and correction dependencies preserve that proof ancestry.
+    c-17:
+      action: accept
+      reason: Selected for the scoped literature review. Corollary 24 and Table 1
+        pair m≤1.34·10^10 with K>1.37·10^11, retaining the two different counters
+        and the strict inequality. The proof assigns intermediate rows to Corollary
+        19; that dependency and the floor dependency are recorded.
+    c-18:
+      action: accept
+      reason: Selected for the scoped literature review. Theorem 27 gives δ<D/K<δ+(3/4)/(3X0
+        ln 2), which simplifies to the claimed 1/(4X0 ln 2) excess. Lemma 26 and Remark
+        31 support X0>765. Local-minimum count disappears from the formula, while
+        the convergence-floor condition remains.
+    c-19:
+      action: accept
+      reason: Selected for the scoped literature review. Remark 28 explicitly compares
+        the sufficient floors 3781·2^60 and 2836·2^60 for the same K>1.375·10^11 target.
+        It attributes the reduction to Theorem 27. The claim reports a sufficient-floor
+        comparison and does not say either convergence range was actually verified.
+    c-20:
+      action: accept
+      reason: Selected for the scoped literature review. Corollary 29 states precisely
+        the inclusive floor 1536·2^60=3·2^69 and the strict K>1.375·10^11 conclusion.
+        Its proof and Remark 30 distinguish the C++ sufficient-floor analysis from
+        the separate verification of all starting values. The conditional wording
+        is correct.
+    c-21:
+      action: accept
+      reason: Selected for the scoped literature review. The Corollary 29 proof describes
+        the C++ residue-class analysis, and the following paragraph reports five weeks
+        on an 11th-generation i9 with eight cores. The sentence correctly assigns
+        this duration to establishing the sufficient-floor estimate, rather than to
+        convergence checking. Its duration is recorded as a quantity, not a follow-up
+        endpoint.
+    c-22:
+      action: accept
+      reason: Selected for the scoped literature review. Corollary 19 uses X0≥704·2^60
+        and exactly the claimed fixed-floor upper ratio. Its proof states that the
+        C++ program considers partial sums of up to 60 consecutive T(ni) terms. The
+        claim preserves the local-minimum blocks and does not reinterpret 60 as an
+        odd-step or sample-size bound.
+    c-23:
+      action: accept
+      reason: Selected for the scoped literature review. The corrigendum explicitly
+        identifies an error in the derivation of the termwise T bounds at the bottom
+        of page 14 in Theorem 21. The targeted display occurs in the acquired primary
+        text. This is a documentary statement identifying the proof correction, not
+        an assertion that the final numerical exclusion is false.
+    c-24:
+      action: accept
+      reason: Selected for the scoped literature review. The corrigendum defines logarithmic
+        coordinates, selects a maximal block and invokes convexity and active constraints
+        to recover the same aggregate bound displayed in the original Theorem 21.
+        The sentence describes this replacement and its unchanged target; it does
+        not assert a new unconditional numerical cycle bound. C_ERROR and the invoked
+        run-length result C_RUN are recorded premises.
+    c-25:
+      action: accept
+      reason: Selected for the scoped literature review. The general-case Theorem
+        21 statement displays +73, while its concluding proof display shows +1. Both
+        corresponding result rows are linked. Theorem 14 supports the provenance of
+        the +73 expression, but the claim correctly limits itself to the discrepancy
+        in the supplied text and does not decide whether it originated in publication
+        or extraction.
+    c-26:
+      action: accept
+      reason: Selected for the scoped literature review. Hercher’s introduction attributes
+        m≥68 to Simons and de Weger, and reference [11] identifies the 2005 publication.
+        The sentence is explicitly retrospective and does not present that unacquired
+        proof as a newly reviewed independent result.
+    c-27:
+      action: accept
+      reason: Selected for the scoped literature review. Hercher’s introduction states
+        that the 2010 update used a then-new X0 to obtain m≥76; reference [12] identifies
+        the update. The claim preserves this historical and verification-dependent
+        attribution without inventing the old floor.
+    c-28:
+      action: accept
+      reason: Selected for the scoped literature review. Hercher’s introduction attributes
+        m≥77 to his 2018 work using his then-new floor, and references [4] and [5]
+        identify the two reports. These reports are not counted as two independently
+        reviewed studies in the current accounting.
+    c-29:
+      action: accept
+      reason: Selected for the scoped literature review. The introduction reports
+        Simons and de Weger’s suggestion that their methods could prove m≥83 with
+        the current floor; the footnote identifies a September 2021 private communication.
+        Read as the stated retrospective methodological attribution, the claim is
+        supported and does not report a separately acquired completed proof.
+    c-30:
+      action: accept
+      reason: Selected for the scoped literature review. Hercher’s introduction attributes
+        K>10^7 odd steps to Eliahou using the convergence floor then known, and reference
+        [3] supplies the 1993 identity. The claim preserves odd steps as the endpoint
+        and does not supply an invented historical numerical floor.
+    c-31:
+      action: accept
+      reason: Selected for the scoped literature review. Faulconer defines p as least
+        shortcut period and k as odd inputs per period using the same two branches
+        as Hercher. Every shortcut step contains one division, so p=D and k=K under
+        the stated convention. C_MAP, C_K and C_D are recorded premises of this counter
+        translation.
+    c-32:
+      action: accept
+      reason: Selected for the scoped literature review. Faulconer’s theorem expressly
+        assumes convergence below 2^71 and cites Bařina; reference [4] identifies
+        the 2025 paper and Section 6. The reproducibility section repeats the hypothesis
+        and says the verification was not reproduced by Lean. The claim is correctly
+        framed as a supplied-source assumption and citation.
+    c-33:
+      action: accept
+      reason: Selected for the scoped literature review. The finite-certificate section
+        gives the cutoff m≤525, the exact-finite-result paragraph states 9601633043/137438953472,
+        and the reproducibility section identifies that computation with recurrenceBound.
+        The claim reports the author’s finite numerical bound without claiming a completed
+        kernel evaluation.
+    c-34:
+      action: accept
+      reason: Selected for the scoped literature review. The theorem states the sum
+        over distinct nontrivial cycles, the definitions identify the logarithmic
+        gap, and the reproducibility section supplies the two explicit hypotheses.
+        The current sentence and asserted_scope include the exact recurrenceBound
+        inequality and depth 525; R_F_FINITE is linked as well as R_F_SUM. The published
+        finite-plus-tail arithmetic reproduces the displayed aggregate rational, which
+        is strictly below 0.023835. The floor and finite-certificate dependencies
+        are recorded.
+    c-35:
+      action: accept
+      reason: Selected for the scoped literature review. The reproducibility section
+        says Lean checks the proof from two hypotheses and that kernel reduction of
+        the recurrence inequality exceeded available memory. It also says the external
+        verification was not reproduced. The sentence accurately reports this formal-proof
+        status without implying that native evaluation is kernel evaluation.
+    c-36:
+      action: accept
+      reason: Selected for the scoped literature review. The reproducibility section
+        reports that native Lean and Python agreed on all 24 layer numerators and
+        all 738 inverse-gain entries. R_F_CROSSCHECK is linked. The sentence states
+        author-reported implementation agreement, not independent study-family replication
+        or successful kernel evaluation.
+    c-37:
+      action: accept
+      reason: Selected for the scoped literature review. Faulconer’s corollary proof
+        derives k≤floor(p log_3 2) from the positive gap. With the recorded C_RATIO
+        and C_F_PERIOD_MAP premises, the stated K,D inequality is exact and also holds
+        for the trivial positive cycle. It does not need the numerical all-cycle gap
+        bound.
+    c-38:
+      action: accept
+      reason: Selected for the scoped literature review. Each gap is positive and
+        no larger than the claimed sum of positive gaps. Rearranging 0<D ln 2−K ln
+        3<0.023835 yields exactly the strict interval in the sentence. Both hypotheses,
+        including recurrenceBound’s exact bound and cutoff, are now explicit in prose
+        and asserted_scope, and R_F_FINITE is linked. The recorded C_RATIO, C_F_SUM
+        and C_F_PERIOD_MAP premises support the derivation.
+    c-39:
+      action: accept
+      reason: Selected for the scoped literature review. The corollary excludes least
+        period p when p ln 2−floor(p log_3 2) ln 3≥0.024. Counter translation gives
+        the stated total-division condition. The current claim explicitly includes
+        convergence below 2^71 and the exact depth-525 recurrenceBound hypothesis,
+        with R_F_PERIOD and R_F_FINITE linked. C_F_SUM, C_F_ODD and C_F_PERIOD_MAP
+        correctly record the reasoning.
+    c-40:
+      action: accept
+      reason: Selected for the scoped literature review. Splitting each shortcut odd
+        step into a 3n+1 operation and a halving adds K operations to the D shortcut
+        steps. The unaccelerated period is therefore K+D. The stated convention and
+        C_MAP, C_K and C_D premises prevent confusion with shortcut period D.
+    c-41:
+      action: accept
+      reason: Selected for the scoped literature review. The claimed Faulconer range
+        is strict n<2^71, whereas Hercher’s sufficient range is inclusive n≤3·2^69.
+        Exact integer arithmetic gives 2^71−1>3·2^69. Both numerical-result rows and
+        the C_F_FLOOR/C_NEXT_K premises are linked. The claim establishes containment
+        of claimed ranges, not completion of the external verification.
+    c-42:
+      action: accept
+      reason: Selected for the scoped literature review. The larger claimed verification
+        range contains Corollary 29’s inclusive sufficient range, so accepting the
+        verification attribution and Hercher’s computer-assisted proof gives the stated
+        strict odd-step bound. C_F_COVERAGE, C_NEXT_K and C_F_FLOOR are recorded premises.
+        No Faulconer recurrence certificate or independent corroboration is required
+        by this conditional implication.
+  connection_review:
+    c-1:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-2:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-3:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-4:
+      considered_claim_ids:
+      - c-3
+      - c-1
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-5:
+      considered_claim_ids:
+      - c-3
+      - c-2
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-6:
+      considered_claim_ids:
+      - C-aaa6a81fbd1253f29a24e589587430dc
+      outcome: linked
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument. Taking logarithms of this cycle product is the
+        first step of the numerical minimum inequality.
+    c-7:
+      considered_claim_ids:
+      - c-6
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-8:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-9:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-10:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-11:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-12:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-13:
+      considered_claim_ids:
+      - c-24
+      - c-12
+      - c-10
+      - c-9
+      - C-09776fa0229e554cae2ae835324affe2
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group. The
+        cutoffs through 91 and 168 refer to the same local minimum count under different
+        chains of computational inputs. The later result reuses prior restrictions.
+    c-14:
+      considered_claim_ids:
+      - c-12
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-15:
+      considered_claim_ids:
+      - c-12
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-16:
+      considered_claim_ids:
+      - c-12
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-17:
+      considered_claim_ids:
+      - c-12
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-18:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-19:
+      considered_claim_ids:
+      - c-18
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-20:
+      considered_claim_ids:
+      - C-e966e6255055588489723bb6dbda1a5e
+      - C-0c446e9e9553518a8107468659d97a61
+      outcome: linked
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument. The two statements are assessments of the same
+        Corollary 29 threshold. One records the original sufficient verification input
+        and the other the later attribution under a higher floor. The finite verification
+        threshold motivates the separate audit of the scaling exception. It gives
+        no extra justification for rescaling the intermediate inequality.
+    c-21:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-22:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-23:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-24:
+      considered_claim_ids:
+      - c-23
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-25:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-26:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-27:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-28:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-29:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-30:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-31:
+      considered_claim_ids:
+      - c-4
+      - c-3
+      - c-1
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-32:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-33:
+      considered_claim_ids:
+      - C-f1fadf53f11c502abb2ab6bd1ff60c86
+      outcome: linked
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument. The original layer calculation is the control for
+        the 96-layer computation. The original source reports 24 layers. The project
+        includes that comparison in its panel.
+    c-34:
+      considered_claim_ids:
+      - c-33
+      - c-32
+      - C-d1e273a8188158c7ad1c4be55e7565b5
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group. The
+        project reuses the charge argument while replacing its finite term, tail and
+        endpoint allowance. The older upper bound alone does not establish the tighter
+        one.
+    c-35:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-36:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Hercher counts local minima separately from odd visits. The corrected
+        convexity argument and the absolute odd-period cutoff have distinct dependencies.
+        Faulconer’s total-gap proof requires both the verification floor and the explicitly
+        stated upper bound on the finite recurrence. The corrigendum and main text
+        are parts of one argument.
+    c-37:
+      considered_claim_ids:
+      - c-31
+      - c-7
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-38:
+      considered_claim_ids:
+      - c-31
+      - c-34
+      - c-7
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-39:
+      considered_claim_ids:
+      - c-37
+      - c-31
+      - c-34
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-40:
+      considered_claim_ids:
+      - c-4
+      - c-3
+      - c-1
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-41:
+      considered_claim_ids:
+      - c-32
+      - c-20
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+    c-42:
+      considered_claim_ids:
+      - c-41
+      - c-32
+      - c-20
+      outcome: linked
+      reason: The prerequisite assertions are retained with their passage group.
+  follow_up_gaps: []
+edition: 1
