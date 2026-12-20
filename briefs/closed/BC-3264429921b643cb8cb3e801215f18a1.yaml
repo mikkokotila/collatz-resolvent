@@ -1,0 +1,160 @@
+schema_version: '1.3'
+id: BC-3264429921b643cb8cb3e801215f18a1
+submission_id: RUN-3264429921b643cb8cb3e801215f18a1
+input_method: source_material
+submission_sha256: 744e90a028f03bd0003f54ed1cede0ba93b8a16193e65c0d1c073f58dc2faaa0
+completed_at: '2026-12-20T23:02:44.472997Z'
+claim_dispositions:
+- candidate_id: c-uniform
+  disposition: created
+  claim_id: C-6c40d978f404520fae21d5f5a165ee13
+  reason: This conclusion is conditional on membership of the supplied list. Discrepancy
+    uses the full grid multiplicity and includes wraps.
+- candidate_id: c-target
+  disposition: created
+  claim_id: C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9
+  reason: Inverse restrictions concern ordinary positive ancestors. The full below-floor
+    assumption is required and the inequality alone does not exclude this candidate.
+- candidate_id: c-general
+  disposition: created
+  claim_id: C-47b766b1db255209bbe3d55ecc997dad
+  reason: The fixed-window result needs only the indicated bounds on M and Q and distinct
+    odd states. A separate transition implementation reproduces the integer deficit.
+created:
+  claims:
+  - claims/C-47b766b1db255209bbe3d55ecc997dad.yaml
+  - claims/C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9.yaml
+  - claims/C-6c40d978f404520fae21d5f5a165ee13.yaml
+  evidence:
+  - evidence/E-0d24c6ccc08158adac2683f5d0e0356d.yaml
+  - evidence/E-514d252be03c5030a49b064e18531880.yaml
+  - evidence/E-bbbbb7587fda50a890dbd56b7b2a22bd.yaml
+  sources:
+  - sources/S-147f8c8736c45b3b8b1fec379b293079.yaml
+  - sources/S-bbc6a18fadf453bfaecabeb34b70ac8f.yaml
+  graph:
+  - graph/R-5815f195796055d7a18a04279e5102d1.yaml
+  - graph/R-834957851812560e94271d8b87468850.yaml
+  - graph/R-acd4981946945cffac442515716ae945.yaml
+  - graph/R-b0c564f4043f5bc6bcbbe3c23a5b2be7.yaml
+  - graph/R-b1c223ea98c0584c8d065776bab78c70.yaml
+  questions:
+  - questions/Q-7c5aaf0561e55b07b9db73047c43fae9.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-47b766b1db255209bbe3d55ecc997dad.yaml
+- claims/C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9.yaml
+- claims/C-6c40d978f404520fae21d5f5a165ee13.yaml
+- evidence/E-0d24c6ccc08158adac2683f5d0e0356d.yaml
+- evidence/E-514d252be03c5030a49b064e18531880.yaml
+- evidence/E-bbbbb7587fda50a890dbd56b7b2a22bd.yaml
+- graph/R-5815f195796055d7a18a04279e5102d1.yaml
+- graph/R-834957851812560e94271d8b87468850.yaml
+- graph/R-acd4981946945cffac442515716ae945.yaml
+- graph/R-b0c564f4043f5bc6bcbbe3c23a5b2be7.yaml
+- graph/R-b1c223ea98c0584c8d065776bab78c70.yaml
+- questions/Q-7c5aaf0561e55b07b9db73047c43fae9.yaml
+- sources/S-147f8c8736c45b3b8b1fec379b293079.yaml
+- sources/S-bbc6a18fadf453bfaecabeb34b70ac8f.yaml
+connection_review:
+- considered_claim_ids:
+  - C-905fbc4377bf50b79d892d64a7264323
+  - C-7df5a78c589b59b1b81d109628535b4b
+  outcome: linked
+  reason: The inequality holds for the entire indicated rectangle without any previous
+    screening premise. The constants were selected to cover the supplied candidates.
+    The rectangle estimate is a stronger lower fraction for the same observable on
+    a stated subset of possible cycles. It does not subsume the uniform result.
+  candidate_id: c-general
+- considered_claim_ids:
+  - C-905fbc4377bf50b79d892d64a7264323
+  - C-008f5dad9b0f539aab7c04c23fbdecff
+  outcome: linked
+  reason: The earlier coverage contribution supplies the candidate grid, including
+    the particular pair whose arithmetic is checked again. Membership in that grid
+    is used for the scope of the calculation. The short-return argument raises the
+    earlier 44-step occupation lower bound at the same pair by a different count.
+    This uses the inverse test and verification floor without requiring global phase
+    order.
+  candidate_id: c-target
+- considered_claim_ids:
+  - C-905fbc4377bf50b79d892d64a7264323
+  - C-7df5a78c589b59b1b81d109628535b4b
+  outcome: linked
+  reason: The earlier coverage contribution supplies the candidate grid, including
+    the particular pair whose arithmetic is checked again. Membership in that grid
+    is used for the scope of the calculation. Both estimates refer to the number of
+    odd states at least twice the minimum. The new lower fraction applies to the 49
+    indicated pairs, a narrower population than the general result.
+  candidate_id: c-uniform
+follow_up_gaps: []
+counts:
+  created_claims: 3
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 5
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 52b213f3ce3eb7a2c6df9f186ad8087f2098f0158c5ec97ac91f99d587201654
+model_decisions_sha256: 4b33cfdf414e1f7fd6cdc68cc9308f4049e0b8a8cb9cbdf86b618279eb1e4dec
+admission_decisions:
+  claims:
+    c-uniform:
+      action: accept
+      reason: This conclusion is conditional on membership of the supplied list. Discrepancy
+        uses the full grid multiplicity and includes wraps.
+    c-target:
+      action: accept
+      reason: Inverse restrictions concern ordinary positive ancestors. The full below-floor
+        assumption is required and the inequality alone does not exclude this candidate.
+    c-general:
+      action: accept
+      reason: The fixed-window result needs only the indicated bounds on M and Q and
+        distinct odd states. A separate transition implementation reproduces the integer
+        deficit.
+  connection_review:
+    c-uniform:
+      considered_claim_ids:
+      - C-905fbc4377bf50b79d892d64a7264323
+      - C-7df5a78c589b59b1b81d109628535b4b
+      outcome: linked
+      reason: The earlier coverage contribution supplies the candidate grid, including
+        the particular pair whose arithmetic is checked again. Membership in that
+        grid is used for the scope of the calculation. Both estimates refer to the
+        number of odd states at least twice the minimum. The new lower fraction applies
+        to the 49 indicated pairs, a narrower population than the general result.
+    c-target:
+      considered_claim_ids:
+      - C-905fbc4377bf50b79d892d64a7264323
+      - C-008f5dad9b0f539aab7c04c23fbdecff
+      outcome: linked
+      reason: The earlier coverage contribution supplies the candidate grid, including
+        the particular pair whose arithmetic is checked again. Membership in that
+        grid is used for the scope of the calculation. The short-return argument raises
+        the earlier 44-step occupation lower bound at the same pair by a different
+        count. This uses the inverse test and verification floor without requiring
+        global phase order.
+    c-general:
+      considered_claim_ids:
+      - C-905fbc4377bf50b79d892d64a7264323
+      - C-7df5a78c589b59b1b81d109628535b4b
+      outcome: linked
+      reason: The inequality holds for the entire indicated rectangle without any
+        previous screening premise. The constants were selected to cover the supplied
+        candidates. The rectangle estimate is a stronger lower fraction for the same
+        observable on a stated subset of possible cycles. It does not subsume the
+        uniform result.
+  follow_up_gaps: []
+edition: 1

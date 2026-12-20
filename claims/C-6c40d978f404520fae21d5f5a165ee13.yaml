@@ -1,0 +1,51 @@
+id: C-6c40d978f404520fae21d5f5a165ee13
+class: derived_inference
+statement: For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be
+  its least odd period, P the total divisions by two, M the minimum, H the number
+  of odd states at least 2M, and F=2075 times 2^60. If M≥F and (P,Q) belongs to the
+  supplied 49 first-trillion pairs, then H/Q exceeds 25.52506996%. The occupancy screen
+  certifies over 30% for 28 pairs.
+uncertainty: medium
+evidence_ids:
+- E-514d252be03c5030a49b064e18531880
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be its
+        least odd period, P the total divisions by two, M the minimum, H the number
+        of odd states at least 2M, and F=2075 times 2^60.
+      - M≥F and a listed pair.
+    observed: {}
+  outcome:
+    name: Lower bound for the fraction of high odd states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be
+        its least odd period, P the total divisions by two, M the minimum, H the number
+        of odd states at least 2M, and F=2075 times 2^60. If M≥F and (P,Q) belongs
+        to the supplied 49 first-trillion pairs, then H/Q exceeds 25.52506996%. The
+        occupancy screen certifies over 30% for 28 pairs.
+  provenance:
+    evidence_ids:
+    - E-514d252be03c5030a49b064e18531880
+    source_ids:
+    - S-147f8c8736c45b3b8b1fec379b293079
+    - S-bbc6a18fadf453bfaecabeb34b70ac8f
+    derivation:
+      kind: calculated
+      method: The sum of high counts over k consecutive low returns is kH. Nested
+        cells cap the number of returns below each deficit threshold. The weakest
+        certified ratio is 35104129791/137528045312. All candidate gaps were independently
+        enclosed.
+      inputs:
+      - Short-return count using exact rational phase cells, odd dyadic progressions
+        and common verification floor F.
+      - This conclusion is conditional on membership of the supplied list. Discrepancy
+        uses the full grid multiplicity and includes wraps.
+edition:
+  submission_id: RUN-3264429921b643cb8cb3e801215f18a1
+  number: 1
