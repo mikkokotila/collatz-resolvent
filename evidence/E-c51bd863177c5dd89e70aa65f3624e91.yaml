@@ -1,0 +1,22 @@
+id: E-c51bd863177c5dd89e70aa65f3624e91
+kind: derivation
+summary: For each 44-date window count its deficit from 14 highs. Two independent
+  implementations count the compatible level lists and integer representatives. The
+  loss bounds are 747256925222 at 1.53 F and 718380031962 at 1.38 F.
+source_ids:
+- S-fef7b162778556df90193ca2bb6d62e5
+- S-8c3b312b1de351328f36d859bf321659
+- S-de575a2f95925c8aa3f163b6032f9f77
+independent: false
+limitations:
+- The integer results assume all positive starts below F reach one and use the fully
+  closed 128-step prefix enumeration at that floor.
+- The arithmetic control is provably nonintegral. No integer period has been eliminated
+  by this round.
+- The two numerical implementations are checks of one derivation, not independent
+  mathematical research.
+premise_claim_ids:
+- C-2fec5032cc6c54579a582cfca4c2595d
+- C-a0326bf37e315ec4a4de457a76da91cd
+claim_ids:
+- C-008f5dad9b0f539aab7c04c23fbdecff

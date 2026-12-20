@@ -1,0 +1,46 @@
+id: C-38ae6dc328a25e288e4500eaa5a2f98b
+class: derived_inference
+statement: At F=2075 times 2^60, assuming verification below F and the complete 128-step
+  prefix cover, the candidate with Q=930159797213 requires more than 25687000000 changes
+  in the phase-ordered octave labels, counting the wrap.
+uncertainty: medium
+evidence_ids:
+- E-c27c0ddca6375557923546da9e6a4f49
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps,
+        P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory
+        with integer-only height restrictions.
+      - For integer conclusions only, assume every start below F reaches one and the
+        128-step prefix test closes with surplus threshold 0.541.
+    observed: {}
+  outcome:
+    name: Jump accounting
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F=2075 times 2^60, assuming verification below F and the complete 128-step
+        prefix cover, the candidate with Q=930159797213 requires more than 25687000000
+        changes in the phase-ordered octave labels, counting the wrap.
+  provenance:
+    evidence_ids:
+    - E-c27c0ddca6375557923546da9e6a4f49
+    source_ids:
+    - S-fef7b162778556df90193ca2bb6d62e5
+    - S-8c3b312b1de351328f36d859bf321659
+    derivation:
+      kind: calculated
+      method: Jump accounting
+      inputs:
+      - A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps,
+        P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory
+        with integer-only height restrictions.
+      - For integer conclusions only, assume every start below F reaches one and the
+        128-step prefix test closes with surplus threshold 0.541.
+edition:
+  submission_id: RUN-73af6053aaef4b499a297c2dc71e13fd
+  number: 1
