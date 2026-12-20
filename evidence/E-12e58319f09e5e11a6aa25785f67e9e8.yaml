@@ -1,0 +1,19 @@
+id: E-12e58319f09e5e11a6aa25785f67e9e8
+kind: derivation
+summary: The depth-9 ancestor check with an exact dyadic interval excluded all 15148
+  eligible level-17 prefixes across the 512 disjoint parts. The search visited 38440388195
+  distinct tree nodes including its shared trunk, with maximum depth 86 below the
+  cutoff 128. All three selected parts and both earlier 0.650 tests reproduced every
+  level count using independent dyadic and ternary recurrences. Positive mean surplus
+  would give a start satisfying every prefix test, contradicting closure.
+source_ids:
+- S-a0495b7085f55ef18ce858beb8f9e284
+independent: false
+limitations:
+- Specific verification floor. Every shard of the main implementation was checked
+  for closure. A second implementation checked three of the 512 parts. Milfoil checks
+  the ranking and local safeguards, not the C++ proof. No assertion on existence of
+  cycles.
+premise_claim_ids: []
+claim_ids:
+- C-64659683fd0f5291a4d4e801950f0920

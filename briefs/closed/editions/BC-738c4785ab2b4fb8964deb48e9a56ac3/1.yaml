@@ -1,0 +1,80 @@
+schema_version: '1.3'
+id: BC-738c4785ab2b4fb8964deb48e9a56ac3
+submission_id: RUN-738c4785ab2b4fb8964deb48e9a56ac3
+input_method: source_material
+submission_sha256: 6f37649f9083295f7db885314819099012d5903f4b19ca2dcb2fcaff4f169748
+completed_at: '2026-12-20T22:37:25.723566Z'
+claim_dispositions:
+- candidate_id: c-sharded
+  disposition: created
+  claim_id: C-64659683fd0f5291a4d4e801950f0920
+  reason: The finite partition covers every eligible prefix with outward arithmetic
+    and guarded bounds. The stated result is restricted to that floor.
+created:
+  claims:
+  - claims/C-64659683fd0f5291a4d4e801950f0920.yaml
+  evidence:
+  - evidence/E-12e58319f09e5e11a6aa25785f67e9e8.yaml
+  sources:
+  - sources/S-a0495b7085f55ef18ce858beb8f9e284.yaml
+  - sources/S-b52f032e01d25e24b73c01385c7b1b6f.yaml
+  graph: []
+  questions:
+  - questions/Q-bad3d0c61f2e59e4a8ea64a62f2b37a6.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-64659683fd0f5291a4d4e801950f0920.yaml
+- evidence/E-12e58319f09e5e11a6aa25785f67e9e8.yaml
+- questions/Q-bad3d0c61f2e59e4a8ea64a62f2b37a6.yaml
+- sources/S-a0495b7085f55ef18ce858beb8f9e284.yaml
+- sources/S-b52f032e01d25e24b73c01385c7b1b6f.yaml
+connection_review:
+- considered_claim_ids:
+  - C-cc64be8b855a5bf0bfc81c8c92c23e36
+  - C-a8b464aae30d54c5ade3a1f048127440
+  outcome: no_justified_connection
+  reason: The stronger bound here covers only the lower floor in the two-floor claim,
+    and the earlier open paths omitted the dyadic requirement. This certificate is
+    independently derived and neither entails nor contradicts the full prior two-floor
+    proposition.
+  candidate_id: c-sharded
+follow_up_gaps: []
+counts:
+  created_claims: 1
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 0
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 24e969447eb902e5982381a3f04f5c445d155a456181166ccf04a365ccedadfc
+model_decisions_sha256: 521d5c4d943af889b36cfbd14d3c4c4da930f3881eab167c4dce4f7c81514636
+admission_decisions:
+  claims:
+    c-sharded:
+      action: accept
+      reason: The finite partition covers every eligible prefix with outward arithmetic
+        and guarded bounds. The stated result is restricted to that floor.
+  connection_review:
+    c-sharded:
+      considered_claim_ids:
+      - C-cc64be8b855a5bf0bfc81c8c92c23e36
+      - C-a8b464aae30d54c5ade3a1f048127440
+      outcome: no_justified_connection
+      reason: The stronger bound here covers only the lower floor in the two-floor
+        claim, and the earlier open paths omitted the dyadic requirement. This certificate
+        is independently derived and neither entails nor contradicts the full prior
+        two-floor proposition.
+  follow_up_gaps: []
+edition: 1
