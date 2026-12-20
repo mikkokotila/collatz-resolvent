@@ -1,0 +1,37 @@
+id: C-6ddb3bacd6055871bbcbbf70aca30752
+class: derived_inference
+statement: Milfoil solver evaluation under If start = low + 2^128 times high, start
+  lies in [0,2^75) and low in [0,2^128), integer high must be zero. reported hilimb
+  z3=supported.
+uncertainty: medium
+evidence_ids:
+- E-4ad117396a625bb0b6c34ff8ee029c99
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - If start = low + 2^128 times high, start lies in [0,2^75) and low in [0,2^128),
+        integer high must be zero.
+    observed: {}
+  outcome:
+    name: Milfoil solver evaluation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: hilimb z3=supported
+  provenance:
+    evidence_ids:
+    - E-4ad117396a625bb0b6c34ff8ee029c99
+    source_ids:
+    - S-277fa6e7286c5f6984f729fc7206ba09
+    derivation:
+      kind: calculated
+      method: Milfoil solver evaluation
+      inputs:
+      - hilimb = If start = low + 2^128 times high, start lies in [0,2^75) and low
+        in [0,2^128), integer high must be zero.
+edition:
+  submission_id: RUN-beb1bc35cd5afb86dec2bd47c90ccb77
+  number: 1
