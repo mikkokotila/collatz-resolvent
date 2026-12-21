@@ -1,0 +1,44 @@
+id: C-592555a94aa85ada8be6a7e44cb9c873
+statement: For P=2K,Q=K and F=Σ_{j<K}(4Z/3)^j, a=d=0,m=1, rank t=1, D_H=1 and E=K
+  meet the bound exactly.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dac4abcd198f54e5b3a76ecbfdb91173
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. D=2^P−3^Q>0, δ=P−λQ,
+        u=2^(δ/K), K≥1 integral. In R=Z[1/6] take nonzero F=Σ f_j Z^j of degree <K,
+        T=Z^K−u^(−K), A=gcd(T,F) monic, H=T/A, J=F/A, t=deg H, D_H=2^(Pt/K)|H(1)|.
+        Assume D divides m F(1) over R, m positive integral, h=gcd(m,D_H). Take rational
+        a,d below or equal to all v₂(f_j)−Pj/K and v₃(f_j)+Qj/K respectively on the
+        support. Write b_j=2^(−a)3^(−d)u^(−j) f_j and E=Σ|b_j|².
+      - K≥2. Algebraic sharpness example, without primitivity.
+    observed: {}
+  outcome:
+    name: Equality at rank one
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For P=2K,Q=K and F=Σ_{j<K}(4Z/3)^j, a=d=0,m=1, rank t=1, D_H=1 and E=K
+        meet the bound exactly.
+  provenance:
+    evidence_ids:
+    - E-dac4abcd198f54e5b3a76ecbfdb91173
+    source_ids:
+    - S-8ec80317a6bc549f979ef27d3d0e0cef
+    - S-da389455328e5d3b81335b34a2606da9
+    derivation:
+      kind: calculated
+      method: Equality at rank one
+      inputs:
+      - K≥2. Algebraic sharpness example, without primitivity.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

@@ -1,0 +1,41 @@
+id: C-37e430bb93d659efad148b479f7ed22a
+statement: For c=C the integral lift satisfies max|z_i|≤6K C max|R_i|/(1−2^(−δ)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-033abda46422575eb674038031f93ac6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. D=2^P−3^Q>0, δ=P−λQ,
+        u=2^(δ/K), K≥1 integral. In R=Z[1/6] take nonzero F=Σ f_j Z^j of degree <K,
+        T=Z^K−u^(−K), A=gcd(T,F) monic, H=T/A, J=F/A, t=deg H, D_H=2^(Pt/K)|H(1)|.
+        Assume D divides m F(1) over R, m positive integral, h=gcd(m,D_H). Take rational
+        a,d below or equal to all v₂(f_j)−Pj/K and v₃(f_j)+Qj/K respectively on the
+        support. Write b_j=2^(−a)3^(−d)u^(−j) f_j and E=Σ|b_j|².
+      - L_i,s_i,R_i,C as in the integer image.
+    observed: {}
+  outcome:
+    name: Control independent of the original path
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For c=C the integral lift satisfies max|z_i|≤6K C max|R_i|/(1−2^(−δ)).
+  provenance:
+    evidence_ids:
+    - E-033abda46422575eb674038031f93ac6
+    source_ids:
+    - S-7c5625b9a30a5bfdb0db9e4e6dbac4cd
+    derivation:
+      kind: calculated
+      method: Control independent of the original path
+      inputs:
+      - L_i,s_i,R_i,C as in the integer image.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

@@ -1,0 +1,46 @@
+id: C-ad29fb67374352bcb7465cb1772de9a9
+statement: At absolute error ≤Q^(−ε) in every entry of the raw signal, a real Fourier
+  approximation requires ≥Q^(min(2ε,1/5.116201)−o(1)) frequencies. If g=1 the exponent
+  is min(2ε,1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dcee6bb226d85c3c95cbfe0b4e66a7ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational
+        odd cycle with common denominator q prime to six, minimum M, δ=P−λQ>0. Use
+        K dates p_i=floor(iQ/K) in odd time with any origin, 2≤K≤Q, X_i=x_{p_i}, preceding
+        division totals A_i, B*=max sampled X, W=B*/M, w=ceil(Q/K). E_i=Σ_{j<p_i}
+        log(1+1/(3x_j)), g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))).
+      - Integer cycles, K comparable to Q/log Q, W polynomial in Q, fixed ε>0.
+    observed: {}
+  outcome:
+    name: Accuracy versus frequency count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At absolute error ≤Q^(−ε) in every entry of the raw signal, a real Fourier
+        approximation requires ≥Q^(min(2ε,1/5.116201)−o(1)) frequencies. If g=1 the
+        exponent is min(2ε,1).
+  provenance:
+    evidence_ids:
+    - E-dcee6bb226d85c3c95cbfe0b4e66a7ee
+    source_ids:
+    - S-40456d1595fd50ee92e73d389f0fa087
+    - S-ece80dda3eab5fee8277930ab36cb663
+    - S-661b6bedc86b579fa7f0a3ed7bbf547b
+    derivation:
+      kind: calculated
+      method: Accuracy versus frequency count
+      inputs:
+      - Integer cycles, K comparable to Q/log Q, W polynomial in Q, fixed ε>0.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

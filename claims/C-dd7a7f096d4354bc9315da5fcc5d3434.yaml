@@ -1,0 +1,46 @@
+id: C-dd7a7f096d4354bc9315da5fcc5d3434
+statement: At least m−L/log d independent integral coefficient vectors with |c_i|<d
+  annihilate the sampled sums at all cuts and every corresponding weighted gap intercept.
+  Intermediate digit sums can simultaneously be kept below 4dF√(m ln(4Q)) at o(1)
+  extra bit cost for polynomial d,Y.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c9a7eeba5ad455a0b6d90c41c83aadfe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of Q odd steps. Write T=log Q, M=min x, B=max x, δ=P−λQ and H₀=λ log
+        λ−β log β.
+      - Use the preceding entropy bound L, shared schedule and affine gap equations.
+        Intercepts are weighted by b_i at the start of the gap.
+    observed: {}
+  outcome:
+    name: A simultaneous kernel
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At least m−L/log d independent integral coefficient vectors with |c_i|<d
+        annihilate the sampled sums at all cuts and every corresponding weighted gap
+        intercept. Intermediate digit sums can simultaneously be kept below 4dF√(m
+        ln(4Q)) at o(1) extra bit cost for polynomial d,Y.
+  provenance:
+    evidence_ids:
+    - E-c9a7eeba5ad455a0b6d90c41c83aadfe
+    source_ids:
+    - S-24129a8b7a8b5eabb0d660dc3d8f70c8
+    derivation:
+      kind: calculated
+      method: A simultaneous kernel
+      inputs:
+      - Use the preceding entropy bound L, shared schedule and affine gap equations.
+        Intercepts are weighted by b_i at the start of the gap.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

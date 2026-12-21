@@ -1,0 +1,47 @@
+id: C-afabc135968a58b6857c3fd4c7c2faa6
+statement: If selected heights are ≤2^N with one satisfying log x_i=N, all intervening
+  departures have log at least ε N, and weights prime to three have log magnitude
+  o(N), their sum cannot be cancelled by an integer discrepancy of size ≤2^((1−ε′)N).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d723e6e2866551379eae11cc1d6f693e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider L distinct positive
+        odd integer departures with a_j≥1 and L+log x₀=O(N), N→∞, with arrival x_L
+        allowed to repeat. H_i=log x_i, d_i=H_i−min_{i≤j<L}H_j, U_i=2^(A_L−A_i)3^(i−L),
+        A_i preceding division counts. For a fixed finite prime set S containing 2,3
+        write s(x) for log of the S-part of |x|, h=log x_L−s(x_L).
+      - Here N=log max selected height and ε,ε′>0 are fixed. Take the interval from
+        first to last selected departure inclusive. Fixed number of selected terms.
+    observed: {}
+  outcome:
+    name: Separation on a high interval
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If selected heights are ≤2^N with one satisfying log x_i=N, all intervening
+        departures have log at least ε N, and weights prime to three have log magnitude
+        o(N), their sum cannot be cancelled by an integer discrepancy of size ≤2^((1−ε′)N).
+  provenance:
+    evidence_ids:
+    - E-d723e6e2866551379eae11cc1d6f693e
+    source_ids:
+    - S-8212660291135448967bdda110343977
+    - S-6ebc4093acdb5966ac5932f171257ee3
+    derivation:
+      kind: calculated
+      method: Separation on a high interval
+      inputs:
+      - Here N=log max selected height and ε,ε′>0 are fixed. Take the interval from
+        first to last selected departure inclusive. Fixed number of selected terms.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

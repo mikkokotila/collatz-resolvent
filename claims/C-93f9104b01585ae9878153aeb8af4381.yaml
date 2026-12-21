@@ -1,0 +1,48 @@
+id: C-93f9104b01585ae9878153aeb8af4381
+statement: Use L_i=floor(Pi/K), s_i=floor(Qi/K), R_i=2^(−floor a−L_i)3^(−floor d+s_{i+1}−floor(Q/K))
+  f_i. These R_i are integers with |b_i|/3≤|R_i|≤36|b_i|. The cyclic solution of 2^(ΔL_i)z_{i+1}−3^(Δs_i)z_i=cR_i
+  is integral iff C|c, where C=D/gcd(D,num F(1)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-04d2ff5518c35a3ca9449e528d863cc0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. D=2^P−3^Q>0, δ=P−λQ,
+        u=2^(δ/K), K≥1 integral. In R=Z[1/6] take nonzero F=Σ f_j Z^j of degree <K,
+        T=Z^K−u^(−K), A=gcd(T,F) monic, H=T/A, J=F/A, t=deg H, D_H=2^(Pt/K)|H(1)|.
+        Assume D divides m F(1) over R, m positive integral, h=gcd(m,D_H). Take rational
+        a,d below or equal to all v₂(f_j)−Pj/K and v₃(f_j)+Qj/K respectively on the
+        support. Write b_j=2^(−a)3^(−d)u^(−j) f_j and E=Σ|b_j|².
+      - Δ denotes forward difference. Use the reduced numerator, including zero. c
+        is an integer.
+    observed: {}
+  outcome:
+    name: Integer image and minimal multiplier
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use L_i=floor(Pi/K), s_i=floor(Qi/K), R_i=2^(−floor a−L_i)3^(−floor d+s_{i+1}−floor(Q/K))
+        f_i. These R_i are integers with |b_i|/3≤|R_i|≤36|b_i|. The cyclic solution
+        of 2^(ΔL_i)z_{i+1}−3^(Δs_i)z_i=cR_i is integral iff C|c, where C=D/gcd(D,num
+        F(1)).
+  provenance:
+    evidence_ids:
+    - E-04d2ff5518c35a3ca9449e528d863cc0
+    source_ids:
+    - S-7c5625b9a30a5bfdb0db9e4e6dbac4cd
+    derivation:
+      kind: calculated
+      method: Integer image and minimal multiplier
+      inputs:
+      - Δ denotes forward difference. Use the reduced numerator, including zero. c
+        is an integer.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

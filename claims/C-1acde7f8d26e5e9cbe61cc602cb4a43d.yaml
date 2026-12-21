@@ -1,0 +1,44 @@
+id: C-1acde7f8d26e5e9cbe61cc602cb4a43d
+statement: For s>0 with sB*>1/2, R_s²=Σ(B*/X_i)² dist(sX_i,Z)², T*²=Σ(2^E_{i+1}−2^E_i)²,
+  one has s B* T*+2^(1+δ) R_s ≥ √(K/t)/(3·2^(δ+Ψ)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f5fa04b6126257158d55900eee0707fc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational
+        odd cycle with common denominator q prime to six, minimum M, δ=P−λQ>0. Use
+        K dates p_i=floor(iQ/K) in odd time with any origin, 2≤K≤Q, X_i=x_{p_i}, preceding
+        division totals A_i, B*=max sampled X, W=B*/M, w=ceil(Q/K). E_i=Σ_{j<p_i}
+        log(1+1/(3x_j)), g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))).
+      - t is the Fourier rank of the normalized differences in scale.md §1 with nearest
+        integers to sX_i. The statement also applies to rational cycles.
+    observed: {}
+  outcome:
+    name: A joint restriction at every real scale
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For s>0 with sB*>1/2, R_s²=Σ(B*/X_i)² dist(sX_i,Z)², T*²=Σ(2^E_{i+1}−2^E_i)²,
+        one has s B* T*+2^(1+δ) R_s ≥ √(K/t)/(3·2^(δ+Ψ)).
+  provenance:
+    evidence_ids:
+    - E-f5fa04b6126257158d55900eee0707fc
+    source_ids:
+    - S-0a657ca5d2e55fb88e4626fab73e2899
+    derivation:
+      kind: calculated
+      method: A joint restriction at every real scale
+      inputs:
+      - t is the Fourier rank of the normalized differences in scale.md §1 with nearest
+        integers to sX_i. The statement also applies to rational cycles.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

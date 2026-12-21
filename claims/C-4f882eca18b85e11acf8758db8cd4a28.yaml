@@ -1,0 +1,50 @@
+id: C-4f882eca18b85e11acf8758db8cd4a28
+statement: log G/(r+1)≤log((w+12C₀)W)+2δ+½log t+Ψ+log h/t, with h=gcd(q/gcd(q,L),D_H).
+  No factor G enters h.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2e75f53958d15bbba2d418928524cd36
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational
+        odd cycle with common denominator q prime to six, minimum M, δ=P−λQ>0. Use
+        K dates p_i=floor(iQ/K) in odd time with any origin, 2≤K≤Q, X_i=x_{p_i}, preceding
+        division totals A_i, B*=max sampled X, W=B*/M, w=ceil(Q/K). E_i=Σ_{j<p_i}
+        log(1+1/(3x_j)), g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))).
+      - G≥2 coprime to q, some sampled residue repeats. Each sampled residue modulo
+        G has a representation by integral combinations of r generators of absolute
+        coefficient sum ≤C₀, C₀≥1. Choose the same representation for equal residues.
+        Use t,D_H from the normalized cyclic differences of the constructed y_i in
+        scale.md.
+    observed: {}
+  outcome:
+    name: Finite generator bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: log G/(r+1)≤log((w+12C₀)W)+2δ+½log t+Ψ+log h/t, with h=gcd(q/gcd(q,L),D_H).
+        No factor G enters h.
+  provenance:
+    evidence_ids:
+    - E-2e75f53958d15bbba2d418928524cd36
+    source_ids:
+    - S-0a657ca5d2e55fb88e4626fab73e2899
+    derivation:
+      kind: calculated
+      method: Finite generator bound
+      inputs:
+      - G≥2 coprime to q, some sampled residue repeats. Each sampled residue modulo
+        G has a representation by integral combinations of r generators of absolute
+        coefficient sum ≤C₀, C₀≥1. Choose the same representation for equal residues.
+        Use t,D_H from the normalized cyclic differences of the constructed y_i in
+        scale.md.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

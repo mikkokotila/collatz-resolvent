@@ -1,0 +1,42 @@
+id: C-b4b2072ca1d050fbba3204713d84f22b
+statement: For J<K occupied residues take one generator per class. Then log G/(J+1)≤log
+  W+½ log K+O(log log Q), without the earlier upper cap on G or a gcd loss.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-10ff0326813651b1bec514a64969c4f3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational
+        odd cycle with common denominator q prime to six, minimum M, δ=P−λQ>0. Use
+        K dates p_i=floor(iQ/K) in odd time with any origin, 2≤K≤Q, X_i=x_{p_i}, preceding
+        division totals A_i, B*=max sampled X, W=B*/M, w=ceil(Q/K). E_i=Σ_{j<p_i}
+        log(1+1/(3x_j)), g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))).
+      - Integer cycles with K comparable to Q/log Q, arbitrary modulus G≥2.
+    observed: {}
+  outcome:
+    name: All moduli with a repeated class
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For J<K occupied residues take one generator per class. Then log G/(J+1)≤log
+        W+½ log K+O(log log Q), without the earlier upper cap on G or a gcd loss.
+  provenance:
+    evidence_ids:
+    - E-10ff0326813651b1bec514a64969c4f3
+    source_ids:
+    - S-0a657ca5d2e55fb88e4626fab73e2899
+    derivation:
+      kind: calculated
+      method: All moduli with a repeated class
+      inputs:
+      - Integer cycles with K comparable to Q/log Q, arbitrary modulus G≥2.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

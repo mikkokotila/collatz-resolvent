@@ -1,0 +1,47 @@
+id: C-f3e3a0efd37b59fea6a570394d060377
+statement: When G−min(H_i−b_i)=o(N) the charge falls to F≤e+h+o(N).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f9c732dc14ff5aca83e3dc4eff011001
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider L distinct positive
+        odd integer departures with a_j≥1 and L+log x₀=O(N), N→∞, with arrival x_L
+        allowed to repeat. H_i=log x_i, d_i=H_i−min_{i≤j<L}H_j, U_i=2^(A_L−A_i)3^(i−L),
+        A_i preceding division counts. For a fixed finite prime set S containing 2,3
+        write s(x) for log of the S-part of |x|, h=log x_L−s(x_L). Select at most
+        fixed k distinct dates i<L. Take nonzero bounded integral c_i prime to three,
+        offsets 0≤b_i≤H_i integral, shift z integral of O(N) bits. Z=Σ c_i floor(x_i/2^b_i)+z.
+        Write e=max(log(1+|z|),max(d_i−b_i)), G=max(H_i−b_i), F=s(Z) if Z≠0 and F=G
+        otherwise.
+      - Equal retained log heights on the linear scale, for example leading blocks
+        of the same length.
+    observed: {}
+  outcome:
+    name: Paying for a shared endpoint once
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: When G−min(H_i−b_i)=o(N) the charge falls to F≤e+h+o(N).
+  provenance:
+    evidence_ids:
+    - E-f9c732dc14ff5aca83e3dc4eff011001
+    source_ids:
+    - S-92376640909652f6872d03915d7572d5
+    - S-6ebc4093acdb5966ac5932f171257ee3
+    derivation:
+      kind: calculated
+      method: Paying for a shared endpoint once
+      inputs:
+      - Equal retained log heights on the linear scale, for example leading blocks
+        of the same length.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

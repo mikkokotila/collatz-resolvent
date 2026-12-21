@@ -1,0 +1,41 @@
+id: C-543687808659505cb76eeab8b8024c71
+statement: For each i<L, 0≤U_i x_L−x_i≤2^(d_i+O(log(2N))). The division total is O(N).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f538639584345896a8ce495bd7944032
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider L distinct positive
+        odd integer departures with a_j≥1 and L+log x₀=O(N), N→∞, with arrival x_L
+        allowed to repeat. H_i=log x_i, d_i=H_i−min_{i≤j<L}H_j, U_i=2^(A_L−A_i)3^(i−L),
+        A_i preceding division counts. For a fixed finite prime set S containing 2,3
+        write s(x) for log of the S-part of |x|, h=log x_L−s(x_L).
+      - The last arrival is omitted from the minimum.
+    observed: {}
+  outcome:
+    name: Approximation by the terminal state
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each i<L, 0≤U_i x_L−x_i≤2^(d_i+O(log(2N))). The division total is
+        O(N).
+  provenance:
+    evidence_ids:
+    - E-f538639584345896a8ce495bd7944032
+    source_ids:
+    - S-92376640909652f6872d03915d7572d5
+    derivation:
+      kind: calculated
+      method: Approximation by the terminal state
+      inputs:
+      - The last arrival is omitted from the minimum.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

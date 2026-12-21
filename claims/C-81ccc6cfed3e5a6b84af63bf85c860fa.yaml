@@ -1,0 +1,50 @@
+id: C-81ccc6cfed3e5a6b84af63bf85c860fa
+statement: Let C_out be the largest divisor of C outside any fixed finite set S containing
+  2 and 3. Then log C_out+log max|b|≥λ Q/K−o(log Q), regardless of the initial height,
+  phase assignment or original cuts.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c499148c696d56c7a778809d1230372b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. D=2^P−3^Q>0, δ=P−λQ,
+        u=2^(δ/K), K≥1 integral. In R=Z[1/6] take nonzero F=Σ f_j Z^j of degree <K,
+        T=Z^K−u^(−K), A=gcd(T,F) monic, H=T/A, J=F/A, t=deg H, D_H=2^(Pt/K)|H(1)|.
+        Assume D divides m F(1) over R, m positive integral, h=gcd(m,D_H). Take rational
+        a,d below or equal to all v₂(f_j)−Pj/K and v₃(f_j)+Qj/K respectively on the
+        support. Write b_j=2^(−a)3^(−d)u^(−j) f_j and E=Σ|b_j|².
+      - C as in the integer image. K comparable to Q/log Q, δ=O(log Q). Uniform but
+        ineffective.
+    observed: {}
+  outcome:
+    name: Maximum after the lift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Let C_out be the largest divisor of C outside any fixed finite set S containing
+        2 and 3. Then log C_out+log max|b|≥λ Q/K−o(log Q), regardless of the initial
+        height, phase assignment or original cuts.
+  provenance:
+    evidence_ids:
+    - E-c499148c696d56c7a778809d1230372b
+    source_ids:
+    - S-7c5625b9a30a5bfdb0db9e4e6dbac4cd
+    - S-a3430ac81fb05aa983858d09145dbc2c
+    - S-e3486e1d156958bb8c8782840fc57cb9
+    - S-661b6bedc86b579fa7f0a3ed7bbf547b
+    derivation:
+      kind: calculated
+      method: Maximum after the lift
+      inputs:
+      - C as in the integer image. K comparable to Q/log Q, δ=O(log Q). Uniform but
+        ineffective.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

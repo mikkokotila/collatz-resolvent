@@ -1,0 +1,47 @@
+id: C-f09d1f33f9b05ddfa9ceeb97345f3555
+statement: For s nonzero b entries, log max|b|≥P/K−½log s+½log(K/t)−Ψ−log(h)/t. At
+  K comparable to Q/log Q up to (H₀+o(1))Q/log Q and log h=o(K/g) this forces max|b|≥Q^(λ/H₀−1/2−o(1))√(K/t).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-16f6f469b0f35fadb2ff62ef70286501
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. D=2^P−3^Q>0, δ=P−λQ,
+        u=2^(δ/K), K≥1 integral. In R=Z[1/6] take nonzero F=Σ f_j Z^j of degree <K,
+        T=Z^K−u^(−K), A=gcd(T,F) monic, H=T/A, J=F/A, t=deg H, D_H=2^(Pt/K)|H(1)|.
+        Assume D divides m F(1) over R, m positive integral, h=gcd(m,D_H). Take rational
+        a,d below or equal to all v₂(f_j)−Pj/K and v₃(f_j)+Qj/K respectively on the
+        support. Write b_j=2^(−a)3^(−d)u^(−j) f_j and E=Σ|b_j|².
+      - g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))), H₀=λ log λ−β log β. The asymptotic
+        statement uses δ=O(log Q).
+    observed: {}
+  outcome:
+    name: Consequence at logarithmic spacing
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For s nonzero b entries, log max|b|≥P/K−½log s+½log(K/t)−Ψ−log(h)/t. At
+        K comparable to Q/log Q up to (H₀+o(1))Q/log Q and log h=o(K/g) this forces
+        max|b|≥Q^(λ/H₀−1/2−o(1))√(K/t).
+  provenance:
+    evidence_ids:
+    - E-16f6f469b0f35fadb2ff62ef70286501
+    source_ids:
+    - S-8ec80317a6bc549f979ef27d3d0e0cef
+    - S-661b6bedc86b579fa7f0a3ed7bbf547b
+    derivation:
+      kind: calculated
+      method: Consequence at logarithmic spacing
+      inputs:
+      - g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))), H₀=λ log λ−β log β. The asymptotic
+        statement uses δ=O(log Q).
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

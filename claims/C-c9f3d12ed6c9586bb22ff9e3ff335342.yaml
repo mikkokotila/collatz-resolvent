@@ -1,0 +1,50 @@
+id: C-c9f3d12ed6c9586bb22ff9e3ff335342
+statement: There are 1≤L≤G^(r/(r+1)) and z_i≡L X_i modulo G, equal on identical residues
+  and |z_i|≤2 C₀ G^(r/(r+1)). For y_i=(L X_i−z_i)/G the cyclic affine differences
+  2^(A_{i+1}−A_i)y_{i+1}−3^(p_{i+1}−p_i)y_i are integers. The y_i have denominators
+  dividing q/gcd(q,L) and are not all zero.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-775be1c86da8507b92f547c09d5b3051
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational
+        odd cycle with common denominator q prime to six, minimum M, δ=P−λQ>0. Use
+        K dates p_i=floor(iQ/K) in odd time with any origin, 2≤K≤Q, X_i=x_{p_i}, preceding
+        division totals A_i, B*=max sampled X, W=B*/M, w=ceil(Q/K). E_i=Σ_{j<p_i}
+        log(1+1/(3x_j)), g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))).
+      - G≥2 coprime to q, some sampled residue repeats. Each sampled residue modulo
+        G has a representation by integral combinations of r generators of absolute
+        coefficient sum ≤C₀, C₀≥1. Choose the same representation for equal residues.
+    observed: {}
+  outcome:
+    name: Simultaneous compression of generators
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: There are 1≤L≤G^(r/(r+1)) and z_i≡L X_i modulo G, equal on identical residues
+        and |z_i|≤2 C₀ G^(r/(r+1)). For y_i=(L X_i−z_i)/G the cyclic affine differences
+        2^(A_{i+1}−A_i)y_{i+1}−3^(p_{i+1}−p_i)y_i are integers. The y_i have denominators
+        dividing q/gcd(q,L) and are not all zero.
+  provenance:
+    evidence_ids:
+    - E-775be1c86da8507b92f547c09d5b3051
+    source_ids:
+    - S-0a657ca5d2e55fb88e4626fab73e2899
+    derivation:
+      kind: calculated
+      method: Simultaneous compression of generators
+      inputs:
+      - G≥2 coprime to q, some sampled residue repeats. Each sampled residue modulo
+        G has a representation by integral combinations of r generators of absolute
+        coefficient sum ≤C₀, C₀≥1. Choose the same representation for equal residues.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1
