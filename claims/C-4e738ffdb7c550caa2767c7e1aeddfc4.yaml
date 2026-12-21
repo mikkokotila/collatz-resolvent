@@ -1,0 +1,42 @@
+id: C-4e738ffdb7c550caa2767c7e1aeddfc4
+statement: For H≥1 and odd indicator o, take weight w=o(F/x−c) at shortcut input x.
+  Let S_j sum j consecutive weights, C=−min S_j on 0≤j<H, D=(min S_j on 1≤j≤H)_+,
+  R=(−C−S_H)_+. With b=x/G(x), U=3F ln b−C, slack σ=ln(2G(Tx)/(3^o G(x))) and η=o(F/x−3F
+  ln(1+1/(3x))), D=U(Tx)−U(x)−co+3Fσ+η+R.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4c470c3a566a5b4a95d757737fa70ea8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Any finite positive shortcut path or set of departures. G(x) is the maximum
+        gain 3^r/2^h of a positive arrival including the empty one. Here F>0 is a
+        weight scale, without assuming nonconvergence.
+      - Any shortcut horizon H≥1 and real slope c. Write o=x modulo two.
+    observed: {}
+  outcome:
+    name: Boundary identity
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For H≥1 and odd indicator o, take weight w=o(F/x−c) at shortcut input
+        x. Let S_j sum j consecutive weights, C=−min S_j on 0≤j<H, D=(min S_j on 1≤j≤H)_+,
+        R=(−C−S_H)_+. With b=x/G(x), U=3F ln b−C, slack σ=ln(2G(Tx)/(3^o G(x))) and
+        η=o(F/x−3F ln(1+1/(3x))), D=U(Tx)−U(x)−co+3Fσ+η+R.
+  provenance:
+    evidence_ids:
+    - E-4c470c3a566a5b4a95d757737fa70ea8
+    source_ids:
+    - S-94e11049c9465a23b335ca299c25168c
+    derivation:
+      kind: calculated
+      method: Boundary identity
+      inputs:
+      - Any shortcut horizon H≥1 and real slope c. Write o=x modulo two.
+edition:
+  submission_id: RUN-c0e10f04b82e70e38612775845c74a36
+  number: 1

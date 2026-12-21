@@ -1,0 +1,37 @@
+id: C-6536c3b49092533492ac771cfada5967
+class: derived_inference
+statement: Milfoil solver evaluation under If the total delay is below a common cap,
+  discarding the cap plus 14 terminal positions keeps synchronization internal. reported
+  synchronize z3=supported.
+uncertainty: medium
+evidence_ids:
+- E-3550aab702435948a59a4e77d6bc62aa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - If the total delay is below a common cap, discarding the cap plus 14 terminal
+        positions keeps synchronization internal.
+    observed: {}
+  outcome:
+    name: Milfoil solver evaluation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: synchronize z3=supported
+  provenance:
+    evidence_ids:
+    - E-3550aab702435948a59a4e77d6bc62aa
+    source_ids:
+    - S-14ed1f31333659579b2e1c7d2d2140ca
+    derivation:
+      kind: calculated
+      method: Milfoil solver evaluation
+      inputs:
+      - synchronize = If the total delay is below a common cap, discarding the cap
+        plus 14 terminal positions keeps synchronization internal.
+edition:
+  submission_id: RUN-c0e10f04b82e70e38612775845c74a36
+  number: 1
