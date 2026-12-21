@@ -1,0 +1,48 @@
+id: C-c671fcbf598d5404a09ef73f11f7811c
+statement: At Q=137528045312 and P=217976794617, the first integer support allowed
+  by paper 22 v4 (33A) is 466850. Its (10) with coprime canonical width at most m−2
+  gives 466851. Inequality (E1) first allows 779443.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c9738eee92105fbbadf864d9d834723c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1. Assume an ordinary nontrivial positive integer Collatz cycle of least
+        odd period Q. There is no numerical floor or width restriction. Write W=log₂(2+Q·2^P/(3(2^P−3^Q))).
+      - Fixed coprime pair. The support statistic and the Farey shift are the same
+        in all three tests. The period itself remains unexcluded by these tests.
+    observed: {}
+  outcome:
+    name: Same support on an exact period pair
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q=137528045312 and P=217976794617, the first integer support allowed
+        by paper 22 v4 (33A) is 466850. Its (10) with coprime canonical width at most
+        m−2 gives 466851. Inequality (E1) first allows 779443.
+  provenance:
+    evidence_ids:
+    - E-c9738eee92105fbbadf864d9d834723c
+    source_ids:
+    - S-c54e65e4f2ad5c57a595d3e5b9f4d2a1
+    - S-01c4ef131ccc58b09684574525063da4
+    - S-6d3bbeff1a985f239473faa49b25add1
+    - S-ff21b6c3c2cf5de08cf067a16e1e6da2
+    derivation:
+      kind: calculated
+      method: Same support on an exact period pair
+      inputs:
+      - Fixed coprime pair. The support statistic and the Farey shift are the same
+        in all three tests. The period itself remains unexcluded by these tests.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1

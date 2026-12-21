@@ -1,0 +1,44 @@
+id: C-5f640e5879f356b28b45e7c5518fe3f1
+statement: Along any unbounded sequence of nontrivial ordinary positive least odd
+  cycles, for any shifts including integral slopes, m_K(H+log(2Q))/Q tends to infinity.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2a6e63d445485cb3a693822cb225d6a2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1. Assume an ordinary nontrivial positive integer Collatz cycle of least
+        odd period Q. There is no numerical floor or width restriction. Write W=log₂(2+Q·2^P/(3(2^P−3^Q))).
+      - The count is nonzero since a shift-invariant valuation word would repeat the
+        trace.
+    observed: {}
+  outcome:
+    name: Global support and height
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Along any unbounded sequence of nontrivial ordinary positive least odd
+        cycles, for any shifts including integral slopes, m_K(H+log(2Q))/Q tends to
+        infinity.
+  provenance:
+    evidence_ids:
+    - E-2a6e63d445485cb3a693822cb225d6a2
+    source_ids:
+    - S-480a22f3916a54118bd36108bf39d535
+    derivation:
+      kind: calculated
+      method: Global support and height
+      inputs:
+      - The count is nonzero since a shift-invariant valuation word would repeat the
+        trace.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1

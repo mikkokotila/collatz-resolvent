@@ -1,0 +1,46 @@
+id: C-43e7f7e0747a5a12b93c0322449d64e8
+statement: Fix any b≥0 and 0<ε<1. For all sufficiently large n, any n consecutive
+  positions with at most b defects satisfy (λ−ε)n≤H+W+1, uniformly in the chosen shift,
+  period and width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a6358351af27584f950f75dd46f0b751
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1. Assume an ordinary nontrivial positive integer Collatz cycle of least
+        odd period Q. There is no numerical floor or width restriction. Write W=log₂(2+Q·2^P/(3(2^P−3^Q))).
+      - The number b is fixed before the limit and the assertion gives no explicit
+        n₀. The proof uses the elementary part of the size estimate.
+    observed: {}
+  outcome:
+    name: Bounded-defect intervals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fix any b≥0 and 0<ε<1. For all sufficiently large n, any n consecutive
+        positions with at most b defects satisfy (λ−ε)n≤H+W+1, uniformly in the chosen
+        shift, period and width.
+  provenance:
+    evidence_ids:
+    - E-a6358351af27584f950f75dd46f0b751
+    source_ids:
+    - S-480a22f3916a54118bd36108bf39d535
+    - S-025cadaa77bf5942b35cc94ac198b755
+    derivation:
+      kind: calculated
+      method: Bounded-defect intervals
+      inputs:
+      - The number b is fixed before the limit and the assertion gives no explicit
+        n₀. The proof uses the elementary part of the size estimate.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1

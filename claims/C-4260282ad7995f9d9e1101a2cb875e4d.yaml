@@ -1,0 +1,47 @@
+id: C-4260282ad7995f9d9e1101a2cb875e4d
+statement: With μ=4.116201, β=(μ+1)/(2μ+1)=0.554157087… and δ=1/(2μ+1), one has mean
+  V≫Q^β over all lifts and V_K≫max(g,Q^β g^(−δ)) individually. A uniform bound |h_i|≤C
+  transfers the corresponding estimate to the count up to the factor C.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5f51c95afceb53c0b138d8c52cfc5864
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1. Assume an ordinary nontrivial positive integer Collatz cycle of least
+        odd period Q. There is no numerical floor or width restriction. Write W=log₂(2+Q·2^P/(3(2^P−3^Q))).
+      - This exponent concerns absolute magnitude. It is not a general power bound
+        for the count.
+    observed: {}
+  outcome:
+    name: Power bound for absolute discrepancies
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With μ=4.116201, β=(μ+1)/(2μ+1)=0.554157087… and δ=1/(2μ+1), one has mean
+        V≫Q^β over all lifts and V_K≫max(g,Q^β g^(−δ)) individually. A uniform bound
+        |h_i|≤C transfers the corresponding estimate to the count up to the factor
+        C.
+  provenance:
+    evidence_ids:
+    - E-5f51c95afceb53c0b138d8c52cfc5864
+    source_ids:
+    - S-d02f3122d69a535a96beac418ec21f5b
+    - S-6d3bbeff1a985f239473faa49b25add1
+    derivation:
+      kind: calculated
+      method: Power bound for absolute discrepancies
+      inputs:
+      - This exponent concerns absolute magnitude. It is not a general power bound
+        for the count.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1
