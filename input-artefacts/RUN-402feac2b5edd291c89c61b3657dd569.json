@@ -1,0 +1,4247 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-402feac2b5edd291c89c61b3657dd569",
+  "input_method": "source_material",
+  "created_at": "2026-12-21T08:08:51.927546+00:00",
+  "researcher": "Codex literature synthesis using Canary 0.36.0",
+  "title": "Universal cycle exclusion | basins literature review",
+  "scope": "For a fixed nontrivial positive Collatz cycle, what conditional constraints follow by comparing the stated first-passage, fixed-target density and fast predecessor results? Distinguish growing cutoffs, target-dependent constants, first visit clocks and repeated laps. Where would one need a new uniform estimate?",
+  "origin": {
+    "mode": "retrospective",
+    "coverage": "partial",
+    "limitations": [
+      "Selected source material from a Canary review of a bounded local corpus. Producer grades remain in metadata. This separate synthesis uses at least medium uncertainty because passages from a single study are not independent replications. It omits machine paths, full-text files and unselected material. Audit support is source fidelity, not independent mathematical replication. The fixed-cycle lower count becomes significant after excluding sufficiently early first visits. The constants for a fixed target and the two different clocks are preserved. No contradiction with the fixed-cutoff bound follows."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The fixed-cycle lower count becomes significant after excluding sufficiently early first visits. The constants for a fixed target and the two different clocks are preserved. No contradiction with the fixed-cutoff bound follows.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Selected source material from a Canary review of a bounded local corpus. Producer grades remain in metadata. This separate synthesis uses at least medium uncertainty because passages from a single study are not independent replications. It omits machine paths, full-text files and unselected material. Audit support is source fidelity, not independent mathematical replication. The fixed-cycle lower count becomes significant after excluding sufficiently early first visits. The constants for a fixed target and the two different clocks are preserved. No contradiction with the fixed-cutoff bound follows."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-1",
+      "kind": "publication",
+      "title": "Almost all orbits of the Collatz map attain almost bounded values",
+      "uri": "https://arxiv.org/abs/1909.03562",
+      "date": null,
+      "locator": "Text SHA256 0e7eb393c6fd9a564f3fa22c8e4432288a73a789f6867ca2f9432681a05d1394. Paragraph spans indexed in the review metadata.",
+      "excerpt": "for all sufficiently large x, where #E denotes the cardinality of a",
+      "access": "inspected"
+    },
+    {
+      "id": "s-2",
+      "kind": "publication",
+      "title": "Explicit positive lower density for the Collatz conjecture v2",
+      "uri": "https://hexagonmath.org/pdf/2610.00249v2",
+      "date": null,
+      "locator": "Text SHA256 6a34013cb416513e5803c53234115f8ac2e990dbcd0c152a99cf9e56e50de84c. Paragraph spans indexed in the review metadata.",
+      "excerpt": "hexagon:2610.00249v2 For a positive integer n, define the Collatz map T (n)",
+      "access": "inspected"
+    },
+    {
+      "id": "s-3",
+      "kind": "publication",
+      "title": "Upper Bellman bounds for fast Syracuse predecessors and a puncture-resistant cycle obstruction (Version 1)",
+      "uri": "https://rstation.ai/problems/collatz/papers/347/v1",
+      "date": null,
+      "locator": "Text SHA256 cd1945ca19aef1eccf193e7dcbd61070bbde3b7ea3661c077a63c95977990a2b. Paragraph spans indexed in the review metadata.",
+      "excerpt": "Let $\\mathcal O$ be the positive odd integers, $\\alpha=\\log_2 3$, and $U(n)=(3n+1)/2^{v_2(3n+1)}$.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-1",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-2",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-3",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-4",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-5",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-6",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-7",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-8",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-9",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-10",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-11",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-12",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-13",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-14",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-15",
+      "kind": "derivation",
+      "summary": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-1",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-16",
+      "kind": "derivation",
+      "summary": "A positive Syracuse cycle returns to a root exactly once per primitive odd period L. After its first root visit, deterministic iteration therefore returns at times tau+jL. Repeated laps reuse states and cannot be inserted into the distinct-state product proof or counted as new starting integers.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-17",
+      "kind": "derivation",
+      "summary": "A positive Syracuse cycle returns to a root exactly once per primitive odd period L. After its first root visit, deterministic iteration therefore returns at times tau+jL. Repeated laps reuse states and cannot be inserted into the distinct-state product proof or counted as new starting integers.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-18",
+      "kind": "derivation",
+      "summary": "A positive Syracuse cycle returns to a root exactly once per primitive odd period L. After its first root visit, deterministic iteration therefore returns at times tau+jL. Repeated laps reuse states and cannot be inserted into the distinct-state product proof or counted as new starting integers.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-19",
+      "kind": "derivation",
+      "summary": "A positive Syracuse cycle returns to a root exactly once per primitive odd period L. After its first root visit, deterministic iteration therefore returns at times tau+jL. Repeated laps reuse states and cannot be inserted into the distinct-state product proof or counted as new starting integers.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-20",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-21",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-22",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-23",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-24",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-25",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-26",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-27",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-28",
+      "kind": "external",
+      "summary": "Theorem 3.1 and its ordinary-map consequence give a finite-scale logarithmic probability bound, uniform in X but with an error depending on cutoff h.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-29",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-30",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-31",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-32",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-33",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-34",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-35",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-36",
+      "kind": "external",
+      "summary": "Theorem 1.3 provides the timed odd-predecessor lower count. The seed argument and final proof remove the intermediate nonperiodic-target restriction. Retaining D_A symbolically avoids damaged exponential layout.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-37",
+      "kind": "external",
+      "summary": "Theorem 1(2) and the finite coordinate maximum give a bound uniform over admissible root residues for a fixed certificate and beta, expressed in X/a. Only finitely many first-visit depths are summed.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-38",
+      "kind": "external",
+      "summary": "Theorem 1(2) and the finite coordinate maximum give a bound uniform over admissible root residues for a fixed certificate and beta, expressed in X/a. Only finitely many first-visit depths are summed.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-39",
+      "kind": "external",
+      "summary": "Theorem 1(2) and the finite coordinate maximum give a bound uniform over admissible root residues for a fixed certificate and beta, expressed in X/a. Only finitely many first-visit depths are summed.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-40",
+      "kind": "external",
+      "summary": "Theorem 1(2) and the finite coordinate maximum give a bound uniform over admissible root residues for a fixed certificate and beta, expressed in X/a. Only finitely many first-visit depths are summed.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-41",
+      "kind": "external",
+      "summary": "Theorem 1(2) and the finite coordinate maximum give a bound uniform over admissible root residues for a fixed certificate and beta, expressed in X/a. Only finitely many first-visit depths are summed.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-42",
+      "kind": "external",
+      "summary": "Theorem 2 derives the lower envelope and speed ceiling for this certificate family. The statement restricts the method, not the actual speed of every orbit.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-43",
+      "kind": "external",
+      "summary": "Theorem 2 derives the lower envelope and speed ceiling for this certificate family. The statement restricts the method, not the actual speed of every orbit.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-44",
+      "kind": "external",
+      "summary": "Theorem 2 derives the lower envelope and speed ceiling for this certificate family. The statement restricts the method, not the actual speed of every orbit.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-45",
+      "kind": "external",
+      "summary": "Theorem 2 derives the lower envelope and speed ceiling for this certificate family. The statement restricts the method, not the actual speed of every orbit.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-46",
+      "kind": "external",
+      "summary": "Theorem 2 derives the lower envelope and speed ceiling for this certificate family. The statement restricts the method, not the actual speed of every orbit.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-47",
+      "kind": "external",
+      "summary": "Theorem 2 derives the lower envelope and speed ceiling for this certificate family. The statement restricts the method, not the actual speed of every orbit.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-48",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-49",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-50",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-51",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-52",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-53",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-54",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-55",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-56",
+      "kind": "external",
+      "summary": "The numerical exponent is a printed certificate report. The acquired text explains a method but does not contain the exported witnesses needed for independent replay.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-57",
+      "kind": "derivation",
+      "summary": "Every odd point of a positive cycle is the image of another odd point under U, hence is not divisible by three. Every predecessor reaching that point belongs to the cycle basin. The lower count in C3 therefore gives the basin a positive lower natural density.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2"
+      ]
+    },
+    {
+      "id": "e-58",
+      "kind": "derivation",
+      "summary": "Every odd point of a positive cycle is the image of another odd point under U, hence is not divisible by three. Every predecessor reaching that point belongs to the cycle basin. The lower count in C3 therefore gives the basin a positive lower natural density.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2"
+      ]
+    },
+    {
+      "id": "e-59",
+      "kind": "derivation",
+      "summary": "Every odd point of a positive cycle is the image of another odd point under U, hence is not divisible by three. Every predecessor reaching that point belongs to the cycle basin. The lower count in C3 therefore gives the basin a positive lower natural density.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2"
+      ]
+    },
+    {
+      "id": "e-60",
+      "kind": "derivation",
+      "summary": "Every odd point of a positive cycle is the image of another odd point under U, hence is not divisible by three. Every predecessor reaching that point belongs to the cycle basin. The lower count in C3 therefore gives the basin a positive lower natural density.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2"
+      ]
+    },
+    {
+      "id": "e-61",
+      "kind": "derivation",
+      "summary": "Every odd point of a positive cycle is the image of another odd point under U, hence is not divisible by three. Every predecessor reaching that point belongs to the cycle basin. The lower count in C3 therefore gives the basin a positive lower natural density.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2"
+      ]
+    },
+    {
+      "id": "e-62",
+      "kind": "derivation",
+      "summary": "Every odd point of a positive cycle is the image of another odd point under U, hence is not divisible by three. Every predecessor reaching that point belongs to the cycle basin. The lower count in C3 therefore gives the basin a positive lower natural density.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2"
+      ]
+    },
+    {
+      "id": "e-63",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-64",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-65",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-66",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-67",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-68",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-69",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-70",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-71",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-72",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-73",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-74",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-75",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-76",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-77",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-78",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-79",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-80",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-81",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-82",
+      "kind": "derivation",
+      "summary": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-5",
+        "c-6"
+      ]
+    },
+    {
+      "id": "e-83",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-84",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-85",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-86",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-87",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-88",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-89",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-90",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-91",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-92",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-93",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    },
+    {
+      "id": "e-94",
+      "kind": "derivation",
+      "summary": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-2",
+        "c-3",
+        "c-4"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-1",
+      "class": "observed_fact",
+      "statement": "Tao (2019; acquired v7 dated 16 July 2026, Theorem 3.1 and its ordinary-map consequence) bounds P(Colmin(Log([1,X]))>h) by K/(ln h)^eta for every h>=2 and X>=2, with absolute K,eta>0 and logarithmic sampling weighted by 1/n.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23",
+        "e-24",
+        "e-25",
+        "e-26",
+        "e-27",
+        "e-28"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Tao (2019; acquired v7 dated 16 July 2026, Theorem 3.1 and its ordinary-map consequence) bounds P(Colmin(Log([1,X]))>h) by K/(ln h)^eta for every h>=2 and X>=2, with absolute K,eta>0 and logarithmic sampling weighted by 1/n."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-20",
+            "e-21",
+            "e-22",
+            "e-23",
+            "e-24",
+            "e-25",
+            "e-26",
+            "e-27",
+            "e-28"
+          ],
+          "source_ids": [
+            "s-1"
+          ]
+        },
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-2",
+      "class": "observed_fact",
+      "statement": "Lau (2026, Theorem 1.3) states that, for each fixed positive odd target a with 3 not dividing a and every X>0, at least floor(c(a)X) odd starts n<X reach a within floor(3.4881 ln(n/a)) odd-to-odd Syracuse steps, where c(a)=a^(-25/11)/D_A and D_A is the paper’s fixed positive constant.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-29",
+        "e-30",
+        "e-31",
+        "e-32",
+        "e-33",
+        "e-34",
+        "e-35",
+        "e-36"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Lau (2026, Theorem 1.3) states that, for each fixed positive odd target a with 3 not dividing a and every X>0, at least floor(c(a)X) odd starts n<X reach a within floor(3.4881 ln(n/a)) odd-to-odd Syracuse steps, where c(a)=a^(-25/11)/D_A and D_A is the paper’s fixed positive constant."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-29",
+            "e-30",
+            "e-31",
+            "e-32",
+            "e-33",
+            "e-34",
+            "e-35",
+            "e-36"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-3",
+      "class": "observed_fact",
+      "statement": "For fixed k>=2, lambda>1, beta>0 and a positive supersolution H^+_(k,lambda)c<=Rc, cassian_mahler (2026, Theorem 1, metadata attribution) gives pi_first_a(X;beta)<=1+K_(certificate,beta)(1+ln(X/a))^p(X/a)^gamma for X>=a. Here pi_first counts odd n<=X whose first Syracuse visit to the odd target a coprime to 3 occurs within floor(beta log2(X/a)) steps; p=log2(lambda)/6, gamma=log2(lambda)+beta log2(lambda^alpha R), alpha=log2(3), and K_(certificate,beta) can be chosen independently of a.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-37",
+        "e-38",
+        "e-39",
+        "e-40",
+        "e-41"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For fixed k>=2, lambda>1, beta>0 and a positive supersolution H^+_(k,lambda)c<=Rc, cassian_mahler (2026, Theorem 1, metadata attribution) gives pi_first_a(X;beta)<=1+K_(certificate,beta)(1+ln(X/a))^p(X/a)^gamma for X>=a. Here pi_first counts odd n<=X whose first Syracuse visit to the odd target a coprime to 3 occurs within floor(beta log2(X/a)) steps; p=log2(lambda)/6, gamma=log2(lambda)+beta log2(lambda^alpha R), alpha=log2(3), and K_(certificate,beta) can be chosen independently of a."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-37",
+            "e-38",
+            "e-39",
+            "e-40",
+            "e-41"
+          ],
+          "source_ids": [
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-4",
+      "class": "observed_fact",
+      "statement": "For upper bounds on odd positive starts n<=X first reaching a fixed odd a coprime to 3 within floor(beta log2(X/a)) odd-to-odd Syracuse steps, cassian_mahler (2026, Theorem 2, metadata attribution) proves that the full upper Bellman family at any residue depth k>=2 cannot give an optimised polynomial exponent below one when beta>=(2-alpha)/(alpha-1)^2, approximately 1.21292, where alpha=log2(3).",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-42",
+        "e-43",
+        "e-44",
+        "e-45",
+        "e-46",
+        "e-47"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For upper bounds on odd positive starts n<=X first reaching a fixed odd a coprime to 3 within floor(beta log2(X/a)) odd-to-odd Syracuse steps, cassian_mahler (2026, Theorem 2, metadata attribution) proves that the full upper Bellman family at any residue depth k>=2 cannot give an optimised polynomial exponent below one when beta>=(2-alpha)/(alpha-1)^2, approximately 1.21292, where alpha=log2(3)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-42",
+            "e-43",
+            "e-44",
+            "e-45",
+            "e-46",
+            "e-47"
+          ],
+          "source_ids": [
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-5",
+      "class": "observed_fact",
+      "statement": "For odd positive n<=X first reaching a fixed odd a coprime to 3 within floor((9/10)log2(X/a)) odd-to-odd Syracuse steps, the Bellman text attributed in local metadata to cassian_mahler (2026, Tables 4 and 5) reports an upper polynomial exponent of 0.969278 at residue depth eight and valuation weight lambda=29/20.",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-48",
+        "e-49",
+        "e-50",
+        "e-51",
+        "e-52",
+        "e-53",
+        "e-54",
+        "e-55",
+        "e-56"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For odd positive n<=X first reaching a fixed odd a coprime to 3 within floor((9/10)log2(X/a)) odd-to-odd Syracuse steps, the Bellman text attributed in local metadata to cassian_mahler (2026, Tables 4 and 5) reports an upper polynomial exponent of 0.969278 at residue depth eight and valuation weight lambda=29/20."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-48",
+            "e-49",
+            "e-50",
+            "e-51",
+            "e-52",
+            "e-53",
+            "e-54",
+            "e-55",
+            "e-56"
+          ],
+          "source_ids": [
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-6",
+      "class": "derived_inference",
+      "statement": "Conditional on a fixed nontrivial positive Collatz cycle C, Lau’s (2026) fixed-target theorem implies that the full basin B_C has lower natural density at least c(a)=a^(-25/11)/D_A>0, where D_A is Lau’s fixed constant, for any fixed odd point a on C, because every such cycle point is coprime to 3.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-57",
+        "e-58",
+        "e-59",
+        "e-60",
+        "e-61",
+        "e-62"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Conditional on a fixed nontrivial positive Collatz cycle C, Lau’s (2026) fixed-target theorem implies that the full basin B_C has lower natural density at least c(a)=a^(-25/11)/D_A>0, where D_A is Lau’s fixed constant, for any fixed odd point a on C, because every such cycle point is coprime to 3."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-57",
+            "e-58",
+            "e-59",
+            "e-60",
+            "e-61",
+            "e-62"
+          ],
+          "source_ids": [
+            "s-1",
+            "s-2"
+          ]
+        },
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-7",
+      "class": "derived_inference",
+      "statement": "Conditional on a fixed nontrivial positive cycle C, an odd point a on C and validity of the depth-eight certificate reported by cassian_mahler (2026), comparison with Lau (2026) gives at least c(a)X-o(X) odd n<X in B_C whose first Syracuse visit tau_a(n) satisfies (9/10)log2(X/a)<tau_a(n)<=floor(3.4881 ln(n/a)) as X tends to infinity, where c(a)=a^(-25/11)/D_A and D_A is Lau’s fixed constant.",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-63",
+        "e-74",
+        "e-76",
+        "e-77",
+        "e-78",
+        "e-79",
+        "e-80",
+        "e-81",
+        "e-82",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70",
+        "e-71",
+        "e-72",
+        "e-73",
+        "e-75"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Conditional on a fixed nontrivial positive cycle C, an odd point a on C and validity of the depth-eight certificate reported by cassian_mahler (2026), comparison with Lau (2026) gives at least c(a)X-o(X) odd n<X in B_C whose first Syracuse visit tau_a(n) satisfies (9/10)log2(X/a)<tau_a(n)<=floor(3.4881 ln(n/a)) as X tends to infinity, where c(a)=a^(-25/11)/D_A and D_A is Lau’s fixed constant."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-63",
+            "e-74",
+            "e-76",
+            "e-77",
+            "e-78",
+            "e-79",
+            "e-80",
+            "e-81",
+            "e-82",
+            "e-64",
+            "e-65",
+            "e-66",
+            "e-67",
+            "e-68",
+            "e-69",
+            "e-70",
+            "e-71",
+            "e-72",
+            "e-73",
+            "e-75"
+          ],
+          "source_ids": [
+            "s-2",
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-8",
+      "class": "derived_inference",
+      "statement": "For Lau’s (2026, Theorem 1.3) selected counted family of odd positive starts n<X reaching one fixed positive odd target a with 3 not dividing a, with exhibited arrival within floor(3.4881 ln(n/a)) odd-to-odd Syracuse steps and hence first visit tau_a(n)<=floor(3.4881 ln(n/a))<=beta_L log2(X/a) for X>=a, the converted coefficient beta_L=3.4881 ln(2), approximately 2.41776668, exceeds the full upper Bellman family’s sublinear-exponent ceiling of approximately 1.21292 in cassian_mahler (2026, Theorem 2, metadata attribution).",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-83",
+        "e-87",
+        "e-88",
+        "e-89",
+        "e-90",
+        "e-91",
+        "e-92",
+        "e-93",
+        "e-94",
+        "e-84",
+        "e-85",
+        "e-86"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For Lau’s (2026, Theorem 1.3) selected counted family of odd positive starts n<X reaching one fixed positive odd target a with 3 not dividing a, with exhibited arrival within floor(3.4881 ln(n/a)) odd-to-odd Syracuse steps and hence first visit tau_a(n)<=floor(3.4881 ln(n/a))<=beta_L log2(X/a) for X>=a, the converted coefficient beta_L=3.4881 ln(2), approximately 2.41776668, exceeds the full upper Bellman family’s sublinear-exponent ceiling of approximately 1.21292 in cassian_mahler (2026, Theorem 2, metadata attribution)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-83",
+            "e-87",
+            "e-88",
+            "e-89",
+            "e-90",
+            "e-91",
+            "e-92",
+            "e-93",
+            "e-94",
+            "e-84",
+            "e-85",
+            "e-86"
+          ],
+          "source_ids": [
+            "s-2",
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-9",
+      "class": "derived_inference",
+      "statement": "For a fixed nontrivial positive Collatz cycle C, its full positive basin B_C, b_C=min B_C and a fixed odd a on C, Tao’s (2019; v7 2026) cutoff bound and Lau’s (2026) lower count imply c(a)<=lower_log_density(B_C)<=upper_log_density(B_C)<=K/(ln h)^eta for every fixed 2<=h<b_C, with c(a)=a^(-25/11)/D_A, Lau’s fixed constant D_A and Tao’s absolute K,eta>0.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-1",
+        "e-8",
+        "e-9",
+        "e-10",
+        "e-11",
+        "e-12",
+        "e-13",
+        "e-14",
+        "e-15",
+        "e-2",
+        "e-3",
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a fixed nontrivial positive Collatz cycle C, its full positive basin B_C, b_C=min B_C and a fixed odd a on C, Tao’s (2019; v7 2026) cutoff bound and Lau’s (2026) lower count imply c(a)<=lower_log_density(B_C)<=upper_log_density(B_C)<=K/(ln h)^eta for every fixed 2<=h<b_C, with c(a)=a^(-25/11)/D_A, Lau’s fixed constant D_A and Tao’s absolute K,eta>0."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-1",
+            "e-8",
+            "e-9",
+            "e-10",
+            "e-11",
+            "e-12",
+            "e-13",
+            "e-14",
+            "e-15",
+            "e-2",
+            "e-3",
+            "e-4",
+            "e-5",
+            "e-6",
+            "e-7"
+          ],
+          "source_ids": [
+            "s-1",
+            "s-2"
+          ]
+        },
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-10",
+      "class": "derived_inference",
+      "statement": "The first-visit predecessor bound of cassian_mahler (2026, Theorem 1) cannot be extended by counting repeated laps of a fixed positive Syracuse cycle: after the first visit tau_a(n) to an odd root a, later hits occur at tau_a(n)+jL, j>=0, where L is the primitive odd period, and reuse states excluded by the bound’s distinct-state proof.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-16",
+        "e-17",
+        "e-18",
+        "e-19"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in basins review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The first-visit predecessor bound of cassian_mahler (2026, Theorem 1) cannot be extended by counting repeated laps of a fixed positive Syracuse cycle: after the first visit tau_a(n) to an odd root a, later hits occur at tau_a(n)+jL, j>=0, where L is the primitive odd period, and reuse states excluded by the bound’s distinct-state proof."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-16",
+            "e-17",
+            "e-18",
+            "e-19"
+          ],
+          "source_ids": [
+            "s-1",
+            "s-3"
+          ]
+        },
+        "design": {
+          "study_ids": [
+            "doi:10.48550/arxiv.1909.03562"
+          ]
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-1",
+      "from": "c-6",
+      "to": "c-2",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Every odd point of a positive cycle is the image of another odd point under U, hence is not divisible by three. Every predecessor reaching that point belongs to the cycle basin. The lower count in C3 therefore gives the basin a positive lower natural density.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-57",
+        "e-58",
+        "e-59",
+        "e-60",
+        "e-61",
+        "e-62"
+      ]
+    },
+    {
+      "id": "d-2",
+      "from": "c-7",
+      "to": "c-2",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-63",
+        "e-74",
+        "e-76",
+        "e-77",
+        "e-78",
+        "e-79",
+        "e-80",
+        "e-81",
+        "e-82",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70",
+        "e-71",
+        "e-72",
+        "e-73",
+        "e-75"
+      ]
+    },
+    {
+      "id": "d-3",
+      "from": "c-7",
+      "to": "c-3",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-63",
+        "e-74",
+        "e-76",
+        "e-77",
+        "e-78",
+        "e-79",
+        "e-80",
+        "e-81",
+        "e-82",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70",
+        "e-71",
+        "e-72",
+        "e-73",
+        "e-75"
+      ]
+    },
+    {
+      "id": "d-4",
+      "from": "c-7",
+      "to": "c-5",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-63",
+        "e-74",
+        "e-76",
+        "e-77",
+        "e-78",
+        "e-79",
+        "e-80",
+        "e-81",
+        "e-82",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70",
+        "e-71",
+        "e-72",
+        "e-73",
+        "e-75"
+      ]
+    },
+    {
+      "id": "d-5",
+      "from": "c-7",
+      "to": "c-6",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Take the family of at least floor(c(a)X) starts in C3. Their minimum first-visit times are bounded above by the exhibited arrival times. Under the validity of the certificate reported in C6, C4 removes only o(X) starts with first visit at most (9/10)log2(X/a). Subtracting gives the displayed positive-density late-arrival family. This conclusion is conditional on both mathematical results and the numerical witness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-63",
+        "e-74",
+        "e-76",
+        "e-77",
+        "e-78",
+        "e-79",
+        "e-80",
+        "e-81",
+        "e-82",
+        "e-64",
+        "e-65",
+        "e-66",
+        "e-67",
+        "e-68",
+        "e-69",
+        "e-70",
+        "e-71",
+        "e-72",
+        "e-73",
+        "e-75"
+      ]
+    },
+    {
+      "id": "d-6",
+      "from": "c-8",
+      "to": "c-2",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-83",
+        "e-87",
+        "e-88",
+        "e-89",
+        "e-90",
+        "e-91",
+        "e-92",
+        "e-93",
+        "e-94",
+        "e-84",
+        "e-85",
+        "e-86"
+      ]
+    },
+    {
+      "id": "d-7",
+      "from": "c-8",
+      "to": "c-3",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-83",
+        "e-87",
+        "e-88",
+        "e-89",
+        "e-90",
+        "e-91",
+        "e-92",
+        "e-93",
+        "e-94",
+        "e-84",
+        "e-85",
+        "e-86"
+      ]
+    },
+    {
+      "id": "d-8",
+      "from": "c-8",
+      "to": "c-4",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Lau’s Theorem 1.3 and final proof count a selected family of odd positive n<X reaching a fixed positive target not divisible by three. For an odd target a, its odd part is a itself. For this selected family the exhibited Syracuse arrival is within floor(3.4881 ln(n/a)), so the first-visit time tau_a(n) is no larger. For X>=a and n<X, tau_a(n)<=floor(3.4881 ln(n/a))<=3.4881 ln(2) log2(X/a). The recorded calculation gives beta_L=2.41776668, exceeding the approximately 1.21292 speed ceiling in the full upper Bellman family’s Theorem 2. This compares one guaranteed selected-family budget with a certificate-family limitation, not typical orbit speeds or an arrival guarantee for every predecessor. The analytical ceiling does not depend on the unacquired depth-eight numerical witness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-83",
+        "e-87",
+        "e-88",
+        "e-89",
+        "e-90",
+        "e-91",
+        "e-92",
+        "e-93",
+        "e-94",
+        "e-84",
+        "e-85",
+        "e-86"
+      ]
+    },
+    {
+      "id": "d-9",
+      "from": "c-9",
+      "to": "c-1",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-1",
+        "e-8",
+        "e-9",
+        "e-10",
+        "e-11",
+        "e-12",
+        "e-13",
+        "e-14",
+        "e-15",
+        "e-2",
+        "e-3",
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7"
+      ]
+    },
+    {
+      "id": "d-10",
+      "from": "c-9",
+      "to": "c-6",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Let B_C be the full positive basin and b_C its minimum. Forward invariance gives Colmin(n)>=b_C for every n in B_C, so B_C lies in the cutoff exceptional set whenever h<b_C. If A(X)=#(B_C intersect [1,X])>=c(a)X-O(1), partial summation gives sum_(n<=X,n in B_C)1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Apply C2 for the upper logarithmic density. The argument does not identify b_C with the smallest cycle value.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-1",
+        "e-8",
+        "e-9",
+        "e-10",
+        "e-11",
+        "e-12",
+        "e-13",
+        "e-14",
+        "e-15",
+        "e-2",
+        "e-3",
+        "e-4",
+        "e-5",
+        "e-6",
+        "e-7"
+      ]
+    },
+    {
+      "id": "d-11",
+      "from": "c-10",
+      "to": "c-3",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "A positive Syracuse cycle returns to a root exactly once per primitive odd period L. After its first root visit, deterministic iteration therefore returns at times tau+jL. Repeated laps reuse states and cannot be inserted into the distinct-state product proof or counted as new starting integers.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-16",
+        "e-17",
+        "e-18",
+        "e-19"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "Can one control late first visits to a point on a fixed hypothetical positive cycle at the same target and time scale as the lower count?",
+      "claim_ids": [
+        "c-1",
+        "c-2",
+        "c-3",
+        "c-4",
+        "c-5",
+        "c-6",
+        "c-7",
+        "c-8",
+        "c-9",
+        "c-10"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The fixed-cycle lower count becomes significant after excluding sufficiently early first visits. The constants for a fixed target and the two different clocks are preserved. No contradiction with the fixed-cutoff bound follows.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can one control late first visits to a point on a fixed hypothetical positive cycle at the same target and time scale as the lower count?"
+    ]
+  },
+  "method_metadata": {
+    "canary": {
+      "review": "RB-b5c24005f71c4ea5ae48db145f9c2249",
+      "edition": 1,
+      "sealed_sha256": "9b03458fff8e523cc6e65d78607fac72f93e19b76a6bd5d22768f2a84123ea16",
+      "selection": "supported claims with matching audit statement hashes and all premises",
+      "reviewed": 12,
+      "selected": 10,
+      "audit_supported": 12,
+      "unselected": [
+        "C1",
+        "C12"
+      ],
+      "retained_after_audit": 12,
+      "excluded_by_producer": [],
+      "mapping": {
+        "claims": {
+          "C2": "c-1",
+          "C3": "c-2",
+          "C4": "c-3",
+          "C5": "c-4",
+          "C6": "c-5",
+          "C7": "c-6",
+          "C8": "c-7",
+          "C9": "c-8",
+          "C10": "c-9",
+          "C11": "c-10"
+        },
+        "evidence": {
+          "E10.1": "e-1",
+          "E10.10": "e-2",
+          "E10.11": "e-3",
+          "E10.12": "e-4",
+          "E10.13": "e-5",
+          "E10.14": "e-6",
+          "E10.15": "e-7",
+          "E10.2": "e-8",
+          "E10.3": "e-9",
+          "E10.4": "e-10",
+          "E10.5": "e-11",
+          "E10.6": "e-12",
+          "E10.7": "e-13",
+          "E10.8": "e-14",
+          "E10.9": "e-15",
+          "E11.1": "e-16",
+          "E11.2": "e-17",
+          "E11.3": "e-18",
+          "E11.4": "e-19",
+          "E2.1": "e-20",
+          "E2.2": "e-21",
+          "E2.3": "e-22",
+          "E2.4": "e-23",
+          "E2.5": "e-24",
+          "E2.6": "e-25",
+          "E2.7": "e-26",
+          "E2.8": "e-27",
+          "E2.9": "e-28",
+          "E3.1": "e-29",
+          "E3.2": "e-30",
+          "E3.3": "e-31",
+          "E3.4": "e-32",
+          "E3.5": "e-33",
+          "E3.6": "e-34",
+          "E3.7": "e-35",
+          "E3.8": "e-36",
+          "E4.1": "e-37",
+          "E4.2": "e-38",
+          "E4.3": "e-39",
+          "E4.4": "e-40",
+          "E4.5": "e-41",
+          "E5.1": "e-42",
+          "E5.2": "e-43",
+          "E5.3": "e-44",
+          "E5.4": "e-45",
+          "E5.5": "e-46",
+          "E5.6": "e-47",
+          "E6.1": "e-48",
+          "E6.2": "e-49",
+          "E6.3": "e-50",
+          "E6.4": "e-51",
+          "E6.5": "e-52",
+          "E6.6": "e-53",
+          "E6.7": "e-54",
+          "E6.8": "e-55",
+          "E6.9": "e-56",
+          "E7.1": "e-57",
+          "E7.2": "e-58",
+          "E7.3": "e-59",
+          "E7.4": "e-60",
+          "E7.5": "e-61",
+          "E7.6": "e-62",
+          "E8.1": "e-63",
+          "E8.10": "e-64",
+          "E8.11": "e-65",
+          "E8.12": "e-66",
+          "E8.13": "e-67",
+          "E8.14": "e-68",
+          "E8.15": "e-69",
+          "E8.16": "e-70",
+          "E8.17": "e-71",
+          "E8.18": "e-72",
+          "E8.19": "e-73",
+          "E8.2": "e-74",
+          "E8.20": "e-75",
+          "E8.3": "e-76",
+          "E8.4": "e-77",
+          "E8.5": "e-78",
+          "E8.6": "e-79",
+          "E8.7": "e-80",
+          "E8.8": "e-81",
+          "E8.9": "e-82",
+          "E9.1": "e-83",
+          "E9.10": "e-84",
+          "E9.11": "e-85",
+          "E9.12": "e-86",
+          "E9.2": "e-87",
+          "E9.3": "e-88",
+          "E9.4": "e-89",
+          "E9.5": "e-90",
+          "E9.6": "e-91",
+          "E9.7": "e-92",
+          "E9.8": "e-93",
+          "E9.9": "e-94"
+        },
+        "sources": {
+          "L615c36dea55c20a03a09e71f": "s-1",
+          "L67a6126e1e8736b9dd85bc0d": "s-2",
+          "Lab2338304426180ee4aa8392": "s-3"
+        }
+      },
+      "audit": {
+        "c-1": {
+          "statement_sha256": "ba418ff19e2d5ed124268694e7abdd95243c759f3ce364ace8217e71eaf58d15",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Theorem 3.1 gives a logarithmically weighted exceptional bound for all cutoff values N0>=2 and initial scales x>=2; the following passage explicitly gives the ordinary-map probability consequence. Replacing the absolute implied constants and exponent by K and eta is faithful. Definition 1.2 supplies the reciprocal-integer sampling. The Section 3 telescoping argument leaves error depending on the terminal cutoff, rather than an error vanishing with X at fixed h. The standalone statement preserves this scope. E2 directly supports it and needs no claim premise. R-Tao-tail is linked; as_of matches the inspected v7 date."
+        },
+        "c-2": {
+          "statement_sha256": "c9cf4c9ec3db8c4e4bab070fa0699241ee9aab89123ba7073c9734a8679a3b5a",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Lau’s acquired hexagon:2610.00249v2 states the lower count and accelerated arrival budget in Theorem 1.3; Remark 1.4 makes the accelerated endpoint the target itself when it is odd. Section 7 selects a nonperiodic seed even when the target is periodic and proves the every-X floor statement, including the vacuous small-X case. Section 8 uses natural logarithms and proves the exhibited-visit budget. C3 attributes this selected-family theorem and does not promise the budget for every predecessor. Both R-Lau-count and R-Lau-time are linked. E3 is direct evidence; there is no missing claim dependency. Retaining D_A symbolically avoids damaged exponent layout. No exact source date is established by the text or inventory metadata, so null as_of is justified."
+        },
+        "c-3": {
+          "statement_sha256": "62ef43a4dd4e48c94d3f4723cfd2b0bd193d8afb92f82d40ce37227c5f10a0f7",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "moderate",
+          "audited_reason": "Bellman Theorem 1(2), under the positive-supersolution hypothesis, bounds the cumulative first-visit count with M=floor(beta log2(X/a)). Its geometric factor is bounded by a constant times (lambda^alpha R)^M and its product correction by a constant times (1+ln(X/a))^p. Maximizing the root coordinate over the finite unit-residue set makes that constant independent of a for the fixed certificate and beta. The stated gamma and p follow from the displayed formula, including X=a. The proof explicitly requires distinct states through the first visit and allows unrestricted intermediate heights. The statement defines its count and clock without relying on another claim. E4 is direct evidence; no premise is needed from the separately stated optimized-family ceiling in C5. Both result records are linked. The local title and metadata identify the manuscript; its body does not supply an exact date."
+        },
+        "c-4": {
+          "statement_sha256": "3a5e1815f098e6787b91a2340fc5d3778b3707db1852821d6bca9b155531bf37",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "moderate",
+          "audited_reason": "Bellman Theorem 2 gives the lower envelope for the full upper residue-operator family at every k>=2 and explicitly states the sublinear-exponent ceiling. Its proof combines the mean-row and fixed-residue lower bounds and optimizes over lambda. Evaluating at lambda=3/2 yields (alpha-1)(1+(alpha-1)beta); setting that expression to one gives the displayed threshold. Independent arithmetic gives 1.2129175639066645, consistent with approximately 1.21292. C5 explicitly restricts the conclusion to what this certificate family can deliver, rather than actual orbit speeds. Count, clock and ceiling records are linked. E5 directly supports the proposition; no omitted relationship to a numerical certificate is required. The undated manuscript is identified by its local metadata."
+        },
+        "c-5": {
+          "statement_sha256": "a8dec23923c6c7c00fe4c2d85587cc8f9b2970c1d26a0fd962cbba65fa6c5799",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "high",
+          "audited_reason": "The inspected Bellman text explicitly reports exponent at most 0.969278 at beta=9/10 and depth eight. Table 4 identifies that outward upper endpoint, and the matching row/column of Table 5 gives lambda=29/20. Section 5 describes a truncated operator with a rigorous geometric tail intended to dominate the full operator, exported positive witnesses and arithmetic replay. These are source reports: the external witness and replay files are not in the supplied text corpus. C6 accurately says reports and preserves the first-visit, positive odd start and admissible fixed-target scope. All three relevant result records are linked. E6 requires no other claim as a premise for this attributed table report. An exact source date remains unknown."
+        },
+        "c-6": {
+          "statement_sha256": "0f1dec96e95ac27b0237f832a9d88972c7106449b86f340da1141330cda7a75a",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "moderate",
+          "audited_reason": "The conditional deduction is valid. Every odd point of a positive cycle is the Syracuse image of an odd point, and such an image cannot be divisible by three. Lau’s final theorem therefore applies to any fixed odd cycle root, including periodic targets after the seed reduction. Every counted predecessor reaching that root belongs to the full cycle basin. The lower count floor(c(a)X) gives lower natural density at least c(a) among all positive integers; no extra normalization by the density of odd integers is needed. The standalone sentence identifies the cycle hypothesis, root and coefficient. E7 and LINK-C3-C7 correctly record C3 as the prerequisite, with the map definition providing the elementary modular step. R-Lau-count is linked. Null as_of is appropriate to the undated Lau-based deduction."
+        },
+        "c-7": {
+          "statement_sha256": "48bc07850d9c07fcd786ddd233df84c287e2a396d8368265b62c2dfbcb2a0590",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "high",
+          "audited_reason": "For a fixed admissible cycle root a, a valid depth-eight certificate and Theorem 1 make the fast-first-visit upper count O_a((1+ln(X/a))^p (X/a)^gamma)=o(X), because the reported gamma is less than one. Remove that subset from Lau’s at-least-floor(c(a)X) selected starts. Every remaining first visit is strictly later than (9/10)log2(X/a), while no later than its exhibited Lau arrival. Integer first-visit times make the real-valued strict inequality equivalent to exceeding the floored fast cutoff. Floors and the X versus strict n<X convention affect no linear term. C8 explicitly conditions on the numerical certificate and a fixed cycle. E8 and all four incoming links correctly record C3, C4, C6 and C7. All numerical count, clock and certificate records are linked. No source independence is asserted."
+        },
+        "c-8": {
+          "statement_sha256": "404ef0e81152007c4acde589afb91228b206e2088e00c6f547a9032e503d95b4",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "moderate",
+          "audited_reason": "The current statement contains the scientific restrictions needed for the comparison: Lau’s selected counted odd starts n<X, one fixed positive odd target not divisible by three, the exhibited Syracuse arrival budget, its implication for first visit and the X/a comparison clock. Lau’s Section 8 shows that log is natural. Recalculation gives 3.4881 ln(2)=2.417766680511145, which exceeds Bellman Theorem 2’s analytical threshold 1.2129175639066645. This compares a guaranteed selected-family budget with a certificate-family ceiling; it claims neither typical speed nor the same arrival guarantee for all predecessors. R-Lau-time, R-Bellman-clock and R-Bellman-ceiling are linked. E9 and the three incoming links correctly identify C3, C4 and C5. The feedback’s scope concern was rechecked against the current wording and original sources and does not remain a defect. No exact source dates are invented."
+        },
+        "c-9": {
+          "statement_sha256": "463b4101dfdf7f090457c69969ad84760bc8c72c3ca61fd6bfe4897fdd95fa12",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "moderate",
+          "audited_reason": "The full basin is forward invariant, so every entire orbit begun in B_C stays at least b_C=min B_C. Thus B_C is contained in the whole-orbit exceptional set for each fixed h<b_C. Applying Tao’s finite-scale probability bound gives the upper logarithmic-density inequality. Lau’s lower count gives A(X)>=c(a)X-O(1), and partial summation yields sum_{n<=X,n in B_C}1/n=A(X)/X+integral_1^X A(t)/t^2 dt>=c(a)ln X-O(1). Division by the harmonic normalization gives the lower logarithmic-density bound. The statement keeps lower and upper limits distinct and does not substitute the cycle minimum for the full-basin minimum. R-Tao-tail and R-Lau-count are linked. E10 and the incoming links correctly record C2 and C7. The mixed-source deduction has no defensible single exact date; Tao’s exact v7 date is separately established in C1/C2."
+        },
+        "c-10": {
+          "statement_sha256": "d4f6ce339d979369f30d61389b7efa30d868847059568137bd711d640b61c4b1",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "The Bellman first-visit definition and proof exclude repeated states through the first target hit. For a root on a fixed Syracuse cycle, deterministic periodicity makes all hits lie in tau_a(n)+jL with j>=0, where L is the primitive odd period; strictly later hits select j>=1. Such returns reuse states and introduce no additional starting integers. They therefore cannot be inserted into the distinct-state product proof or change its first-visit clock. The sentence identifies the source theorem, cycle, root and odd period. Both Bellman count and clock results are linked. E11 and LINK-C4-C11 properly identify C4 as its prerequisite; the exact map definition supplies the periodicity argument. The local metadata attribution and unknown exact date remain bounded."
+        }
+      },
+      "passages": {
+        "e-1": {
+          "id": "L615c36dea55c20a03a09e71f-p0010",
+          "start": 4430,
+          "end": 6076,
+          "sha256": "ebbb1147ed9bce0b14c0f00b34e2a97353b18899a720868f8d5372bcfb0947e7"
+        },
+        "e-2": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0005",
+          "start": 945,
+          "end": 4346,
+          "sha256": "01c7efd198cd990e9029992ad0d5db53aef6231d22d2c682dadf1013f2e99595"
+        },
+        "e-3": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0024",
+          "start": 24697,
+          "end": 27365,
+          "sha256": "6d0ad88dfc47474131b1812fb22e79cd13f592f8da520d708d512b1414f85a95"
+        },
+        "e-4": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0088",
+          "start": 101612,
+          "end": 104826,
+          "sha256": "229754ab8d73339863275e70e2fbbdc37df42a585833220d21e8fb44d53ec774"
+        },
+        "e-5": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0089",
+          "start": 104828,
+          "end": 106076,
+          "sha256": "ffa35e25e2b155154800bacc88b49552be7c552f70fb857cac0f676253de96b9"
+        },
+        "e-6": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0090",
+          "start": 106079,
+          "end": 106571,
+          "sha256": "975b8abcb03a40ad04c9c483107eebe7180371263364f72f2a3c29623c86138e"
+        },
+        "e-7": {
+          "id": "L615c36dea55c20a03a09e71f-p0016",
+          "start": 12334,
+          "end": 13811,
+          "sha256": "143c0d1d3a65413a4c6cbd0cdd26bcbd5a9f9777f793e86c6a1e88c087e71976"
+        },
+        "e-8": {
+          "id": "L615c36dea55c20a03a09e71f-p0078",
+          "start": 54269,
+          "end": 54709,
+          "sha256": "273df9904ede5ee017d0a7181cddbebf0c4069c192218157c6bbb4bd5d528cf7"
+        },
+        "e-9": {
+          "id": "L615c36dea55c20a03a09e71f-p0079",
+          "start": 54711,
+          "end": 55249,
+          "sha256": "9a38df9318936b1435282b9dd4bff5212059e6362b2c387210b109971dffeb4d"
+        },
+        "e-10": {
+          "id": "L615c36dea55c20a03a09e71f-p0080",
+          "start": 55251,
+          "end": 55593,
+          "sha256": "7a9adcd7b9086cd5e2fc0226941039821320bde00810ddedf9d46689acf24d8f"
+        },
+        "e-11": {
+          "id": "L615c36dea55c20a03a09e71f-p0081",
+          "start": 55595,
+          "end": 55869,
+          "sha256": "0fa3fa9347ac8e254079743107f2b81f32bc85f23490de2cb87f07829ea28daa"
+        },
+        "e-12": {
+          "id": "L615c36dea55c20a03a09e71f-p0082",
+          "start": 55871,
+          "end": 56552,
+          "sha256": "54f8c1da02815f147c6095c32f369fbbcdb2e04d8c04dab92333267f22d2cff9"
+        },
+        "e-13": {
+          "id": "L615c36dea55c20a03a09e71f-p0083",
+          "start": 56554,
+          "end": 57905,
+          "sha256": "910616f08f1e7d87de054d6b12d2fa506fbddfc7c941cd099b22e5afbe5e43f3"
+        },
+        "e-14": {
+          "id": "L615c36dea55c20a03a09e71f-p0084",
+          "start": 57907,
+          "end": 59217,
+          "sha256": "56ad6e959c5bd5b9a868dafa90508e4b9d961ab6497e345e927646d89aa1abd9"
+        },
+        "e-15": {
+          "id": "L615c36dea55c20a03a09e71f-p0085",
+          "start": 59219,
+          "end": 59410,
+          "sha256": "ff206f40bf1c4cc37872b024b14a890cc6317de156d5e0407940b385bc2a4fb4"
+        },
+        "e-16": {
+          "id": "L615c36dea55c20a03a09e71f-p0016",
+          "start": 12334,
+          "end": 13811,
+          "sha256": "143c0d1d3a65413a4c6cbd0cdd26bcbd5a9f9777f793e86c6a1e88c087e71976"
+        },
+        "e-17": {
+          "id": "Lab2338304426180ee4aa8392-p0005",
+          "start": 1704,
+          "end": 2073,
+          "sha256": "3ec01b26baaf3ee68428fb0a298b072fea2fda00dc83a872da4d23cc2b11c4e8"
+        },
+        "e-18": {
+          "id": "Lab2338304426180ee4aa8392-p0011",
+          "start": 4958,
+          "end": 5654,
+          "sha256": "c91a19d0e756b8b85d9b5338382ebbfa0025d014ddbbf6676bf342cb4630f930"
+        },
+        "e-19": {
+          "id": "Lab2338304426180ee4aa8392-p0012",
+          "start": 5656,
+          "end": 6231,
+          "sha256": "7f65b125ec2e87681ccfbbca7ff6e2b843f4451a5aedcd8d283db46b57a04792"
+        },
+        "e-20": {
+          "id": "L615c36dea55c20a03a09e71f-p0010",
+          "start": 4430,
+          "end": 6076,
+          "sha256": "ebbb1147ed9bce0b14c0f00b34e2a97353b18899a720868f8d5372bcfb0947e7"
+        },
+        "e-21": {
+          "id": "L615c36dea55c20a03a09e71f-p0078",
+          "start": 54269,
+          "end": 54709,
+          "sha256": "273df9904ede5ee017d0a7181cddbebf0c4069c192218157c6bbb4bd5d528cf7"
+        },
+        "e-22": {
+          "id": "L615c36dea55c20a03a09e71f-p0079",
+          "start": 54711,
+          "end": 55249,
+          "sha256": "9a38df9318936b1435282b9dd4bff5212059e6362b2c387210b109971dffeb4d"
+        },
+        "e-23": {
+          "id": "L615c36dea55c20a03a09e71f-p0080",
+          "start": 55251,
+          "end": 55593,
+          "sha256": "7a9adcd7b9086cd5e2fc0226941039821320bde00810ddedf9d46689acf24d8f"
+        },
+        "e-24": {
+          "id": "L615c36dea55c20a03a09e71f-p0081",
+          "start": 55595,
+          "end": 55869,
+          "sha256": "0fa3fa9347ac8e254079743107f2b81f32bc85f23490de2cb87f07829ea28daa"
+        },
+        "e-25": {
+          "id": "L615c36dea55c20a03a09e71f-p0082",
+          "start": 55871,
+          "end": 56552,
+          "sha256": "54f8c1da02815f147c6095c32f369fbbcdb2e04d8c04dab92333267f22d2cff9"
+        },
+        "e-26": {
+          "id": "L615c36dea55c20a03a09e71f-p0083",
+          "start": 56554,
+          "end": 57905,
+          "sha256": "910616f08f1e7d87de054d6b12d2fa506fbddfc7c941cd099b22e5afbe5e43f3"
+        },
+        "e-27": {
+          "id": "L615c36dea55c20a03a09e71f-p0084",
+          "start": 57907,
+          "end": 59217,
+          "sha256": "56ad6e959c5bd5b9a868dafa90508e4b9d961ab6497e345e927646d89aa1abd9"
+        },
+        "e-28": {
+          "id": "L615c36dea55c20a03a09e71f-p0085",
+          "start": 59219,
+          "end": 59410,
+          "sha256": "ff206f40bf1c4cc37872b024b14a890cc6317de156d5e0407940b385bc2a4fb4"
+        },
+        "e-29": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0005",
+          "start": 945,
+          "end": 4346,
+          "sha256": "01c7efd198cd990e9029992ad0d5db53aef6231d22d2c682dadf1013f2e99595"
+        },
+        "e-30": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0024",
+          "start": 24697,
+          "end": 27365,
+          "sha256": "6d0ad88dfc47474131b1812fb22e79cd13f592f8da520d708d512b1414f85a95"
+        },
+        "e-31": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0088",
+          "start": 101612,
+          "end": 104826,
+          "sha256": "229754ab8d73339863275e70e2fbbdc37df42a585833220d21e8fb44d53ec774"
+        },
+        "e-32": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0089",
+          "start": 104828,
+          "end": 106076,
+          "sha256": "ffa35e25e2b155154800bacc88b49552be7c552f70fb857cac0f676253de96b9"
+        },
+        "e-33": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0090",
+          "start": 106079,
+          "end": 106571,
+          "sha256": "975b8abcb03a40ad04c9c483107eebe7180371263364f72f2a3c29623c86138e"
+        },
+        "e-34": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0091",
+          "start": 106611,
+          "end": 110473,
+          "sha256": "c2e0d940bbd7fc052ad8fc488ca58cab8595bb4f0b628941cd75b8fb6dfd1c33"
+        },
+        "e-35": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0092",
+          "start": 110479,
+          "end": 112631,
+          "sha256": "35ccce23720407407ce89893aceceaef4bab16c6709f1cc26fccd01cc7c84c5b"
+        },
+        "e-36": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0093",
+          "start": 112633,
+          "end": 115850,
+          "sha256": "1d9020e1d57c64d37775502ddad907b0dc3a075f8076067eb35cd498f781f2a8"
+        },
+        "e-37": {
+          "id": "Lab2338304426180ee4aa8392-p0005",
+          "start": 1704,
+          "end": 2073,
+          "sha256": "3ec01b26baaf3ee68428fb0a298b072fea2fda00dc83a872da4d23cc2b11c4e8"
+        },
+        "e-38": {
+          "id": "Lab2338304426180ee4aa8392-p0006",
+          "start": 2075,
+          "end": 3223,
+          "sha256": "9e495876b530b59a9fc5dae9ac0ef158d42167048b2e85830fa0db33075651b7"
+        },
+        "e-39": {
+          "id": "Lab2338304426180ee4aa8392-p0010",
+          "start": 4310,
+          "end": 4956,
+          "sha256": "e0a1fad615559ff62688ae64a05b909accef4da702a982bdd83fe9f371fe821a"
+        },
+        "e-40": {
+          "id": "Lab2338304426180ee4aa8392-p0011",
+          "start": 4958,
+          "end": 5654,
+          "sha256": "c91a19d0e756b8b85d9b5338382ebbfa0025d014ddbbf6676bf342cb4630f930"
+        },
+        "e-41": {
+          "id": "Lab2338304426180ee4aa8392-p0012",
+          "start": 5656,
+          "end": 6231,
+          "sha256": "7f65b125ec2e87681ccfbbca7ff6e2b843f4451a5aedcd8d283db46b57a04792"
+        },
+        "e-42": {
+          "id": "Lab2338304426180ee4aa8392-p0005",
+          "start": 1704,
+          "end": 2073,
+          "sha256": "3ec01b26baaf3ee68428fb0a298b072fea2fda00dc83a872da4d23cc2b11c4e8"
+        },
+        "e-43": {
+          "id": "Lab2338304426180ee4aa8392-p0010",
+          "start": 4310,
+          "end": 4956,
+          "sha256": "e0a1fad615559ff62688ae64a05b909accef4da702a982bdd83fe9f371fe821a"
+        },
+        "e-44": {
+          "id": "Lab2338304426180ee4aa8392-p0017",
+          "start": 7763,
+          "end": 8253,
+          "sha256": "2c9f0a927a86d997230c16f37e14f4f35f0f86e6b05be6ff4ef3e628d8a5ed4c"
+        },
+        "e-45": {
+          "id": "Lab2338304426180ee4aa8392-p0018",
+          "start": 8255,
+          "end": 8824,
+          "sha256": "6401965a749e87ce100e73c9f0ced0e924ae99c5f88a7701891617128ae430ca"
+        },
+        "e-46": {
+          "id": "Lab2338304426180ee4aa8392-p0019",
+          "start": 8826,
+          "end": 9134,
+          "sha256": "e1dc82d6bde0154c0e15c6527180c14825d02efe03005ca55d3c28e64a19478e"
+        },
+        "e-47": {
+          "id": "Lab2338304426180ee4aa8392-p0020",
+          "start": 9136,
+          "end": 9637,
+          "sha256": "3e5a811d3e06e7e89b01e25688be3dc5e97c9a7ad70a7d9d74197e8908d6709e"
+        },
+        "e-48": {
+          "id": "Lab2338304426180ee4aa8392-p0005",
+          "start": 1704,
+          "end": 2073,
+          "sha256": "3ec01b26baaf3ee68428fb0a298b072fea2fda00dc83a872da4d23cc2b11c4e8"
+        },
+        "e-49": {
+          "id": "Lab2338304426180ee4aa8392-p0010",
+          "start": 4310,
+          "end": 4956,
+          "sha256": "e0a1fad615559ff62688ae64a05b909accef4da702a982bdd83fe9f371fe821a"
+        },
+        "e-50": {
+          "id": "Lab2338304426180ee4aa8392-p0032",
+          "start": 13011,
+          "end": 13702,
+          "sha256": "c27b999f01ddd7f71708b77f2e6769afb93c77061233d7d70f0d6a1284e88386"
+        },
+        "e-51": {
+          "id": "Lab2338304426180ee4aa8392-p0034",
+          "start": 14536,
+          "end": 15290,
+          "sha256": "2bc94b6b7f41719158d383ee7162df2d784dfdb4cf46591c4a3ea7f4d21952ee"
+        },
+        "e-52": {
+          "id": "Lab2338304426180ee4aa8392-p0036",
+          "start": 15326,
+          "end": 15455,
+          "sha256": "9f39cb0d657f439dfcc1b41c08a87c1ef61cab34b50db45b8786bd44ecbbdb34"
+        },
+        "e-53": {
+          "id": "Lab2338304426180ee4aa8392-p0043",
+          "start": 18937,
+          "end": 19007,
+          "sha256": "9bb3be2757f5d63e4d4f7b8c3e6726d1585c8b8ccb0a918d26982eaf4e0c1524"
+        },
+        "e-54": {
+          "id": "Lab2338304426180ee4aa8392-p0044",
+          "start": 19009,
+          "end": 19695,
+          "sha256": "e20a6007f1a0e879a08d33fb5d70d2390229a3e29de03669e54a3a9e7a38d6f6"
+        },
+        "e-55": {
+          "id": "Lab2338304426180ee4aa8392-p0045",
+          "start": 19697,
+          "end": 19767,
+          "sha256": "7a1be49238e4c9d95d839c2586071d822852fcd254f00bc3b2085ec359618bbe"
+        },
+        "e-56": {
+          "id": "Lab2338304426180ee4aa8392-p0046",
+          "start": 19769,
+          "end": 20257,
+          "sha256": "32254fa885d52608cc59e191d3765f08da49792f7b48e808de88531c9427378a"
+        },
+        "e-57": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0005",
+          "start": 945,
+          "end": 4346,
+          "sha256": "01c7efd198cd990e9029992ad0d5db53aef6231d22d2c682dadf1013f2e99595"
+        },
+        "e-58": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0024",
+          "start": 24697,
+          "end": 27365,
+          "sha256": "6d0ad88dfc47474131b1812fb22e79cd13f592f8da520d708d512b1414f85a95"
+        },
+        "e-59": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0088",
+          "start": 101612,
+          "end": 104826,
+          "sha256": "229754ab8d73339863275e70e2fbbdc37df42a585833220d21e8fb44d53ec774"
+        },
+        "e-60": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0089",
+          "start": 104828,
+          "end": 106076,
+          "sha256": "ffa35e25e2b155154800bacc88b49552be7c552f70fb857cac0f676253de96b9"
+        },
+        "e-61": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0090",
+          "start": 106079,
+          "end": 106571,
+          "sha256": "975b8abcb03a40ad04c9c483107eebe7180371263364f72f2a3c29623c86138e"
+        },
+        "e-62": {
+          "id": "L615c36dea55c20a03a09e71f-p0016",
+          "start": 12334,
+          "end": 13811,
+          "sha256": "143c0d1d3a65413a4c6cbd0cdd26bcbd5a9f9777f793e86c6a1e88c087e71976"
+        },
+        "e-63": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0005",
+          "start": 945,
+          "end": 4346,
+          "sha256": "01c7efd198cd990e9029992ad0d5db53aef6231d22d2c682dadf1013f2e99595"
+        },
+        "e-64": {
+          "id": "Lab2338304426180ee4aa8392-p0006",
+          "start": 2075,
+          "end": 3223,
+          "sha256": "9e495876b530b59a9fc5dae9ac0ef158d42167048b2e85830fa0db33075651b7"
+        },
+        "e-65": {
+          "id": "Lab2338304426180ee4aa8392-p0010",
+          "start": 4310,
+          "end": 4956,
+          "sha256": "e0a1fad615559ff62688ae64a05b909accef4da702a982bdd83fe9f371fe821a"
+        },
+        "e-66": {
+          "id": "Lab2338304426180ee4aa8392-p0011",
+          "start": 4958,
+          "end": 5654,
+          "sha256": "c91a19d0e756b8b85d9b5338382ebbfa0025d014ddbbf6676bf342cb4630f930"
+        },
+        "e-67": {
+          "id": "Lab2338304426180ee4aa8392-p0012",
+          "start": 5656,
+          "end": 6231,
+          "sha256": "7f65b125ec2e87681ccfbbca7ff6e2b843f4451a5aedcd8d283db46b57a04792"
+        },
+        "e-68": {
+          "id": "Lab2338304426180ee4aa8392-p0032",
+          "start": 13011,
+          "end": 13702,
+          "sha256": "c27b999f01ddd7f71708b77f2e6769afb93c77061233d7d70f0d6a1284e88386"
+        },
+        "e-69": {
+          "id": "Lab2338304426180ee4aa8392-p0034",
+          "start": 14536,
+          "end": 15290,
+          "sha256": "2bc94b6b7f41719158d383ee7162df2d784dfdb4cf46591c4a3ea7f4d21952ee"
+        },
+        "e-70": {
+          "id": "Lab2338304426180ee4aa8392-p0036",
+          "start": 15326,
+          "end": 15455,
+          "sha256": "9f39cb0d657f439dfcc1b41c08a87c1ef61cab34b50db45b8786bd44ecbbdb34"
+        },
+        "e-71": {
+          "id": "Lab2338304426180ee4aa8392-p0043",
+          "start": 18937,
+          "end": 19007,
+          "sha256": "9bb3be2757f5d63e4d4f7b8c3e6726d1585c8b8ccb0a918d26982eaf4e0c1524"
+        },
+        "e-72": {
+          "id": "Lab2338304426180ee4aa8392-p0044",
+          "start": 19009,
+          "end": 19695,
+          "sha256": "e20a6007f1a0e879a08d33fb5d70d2390229a3e29de03669e54a3a9e7a38d6f6"
+        },
+        "e-73": {
+          "id": "Lab2338304426180ee4aa8392-p0045",
+          "start": 19697,
+          "end": 19767,
+          "sha256": "7a1be49238e4c9d95d839c2586071d822852fcd254f00bc3b2085ec359618bbe"
+        },
+        "e-74": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0024",
+          "start": 24697,
+          "end": 27365,
+          "sha256": "6d0ad88dfc47474131b1812fb22e79cd13f592f8da520d708d512b1414f85a95"
+        },
+        "e-75": {
+          "id": "Lab2338304426180ee4aa8392-p0046",
+          "start": 19769,
+          "end": 20257,
+          "sha256": "32254fa885d52608cc59e191d3765f08da49792f7b48e808de88531c9427378a"
+        },
+        "e-76": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0088",
+          "start": 101612,
+          "end": 104826,
+          "sha256": "229754ab8d73339863275e70e2fbbdc37df42a585833220d21e8fb44d53ec774"
+        },
+        "e-77": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0089",
+          "start": 104828,
+          "end": 106076,
+          "sha256": "ffa35e25e2b155154800bacc88b49552be7c552f70fb857cac0f676253de96b9"
+        },
+        "e-78": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0090",
+          "start": 106079,
+          "end": 106571,
+          "sha256": "975b8abcb03a40ad04c9c483107eebe7180371263364f72f2a3c29623c86138e"
+        },
+        "e-79": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0091",
+          "start": 106611,
+          "end": 110473,
+          "sha256": "c2e0d940bbd7fc052ad8fc488ca58cab8595bb4f0b628941cd75b8fb6dfd1c33"
+        },
+        "e-80": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0092",
+          "start": 110479,
+          "end": 112631,
+          "sha256": "35ccce23720407407ce89893aceceaef4bab16c6709f1cc26fccd01cc7c84c5b"
+        },
+        "e-81": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0093",
+          "start": 112633,
+          "end": 115850,
+          "sha256": "1d9020e1d57c64d37775502ddad907b0dc3a075f8076067eb35cd498f781f2a8"
+        },
+        "e-82": {
+          "id": "Lab2338304426180ee4aa8392-p0005",
+          "start": 1704,
+          "end": 2073,
+          "sha256": "3ec01b26baaf3ee68428fb0a298b072fea2fda00dc83a872da4d23cc2b11c4e8"
+        },
+        "e-83": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0005",
+          "start": 945,
+          "end": 4346,
+          "sha256": "01c7efd198cd990e9029992ad0d5db53aef6231d22d2c682dadf1013f2e99595"
+        },
+        "e-84": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0089",
+          "start": 104828,
+          "end": 106076,
+          "sha256": "ffa35e25e2b155154800bacc88b49552be7c552f70fb857cac0f676253de96b9"
+        },
+        "e-85": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0090",
+          "start": 106079,
+          "end": 106571,
+          "sha256": "975b8abcb03a40ad04c9c483107eebe7180371263364f72f2a3c29623c86138e"
+        },
+        "e-86": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0094",
+          "start": 115853,
+          "end": 116606,
+          "sha256": "a1b12696594e144b6270ee0c5df8026570d64607bf8de9a1539e23a5f098419e"
+        },
+        "e-87": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0091",
+          "start": 106611,
+          "end": 110473,
+          "sha256": "c2e0d940bbd7fc052ad8fc488ca58cab8595bb4f0b628941cd75b8fb6dfd1c33"
+        },
+        "e-88": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0092",
+          "start": 110479,
+          "end": 112631,
+          "sha256": "35ccce23720407407ce89893aceceaef4bab16c6709f1cc26fccd01cc7c84c5b"
+        },
+        "e-89": {
+          "id": "L67a6126e1e8736b9dd85bc0d-p0093",
+          "start": 112633,
+          "end": 115850,
+          "sha256": "1d9020e1d57c64d37775502ddad907b0dc3a075f8076067eb35cd498f781f2a8"
+        },
+        "e-90": {
+          "id": "Lab2338304426180ee4aa8392-p0005",
+          "start": 1704,
+          "end": 2073,
+          "sha256": "3ec01b26baaf3ee68428fb0a298b072fea2fda00dc83a872da4d23cc2b11c4e8"
+        },
+        "e-91": {
+          "id": "Lab2338304426180ee4aa8392-p0017",
+          "start": 7763,
+          "end": 8253,
+          "sha256": "2c9f0a927a86d997230c16f37e14f4f35f0f86e6b05be6ff4ef3e628d8a5ed4c"
+        },
+        "e-92": {
+          "id": "Lab2338304426180ee4aa8392-p0018",
+          "start": 8255,
+          "end": 8824,
+          "sha256": "6401965a749e87ce100e73c9f0ced0e924ae99c5f88a7701891617128ae430ca"
+        },
+        "e-93": {
+          "id": "Lab2338304426180ee4aa8392-p0019",
+          "start": 8826,
+          "end": 9134,
+          "sha256": "e1dc82d6bde0154c0e15c6527180c14825d02efe03005ca55d3c28e64a19478e"
+        },
+        "e-94": {
+          "id": "Lab2338304426180ee4aa8392-p0020",
+          "start": 9136,
+          "end": 9637,
+          "sha256": "3e5a811d3e06e7e89b01e25688be3dc5e97c9a7ad70a7d9d74197e8908d6709e"
+        }
+      },
+      "projection": "Original study-level envelopes retained under original_envelopes with producer IDs. The local envelope states the individual audited sentence exactly. Its scope and qualifiers travel with the sentence. Source and study links follow its own evidence.",
+      "original_envelopes": {
+        "C2": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Not measured by the study.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "type": "quantitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no risk-of-bias assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "study_bias",
+              "method": {
+                "state": "unknown"
+              },
+              "study_id": "doi:10.48550/arxiv.1909.03562"
+            }
+          ],
+          "design": {
+            "study_ids": [
+              "doi:10.48550/arxiv.1909.03562"
+            ]
+          },
+          "outcome": {
+            "metric": "Upper bound for a logarithmically weighted probability",
+            "name": "First-passage exceptional mass",
+            "time_point": "Every X>=2, for a fixed h>=2; the error decreases when h grows.",
+            "unit": "dimensionless probability"
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E2.1",
+              "E2.2",
+              "E2.3",
+              "E2.4",
+              "E2.5",
+              "E2.6",
+              "E2.7",
+              "E2.8",
+              "E2.9"
+            ],
+            "source_ids": [
+              "L615c36dea55c20a03a09e71f"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Cutoff h>=2 for the minimum of the entire forward orbit"
+              ],
+              "conditions": [
+                "K and eta are absolute positive constants."
+              ],
+              "population": "Positive integer Collatz starts n<=X sampled with weights 1/n",
+              "time": "Every X>=2"
+            },
+            "observed": {
+              "comparators": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "conditions": [
+                "Cutoff h>=2 and initial scale X>=2; absolute implied constants."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Positive integer starting values sampled logarithmically.",
+              "setting": "Positive integers and their ordinary or accelerated odd trajectories.",
+              "time": "Every X>=2, for a fixed h>=2; the error decreases when h grows."
+            }
+          }
+        },
+        "C3": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Not measured by the study.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "type": "quantitative"
+            }
+          },
+          "design": {
+            "note": "Studies S-Lau have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "metric": {
+              "note": "The study results record different values for the effect measure: Lower bound for the count of distinct predecessors; Accelerated time coefficient 3.4881 with natural logarithm; converted coefficient 2.41776668 with base-two logarithm..",
+              "state": "unknown"
+            },
+            "name": {
+              "note": "The study results record different values for the outcome: Fixed-target predecessor count; Fast-predecessor first-visit time.",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: As the initial-value bound x tends to infinity for a fixed target; At the exhibited target visit; hence also as an upper bound at first visit..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: positive integers; map iterations.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E3.1",
+              "E3.2",
+              "E3.3",
+              "E3.4",
+              "E3.5",
+              "E3.6",
+              "E3.7",
+              "E3.8"
+            ],
+            "source_ids": [
+              "L67a6126e1e8736b9dd85bc0d"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Targets a have different coefficients c(a)."
+              ],
+              "conditions": [
+                "3 does not divide a.",
+                "The final theorem applies to periodic targets."
+              ],
+              "population": "Odd positive starts n<X and one fixed positive odd target a",
+              "time": "Every X>0; arrival within the displayed Syracuse iteration budget"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: The coefficient depends on t; the theorem is not a common positive lower coefficient for all targets.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Fixed odd target t with 3 not dividing t; every X>0. The final theorem removes intermediate nonperiodicity and large-target hypotheses by seed selection.",
+                "Theorem 1.3 and Proposition 8.4 give exhibited-arrival bounds for a selected counted family at each counting scale X; the bounds are not asserted for every predecessor. If t is odd, the accelerated endpoint is t itself; if t is even, it is the odd part of t."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Odd starting integers below each counting bound.",
+              "setting": "Positive integers; fixed target not divisible by three.",
+              "time": {
+                "note": "The study results record different values for time: As the initial-value bound x tends to infinity for a fixed target; At the exhibited target visit; hence also as an upper bound at first visit..",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C4": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Not measured by the study.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "type": "quantitative"
+            }
+          },
+          "design": {
+            "note": "Studies S-Bellman have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "metric": {
+              "note": "The study results record different values for the effect measure: Upper exponent for fast first-visit counts; Count conditioned on a first-visit time budget.",
+              "state": "unknown"
+            },
+            "name": {
+              "note": "The study results record different values for the outcome: Fixed-target predecessor count; Fast-predecessor first-visit time.",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: positive integers; map iterations.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E4.1",
+              "E4.2",
+              "E4.3",
+              "E4.4",
+              "E4.5"
+            ],
+            "source_ids": [
+              "Lab2338304426180ee4aa8392"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "conditions": [
+                "A fixed positive supersolution is given.",
+                "Intermediate heights and valuations are unrestricted.",
+                "The root prefactor is bounded over the finite residue set for the fixed certificate."
+              ],
+              "population": "Odd positive n<=X and odd targets a coprime to three",
+              "time": "First visit by floor(beta log2(X/a)); X>=a"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: Unrestricted all-time predecessor count; Theorem 1 does not sum the infinite-depth tail.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Fixed k>=2, lambda>1, positive vector c and R with H^+_(k,lambda)c<=Rc; first visit within floor(beta log2(X/a)); X>=a.",
+                "All states before and including first arrival are distinct; intermediate heights are unrestricted."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Positive odd first-visit predecessors of a fixed odd target coprime to three.",
+              "setting": "Positive odd integers and finite residue classes; negative rational cycles are auxiliary obstructions in the operator family.",
+              "time": {
+                "note": "The study results record different values for time: First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps..",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C5": {
+          "assertion": {
+            "relation": "descriptive",
+            "value": {
+              "note": "The claim rests on several study results and no synthesis of them.",
+              "state": "unknown"
+            }
+          },
+          "design": {
+            "note": "Studies S-Bellman have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "metric": {
+              "note": "The study results record different values for the effect measure: Upper exponent for fast first-visit counts; Count conditioned on a first-visit time budget.",
+              "state": "unknown"
+            },
+            "name": {
+              "note": "The study results record different values for the outcome: Fixed-target predecessor count; Fast-predecessor first-visit time; Optimised polynomial exponent gamma_k^+(beta)..",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: positive integers; map iterations; dimensionless exponent and speed coefficient.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E5.1",
+              "E5.2",
+              "E5.3",
+              "E5.4",
+              "E5.5",
+              "E5.6"
+            ],
+            "source_ids": [
+              "Lab2338304426180ee4aa8392"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "A polynomial exponent below one"
+              ],
+              "conditions": [
+                "All k>=2.",
+                "The speed parameter multiplies log2(X/a) in the Syracuse first-visit clock."
+              ],
+              "population": "The full upper Bellman family applied to odd positive first-visit predecessors of a fixed odd target a coprime to three",
+              "time": "First visit within floor(beta log2(X/a)) odd-to-odd Syracuse steps"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: Unrestricted all-time predecessor count; Theorem 1 does not sum the infinite-depth tail.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Fixed k>=2, lambda>1, positive vector c and R with H^+_(k,lambda)c<=Rc; first visit within floor(beta log2(X/a)); X>=a.",
+                "All states before and including first arrival are distinct; intermediate heights are unrestricted.",
+                "Every residue depth k>=2; alpha=log2(3)."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Positive odd first-visit predecessors of a fixed odd target coprime to three.",
+              "setting": "Positive odd integers and finite residue classes; negative rational cycles are auxiliary obstructions in the operator family.",
+              "time": {
+                "note": "The study results record different values for time: First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C6": {
+          "assertion": {
+            "relation": "descriptive",
+            "value": {
+              "number": {
+                "note": "Recorded as \"Table 4 reports upper exponent 0.969278 at beta=9/10 and depth eight; Table 5 identifies lambda=29/20.\", which is not a plain decimal.",
+                "state": "unknown"
+              },
+              "type": "quantitative"
+            }
+          },
+          "design": {
+            "note": "Studies S-Bellman have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "metric": {
+              "note": "The study results record different values for the effect measure: Upper exponent for fast first-visit counts; Count conditioned on a first-visit time budget.",
+              "state": "unknown"
+            },
+            "name": {
+              "note": "The study results record different values for the outcome: Fixed-target predecessor count; Fast-predecessor first-visit time; Reported polynomial exponent of the cumulative fast-predecessor upper bound..",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: positive integers; map iterations; dimensionless exponent.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E6.1",
+              "E6.2",
+              "E6.3",
+              "E6.4",
+              "E6.5",
+              "E6.6",
+              "E6.7",
+              "E6.8",
+              "E6.9"
+            ],
+            "source_ids": [
+              "Lab2338304426180ee4aa8392"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "conditions": [
+                "The numerical witness is reported by the source."
+              ],
+              "population": "Odd positive n<=X first visiting a fixed odd target a coprime to three, under the source-reported depth-eight certificate",
+              "time": "First-visit cutoff floor((9/10)log2(X/a))"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: Unrestricted all-time predecessor count; Theorem 1 does not sum the infinite-depth tail.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Fixed k>=2, lambda>1, positive vector c and R with H^+_(k,lambda)c<=Rc; first visit within floor(beta log2(X/a)); X>=a.",
+                "All states before and including first arrival are distinct; intermediate heights are unrestricted.",
+                "Beta=9/10; the text specifies valuation weights, finite tails and a positive witness exported outside the acquired text."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Positive odd first-visit predecessors of a fixed odd target coprime to three.",
+              "setting": "Positive odd integers and finite residue classes; negative rational cycles are auxiliary obstructions in the operator family.",
+              "time": {
+                "note": "The study results record different values for time: First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C7": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Not measured by the study.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "type": "quantitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no risk-of-bias assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "study_bias",
+              "method": {
+                "state": "unknown"
+              },
+              "study_id": "doi:10.48550/arxiv.1909.03562"
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "study_ids": [
+              "doi:10.48550/arxiv.1909.03562"
+            ]
+          },
+          "outcome": {
+            "comparison": "Tao’s growing- and fixed-cutoff statements versus Lau’s positive basin lower count",
+            "metric": "Logarithmic exceptional mass versus lower natural density; partial summation for comparison.",
+            "name": {
+              "note": "The study results record different values for the outcome: First-passage exceptional mass; Fixed-target predecessor count.",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: As the starting-value scale tends to infinity and the cutoff grows as specified; Every X>=2, for a fixed h>=2; the error decreases when h grows.; As the initial-value bound x tends to infinity for a fixed target.",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: dimensionless logarithmic density; dimensionless probability; positive integers.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E7.1",
+              "E7.2",
+              "E7.3",
+              "E7.4",
+              "E7.5",
+              "E7.6"
+            ],
+            "source_ids": [
+              "L615c36dea55c20a03a09e71f",
+              "L67a6126e1e8736b9dd85bc0d"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "conditions": [
+                "C exists.",
+                "a is a fixed odd point on C.",
+                "D_A is the constant in Lau’s theorem."
+              ],
+              "population": "The full positive-integer basin B_C of a fixed nontrivial Collatz cycle C",
+              "time": "The starting-value bound tends to infinity"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: not_applicable (Recorded as not applying); The coefficient depends on t; the theorem is not a common positive lower coefficient for all targets..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "For every function f with f(N) tending to infinity.",
+                "Cutoff h>=2 and initial scale X>=2; absolute implied constants.",
+                "Fixed odd target t with 3 not dividing t; every X>0. The final theorem removes intermediate nonperiodicity and large-target hypotheses by seed selection."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Positive integer starting values sampled logarithmically.; Odd starting integers below each counting bound..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integers and their ordinary or accelerated odd trajectories.; Positive integers; fixed target not divisible by three..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: As the starting-value scale tends to infinity and the cutoff grows as specified; Every X>=2, for a fixed h>=2; the error decreases when h grows.; As the initial-value bound x tends to infinity for a fixed target.",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C8": {
+          "assertion": {
+            "relation": "descriptive",
+            "value": {
+              "note": "The claim rests on several study results and a synthesis of them that records no statistics.",
+              "state": "unknown"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-Lau, S-Bellman have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Lau’s linear family at a guaranteed arrival budget versus Bellman fast first-visit upper counts",
+            "metric": "Linear predecessor count, finite-clock polynomial exponent and base-converted arrival coefficient.",
+            "name": {
+              "note": "The study results record different values for the outcome: Fixed-target predecessor count; Fast-predecessor first-visit time; Optimised polynomial exponent gamma_k^+(beta).; Reported polynomial exponent of the cumulative fast-predecessor upper bound..",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: As the initial-value bound x tends to infinity for a fixed target; At the exhibited target visit; hence also as an upper bound at first visit.; First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: positive integers; map iterations; dimensionless exponent and speed coefficient; dimensionless exponent.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "derivation": {
+              "inputs": [
+                "R-Lau-count",
+                "R-Lau-time",
+                "R-Bellman-count",
+                "R-Bellman-clock",
+                "R-Bellman-ceiling",
+                "R-Bellman-certificate"
+              ],
+              "kind": "calculated",
+              "method": "other: Set subtraction and exact logarithm-base conversion; explicitly condition numerical deductions on the source-reported certificate."
+            },
+            "evidence_ids": [
+              "E8.1",
+              "E8.2",
+              "E8.3",
+              "E8.4",
+              "E8.5",
+              "E8.6",
+              "E8.7",
+              "E8.8",
+              "E8.9",
+              "E8.10",
+              "E8.11",
+              "E8.12",
+              "E8.13",
+              "E8.14",
+              "E8.15",
+              "E8.16",
+              "E8.17",
+              "E8.18",
+              "E8.19",
+              "E8.20"
+            ],
+            "source_ids": [
+              "L67a6126e1e8736b9dd85bc0d",
+              "Lab2338304426180ee4aa8392"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "First visits no later than (9/10)log2(X/a)"
+              ],
+              "conditions": [
+                "a is fixed and is an odd cycle point.",
+                "The printed depth-eight numerical certificate is valid.",
+                "The stated fixed-target theorem holds."
+              ],
+              "population": "Odd starts in the basin B_C of a fixed nontrivial positive Collatz cycle",
+              "time": "X tends to infinity; tau_a is the first target visit"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: The coefficient depends on t; the theorem is not a common positive lower coefficient for all targets.; not_applicable (Recorded as not applying); Unrestricted all-time predecessor count; Theorem 1 does not sum the infinite-depth tail..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Fixed odd target t with 3 not dividing t; every X>0. The final theorem removes intermediate nonperiodicity and large-target hypotheses by seed selection.",
+                "Theorem 1.3 and Proposition 8.4 give exhibited-arrival bounds for a selected counted family at each counting scale X; the bounds are not asserted for every predecessor. If t is odd, the accelerated endpoint is t itself; if t is even, it is the odd part of t.",
+                "Fixed k>=2, lambda>1, positive vector c and R with H^+_(k,lambda)c<=Rc; first visit within floor(beta log2(X/a)); X>=a.",
+                "All states before and including first arrival are distinct; intermediate heights are unrestricted.",
+                "Every residue depth k>=2; alpha=log2(3).",
+                "Beta=9/10; the text specifies valuation weights, finite tails and a positive witness exported outside the acquired text."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Odd starting integers below each counting bound.; Positive odd first-visit predecessors of a fixed odd target coprime to three..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integers; fixed target not divisible by three.; Positive odd integers and finite residue classes; negative rational cycles are auxiliary obstructions in the operator family..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: As the initial-value bound x tends to infinity for a fixed target; At the exhibited target visit; hence also as an upper bound at first visit.; First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C9": {
+          "assertion": {
+            "relation": "comparative",
+            "uncertainty": {
+              "note": "Not measured by the study.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "decimal": "2.41776668",
+                "span": {
+                  "end": 376,
+                  "start": 366,
+                  "text": "2.41776668"
+                }
+              },
+              "type": "quantitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-Lau, S-Bellman have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Lau’s linear family at a guaranteed arrival budget versus Bellman fast first-visit upper counts",
+            "metric": "Linear predecessor count, finite-clock polynomial exponent and base-converted arrival coefficient.",
+            "name": {
+              "note": "The study results record different values for the outcome: Fixed-target predecessor count; Fast-predecessor first-visit time; Optimised polynomial exponent gamma_k^+(beta).; Reported polynomial exponent of the cumulative fast-predecessor upper bound..",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: As the initial-value bound x tends to infinity for a fixed target; At the exhibited target visit; hence also as an upper bound at first visit.; First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: positive integers; map iterations; dimensionless exponent and speed coefficient; dimensionless exponent.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "derivation": {
+              "inputs": [
+                "rate = 3.4881",
+                "base = 2"
+              ],
+              "kind": "calculated",
+              "method": "rate * log(base)"
+            },
+            "evidence_ids": [
+              "E9.1",
+              "E9.2",
+              "E9.3",
+              "E9.4",
+              "E9.5",
+              "E9.6",
+              "E9.7",
+              "E9.8",
+              "E9.9",
+              "E9.10",
+              "E9.11",
+              "E9.12"
+            ],
+            "source_ids": [
+              "L67a6126e1e8736b9dd85bc0d",
+              "Lab2338304426180ee4aa8392"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "The converted arrival-budget coefficient beta_L=3.4881 ln(2), approximately 2.41776668, for Lau’s selected counted family.",
+                "The full upper Bellman family’s sublinear-exponent ceiling of approximately 1.21292."
+              ],
+              "conditions": [
+                "a is one fixed positive odd target with 3 not dividing a.",
+                "The starting integers n are positive and odd, with n<X and X>=a.",
+                "The exhibited-arrival guarantee concerns the selected counted family.",
+                "First visit is no later than the exhibited visit.",
+                "The step unit is one odd-to-odd Syracuse update; natural logarithms are converted to base two."
+              ],
+              "population": "Lau’s selected counted family of odd positive starts n<X reaching one fixed positive odd target a with 3 not dividing a, compared with the full upper Bellman certificate family.",
+              "time": "For X>=a, the exhibited arrival is within floor(3.4881 ln(n/a)) odd-to-odd Syracuse steps; first visit tau_a(n)<=floor(3.4881 ln(n/a))<=beta_L log2(X/a)."
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: The coefficient depends on t; the theorem is not a common positive lower coefficient for all targets.; not_applicable (Recorded as not applying); Unrestricted all-time predecessor count; Theorem 1 does not sum the infinite-depth tail..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Fixed odd target t with 3 not dividing t; every X>0. The final theorem removes intermediate nonperiodicity and large-target hypotheses by seed selection.",
+                "Theorem 1.3 and Proposition 8.4 give exhibited-arrival bounds for a selected counted family at each counting scale X; the bounds are not asserted for every predecessor. If t is odd, the accelerated endpoint is t itself; if t is even, it is the odd part of t.",
+                "Fixed k>=2, lambda>1, positive vector c and R with H^+_(k,lambda)c<=Rc; first visit within floor(beta log2(X/a)); X>=a.",
+                "All states before and including first arrival are distinct; intermediate heights are unrestricted.",
+                "Every residue depth k>=2; alpha=log2(3).",
+                "Beta=9/10; the text specifies valuation weights, finite tails and a positive witness exported outside the acquired text."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Odd starting integers below each counting bound.; Positive odd first-visit predecessors of a fixed odd target coprime to three..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integers; fixed target not divisible by three.; Positive odd integers and finite residue classes; negative rational cycles are auxiliary obstructions in the operator family..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: As the initial-value bound x tends to infinity for a fixed target; At the exhibited target visit; hence also as an upper bound at first visit.; First visit by floor(beta log2(X/a)); X/a grows.; First target visit, r>=0; no repeated laps.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C10": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Not measured by the study.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "high": {
+                "note": "The study result records no range for this value.",
+                "state": "unknown"
+              },
+              "low": {
+                "note": "The study result records no range for this value.",
+                "state": "unknown"
+              },
+              "type": "interval"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no risk-of-bias assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "study_bias",
+              "method": {
+                "state": "unknown"
+              },
+              "study_id": "doi:10.48550/arxiv.1909.03562"
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "study_ids": [
+              "doi:10.48550/arxiv.1909.03562"
+            ]
+          },
+          "outcome": {
+            "comparison": "Tao’s growing- and fixed-cutoff statements versus Lau’s positive basin lower count",
+            "metric": "Logarithmic exceptional mass versus lower natural density; partial summation for comparison.",
+            "name": {
+              "note": "The study results record different values for the outcome: First-passage exceptional mass; Fixed-target predecessor count.",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: As the starting-value scale tends to infinity and the cutoff grows as specified; Every X>=2, for a fixed h>=2; the error decreases when h grows.; As the initial-value bound x tends to infinity for a fixed target.",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: dimensionless logarithmic density; dimensionless probability; positive integers.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E10.1",
+              "E10.2",
+              "E10.3",
+              "E10.4",
+              "E10.5",
+              "E10.6",
+              "E10.7",
+              "E10.8",
+              "E10.9",
+              "E10.10",
+              "E10.11",
+              "E10.12",
+              "E10.13",
+              "E10.14",
+              "E10.15"
+            ],
+            "source_ids": [
+              "L615c36dea55c20a03a09e71f",
+              "L67a6126e1e8736b9dd85bc0d"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "The entire-orbit exceptional set for cutoff h"
+              ],
+              "conditions": [
+                "C exists.",
+                "b_C is the minimum over the entire basin, including preperiodic points.",
+                "2<=h<b_C is fixed.",
+                "a is a fixed odd point on C."
+              ],
+              "population": "Full positive basin B_C of a fixed hypothetical nontrivial Collatz cycle",
+              "time": "Lower and upper logarithmic densities as X tends to infinity"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: not_applicable (Recorded as not applying); The coefficient depends on t; the theorem is not a common positive lower coefficient for all targets..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "For every function f with f(N) tending to infinity.",
+                "Cutoff h>=2 and initial scale X>=2; absolute implied constants.",
+                "Fixed odd target t with 3 not dividing t; every X>0. The final theorem removes intermediate nonperiodicity and large-target hypotheses by seed selection."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Positive integer starting values sampled logarithmically.; Odd starting integers below each counting bound..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integers and their ordinary or accelerated odd trajectories.; Positive integers; fixed target not divisible by three..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: As the starting-value scale tends to infinity and the cutoff grows as specified; Every X>=2, for a fixed h>=2; the error decreases when h grows.; As the initial-value bound x tends to infinity for a fixed target.",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C11": {
+          "assertion": {
+            "relation": "comparative",
+            "uncertainty": {
+              "note": "Not measured by the study.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "text": "The source defines a minimum target-visit clock and uses distinctness to obtain the polynomial height correction; it does not assert a global arrival-time guarantee.",
+              "type": "qualitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-Bellman have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "First target visit versus later laps of a fixed cycle",
+            "metric": "Counts of distinct starting integers versus repeated visits.",
+            "name": {
+              "note": "The study results record different values for the outcome: Fast-predecessor first-visit time; Fixed-target predecessor count.",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: First target visit, r>=0; no repeated laps.; First visit by floor(beta log2(X/a)); X/a grows..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: map iterations; positive integers.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E11.1",
+              "E11.2",
+              "E11.3",
+              "E11.4"
+            ],
+            "source_ids": [
+              "Lab2338304426180ee4aa8392"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "The first-visit clock in the Bellman counting theorem"
+              ],
+              "conditions": [
+                "The cycle exists.",
+                "L counts odd-to-odd iterations."
+              ],
+              "population": "An odd starting point in the basin of a fixed positive Syracuse cycle with odd root a",
+              "time": "First visit tau_a(n), followed by integral multiples of the primitive odd period L"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: not_applicable (Recorded as not applying); Unrestricted all-time predecessor count; Theorem 1 does not sum the infinite-depth tail..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "All states before and including first arrival are distinct; intermediate heights are unrestricted.",
+                "Fixed k>=2, lambda>1, positive vector c and R with H^+_(k,lambda)c<=Rc; first visit within floor(beta log2(X/a)); X>=a."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Positive odd first-visit predecessors of a fixed odd target coprime to three.",
+              "setting": "Positive odd integers and finite residue classes; negative rational cycles are auxiliary obstructions in the operator family.",
+              "time": {
+                "note": "The study results record different values for time: First target visit, r>=0; no repeated laps.; First visit by floor(beta log2(X/a)); X/a grows..",
+                "state": "unknown"
+              }
+            }
+          }
+        }
+      },
+      "connector_result": "Cannot send a contribution containing a local path."
+    },
+    "design_source": "RUN-b99144f7ab32df9db4ea8a87949ae049"
+  },
+  "studies": [
+    {
+      "design": {
+        "funding": {
+          "state": "unknown"
+        },
+        "population": "Positive integer starting values sampled logarithmically.",
+        "sample_size": {
+          "note": "Recorded as not applying.",
+          "state": "not_applicable"
+        },
+        "type": "Analytical probability and number theory; theorem reduction and first-passage stabilisation."
+      },
+      "id": "doi:10.48550/arxiv.1909.03562",
+      "identifiers": {
+        "registrations": [],
+        "reports": [
+          {
+            "doi": "doi:10.48550/arxiv.1909.03562",
+            "main": true,
+            "source_ids": [
+              "s-1"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
