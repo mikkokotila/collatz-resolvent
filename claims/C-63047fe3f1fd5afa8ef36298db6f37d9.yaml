@@ -1,0 +1,44 @@
+id: C-63047fe3f1fd5afa8ef36298db6f37d9
+statement: If D>Δ, then for s=ln(2Q)/ln(2B) one has p≫s/ln(e/s). Thus R≤Q^A for fixed
+  A implies a positive mismatch fraction. This holds for any integer L satisfying
+  the strict gap condition.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3f58dc16f2c459c185b5470b2c284564
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor.
+      - No asserted numerical value of the absolute constant.
+    observed: {}
+  outcome:
+    name: Polynomial-width statement with offset
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If D>Δ, then for s=ln(2Q)/ln(2B) one has p≫s/ln(e/s). Thus R≤Q^A for fixed
+        A implies a positive mismatch fraction. This holds for any integer L satisfying
+        the strict gap condition.
+  provenance:
+    evidence_ids:
+    - E-3f58dc16f2c459c185b5470b2c284564
+    source_ids:
+    - S-746a0e8c5874509290e4aa2b0a0d1070
+    - S-f3644301f0fe522fb8742f499fc8c7b6
+    - S-3dae160e1474581aa7a0d4cb543dda7f
+    derivation:
+      kind: calculated
+      method: Polynomial-width statement with offset
+      inputs:
+      - No asserted numerical value of the absolute constant.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1

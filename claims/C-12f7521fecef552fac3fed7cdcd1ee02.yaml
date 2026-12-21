@@ -1,0 +1,48 @@
+id: C-12f7521fecef552fac3fed7cdcd1ee02
+statement: At Q=137528045312 and P=217976794617, if B/M≤256, the reference shift requires
+  at least 8604621619 mismatches and each upper shift requires at least 4351037814.
+  If instead B/M≤2^65536 these necessary lower bounds are 3324034 and 3322159 respectively.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-89677cf34c4d5607bab8e86a8d85f158
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor. Fix Q=137528045312,
+        P=217976794617. Reference length K=72057431991 and target L=114208327604 satisfy
+        QL−PK=1. Upper targets use L=ceil(KP/Q).
+      - Twenty-six rows covering 13 conditional width caps and two choices of shift
+        policy. Neither cap follows from this analysis.
+    observed: {}
+  outcome:
+    name: Explicit width scenarios
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q=137528045312 and P=217976794617, if B/M≤256, the reference shift
+        requires at least 8604621619 mismatches and each upper shift requires at least
+        4351037814. If instead B/M≤2^65536 these necessary lower bounds are 3324034
+        and 3322159 respectively.
+  provenance:
+    evidence_ids:
+    - E-89677cf34c4d5607bab8e86a8d85f158
+    source_ids:
+    - S-fe6af5342adb5eba8e6c00887f08c5b2
+    - S-80fc9cdec873555eae7b7354bd2e926f
+    derivation:
+      kind: calculated
+      method: Explicit width scenarios
+      inputs:
+      - Twenty-six rows covering 13 conditional width caps and two choices of shift
+        policy. Neither cap follows from this analysis.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1

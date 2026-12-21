@@ -1,0 +1,42 @@
+id: C-182a4fff5a475d90bd4ae875b7197067
+statement: If D>Δ and W=Q−K, put ρ_i=1−exp(E_i−D), E_i=sum over the K steps starting
+  at i of ln(1+1/(3z_j)). Then TV(lnρ)≤2 min(Δ/(D−Δ),ceil(Q/W) ln(1+Δ/(D−Δ))). Here
+  TV sums absolute cyclic differences.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d42fccde341050bca26002d901beec3f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor.
+      - Any integer L with D>Δ. The strict positive offset is essential to this proof.
+    observed: {}
+  outcome:
+    name: Positive complementary gap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If D>Δ and W=Q−K, put ρ_i=1−exp(E_i−D), E_i=sum over the K steps starting
+        at i of ln(1+1/(3z_j)). Then TV(lnρ)≤2 min(Δ/(D−Δ),ceil(Q/W) ln(1+Δ/(D−Δ))).
+        Here TV sums absolute cyclic differences.
+  provenance:
+    evidence_ids:
+    - E-d42fccde341050bca26002d901beec3f
+    source_ids:
+    - S-746a0e8c5874509290e4aa2b0a0d1070
+    derivation:
+      kind: calculated
+      method: Positive complementary gap
+      inputs:
+      - Any integer L with D>Δ. The strict positive offset is essential to this proof.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1

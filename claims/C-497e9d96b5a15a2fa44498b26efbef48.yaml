@@ -1,0 +1,42 @@
+id: C-497e9d96b5a15a2fa44498b26efbef48
+statement: For any collection of distinct labels with QL−PK>0, the r-th least mismatch
+  count is at least T min(1,r/J), with T and J as in the joint order bound.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c1e81ed291c053a59d8f72b7e8b328a0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor.
+      - T=cQ s/ln(e/s), s=ln(2Q)/ln(2B), J=min(bP−aQ) for lower rationals a/b with
+        b>0. No determinant-zero assertion here.
+    observed: {}
+  outcome:
+    name: Ordered counts of positive determinants
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any collection of distinct labels with QL−PK>0, the r-th least mismatch
+        count is at least T min(1,r/J), with T and J as in the joint order bound.
+  provenance:
+    evidence_ids:
+    - E-c1e81ed291c053a59d8f72b7e8b328a0
+    source_ids:
+    - S-f3644301f0fe522fb8742f499fc8c7b6
+    derivation:
+      kind: calculated
+      method: Ordered counts of positive determinants
+      inputs:
+      - T=cQ s/ln(e/s), s=ln(2Q)/ln(2B), J=min(bP−aQ) for lower rationals a/b with
+        b>0. No determinant-zero assertion here.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1
