@@ -1,0 +1,43 @@
+id: C-18a04cf7991a5e60917b477efeac977c
+statement: At a fixed proper label (L,K) with 0<K<Q, each odd binary hit z_(i+K)=2^a_i
+  z_i+r_i contributes J_i(a_i+v_(i+K−1))−J_i(J_i−1)/2 ordered scaled pairs including
+  pure ends, where v_i=t_(i+1)−t_i and J_i=min(v_(i−1),a_i−floor(log₂ r_i)). The sum
+  over hits counts all such pairs once.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-12349d7883945d499703cb3d42bf9a7d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer shortcut cycle of period P with Q odd departures. T(x)=(3x+1)/2
+        on odds and x/2 on evens. Δ=P ln 2−Q ln 3. No width restriction, verification
+        floor or coprimality assumption unless indicated. Sign and count formulas
+        use the definitions in method_metadata.replay proof.md.
+      - Only 1≤r_i<2^a_i.
+    observed: {}
+  outcome:
+    name: Number of scaled pairs with one label
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At a fixed proper label (L,K) with 0<K<Q, each odd binary hit z_(i+K)=2^a_i
+        z_i+r_i contributes J_i(a_i+v_(i+K−1))−J_i(J_i−1)/2 ordered scaled pairs including
+        pure ends, where v_i=t_(i+1)−t_i and J_i=min(v_(i−1),a_i−floor(log₂ r_i)).
+        The sum over hits counts all such pairs once.
+  provenance:
+    evidence_ids:
+    - E-12349d7883945d499703cb3d42bf9a7d
+    source_ids:
+    - S-3ba9463424d35b9386b5865b2ce89363
+    derivation:
+      kind: calculated
+      method: Number of scaled pairs with one label
+      inputs:
+      - Only 1≤r_i<2^a_i.
+edition:
+  submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+  number: 1

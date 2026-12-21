@@ -1,0 +1,43 @@
+id: C-6287e20bacc65b918a2981f51503def8
+statement: For a scaled interval Y=dX+r with 1≤r<d, a fixed anchor X and label (L,K),
+  the allowable target times fill exactly j_K(X)+1 through L inclusive, where j_h
+  indexes the time of the h-th odd departure from X. Each label with a hit has a ternary
+  hit and an odd-to-odd binary hit.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d945cb089b235aeeb794ea52fa02ade2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer shortcut cycle of period P with Q odd departures. T(x)=(3x+1)/2
+        on odds and x/2 on evens. Δ=P ln 2−Q ln 3. No width restriction, verification
+        floor or coprimality assumption unless indicated. Sign and count formulas
+        use the definitions in method_metadata.replay proof.md.
+      - Keep the label fixed.
+    observed: {}
+  outcome:
+    name: Propagation at fixed label
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a scaled interval Y=dX+r with 1≤r<d, a fixed anchor X and label (L,K),
+        the allowable target times fill exactly j_K(X)+1 through L inclusive, where
+        j_h indexes the time of the h-th odd departure from X. Each label with a hit
+        has a ternary hit and an odd-to-odd binary hit.
+  provenance:
+    evidence_ids:
+    - E-d945cb089b235aeeb794ea52fa02ade2
+    source_ids:
+    - S-3ba9463424d35b9386b5865b2ce89363
+    derivation:
+      kind: calculated
+      method: Propagation at fixed label
+      inputs:
+      - Keep the label fixed.
+edition:
+  submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+  number: 1

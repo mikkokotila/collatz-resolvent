@@ -1,0 +1,43 @@
+id: C-d5588c30fb765680bcca7d8ed576f84c
+statement: For a cycle of type (P,Q), an ascending chain of n states with successive
+  relations Y=dX+r, 1≤r<d=2^a 3^b for nonnegative integers a,b, has n≤H(P,Q)=min_{q≥1,p<q
+  log₂3}(qP−pQ) over integer p,q. This is the exact maximum number of formal positive-gap
+  summands of (P,Q) with positive second coordinates.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1f55e6dc24d4572f91f728ddb21049c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer shortcut cycle of period P with Q odd departures. T(x)=(3x+1)/2
+        on odds and x/2 on evens. Δ=P ln 2−Q ln 3. No width restriction, verification
+        floor or coprimality assumption unless indicated. Sign and count formulas
+        use the definitions in method_metadata.replay proof.md.
+      - Applies for log₂ 3 < P/Q ≤ 2. Attainment is for formal decompositions only.
+    observed: {}
+  outcome:
+    name: Packing by subdivisions of a positive logarithmic gap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a cycle of type (P,Q), an ascending chain of n states with successive
+        relations Y=dX+r, 1≤r<d=2^a 3^b for nonnegative integers a,b, has n≤H(P,Q)=min_{q≥1,p<q
+        log₂3}(qP−pQ) over integer p,q. This is the exact maximum number of formal
+        positive-gap summands of (P,Q) with positive second coordinates.
+  provenance:
+    evidence_ids:
+    - E-1f55e6dc24d4572f91f728ddb21049c5
+    source_ids:
+    - S-3ba9463424d35b9386b5865b2ce89363
+    derivation:
+      kind: calculated
+      method: Packing by subdivisions of a positive logarithmic gap
+      inputs:
+      - Applies for log₂ 3 < P/Q ≤ 2. Attainment is for formal decompositions only.
+edition:
+  submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+  number: 1

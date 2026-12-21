@@ -1,0 +1,41 @@
+id: C-d503fefa28fb59f4aa2e2482e072e0ca
+statement: If an odd binary hit has survived up to index i with v_i≥2, it changes
+  from positive to negative at i, i+1 or i+2. With v_i≥3 the change occurs at i or
+  i+1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ca4bca36d42b573a99b253b2b784475f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer shortcut cycle of period P with Q odd departures. T(x)=(3x+1)/2
+        on odds and x/2 on evens. Δ=P ln 2−Q ln 3. No width restriction, verification
+        floor or coprimality assumption unless indicated. Sign and count formulas
+        use the definitions in method_metadata.replay proof.md.
+      - One step means one move to the next odd state.
+    observed: {}
+  outcome:
+    name: Short delay after a division by four
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If an odd binary hit has survived up to index i with v_i≥2, it changes
+        from positive to negative at i, i+1 or i+2. With v_i≥3 the change occurs at
+        i or i+1.
+  provenance:
+    evidence_ids:
+    - E-ca4bca36d42b573a99b253b2b784475f
+    source_ids:
+    - S-3ba9463424d35b9386b5865b2ce89363
+    derivation:
+      kind: calculated
+      method: Short delay after a division by four
+      inputs:
+      - One step means one move to the next odd state.
+edition:
+  submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+  number: 1
