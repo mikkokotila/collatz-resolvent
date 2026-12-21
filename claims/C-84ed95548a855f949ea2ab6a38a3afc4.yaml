@@ -1,0 +1,45 @@
+id: C-84ed95548a855f949ea2ab6a38a3afc4
+statement: At F and slope 0.505 with J=64, H=96, e=1, D=7 and U=2000 the unrefined
+  eight-cell bound is 31905524666.489. Refining 17 selected cells saves 283943365.797
+  with 15 positive gains. The final normalized bound is 31621581300.692.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-aa6a81aa8aa9530ca98e41610dd12db6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+    observed: {}
+  outcome:
+    name: Which refinement crossed the threshold
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F and slope 0.505 with J=64, H=96, e=1, D=7 and U=2000 the unrefined
+        eight-cell bound is 31905524666.489. Refining 17 selected cells saves 283943365.797
+        with 15 positive gains. The final normalized bound is 31621581300.692.
+  provenance:
+    evidence_ids:
+    - E-aa6a81aa8aa9530ca98e41610dd12db6
+    source_ids:
+    - S-0cf5267226f55983901e51b70b33d575
+    - S-1c6e9ebe81e754a4aabe61ba6ff0bb26
+    - S-52e9f10f45855a25b6057abf538b1327
+    derivation:
+      kind: calculated
+      method: Which refinement crossed the threshold
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

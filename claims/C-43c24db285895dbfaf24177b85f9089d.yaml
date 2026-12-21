@@ -1,0 +1,50 @@
+id: C-43c24db285895dbfaf24177b85f9089d
+statement: At F the new first loss against both references and the previous G2 project
+  list is Q=2299251005042, P=3644226622737 after 276 shared survivors. Depth six alone
+  loses the 295th, Q=2371308437033.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-335546870b0050d8821f95091725676a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+    observed: {}
+  outcome:
+    name: First additional odd period
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F the new first loss against both references and the previous G2 project
+        list is Q=2299251005042, P=3644226622737 after 276 shared survivors. Depth
+        six alone loses the 295th, Q=2371308437033.
+  provenance:
+    evidence_ids:
+    - E-335546870b0050d8821f95091725676a
+    source_ids:
+    - S-c21dcea2f4b258d5b5439630de07460a
+    - S-a57d097e90935540ba2043a679456cae
+    derivation:
+      kind: calculated
+      method: First additional odd period
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

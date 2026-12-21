@@ -1,0 +1,55 @@
+id: C-e302d4c9d56552fcb2682cad720006b3
+statement: At F, individually admissible Q in order of frozen paper, companion program,
+  prior G2, depth six, and final filter at 10^19, from 1 through 10000000000000000000
+  the counts are 5515906189070745, 5502269416052424, 2526288752048808, 2526288752046188,
+  2526288752046187. In the open-left decade band from 1000000000000000001 through
+  10000000000000000000 the counts are 5460747127180564, 5447246721891966, 2495742406974437,
+  2495742406974437, 2495742406974437.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8457019074a05b848263653d87454016
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+    observed: {}
+  outcome:
+    name: Odd period counts at 10^19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F, individually admissible Q in order of frozen paper, companion program,
+        prior G2, depth six, and final filter at 10^19, from 1 through 10000000000000000000
+        the counts are 5515906189070745, 5502269416052424, 2526288752048808, 2526288752046188,
+        2526288752046187. In the open-left decade band from 1000000000000000001 through
+        10000000000000000000 the counts are 5460747127180564, 5447246721891966, 2495742406974437,
+        2495742406974437, 2495742406974437.
+  provenance:
+    evidence_ids:
+    - E-8457019074a05b848263653d87454016
+    source_ids:
+    - S-c21dcea2f4b258d5b5439630de07460a
+    derivation:
+      kind: calculated
+      method: Odd period counts at 10^19
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

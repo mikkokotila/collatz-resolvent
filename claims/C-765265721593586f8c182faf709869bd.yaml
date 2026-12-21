@@ -1,0 +1,45 @@
+id: C-765265721593586f8c182faf709869bd
+statement: At F and (h,k)=(3644226622737,2299251005042) any k consecutive odd departures
+  satisfy E(k)<h ln2−k ln3−34203/10^18.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-30d3a2f694415c9588095b1b6ff91f32
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+    observed: {}
+  outcome:
+    name: Long block through any number of laps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F and (h,k)=(3644226622737,2299251005042) any k consecutive odd departures
+        satisfy E(k)<h ln2−k ln3−34203/10^18.
+  provenance:
+    evidence_ids:
+    - E-30d3a2f694415c9588095b1b6ff91f32
+    source_ids:
+    - S-abf183df17875c8d8894512cafecfbe3
+    derivation:
+      kind: calculated
+      method: Long block through any number of laps
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

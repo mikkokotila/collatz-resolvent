@@ -1,0 +1,49 @@
+id: C-6b4b7d1312775af88c59f13f800318f7
+statement: At F among 199352966504 consecutive observations at spacing a=114208327604
+  shortcut steps the log states are pairwise more than 79175/10^18 apart. Any interval
+  of that log length contains at most a fraction 1/199352966504 of all dates.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cb2a9e622c5c52dbae1d294a643fd64d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+    observed: {}
+  outcome:
+    name: Spacing of sampled logarithms
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F among 199352966504 consecutive observations at spacing a=114208327604
+        shortcut steps the log states are pairwise more than 79175/10^18 apart. Any
+        interval of that log length contains at most a fraction 1/199352966504 of
+        all dates.
+  provenance:
+    evidence_ids:
+    - E-cb2a9e622c5c52dbae1d294a643fd64d
+    source_ids:
+    - S-abf183df17875c8d8894512cafecfbe3
+    - S-a57d097e90935540ba2043a679456cae
+    derivation:
+      kind: calculated
+      method: Spacing of sampled logarithms
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

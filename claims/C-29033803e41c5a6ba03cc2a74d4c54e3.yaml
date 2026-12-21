@@ -1,0 +1,44 @@
+id: C-29033803e41c5a6ba03cc2a74d4c54e3
+statement: At F, the D=6, J=64, H=96, e=1, U=1000 four-cell bounds t for c=0.520,
+  0.495, 0.488, 0.474 are respectively 11863541755.488, 66345853991.425, 105380115685.297
+  and 259380886432.745.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5e389916463657b2980d70793d324287
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+    observed: {}
+  outcome:
+    name: Companion charges
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F, the D=6, J=64, H=96, e=1, U=1000 four-cell bounds t for c=0.520,
+        0.495, 0.488, 0.474 are respectively 11863541755.488, 66345853991.425, 105380115685.297
+        and 259380886432.745.
+  provenance:
+    evidence_ids:
+    - E-5e389916463657b2980d70793d324287
+    source_ids:
+    - S-0cf5267226f55983901e51b70b33d575
+    - S-52e9f10f45855a25b6057abf538b1327
+    derivation:
+      kind: calculated
+      method: Companion charges
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

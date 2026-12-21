@@ -1,0 +1,44 @@
+id: C-a270d1c66e775facba2a34fe63376f37
+statement: At F a bin of width 3^e times 2^J has at most one start for each J-bit
+  parity word and initial unit modulo 3^e. Maximizing the clipped charge over admissible
+  suffixes to H≥J preserves the shared upper bound on distinct starts.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7530d0fe7be7586ba4fa2fc77485502b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+    observed: {}
+  outcome:
+    name: Integer key and admissible continuation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F a bin of width 3^e times 2^J has at most one start for each J-bit
+        parity word and initial unit modulo 3^e. Maximizing the clipped charge over
+        admissible suffixes to H≥J preserves the shared upper bound on distinct starts.
+  provenance:
+    evidence_ids:
+    - E-7530d0fe7be7586ba4fa2fc77485502b
+    source_ids:
+    - S-1c6e9ebe81e754a4aabe61ba6ff0bb26
+    - S-52e9f10f45855a25b6057abf538b1327
+    derivation:
+      kind: calculated
+      method: Integer key and admissible continuation
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

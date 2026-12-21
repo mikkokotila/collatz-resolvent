@@ -1,0 +1,46 @@
+id: C-9abc52c066255faeb164921f9144b873
+statement: Under the completed 128-odd-prefix test at F, ME(l)<0.541l+127·0.459 for
+  every l>0 consecutive odd departures, including repeated laps.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2b7038df1ce652a6bd91cd8962b3fe0c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+    observed: {}
+  outcome:
+    name: Prefix estimate on arbitrary odd stretches
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the completed 128-odd-prefix test at F, ME(l)<0.541l+127·0.459 for
+        every l>0 consecutive odd departures, including repeated laps.
+  provenance:
+    evidence_ids:
+    - E-2b7038df1ce652a6bd91cd8962b3fe0c
+    source_ids:
+    - S-b853cdcd006a5ee4a9bd0e19e21d3d5c
+    - S-abf183df17875c8d8894512cafecfbe3
+    derivation:
+      kind: calculated
+      method: Prefix estimate on arbitrary odd stretches
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1
