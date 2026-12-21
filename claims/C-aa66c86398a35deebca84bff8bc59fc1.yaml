@@ -1,0 +1,44 @@
+id: C-aa66c86398a35deebca84bff8bc59fc1
+statement: After a legal lap the centered cap permits 35 to 38 more forward bits or
+  23 to 24 matching odd inverses. After floor(P/2) forward steps, floor(Q/2) plus
+  23 to 25 inverse odds suffice. With a full inverse lap 35 to 38 forward bits suffice.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-75dd6f86a33755b481fa9f9867c4ca61
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - Full word arithmetic with no large-period enumeration. For the 49 comparison
+        rows use the frozen input through 10^12 and F=2075 times 2^60 where specified.
+    observed: {}
+  outcome:
+    name: Certification at the 49 pairs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: After a legal lap the centered cap permits 35 to 38 more forward bits
+        or 23 to 24 matching odd inverses. After floor(P/2) forward steps, floor(Q/2)
+        plus 23 to 25 inverse odds suffice. With a full inverse lap 35 to 38 forward
+        bits suffice.
+  provenance:
+    evidence_ids:
+    - E-75dd6f86a33755b481fa9f9867c4ca61
+    source_ids:
+    - S-12518d6a047259adb52202f1f961bbaf
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Certification at the 49 pairs
+      inputs:
+      - Full word arithmetic with no large-period enumeration. For the 49 comparison
+        rows use the frozen input through 10^12 and F=2075 times 2^60 where specified.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

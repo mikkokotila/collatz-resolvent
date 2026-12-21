@@ -1,0 +1,40 @@
+id: C-8ca222dfe7ff5641a8b1a0e2a67a30f8
+statement: The carries e_i=2(T(y_i)−y_(i+1))/N lie in {−1,0,1,2}. Evenness is the
+  extra-bit test. With z_i=x_i−y_i one has 2z_(i+1)=3^w_i z_i+N e_i.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4e4a6ece6b88567d97c0e38aa8b4dcd2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - Rational orbit x_i. Use least positive representatives y_i in [1,N], N=2^ℓ,
+        ℓ≥1. W is the full maximum over minimum.
+    observed: {}
+  outcome:
+    name: One-bit consistency
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The carries e_i=2(T(y_i)−y_(i+1))/N lie in {−1,0,1,2}. Evenness is the
+        extra-bit test. With z_i=x_i−y_i one has 2z_(i+1)=3^w_i z_i+N e_i.
+  provenance:
+    evidence_ids:
+    - E-4e4a6ece6b88567d97c0e38aa8b4dcd2
+    source_ids:
+    - S-a82a14c94ed3503ab8a9aaee66196683
+    derivation:
+      kind: calculated
+      method: One-bit consistency
+      inputs:
+      - Rational orbit x_i. Use least positive representatives y_i in [1,N], N=2^ℓ,
+        ℓ≥1. W is the full maximum over minimum.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

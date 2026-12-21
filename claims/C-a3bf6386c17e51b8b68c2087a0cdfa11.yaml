@@ -1,0 +1,37 @@
+id: C-a3bf6386c17e51b8b68c2087a0cdfa11
+statement: If x_P and n have the same next k parity inputs, then 2^k divides x_P−n.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2993b5fd36e05a9fb04220da3b22700a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut T with x_i=T^i(n), Q odd inputs in P steps with
+        multiplicity. A path need not close or have least period P.
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+    observed: {}
+  outcome:
+    name: Matched bits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If x_P and n have the same next k parity inputs, then 2^k divides x_P−n.
+  provenance:
+    evidence_ids:
+    - E-2993b5fd36e05a9fb04220da3b22700a
+    source_ids:
+    - S-b2d4d8718278533e824cdda5e93c200d
+    derivation:
+      kind: calculated
+      method: Matched bits
+      inputs:
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

@@ -1,0 +1,44 @@
+id: C-f331f5b797415ba0bfc877160f83aeee
+statement: On 17→8 over six steps the improvement reaches 64/27, retained after a
+  halving. On 14→17 over three steps with gain 9/8 the final odd competitor forces
+  and attains improvement 4/3.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6474e16335bd59b2995b7c4ccbe8dfa1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Transient positive paths in the basin of 1. Only the local improvement and
+        rank identities are tested.
+    observed: {}
+  outcome:
+    name: Attained improvements
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On 17→8 over six steps the improvement reaches 64/27, retained after a
+        halving. On 14→17 over three steps with gain 9/8 the final odd competitor
+        forces and attains improvement 4/3.
+  provenance:
+    evidence_ids:
+    - E-6474e16335bd59b2995b7c4ccbe8dfa1
+    source_ids:
+    - S-b29099330f6a5d6094bae56702047257
+    - S-22184586868f5fec8587b882ed695362
+    - S-ea6d6ed4c96f59faaa401dd610965f71
+    derivation:
+      kind: calculated
+      method: Attained improvements
+      inputs:
+      - Transient positive paths in the basin of 1. Only the local improvement and
+        rank identities are tested.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

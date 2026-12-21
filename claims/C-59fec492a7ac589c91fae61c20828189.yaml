@@ -1,0 +1,53 @@
+id: C-59fec492a7ac589c91fae61c20828189
+statement: For z≠x and q>g·2^P/3^Q on a proper arc the winning odd count r_x must
+  exceed v₃(z−x). For a zero-length comparison at x any path z→x with gain above one
+  likewise requires a residue mismatch.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c58ff475ed5a5a4cab4ee411abfd35a9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge. For lap budgets and cut conclusions
+        every comparison arc follows the cycle within one lap. Disjointness concerns
+        cycle edges. The local inequality alone also works for paths in the basin.
+    observed: {}
+  outcome:
+    name: Necessary odd counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For z≠x and q>g·2^P/3^Q on a proper arc the winning odd count r_x must
+        exceed v₃(z−x). For a zero-length comparison at x any path z→x with gain above
+        one likewise requires a residue mismatch.
+  provenance:
+    evidence_ids:
+    - E-c58ff475ed5a5a4cab4ee411abfd35a9
+    source_ids:
+    - S-ea6d6ed4c96f59faaa401dd610965f71
+    - S-22184586868f5fec8587b882ed695362
+    derivation:
+      kind: calculated
+      method: Necessary odd counts
+      inputs:
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge. For lap budgets and cut conclusions
+        every comparison arc follows the cycle within one lap. Disjointness concerns
+        cycle edges. The local inequality alone also works for paths in the basin.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

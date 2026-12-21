@@ -1,0 +1,39 @@
+id: C-75e6d6e0600855df955dd1aa60de4df1
+statement: For odd n with all odd departures at least n the same endpoint bound holds
+  when n occurs at most once and every higher odd value at most six times.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-19a09a130a345f9ea8633e1dc7b14ea7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut T with x_i=T^i(n), Q odd inputs in P steps with
+        multiplicity. A path need not close or have least period P.
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+    observed: {}
+  outcome:
+    name: Allowed repeats
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For odd n with all odd departures at least n the same endpoint bound holds
+        when n occurs at most once and every higher odd value at most six times.
+  provenance:
+    evidence_ids:
+    - E-19a09a130a345f9ea8633e1dc7b14ea7
+    source_ids:
+    - S-b2d4d8718278533e824cdda5e93c200d
+    derivation:
+      kind: calculated
+      method: Allowed repeats
+      inputs:
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

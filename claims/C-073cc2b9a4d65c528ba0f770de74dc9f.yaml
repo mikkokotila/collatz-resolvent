@@ -1,0 +1,42 @@
+id: C-073cc2b9a4d65c528ba0f770de74dc9f
+statement: The fixed-floor 128-step cover gives Σ F/x≤0.541l+127·0.459 over any l
+  consecutive odd inputs x.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-05249811a5635ec293af9aa30da9a8a6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+    observed: {}
+  outcome:
+    name: Consecutive reciprocal control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The fixed-floor 128-step cover gives Σ F/x≤0.541l+127·0.459 over any l
+        consecutive odd inputs x.
+  provenance:
+    evidence_ids:
+    - E-05249811a5635ec293af9aa30da9a8a6
+    source_ids:
+    - S-34cad614f540550ea5111ff29db6ddae
+    derivation:
+      kind: calculated
+      method: Consecutive reciprocal control
+      inputs:
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

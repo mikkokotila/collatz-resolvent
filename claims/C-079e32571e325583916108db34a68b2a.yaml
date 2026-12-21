@@ -1,0 +1,42 @@
+id: C-079e32571e325583916108db34a68b2a
+statement: Put t=Q+61834/541−3000FΔ/541. Then (Y+1)/(M+1)<(3/2)^t. If 3FΔ>3 then (Y+1)/(F+1)<(3/2)^t
+  as well.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b33700faeabc51e8b3422796a59d19a1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+    observed: {}
+  outcome:
+    name: Absolute size of the peak
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Put t=Q+61834/541−3000FΔ/541. Then (Y+1)/(M+1)<(3/2)^t. If 3FΔ>3 then
+        (Y+1)/(F+1)<(3/2)^t as well.
+  provenance:
+    evidence_ids:
+    - E-b33700faeabc51e8b3422796a59d19a1
+    source_ids:
+    - S-34cad614f540550ea5111ff29db6ddae
+    derivation:
+      kind: calculated
+      method: Absolute size of the peak
+      inputs:
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

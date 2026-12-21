@@ -1,0 +1,42 @@
+id: C-7bc3ab63b21d5f0286ac9e59684bdb6e
+statement: For J≥1 edge-disjoint arcs a→b in one lap, Σ max(0,log_(3/2)((b+1)/(a+1)))+(3000/541)FΔ
+  < Q+(61834/541)J.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-29e047d47ece547f9b4b3b20a55eafde
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+    observed: {}
+  outcome:
+    name: Joint peak bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For J≥1 edge-disjoint arcs a→b in one lap, Σ max(0,log_(3/2)((b+1)/(a+1)))+(3000/541)FΔ
+        < Q+(61834/541)J.
+  provenance:
+    evidence_ids:
+    - E-29e047d47ece547f9b4b3b20a55eafde
+    source_ids:
+    - S-34cad614f540550ea5111ff29db6ddae
+    derivation:
+      kind: calculated
+      method: Joint peak bound
+      inputs:
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

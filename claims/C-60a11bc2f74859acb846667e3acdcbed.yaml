@@ -1,0 +1,45 @@
+id: C-60a11bc2f74859acb846667e3acdcbed
+statement: Choose f_i≥1 forward bits and r_i≥0 inverse odd tests per date, with cyclic
+  extension. If 2^min(f_i−1,f_(i+1)) 3^min(r_i+w_i,r_(i+1)) > H_(i+1)n(1/g−1)+1/2
+  at every letter w_i, separate integer solutions in the strips with y_0=y_P=n are
+  equivalent to an actual cycle at n.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8b3c8477c63b57fda9e0fb1a7983ba73
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+    observed: {}
+  outcome:
+    name: Local existence implies closure
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Choose f_i≥1 forward bits and r_i≥0 inverse odd tests per date, with cyclic
+        extension. If 2^min(f_i−1,f_(i+1)) 3^min(r_i+w_i,r_(i+1)) > H_(i+1)n(1/g−1)+1/2
+        at every letter w_i, separate integer solutions in the strips with y_0=y_P=n
+        are equivalent to an actual cycle at n.
+  provenance:
+    evidence_ids:
+    - E-8b3c8477c63b57fda9e0fb1a7983ba73
+    source_ids:
+    - S-f4c33aa388095432a63513ed55d72606
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Local existence implies closure
+      inputs:
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

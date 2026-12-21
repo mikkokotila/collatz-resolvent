@@ -1,0 +1,42 @@
+id: C-87a95e4877a050f2b76eda8e7d21d68a
+statement: At any rotation of a legal forward lap with distinct odd inputs at least
+  n and endpoint at least n, k extra matching bits and a matching suffix from n with
+  r odd inputs force return when 3·2^k3^r≥Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-efc5e6079e635c87be3e4db4b0d12801
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+    observed: {}
+  outcome:
+    name: Three tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At any rotation of a legal forward lap with distinct odd inputs at least
+        n and endpoint at least n, k extra matching bits and a matching suffix from
+        n with r odd inputs force return when 3·2^k3^r≥Q.
+  provenance:
+    evidence_ids:
+    - E-efc5e6079e635c87be3e4db4b0d12801
+    source_ids:
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Three tests
+      inputs:
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

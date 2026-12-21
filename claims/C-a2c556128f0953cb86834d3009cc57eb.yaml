@@ -1,0 +1,40 @@
+id: C-a2c556128f0953cb86834d3009cc57eb
+statement: Rotation at a minimum of P S_i−Qi gives S_i≥iQ/P for every prefix odd count.
+  Odd date j starting at zero is at most floor(jP/Q), and H_i=3^S_i/2^i≥g^(i/P).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4ed79c355668592c831a1ff9dcc3b136
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+    observed: {}
+  outcome:
+    name: Centered word
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Rotation at a minimum of P S_i−Qi gives S_i≥iQ/P for every prefix odd
+        count. Odd date j starting at zero is at most floor(jP/Q), and H_i=3^S_i/2^i≥g^(i/P).
+  provenance:
+    evidence_ids:
+    - E-4ed79c355668592c831a1ff9dcc3b136
+    source_ids:
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Centered word
+      inputs:
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

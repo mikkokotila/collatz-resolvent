@@ -1,0 +1,45 @@
+id: C-a8e3bcd027e158f981764df512a11496
+statement: Against ℓ=P−Q the largest reduction in the sufficient window parameter
+  is 87.7383 percent rounded down at Q=930159797213, from 544108601048 to 66716517980.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-268fe8d56b1253aaa523d33a34fe4876
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+    observed: {}
+  outcome:
+    name: Window reduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Against ℓ=P−Q the largest reduction in the sufficient window parameter
+        is 87.7383 percent rounded down at Q=930159797213, from 544108601048 to 66716517980.
+  provenance:
+    evidence_ids:
+    - E-268fe8d56b1253aaa523d33a34fe4876
+    source_ids:
+    - S-34cad614f540550ea5111ff29db6ddae
+    - S-c63f25553ffe568d8d9769a141d75bcb
+    - S-12518d6a047259adb52202f1f961bbaf
+    - S-a82a14c94ed3503ab8a9aaee66196683
+    derivation:
+      kind: calculated
+      method: Window reduction
+      inputs:
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

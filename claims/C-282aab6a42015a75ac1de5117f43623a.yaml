@@ -1,0 +1,47 @@
+id: C-282aab6a42015a75ac1de5117f43623a
+statement: For all 49 pairs reject words with any homogeneous arc gain above 2^w for
+  w=width_bits in peaks.csv. On remaining primitive words the all-rotation test at
+  ℓ=w+71 decides integer realization under the fixed inputs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7cefa69a9a1b5043b36b1c8d7ab7a91d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+    observed: {}
+  outcome:
+    name: A shorter all-rotation test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For all 49 pairs reject words with any homogeneous arc gain above 2^w
+        for w=width_bits in peaks.csv. On remaining primitive words the all-rotation
+        test at ℓ=w+71 decides integer realization under the fixed inputs.
+  provenance:
+    evidence_ids:
+    - E-7cefa69a9a1b5043b36b1c8d7ab7a91d
+    source_ids:
+    - S-34cad614f540550ea5111ff29db6ddae
+    - S-c63f25553ffe568d8d9769a141d75bcb
+    - S-12518d6a047259adb52202f1f961bbaf
+    - S-a82a14c94ed3503ab8a9aaee66196683
+    derivation:
+      kind: calculated
+      method: A shorter all-rotation test
+      inputs:
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

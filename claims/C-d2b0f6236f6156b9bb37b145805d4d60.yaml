@@ -1,0 +1,39 @@
+id: C-d2b0f6236f6156b9bb37b145805d4d60
+statement: If the odd departures are distinct and at least n, then 3·2^P x_P ≤ 3^Q(3n+Q).
+  The proof only needs 3x≥3n+j at each zero-based odd rank j.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ed15262d8bc25b44b27dbe2c86d63379
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut T with x_i=T^i(n), Q odd inputs in P steps with
+        multiplicity. A path need not close or have least period P.
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+    observed: {}
+  outcome:
+    name: Endpoint telescoping
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If the odd departures are distinct and at least n, then 3·2^P x_P ≤ 3^Q(3n+Q).
+        The proof only needs 3x≥3n+j at each zero-based odd rank j.
+  provenance:
+    evidence_ids:
+    - E-ed15262d8bc25b44b27dbe2c86d63379
+    source_ids:
+    - S-b2d4d8718278533e824cdda5e93c200d
+    derivation:
+      kind: calculated
+      method: Endpoint telescoping
+      inputs:
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

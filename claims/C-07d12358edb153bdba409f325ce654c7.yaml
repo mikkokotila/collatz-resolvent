@@ -1,0 +1,46 @@
+id: C-07d12358edb153bdba409f325ce654c7
+statement: For every integer t and k≥0, n+2^(h+k)t is in the basin iff x+2^k3^r t
+  is, with nonpositive integers excluded. Lower ranks match exactly.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4f1bb4d55a0153f085fe3c1e0a200461
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge.
+    observed: {}
+  outcome:
+    name: Equal ranks in arithmetic classes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every integer t and k≥0, n+2^(h+k)t is in the basin iff x+2^k3^r t
+        is, with nonpositive integers excluded. Lower ranks match exactly.
+  provenance:
+    evidence_ids:
+    - E-4f1bb4d55a0153f085fe3c1e0a200461
+    source_ids:
+    - S-ea6d6ed4c96f59faaa401dd610965f71
+    derivation:
+      kind: calculated
+      method: Equal ranks in arithmetic classes
+      inputs:
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1
