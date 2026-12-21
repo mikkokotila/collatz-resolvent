@@ -1,0 +1,46 @@
+id: C-0e8da610ebc059d88895c40d7972dcb1
+statement: For 2≤Q≤22, P=ceil(Q log₂3), gcd(P,Q)=1, the 75,579,627 uncapped rotation
+  classes include 31,696,852 in the published cone. Of these 913,334 pass B and 248,191
+  pass B*. The stronger threshold removes 665,143 more classes in that cone.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5535b38215d05e14bfeab8e72c749164
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q.
+        Use their unique positive rational trace for the affine odd branches. No integrality
+        assumption. The comparator is the complete B_i of paper 309 v1, theorem 1
+        inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged
+        otherwise.
+      - Q counts odd departures. Each unrestricted positive valuation word counts
+        once up to rotation. No floor or further period filter.
+    observed: {}
+  outcome:
+    name: Bounded enumeration by rotation class
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 2≤Q≤22, P=ceil(Q log₂3), gcd(P,Q)=1, the 75,579,627 uncapped rotation
+        classes include 31,696,852 in the published cone. Of these 913,334 pass B
+        and 248,191 pass B*. The stronger threshold removes 665,143 more classes in
+        that cone.
+  provenance:
+    evidence_ids:
+    - E-5535b38215d05e14bfeab8e72c749164
+    source_ids:
+    - S-bd30b5dad8425c1b8a5056d1e878f1f5
+    - S-87f23f81f1d353d4a8546d13c57ef8a3
+    derivation:
+      kind: calculated
+      method: Bounded enumeration by rotation class
+      inputs:
+      - Q counts odd departures. Each unrestricted positive valuation word counts
+        once up to rotation. No floor or further period filter.
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1

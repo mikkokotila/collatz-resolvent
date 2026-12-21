@@ -1,0 +1,43 @@
+id: C-dbbdd04e64ff57779082e282c1f8155d
+statement: If all Z_i are negative in the coprime comparison, then −Z_i≥2^h_i+1 at
+  every positive h_i, in addition to the B_i floor derived from the one-step recurrence
+  in paper 309 v1. The new floor exceeds B_i exactly at positive heights with v_i≤h_i.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8d42fcda5856599b84e1d748491ebadd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P,
+        gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q,
+        0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X.
+        No verification threshold or bound on width.
+      - The recurrence proof of B_i needs only the indicated signs and parity.
+    observed: {}
+  outcome:
+    name: Separation with arbitrary coprime period
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If all Z_i are negative in the coprime comparison, then −Z_i≥2^h_i+1 at
+        every positive h_i, in addition to the B_i floor derived from the one-step
+        recurrence in paper 309 v1. The new floor exceeds B_i exactly at positive
+        heights with v_i≤h_i.
+  provenance:
+    evidence_ids:
+    - E-8d42fcda5856599b84e1d748491ebadd
+    source_ids:
+    - S-1b3c2288b7495f7291f5e212b6e2cc25
+    - S-87f23f81f1d353d4a8546d13c57ef8a3
+    derivation:
+      kind: calculated
+      method: Separation with arbitrary coprime period
+      inputs:
+      - The recurrence proof of B_i needs only the indicated signs and parity.
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1

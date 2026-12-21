@@ -1,0 +1,41 @@
+id: C-36c611061c4d5c88b6ad97f133798076
+statement: Under the coprime fixed-order hypothesis, if d=floor(tP/Q) ln 2−t ln 3>0
+  with 1≤t<Q, every block of t odd states contains x<t/(3d). The largest odd state
+  is below (3/2)^(t−1)(1+t/(3d))−1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-94b1d35803465efb93ffdf8be1621bc8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P,
+        gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q,
+        0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X.
+        No verification threshold or bound on width.
+      - A positive lower wall is essential.
+    observed: {}
+  outcome:
+    name: Conditional return and maximum height
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the coprime fixed-order hypothesis, if d=floor(tP/Q) ln 2−t ln 3>0
+        with 1≤t<Q, every block of t odd states contains x<t/(3d). The largest odd
+        state is below (3/2)^(t−1)(1+t/(3d))−1.
+  provenance:
+    evidence_ids:
+    - E-94b1d35803465efb93ffdf8be1621bc8
+    source_ids:
+    - S-1b3c2288b7495f7291f5e212b6e2cc25
+    derivation:
+      kind: calculated
+      method: Conditional return and maximum height
+      inputs:
+      - A positive lower wall is essential.
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1

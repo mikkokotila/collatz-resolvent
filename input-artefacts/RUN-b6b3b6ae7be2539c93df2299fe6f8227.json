@@ -1,0 +1,2788 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-b6b3b6ae7be2539c93df2299fe6f8227",
+  "edition": {
+    "number": 1,
+    "replaces_sha256": null
+  },
+  "input_method": "source_material",
+  "created_at": "2026-12-21T08:54:01.967300+00:00",
+  "researcher": "Codex",
+  "title": "Universal cycle exclusion | a stronger separation test along the coprime Bézout shift",
+  "scope": "Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P, gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q, 0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X. No verification threshold or bound on width.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "In a fixed-order comparison, the positive-height separation is at least 2^h+1. Both small-word tests and a family with unbounded period distinguish this floor from the full B in the specified cone.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-paper",
+      "kind": "publication",
+      "title": "Primitive Coprime Bézout Shift Rigidity, Unbounded-Span Convergent Waves, and Macro-Clock Closures for Collatz Cycles, v1",
+      "uri": "https://rstation.ai/problems/collatz/papers/309/v1",
+      "date": null,
+      "locator": "Section 2, theorem 1 and accompanying table. Text SHA256 b6626788882373b75c2ad5c0c981f90650bb47ee8ca5c28e4278f0490521fdd7",
+      "excerpt": "Paraphrase. A one-sided bound on window sums forces uniform negative signs, with a height-dependent minimum separation. The numerical table uses a weaker common unit floor.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Scaled comparisons and a perturbed rational word family",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.replay proof.md, windows.md and outside.md",
+      "excerpt": "Paired sign changes, the smallest normalized separation, and exact jumps on perturbed mechanical words supply the analytic argument.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-exact",
+      "kind": "simulation",
+      "title": "Rotation census and second root convention",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.replay census.cpp, check.py, raw.txt, report.json, ballot.cpp, ballot.log, timing records",
+      "excerpt": "Exact rational inequalities with cleared denominators. A second root convention reproduces the Q=22 counts.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-plan",
+      "kind": "simulation",
+      "title": "Milfoil investigation on two scope tests",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.design models equal and weighted",
+      "excerpt": "The combined test includes an in-cone control and an outside-cone check.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-f694a0a960b7f6e86248e074c263555e",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:f694a0a960b7f6e86248e074c263555e51e278631ef86c9a842b92f1192d0a92",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"separation\",\"question\":\"mathematical_possibility\",\"statement\":\"For positive even d and positive odd E with E \\u2265 d, one has E \\u2265 d+1.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"separation\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-b6b825e0a6806c0f0ab263e768ef0787",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:b6b825e0a6806c0f0ab263e768ef0787b81c9e0a9aecee31851f9afefeb9285b",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"paritycontrol\",\"question\":\"mathematical_possibility\",\"statement\":\"Positive integral E \\u2265 d for positive even d entails E \\u2265 d+1 even without oddness.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"paritycontrol\",\"counterexample\":{\"assignments\":{\"E\":\"2\",\"d\":\"2\",\"n\":\"1\"}},\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"sat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"counterexample\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-6fe10441aef3305131031b433230ef41",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:6fe10441aef3305131031b433230ef419479041a78e08823daab6e991e71274e",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"nocrossingcontrol\",\"question\":\"mathematical_possibility\",\"statement\":\"A positive odd E satisfies E \\u2265 d+1 for any positive even d without an ordering restriction.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"nocrossingcontrol\",\"counterexample\":{\"assignments\":{\"E\":\"1\",\"d\":\"2\",\"m\":\"0\",\"n\":\"1\"}},\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"sat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"counterexample\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-0ca623ad35364fbafa0ca297993b7653",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:0ca623ad35364fbafa0ca297993b7653266e18f1527202342c21ad1999758927",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"backward\",\"question\":\"mathematical_possibility\",\"statement\":\"If M,R\\u22651 and 3E=B+M\\u22121 with B\\u2265R, then 3E\\u2265R+M\\u22121.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"backward\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-f694a0a960b7f6e86248e074c263555e",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For positive even d and positive odd E with E ≥ d, one has E ≥ d+1. reported separation z3=supported.",
+      "source_ids": [
+        "s-f694a0a960b7f6e86248e074c263555e"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-b6b825e0a6806c0f0ab263e768ef0787",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness. reported paritycontrol z3=counterexample.",
+      "source_ids": [
+        "s-b6b825e0a6806c0f0ab263e768ef0787"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-6fe10441aef3305131031b433230ef41",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction. reported nocrossingcontrol z3=counterexample.",
+      "source_ids": [
+        "s-6fe10441aef3305131031b433230ef41"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-0ca623ad35364fbafa0ca297993b7653",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1. reported backward z3=supported.",
+      "source_ids": [
+        "s-0ca623ad35364fbafa0ca297993b7653"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "Both likelihood tables identify the five design categories on the combined probe. No probability of mathematical truth is assigned.",
+      "source_ids": [
+        "s-plan"
+      ],
+      "independent": false,
+      "limitations": [
+        "Hypothetical design weights only. No probability of truth or of an orbit event."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-forced",
+      "kind": "derivation",
+      "summary": "In the first case the label exceeds the full log gap. In the second case the comparison lacks an oriented crossing implied by a sign change. Nonzero signs must be constant, and the product of the scaled ratios is one half.",
+      "source_ids": [
+        "s-proof",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": [
+        "C-f08f87f06978578d9a4495bd08ec34c6",
+        "C-f319c5b2ab175515a32f3e6c1571515f",
+        "C-fd04339cf5515bc5b32f93237fa8f84e"
+      ]
+    },
+    {
+      "id": "e-bound",
+      "kind": "derivation",
+      "summary": "An intermediate positive remainder X−2^h Y below 2^h is a reverse binary prefix, forcing a sign change at the complementary shift. Oddness forbids equality. Alternatively minimize W_i=−Z_i/2^max(h_i,0) and propagate equality through the recurrence to a nonpositive height. Compare the odd rounding of the old floor to locate strict improvements.",
+      "source_ids": [
+        "s-proof",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": [
+        "C-fd04339cf5515bc5b32f93237fa8f84e",
+        "c-f694a0a960b7f6e86248e074c263555e"
+      ]
+    },
+    {
+      "id": "e-walls",
+      "kind": "derivation",
+      "summary": "For Qs−Pt=r>0 concatenate r windows at shift K. Since rK=t+jQ and rL=s+jP, whole laps cancel. For negative determinant use the complement. Coprimality ensures neither nearest determinant vanishes.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-width",
+      "kind": "derivation",
+      "summary": "The block charge exceeds d and is below the sum of 1/(3x). Use the block ending at the maximum and z_next+1≤3(z+1)/2. This gives nothing if no positive lower wall exists.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": [
+        "c-walls"
+      ]
+    },
+    {
+      "id": "e-endpoints",
+      "kind": "derivation",
+      "summary": "Use W_i≥1 in each of the concatenated inequalities. Keep the final additive term, then take the complement. The first log correction is smaller than the additive term in the lower wall. See windows.md.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": [
+        "c-walls",
+        "c-bound"
+      ]
+    },
+    {
+      "id": "e-product",
+      "kind": "derivation",
+      "summary": "Minimize W_i=−Z_i/2^max(h_i,0). At a minimum below one, the recurrence forces W_i≥1/2 if all B pass. The strengthened floor gives W_i≥1. For the corresponding a=1/2 or 1, multiply X≥2^h(Y+a), use sum h=−1 and expand the product strictly beyond its linear terms for Q≥2.",
+      "source_ids": [
+        "s-proof",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-infinite",
+      "kind": "derivation",
+      "summary": "For fixed H use consecutive lower and upper convergents and a triangular perturbation of floor(jP/Q). After division by the homogeneous multiplier, the paired runs have opposite limiting jumps. The exceptional jump is 1/6. The chosen return gap makes the peak comparison approach 14/5, above B=1 and below B*=3. The proof checks uniform slack off that peak, then takes a diagonal sequence in H.",
+      "source_ids": [
+        "s-proof",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-outside",
+      "kind": "derivation",
+      "summary": "Insert the five transitions of outside.md at earlier centers. On the only −3 transition the target valuation equals four. All new limiting jumps telescope offset by offset. Partial drops are bounded by J_1+J_2+J_3, giving a uniform limiting W lower bound of 14/5 on the inserted part for H≥4. The original peak remains.",
+      "source_ids": [
+        "s-proof",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": [
+        "c-infinite",
+        "c-forced"
+      ]
+    },
+    {
+      "id": "e-control",
+      "kind": "derivation",
+      "summary": "The original table uses the unit floor. Count each rotation once in the recursion and give each primitive representative weight Q. The cap and thirteen pairs are frozen in census.cpp.",
+      "source_ids": [
+        "s-exact",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-count",
+      "kind": "derivation",
+      "summary": "Cyclic compositions were evaluated by integer comparisons after clearing the positive denominator. Counts agree with binomial(P−1,Q−1)/Q. All 87 stored examples were checked using rational arithmetic.",
+      "source_ids": [
+        "s-exact",
+        "s-paper"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-additional",
+      "kind": "derivation",
+      "summary": "By missing alignment alone the decrease is 81,497 to 5,469. By excluding a proper subgap alone it is 91,034 to 91,033. Where both tests apply, 26,694 pass both thresholds with no gain. No removal in the unforced group is counted.",
+      "source_ids": [
+        "s-exact",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": [
+        "c-forced",
+        "c-count"
+      ]
+    },
+    {
+      "id": "e-second",
+      "kind": "derivation",
+      "summary": "The second program roots each word at the minimum of the integral prefix discrepancy and uses the resulting one-sided enumeration. Its three count rows agree with the first program. This verifies counts for this pair only.",
+      "source_ids": [
+        "s-exact"
+      ],
+      "independent": false,
+      "limitations": [
+        "The tests exclude patterns of halving counts. They do not exclude an entire new period. Outside the published cone a separate sign criterion is needed. No priority claim or independent replication of external convergence verification."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-f694a0a960b7f6e86248e074c263555e",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For positive even d and positive odd E with E ≥ d, one has E ≥ d+1. reported separation z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-f694a0a960b7f6e86248e074c263555e"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For positive even d and positive odd E with E ≥ d, one has E ≥ d+1."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "separation z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-f694a0a960b7f6e86248e074c263555e"
+          ],
+          "source_ids": [
+            "s-f694a0a960b7f6e86248e074c263555e"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "separation = For positive even d and positive odd E with E ≥ d, one has E ≥ d+1."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-b6b825e0a6806c0f0ab263e768ef0787",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness. reported paritycontrol z3=counterexample.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-b6b825e0a6806c0f0ab263e768ef0787"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "paritycontrol z3=counterexample"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-b6b825e0a6806c0f0ab263e768ef0787"
+          ],
+          "source_ids": [
+            "s-b6b825e0a6806c0f0ab263e768ef0787"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "paritycontrol = Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-6fe10441aef3305131031b433230ef41",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction. reported nocrossingcontrol z3=counterexample.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-6fe10441aef3305131031b433230ef41"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "nocrossingcontrol z3=counterexample"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-6fe10441aef3305131031b433230ef41"
+          ],
+          "source_ids": [
+            "s-6fe10441aef3305131031b433230ef41"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "nocrossingcontrol = A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-0ca623ad35364fbafa0ca297993b7653",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1. reported backward z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-0ca623ad35364fbafa0ca297993b7653"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "backward z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-0ca623ad35364fbafa0ca297993b7653"
+          ],
+          "source_ids": [
+            "s-0ca623ad35364fbafa0ca297993b7653"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "backward = If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-design",
+      "statement": "Examining both the published cone and its complement ranked first among the four stipulated Milfoil probes, at 2.322 and 1.361 bits per relative unit rounded to three decimals.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Stipulated design comparing four tests on five diagnostic outcomes.",
+              "Equal costs and a higher cost for the combined probe."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Scope selection"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Examining both the published cone and its complement ranked first among the four stipulated Milfoil probes, at 2.322 and 1.361 bits per relative unit rounded to three decimals."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-plan"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Scope selection",
+            "inputs": [
+              "Equal costs and a higher cost for the combined probe."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-forced",
+      "statement": "At the coprime label QL−PK=1 all Z_i are negative if 2^(P−L)<3^(Q−K), or if either the set of indices h_i≤−3 with v_(i+K)<−h_i or the set h_i≥3 with v_i<h_i is empty.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-forced"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P, gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q, 0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X. No verification threshold or bound on width.",
+              "The cone min h≥−2 or max h≤2 is a sufficient special case."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Forced order at the Bézout label"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At the coprime label QL−PK=1 all Z_i are negative if 2^(P−L)<3^(Q−K), or if either the set of indices h_i≤−3 with v_(i+K)<−h_i or the set h_i≥3 with v_i<h_i is empty."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-forced"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Forced order at the Bézout label",
+            "inputs": [
+              "The cone min h≥−2 or max h≤2 is a sufficient special case."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-bound",
+      "statement": "If all Z_i are negative in the coprime comparison, then −Z_i≥2^h_i+1 at every positive h_i, in addition to the B_i floor derived from the one-step recurrence in paper 309 v1. The new floor exceeds B_i exactly at positive heights with v_i≤h_i.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P, gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q, 0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X. No verification threshold or bound on width.",
+              "The recurrence proof of B_i needs only the indicated signs and parity."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Separation with arbitrary coprime period"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "If all Z_i are negative in the coprime comparison, then −Z_i≥2^h_i+1 at every positive h_i, in addition to the B_i floor derived from the one-step recurrence in paper 309 v1. The new floor exceeds B_i exactly at positive heights with v_i≤h_i."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-bound"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Separation with arbitrary coprime period",
+            "inputs": [
+              "The recurrence proof of B_i needs only the indicated signs and parity."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-walls",
+      "statement": "For a coprime positive cycle with all Bézout signs negative, every block of t consecutive odd departures, 1≤t<Q, has total log correction C_t strictly between floor(tP/Q) ln 2−t ln 3 and ceil(tP/Q) ln 2−t ln 3.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-walls"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P, gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q, 0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X. No verification threshold or bound on width.",
+              "The log correction at x is ln(1+1/(3x))."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Comparison at every odd lag"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a coprime positive cycle with all Bézout signs negative, every block of t consecutive odd departures, 1≤t<Q, has total log correction C_t strictly between floor(tP/Q) ln 2−t ln 3 and ceil(tP/Q) ln 2−t ln 3."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-walls"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Comparison at every odd lag",
+            "inputs": [
+              "The log correction at x is ln(1+1/(3x))."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-width",
+      "statement": "Under the coprime fixed-order hypothesis, if d=floor(tP/Q) ln 2−t ln 3>0 with 1≤t<Q, every block of t odd states contains x<t/(3d). The largest odd state is below (3/2)^(t−1)(1+t/(3d))−1.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-width"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P, gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q, 0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X. No verification threshold or bound on width.",
+              "A positive lower wall is essential."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Conditional return and maximum height"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under the coprime fixed-order hypothesis, if d=floor(tP/Q) ln 2−t ln 3>0 with 1≤t<Q, every block of t odd states contains x<t/(3d). The largest odd state is below (3/2)^(t−1)(1+t/(3d))−1."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-width"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Conditional return and maximum height",
+            "inputs": [
+              "A positive lower wall is essential."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-endpoints",
+      "statement": "In the coprime constant-sign integer setting, writing d and U for the lower and upper walls for a lag t, C_i(t) lies in [d+ln(1+1/z_i), U−ln(1+1/z_(i+t))]. The minimum exceeds 1/(exp(U)−1). If d>0, t≥2 and the maximum odd state is below (3/2)^(t−2)(1+(t−1)/(3d))−1.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-endpoints"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P, gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q, 0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X. No verification threshold or bound on width.",
+              "This includes only the cycles with proved fixed order. A bound on the maximum is not obtained if no lower wall is positive."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Endpoint correction and width"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In the coprime constant-sign integer setting, writing d and U for the lower and upper walls for a lag t, C_i(t) lies in [d+ln(1+1/z_i), U−ln(1+1/z_(i+t))]. The minimum exceeds 1/(exp(U)−1). If d>0, t≥2 and the maximum odd state is below (3/2)^(t−2)(1+(t−1)/(3d))−1."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-endpoints"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Endpoint correction and width",
+            "inputs": [
+              "This includes only the cycles with proved fixed order. A bound on the maximum is not obtained if no lower wall is positive."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-product",
+      "statement": "For formal traces the all-position B test implies 2^P/3^Q<5/3. The all-position strengthened B* test implies 2^P/3^Q<4/3. Thus every all-position B passer uses P=ceil(Q log₂3).",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-product"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q. Use their unique positive rational trace for the affine odd branches. No integrality assumption. The comparator is the complete B_i of paper 309 v1, theorem 1 inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged otherwise.",
+              "An arithmetic fact about formal traces that satisfy the specified tests. It cannot discard an unforced word as a putative integer cycle."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Period selection in the formal test"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For formal traces the all-position B test implies 2^P/3^Q<5/3. The all-position strengthened B* test implies 2^P/3^Q<4/3. Thus every all-position B passer uses P=ceil(Q log₂3)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-product"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Period selection in the formal test",
+            "inputs": [
+              "An arithmetic fact about formal traces that satisfy the specified tests. It cannot discard an unforced word as a putative integer cycle."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-infinite",
+      "statement": "There are primitive positive valuation words at coprime (Q,P) with Q unbounded, positive gap Δ tending to zero and minimum of the rational trace tending to infinity, satisfying −1≤h_i≤1 and every B_i but violating B* at a positive height.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-infinite"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q. Use their unique positive rational trace for the affine odd branches. No integrality assumption. The comparator is the complete B_i of paper 309 v1, theorem 1 inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged otherwise.",
+              "The words are formal. No integrality, optimality across other filters or new excluded total period is claimed."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Strict distinction on unbounded periods"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "There are primitive positive valuation words at coprime (Q,P) with Q unbounded, positive gap Δ tending to zero and minimum of the rational trace tending to infinity, satisfying −1≤h_i≤1 and every B_i but violating B* at a positive height."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-infinite"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Strict distinction on unbounded periods",
+            "inputs": [
+              "The words are formal. No integrality, optimality across other filters or new excluded total period is claimed."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-outside",
+      "statement": "There are primitive valuation words with coprime totals, min h=−3, max h=3, a proper Bézout subgap, unbounded Q, Δ tending to zero and minimum formal state tending to infinity. A missing aligned orientation forces negative signs on any integer realization. The formal trace passes B everywhere and fails B*.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-outside"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q. Use their unique positive rational trace for the affine odd branches. No integrality assumption. The comparator is the complete B_i of paper 309 v1, theorem 1 inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged otherwise.",
+              "Here B is evaluated after extending its sign argument. Paper 309’s one-sided hypothesis itself does not apply."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Unbounded separation outside the one-sided hypotheses"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "There are primitive valuation words with coprime totals, min h=−3, max h=3, a proper Bézout subgap, unbounded Q, Δ tending to zero and minimum formal state tending to infinity. A missing aligned orientation forces negative signs on any integer realization. The formal trace passes B everywhere and fails B*."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-outside"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Unbounded separation outside the one-sided hypotheses",
+            "inputs": [
+              "Here B is evaluated after extending its sign argument. Paper 309’s one-sided hypothesis itself does not apply."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-control",
+      "statement": "In the 13-pair paper 309 census over valuations 1 to 5, 36,874 of 38,152 rooted words meet the published one-sided condition. Among them 41 pass the unit floor, 35 pass the full B and the same 35 pass B*.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-control"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q. Use their unique positive rational trace for the affine odd branches. No integrality assumption. The comparator is the complete B_i of paper 309 v1, theorem 1 inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged otherwise.",
+              "The formal census includes larger choices of P. The result is a negative control for additional exclusions."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Replay of the small published table"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In the 13-pair paper 309 census over valuations 1 to 5, 36,874 of 38,152 rooted words meet the published one-sided condition. Among them 41 pass the unit floor, 35 pass the full B and the same 35 pass B*."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-control"
+          ],
+          "source_ids": [
+            "s-exact",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Replay of the small published table",
+            "inputs": [
+              "The formal census includes larger choices of P. The result is a negative control for additional exclusions."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-count",
+      "statement": "For 2≤Q≤22, P=ceil(Q log₂3), gcd(P,Q)=1, the 75,579,627 uncapped rotation classes include 31,696,852 in the published cone. Of these 913,334 pass B and 248,191 pass B*. The stronger threshold removes 665,143 more classes in that cone.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q. Use their unique positive rational trace for the affine odd branches. No integrality assumption. The comparator is the complete B_i of paper 309 v1, theorem 1 inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged otherwise.",
+              "Q counts odd departures. Each unrestricted positive valuation word counts once up to rotation. No floor or further period filter."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Bounded enumeration by rotation class"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For 2≤Q≤22, P=ceil(Q log₂3), gcd(P,Q)=1, the 75,579,627 uncapped rotation classes include 31,696,852 in the published cone. Of these 913,334 pass B and 248,191 pass B*. The stronger threshold removes 665,143 more classes in that cone."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-count"
+          ],
+          "source_ids": [
+            "s-exact",
+            "s-paper"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Bounded enumeration by rotation class",
+            "inputs": [
+              "Q counts odd departures. Each unrestricted positive valuation word counts once up to rotation. No floor or further period filter."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-additional",
+      "statement": "In the same coprime ceiling census through Q=22, B* removes another 76,029 B-passers outside the cone after a constant sign has separately been forced. The criteria leave 36,111,055 rotation classes without a forced sign.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-additional"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q. Use their unique positive rational trace for the affine odd branches. No integrality assumption. The comparator is the complete B_i of paper 309 v1, theorem 1 inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged otherwise.",
+              "The outside comparison uses extended B on exactly the same sign-forced classes."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Outside the published cone"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In the same coprime ceiling census through Q=22, B* removes another 76,029 B-passers outside the cone after a constant sign has separately been forced. The criteria leave 36,111,055 rotation classes without a forced sign."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-additional"
+          ],
+          "source_ids": [
+            "s-exact",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Outside the published cone",
+            "inputs": [
+              "The outside comparison uses extended B on exactly the same sign-forced classes."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-second",
+      "statement": "At (Q,P)=(22,35), two implementations find 19,549,148 rotation classes in the cone, 722,906 passing the complete B and 57,763 passing B*.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-second"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q. Use their unique positive rational trace for the affine odd branches. No integrality assumption. The comparator is the complete B_i of paper 309 v1, theorem 1 inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged otherwise.",
+              "Both programs use the same mathematical inequalities. The period is already excluded by established independent results."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Distinct counting implementation at Q=22"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At (Q,P)=(22,35), two implementations find 19,549,148 rotation classes in the cone, 722,906 passing the complete B and 57,763 passing B*."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-second"
+          ],
+          "source_ids": [
+            "s-exact"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Distinct counting implementation at Q=22",
+            "inputs": [
+              "Both programs use the same mathematical inequalities. The period is already excluded by established independent results."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "r-0",
+      "from": "c-forced",
+      "to": "C-f08f87f06978578d9a4495bd08ec34c6",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies the position requirements for each sign change.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-forced"
+      ]
+    },
+    {
+      "id": "r-1",
+      "from": "c-forced",
+      "to": "C-f319c5b2ab175515a32f3e6c1571515f",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "A mixed hit would require a proper subgap.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-forced"
+      ]
+    },
+    {
+      "id": "r-2",
+      "from": "c-forced",
+      "to": "C-fd04339cf5515bc5b32f93237fa8f84e",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "A sign change would give a hit.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-forced"
+      ]
+    },
+    {
+      "id": "r-3",
+      "from": "c-bound",
+      "to": "C-fd04339cf5515bc5b32f93237fa8f84e",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "An odd reverse hit implies a sign change.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "r-4",
+      "from": "c-bound",
+      "to": "c-f694a0a960b7f6e86248e074c263555e",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Checks the final integer parity implication conditional on no hit.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "r-5",
+      "from": "c-bound",
+      "to": "c-forced",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Sufficient conditions for the sign hypothesis.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "r-6",
+      "from": "c-bound",
+      "to": "c-b6b825e0a6806c0f0ab263e768ef0787",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Removing parity permits equality.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "r-7",
+      "from": "c-bound",
+      "to": "c-6fe10441aef3305131031b433230ef41",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Oddness alone cannot exclude smaller remainders.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "r-8",
+      "from": "c-bound",
+      "to": "c-0ca623ad35364fbafa0ca297993b7653",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Checks one conditional rearrangement in the recurrence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "r-9",
+      "from": "c-walls",
+      "to": "c-forced",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Uses the same constant order hypothesis.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-walls"
+      ]
+    },
+    {
+      "id": "r-10",
+      "from": "c-width",
+      "to": "c-walls",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the strict lower inequality for each block.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-width"
+      ]
+    },
+    {
+      "id": "r-11",
+      "from": "c-endpoints",
+      "to": "c-walls",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Uses the same decomposition for arbitrary lags.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-endpoints"
+      ]
+    },
+    {
+      "id": "r-12",
+      "from": "c-endpoints",
+      "to": "c-bound",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the unit lower bound on W_i at positive height. At other heights parity suffices.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-endpoints"
+      ]
+    },
+    {
+      "id": "r-13",
+      "from": "c-endpoints",
+      "to": "c-width",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Keeping the additional term improves the upper bound by bounding the return in fewer steps.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-endpoints"
+      ]
+    },
+    {
+      "id": "r-14",
+      "from": "c-product",
+      "to": "c-bound",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The inequalities being evaluated arise in the integer separation result.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-product"
+      ]
+    },
+    {
+      "id": "r-15",
+      "from": "c-infinite",
+      "to": "c-bound",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Evaluates the strengthened threshold where constant sign is forced on an integer realization.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-infinite"
+      ]
+    },
+    {
+      "id": "r-16",
+      "from": "c-outside",
+      "to": "c-infinite",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Uses the stated convergent and triangular construction.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-outside"
+      ]
+    },
+    {
+      "id": "r-17",
+      "from": "c-outside",
+      "to": "c-forced",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The missing orientation makes the comparison applicable beyond the one-sided condition.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-outside"
+      ]
+    },
+    {
+      "id": "r-18",
+      "from": "c-control",
+      "to": "c-bound",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Tests the stated improvement against the full published floor.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-control"
+      ]
+    },
+    {
+      "id": "r-19",
+      "from": "c-count",
+      "to": "c-bound",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Compares B and B* in the domain of the two integer tests.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ]
+    },
+    {
+      "id": "r-20",
+      "from": "c-count",
+      "to": "c-control",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The small capped table and this larger census overlap. They are separate comparisons.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ]
+    },
+    {
+      "id": "r-21",
+      "from": "c-additional",
+      "to": "c-forced",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Provides the additional sign criteria.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-additional"
+      ]
+    },
+    {
+      "id": "r-22",
+      "from": "c-additional",
+      "to": "c-count",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Fixes the universe and the common valuation enumeration.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-additional"
+      ]
+    },
+    {
+      "id": "r-23",
+      "from": "c-second",
+      "to": "c-count",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "This is one part of the uncapped enumeration.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-second"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "Can the order argument control actual coprime words when both aligned sites are available and the logarithmic gap has a smaller positive subgap?",
+      "claim_ids": [
+        "c-forced",
+        "c-bound",
+        "c-walls",
+        "c-width",
+        "c-endpoints",
+        "c-infinite",
+        "c-outside",
+        "c-count",
+        "c-additional"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "In a fixed-order comparison, the positive-height separation is at least 2^h+1. Both small-word tests and a family with unbounded period distinguish this floor from the full B in the specified cone.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can the order argument control actual coprime words when both aligned sites are available and the logarithmic gap has a smaller positive subgap?"
+    ]
+  },
+  "method_metadata": {
+    "preflight": {
+      "focus": "2d41ef9985306ad98e53456ca8419de0899f13b3",
+      "parent": "637836c44308f7c68fbaae7a476d063ddc3f78b3",
+      "main": "55b9ade8fda6fd97b6e6566f728d5d00abd23e74",
+      "query": "Q-47bfccd8b6f35b6cb6a73d4ade51f0df",
+      "inputs": {
+        "research-state.json": "e641b1a4589c79219a97df79a9f03fb803e8042f7407b27450b797387d9de76e",
+        "adjacent.json": "ebbb371255722e8014958e910fb09a544779fcde4bc7895a282a30d67f17ddb0",
+        "ledger.json": "5861483455e63636f9cfe33c5d9c0513cc0cdff5494b4ed725994289e5f8b537"
+      },
+      "neighbor_ids": [
+        "C-0982e7084a6a535da26d981b5342aee3",
+        "C-18a04cf7991a5e60917b477efeac977c",
+        "C-1de5437345b75d4ea2b9d56d3660ad0b",
+        "C-1e6838b0d8055bf6b3dc15fd9feb87d1",
+        "C-24eeec917b6853519ec48dd939be43a7",
+        "C-25e8e9412fee5d99a698f2cd3ce005fc",
+        "C-2d3c9383ee0558518b13c2cee5a0a159",
+        "C-3505452ab55458409eadff3b6363cfe5",
+        "C-43f9f8f4d4c15e0387b47b845a71d606",
+        "C-4c24e4bdeedc515e944bde7d95aa09be",
+        "C-4c5a0929f8f256ec99440e6c815b5988",
+        "C-59fb2138775b51d9a84222f28872d4e2",
+        "C-5c4b7990326a5ca8bdc63f78f9aac8c6",
+        "C-6287e20bacc65b918a2981f51503def8",
+        "C-9220c98473d659248c3420075edb34ae",
+        "C-9d935772be4d5cd18665ec4191e70ac8",
+        "C-a5ff9f266f33580ca2008bf974b24b8d",
+        "C-b085baf1779d556a98fad360b6418d43",
+        "C-d503fefa28fb59f4aa2e2482e072e0ca",
+        "C-d5588c30fb765680bcca7d8ed576f84c",
+        "C-e027b33978085b4c80628e61d79628fe",
+        "C-f08f87f06978578d9a4495bd08ec34c6",
+        "C-f319c5b2ab175515a32f3e6c1571515f",
+        "C-f7a7b99e041657bc8738f8cda5415977",
+        "C-fd04339cf5515bc5b32f93237fa8f84e",
+        "C-fed489ef5db65b21a2926edfb6e8e849"
+      ],
+      "parents": [
+        "RUN-464671394dafc051361fbf92bcb4f6db"
+      ],
+      "source_texts": {
+        "r253.txt": "550123b051e3fc7044623fde534e8cd8d6ed173214bce2dc6e1f9623fff8f072",
+        "r27.txt": "5c52b58fcbd75f433bffa75f6931d930e24b89e8ccf089304bf24b7113a2c45f",
+        "r309.txt": "b6626788882373b75c2ad5c0c981f90650bb47ee8ca5c28e4278f0490521fdd7",
+        "proof.md": "e76d4341b17deddedc2d0c85207f64d92c53143f90030b14265a77bd3a850a42"
+      },
+      "engine": "2387febf61e69c26827e786b37a763956517c196"
+    },
+    "design": {
+      "preflight": {
+        "focus": "2d41ef9985306ad98e53456ca8419de0899f13b3",
+        "parent": "637836c44308f7c68fbaae7a476d063ddc3f78b3",
+        "main": "55b9ade8fda6fd97b6e6566f728d5d00abd23e74",
+        "query": "Q-47bfccd8b6f35b6cb6a73d4ade51f0df",
+        "inputs": {
+          "research-state.json": "e641b1a4589c79219a97df79a9f03fb803e8042f7407b27450b797387d9de76e",
+          "adjacent.json": "ebbb371255722e8014958e910fb09a544779fcde4bc7895a282a30d67f17ddb0",
+          "ledger.json": "5861483455e63636f9cfe33c5d9c0513cc0cdff5494b4ed725994289e5f8b537"
+        },
+        "neighbor_ids": [
+          "C-0982e7084a6a535da26d981b5342aee3",
+          "C-18a04cf7991a5e60917b477efeac977c",
+          "C-1de5437345b75d4ea2b9d56d3660ad0b",
+          "C-1e6838b0d8055bf6b3dc15fd9feb87d1",
+          "C-24eeec917b6853519ec48dd939be43a7",
+          "C-25e8e9412fee5d99a698f2cd3ce005fc",
+          "C-2d3c9383ee0558518b13c2cee5a0a159",
+          "C-3505452ab55458409eadff3b6363cfe5",
+          "C-43f9f8f4d4c15e0387b47b845a71d606",
+          "C-4c24e4bdeedc515e944bde7d95aa09be",
+          "C-4c5a0929f8f256ec99440e6c815b5988",
+          "C-59fb2138775b51d9a84222f28872d4e2",
+          "C-5c4b7990326a5ca8bdc63f78f9aac8c6",
+          "C-6287e20bacc65b918a2981f51503def8",
+          "C-9220c98473d659248c3420075edb34ae",
+          "C-9d935772be4d5cd18665ec4191e70ac8",
+          "C-a5ff9f266f33580ca2008bf974b24b8d",
+          "C-b085baf1779d556a98fad360b6418d43",
+          "C-d503fefa28fb59f4aa2e2482e072e0ca",
+          "C-d5588c30fb765680bcca7d8ed576f84c",
+          "C-e027b33978085b4c80628e61d79628fe",
+          "C-f08f87f06978578d9a4495bd08ec34c6",
+          "C-f319c5b2ab175515a32f3e6c1571515f",
+          "C-f7a7b99e041657bc8738f8cda5415977",
+          "C-fd04339cf5515bc5b32f93237fa8f84e",
+          "C-fed489ef5db65b21a2926edfb6e8e849"
+        ],
+        "parents": [
+          "RUN-464671394dafc051361fbf92bcb4f6db"
+        ],
+        "source_texts": {
+          "r253.txt": "550123b051e3fc7044623fde534e8cd8d6ed173214bce2dc6e1f9623fff8f072",
+          "r27.txt": "5c52b58fcbd75f433bffa75f6931d930e24b89e8ccf089304bf24b7113a2c45f",
+          "r309.txt": "b6626788882373b75c2ad5c0c981f90650bb47ee8ca5c28e4278f0490521fdd7",
+          "proof.md": "e76d4341b17deddedc2d0c85207f64d92c53143f90030b14265a77bd3a850a42"
+        },
+        "engine": "2387febf61e69c26827e786b37a763956517c196"
+      },
+      "question": "Does simultaneous comparison sharpen the one-sided integer separation theorem for primitive coprime periods?",
+      "hypotheses": [
+        "a counterexample to the proposed lower bound",
+        "local bound only with no new formal exclusions seen",
+        "separation removes formal words beyond theorem 1 of paper 309 even within its cone",
+        "a forced sign outside the cone supplies a separating example only there",
+        "separating examples inside and outside"
+      ],
+      "scope": "Bezout label QL−PK=1. Use r309 v1 Theorem 1 definitions. If no crossing occurs and h=A_K−L>0, the absence of a reverse hit predicts −Z ≥ 2^h+1. Compare max of that and the exact old threshold, all positions, within its stated cone. Outside the cone try the aligned necessary crossing witnesses or lack of a proper subgap to force a sign. Find and verify generic examples or falsify. Evidence consists of a structural proof plus exact finite replay including negative results. Never infer that a formal word passing any test is a cycle. Distinguish testing a prescribed word from excluding a period. No numeric floor. No test of M or other published filters assumed.",
+      "costs": "Nested mathematical probe with a separate control for each previously unresolved regime. Use exact arithmetic. Stop finite search by Q=22, 600 seconds or 512 MiB per checking process. Record the actual word universe covered. A timeout is inconclusive.",
+      "models": {
+        "equal": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "prior": {
+              "h0": 0.2,
+              "h1": 0.2,
+              "h2": 0.2,
+              "h3": 0.2,
+              "h4": 0.2
+            },
+            "cost_unit": "relative review",
+            "tests": {
+              "proof": {
+                "cost": 1,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 1
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 1
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 1
+                  }
+                }
+              },
+              "inside": {
+                "cost": 1,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0,
+                    "o2": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  }
+                }
+              },
+              "outside": {
+                "cost": 1,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0,
+                    "o2": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  }
+                }
+              },
+              "both": {
+                "cost": 1,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0,
+                    "o2": 0,
+                    "o3": 0,
+                    "o4": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0,
+                    "o3": 0,
+                    "o4": 0
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1,
+                    "o3": 0,
+                    "o4": 0
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 0,
+                    "o3": 1,
+                    "o4": 0
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 0,
+                    "o3": 0,
+                    "o4": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "h0": 0.2,
+                "h1": 0.2,
+                "h2": 0.2,
+                "h3": 0.2,
+                "h4": 0.2
+              },
+              "posterior": {
+                "h0": 0.2,
+                "h1": 0.2,
+                "h2": 0.2,
+                "h3": 0.2,
+                "h4": 0.2
+              },
+              "conflict": null,
+              "entropy_bits": 2.321928094887362,
+              "cost_unit": "relative review",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "both",
+                  "cost": 1.0,
+                  "forecast": {
+                    "o0": 0.2,
+                    "o1": 0.2,
+                    "o2": 0.2,
+                    "o3": 0.2,
+                    "o4": 0.2
+                  },
+                  "expected_bits": 2.321928094887362,
+                  "bits_per_cost": 2.321928094887362
+                },
+                {
+                  "test": "inside",
+                  "cost": 1.0,
+                  "forecast": {
+                    "o0": 0.2,
+                    "o1": 0.4,
+                    "o2": 0.4
+                  },
+                  "expected_bits": 1.5219280948873621,
+                  "bits_per_cost": 1.5219280948873621
+                },
+                {
+                  "test": "outside",
+                  "cost": 1.0,
+                  "forecast": {
+                    "o0": 0.2,
+                    "o1": 0.4,
+                    "o2": 0.4
+                  },
+                  "expected_bits": 1.5219280948873621,
+                  "bits_per_cost": 1.5219280948873621
+                },
+                {
+                  "test": "proof",
+                  "cost": 1.0,
+                  "forecast": {
+                    "o0": 0.2,
+                    "o1": 0.8
+                  },
+                  "expected_bits": 0.7219280948873622,
+                  "bits_per_cost": 0.7219280948873622
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        },
+        "weighted": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "prior": {
+              "h0": 0.1,
+              "h1": 0.3,
+              "h2": 0.2,
+              "h3": 0.2,
+              "h4": 0.2
+            },
+            "cost_unit": "relative review",
+            "tests": {
+              "proof": {
+                "cost": 1,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 1
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 1
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 1
+                  }
+                }
+              },
+              "inside": {
+                "cost": 1.3,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0,
+                    "o2": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  }
+                }
+              },
+              "outside": {
+                "cost": 1.3,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0,
+                    "o2": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1
+                  }
+                }
+              },
+              "both": {
+                "cost": 1.65,
+                "likelihoods": {
+                  "h0": {
+                    "o0": 1,
+                    "o1": 0,
+                    "o2": 0,
+                    "o3": 0,
+                    "o4": 0
+                  },
+                  "h1": {
+                    "o0": 0,
+                    "o1": 1,
+                    "o2": 0,
+                    "o3": 0,
+                    "o4": 0
+                  },
+                  "h2": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 1,
+                    "o3": 0,
+                    "o4": 0
+                  },
+                  "h3": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 0,
+                    "o3": 1,
+                    "o4": 0
+                  },
+                  "h4": {
+                    "o0": 0,
+                    "o1": 0,
+                    "o2": 0,
+                    "o3": 0,
+                    "o4": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "h0": 0.1,
+                "h1": 0.3,
+                "h2": 0.2,
+                "h3": 0.2,
+                "h4": 0.2
+              },
+              "posterior": {
+                "h0": 0.1,
+                "h1": 0.3,
+                "h2": 0.2,
+                "h3": 0.2,
+                "h4": 0.2
+              },
+              "conflict": null,
+              "entropy_bits": 2.2464393446710154,
+              "cost_unit": "relative review",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "both",
+                  "cost": 1.65,
+                  "forecast": {
+                    "o0": 0.1,
+                    "o1": 0.3,
+                    "o2": 0.2,
+                    "o3": 0.2,
+                    "o4": 0.2
+                  },
+                  "expected_bits": 2.2464393446710154,
+                  "bits_per_cost": 1.3614783907097063
+                },
+                {
+                  "test": "inside",
+                  "cost": 1.3,
+                  "forecast": {
+                    "o0": 0.1,
+                    "o1": 0.5,
+                    "o2": 0.4
+                  },
+                  "expected_bits": 1.360964047443681,
+                  "bits_per_cost": 1.046895421110524
+                },
+                {
+                  "test": "outside",
+                  "cost": 1.3,
+                  "forecast": {
+                    "o0": 0.1,
+                    "o1": 0.5,
+                    "o2": 0.4
+                  },
+                  "expected_bits": 1.360964047443681,
+                  "bits_per_cost": 1.046895421110524
+                },
+                {
+                  "test": "proof",
+                  "cost": 1.0,
+                  "forecast": {
+                    "o0": 0.1,
+                    "o1": 0.9
+                  },
+                  "expected_bits": 0.4689955935892813,
+                  "bits_per_cost": 0.4689955935892813
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        }
+      }
+    },
+    "milfoil": {
+      "separation": {
+        "check": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "evaluate",
+            "claims": [
+              {
+                "id": "separation",
+                "statement": "For positive even d and positive odd E with E ≥ d, one has E ≥ d+1.",
+                "question": "mathematical_possibility",
+                "assumptions": [
+                  "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                ],
+                "parameters": {
+                  "z3": {
+                    "variables": {
+                      "E": "int",
+                      "d": "int",
+                      "m": "int",
+                      "n": "int"
+                    },
+                    "assumptions": [
+                      {
+                        "coefficients": {
+                          "d": 1,
+                          "n": -2
+                        },
+                        "op": "==",
+                        "rhs": 0
+                      },
+                      {
+                        "coefficients": {
+                          "n": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "E": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "E": 1,
+                          "d": -1
+                        },
+                        "op": ">=",
+                        "rhs": 0
+                      },
+                      {
+                        "coefficients": {
+                          "E": 1,
+                          "m": -2
+                        },
+                        "op": "==",
+                        "rhs": 1
+                      }
+                    ],
+                    "target": {
+                      "coefficients": {
+                        "E": 1,
+                        "d": -1
+                      },
+                      "op": ">=",
+                      "rhs": 1
+                    }
+                  }
+                },
+                "stages": [
+                  {
+                    "solvers": [
+                      "z3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "profiles": {
+                "logical_possibility": [],
+                "mathematical_possibility": [
+                  {
+                    "claim": {
+                      "id": "separation",
+                      "statement": "For positive even d and positive odd E with E ≥ d, one has E ≥ d+1.",
+                      "assumptions": [
+                        "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                      ],
+                      "domain": {},
+                      "units": {},
+                      "question": "mathematical_possibility"
+                    },
+                    "evidence": [
+                      {
+                        "solver": "z3",
+                        "claim_id": "separation",
+                        "kind": "constraint",
+                        "status": "supported",
+                        "details": {
+                          "assumptions": "sat",
+                          "negated_target": "unsat"
+                        },
+                        "limitations": [
+                          "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                        ],
+                        "counterexample": null
+                      }
+                    ]
+                  }
+                ],
+                "physical_feasibility": [],
+                "practical_feasibility": [],
+                "empirical_validity": []
+              }
+            }
+          },
+          "receipt_id": "sha256:f694a0a960b7f6e86248e074c263555e51e278631ef86c9a842b92f1192d0a92",
+          "purpose": "For positive even d and positive odd E with E ≥ d, one has E ≥ d+1."
+        },
+        "record": {
+          "claim": {
+            "id": "c-f694a0a960b7f6e86248e074c263555e",
+            "class": "derived_inference",
+            "statement": "Milfoil solver evaluation under For positive even d and positive odd E with E ≥ d, one has E ≥ d+1. reported separation z3=supported.",
+            "uncertainty": "medium",
+            "evidence_ids": [
+              "e-f694a0a960b7f6e86248e074c263555e"
+            ],
+            "envelope": {
+              "scope": {
+                "asserted": {
+                  "conditions": [
+                    "For positive even d and positive odd E with E ≥ d, one has E ≥ d+1."
+                  ]
+                },
+                "observed": {}
+              },
+              "outcome": {
+                "name": "Milfoil solver evaluation"
+              },
+              "assertion": {
+                "relation": "descriptive",
+                "value": {
+                  "type": "qualitative",
+                  "text": "separation z3=supported"
+                }
+              },
+              "provenance": {
+                "evidence_ids": [
+                  "e-f694a0a960b7f6e86248e074c263555e"
+                ],
+                "source_ids": [
+                  "s-f694a0a960b7f6e86248e074c263555e"
+                ],
+                "derivation": {
+                  "kind": "calculated",
+                  "method": "Milfoil solver evaluation",
+                  "inputs": [
+                    "separation = For positive even d and positive odd E with E ≥ d, one has E ≥ d+1."
+                  ]
+                }
+              }
+            }
+          },
+          "evidence": {
+            "id": "e-f694a0a960b7f6e86248e074c263555e",
+            "kind": "derivation",
+            "summary": "Milfoil solver evaluation under For positive even d and positive odd E with E ≥ d, one has E ≥ d+1. reported separation z3=supported.",
+            "source_ids": [
+              "s-f694a0a960b7f6e86248e074c263555e"
+            ],
+            "independent": false,
+            "limitations": [
+              "Model-dependent result. No independent observation."
+            ],
+            "premise_claim_ids": []
+          },
+          "source": {
+            "id": "s-f694a0a960b7f6e86248e074c263555e",
+            "kind": "reasoning",
+            "title": "Milfoil solver evaluation",
+            "uri": null,
+            "date": null,
+            "locator": "sha256:f694a0a960b7f6e86248e074c263555e51e278631ef86c9a842b92f1192d0a92",
+            "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"separation\",\"question\":\"mathematical_possibility\",\"statement\":\"For positive even d and positive odd E with E \\u2265 d, one has E \\u2265 d+1.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"separation\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+            "access": "inspected"
+          }
+        }
+      },
+      "paritycontrol": {
+        "check": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "evaluate",
+            "claims": [
+              {
+                "id": "paritycontrol",
+                "statement": "Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness.",
+                "question": "mathematical_possibility",
+                "assumptions": [
+                  "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                ],
+                "parameters": {
+                  "z3": {
+                    "variables": {
+                      "E": "int",
+                      "d": "int",
+                      "n": "int"
+                    },
+                    "assumptions": [
+                      {
+                        "coefficients": {
+                          "d": 1,
+                          "n": -2
+                        },
+                        "op": "==",
+                        "rhs": 0
+                      },
+                      {
+                        "coefficients": {
+                          "n": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "E": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "E": 1,
+                          "d": -1
+                        },
+                        "op": ">=",
+                        "rhs": 0
+                      }
+                    ],
+                    "target": {
+                      "coefficients": {
+                        "E": 1,
+                        "d": -1
+                      },
+                      "op": ">=",
+                      "rhs": 1
+                    }
+                  }
+                },
+                "stages": [
+                  {
+                    "solvers": [
+                      "z3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "profiles": {
+                "logical_possibility": [],
+                "mathematical_possibility": [
+                  {
+                    "claim": {
+                      "id": "paritycontrol",
+                      "statement": "Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness.",
+                      "assumptions": [
+                        "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                      ],
+                      "domain": {},
+                      "units": {},
+                      "question": "mathematical_possibility"
+                    },
+                    "evidence": [
+                      {
+                        "solver": "z3",
+                        "claim_id": "paritycontrol",
+                        "kind": "constraint",
+                        "status": "counterexample",
+                        "details": {
+                          "assumptions": "sat",
+                          "negated_target": "sat"
+                        },
+                        "limitations": [
+                          "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                        ],
+                        "counterexample": {
+                          "assignments": {
+                            "E": "2",
+                            "d": "2",
+                            "n": "1"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "physical_feasibility": [],
+                "practical_feasibility": [],
+                "empirical_validity": []
+              }
+            }
+          },
+          "receipt_id": "sha256:b6b825e0a6806c0f0ab263e768ef0787b81c9e0a9aecee31851f9afefeb9285b",
+          "purpose": "Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness."
+        },
+        "record": {
+          "claim": {
+            "id": "c-b6b825e0a6806c0f0ab263e768ef0787",
+            "class": "derived_inference",
+            "statement": "Milfoil solver evaluation under Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness. reported paritycontrol z3=counterexample.",
+            "uncertainty": "medium",
+            "evidence_ids": [
+              "e-b6b825e0a6806c0f0ab263e768ef0787"
+            ],
+            "envelope": {
+              "scope": {
+                "asserted": {
+                  "conditions": [
+                    "Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness."
+                  ]
+                },
+                "observed": {}
+              },
+              "outcome": {
+                "name": "Milfoil solver evaluation"
+              },
+              "assertion": {
+                "relation": "descriptive",
+                "value": {
+                  "type": "qualitative",
+                  "text": "paritycontrol z3=counterexample"
+                }
+              },
+              "provenance": {
+                "evidence_ids": [
+                  "e-b6b825e0a6806c0f0ab263e768ef0787"
+                ],
+                "source_ids": [
+                  "s-b6b825e0a6806c0f0ab263e768ef0787"
+                ],
+                "derivation": {
+                  "kind": "calculated",
+                  "method": "Milfoil solver evaluation",
+                  "inputs": [
+                    "paritycontrol = Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness."
+                  ]
+                }
+              }
+            }
+          },
+          "evidence": {
+            "id": "e-b6b825e0a6806c0f0ab263e768ef0787",
+            "kind": "derivation",
+            "summary": "Milfoil solver evaluation under Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness. reported paritycontrol z3=counterexample.",
+            "source_ids": [
+              "s-b6b825e0a6806c0f0ab263e768ef0787"
+            ],
+            "independent": false,
+            "limitations": [
+              "Model-dependent result. No independent observation."
+            ],
+            "premise_claim_ids": []
+          },
+          "source": {
+            "id": "s-b6b825e0a6806c0f0ab263e768ef0787",
+            "kind": "reasoning",
+            "title": "Milfoil solver evaluation",
+            "uri": null,
+            "date": null,
+            "locator": "sha256:b6b825e0a6806c0f0ab263e768ef0787b81c9e0a9aecee31851f9afefeb9285b",
+            "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"paritycontrol\",\"question\":\"mathematical_possibility\",\"statement\":\"Positive integral E \\u2265 d for positive even d entails E \\u2265 d+1 even without oddness.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"paritycontrol\",\"counterexample\":{\"assignments\":{\"E\":\"2\",\"d\":\"2\",\"n\":\"1\"}},\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"sat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"counterexample\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+            "access": "inspected"
+          }
+        }
+      },
+      "nocrossingcontrol": {
+        "check": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "evaluate",
+            "claims": [
+              {
+                "id": "nocrossingcontrol",
+                "statement": "A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction.",
+                "question": "mathematical_possibility",
+                "assumptions": [
+                  "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                ],
+                "parameters": {
+                  "z3": {
+                    "variables": {
+                      "E": "int",
+                      "d": "int",
+                      "m": "int",
+                      "n": "int"
+                    },
+                    "assumptions": [
+                      {
+                        "coefficients": {
+                          "d": 1,
+                          "n": -2
+                        },
+                        "op": "==",
+                        "rhs": 0
+                      },
+                      {
+                        "coefficients": {
+                          "n": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "E": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "E": 1,
+                          "m": -2
+                        },
+                        "op": "==",
+                        "rhs": 1
+                      }
+                    ],
+                    "target": {
+                      "coefficients": {
+                        "E": 1,
+                        "d": -1
+                      },
+                      "op": ">=",
+                      "rhs": 1
+                    }
+                  }
+                },
+                "stages": [
+                  {
+                    "solvers": [
+                      "z3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "profiles": {
+                "logical_possibility": [],
+                "mathematical_possibility": [
+                  {
+                    "claim": {
+                      "id": "nocrossingcontrol",
+                      "statement": "A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction.",
+                      "assumptions": [
+                        "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                      ],
+                      "domain": {},
+                      "units": {},
+                      "question": "mathematical_possibility"
+                    },
+                    "evidence": [
+                      {
+                        "solver": "z3",
+                        "claim_id": "nocrossingcontrol",
+                        "kind": "constraint",
+                        "status": "counterexample",
+                        "details": {
+                          "assumptions": "sat",
+                          "negated_target": "sat"
+                        },
+                        "limitations": [
+                          "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                        ],
+                        "counterexample": {
+                          "assignments": {
+                            "E": "1",
+                            "d": "2",
+                            "m": "0",
+                            "n": "1"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "physical_feasibility": [],
+                "practical_feasibility": [],
+                "empirical_validity": []
+              }
+            }
+          },
+          "receipt_id": "sha256:6fe10441aef3305131031b433230ef419479041a78e08823daab6e991e71274e",
+          "purpose": "A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction."
+        },
+        "record": {
+          "claim": {
+            "id": "c-6fe10441aef3305131031b433230ef41",
+            "class": "derived_inference",
+            "statement": "Milfoil solver evaluation under A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction. reported nocrossingcontrol z3=counterexample.",
+            "uncertainty": "medium",
+            "evidence_ids": [
+              "e-6fe10441aef3305131031b433230ef41"
+            ],
+            "envelope": {
+              "scope": {
+                "asserted": {
+                  "conditions": [
+                    "A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction."
+                  ]
+                },
+                "observed": {}
+              },
+              "outcome": {
+                "name": "Milfoil solver evaluation"
+              },
+              "assertion": {
+                "relation": "descriptive",
+                "value": {
+                  "type": "qualitative",
+                  "text": "nocrossingcontrol z3=counterexample"
+                }
+              },
+              "provenance": {
+                "evidence_ids": [
+                  "e-6fe10441aef3305131031b433230ef41"
+                ],
+                "source_ids": [
+                  "s-6fe10441aef3305131031b433230ef41"
+                ],
+                "derivation": {
+                  "kind": "calculated",
+                  "method": "Milfoil solver evaluation",
+                  "inputs": [
+                    "nocrossingcontrol = A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction."
+                  ]
+                }
+              }
+            }
+          },
+          "evidence": {
+            "id": "e-6fe10441aef3305131031b433230ef41",
+            "kind": "derivation",
+            "summary": "Milfoil solver evaluation under A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction. reported nocrossingcontrol z3=counterexample.",
+            "source_ids": [
+              "s-6fe10441aef3305131031b433230ef41"
+            ],
+            "independent": false,
+            "limitations": [
+              "Model-dependent result. No independent observation."
+            ],
+            "premise_claim_ids": []
+          },
+          "source": {
+            "id": "s-6fe10441aef3305131031b433230ef41",
+            "kind": "reasoning",
+            "title": "Milfoil solver evaluation",
+            "uri": null,
+            "date": null,
+            "locator": "sha256:6fe10441aef3305131031b433230ef419479041a78e08823daab6e991e71274e",
+            "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"nocrossingcontrol\",\"question\":\"mathematical_possibility\",\"statement\":\"A positive odd E satisfies E \\u2265 d+1 for any positive even d without an ordering restriction.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"nocrossingcontrol\",\"counterexample\":{\"assignments\":{\"E\":\"1\",\"d\":\"2\",\"m\":\"0\",\"n\":\"1\"}},\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"sat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"counterexample\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+            "access": "inspected"
+          }
+        }
+      },
+      "backward": {
+        "check": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "evaluate",
+            "claims": [
+              {
+                "id": "backward",
+                "statement": "If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1.",
+                "question": "mathematical_possibility",
+                "assumptions": [
+                  "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                ],
+                "parameters": {
+                  "z3": {
+                    "variables": {
+                      "B": "int",
+                      "E": "int",
+                      "M": "int",
+                      "R": "int"
+                    },
+                    "assumptions": [
+                      {
+                        "coefficients": {
+                          "M": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "R": 1
+                        },
+                        "op": ">=",
+                        "rhs": 1
+                      },
+                      {
+                        "coefficients": {
+                          "E": 3,
+                          "B": -1,
+                          "M": -1
+                        },
+                        "op": "==",
+                        "rhs": -1
+                      },
+                      {
+                        "coefficients": {
+                          "B": 1,
+                          "R": -1
+                        },
+                        "op": ">=",
+                        "rhs": 0
+                      }
+                    ],
+                    "target": {
+                      "coefficients": {
+                        "E": 3,
+                        "R": -1,
+                        "M": -1
+                      },
+                      "op": ">=",
+                      "rhs": -1
+                    }
+                  }
+                },
+                "stages": [
+                  {
+                    "solvers": [
+                      "z3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "profiles": {
+                "logical_possibility": [],
+                "mathematical_possibility": [
+                  {
+                    "claim": {
+                      "id": "backward",
+                      "statement": "If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1.",
+                      "assumptions": [
+                        "Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver."
+                      ],
+                      "domain": {},
+                      "units": {},
+                      "question": "mathematical_possibility"
+                    },
+                    "evidence": [
+                      {
+                        "solver": "z3",
+                        "claim_id": "backward",
+                        "kind": "constraint",
+                        "status": "supported",
+                        "details": {
+                          "assumptions": "sat",
+                          "negated_target": "unsat"
+                        },
+                        "limitations": [
+                          "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                        ],
+                        "counterexample": null
+                      }
+                    ]
+                  }
+                ],
+                "physical_feasibility": [],
+                "practical_feasibility": [],
+                "empirical_validity": []
+              }
+            }
+          },
+          "receipt_id": "sha256:0ca623ad35364fbafa0ca297993b7653266e18f1527202342c21ad1999758927",
+          "purpose": "If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1."
+        },
+        "record": {
+          "claim": {
+            "id": "c-0ca623ad35364fbafa0ca297993b7653",
+            "class": "derived_inference",
+            "statement": "Milfoil solver evaluation under If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1. reported backward z3=supported.",
+            "uncertainty": "medium",
+            "evidence_ids": [
+              "e-0ca623ad35364fbafa0ca297993b7653"
+            ],
+            "envelope": {
+              "scope": {
+                "asserted": {
+                  "conditions": [
+                    "If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1."
+                  ]
+                },
+                "observed": {}
+              },
+              "outcome": {
+                "name": "Milfoil solver evaluation"
+              },
+              "assertion": {
+                "relation": "descriptive",
+                "value": {
+                  "type": "qualitative",
+                  "text": "backward z3=supported"
+                }
+              },
+              "provenance": {
+                "evidence_ids": [
+                  "e-0ca623ad35364fbafa0ca297993b7653"
+                ],
+                "source_ids": [
+                  "s-0ca623ad35364fbafa0ca297993b7653"
+                ],
+                "derivation": {
+                  "kind": "calculated",
+                  "method": "Milfoil solver evaluation",
+                  "inputs": [
+                    "backward = If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1."
+                  ]
+                }
+              }
+            }
+          },
+          "evidence": {
+            "id": "e-0ca623ad35364fbafa0ca297993b7653",
+            "kind": "derivation",
+            "summary": "Milfoil solver evaluation under If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1. reported backward z3=supported.",
+            "source_ids": [
+              "s-0ca623ad35364fbafa0ca297993b7653"
+            ],
+            "independent": false,
+            "limitations": [
+              "Model-dependent result. No independent observation."
+            ],
+            "premise_claim_ids": []
+          },
+          "source": {
+            "id": "s-0ca623ad35364fbafa0ca297993b7653",
+            "kind": "reasoning",
+            "title": "Milfoil solver evaluation",
+            "uri": null,
+            "date": null,
+            "locator": "sha256:0ca623ad35364fbafa0ca297993b7653266e18f1527202342c21ad1999758927",
+            "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Use only the inequalities encoded in the solver request. Variables are int. No cycle existence assumption or exponential identity is tested by this solver.\"],\"domain\":{},\"id\":\"backward\",\"question\":\"mathematical_possibility\",\"statement\":\"If M,R\\u22651 and 3E=B+M\\u22121 with B\\u2265R, then 3E\\u2265R+M\\u22121.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"backward\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+            "access": "inspected"
+          }
+        }
+      }
+    },
+    "replay": {
+      "census.cpp": "// Exhaustive cyclic compositions, one lexicographically minimal root per word.\n// The caller checks the necklace count against binomial(P-1,Q-1)/Q.\n#include <algorithm>\n#include <cassert>\n#include <cstdio>\n#include <numeric>\n#include <sys/resource.h>\n#include <unistd.h>\nusing namespace std;\nusing Z = __int128;\nconst int M=22;\nZ two(int h){assert(0<=h && h<=50);return Z(1)<<h;}\nZ three(int n){Z z=1;while(n-->0)z*=3;return z;}\nint p,q,k,l,cap,e[M+1];\nZ den;\nbool proper;\nstruct Group{\n    long long n=0,neg=0,weak=0,parity=0,B=0,D=0,strict=0;\n};\nGroup groups[5]; // in cone, outside missing alignment, outside improper, outside both, unforced\nbool seen[5][6];\nlong long lower, upper;\nvoid budget(){\n    struct rusage ru;\n    assert(getrusage(RUSAGE_SELF,&ru)==0);\n#ifdef __APPLE__\n    assert(ru.ru_maxrss < 512LL*1024*1024);\n#else\n    assert(ru.ru_maxrss < 512LL*1024);\n#endif\n}\nvoid test(){\n    // e[1..q] stores the canonical word.\n    int *v=e+1, h[M],hi=-100,lo=100;\n    bool a=false,b=false;\n    int x=-l;\n    for(int i=0;i<k;i++)x+=v[i];\n    for(int i=0;i<q;i++){\n        h[i]=x;\n        int j=(i+k)%q;\n        hi=max(hi,x); lo=min(lo,x);\n        a |= x<=-3 && v[j]<-x;\n        b |= x>= 3 && v[i]< x;\n        x+=v[j]-v[i];\n    }\n    assert(x==h[0]);\n    lower+=lo>=-2; upper+=hi<=2;\n    int group=lo>=-2 || hi<=2 ? 0 : (a&&b ? (proper?4:2) : (proper?1:3));\n    Group &g=groups[group]; ++g.n;\n    if((g.n&65535)==0)budget();\n    // N_i = den*x_i, without reducing fractions or testing denominators.\n    Z N[M],sum=0; int t=0;\n    for(int i=0;i<q;i++){sum=3*sum+two(t);t+=v[i];}\n    assert(t==p);\n    for(int i=0;i<q;i++){N[i]=sum;assert(sum>0 && (sum&1));sum=(3*sum+den)>>v[i];}\n    assert(sum==N[0]);\n    bool neg=true,w=true,pa=true,old=true,now=true,strict=true;\n    int hs=0;\n    for(int i=0;i<q;i++){\n        int j=(i+k)%q,hp=max(0,h[i]),hm=max(0,-h[i]);\n        hs+=h[i];\n        Z z=(N[i]<<hm)-(N[j]<<hp); // -den*Z_i\n        assert(z!=0);\n        neg &= z>0; w &= z>=den;\n        int parity=1+(h[i]==0);\n        pa &= z>=den*parity;\n        Z B=parity;\n        if(hp){\n            int r=min(v[j]+hp,v[i]);\n            Z rhs=two(r)*(1+(h[(i+1)%q]==0))+two(hp)-1;\n            B=((rhs+2)/3)|1;\n            assert(3*B>=rhs && 3*(B-2)<rhs);\n            strict &= z>=den*two(hp);\n            now &= z>=den*(two(hp)+1);\n        }\n        old &= z>=den*B;\n    }\n    assert(hs==-1);\n    assert(proper || neg);\n    strict &= old; now &= old;\n    g.neg+=neg; g.weak+=w; g.parity+=pa; g.B+=old; g.D+=now; g.strict+=strict;\n    bool kinds[]={!neg, neg&&!old, old&&!strict,strict&&!now,now, w&&!pa};\n    for(int j=0;j<6;j++)if(kinds[j]&&!seen[group][j]){\n        seen[group][j]=true;\n        printf(\"example %d %d %d %d %d\",q,p,cap,group,j);\n        for(int i=0;i<q;i++)printf(\" %d\",v[i]);\n        puts(\"\");\n    }\n}\n// At each step repeat the symbol one candidate period back, or raise\n// it and reset that period to the prefix length. Reject short periods.\nvoid gen(int i,int r,int left){\n    if(i>q){if(!left && r==q)test(); return;}\n    int base=e[i-r],top=min(cap,left-(q-i));\n    for(int val=base;val<=top;val++){\n        if(left-val>(q-i)*cap)continue;\n        if(left-val<(q-i)*(i==1?val:e[1]))break;\n        e[i]=val;gen(i+1,val==base?r:i,left-val);\n    }\n}\nvoid census(int Q,int P,int cap0){\n    q=Q;p=P;cap=cap0;\n    assert(2<=q && q<=M && p<=35 && gcd(q,p)==1);\n    den=two(p)-three(q);assert(den>0);\n    for(k=1;(1+p*k)%q;k++);\n    l=(1+p*k)/q;\n    assert(k<q && l<p && (two(l)>three(k)));\n    proper=two(p-l)>three(q-k);\n    lower=upper=0;\n    for(auto &g:groups)g={};\n    for(auto &row:seen)for(bool &x:row)x=false;\n    e[0]=1;gen(1,1,p);\n    printf(\"row %d %d %d %d %d %d %lld %lld\",q,p,cap,k,l,int(proper),lower,upper);\n    for(auto g:groups)printf(\" %lld %lld %lld %lld %lld %lld %lld\",g.n,g.neg,g.weak,g.parity,g.B,g.strict,g.D);\n    puts(\"\");fflush(stdout);\n}\nint main(){\n    alarm(595);\n    budget();\n    const int paper[][2]={{2,5},{3,5},{3,7},{4,7},{5,8},{5,9},{6,11},{7,12},{7,13},{8,13},{9,16},{10,17},{11,18}};\n    for(auto &pair:paper)census(pair[0],pair[1],5);\n    for(int Q=2;Q<=M;Q++){\n        int P=Q;while(two(P)<three(Q))++P;\n        if(gcd(Q,P)==1)census(Q,P,P-Q+1);\n    }\n    budget();\n}\n",
+      "check.py": "\"\"\"Audit the exact enumeration by independent formulae on all saved examples.\"\"\"\nfrom fractions import Fraction\nfrom itertools import accumulate\nfrom math import gcd, comb, prod\nimport json\nfrom pathlib import Path\nimport resource, signal, sys\n\nHERE = Path(__file__).resolve().parent\ndef budget():\n    scale=1 if sys.platform==\"darwin\" else 1024\n    assert scale*resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 512*1024**2\n\ndef trace(v):\n    q,p=len(v),sum(v)\n    assert 2<=q<=22 and gcd(p,q)==1 and 2**p>3**q\n    k=pow(-p,-1,q)\n    l=(1+p*k)//q\n    assert 0<k<q and 0<l<p and q*l-p*k==1\n    proper=2**(p-l)>3**(q-k)\n    times=list(accumulate(2*v,initial=0))\n    h=[times[i+k]-times[i]-l for i in range(q)]\n    assert sum(h)==-1\n    bits=[int(s in times) for s in range(p)]\n    b=[sum((2*bits)[s:s+l])-k for s in range(p)]\n    marks=[max(times[i],times[i+k]-l)%p for i in range(q)]\n    plus=[i for i in range(q) if h[i]<=-3 and b[marks[i]]>=2]\n    minus=[i for i in range(q) if h[i]>=3 and b[marks[i]]<=-2]\n    assert plus==[i for i in range(q) if h[i]<=-3 and v[(i+k)%q]<-h[i]]\n    assert minus==[i for i in range(q) if h[i]>=3 and v[i]<h[i]]\n    cone=min(h)>=-2 or max(h)<=2\n    group=0 if cone else ((4 if proper else 2) if plus and minus else (1 if proper else 3))\n    den=2**p-3**q\n    X=[Fraction(sum(3**(q-1-j)*2**(times[i+j]-times[i]) for j in range(q)),den) for i in range(q)]\n    assert all(3*x+1==2**v[i]*X[(i+1)%q] for i,x in enumerate(X))\n    assert prod(1+1/(3*x) for x in X)==Fraction(2**p,3**q)\n    z=[2**max(0,-a)*X[i]-2**max(0,a)*X[(i+k)%q] for i,a in enumerate(h)]\n    assert all(z) and max(z)>0\n    assert proper or min(z)>0\n    B=[]; floor=[1+int(a==0) for a in h]\n    for i,a in enumerate(h):\n        j=(i+k)%q\n        r=min(v[j]+max(0,a),v[i]+max(0,-a))\n        off=2**max(0,a)-2**max(0,-a)\n        assert 2**r*z[(i+1)%q]==3*z[i]-off\n        bound=floor[i]\n        if a>0:\n            while 3*bound < 2**r*floor[(i+1)%q]+2**a-1: bound+=2\n            assert (bound<2**a+1)==(v[i]<=a)\n        B.append(bound)\n    sharp=[max(y,2**a+1) if a>0 else y for a,y in zip(h,B)]\n    parity=all(x>=y for x,y in zip(z,floor))\n    old=all(x>=y for x,y in zip(z,B))\n    strict=old and all(x>=2**a for x,a in zip(z,h) if a>0)\n    now=all(x>=y for x,y in zip(z,sharp))\n    if old: assert 2**p<2*3**q\n    if now: assert prod(1+1/x for x in X)<2 and 3*2**p<4*3**q\n    kinds=[min(z)<0, min(z)>0 and not old, old and not strict, strict and not now, now, min(z)>=1 and not parity]\n    return group,kinds,dict(Q=q,P=p,K=k,L=l,proper=proper,v=v,h=h,b=b,marks=marks,plus=plus,minus=minus,\n                            B=B,sharp=sharp,negZ=list(map(str,z)),old=old,now=now,\n                            failures=[i for i,x in enumerate(z) if x<sharp[i]])\n\nGROUPS=['cone','aligned_only','subgap_only','both_outside','unforced']\nLABELS=['all','negative','weak','parity','B','B_and_2h','sharp']\n\ndef summarize(rows,rooted):\n    scale=lambda r:r[0] if rooted else 1\n    totals=[sum(r[i]*scale(r) for r in rows) for i in range(len(rows[0]))]\n    result=dict(lower=totals[6],upper=totals[7],total=sum(totals[8::7]))\n    for g,name in enumerate(GROUPS):\n        result[name]=dict(zip(LABELS,totals[8+g*7:15+g*7]))\n    return result\n\ndef audit():\n    budget()\n    rows=[]; examples=0; picks={}\n    wanted={(22,0,2):'inside',(22,1,2):'aligned_only',(17,2,3):'subgap_only',\n            (22,4,0):'unforced_sign_change',(22,0,4):'inside_pass',(22,1,4):'outside_pass'}\n    for line in (HERE/'raw.txt').read_text().splitlines():\n        label,*nums=line.split()\n        q,p,cap,*r=map(int,nums)\n        if label=='example':\n            g,kind,*v=r\n            assert len(v)==q and sum(v)==p and max(v)<=cap\n            assert all(v<v[i:]+v[:i] for i in range(1,q))\n            group,kinds,report=trace(v)\n            assert group==g and kinds[kind]\n            if (q,g,kind) in wanted:\n                picks[wanted[q,g,kind]]=report\n            examples+=1\n        else:\n            assert label=='row'\n            k,l,proper,low,high,*counts=r\n            assert 0<k<q and 0<l<p and q*l-k*p==1\n            assert 3**q<2**p and proper==(2**(p-l)>3**(q-k))\n            assert any(3**t<2**s and 2**(p-s)>3**(q-t)\n                       for t in range(1,q) for s in range(1,p))==bool(proper)\n            assert len(counts)==len(GROUPS)*len(LABELS)\n            assert all(counts[i:i+7]==sorted(counts[i:i+7],reverse=True) for i in range(0,len(counts),7))\n            assert sum(counts[0::7])*q==sum((-1)**i*comb(q,i)*comb(p-i*cap-1,q-1) for i in range((p-q)//cap+1))\n            rows.append([q,p,cap,*r])\n    assert set(picks)==set(wanted.values())\n    assert min(picks['aligned_only']['b'])<=-2 and max(picks['aligned_only']['b'])>=2\n    assert min(picks['aligned_only']['h'])<=-3 and max(picks['aligned_only']['h'])>=3\n    assert picks['aligned_only']['plus'] and not picks['aligned_only']['minus']\n    assert picks['subgap_only']['plus'] and picks['subgap_only']['minus']\n    assert [r[:3] for r in rows[13:]]==[[q,p,p-q+1]for q in range(2,23)for p in [(3**q).bit_length()]if gcd(q,p)==1]\n    paper=summarize(rows[:13],True)\n    assert (paper['total'],paper['lower'],paper['upper'])==(38152,31347,30244)\n    assert [paper['cone'][key] for key in ('all','weak','parity','B','sharp')]==[36874,41,38,35,35]\n    complete=summarize(rows[13:],False)\n    budget()\n    return dict(paper_rooted=paper,complete_rotation_classes=complete,complete_rooted=summarize(rows[13:],True)['total'],\n                checked_examples=examples,examples=picks)\n\nif __name__=='__main__':\n    assert __debug__\n    signal.alarm(595)\n    print(json.dumps(audit(),indent=1))\n",
+      "outside.md": "# Arbitrarily small gaps outside both cones\n\nThis is an analytic addition to [the constant-sign comparison](proof.md). It uses the same $P,Q,K,L,\\Delta$, affine trace and notation. For **every fixed $H\\ge4$**, it gives arbitrarily large primitive words outside the two one-sided hypotheses of paper 309. The Bézout label is proper. A missing aligned witness forces negativity on a putative integer realization. The formal trace passes $B$ at every position but fails $B^*$ at the original peak. No denominator test, width assumption or verification floor is used.\n\n## Insert five transitions\n\nUse the convergent construction and triangular corrections in the section on arbitrarily small gaps in `proof.md`, including\n$$\n \\beta=\\log_2 3-1,\\quad J_m=2^{m-1}(1-(2/3)^{\\lceil m/\\beta\\rceil}),\\quad\n C_H=(7/5)2^H+\\sum_{m=1}^{H-1}J_m,\\qquad\n \\delta_H=\\ln(1+1/(6C_H)).\n$$\nThus $K\\to\\infty$, $K/Q\\to0$, $QL-PK=1$, and $\\Delta\\to\\delta_H>0$. As $L\\ln2-K\\ln3\\to0^+$ the label is proper for all sufficiently late pairs. Write $F_j=\\lfloor jP/Q\\rfloor$.\n\nBefore the first original rise at $u_1=-(2H-1)K$, put $w_b=(b-2H-5)K$ for $0\\le b\\le5$. The last center $w_5=-2HK=u_0$ carries zero correction. At $j=w_b+s$, $0\\le s<6$, replace $A_j$ by $F_j+d_b(s)$, and extend these corrections with period $Q$. The rows show $s=0,\\ldots,5$. The right column is the resulting height $h_{j-K}=d_b(s)-d_{b-1}(s)$ for $b\\ge1$.\n\n| $b$ | $d_b$ | $h_{j-K}$ |\n|---|---|---|\n| 0 | 0,0,0,0,0,0 | — |\n| 1 | 3,3,2,2,1,1 | 3,3,2,2,1,1 |\n| 2 | 0,3,2,2,1,1 | −3,0,0,0,0,0 |\n| 3 | 2,2,1,1,0,0 | 2,−1,−1,−1,−1,−1 |\n| 4 | 1,1,0,0,0,0 | −1,−1,−1,−1,0,0 |\n| 5 | 0,0,0,0,0,0 | −1,−1,0,0,0,0 |\n\nFor $0\\le s\\le6$ and fixed $H$, $\\{w_bP/Q\\}=(2H+5-b)/Q\\to0^+$, so eventually $F_{w_b+s}-F_{w_b}=s+\\lfloor s\\beta\\rfloor$. This holds also at $s=0$. The six base valuations are $1,2,1,2,1,2$ since $1/2<\\beta<3/5$ and $\\lfloor6\\beta\\rfloor=3$. The full depth-$m$ corrections for $m=1,2,3$ give successive ones until $\\lceil m/\\beta\\rceil$, then the base valuations. The second row of nonzero profiles differs from depth 3 only at $s=0$, so the first outgoing valuation there is $1+3=4$ and the remaining five are one. The incoming step to any run is raised by $d_b(0)\\ge0$. This verifies positivity. All listed sites and immediate neighbors are disjoint between centers for sufficiently late pairs. The unperturbed defect at $j=K$ is untouched, and no new shift defect occurs outside the table since both endpoint profiles are zero.\n\nThe new minimum and maximum heights are $-3$ and $+3$. The unique height $-3$ occurs at $j=w_2$, but its target valuation $v_j=4$ fails $v_j<3$. Thus a positive-to-negative crossing is impossible on an integer realization. The product of scaled ratios is $1/2$, forcing the negative sign. This works even though at height $+3$ in the first nonzero row the source valuation is $1$ or $2$, providing the other aligned orientation.\n\n## Scaled comparisons\n\nUse $\\rho_j=3^j/2^{A_j}$, $S_j=W_{j-K}/\\rho_j$. For $s=0,\\ldots,5$ put $R_s=2^{\\{s\\beta\\}}$. At a listed site $j=w_b+s$, $\\rho_j\\to R_s 2^{-d_b(s)}$. The exact jump $(2^{-h_{j-K}}-1)/(3\\rho_j)$ therefore tends to\n$$\n \\frac{2^{d_{b-1}(s)}-2^{d_b(s)}}{3 R_s}.\n$$\nFor each $s$ their sum over $b=1,\\ldots,5$ vanishes by telescoping. The original matched rises and descents still cancel in the limit. The exception at $j=K$ contributes $1/6$ in the limit. Starting the lap at $w_1$, $S_{w_1+Q}=e^\\Delta S_{w_1}$ now gives $S_{w_1}\\to C_H$. Also $S_{u_1}\\to C_H$ because the inserted transitions have zero total limiting jump.\n\nFor every partial prefix of these transitions the offset-$s$ terms telescope to $(1-2^{d_b(s)})/(3R_s)$ for the last center already visited at that offset, or zero. The maximum possible deficit over all offsets is bounded by\n$$\n \\sum_{s=0}^5\\frac{2^{d_1(s)}-1}{3R_s}=J_1+J_2+J_3.\n$$\nIndeed, expand $2^{d_1(s)}-1$ as successive increments from depth zero through depth three. At depth $m$ the contribution is $2^{m-1}(2/3)^s/3$ for $0\\le s<\\lceil m/\\beta\\rceil$ and zero otherwise. The limiting $S$ throughout the insertion is thus at least $C_H-J_1-J_2-J_3\\ge(7/5)2^H\\ge112/5$. The six offsets have limiting $\\rho_j\\ge1/8$. Between them and up to $u_1$ uncorrected positions have $\\rho_j\\ge1$ since $j<0$. These lower bounds are uniform for each fixed $H$ because only finitely many jumps and corrected positions occur. Thus throughout this insertion $\\liminf \\min W_{j-K}\\ge14/5>2$.\n\nAt the first nonzero row, the source valuations are $1,2,1,2,1,2$ and the target valuations are all one. The exact $B$ values are $3,5,3,3,1,3$ in order and $B^*$ gives $9,9,5,5,3,3$. At the only other positive height, $b=3,s=0$, the source and target valuations are $4,1$, the height is $2$ and the next height $-1$. Thus $r=3$ and $B=B^*=5$. At zero height both thresholds are 2 and at negative heights both are 1. In every case $B^*/2^{\\max(h,0)}\\le2$, so both inequalities hold strictly throughout the insertion for late pairs.\n\nOn the original portion of the lap the jumps and limiting starting $S$ are unchanged. The rising-run initial $W$ limits remain $2^{-m}(C_H-\\sum_{r<m}J_r)$, at least $7/5$. The next and subsequent rising values are at least $37/20$ in the limit. With $B=1$ first and $B\\le3$ thereafter, all pass. The first peak still has $-Z\\to14/5<3=B^*$. At descents the limiting $W$ lower bound is $(9/10)2^H\\cdot2^{1-H}>1$. Uncorrected positions before the exception have limiting lower bound $(9/10)2^H>2$. After the exception and before $w_1+Q$, all remaining positions are uncorrected and the uniform limiting lower bound is $(C_H+1/6)e^{-\\delta_H}=C_H>2$. This checks the shortened return interval as well.\n\nEvery height correction still lies in $[0,H]$. Thus $\\min z_i\\ge Q/[3\\cdot 2^{H+1}(e^\\Delta-1)]\\to\\infty$ for fixed $H$. Choosing a sufficiently late pair separately at each increasing $H$ gives $0<\\Delta\\le2\\delta_H\\to0$ and $\\min z_i>H$. These are word-level distinctions between two extended inequalities after the same missing-witness argument. They give no integer cycle or unconditional period exclusion.\n",
+      "proof.md": "# Separation along the coprime Bézout shift\n\n## Scope and comparison\n\nThe map on odd positive integers is $z_{i+1}=(3z_i+1)/2^{v_i}$, $v_i=v_2(3z_i+1)$. Write $Q\\ge2$ for the odd period, $P=\\sum_i v_i$ for the shortcut period, $\\gcd(P,Q)=1$, and $\\Delta=P\\ln2-Q\\ln3>0$. No width hypothesis or numerical verification floor is used. Formal words have positive integer $v_i$ with the same arithmetic requirements. Writing $A_{i+1}-A_i=v_i$ and $A_{i+Q}=A_i+P$, the unique formal periodic trace satisfies\n\n$$\n z_i=\\frac{\\sum_{s=0}^{Q-1}2^{A_{i+s}-A_i}/3^s}{3(e^\\Delta-1)}.\n$$\n\nThis follows by composing the affine branches. Thus a violated necessary inequality evaluated on the trace rules out the prescribed integer word. Passing inequalities does not establish integrality.\n\nChoose $0<K<Q$, $0<L<P$ with $QL-PK=1$. At $j=i+K$ put $X=z_i$, $Y=z_j$, $h_i=A_j-A_i-L$ and\n$$\n Z_i=2^{\\max(h_i,0)}Y-2^{\\max(-h_i,0)}X,\\qquad\n W_i=2^{-h_i}X-Y=\\frac{-Z_i}{2^{\\max(h_i,0)}}.\n$$\nThis agrees with [paper 309 v1, §2, Theorem 1](https://rstation.ai/problems/collatz/papers/309/v1) at $q=1$, $(n,S,\\sigma,S_*)=(Q,P,K,L)$. Its cone is $\\min h\\ge-2$ **or** $\\max h\\le2$. Put $r_i=\\min(v_j+\\max(h_i,0),v_i+\\max(-h_i,0))$. The comparator $B_i$ is $1+[h_i=0]$ for $h_i\\le0$. For $h_i>0$ take the least positive odd integer with\n$$3B_i\\ge2^{r_i}(1+[h_{i+1}=0])+2^{h_i}-1.$$\nHere and below brackets denote indicators. We compare all positions with $B_i$ and with $B_i^*=\\max(B_i,2^{h_i}+1)$ at positive heights, retaining $B_i$ at the others. Beyond the cone we explicitly require a proof of constant sign before using either bound. The comparator there is an extension of the sign argument, not a claim about the scope of the paper.\n\n## Integer proof\n\nThe ratios $2^{h_i}Y/X$ multiply to $1/2$ because $\\sum h=-1$ and the shift permutes the odd positions. Thus at least one $Z_i$ is negative. None vanish on the integer cycle, by oddness at nonzero height and distinctness at zero. The two exact transitions are\n$$\n 2^{r_i}Z_{i+1}=3Z_i+2^{\\max(h_i,0)}-2^{\\max(-h_i,0)},\\qquad\n 2^{v_j}W_{i+1}=3W_i+2^{-h_i}-1.\n$$\nThey follow by substitution using $h_{i+1}=h_i+v_j-v_i$. A positive-to-negative crossing requires $h_i\\le-3$ and $v_j<-h_i$. Indeed $0<3Z_i+1<2^{-h_i}$ and $3Y+1=3\\cdot2^{-h_i}X+3Z_i+1$. The reverse crossing requires $h_i\\ge3$ and $v_i<h_i$ by swapping the two positions and complementing the label. Both orientations are necessary on a nonconstant cyclic sign word. This includes the paper's cone criterion.\n\nThese are precisely the aligned necessary witnesses of the preceding round. With $A_0=0$ set $m_i=\\max(A_i,A_j-L)$ and $b_s=\\#\\{u:s\\le A_u<s+L\\}-K$. At $h_i\\le-3$, $m_i=A_i$ and $v_j<-h_i$ iff $b_{m_i}\\ge2$. At $h_i\\ge3$, $m_i=A_i+h_i$ and $v_i<h_i$ iff $b_{m_i}\\le-2$. Equality of a valuation and the indicated height does not suffice.\n\nA second sufficient condition for constant sign is $2^{P-L}<3^{Q-K}$. Indeed $D=L\\ln2-K\\ln3=(\\ln2+K\\Delta)/Q>0$. The stated condition means $D>\\Delta$. Then $\\ln(2^{h_i}Y/X)=\\sum_{u=i}^{i+K-1}\\ln(1+1/(3z_u))-D<0$ since the full sum is $\\Delta$. This holds even on positive formal traces. The alternative $D<\\Delta$ makes the label proper. Equality is impossible. In fact at this Bézout label the criterion $D>\\Delta$ excludes every proper subgap with $0<t<Q$. Indeed $(L,K),(P-L,Q-K)$ have determinant one. Write $(s,t)=a(L,K)+b(P-L,Q-K)$ with integer coefficients. If $s/t>\\log_2 3>(P-L)/(Q-K)$, then $a=s(Q-K)-t(P-L)\\ge1$. Since $0<t<Q$, necessarily $b\\le0$. Hence $s\\ln2-t\\ln3=aD+b(\\Delta-D)\\ge D>\\Delta$.\n\nUnder constant sign, every $Z_i<0$. Parity gives $-Z_i\\ge1+[h_i=0]$. The first transition with this successor floor and oddness gives exactly $-Z_i\\ge B_i$. For $h_i>0$, any $0<X-2^{h_i}Y<2^{h_i}$ would be an odd binary hit at label $(P-L,Q-K)$ in reverse orientation. This is forbidden by the preceding round's hit criterion, since its comparisons have opposite signs to the original comparisons at exchanged indices and are constant too. Oddness excludes equality at $2^{h_i}$, proving $-Z_i\\ge2^{h_i}+1$.\n\nHere is an independent direct proof of the hit step. If some $W_i<1$, take a global minimum $w$ there. Its height must be positive. The second transition gives $(3-2^{v_j})w\\ge1-2^{-h_i}$, forcing $v_j=1$ and $w\\ge1-2^{-h_i}$. Integrality of $2^{h_i}w$ and $w<1$ now give equality. Thus $W_{i+1}=w$ too. Repeating around the lap contradicts the existence of a nonpositive height. Consequently $W_i\\ge1$ everywhere, and at positive height oddness gives the extra unit.\n\nFor $h_i>0$ the strengthening is strict as a threshold exactly at $v_i\\le h_i$. Then $h_{i+1}>0$, $r_i=v_i$ and the right side defining $3B_i$ is at most $2^{h_i+1}-1\\le3(2^{h_i}-1)$. Otherwise $r_i\\ge h_i+1$ and the right side exceeds $3(2^{h_i}-1)$.\n\n## Consequences for formal comparisons\n\nIf all $B_i$ pass, the same minimum argument through $w\\ge1-2^{-h_i}$ gives $W_i\\ge1/2$ without integrality. If all $B_i^*$ pass then $W_i\\ge1$. With either lower bound $a$ we have $X\\ge2^{h_i}(Y+a)$, giving $\\prod_i(1+a/z_i)\\le2$. Since $3a>1$ and $Q\\ge2$, expansion yields\n$$\n 2\\ge\\prod_i(1+a/z_i)>1+3a\\left(\\prod_i(1+1/(3z_i))-1\\right)=1+3a(e^\\Delta-1).\n$$\nHence $e^\\Delta<5/3$ under $B$ and $e^\\Delta<4/3$ under $B^*$. In particular $P=\\lceil Q\\log_2 3\\rceil$ is necessary for any all-position $B$ passer. This justifies the finite choice of $P$ below. These restrictions apply to words forced to have constant sign when used on integer cycles. They give no unconditional period bound for unforced words.\n\n## Arbitrarily small gaps with strict separation inside the cone\n\nFor each fixed integer $H\\ge1$ the following construction gives arbitrarily large coprime pairs and primitive formal words in both sides of the cone, passing $B$ everywhere and failing $B^*$. Their minimum tends to infinity. A diagonal choice also gives $\\Delta\\to0$. This is an existence argument for separating the two specified tests.\n\nPut $\\alpha=\\log_2 3$, $\\beta=\\alpha-1$, and for $1\\le m\\le H$ define\n$$\n T_m=\\lceil m/\\beta\\rceil,\\quad\n J_m=2^{m-1}(1-(2/3)^{T_m}),\\quad\n C_H=\\frac75 2^H+\\sum_{m=1}^{H-1}J_m,\\qquad\n \\delta_H=\\ln(1+1/(6C_H)).\n$$\nTake successive lower and upper continued-fraction convergents $c/d<L/K$ bracketing $\\alpha$, with the lower immediately preceding the upper. Then $dL-cK=1$, $d<K$, $K\\to\\infty$, $\\epsilon=L\\ln2-K\\ln3\\to0^+$ and $\\eta=c\\ln2-d\\ln3\\to0^-$. Choose\n$$\n a=\\left\\lfloor(\\delta_H-\\eta)/\\epsilon\\right\\rfloor,\\qquad Q=aK+d,\\quad P=aL+c.\n$$\nThus $a\\to\\infty$, $K/Q\\to0$, $P/Q\\to\\alpha$, $QL-PK=1$ and $\\Delta\\to\\delta_H>0$. We use sufficiently late pairs throughout. These words are primitive because a repetition count would divide $P,Q$.\n\nStart with $F_j=\\lfloor jP/Q\\rfloor$ at every integer $j$. For $b=0,\\ldots,2H$ let $u_b=(b-2H)K$ and $m_b=\\min(b,2H-b)$. At $j=u_b+s$, $0\\le s<T_{m_b}$, set\n$$\n A_j=F_j+m_b-\\lfloor s\\beta\\rfloor.\n$$\nUse $T_0=0$, extend these corrections with period $Q$, and take $A_j=F_j$ elsewhere. The supports are disjoint, including their immediate neighbors. The last center $u_{2H}=0$ has no correction.\n\nFor each fixed $0\\le s\\le T_H+1$ one has\n$$\n \\{u_bP/Q\\}=(2H-b)/Q,\\qquad\n F_{u_b+s}-F_{u_b}=s+\\lfloor s\\beta\\rfloor\n$$\neventually, using $KP/Q=L-1/Q$. At $s=0$ the phase approaches zero from above or is exactly zero at the last center. At $s>0$ use irrationality of $s\\beta$. Thus on a depth-$m$ run $A_{u_b+s}=F_{u_b}+m+s$ through $s=T_m$ inclusive, since $\\lfloor T_m\\beta\\rfloor=m$. All outgoing valuations on that run are one. The step just before it is raised by $m$. Every other valuation remains positive.\n\nFor the unperturbed heights the shift defect $F_j-F_{j-K}-L$ is $-1$ at $j=K\\bmod Q$ and zero elsewhere. The corrections add their difference over $K$. At a rise from depth $m-1$ to $m$ this gives $h_{j-K}=1$ for $j=u_b+s$, $0\\le s<T_m$. At the reverse descent it gives $-1$ on that same range of offsets, including those beyond the shorter target run. The reason is that $(m-n)_+-(m-1-n)_+=1$ exactly when $n<m$, here $n=\\lfloor s\\beta\\rfloor$. There is no overlap with $j=K$, where the exceptional $-1$ remains. All other heights vanish.\n\nTo evaluate the comparisons put\n$$\n \\rho_j=3^j/2^{A_j},\\qquad S_j=W_{j-K}/\\rho_j.\n$$\nSince $\\rho_{j+1}=3\\rho_j/2^{v_j}$, the exact jump and return equations are\n$$\n S_{j+1}-S_j=\\frac{2^{-h_{j-K}}-1}{3\\rho_j},\\qquad S_{j+Q}=e^\\Delta S_j.\n$$\nStart the lap at $u_1=-(2H-1)K$. For every fixed offset in a rise of depth $m$, $\\rho_{u_b+s}\\to2^{-m}(3/2)^s$. On the matching descent it tends to $2^{1-m}(3/2)^s$ for **all** $s<T_m$, by the same height formula including the zero correction tail where $\\lfloor s\\beta\\rfloor=m-1$. Thus the total jump per rise tends to $-J_m$ and the matching descent contributes $+J_m$. The exceptional $j=K$ has $\\rho_K=2e^{-\\epsilon}\\to2$ and contributes $1/6$ in the limit. There are finitely many jumps for fixed $H$, so the return equation gives\n$$\n (e^\\Delta-1)S_{u_1}\\to1/6,\\qquad S_{u_1}\\to C_H.\n$$\n\nAt the start of the depth-$m$ rise, $W_{u_b-K}\\to 2^{-m}(C_H-\\sum_{r<m}J_r)$. This is $7/5$ at the peak and at least $14/5$ for $m<H$. Along each rising run the exact recurrence is $W_{i+1}=(3W_i-1/2)/2$. The limiting values increase, and after one step are at least $37/20$. At the first position $v_i=1$ for the source, $h_i=h_{i+1}=1$ and $B_i=1$ because $T_m\\ge2$. At subsequent positions $v_i\\le2$, so $r_i\\le2$ and $B_i\\le3$. Hence $-Z_i=2W_i>B_i$ on every rise eventually, but at the first peak position $-Z_i\\to14/5<3=B_i^*$.\n\nFor completeness the remaining comparisons have uniform slack. The smallest limiting $S$ before the exceptional jump is $C_H-\\sum_{m\\le H}J_m=(7/5)2^H-J_H>(9/10)2^H$. On a descent $\\rho_j$ has limit at least $2^{1-H}$, giving $W_{j-K}>1$ eventually as needed at height $-1$. At any uncorrected position before or at the exception, $\\rho_j=2^{\\{jP/Q\\}}e^{-j\\Delta/Q}\\ge e^{-K\\Delta/Q}\\to1$ uniformly as a lower bound. The smallest limiting $S$ exceeds 2 for $H\\ge2$, and for $H=1$ it is $14/5-5/9>2$. After the exception and before the next lap, all positions are uncorrected, $S\\to C_H+1/6$ uniformly and $\\rho_j\\ge e^{-\\Delta}$. Their product has limiting lower bound $(C_H+1/6)e^{-\\delta_H}=C_H>2$. This checks $B$ everywhere, including the return.\n\nFinally $0\\le A_j-F_j\\le H$ implies $2^{A_{i+s}-A_i}/3^s\\ge2^{-H-1}$. The formal formula gives\n$$\\min_i z_i\\ge \\frac{Q}{3\\cdot2^{H+1}(e^\\Delta-1)}\\longrightarrow\\infty$$\nfor fixed $H$. The forward product on any single arc gives $\\max z_i/\\min z_i\\le2^{H+1}e^\\Delta$. No uniform width is asserted as $H$ varies. For $H\\ge3$, $\\delta_H<5/(42\\cdot2^H)\\le5/336<0.02239856$. By taking $H\\to\\infty$ and a sufficiently late pair separately at each $H$, we can enforce $0<\\Delta\\le2\\delta_H$ and $\\min z_i>H$ together with the separation. This construction is analytic. The finite computation below uses only $Q\\le22$.\n\n## Finite replay and controls\n\nThe frozen design is in `../plan.json`. Both Milfoil scenarios chose the combined probe. The observed category is **o4**, separating formal examples inside and outside. All tests use ordinary $3x+1$, all positions, no numerical floor and no width restriction. Neither the denominator divisibility test nor a separate minimum or width test enters the filters.\n\n* **Published census control.** The 13 pairs in the table following Theorem 1 of paper 309, positive letters at most five, comprise 38,152 rooted words. Lower and upper cones contain 31,347 and 30,244, their union 36,874. Exclusions within that union are 36,833 at $-Z\\ge1$, 36,836 at the parity threshold and 36,839 at $B$. The new threshold adds **zero** there. Among the 1,278 rooted words outside that union, 450 lack a required alignment and all 450 already fail negativity. The remaining 828 are unforced by these criteria.\n* **Uncapped search.** We evaluated all positive compositions, up to cyclic rotation, at $2\\le Q\\le22$, $P=\\lceil Q\\log_2 3\\rceil$, $\\gcd(P,Q)=1$. The odd periods are $3,4,5,7,8,11,13,14,17,18,19,21,22$. There are 75,579,627 rotation classes representing 1,615,073,493 rooted words. Overlap with the paper's control is intentional. The product bound above makes these pairs exhaustive for a $B$-passing separator in this odd-period range. It does not make the scan exhaustive for all positive-gap words. No search over divergent trajectories or proof of a whole period's impossibility is implied.\n\n| Search group | Classes | All $Z<0$ | Pass $B$ | Pass $B$ plus $2^h$ | Pass $B^*$ |\n|---|---:|---:|---:|---:|---:|\n| Inside the cone | 31,696,852 | 19,228,406 | 913,334 | 741,596 | 248,191 |\n| Outside, missing alignment alone | 7,650,619 | 3,978,777 | 81,497 | 53,456 | 5,469 |\n| Outside, no proper subgap alone | 94,118 | 94,118 | 91,034 | 91,034 | 91,033 |\n| Outside, both reasons | 26,983 | 26,983 | 26,694 | 26,694 | 26,694 |\n| Outside, neither reason | 36,111,055 | 10,854,540 | — | — | — |\n\nThe intermediate column adds only $-Z\\ge2^h$ for $h>0$, exposing the effect of the extra unit from oddness. The last row is a negative control. Its raw numerical threshold counts cannot be interpreted as exclusions. A formal sign change can occur there, for example $1^{21},14$ at $(Q,P)=(22,35)$.\n\nThe 665,143 additional inside exclusions and 76,028 additional missing-alignment-only exclusions all occur at $(Q,P)=(22,35)$, with $(K,L)=(5,8)$. Of the 19,549,148 inside classes at this pair, 722,906 pass $B$ and 57,763 pass $B^*$. Of the 4,348,725 outside classes forced by missing alignment there, 81,497 pass $B$ and 5,469 pass $B^*$. The one additional no-proper-subgap-only exclusion occurs at $(Q,P)=(17,27)$ with the same $K,L$. Thus 76,029 extra exclusions outside compare two extended thresholds after imposing the same constant-sign criterion. The original paper's cone test does not apply outside.\n\nHere $1^m$ means a run of $m$ ones. The following three words pass $B$ at **every** index. The displayed failures have zero-based indices. Complete arrays and positive pass controls are in `report.json`.\n\n1. Inside at $(22,35)$, $v=(1^{10},6,1^4,5,1^5,5)$ has $\\min h=-3$, $\\max h=2$. At $i=17$, $h=1$, $-Z=599780993/425525537$ lies strictly between $B=1$ and $2$, below $B^*=3$.\n2. Outside at $(22,35)$, $v=(1^{10},5,1^3,5,2,1^5,5)$ spans $-3$ to $5$. The two shortcut extrema $\\pm2$ also occur, yet no $h_i\\ge3$ has $v_i<h_i$. At $i=17$, $h=1$, $-Z=4272588167/2978678759$ lies between 1 and 2, again below 3.\n3. Outside at $(17,27)$, $v=(1^{11},7,1^4,5)$ has both aligned orientations available. But $2^{19}<3^{12}$ makes the label improper. Its only failure is $i=12$, $h=1$, $2<-Z=15220253/5077565<3$, isolating the extra unit.\n\n### Reproduce\n\nRun `bash replay` from this directory. The enumerator uses a prefix-period recursion for lexicographically minimal rotations. At each position repeat the symbol one candidate period back or increase it and start a new candidate period. The sum and cap prune only impossible continuations. A repeated word would violate coprimality. Each leaf is unique by its generation path, and the total equals the exact capped composition count divided by $Q$, checked separately per pair. For the uncapped run this count is $\\binom{P-1}{Q-1}/Q$. Replacing a formal value by its numerator over $2^P-3^Q$ permits exact signed 128-bit comparisons. Even the crude numerator bound $Q3^{Q-1}2^P$ times $2^P$ is below $2^{110}$ for $Q\\le22$, $P\\le35$.\n\nEach `row` in `raw.txt` begins with $Q,P$, cap, $K,L$, proper indicator, lower and upper cone counts. Then five groups in table order each give counts for all, negative, weak, parity, $B$, $B$ with $2^h$, $B^*$. Each `example` has $Q,P$, cap, group 0–4, kind 0–5, then the letters. Kinds record mixed signs, negative failing $B$, passing $B$ but below $2^h$, reaching $2^h$ but failing the extra unit, passing both, and passing weak while failing parity. The Python audit rebuilds the exact rational trace by summing each rotated word from scratch, enumerates shortcut windows, checks the threshold using a search over odd integers and verifies all 87 retained examples. It independently checks the presence of proper subgaps and counts of compositions.\n\nThe first two starts stopped before enumeration on this host. Both attempted to set `RLIMIT_DATA` to 480 MiB and the operating system rejected the operation. The first attempted soft and hard limits together, the second reduced just the soft limit after checking the existing value. Their assertion outputs are in `timing-initial.txt` and `timing-second.txt`. The final checker uses fixed-size arrays, no per-word storage, peak RSS checks at startup, at most every 65,536 visits within each group and at exit, and a 595-second alarm. The successful full run took 225.90 seconds wall time and peaked at 1,359,872 resident bytes on macOS, as retained in `timing.txt`. Timeouts or checker errors are inconclusive. The finite comparison is a reproducibility check, separate from the analytic construction.\n",
+      "raw.txt": "example 2 5 5 0 1 1 4\nrow 2 5 5 1 3 1 2 2 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 3 5 5 0 1 1 1 3\nexample 3 5 5 0 5 1 2 2\nrow 3 5 5 1 2 0 2 2 2 2 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 3 7 5 0 0 1 1 5\nexample 3 7 5 0 1 1 2 4\nrow 3 7 5 2 5 1 4 5 5 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 4 7 5 0 1 1 1 1 4\nrow 4 7 5 1 2 1 5 5 5 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 5 8 5 0 4 1 1 1 1 4\nrow 5 8 5 3 5 0 7 7 7 7 7 7 7 7 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 5 9 5 0 0 1 1 1 1 5\nexample 5 9 5 0 1 1 1 1 4 2\nrow 5 9 5 1 2 1 14 13 14 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 6 11 5 0 0 1 1 1 1 2 5\nexample 6 11 5 0 1 1 1 1 4 2 2\nrow 6 11 5 1 2 1 41 36 41 14 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 7 12 5 0 0 1 1 1 1 1 2 5\nexample 7 12 5 0 1 1 1 1 2 2 1 4\nrow 7 12 5 4 7 1 51 65 65 31 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 7 13 5 0 0 1 1 1 1 1 3 5\nexample 7 13 5 0 1 1 1 1 4 2 2 2\nrow 7 13 5 1 2 1 125 104 125 17 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 8 13 5 0 1 1 1 1 1 1 1 2 5\nrow 8 13 5 3 5 1 98 84 98 98 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 9 16 5 4 0 1 1 1 1 1 1 1 4 5\nexample 9 16 5 1 0 1 1 1 1 1 4 1 1 5\nexample 9 16 5 0 0 1 1 1 1 3 1 1 2 5\nexample 9 16 5 0 1 1 1 1 4 1 1 1 4 2\nrow 9 16 5 5 9 1 404 495 528 30 0 0 0 0 0 50 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 92 0 0 0 0 0 0\nexample 10 17 5 0 0 1 1 1 1 1 1 1 1 4 5\nexample 10 17 5 0 1 1 1 1 2 2 1 2 2 1 4\nrow 10 17 5 7 12 1 658 1089 1089 106 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 11 18 5 0 0 1 1 1 1 1 1 1 1 1 4 5\nexample 11 18 5 0 1 1 1 1 1 1 1 2 5 1 1 3\nrow 11 18 5 3 5 1 1702 1153 1702 678 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 3 5 3 0 1 1 1 3\nexample 3 5 3 0 5 1 2 2\nrow 3 5 3 1 2 0 2 2 2 2 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 4 7 4 0 1 1 1 1 4\nrow 4 7 4 1 2 1 5 5 5 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 5 8 4 0 4 1 1 1 1 4\nrow 5 8 4 3 5 0 7 7 7 7 7 7 7 7 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 7 12 6 0 0 1 1 1 1 1 1 6\nexample 7 12 6 0 1 1 1 1 2 2 1 4\nrow 7 12 6 4 7 1 51 66 66 31 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 8 13 6 0 1 1 1 1 1 1 1 1 6\nrow 8 13 6 3 5 1 99 84 99 99 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 11 18 8 0 0 1 1 1 1 1 1 1 1 1 1 8\nexample 11 18 8 0 1 1 1 1 1 1 1 1 6 1 1 3\nrow 11 18 8 3 5 1 1768 1153 1768 679 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 13 21 9 4 0 1 1 1 1 1 1 1 1 1 1 1 1 9\nexample 13 21 9 1 0 1 1 1 1 1 1 1 1 5 1 1 1 5\nexample 13 21 9 0 1 1 1 1 1 1 1 1 4 1 1 1 1 6\nexample 13 21 9 0 0 1 1 1 1 1 1 1 4 1 1 2 2 4\nexample 13 21 9 4 1 1 1 1 1 1 1 3 1 2 1 1 3 4\nexample 13 21 9 1 1 1 1 1 1 1 1 4 1 1 1 4 1 3\nrow 13 21 9 8 13 1 4860 6286 7020 4917 0 0 0 0 0 676 117 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1994 15 0 0 0 0 0\nexample 14 23 10 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 10\nexample 14 23 10 0 1 1 1 1 1 1 1 1 6 1 1 3 1 1 3\nrow 14 23 10 3 5 1 35530 17785 35530 2425 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nexample 17 27 11 2 4 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 11\nexample 17 27 11 2 1 1 1 1 1 1 1 1 1 1 1 1 1 6 3 1 1 4\nexample 17 27 11 2 5 1 1 1 1 1 1 1 1 1 1 1 1 8 1 1 1 4\nexample 17 27 11 0 4 1 1 1 1 1 1 1 1 1 1 1 6 1 1 1 1 6\nexample 17 27 11 3 4 1 1 1 1 1 1 1 1 1 1 1 6 1 1 1 2 5\nexample 17 27 11 2 3 1 1 1 1 1 1 1 1 1 1 1 7 1 1 1 1 5\nexample 17 27 11 3 1 1 1 1 1 1 1 1 1 4 1 1 3 3 1 1 1 4\nexample 17 27 11 0 1 1 1 1 1 1 1 1 3 1 1 1 4 3 1 1 1 4\nexample 17 27 11 3 5 1 1 1 1 1 1 1 4 1 1 1 5 1 1 1 1 4\nexample 17 27 11 0 5 1 1 1 1 1 1 3 1 1 1 1 6 1 1 1 1 4\nrow 17 27 11 5 8 0 153504 130175 191354 191354 191354 191256 190421 190421 190421 0 0 0 0 0 0 0 94118 94118 94118 92782 91034 91034 91033 26983 26983 26983 26953 26694 26694 26694 0 0 0 0 0 0 0\nexample 18 29 12 4 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 12\nexample 18 29 12 1 0 1 1 1 1 1 1 1 1 1 4 1 1 1 5 1 1 1 5\nexample 18 29 12 0 0 1 1 1 1 1 1 1 2 1 1 1 1 6 1 1 1 1 6\nexample 18 29 12 0 1 1 1 1 1 1 1 1 4 1 1 1 1 4 1 1 1 1 6\nexample 18 29 12 4 1 1 1 1 1 1 1 2 3 1 1 1 3 1 2 1 1 3 4\nexample 18 29 12 1 1 1 1 1 1 1 1 3 2 1 1 2 2 1 3 1 1 1 5\nrow 18 29 12 13 21 1 370482 586389 677426 162318 0 0 0 0 0 112614 3592 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 402970 603 0 0 0 0 0\nexample 19 31 13 4 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 13\nexample 19 31 13 1 0 1 1 1 1 1 1 1 1 1 1 1 7 1 1 1 1 1 1 7\nexample 19 31 13 0 0 1 1 1 1 1 1 1 1 1 1 6 1 1 1 1 1 1 1 8\nexample 19 31 13 0 1 1 1 1 1 1 1 1 6 1 1 1 1 1 1 1 6 1 1 3\nexample 19 31 13 1 1 1 1 1 1 1 1 1 6 1 1 1 1 1 4 1 2 1 2 3\nexample 19 31 13 4 1 1 1 1 1 1 1 2 5 1 1 1 1 1 4 1 1 3 1 3\nrow 19 31 13 11 18 1 1233934 1357020 1791699 34692 0 0 0 0 0 461913 44 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2298663 1 0 0 0 0 0\nexample 21 34 14 4 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 14\nexample 21 34 14 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 8 1 1 1 1 1 1 7\nexample 21 34 14 0 0 1 1 1 1 1 1 1 1 1 1 1 1 7 1 1 1 1 1 1 1 8\nexample 21 34 14 0 1 1 1 1 1 1 1 1 4 1 1 1 1 6 1 1 1 1 1 1 1 6\nexample 21 34 14 1 1 1 1 1 1 1 1 1 4 1 1 4 1 2 1 2 1 1 1 1 1 6\nexample 21 34 14 4 1 1 1 1 1 1 1 2 3 1 1 4 1 1 3 1 1 1 1 1 1 6\nrow 21 34 14 8 13 1 6080765 7077367 9442728 290141 0 0 0 0 0 2726691 1152 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15124221 28 0 0 0 0 0\nexample 22 35 14 4 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 14\nexample 22 35 14 4 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 11 1 1 1 4\nexample 22 35 14 4 5 1 1 1 1 1 1 1 1 1 1 1 1 1 1 9 2 1 1 1 1 2 4\nexample 22 35 14 4 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 10 1 1 1 1 1 1 5\nexample 22 35 14 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 6 1 1 1 5 1 1 1 5\nexample 22 35 14 1 1 1 1 1 1 1 1 1 1 1 1 1 1 3 4 1 1 2 4 2 1 1 4\nexample 22 35 14 4 3 1 1 1 1 1 1 1 1 1 1 1 1 9 1 1 1 1 1 1 1 4 3\nexample 22 35 14 0 0 1 1 1 1 1 1 1 1 1 1 1 4 1 1 1 1 6 1 1 1 1 6\nexample 22 35 14 0 1 1 1 1 1 1 1 1 1 1 1 1 4 1 3 1 1 4 1 3 1 1 4\nexample 22 35 14 1 5 1 1 1 1 1 1 1 1 1 1 1 6 1 1 1 5 1 1 1 1 2 4\nexample 22 35 14 0 5 1 1 1 1 1 1 1 1 1 1 5 1 1 1 1 6 1 1 1 1 2 4\nexample 22 35 14 1 2 1 1 1 1 1 1 1 1 1 1 5 1 1 1 5 2 1 1 1 1 1 5\nexample 22 35 14 0 2 1 1 1 1 1 1 1 1 1 1 6 1 1 1 1 5 1 1 1 1 1 5\nexample 22 35 14 4 4 1 1 1 1 1 1 1 1 1 6 2 1 2 1 1 1 1 1 1 1 3 5\nexample 22 35 14 1 3 1 1 1 1 1 1 1 1 4 1 1 1 5 2 1 1 1 1 1 1 1 6\nexample 22 35 14 0 3 1 1 1 1 1 1 1 1 4 2 1 2 1 4 1 1 1 1 1 1 1 6\nexample 22 35 14 1 4 1 1 1 1 1 1 1 5 2 1 1 2 1 2 1 2 1 1 1 1 1 6\nexample 22 35 14 0 4 1 1 1 1 1 1 1 6 1 1 1 1 2 2 2 1 1 1 1 3 3 2\nrow 22 35 14 5 8 1 15599161 10785360 19549148 18541736 8281335 1687318 722906 551168 57763 4348725 3973872 1077172 251098 81497 53456 5469 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18283207 10853893 2040020 624761 203221 137827 14209\n",
+      "report.json": "{\n \"paper_rooted\": {\n  \"lower\": 31347,\n  \"upper\": 30244,\n  \"total\": 38152,\n  \"cone\": {\n   \"all\": 36874,\n   \"negative\": 10116,\n   \"weak\": 41,\n   \"parity\": 38,\n   \"B\": 35,\n   \"B_and_2h\": 35,\n   \"sharp\": 35\n  },\n  \"aligned_only\": {\n   \"all\": 450,\n   \"negative\": 0,\n   \"weak\": 0,\n   \"parity\": 0,\n   \"B\": 0,\n   \"B_and_2h\": 0,\n   \"sharp\": 0\n  },\n  \"subgap_only\": {\n   \"all\": 0,\n   \"negative\": 0,\n   \"weak\": 0,\n   \"parity\": 0,\n   \"B\": 0,\n   \"B_and_2h\": 0,\n   \"sharp\": 0\n  },\n  \"both_outside\": {\n   \"all\": 0,\n   \"negative\": 0,\n   \"weak\": 0,\n   \"parity\": 0,\n   \"B\": 0,\n   \"B_and_2h\": 0,\n   \"sharp\": 0\n  },\n  \"unforced\": {\n   \"all\": 828,\n   \"negative\": 0,\n   \"weak\": 0,\n   \"parity\": 0,\n   \"B\": 0,\n   \"B_and_2h\": 0,\n   \"sharp\": 0\n  }\n },\n \"complete_rotation_classes\": {\n  \"lower\": 23480168,\n  \"upper\": 19961699,\n  \"total\": 75579627,\n  \"cone\": {\n   \"all\": 31696852,\n   \"negative\": 19228406,\n   \"weak\": 8472698,\n   \"parity\": 1878582,\n   \"B\": 913334,\n   \"B_and_2h\": 741596,\n   \"sharp\": 248191\n  },\n  \"aligned_only\": {\n   \"all\": 7650619,\n   \"negative\": 3978777,\n   \"weak\": 1077172,\n   \"parity\": 251098,\n   \"B\": 81497,\n   \"B_and_2h\": 53456,\n   \"sharp\": 5469\n  },\n  \"subgap_only\": {\n   \"all\": 94118,\n   \"negative\": 94118,\n   \"weak\": 94118,\n   \"parity\": 92782,\n   \"B\": 91034,\n   \"B_and_2h\": 91034,\n   \"sharp\": 91033\n  },\n  \"both_outside\": {\n   \"all\": 26983,\n   \"negative\": 26983,\n   \"weak\": 26983,\n   \"parity\": 26953,\n   \"B\": 26694,\n   \"B_and_2h\": 26694,\n   \"sharp\": 26694\n  },\n  \"unforced\": {\n   \"all\": 36111055,\n   \"negative\": 10854540,\n   \"weak\": 2040020,\n   \"parity\": 624761,\n   \"B\": 203221,\n   \"B_and_2h\": 137827,\n   \"sharp\": 14209\n  }\n },\n \"complete_rooted\": 1615073493,\n \"checked_examples\": 87,\n \"examples\": {\n  \"subgap_only\": {\n   \"Q\": 17,\n   \"P\": 27,\n   \"K\": 5,\n   \"L\": 8,\n   \"proper\": false,\n   \"v\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    7,\n    1,\n    1,\n    1,\n    1,\n    5\n   ],\n   \"h\": [\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    1,\n    1,\n    1,\n    1,\n    1\n   ],\n   \"b\": [\n    3,\n    3,\n    3,\n    3,\n    3,\n    2,\n    1,\n    0,\n    -1,\n    -2,\n    -3,\n    -3,\n    -3,\n    -2,\n    -1,\n    0,\n    0,\n    0,\n    0,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    0,\n    1,\n    2\n   ],\n   \"marks\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    10,\n    11,\n    12,\n    13,\n    14,\n    19,\n    20,\n    21,\n    22,\n    23\n   ],\n   \"plus\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5\n   ],\n   \"minus\": [\n    7,\n    8,\n    9,\n    10\n   ],\n   \"B\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    3,\n    3,\n    3,\n    3,\n    45,\n    1,\n    1,\n    1,\n    1,\n    3\n   ],\n   \"sharp\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    9,\n    9,\n    9,\n    9,\n    45,\n    3,\n    3,\n    3,\n    3,\n    3\n   ],\n   \"negZ\": [\n    \"41049301/5077565\",\n    \"79345429/5077565\",\n    \"136789621/5077565\",\n    \"222955909/5077565\",\n    \"352205341/5077565\",\n    \"546079489/5077565\",\n    \"836890711/5077565\",\n    \"159138443/5077565\",\n    \"220936187/5077565\",\n    \"313632803/5077565\",\n    \"452677727/5077565\",\n    \"661245113/5077565\",\n    \"15220253/5077565\",\n    \"20291597/5077565\",\n    \"27898613/5077565\",\n    \"39309137/5077565\",\n    \"56424923/5077565\"\n   ],\n   \"old\": true,\n   \"now\": false,\n   \"failures\": [\n    12\n   ]\n  },\n  \"unforced_sign_change\": {\n   \"Q\": 22,\n   \"P\": 35,\n   \"K\": 5,\n   \"L\": 8,\n   \"proper\": true,\n   \"v\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    14\n   ],\n   \"h\": [\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    10,\n    10,\n    10,\n    10,\n    10\n   ],\n   \"b\": [\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    3,\n    2,\n    1,\n    0,\n    -1,\n    -2,\n    -3,\n    -4,\n    -5,\n    -5,\n    -5,\n    -5,\n    -5,\n    -5,\n    -4,\n    -3,\n    -2,\n    -1,\n    0,\n    1,\n    2\n   ],\n   \"marks\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    27,\n    28,\n    29,\n    30,\n    31\n   ],\n   \"plus\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15\n   ],\n   \"minus\": [\n    17,\n    18,\n    19,\n    20\n   ],\n   \"B\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    343,\n    343,\n    343,\n    343,\n    1025\n   ],\n   \"sharp\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1025,\n    1025,\n    1025,\n    1025,\n    1025\n   ],\n   \"negZ\": [\n    \"-6893811537/2978678759\",\n    \"84658351/2978678759\",\n    \"10552363183/2978678759\",\n    \"26253920431/2978678759\",\n    \"49806256303/2978678759\",\n    \"85134760111/2978678759\",\n    \"138127515823/2978678759\",\n    \"217616649391/2978678759\",\n    \"336850349743/2978678759\",\n    \"515700900271/2978678759\",\n    \"783976726063/2978678759\",\n    \"1186390464751/2978678759\",\n    \"1790011072783/2978678759\",\n    \"2695441984831/2978678759\",\n    \"4053588352903/2978678759\",\n    \"6090807905011/2978678759\",\n    \"9146637233173/2978678759\",\n    \"1716297653177/2978678759\",\n    \"1050852294537/2978678759\",\n    \"52684256577/2978678759\",\n    \"-1444567800363/2978678759\",\n    \"-3690445885773/2978678759\"\n   ],\n   \"old\": false,\n   \"now\": false,\n   \"failures\": [\n    0,\n    1,\n    17,\n    18,\n    19,\n    20,\n    21\n   ]\n  },\n  \"aligned_only\": {\n   \"Q\": 22,\n   \"P\": 35,\n   \"K\": 5,\n   \"L\": 8,\n   \"proper\": true,\n   \"v\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    5,\n    1,\n    1,\n    1,\n    5,\n    2,\n    1,\n    1,\n    1,\n    1,\n    1,\n    5\n   ],\n   \"h\": [\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    1,\n    1,\n    1,\n    1,\n    5,\n    2,\n    2,\n    2,\n    2,\n    -2,\n    -3,\n    1,\n    1,\n    1,\n    1,\n    1\n   ],\n   \"b\": [\n    3,\n    3,\n    3,\n    3,\n    2,\n    1,\n    0,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    -2,\n    -2,\n    -2,\n    -1,\n    0,\n    1,\n    2,\n    1,\n    1,\n    0,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    0,\n    1,\n    2\n   ],\n   \"marks\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    7,\n    8,\n    9,\n    10,\n    15,\n    17,\n    18,\n    19,\n    20,\n    23,\n    25,\n    27,\n    28,\n    29,\n    30,\n    31\n   ],\n   \"plus\": [\n    0,\n    1,\n    2,\n    3,\n    4\n   ],\n   \"minus\": [],\n   \"B\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    21,\n    3,\n    3,\n    3,\n    5,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    3\n   ],\n   \"sharp\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    3,\n    3,\n    3,\n    3,\n    33,\n    5,\n    5,\n    5,\n    5,\n    1,\n    1,\n    3,\n    3,\n    3,\n    3,\n    3\n   ],\n   \"negZ\": [\n    \"6402151663/2978678759\",\n    \"20028603151/2978678759\",\n    \"40468280383/2978678759\",\n    \"71127796231/2978678759\",\n    \"117117070003/2978678759\",\n    \"186100980661/2978678759\",\n    \"36197105831/2978678759\",\n    \"52806319367/2978678759\",\n    \"77720139671/2978678759\",\n    \"115090870127/2978678759\",\n    \"171146965811/2978678759\",\n    \"13159432997/2978678759\",\n    \"15271131357/2978678759\",\n    \"18438678897/2978678759\",\n    \"23190000207/2978678759\",\n    \"7579245543/2978678759\",\n    \"15836886453/2978678759\",\n    \"4272588167/2978678759\",\n    \"4919542871/2978678759\",\n    \"5889974927/2978678759\",\n    \"7345623011/2978678759\",\n    \"9529095137/2978678759\"\n   ],\n   \"old\": true,\n   \"now\": false,\n   \"failures\": [\n    11,\n    17,\n    18,\n    19,\n    20\n   ]\n  },\n  \"inside\": {\n   \"Q\": 22,\n   \"P\": 35,\n   \"K\": 5,\n   \"L\": 8,\n   \"proper\": true,\n   \"v\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    6,\n    1,\n    1,\n    1,\n    1,\n    5,\n    1,\n    1,\n    1,\n    1,\n    1,\n    5\n   ],\n   \"h\": [\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    -3,\n    2,\n    2,\n    2,\n    2,\n    2,\n    1,\n    1,\n    1,\n    1,\n    1,\n    -3,\n    1,\n    1,\n    1,\n    1,\n    1\n   ],\n   \"b\": [\n    3,\n    3,\n    3,\n    3,\n    2,\n    1,\n    0,\n    -1,\n    -2,\n    -2,\n    -2,\n    -2,\n    -1,\n    0,\n    0,\n    0,\n    0,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    0,\n    1,\n    1,\n    1,\n    0,\n    -1,\n    -1,\n    -1,\n    -1,\n    -1,\n    0,\n    1,\n    2\n   ],\n   \"marks\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    8,\n    9,\n    10,\n    11,\n    12,\n    17,\n    18,\n    19,\n    20,\n    21,\n    25,\n    27,\n    28,\n    29,\n    30,\n    31\n   ],\n   \"plus\": [\n    0,\n    1,\n    2,\n    3,\n    4\n   ],\n   \"minus\": [],\n   \"B\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    3,\n    3,\n    3,\n    3,\n    23,\n    1,\n    1,\n    1,\n    1,\n    3,\n    1,\n    1,\n    1,\n    1,\n    1,\n    3\n   ],\n   \"sharp\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    5,\n    5,\n    5,\n    5,\n    23,\n    3,\n    3,\n    3,\n    3,\n    3,\n    1,\n    3,\n    3,\n    3,\n    3,\n    3\n   ],\n   \"negZ\": [\n    \"874388953/425525537\",\n    \"2800922809/425525537\",\n    \"5690723593/425525537\",\n    \"10025424769/425525537\",\n    \"16527476533/425525537\",\n    \"26280554179/425525537\",\n    \"5113771331/425525537\",\n    \"7032368691/425525537\",\n    \"9910264731/425525537\",\n    \"14227108791/425525537\",\n    \"20702374881/425525537\",\n    \"950477313/425525537\",\n    \"1212953201/425525537\",\n    \"1606667033/425525537\",\n    \"2197237781/425525537\",\n    \"3083093903/425525537\",\n    \"2205939043/425525537\",\n    \"599780993/425525537\",\n    \"686908721/425525537\",\n    \"817600313/425525537\",\n    \"1013637701/425525537\",\n    \"1307693783/425525537\"\n   ],\n   \"old\": true,\n   \"now\": false,\n   \"failures\": [\n    11,\n    12,\n    17,\n    18,\n    19,\n    20\n   ]\n  },\n  \"outside_pass\": {\n   \"Q\": 22,\n   \"P\": 35,\n   \"K\": 5,\n   \"L\": 8,\n   \"proper\": true,\n   \"v\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    5,\n    2,\n    1,\n    1,\n    2,\n    1,\n    2,\n    1,\n    2,\n    1,\n    1,\n    1,\n    1,\n    1,\n    6\n   ],\n   \"h\": [\n    -3,\n    -3,\n    -3,\n    1,\n    2,\n    2,\n    2,\n    3,\n    -1,\n    -1,\n    -1,\n    0,\n    -1,\n    -1,\n    -2,\n    -2,\n    -3,\n    2,\n    2,\n    2,\n    2,\n    2\n   ],\n   \"b\": [\n    3,\n    2,\n    1,\n    0,\n    -1,\n    -1,\n    -2,\n    -2,\n    -2,\n    -1,\n    -1,\n    0,\n    1,\n    0,\n    1,\n    1,\n    0,\n    0,\n    1,\n    1,\n    1,\n    2,\n    2,\n    1,\n    1,\n    0,\n    -1,\n    -2,\n    -2,\n    -2,\n    -2,\n    -1,\n    0,\n    1,\n    2\n   ],\n   \"marks\": [\n    0,\n    1,\n    2,\n    4,\n    6,\n    7,\n    8,\n    10,\n    12,\n    14,\n    15,\n    16,\n    18,\n    19,\n    21,\n    22,\n    24,\n    27,\n    28,\n    29,\n    30,\n    31\n   ],\n   \"plus\": [\n    0,\n    1\n   ],\n   \"minus\": [],\n   \"B\": [\n    1,\n    1,\n    1,\n    1,\n    3,\n    3,\n    3,\n    9,\n    1,\n    1,\n    1,\n    2,\n    1,\n    1,\n    1,\n    1,\n    1,\n    3,\n    3,\n    3,\n    3,\n    5\n   ],\n   \"sharp\": [\n    1,\n    1,\n    1,\n    3,\n    5,\n    5,\n    5,\n    9,\n    1,\n    1,\n    1,\n    2,\n    1,\n    1,\n    1,\n    1,\n    1,\n    5,\n    5,\n    5,\n    5,\n    5\n   ],\n   \"negZ\": [\n    \"13862484231/2978678759\",\n    \"31219102003/2978678759\",\n    \"57254028661/2978678759\",\n    \"12038302331/2978678759\",\n    \"16568114117/2978678759\",\n    \"20384153037/2978678759\",\n    \"26108211417/2978678759\",\n    \"34694298987/2978678759\",\n    \"5202009103/2978678759\",\n    \"4646176517/2978678759\",\n    \"8458604155/2978678759\",\n    \"7088622806/2978678759\",\n    \"10632934209/2978678759\",\n    \"17438740693/2978678759\",\n    \"27647450419/2978678759\",\n    \"45939193767/2978678759\",\n    \"73376808789/2978678759\",\n    \"15061323605/2978678759\",\n    \"18123967269/2978678759\",\n    \"22717932765/2978678759\",\n    \"29608881009/2978678759\",\n    \"39945303375/2978678759\"\n   ],\n   \"old\": true,\n   \"now\": true,\n   \"failures\": []\n  },\n  \"inside_pass\": {\n   \"Q\": 22,\n   \"P\": 35,\n   \"K\": 5,\n   \"L\": 8,\n   \"proper\": true,\n   \"v\": [\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    1,\n    6,\n    1,\n    1,\n    1,\n    1,\n    2,\n    2,\n    2,\n    1,\n    1,\n    1,\n    1,\n    3,\n    3,\n    2\n   ],\n   \"h\": [\n    -3,\n    -3,\n    -3,\n    2,\n    2,\n    2,\n    2,\n    2,\n    -2,\n    -1,\n    0,\n    0,\n    0,\n    -1,\n    -2,\n    -1,\n    1,\n    2,\n    2,\n    2,\n    0,\n    -2\n   ],\n   \"b\": [\n    3,\n    2,\n    1,\n    0,\n    -1,\n    -2,\n    -2,\n    -2,\n    -2,\n    -1,\n    0,\n    0,\n    1,\n    1,\n    1,\n    0,\n    0,\n    0,\n    0,\n    1,\n    1,\n    1,\n    0,\n    1,\n    0,\n    -1,\n    -1,\n    -2,\n    -2,\n    -1,\n    0,\n    0,\n    1,\n    2,\n    2\n   ],\n   \"marks\": [\n    0,\n    1,\n    2,\n    5,\n    6,\n    7,\n    8,\n    9,\n    13,\n    14,\n    15,\n    16,\n    17,\n    19,\n    21,\n    23,\n    25,\n    27,\n    28,\n    29,\n    30,\n    33\n   ],\n   \"plus\": [\n    0,\n    1\n   ],\n   \"minus\": [],\n   \"B\": [\n    1,\n    1,\n    1,\n    3,\n    3,\n    3,\n    3,\n    7,\n    1,\n    1,\n    2,\n    2,\n    2,\n    1,\n    1,\n    1,\n    1,\n    3,\n    3,\n    7,\n    2,\n    1\n   ],\n   \"sharp\": [\n    1,\n    1,\n    1,\n    5,\n    5,\n    5,\n    5,\n    7,\n    1,\n    1,\n    2,\n    2,\n    2,\n    1,\n    1,\n    1,\n    3,\n    5,\n    5,\n    7,\n    2,\n    1\n   ],\n   \"negZ\": [\n    \"20962550919/2978678759\",\n    \"41869202035/2978678759\",\n    \"73229178709/2978678759\",\n    \"15033642965/2978678759\",\n    \"18082446309/2978678759\",\n    \"22655651325/2978678759\",\n    \"29515458849/2978678759\",\n    \"39805170135/2978678759\",\n    \"6904967133/2978678759\",\n    \"7412734419/2978678759\",\n    \"6304220504/2978678759\",\n    \"9456330756/2978678759\",\n    \"14184496134/2978678759\",\n    \"21276744201/2978678759\",\n    \"33404455681/2978678759\",\n    \"13643675415/2978678759\",\n    \"10977426251/2978678759\",\n    \"14976799997/2978678759\",\n    \"17997181857/2978678759\",\n    \"22527754647/2978678759\",\n    \"7330903458/2978678759\",\n    \"10996355187/2978678759\"\n   ],\n   \"old\": true,\n   \"now\": true,\n   \"failures\": []\n  }\n }\n}\n",
+      "timing-initial.txt": "Assertion failed: (setrlimit(RLIMIT_DATA,&limits)==0), function main, file census.cpp, line 120.\ntime: command terminated abnormally\n        0.30 real         0.00 user         0.00 sys\n             1441792  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 248  page reclaims\n                   1  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n                  16  involuntary context switches\n            12624766  instructions retired\n             7728202  cycles elapsed\n              966944  peak memory footprint\n",
+      "timing-second.txt": "Assertion failed: (setrlimit(RLIMIT_DATA,&limits)==0), function main, file census.cpp, line 123.\ntime: command terminated abnormally\n        0.30 real         0.00 user         0.00 sys\n             1441792  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 246  page reclaims\n                   1  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n                  11  involuntary context switches\n            12395721  instructions retired\n             7810950  cycles elapsed\n              966944  peak memory footprint\n",
+      "timing.txt": "      225.90 real        26.40 user         0.11 sys\n             1359872  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 245  page reclaims\n                   1  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n               18559  involuntary context switches\n        338059793643  instructions retired\n         77715951670  cycles elapsed\n              950560  peak memory footprint\n",
+      "ballot-timing.log": "       35.77 real         3.87 user         0.02 sys\n             1376256  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 246  page reclaims\n                   1  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n                3593  involuntary context switches\n         52178338050  instructions retired\n         11250028813  cycles elapsed\n              966944  peak memory footprint\n",
+      "ballot.cpp": "// Independent replay for 22 odd / 35 shortcut. Use the root minimizing iP-Q*T_i,\n// which is unique modulo Q, then require Q*T_i <= iP at every position.\n// Signed differences are computed from the scaled odd-state recurrence.\n#include <cstdint>\n#include <cstdio>\n#include <cassert>\n#include <unistd.h>\n#include <sys/resource.h>\nusing I=__int128;\nconstexpr int q=22,p=35,k=5,l=8;\nconstexpr long long D=(1LL<<35)-31381059609LL;\nint t[q*2+1]={0},v[q];\nlong long totals[3][3]={};\nvoid accept(I A) {\n for(int i=1;i<=q;i++){t[i+q]=t[i]+p;v[i-1]=t[i]-t[i-1];}\n bool x=false,y=false,s=false,u=false,old=true,now=true;\n I b=A;\n for(int i=0;i<k;i++)b=(3*b+D)>>v[i];\n for(int i=0;i<q;i++){\n  int j=i+k,h=t[j]-t[i]-l,w=j>=q?j-q:j;\n  if(h>2){x=true;s|=h>v[i];}\n  if(h< -2){y=true;u|=-h>v[w];}\n  if(old){\n   I z=h<0?(A<<(-h))-b:A-(b<<h);\n   int f=1+(h==0);\n   if(h>0){\n    int g=h+v[w]-v[i];\n    int rhs=(1<<(v[i]+(g<0?g:0)))*(1+(g==0))+(1<<h)-1;\n    // Least positive odd number f with 3f>=rhs.\n    f=1+2*((rhs+2)/6);\n    assert(3*f>=rhs && 3*(f-2)<rhs);\n    now &= z>=((1<<h)+1)*I(D);\n   }\n   old &= z>=I(f)*D;\n   A=(3*A+D)>>v[i]; b=(3*b+D)>>v[w];\n  }\n }\n auto a=totals[!x||!y?0:!s||!u?1:2];\n a[0]++;a[1]+=old;a[2]+=old&&now;\n}\nvoid visit(int i,I A){\n if(i==q){t[i]=p;accept(A);return;}\n for(int c=t[i-1]+1;c<=i*p/q;c++){\n  t[i]=c;\n  visit(i+1,3*A+(I(1)<<c));\n }\n}\nint main(){\n alarm(595);\n visit(1,1);\n for(auto &a:totals)printf(\"%lld %lld %lld\\n\",a[0],a[1],a[2]);\n struct rusage r;\n assert(getrusage(RUSAGE_SELF,&r)==0);\n#ifdef __APPLE__\n assert(r.ru_maxrss < (512LL<<20));\n#else\n assert(r.ru_maxrss < (512LL<<10));\n#endif\n}\n",
+      "ballot.log": "19549148 722906 57763\n4348725 81497 5469\n18283207 203221 14209\n",
+      "native.log": "separation supported\nparitycontrol counterexample\nnocrossingcontrol counterexample\nbackward supported\n",
+      "native.py": "\"\"\"Replay linear consequences of the odd separation bounds, and its limit.\"\"\"\nimport json,os,sys\nfrom pathlib import Path\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.findings import evidence_rows\nfrom milfoil.resolvent import record_for\nos.chdir(Path(__file__).resolve().parent)\nchecks={}\ndef linear(k,op,n):return dict(coefficients=k,op=op,rhs=n)\ndef test(ident,text,typ,assumptions,target,want='supported'):\n names=sorted({x for p in assumptions+[target] for x in p['coefficients']})\n z=dict(variables={x:typ for x in names},assumptions=assumptions,target=target)\n req=dict(version='milfoil/v1',operation='evaluate',claims=[dict(id=ident,statement=text,question='mathematical_possibility',assumptions=['Use only the inequalities encoded in the solver request. Variables are '+typ+'. No cycle existence assumption or exponential identity is tested by this solver.'],parameters=dict(z3=z),stages=[dict(solvers=['z3'])])])\n resp=agent.run(req);assert resp['ok'],str(resp)[:900]\n repeat=agent.run(req)\n assert repeat==resp\n row=list(evidence_rows(resp['result']))[0]\n print(ident,row['status'],flush=True)\n if row['status']!=want:raise ValueError(str(row)[:920])\n check=dict(request=req,response=resp,receipt_id=digest([req,resp]),purpose=text)\n checks[ident]=dict(check=check,record=record_for(check,True))\nc=linear\n\n# d is an even positive multiplier, E is the positive odd difference.\nbase=[c({'d':1,'n':-2},'==',0),c({'n':1},'>=',1),c({'E':1},'>=',1),c({'E':1,'d':-1},'>=',0)]\nodd=c({'E':1,'m':-2},'==',1)\nt=c({'E':1,'d':-1},'>=',1)\ntest('separation','For positive even d and positive odd E with E ≥ d, one has E ≥ d+1.','int',base+[odd],t)\ntest('paritycontrol','Positive integral E ≥ d for positive even d entails E ≥ d+1 even without oddness.','int',base,t,'counterexample')\ntest('nocrossingcontrol','A positive odd E satisfies E ≥ d+1 for any positive even d without an ordering restriction.','int',base[:-1]+[odd],t,'counterexample')\n# Under the one-step recurrence a forward bound E_{i+1}>=d_{i+1}+1 yields a constraint on E_i.\nstep=[c({'M':1},'>=',1),c({'R':1},'>=',1),c({'E':3,'B':-1,'M':-1},'==',-1),c({'B':1,'R':-1},'>=',0)]\ntest('backward','If M,R≥1 and 3E=B+M−1 with B≥R, then 3E≥R+M−1.','int',step,c({'E':3,'R':-1,'M':-1},'>=',-1))\np=Path('native.json')\nif p.exists():assert json.loads(p.read_bytes())==checks\nelse:p.write_text(json.dumps(checks,indent=2,ensure_ascii=False)+'\\n')\n",
+      "windows.md": "## Consequences for all window lengths\n\nUse the coprime notation of the main proof. Suppose the signs at the Bézout shift are constant, so all are negative. For $1\\le t<Q$ let\n\n$$\n C_i(t)=\\sum_{b=0}^{t-1}\\ln(1+1/(3z_{i+b})),\\qquad\n d_t=\\lfloor tP/Q\\rfloor\\ln2-t\\ln3,\\qquad\n U_t=\\lceil tP/Q\\rceil\\ln2-t\\ln3.\n$$\n\nThen **every** starting index satisfies $d_t<C_i(t)<U_t$. No integrality is needed once the strict signs hold.\n\nIndeed $\\ln(2^{h_i}z_{i+K}/z_i)=C_i(K)-(L\\ln2-K\\ln3)<0$. For integers $s,t$ with $r=Qs-Pt>0$ and $1\\le t<Q$, the identity $QL-PK=1$ gives $rK=t+jQ$ and $rL=s+jP$ for the same integer $j=Ks-Lt\\ge0$. Add the $r$ consecutive inequalities at indices $i,i+K,\\dots,i+(r-1)K$. Removing $j$ complete laps gives $C_i(t)<s\\ln2-t\\ln3$. For $r<0$ apply the result to the complementary interval of length $Q-t$ with exponent $P-s$ starting at $i+t$ and subtract it from the full gap. The nearest upper and lower choices of $s$ have nonzero determinants because $P,Q$ are coprime. This proves both inequalities.\n\nIf $M=\\min z_i$ and $B=\\max z_i$, the upper inequality on a block containing $M$ gives\n\n$$\n M>\\frac{1}{3(e^{U_t}-1)}.\n$$\n\nFor any $t$ with $d_t>0$, every block of $t$ odd states contains some $x<t/(3d_t)$. Otherwise the sum of corrections would be strictly below $d_t$. Apply this to the block ending at $B$. Each step obeys $z_{i+1}+1\\le(3/2)(z_i+1)$, so\n\n$$\n B<(3/2)^{t-1}\\big(1+t/(3d_t)\\big)-1.\n$$\n\nThis upper bound is conditional on a positive lower endpoint. If there is no proper positive subgap then no $d_t$ is positive, since $d_t<t\\Delta/Q<\\Delta$. Even where available, the estimate depends on the period. It gives no absolute upper bound on the width of all cycles.\n\n### Keeping the endpoint term\n\nThe lower bound $W_i\\ge1$ gives more for the integer cycles under study. This argument also applies to formal traces passing $B^*$ everywhere. In the concatenation for a positive determinant, use\n\n$$\n z_i\\ \\ge\\ 2^{h_i}(z_{i+K}+1)\n$$\n\nat each link. Keep only the final additive term. The powers accumulate to $A_{i+t}-A_i-s$, since $rK=t+jQ$ and $rL=s+jP$. Thus $z_i\\ge 2^{A_{i+t}-A_i-s}(z_{i+t}+1)$. Applying the same argument to the complementary window gives\n\n$$\n d_t+\\ln(1+1/z_i)\\le C_i(t)\\le U_t-\\ln(1+1/z_{i+t}).\n$$\n\nEnd the window at $M$ and use $C_i(t)>0$ to get $M>1/(e^{U_t}-1)$. For $d_t>0$, subtract the first correction, which is strictly smaller than $\\ln(1+1/z_i)$. Thus $t\\ge2$ and the remaining $t-1$ corrections sum to more than $d_t$. The bound for the largest odd state sharpens to\n\n$$\n B<(3/2)^{t-2}\\big(1+(t-1)/(3d_t)\\big)-1 .\n$$\n\nThis does not require approximate logarithms. For example $e^{U_t}=2^{\\lceil tP/Q\\rceil}/3^t$. Both endpoints still depend on the period, and a positive $d_t$ is still needed for the upper estimate.\n\n### Independent rotation count at Q = 22\n\nFor the specific pair $(Q,P)=(22,35)$ choose a rotation minimizing $iP-QA_i$. Its residues modulo $Q$ are distinct, so there is exactly one such rotation. Starting there, $QA_i\\le iP$ for all prefixes. The second program enumerates these increasing sequences of prefix sums and compares the signs and thresholds using integers. It gives the same three groups and counts as the lexicographic enumeration. To reproduce it, compile and run from the replay directory.\n\n~~~sh\nclang++ -O3 -std=c++17 ballot.cpp -o ballot\n./ballot | cmp - ballot.log\n~~~\n\nEach line lists the number of rotation classes, those satisfying $B_i$ at every position, and those satisfying $B_i^*$ at every position. The groups, in order, are the published cone, the outside group with an unavailable orientation, and the remaining group where a constant sign has not been forced. In the last group the threshold counts are diagnostics only.\n",
+      "replay": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\nexport TMPDIR=\"$PWD\" CLANG_MODULE_CACHE_PATH=\"$PWD/clang-cache\"\nbin=$(mktemp \"$PWD/replay.XXXXXXXX\")\ntrap 'unlink \"$bin\"' EXIT\n\"${CXX:-clang++}\" -std=c++17 -O3 census.cpp -o \"$bin\"\n\"$bin\" | cmp - raw.txt\npython3 -B check.py | cmp - report.json\n",
+      "plan.json": "{\n  \"preflight\": {\n    \"focus\": \"2d41ef9985306ad98e53456ca8419de0899f13b3\",\n    \"parent\": \"637836c44308f7c68fbaae7a476d063ddc3f78b3\",\n    \"main\": \"55b9ade8fda6fd97b6e6566f728d5d00abd23e74\",\n    \"query\": \"Q-47bfccd8b6f35b6cb6a73d4ade51f0df\",\n    \"inputs\": {\n      \"research-state.json\": \"e641b1a4589c79219a97df79a9f03fb803e8042f7407b27450b797387d9de76e\",\n      \"adjacent.json\": \"ebbb371255722e8014958e910fb09a544779fcde4bc7895a282a30d67f17ddb0\",\n      \"ledger.json\": \"5861483455e63636f9cfe33c5d9c0513cc0cdff5494b4ed725994289e5f8b537\"\n    },\n    \"neighbor_ids\": [\n      \"C-0982e7084a6a535da26d981b5342aee3\",\n      \"C-18a04cf7991a5e60917b477efeac977c\",\n      \"C-1de5437345b75d4ea2b9d56d3660ad0b\",\n      \"C-1e6838b0d8055bf6b3dc15fd9feb87d1\",\n      \"C-24eeec917b6853519ec48dd939be43a7\",\n      \"C-25e8e9412fee5d99a698f2cd3ce005fc\",\n      \"C-2d3c9383ee0558518b13c2cee5a0a159\",\n      \"C-3505452ab55458409eadff3b6363cfe5\",\n      \"C-43f9f8f4d4c15e0387b47b845a71d606\",\n      \"C-4c24e4bdeedc515e944bde7d95aa09be\",\n      \"C-4c5a0929f8f256ec99440e6c815b5988\",\n      \"C-59fb2138775b51d9a84222f28872d4e2\",\n      \"C-5c4b7990326a5ca8bdc63f78f9aac8c6\",\n      \"C-6287e20bacc65b918a2981f51503def8\",\n      \"C-9220c98473d659248c3420075edb34ae\",\n      \"C-9d935772be4d5cd18665ec4191e70ac8\",\n      \"C-a5ff9f266f33580ca2008bf974b24b8d\",\n      \"C-b085baf1779d556a98fad360b6418d43\",\n      \"C-d503fefa28fb59f4aa2e2482e072e0ca\",\n      \"C-d5588c30fb765680bcca7d8ed576f84c\",\n      \"C-e027b33978085b4c80628e61d79628fe\",\n      \"C-f08f87f06978578d9a4495bd08ec34c6\",\n      \"C-f319c5b2ab175515a32f3e6c1571515f\",\n      \"C-f7a7b99e041657bc8738f8cda5415977\",\n      \"C-fd04339cf5515bc5b32f93237fa8f84e\",\n      \"C-fed489ef5db65b21a2926edfb6e8e849\"\n    ],\n    \"parents\": [\n      \"RUN-464671394dafc051361fbf92bcb4f6db\"\n    ],\n    \"source_texts\": {\n      \"r253.txt\": \"550123b051e3fc7044623fde534e8cd8d6ed173214bce2dc6e1f9623fff8f072\",\n      \"r27.txt\": \"5c52b58fcbd75f433bffa75f6931d930e24b89e8ccf089304bf24b7113a2c45f\",\n      \"r309.txt\": \"b6626788882373b75c2ad5c0c981f90650bb47ee8ca5c28e4278f0490521fdd7\",\n      \"proof.md\": \"e76d4341b17deddedc2d0c85207f64d92c53143f90030b14265a77bd3a850a42\"\n    },\n    \"engine\": \"2387febf61e69c26827e786b37a763956517c196\"\n  },\n  \"question\": \"Does simultaneous comparison sharpen the one-sided integer separation theorem for primitive coprime periods?\",\n  \"hypotheses\": [\n    \"a counterexample to the proposed lower bound\",\n    \"local bound only with no new formal exclusions seen\",\n    \"separation removes formal words beyond theorem 1 of paper 309 even within its cone\",\n    \"a forced sign outside the cone supplies a separating example only there\",\n    \"separating examples inside and outside\"\n  ],\n  \"scope\": \"Bezout label QL−PK=1. Use r309 v1 Theorem 1 definitions. If no crossing occurs and h=A_K−L>0, the absence of a reverse hit predicts −Z ≥ 2^h+1. Compare max of that and the exact old threshold, all positions, within its stated cone. Outside the cone try the aligned necessary crossing witnesses or lack of a proper subgap to force a sign. Find and verify generic examples or falsify. Evidence consists of a structural proof plus exact finite replay including negative results. Never infer that a formal word passing any test is a cycle. Distinguish testing a prescribed word from excluding a period. No numeric floor. No test of M or other published filters assumed.\",\n  \"costs\": \"Nested mathematical probe with a separate control for each previously unresolved regime. Use exact arithmetic. Stop finite search by Q=22, 600 seconds or 512 MiB per checking process. Record the actual word universe covered. A timeout is inconclusive.\",\n  \"models\": {\n    \"equal\": {\n      \"request\": {\n        \"version\": \"milfoil/v1\",\n        \"operation\": \"investigate\",\n        \"prior\": {\n          \"h0\": 0.2,\n          \"h1\": 0.2,\n          \"h2\": 0.2,\n          \"h3\": 0.2,\n          \"h4\": 0.2\n        },\n        \"cost_unit\": \"relative review\",\n        \"tests\": {\n          \"proof\": {\n            \"cost\": 1,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 1\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 1\n              }\n            }\n          },\n          \"inside\": {\n            \"cost\": 1,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"outside\": {\n            \"cost\": 1,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"both\": {\n            \"cost\": 1,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0,\n                \"o4\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1,\n                \"o4\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 1\n              }\n            }\n          }\n        }\n      },\n      \"response\": {\n        \"version\": \"milfoil/v1\",\n        \"ok\": true,\n        \"result\": {\n          \"prior\": {\n            \"h0\": 0.2,\n            \"h1\": 0.2,\n            \"h2\": 0.2,\n            \"h3\": 0.2,\n            \"h4\": 0.2\n          },\n          \"posterior\": {\n            \"h0\": 0.2,\n            \"h1\": 0.2,\n            \"h2\": 0.2,\n            \"h3\": 0.2,\n            \"h4\": 0.2\n          },\n          \"conflict\": null,\n          \"entropy_bits\": 2.321928094887362,\n          \"cost_unit\": \"relative review\",\n          \"history\": [],\n          \"ranking\": [\n            {\n              \"test\": \"both\",\n              \"cost\": 1.0,\n              \"forecast\": {\n                \"o0\": 0.2,\n                \"o1\": 0.2,\n                \"o2\": 0.2,\n                \"o3\": 0.2,\n                \"o4\": 0.2\n              },\n              \"expected_bits\": 2.321928094887362,\n              \"bits_per_cost\": 2.321928094887362\n            },\n            {\n              \"test\": \"inside\",\n              \"cost\": 1.0,\n              \"forecast\": {\n                \"o0\": 0.2,\n                \"o1\": 0.4,\n                \"o2\": 0.4\n              },\n              \"expected_bits\": 1.5219280948873621,\n              \"bits_per_cost\": 1.5219280948873621\n            },\n            {\n              \"test\": \"outside\",\n              \"cost\": 1.0,\n              \"forecast\": {\n                \"o0\": 0.2,\n                \"o1\": 0.4,\n                \"o2\": 0.4\n              },\n              \"expected_bits\": 1.5219280948873621,\n              \"bits_per_cost\": 1.5219280948873621\n            },\n            {\n              \"test\": \"proof\",\n              \"cost\": 1.0,\n              \"forecast\": {\n                \"o0\": 0.2,\n                \"o1\": 0.8\n              },\n              \"expected_bits\": 0.7219280948873622,\n              \"bits_per_cost\": 0.7219280948873622\n            }\n          ],\n          \"assumption\": \"Test outcomes are independent conditional on the hypothesis.\"\n        }\n      }\n    },\n    \"weighted\": {\n      \"request\": {\n        \"version\": \"milfoil/v1\",\n        \"operation\": \"investigate\",\n        \"prior\": {\n          \"h0\": 0.1,\n          \"h1\": 0.3,\n          \"h2\": 0.2,\n          \"h3\": 0.2,\n          \"h4\": 0.2\n        },\n        \"cost_unit\": \"relative review\",\n        \"tests\": {\n          \"proof\": {\n            \"cost\": 1,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 1\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 1\n              }\n            }\n          },\n          \"inside\": {\n            \"cost\": 1.3,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"outside\": {\n            \"cost\": 1.3,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"both\": {\n            \"cost\": 1.65,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0,\n                \"o4\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1,\n                \"o4\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 1\n              }\n            }\n          }\n        }\n      },\n      \"response\": {\n        \"version\": \"milfoil/v1\",\n        \"ok\": true,\n        \"result\": {\n          \"prior\": {\n            \"h0\": 0.1,\n            \"h1\": 0.3,\n            \"h2\": 0.2,\n            \"h3\": 0.2,\n            \"h4\": 0.2\n          },\n          \"posterior\": {\n            \"h0\": 0.1,\n            \"h1\": 0.3,\n            \"h2\": 0.2,\n            \"h3\": 0.2,\n            \"h4\": 0.2\n          },\n          \"conflict\": null,\n          \"entropy_bits\": 2.2464393446710154,\n          \"cost_unit\": \"relative review\",\n          \"history\": [],\n          \"ranking\": [\n            {\n              \"test\": \"both\",\n              \"cost\": 1.65,\n              \"forecast\": {\n                \"o0\": 0.1,\n                \"o1\": 0.3,\n                \"o2\": 0.2,\n                \"o3\": 0.2,\n                \"o4\": 0.2\n              },\n              \"expected_bits\": 2.2464393446710154,\n              \"bits_per_cost\": 1.3614783907097063\n            },\n            {\n              \"test\": \"inside\",\n              \"cost\": 1.3,\n              \"forecast\": {\n                \"o0\": 0.1,\n                \"o1\": 0.5,\n                \"o2\": 0.4\n              },\n              \"expected_bits\": 1.360964047443681,\n              \"bits_per_cost\": 1.046895421110524\n            },\n            {\n              \"test\": \"outside\",\n              \"cost\": 1.3,\n              \"forecast\": {\n                \"o0\": 0.1,\n                \"o1\": 0.5,\n                \"o2\": 0.4\n              },\n              \"expected_bits\": 1.360964047443681,\n              \"bits_per_cost\": 1.046895421110524\n            },\n            {\n              \"test\": \"proof\",\n              \"cost\": 1.0,\n              \"forecast\": {\n                \"o0\": 0.1,\n                \"o1\": 0.9\n              },\n              \"expected_bits\": 0.4689955935892813,\n              \"bits_per_cost\": 0.4689955935892813\n            }\n          ],\n          \"assumption\": \"Test outcomes are independent conditional on the hypothesis.\"\n        }\n      }\n    }\n  }\n}\n"
+    },
+    "main_reconciliation": "Merged as 886e9106094a591a0e54f6b7a9233afd2f072c34 with exactly the same tree as the preflight parent. The concurrent literature synthesis supplies no mathematical premise.",
+    "commands": [
+      "Run the proof.md replay commands for the main census. For the distinct rotation check run clang++ -O3 -std=c++17 ballot.cpp -o ballot, then ./ballot and compare with ballot.log.",
+      "Use native.py with the pinned Milfoil revision. Each request is run twice."
+    ],
+    "independent_implementation": "For Q=22, P=35 choose the unique minimum of iP−Q A_i modulo one lap. Then Q A_i ≤ iP. Uniqueness follows from coprimality. Enumerate these roots directly by increasing A_i through floor(iP/Q), then A_Q=P. Reconstruct the trace by iterating the numerator recurrence. Columns are class count, surviving B, surviving both. Rows are cone, missing aligned witness outside the cone, and unforced. The last row is diagnostic only.",
+    "limits": "The first two failed attempts to set macOS RLIMIT_DATA never reached any enumeration. The actual run used getrusage plus an alarm. The first implementation and the ballot implementation share mathematical definitions. They do not independently prove those definitions."
+  }
+}

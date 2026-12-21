@@ -1,0 +1,42 @@
+id: C-d1da5de0c0d75803b7a8060751fad365
+statement: At the coprime label QL−PK=1 all Z_i are negative if 2^(P−L)<3^(Q−K), or
+  if either the set of indices h_i≤−3 with v_(i+K)<−h_i or the set h_i≥3 with v_i<h_i
+  is empty.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-daa169a8b40b560e85cdbacba3fe44e2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P,
+        gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q,
+        0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X.
+        No verification threshold or bound on width.
+      - The cone min h≥−2 or max h≤2 is a sufficient special case.
+    observed: {}
+  outcome:
+    name: Forced order at the Bézout label
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At the coprime label QL−PK=1 all Z_i are negative if 2^(P−L)<3^(Q−K),
+        or if either the set of indices h_i≤−3 with v_(i+K)<−h_i or the set h_i≥3
+        with v_i<h_i is empty.
+  provenance:
+    evidence_ids:
+    - E-daa169a8b40b560e85cdbacba3fe44e2
+    source_ids:
+    - S-1b3c2288b7495f7291f5e212b6e2cc25
+    - S-87f23f81f1d353d4a8546d13c57ef8a3
+    derivation:
+      kind: calculated
+      method: Forced order at the Bézout label
+      inputs:
+      - The cone min h≥−2 or max h≤2 is a sufficient special case.
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1
