@@ -1,0 +1,50 @@
+id: C-9c62f9b30a385ef6a7f5bcb0aa37c3a9
+statement: At all but o(Q) dates i, for all x_i,x_j≤2^(CT), any nonzero R=a x_i−b
+  x_j+c divisible by B satisfies log B+Σ_{p∈S} v_p(R)log p ≤ max(f_i,f_j,log(1+|c|))+εT.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5edda7f07bb156979af6646b3c4b4fcb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M), T=log M. Take
+        any central lag h, including zero. For each i allow all j at circular distance
+        ≤KT from i+h. Fixed positive K and ε. One can choose h separately on each
+        of o(Q/T) consecutive arcs.
+      - Fixed C>0 and finite primes S containing 2,3. Coefficients a,b range over
+        a fixed finite set of nonzero integers, c arbitrary integer. B positive prime
+        to S chosen per cycle or per arc, no simultaneous union over divisors. The
+        minimum grows by determinism.
+    observed: {}
+  outcome:
+    name: Divisibility inside one band
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At all but o(Q) dates i, for all x_i,x_j≤2^(CT), any nonzero R=a x_i−b
+        x_j+c divisible by B satisfies log B+Σ_{p∈S} v_p(R)log p ≤ max(f_i,f_j,log(1+|c|))+εT.
+  provenance:
+    evidence_ids:
+    - E-5edda7f07bb156979af6646b3c4b4fcb
+    source_ids:
+    - S-47d86d02b5d350d2bd387b96edce908b
+    - S-06e22d07831552a8bc561e04a0a9119e
+    - S-845bc727b89654f29ffa57b0204647db
+    derivation:
+      kind: calculated
+      method: Divisibility inside one band
+      inputs:
+      - Fixed C>0 and finite primes S containing 2,3. Coefficients a,b range over
+        a fixed finite set of nonzero integers, c arbitrary integer. B positive prime
+        to S chosen per cycle or per arc, no simultaneous union over divisors. The
+        minimum grows by determinism.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

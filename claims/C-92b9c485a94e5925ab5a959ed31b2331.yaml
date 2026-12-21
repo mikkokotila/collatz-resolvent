@@ -1,0 +1,44 @@
+id: C-92b9c485a94e5925ab5a959ed31b2331
+statement: Completed regular words have length ≤2U and at least (1/b−o(1))U divisions
+  with .695394<1/b<.695395.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b545eb1f250353dfa389cd7bd2fb8d99
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). Use U=log Q
+        and b=log(λ/β). Use the greedy coding partition from Blocks, control §1, C-3bcad54.
+        A completed regular word has coding cost between U−O(log U) and U.
+      - Specific mixture and greedy stopping rule. Excludes singleton and unfinished
+        exceptions.
+    observed: {}
+  outcome:
+    name: Divisions in each completed block
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Completed regular words have length ≤2U and at least (1/b−o(1))U divisions
+        with .695394<1/b<.695395.
+  provenance:
+    evidence_ids:
+    - E-b545eb1f250353dfa389cd7bd2fb8d99
+    source_ids:
+    - S-d2bf7057e8c25be98fb185ee5f101134
+    - S-8f4bf701a6e3599887db069e67dc13e3
+    derivation:
+      kind: calculated
+      method: Divisions in each completed block
+      inputs:
+      - Specific mixture and greedy stopping rule. Excludes singleton and unfinished
+        exceptions.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

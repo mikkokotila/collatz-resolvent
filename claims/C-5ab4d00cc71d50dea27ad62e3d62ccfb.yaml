@@ -1,0 +1,49 @@
+id: C-5ab4d00cc71d50dea27ad62e3d62ccfb
+statement: Count each frequent word of the forced partition once per window in which
+  it starts, weighted by its length. The sum S_D satisfies liminf_D liminf_Q (S_D−N/λ)/Q≥0.
+  Under subpower width and a cap covering the lap replace N/λ by Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a29aacd79cae56aa9dc0d7eb9b010786
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). Now T=log Q.
+        Partition into windows of floor(DT) dates with a possible final shorter one.
+        Low means x_i≤Q^C and N counts low dates. Assign any A low starts references
+        of length ceil(aT) in arbitrary stored strings with at most r substitutions.
+        R counts the union length of referenced locations separately in each window,
+        summed over windows. Fixed C,a>0, integer r≥0 and D sufficiently large.
+      - Frequent storage length at most Q/T². For N=Q−o(Q) the unrestricted-width
+        fraction exceeds .630929 in the lower limit.
+    observed: {}
+  outcome:
+    name: Total occupied storage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Count each frequent word of the forced partition once per window in which
+        it starts, weighted by its length. The sum S_D satisfies liminf_D liminf_Q
+        (S_D−N/λ)/Q≥0. Under subpower width and a cap covering the lap replace N/λ
+        by Q.
+  provenance:
+    evidence_ids:
+    - E-a29aacd79cae56aa9dc0d7eb9b010786
+    source_ids:
+    - S-cd5112051b4a5eaa860c7ae0b94f7653
+    derivation:
+      kind: calculated
+      method: Total occupied storage
+      inputs:
+      - Frequent storage length at most Q/T². For N=Q−o(Q) the unrestricted-width
+        fraction exceeds .630929 in the lower limit.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

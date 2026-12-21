@@ -1,0 +1,52 @@
+id: C-6730363be39a5250b9ad55d4a3c28655
+statement: For m=lim log F/T>0 and θ=lim log(f M_{c,p})/T, thresholds from θ+lim(G_e−log
+  B₀)/T to θ+lim(H_e−log B₀)/T yield integrated weight (lim E_e/T)²/(2m) for each
+  translated edge.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a9104157d55b59aaa15856dbc31a956f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Fixed k segments of at
+        most DT odd steps 2^a x_next=3x+1 with positive odd integer states. Positive
+        letters, T→∞, fixed D. Segments may overlap. Write A_{c,p} for cumulative
+        divisions on track c up to position p and M_{c,p}=2^A_{c,p}3^(−p). Keep a
+        bounded list of pairs. For 0<s<1 use b_s(k)=1+log(k/(1−s))/(1−exp(−s/(2 ln
+        2))). Now allow arbitrary variation and starting logs O(T). Use a common floor
+        F≥1 and R_e=a x_{c,p}−b x_{d,q}+c_e≠0, with a,b in a fixed finite set of nonzero
+        integers and integer c_e satisfying log(1+|c_e|)=O(T). Take one positive divisor
+        B₀ prime to six shared by all R_e. H_e=λu_e+v_e+log B₀ with u_e,v_e nonnegative
+        lower bounds on v₃ and v₂ of R_e. Put G_e=log max(x_{c,p}/F,x_{d,q}/F,1+|c_e|),
+        E_e=(H_e−G_e)_+.
+      - Stabilize normalized logs and fixed relations. Take zero contribution for
+        empty threshold intervals.
+    observed: {}
+  outcome:
+    name: Sweeping the real projection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For m=lim log F/T>0 and θ=lim log(f M_{c,p})/T, thresholds from θ+lim(G_e−log
+        B₀)/T to θ+lim(H_e−log B₀)/T yield integrated weight (lim E_e/T)²/(2m) for
+        each translated edge.
+  provenance:
+    evidence_ids:
+    - E-a9104157d55b59aaa15856dbc31a956f
+    source_ids:
+    - S-06e22d07831552a8bc561e04a0a9119e
+    derivation:
+      kind: calculated
+      method: Sweeping the real projection
+      inputs:
+      - Stabilize normalized logs and fixed relations. Take zero contribution for
+        empty threshold intervals.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

@@ -1,0 +1,45 @@
+id: C-535d8f13e99d5307bf454b12cdebd076
+statement: In an induced graph with n vertices, rank r and minimum weighted degree
+  d, the expected component count q(t) after independent activations at rates p_j
+  is at least (1−t)r for t≤1. Moreover log(n/q(t))≥(d−1)(1−exp(−t/(2 ln 2))).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-264058a936755ce6976278bb37e2bce8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite rational vector space with subspaces W_j and nonnegative weights p_j
+        satisfying Σ p_j dim(W_j∩U)≤dim U on every subspace U. Binary Shannon entropy.
+        For the graph applications vertices carry vectors v_i and each label j specifies
+        a matching with stipulated differences v_i−a v_l in W_j nonzero, a nonzero
+        rational possibly varying by edge.
+      - One clock per whole matching. Initial state contains all vertices and no selected
+        matchings.
+    observed: {}
+  outcome:
+    name: Independent label activation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In an induced graph with n vertices, rank r and minimum weighted degree
+        d, the expected component count q(t) after independent activations at rates
+        p_j is at least (1−t)r for t≤1. Moreover log(n/q(t))≥(d−1)(1−exp(−t/(2 ln
+        2))).
+  provenance:
+    evidence_ids:
+    - E-264058a936755ce6976278bb37e2bce8
+    source_ids:
+    - S-db109341f2fe5d4cb98ce1a89a8676e7
+    derivation:
+      kind: calculated
+      method: Independent label activation
+      inputs:
+      - One clock per whole matching. Initial state contains all vertices and no selected
+        matchings.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

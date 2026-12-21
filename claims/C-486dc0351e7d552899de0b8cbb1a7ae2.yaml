@@ -1,0 +1,44 @@
+id: C-486dc0351e7d552899de0b8cbb1a7ae2
+statement: A w-letter gap between selected words with low exit and V divisions satisfies
+  log C(W)≤V+β times its low departure count +O(log(2w)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c49f48004dc856d1abe22ed0900dd8d7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). Now T=log Q.
+        Partition into windows of floor(DT) dates with a possible final shorter one.
+        Low means x_i≤Q^C and N counts low dates. Assign any A low starts references
+        of length ceil(aT) in arbitrary stored strings with at most r substitutions.
+        R counts the union length of referenced locations separately in each window,
+        summed over windows. Fixed C,a>0, integer r≥0 and D sufficiently large.
+      - C(W)=Σ_{j<w}2^A_j 3^(w−1−j) with A_j the prefix totals.
+    observed: {}
+  outcome:
+    name: Gaps ending at low states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A w-letter gap between selected words with low exit and V divisions satisfies
+        log C(W)≤V+β times its low departure count +O(log(2w)).
+  provenance:
+    evidence_ids:
+    - E-c49f48004dc856d1abe22ed0900dd8d7
+    source_ids:
+    - S-cd5112051b4a5eaa860c7ae0b94f7653
+    derivation:
+      kind: calculated
+      method: Gaps ending at low states
+      inputs:
+      - C(W)=Σ_{j<w}2^A_j 3^(w−1−j) with A_j the prefix totals.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

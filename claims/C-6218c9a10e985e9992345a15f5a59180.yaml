@@ -1,0 +1,44 @@
+id: C-6218c9a10e985e9992345a15f5a59180
+statement: For remainders in [0,D) partitioned into intervals of length ≤Δ, the total
+  minority count of floor(y_i/D) modulo two within those intervals is O((1+P/N)log(2P)),
+  N=log(D/(1+Δ))≥1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-61d7bfaa0400542aac219a695ea21b36
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Use P shortcut dates
+        y_i along one positive integer path, grouped in g windows of at most W dates
+        each. For sign τ=±1 take ordered pairs satisfying |y_i+τy_j−T_e|≤Δ_e. Relative
+        dates within the windows are t,u. Write E_e=2^(3W)(Δ_e+2^(W+1)), h=8gW². Each
+        incidence is assigned to one window per role.
+      - Positive D. The parity recorded is that of the quotient.
+    observed: {}
+  outcome:
+    name: Quotient parity with errors
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For remainders in [0,D) partitioned into intervals of length ≤Δ, the total
+        minority count of floor(y_i/D) modulo two within those intervals is O((1+P/N)log(2P)),
+        N=log(D/(1+Δ))≥1.
+  provenance:
+    evidence_ids:
+    - E-61d7bfaa0400542aac219a695ea21b36
+    source_ids:
+    - S-3f81f01bcf2150dbb6ef5eef37888cf8
+    derivation:
+      kind: calculated
+      method: Quotient parity with errors
+      inputs:
+      - Positive D. The parity recorded is that of the quotient.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

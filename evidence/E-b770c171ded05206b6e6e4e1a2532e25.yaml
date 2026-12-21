@@ -1,0 +1,15 @@
+id: E-b770c171ded05206b6e6e4e1a2532e25
+kind: derivation
+summary: Use W=min(P,floor(N/8)) when N≥16. Then E_e≤D/2, and g=ceil(P/W). Otherwise
+  use the matching cap.
+source_ids:
+- S-dff65fe376455bc184ff98821440b35b
+independent: false
+limitations:
+- Proposed mathematical arguments with internal checks. No external certification
+  or universal cycle exclusion. Finite tests verify identities only. Rational controls
+  do not establish an integer cycle.
+premise_claim_ids:
+- C-b596114efd155854a2cbe0eeef1db457
+claim_ids:
+- C-4898abc97d015225a3f11fc2bc6f0f16
