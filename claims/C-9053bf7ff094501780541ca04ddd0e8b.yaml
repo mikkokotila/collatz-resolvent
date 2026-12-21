@@ -1,0 +1,39 @@
+id: C-9053bf7ff094501780541ca04ddd0e8b
+statement: A cycle at n lies in I_i=[H_i n,H_i n/g] at every date.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-78b829da148e593199713eaf509732d0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+    observed: {}
+  outcome:
+    name: Projected intervals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A cycle at n lies in I_i=[H_i n,H_i n/g] at every date.
+  provenance:
+    evidence_ids:
+    - E-78b829da148e593199713eaf509732d0
+    source_ids:
+    - S-f4c33aa388095432a63513ed55d72606
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Projected intervals
+      inputs:
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

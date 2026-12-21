@@ -1,0 +1,44 @@
+id: C-c4eae79ad9c15804b14c52fdc195a654
+statement: At Q=930159797213 every candidate nontrivial cycle has Y<2^66716517980.
+  At Q=137528045312 one has Y<2^73475057010.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3a29e94df23653e9a3a108f5eea33819
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+    observed: {}
+  outcome:
+    name: Two concrete heights
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q=930159797213 every candidate nontrivial cycle has Y<2^66716517980.
+        At Q=137528045312 one has Y<2^73475057010.
+  provenance:
+    evidence_ids:
+    - E-3a29e94df23653e9a3a108f5eea33819
+    source_ids:
+    - S-34cad614f540550ea5111ff29db6ddae
+    - S-c63f25553ffe568d8d9769a141d75bcb
+    - S-12518d6a047259adb52202f1f961bbaf
+    derivation:
+      kind: calculated
+      method: Two concrete heights
+      inputs:
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

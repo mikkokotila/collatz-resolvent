@@ -1,0 +1,44 @@
+id: C-c554844a34f251a0922a471ca4f2f212
+statement: If 2^(h+k)>n−a then x is least in its basin class modulo 2^k3^r. This applies
+  to every prefix from a at k=0. For a maximizing arrival to any cycle point h+k≥(0.9442+ε)log₂a
+  suffices asymptotically for any fixed ε>0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-90493f1c80775fecbf7b4aa061c76dd1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Basin of a positive cycle with least basin member a. G maximizes incoming
+        gain over all positive starts, including the empty arrival. A cut is a strict
+        improvement over the best arrival extended along the incoming edge.
+    observed: {}
+  outcome:
+    name: Directed residue minimum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If 2^(h+k)>n−a then x is least in its basin class modulo 2^k3^r. This
+        applies to every prefix from a at k=0. For a maximizing arrival to any cycle
+        point h+k≥(0.9442+ε)log₂a suffices asymptotically for any fixed ε>0.
+  provenance:
+    evidence_ids:
+    - E-90493f1c80775fecbf7b4aa061c76dd1
+    source_ids:
+    - S-ea6d6ed4c96f59faaa401dd610965f71
+    derivation:
+      kind: calculated
+      method: Directed residue minimum
+      inputs:
+      - Basin of a positive cycle with least basin member a. G maximizes incoming
+        gain over all positive starts, including the empty arrival. A cut is a strict
+        improvement over the best arrival extended along the incoming edge.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

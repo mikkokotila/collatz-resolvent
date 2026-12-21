@@ -1,0 +1,45 @@
+id: C-09663ba2ca4053008f8e2ac9c8052b5c
+statement: For a prescribed d-step final word with t odds and affine numerator 3^t
+  z+C, testing a possible odd budget R via z≡x mod 3^R is equivalent to 2^d y≡3^t
+  x+C mod 3^(t+R).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-40a787eb445b5a7b8a6a600fb24f4dd5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Basin of a positive cycle with least basin member a. G maximizes incoming
+        gain over all positive starts, including the empty arrival. A cut is a strict
+        improvement over the best arrival extended along the incoming edge.
+    observed: {}
+  outcome:
+    name: Variable final segment
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a prescribed d-step final word with t odds and affine numerator 3^t
+        z+C, testing a possible odd budget R via z≡x mod 3^R is equivalent to 2^d
+        y≡3^t x+C mod 3^(t+R).
+  provenance:
+    evidence_ids:
+    - E-40a787eb445b5a7b8a6a600fb24f4dd5
+    source_ids:
+    - S-ea6d6ed4c96f59faaa401dd610965f71
+    - S-22184586868f5fec8587b882ed695362
+    derivation:
+      kind: calculated
+      method: Variable final segment
+      inputs:
+      - Basin of a positive cycle with least basin member a. G maximizes incoming
+        gain over all positive starts, including the empty arrival. A cut is a strict
+        improvement over the best arrival extended along the incoming edge.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

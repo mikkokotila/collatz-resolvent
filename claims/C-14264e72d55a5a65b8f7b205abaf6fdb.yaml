@@ -1,0 +1,40 @@
+id: C-14264e72d55a5a65b8f7b205abaf6fdb
+statement: Success from n on f forward bits and on the inverse suffix with r odd inputs
+  is equivalent to 2^f3^r dividing A−Bn for 0≤f≤P and 0≤r≤Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cc63b8a47b4f50a0abadfb315db0327c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+    observed: {}
+  outcome:
+    name: Coprime flanks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Success from n on f forward bits and on the inverse suffix with r odd
+        inputs is equivalent to 2^f3^r dividing A−Bn for 0≤f≤P and 0≤r≤Q.
+  provenance:
+    evidence_ids:
+    - E-cc63b8a47b4f50a0abadfb315db0327c
+    source_ids:
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Coprime flanks
+      inputs:
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

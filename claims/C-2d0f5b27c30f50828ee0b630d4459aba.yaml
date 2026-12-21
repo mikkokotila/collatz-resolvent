@@ -1,0 +1,41 @@
+id: C-2d0f5b27c30f50828ee0b630d4459aba
+statement: Both forward-only and mixed local tests agree with the exact return equation
+  on 2469 centered word and start pairs through length 14, with seven returns.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9e072c6b40e85ac2b3501827b4d32a65
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+    observed: {}
+  outcome:
+    name: Local controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both forward-only and mixed local tests agree with the exact return equation
+        on 2469 centered word and start pairs through length 14, with seven returns.
+  provenance:
+    evidence_ids:
+    - E-9e072c6b40e85ac2b3501827b4d32a65
+    source_ids:
+    - S-f4c33aa388095432a63513ed55d72606
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Local controls
+      inputs:
+      - All letters are read at their departures, and every trial integer is positive.
+        No verification assumption.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

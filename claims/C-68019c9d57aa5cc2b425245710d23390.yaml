@@ -1,0 +1,42 @@
+id: C-68019c9d57aa5cc2b425245710d23390
+statement: For an oriented rise a→b at least j=floor(log_(3/2)((b+1)/(a+1))) odd inputs
+  are required. The last j have Σ F/x<3 for any F≤a.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-578030df0da75bad870ff5200ad79695
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+    observed: {}
+  outcome:
+    name: Cost of a large climb
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For an oriented rise a→b at least j=floor(log_(3/2)((b+1)/(a+1))) odd
+        inputs are required. The last j have Σ F/x<3 for any F≤a.
+  provenance:
+    evidence_ids:
+    - E-578030df0da75bad870ff5200ad79695
+    source_ids:
+    - S-34cad614f540550ea5111ff29db6ddae
+    derivation:
+      kind: calculated
+      method: Cost of a large climb
+      inputs:
+      - M,Y are full shortcut extrema of a nontrivial integer cycle, Δ=P ln2−Q ln3.
+        For the numerical coefficient assume all starts below F=2075 times 2^60 converge
+        and the earlier fixed-floor prefix cover holds at each cycle date.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

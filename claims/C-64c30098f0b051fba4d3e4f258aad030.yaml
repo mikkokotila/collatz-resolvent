@@ -1,0 +1,43 @@
+id: C-64c30098f0b051fba4d3e4f258aad030
+statement: For the 49 pairs, 72 to 78 forward bits suffice to specify at most one
+  start at the centered date. Imposing the floor takes 71 to 78 forward bits, or 28
+  to 31 each of forward bits and inverse odd tests.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c7b0aa2735aa520b9043ea122a36679f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - Full word arithmetic with no large-period enumeration. For the 49 comparison
+        rows use the frozen input through 10^12 and F=2075 times 2^60 where specified.
+    observed: {}
+  outcome:
+    name: Prediction at the 49 pairs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the 49 pairs, 72 to 78 forward bits suffice to specify at most one
+        start at the centered date. Imposing the floor takes 71 to 78 forward bits,
+        or 28 to 31 each of forward bits and inverse odd tests.
+  provenance:
+    evidence_ids:
+    - E-c7b0aa2735aa520b9043ea122a36679f
+    source_ids:
+    - S-12518d6a047259adb52202f1f961bbaf
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Prediction at the 49 pairs
+      inputs:
+      - Full word arithmetic with no large-period enumeration. For the 49 comparison
+        rows use the frozen input through 10^12 and F=2075 times 2^60 where specified.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

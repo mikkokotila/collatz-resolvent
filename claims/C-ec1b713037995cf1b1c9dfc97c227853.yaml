@@ -1,0 +1,41 @@
+id: C-ec1b713037995cf1b1c9dfc97c227853
+statement: A positive cycle avoiding 1 exists iff there are n>1 and P with Q>0, 3^Q<2^P,
+  x_i≥n for 0≤i≤P, and agreement of x_i and x_(P+i) in parity for i below the least
+  k with 3·2^k≥Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-045b7994987d54d9b16aebe7d517bb5f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut T with x_i=T^i(n), Q odd inputs in P steps with
+        multiplicity. A path need not close or have least period P.
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+    observed: {}
+  outcome:
+    name: Fixed-integer equivalence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A positive cycle avoiding 1 exists iff there are n>1 and P with Q>0, 3^Q<2^P,
+        x_i≥n for 0≤i≤P, and agreement of x_i and x_(P+i) in parity for i below the
+        least k with 3·2^k≥Q.
+  provenance:
+    evidence_ids:
+    - E-045b7994987d54d9b16aebe7d517bb5f
+    source_ids:
+    - S-b2d4d8718278533e824cdda5e93c200d
+    derivation:
+      kind: calculated
+      method: Fixed-integer equivalence
+      inputs:
+      - Scope of the named Lean theorems in the independent replay. Each local hypothesis
+        is part of the individual statement.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

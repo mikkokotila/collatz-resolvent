@@ -1,0 +1,41 @@
+id: C-34f47eec8e545bb3b51ea9f8f8c861bc
+statement: The nonintegral words 0010 and 111001110100 each have exactly one odd full-window
+  defect. The second has a wrap and 3^Q>2^(P−1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f0fba9ef6a0859de9a1e6422a767b1ce
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - N=2^P, rational orbit of reduced denominator D>1 and full width W. Count carries
+        of −1,1,2 as a,b,c respectively.
+    observed: {}
+  outcome:
+    name: One failure can be enough
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The nonintegral words 0010 and 111001110100 each have exactly one odd
+        full-window defect. The second has a wrap and 3^Q>2^(P−1).
+  provenance:
+    evidence_ids:
+    - E-f0fba9ef6a0859de9a1e6422a767b1ce
+    source_ids:
+    - S-b620dc5675365195a4a3c0aa57a842a5
+    - S-8a02c8af60f15ca18b9ccb2cb31f0849
+    derivation:
+      kind: calculated
+      method: One failure can be enough
+      inputs:
+      - N=2^P, rational orbit of reduced denominator D>1 and full width W. Count carries
+        of −1,1,2 as a,b,c respectively.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

@@ -1,0 +1,41 @@
+id: C-2a1b16444030526c93125a8e01d88b0d
+statement: If B≥(3/2)^Q−1, then C=a+b+c is at least the maximum of ceil(P/ceil(log₂D))
+  and ceil(Q/ceil(log₃D)), and 2C<(W+2)(a+b).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7c7f600a0878552b9cfe9c8dc6dfa33a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - N=2^P, rational orbit of reduced denominator D>1 and full width W. Count carries
+        of −1,1,2 as a,b,c respectively.
+    observed: {}
+  outcome:
+    name: Defect counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If B≥(3/2)^Q−1, then C=a+b+c is at least the maximum of ceil(P/ceil(log₂D))
+        and ceil(Q/ceil(log₃D)), and 2C<(W+2)(a+b).
+  provenance:
+    evidence_ids:
+    - E-7c7f600a0878552b9cfe9c8dc6dfa33a
+    source_ids:
+    - S-b620dc5675365195a4a3c0aa57a842a5
+    - S-8a02c8af60f15ca18b9ccb2cb31f0849
+    derivation:
+      kind: calculated
+      method: Defect counts
+      inputs:
+      - N=2^P, rational orbit of reduced denominator D>1 and full width W. Count carries
+        of −1,1,2 as a,b,c respectively.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1

@@ -1,0 +1,41 @@
+id: C-617fd8e6a49253dba76ae20b79f5e1e9
+statement: The centered full-lap forward thresholds use fewer bits than 3·2^k≥Q in
+  33 rows, rising to 47 assuming nonnegative defect and the floor.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8cfa52883568503f9c877aeb1466c9a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic binary word W of P shortcut steps with Q>0 odd inputs. L=2^P, g=3^Q/L<1,
+        B=L−3^Q. A is the affine numerator offset. The formal fixed point at the origin
+        is A/B.
+      - Full word arithmetic with no large-period enumeration. For the 49 comparison
+        rows use the frozen input through 10^12 and F=2075 times 2^60 where specified.
+    observed: {}
+  outcome:
+    name: Different endpoint hypotheses
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The centered full-lap forward thresholds use fewer bits than 3·2^k≥Q in
+        33 rows, rising to 47 assuming nonnegative defect and the floor.
+  provenance:
+    evidence_ids:
+    - E-8cfa52883568503f9c877aeb1466c9a7
+    source_ids:
+    - S-12518d6a047259adb52202f1f961bbaf
+    - S-25c7d082c85f58ed9a9162eb869d31a0
+    derivation:
+      kind: calculated
+      method: Different endpoint hypotheses
+      inputs:
+      - Full word arithmetic with no large-period enumeration. For the 49 comparison
+        rows use the frozen input through 10^12 and F=2075 times 2^60 where specified.
+edition:
+  submission_id: RUN-149d85b3a45c53183a35802ac70fd812
+  number: 1
