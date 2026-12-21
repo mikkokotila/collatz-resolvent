@@ -1,0 +1,42 @@
+id: C-5cfc83d9c0c45a1ebc35d5d8dbd04fad
+statement: For at most 96 consecutive shortcut departures, or seven consecutive odd
+  inputs, the sum of D_96 using trial weights is bounded by the maximum nonnegative
+  suffix sum on the block. Conditional on convergence below F=2075 times 2^60, all
+  widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-05cd32830695595c8607b7b9128041f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Payment on a block
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For at most 96 consecutive shortcut departures, or seven consecutive odd
+        inputs, the sum of D_96 using trial weights is bounded by the maximum nonnegative
+        suffix sum on the block. Conditional on convergence below F=2075 times 2^60,
+        all widths.
+  provenance:
+    evidence_ids:
+    - E-05cd32830695595c8607b7b9128041f8
+    source_ids:
+    - S-3370db9129085b69939e638f28add73c
+    derivation:
+      kind: calculated
+      method: Payment on a block
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

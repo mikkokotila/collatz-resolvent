@@ -1,0 +1,44 @@
+id: C-de91c17ba3825e409b2d9123e5f2bb0b
+statement: From Q=1 through 100000000000000000000000000 inclusive the updated filter
+  retains 2089462573711466318495358 individual odd counts, against 2089462573711466318495374
+  previously, 3231380380154213691729845 in the draft and 3438600674866420612578381
+  in its frozen reference. Conditional on convergence below F=2075 times 2^60, all
+  widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-15302a5c90935c649d82953253035821
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: cumulative through 10^26
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: From Q=1 through 100000000000000000000000000 inclusive the updated filter
+        retains 2089462573711466318495358 individual odd counts, against 2089462573711466318495374
+        previously, 3231380380154213691729845 in the draft and 3438600674866420612578381
+        in its frozen reference. Conditional on convergence below F=2075 times 2^60,
+        all widths.
+  provenance:
+    evidence_ids:
+    - E-15302a5c90935c649d82953253035821
+    source_ids:
+    - S-2764ce9125f658c2add623a4454f275d
+    derivation:
+      kind: calculated
+      method: cumulative through 10^26
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

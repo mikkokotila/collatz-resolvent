@@ -1,0 +1,37 @@
+id: C-9447b4eb8f23577292614cc9d0a0c445
+statement: On the trivial-cycle test an exact winner may lose after a lap. The paths
+  12,6,3,5 and 13,20,10,5 share the signature and both lose to the empty path.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-99770a2d77f252fc808b018256ec4509
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Direct checks of the positive shortcut map on the trivial cycle and two finite
+        paths.
+      - Unconditional small examples at 1 and 5, with no numerical floor.
+    observed: {}
+  outcome:
+    name: Two entry controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On the trivial-cycle test an exact winner may lose after a lap. The paths
+        12,6,3,5 and 13,20,10,5 share the signature and both lose to the empty path.
+  provenance:
+    evidence_ids:
+    - E-99770a2d77f252fc808b018256ec4509
+    source_ids:
+    - S-c391800a35fa5708a4271f66d31c53b1
+    derivation:
+      kind: calculated
+      method: Two entry controls
+      inputs:
+      - Unconditional small examples at 1 and 5, with no numerical floor.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

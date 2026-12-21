@@ -1,0 +1,42 @@
+id: C-637ea05164e256a8b671b620ff625be3
+statement: For L=F, t bounding total forward charges, and backward bound b, disjoint
+  climbs T=log_(3/2)((end+1)/(start+1)) satisfy Σ(T−1−(3+b)/c)_+ + (3FΔ−t)/c < Q.
+  At .535 on 87 odds use b=16.919998. At .520 on 96 steps use b=12.691124. Conditional
+  on convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a476a4867cad5014b964c632a73a3f44
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: General climb charges
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For L=F, t bounding total forward charges, and backward bound b, disjoint
+        climbs T=log_(3/2)((end+1)/(start+1)) satisfy Σ(T−1−(3+b)/c)_+ + (3FΔ−t)/c
+        < Q. At .535 on 87 odds use b=16.919998. At .520 on 96 steps use b=12.691124.
+        Conditional on convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-a476a4867cad5014b964c632a73a3f44
+    source_ids:
+    - S-a350cc1d2cbd5ab586b4c6dd140e642a
+    derivation:
+      kind: calculated
+      method: General climb charges
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1
