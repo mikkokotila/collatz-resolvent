@@ -1,0 +1,45 @@
+id: C-0f56c92ce7755a979b01710bffbdfe4d
+statement: Every primitive positive word with D>0 specifies one positive cycle with
+  common denominator q prime to six and distinct numerators prime to six. On a piece
+  W of w letters with total V, 2^V X_out=3^w X_in+qC(W), with C odd and a unit at
+  three.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1eb2a26e88e45e42912401927f4797e2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive odd Collatz cycles of odd period Q (number of odd steps, with
+        either parity of Q allowed). Letters a_i count divisions by two after 3x+1.
+        P=sum a_i, λ=log₂3, β=λ−1, D=P−λQ. s(h) counts unequal individual letters
+        at a nonzero rotation modulo Q, ρ=min s(h). Also allow primitive positive
+        rational words with D>0. Write x_i=X_i/q in lowest terms, M=min X_i. All log
+        sizes here are binary.
+      - Q≥2. C(W)=Σ_{j<w}2^(prefix total at j)3^(w−j−1).
+    observed: {}
+  outcome:
+    name: Closure and distinct states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every primitive positive word with D>0 specifies one positive cycle with
+        common denominator q prime to six and distinct numerators prime to six. On
+        a piece W of w letters with total V, 2^V X_out=3^w X_in+qC(W), with C odd
+        and a unit at three.
+  provenance:
+    evidence_ids:
+    - E-1eb2a26e88e45e42912401927f4797e2
+    source_ids:
+    - S-70e84f6975265802859de13ea6706545
+    derivation:
+      kind: calculated
+      method: Closure and distinct states
+      inputs:
+      - Q≥2. C(W)=Σ_{j<w}2^(prefix total at j)3^(w−j−1).
+edition:
+  submission_id: RUN-fca505f579174aacf950d49cbc727357
+  number: 1

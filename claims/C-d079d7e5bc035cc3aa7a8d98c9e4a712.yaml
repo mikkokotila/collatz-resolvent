@@ -1,0 +1,41 @@
+id: C-d079d7e5bc035cc3aa7a8d98c9e4a712
+statement: For U_i=max_{0≤l<b}X_{i+lL}, the sum of regular base-piece division totals
+  is at most λL−e+J log₂(1+q), with e exceptional columns and J total base pieces.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b4d787faa8de5e71ba61b75b85d93b0a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive odd Collatz cycles of odd period Q (number of odd steps, with
+        either parity of Q allowed). Letters a_i count divisions by two after 3x+1.
+        P=sum a_i, λ=log₂3, β=λ−1, D=P−λQ. s(h) counts unequal individual letters
+        at a nonzero rotation modulo Q, ρ=min s(h). Also allow primitive positive
+        rational words with D>0. Write x_i=X_i/q in lowest terms, M=min X_i. All log
+        sizes here are binary.
+      - Use the b complete rows and anchor the comparison at M.
+    observed: {}
+  outcome:
+    name: Telescope without a drift hypothesis
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For U_i=max_{0≤l<b}X_{i+lL}, the sum of regular base-piece division totals
+        is at most λL−e+J log₂(1+q), with e exceptional columns and J total base pieces.
+  provenance:
+    evidence_ids:
+    - E-b4d787faa8de5e71ba61b75b85d93b0a
+    source_ids:
+    - S-4a57febfe58d5b2fa08bb5e2e5796de3
+    derivation:
+      kind: calculated
+      method: Telescope without a drift hypothesis
+      inputs:
+      - Use the b complete rows and anchor the comparison at M.
+edition:
+  submission_id: RUN-fca505f579174aacf950d49cbc727357
+  number: 1

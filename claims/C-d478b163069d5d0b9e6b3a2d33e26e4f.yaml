@@ -1,0 +1,46 @@
+id: C-d478b163069d5d0b9e6b3a2d33e26e4f
+statement: There are primitive positive rational cycles of unbounded Q with s(tg)=2
+  and every nonidentity binary rotation changing at least B/128 bits. The minimum
+  M is comparable to Q/Δ. The common denominator is (2^P−3^Q)/gcd(2^P−3^Q,C), C the
+  binary base offset.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b1acb902ffe358ac84bb35140aa7d264
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive odd Collatz cycles of odd period Q (number of odd steps, with
+        either parity of Q allowed). Letters a_i count divisions by two after 3x+1.
+        P=sum a_i, λ=log₂3, β=λ−1, D=P−λQ. s(h) counts unequal individual letters
+        at a nonzero rotation modulo Q, ρ=min s(h). Positive rational cycles. In this
+        part F=2075·2^60 and Δ=P ln2−Q ln3. M and H denote the least and greatest
+        rational odd states. E(l) is the sum of ln(1+1/(3x)) over l odd departures.
+        No integer-cycle existence inferred.
+      - Construction A, order R and parameters as in the selection lemma.
+    observed: {}
+  outcome:
+    name: Two unequal letters with large binary distances
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: There are primitive positive rational cycles of unbounded Q with s(tg)=2
+        and every nonidentity binary rotation changing at least B/128 bits. The minimum
+        M is comparable to Q/Δ. The common denominator is (2^P−3^Q)/gcd(2^P−3^Q,C),
+        C the binary base offset.
+  provenance:
+    evidence_ids:
+    - E-b1acb902ffe358ac84bb35140aa7d264
+    source_ids:
+    - S-3422548c42c65a8d83e70dd9d359d3a6
+    derivation:
+      kind: calculated
+      method: Two unequal letters with large binary distances
+      inputs:
+      - Construction A, order R and parameters as in the selection lemma.
+edition:
+  submission_id: RUN-fca505f579174aacf950d49cbc727357
+  number: 1

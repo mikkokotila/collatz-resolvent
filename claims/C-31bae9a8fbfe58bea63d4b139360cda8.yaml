@@ -1,0 +1,42 @@
+id: C-31bae9a8fbfe58bea63d4b139360cda8
+statement: For coprime Q,P with Q≥2 and positive drift the lower mechanical word has
+  common reduced denominator exactly 2^P−3^Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-05a4cef473e25ae7b0dda3f760aac07c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive odd Collatz cycles of odd period Q (number of odd steps, with
+        either parity of Q allowed). Letters a_i count divisions by two after 3x+1.
+        P=sum a_i, λ=log₂3, β=λ−1, D=P−λQ. s(h) counts unequal individual letters
+        at a nonzero rotation modulo Q, ρ=min s(h). Positive rational cycles. In this
+        part F=2075·2^60 and Δ=P ln2−Q ln3. M and H denote the least and greatest
+        rational odd states. E(l) is the sum of ln(1+1/(3x)) over l odd departures.
+        No integer-cycle existence inferred.
+      - Prefix totals floor(iP/Q).
+    observed: {}
+  outcome:
+    name: Full denominator for coprime mechanical words
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For coprime Q,P with Q≥2 and positive drift the lower mechanical word
+        has common reduced denominator exactly 2^P−3^Q.
+  provenance:
+    evidence_ids:
+    - E-05a4cef473e25ae7b0dda3f760aac07c
+    source_ids:
+    - S-bbb8b48a322c5beb91d1a77ef035cff4
+    derivation:
+      kind: calculated
+      method: Full denominator for coprime mechanical words
+      inputs:
+      - Prefix totals floor(iP/Q).
+edition:
+  submission_id: RUN-fca505f579174aacf950d49cbc727357
+  number: 1
