@@ -1,0 +1,51 @@
+id: C-9adacd1ee00959c39c18e0c1598c9737
+statement: The central report proposes a constraint for positive integer Collatz cycles
+  of least odd period Q and minimum M. With a_i=v₂(3x_i+1), delete a_i=1 and let p
+  be the fraction of a_i≥3 followed cyclically by 2 in the remaining list. For exactly
+  10% of all dates with a_i≥3, 2^32500≤Q≤2^100000 and at most 10⁻⁵ of odd states above
+  5.2M, Bařina’s verification below 2^71 is used to obtain .6528≤p≤.9519. For frequency
+  tending to .10, Q→∞, M=O(Q²) and o(Q) states above 5.2M, all limit points are in
+  [.6813,.9385].
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-03a4db568aea5da099ae8371ba3bfac2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical cycle report. The assertion records the specific proposal under
+        its reported assumptions. Its analytic proof was not independently audited
+        in this recovery. The finite controls explicitly identified below were replayed
+        separately.
+      - Evidence is the archived report at the cited location. No universal exclusion
+        follows.
+    observed: {}
+  outcome:
+    name: Changes after large divisions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The central report proposes a constraint for positive integer Collatz
+        cycles of least odd period Q and minimum M. With a_i=v₂(3x_i+1), delete a_i=1
+        and let p be the fraction of a_i≥3 followed cyclically by 2 in the remaining
+        list. For exactly 10% of all dates with a_i≥3, 2^32500≤Q≤2^100000 and at most
+        10⁻⁵ of odd states above 5.2M, Bařina’s verification below 2^71 is used to
+        obtain .6528≤p≤.9519. For frequency tending to .10, Q→∞, M=O(Q²) and o(Q)
+        states above 5.2M, all limit points are in [.6813,.9385].
+  provenance:
+    evidence_ids:
+    - E-03a4db568aea5da099ae8371ba3bfac2
+    source_ids:
+    - S-a30bd759672b5ae0b4d54fb6a57392e2
+    derivation:
+      kind: calculated
+      method: Changes after large divisions
+      inputs:
+      - Evidence is the archived report at the cited location. No universal exclusion
+        follows.
+edition:
+  submission_id: RUN-d02aca8e4ff75b9333fea232f8710d0a
+  number: 1
