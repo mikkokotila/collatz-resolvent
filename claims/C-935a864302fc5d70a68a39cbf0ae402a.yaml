@@ -1,0 +1,44 @@
+id: C-935a864302fc5d70a68a39cbf0ae402a
+statement: For an individual lift let d=gcd(K,Q), N=Q/d, ρ=(K/d)^(−1) mod N divided
+  by N and Y=V_K. For the full mean take d=1, N=q, ρ=−p/q modulo one and Y=mean V.
+  For 1≤n≤N put a=dn. If coprime b,n satisfy |nρ−b|≤1/n then Y≥a(H−2(λ−1)(a−1))/4.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ca606abfabbc5a1b8e29d536650836ea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1.
+      - The same proof extends to the indicated cosets after adjusting the circle
+        size and number of vertices.
+    observed: {}
+  outcome:
+    name: Chronological samples in rank order
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For an individual lift let d=gcd(K,Q), N=Q/d, ρ=(K/d)^(−1) mod N divided
+        by N and Y=V_K. For the full mean take d=1, N=q, ρ=−p/q modulo one and Y=mean
+        V. For 1≤n≤N put a=dn. If coprime b,n satisfy |nρ−b|≤1/n then Y≥a(H−2(λ−1)(a−1))/4.
+  provenance:
+    evidence_ids:
+    - E-ca606abfabbc5a1b8e29d536650836ea
+    source_ids:
+    - S-d02f3122d69a535a96beac418ec21f5b
+    derivation:
+      kind: calculated
+      method: Chronological samples in rank order
+      inputs:
+      - The same proof extends to the indicated cosets after adjusting the circle
+        size and number of vertices.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1

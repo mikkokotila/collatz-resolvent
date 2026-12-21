@@ -1,0 +1,38 @@
+id: C-d23014729a8355568bc7666f68777fee
+statement: At 0<d=QL−PK<Q one has H≤(Q−m_K)d/Q+(m_K−1)(λ−1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-818a6ec32b0f5fa6ba7a73e8af05b7f2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1.
+      - No such argument is made when d=0.
+    observed: {}
+  outcome:
+    name: Width of shift orbits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At 0<d=QL−PK<Q one has H≤(Q−m_K)d/Q+(m_K−1)(λ−1).
+  provenance:
+    evidence_ids:
+    - E-818a6ec32b0f5fa6ba7a73e8af05b7f2
+    source_ids:
+    - S-480a22f3916a54118bd36108bf39d535
+    derivation:
+      kind: calculated
+      method: Width of shift orbits
+      inputs:
+      - No such argument is made when d=0.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1

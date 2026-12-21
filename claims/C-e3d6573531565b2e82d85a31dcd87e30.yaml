@@ -1,0 +1,52 @@
+id: C-e3d6573531565b2e82d85a31dcd87e30
+statement: For a fixed list of rationally independent coordinate functions on a minimal
+  recurring tuple space, evaluated at positive integral powers 2^a 3^b of size at
+  most exponential in n, each fixed rational linear combination T with nonzero coefficient
+  at U has |T|_v/|U|_v≥2^(−o(n)) at v=∞,2,3. When T is another such unit the three
+  ratios are 2^o(n).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dfd766f9af375520b18aca7ecf064f8a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1. Assume an ordinary nontrivial positive integer Collatz cycle of least
+        odd period Q. There is no numerical floor or width restriction. Write W=log₂(2+Q·2^P/(3(2^P−3^Q))).
+      - The ambient sequence is restricted to a rational space of smallest dimension
+        containing infinitely many tuples. Any fixed proper rational subspace of its
+        basis coordinates then contains only finitely many of the selected tuples.
+    observed: {}
+  outcome:
+    name: Three-place separation of rational linear forms
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a fixed list of rationally independent coordinate functions on a minimal
+        recurring tuple space, evaluated at positive integral powers 2^a 3^b of size
+        at most exponential in n, each fixed rational linear combination T with nonzero
+        coefficient at U has |T|_v/|U|_v≥2^(−o(n)) at v=∞,2,3. When T is another such
+        unit the three ratios are 2^o(n).
+  provenance:
+    evidence_ids:
+    - E-dfd766f9af375520b18aca7ecf064f8a
+    source_ids:
+    - S-025cadaa77bf5942b35cc94ac198b755
+    - S-480a22f3916a54118bd36108bf39d535
+    derivation:
+      kind: calculated
+      method: Three-place separation of rational linear forms
+      inputs:
+      - The ambient sequence is restricted to a rational space of smallest dimension
+        containing infinitely many tuples. Any fixed proper rational subspace of its
+        basis coordinates then contains only finitely many of the selected tuples.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1

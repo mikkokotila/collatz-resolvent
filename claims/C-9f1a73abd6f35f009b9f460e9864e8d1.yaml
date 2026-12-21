@@ -1,0 +1,40 @@
+id: C-9f1a73abd6f35f009b9f460e9864e8d1
+statement: For any k distinct lifts with mean support m, H≤g/k+(λ−1)(m−1). Over all
+  lifts the mean support is also at least g.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f68273e54d7a54dda915269ad1091edf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic positive valuations v_i, Q entries and sum P with Q<P<2Q. Let λ=P/Q,
+        α=log₂3, g=gcd(P,Q), p=P/g and q=Q/g. Let A_i be the extended prefix sums
+        and f_i=iλ−A_i translated to have minimum zero. H=max f_i. For 0<K<Q and L=ceil(Kλ),
+        set h_i=A_(i+K)−A_i−L, m_K=count of h_i≠0, V_K=sum |h_i|. A lift satisfies
+        qL−pK=1.
+      - All valuations positive. No integer trace or shift sign assumption.
+    observed: {}
+  outcome:
+    name: Height bound for a subset of shifts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any k distinct lifts with mean support m, H≤g/k+(λ−1)(m−1). Over all
+        lifts the mean support is also at least g.
+  provenance:
+    evidence_ids:
+    - E-f68273e54d7a54dda915269ad1091edf
+    source_ids:
+    - S-c54e65e4f2ad5c57a595d3e5b9f4d2a1
+    derivation:
+      kind: calculated
+      method: Height bound for a subset of shifts
+      inputs:
+      - All valuations positive. No integer trace or shift sign assumption.
+edition:
+  submission_id: RUN-4303b4c3d1e5e62cc6a722a255c963da
+  number: 1
