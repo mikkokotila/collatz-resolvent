@@ -1,0 +1,47 @@
+id: C-a4030c498845584480a8e771942368e8
+statement: On a positive integer trajectory with n/T→∞, at all but o(n) odd departures
+  no block of length ≥ceil(εT) within the leading floor T bits can have an integer
+  period between 1 and floor(ε²T/100). The position and period can vary at every date.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c4514a8f8762522cac34176f5480d329
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider n departure
+        dates x_i≥M on any positive path satisfying the odd recurrence with positive
+        integral division letters. Real states are allowed. M→∞, T=log M, 0<ε<1 fixed,
+        γ=ε²/100. Use any common σ>0. A mark requires integers b,p,q with 1≤q≤M^γ,
+        y=σ2^(−b)x_i in [1/2,M^(1−ε)] and |y−p/q|≤M^(−ε). Witnesses may vary by date.
+      - The binary expansion of each state, with the most significant digit in position
+        one. No temporal parity assumption.
+    observed: {}
+  outcome:
+    name: Repetitions in the leading bits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a positive integer trajectory with n/T→∞, at all but o(n) odd departures
+        no block of length ≥ceil(εT) within the leading floor T bits can have an integer
+        period between 1 and floor(ε²T/100). The position and period can vary at every
+        date.
+  provenance:
+    evidence_ids:
+    - E-c4514a8f8762522cac34176f5480d329
+    source_ids:
+    - S-ea54e6d91f0257c898cd67b2262db8e8
+    derivation:
+      kind: calculated
+      method: Repetitions in the leading bits
+      inputs:
+      - The binary expansion of each state, with the most significant digit in position
+        one. No temporal parity assumption.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

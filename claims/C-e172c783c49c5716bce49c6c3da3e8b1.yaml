@@ -1,0 +1,45 @@
+id: C-e172c783c49c5716bce49c6c3da3e8b1
+statement: On a cyclic list of k→∞ gaps the same bound holds without endpoint charges
+  and with error o(kT). A reverse form bounds ΣV_j with λv₃(r_j) in place of v₂(r_j).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8d01f2b665b95acfae50d45ffee06b3d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. For the window inequality
+        let T tend to infinity and take a fixed count of consecutive gaps with nonnegative
+        integral w_j,V_j=O(T), nonzero integer carries z_j of O(T) bits and r_j=2^V_j
+        z_{j+1}−3^w_j z_j. S is a fixed finite set of primes containing 2,3. No orbit
+        required.
+      - Here the entire list grows. The window count in each application is fixed
+        and every carry nonzero.
+    observed: {}
+  outcome:
+    name: Average the fixed-window bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a cyclic list of k→∞ gaps the same bound holds without endpoint charges
+        and with error o(kT). A reverse form bounds ΣV_j with λv₃(r_j) in place of
+        v₂(r_j).
+  provenance:
+    evidence_ids:
+    - E-8d01f2b665b95acfae50d45ffee06b3d
+    source_ids:
+    - S-a3430ac81fb05aa983858d09145dbc2c
+    derivation:
+      kind: calculated
+      method: Average the fixed-window bound
+      inputs:
+      - Here the entire list grows. The window count in each application is fixed
+        and every carry nonzero.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

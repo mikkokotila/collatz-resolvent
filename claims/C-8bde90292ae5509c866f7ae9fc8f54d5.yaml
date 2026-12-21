@@ -1,0 +1,45 @@
+id: C-8bde90292ae5509c866f7ae9fc8f54d5
+statement: For h fixed gaps, λΣw_j≤log|z₀z_h|+Σ_{r_j≠0}(log|r_j|−v₂(r_j)−Σ_{p∈S outside
+  2,3}v_p(r_j)log p)+o(T).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a5af57a45fcc55a8ab07e7e608f592ab
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. For the window inequality
+        let T tend to infinity and take a fixed count of consecutive gaps with nonnegative
+        integral w_j,V_j=O(T), nonzero integer carries z_j of O(T) bits and r_j=2^V_j
+        z_{j+1}−3^w_j z_j. S is a fixed finite set of primes containing 2,3. No orbit
+        required.
+      - Uniform for fixed h and bounds on bit length and gaps. Ineffective. Neither
+        zero carries nor unrestricted gaps are allowed.
+    observed: {}
+  outcome:
+    name: Signed window inequality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For h fixed gaps, λΣw_j≤log|z₀z_h|+Σ_{r_j≠0}(log|r_j|−v₂(r_j)−Σ_{p∈S outside
+        2,3}v_p(r_j)log p)+o(T).
+  provenance:
+    evidence_ids:
+    - E-a5af57a45fcc55a8ab07e7e608f592ab
+    source_ids:
+    - S-a3430ac81fb05aa983858d09145dbc2c
+    - S-6ebc4093acdb5966ac5932f171257ee3
+    derivation:
+      kind: calculated
+      method: Signed window inequality
+      inputs:
+      - Uniform for fixed h and bounds on bit length and gaps. Ineffective. Neither
+        zero carries nor unrestricted gaps are allowed.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

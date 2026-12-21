@@ -1,0 +1,45 @@
+id: C-905001fa2117590993d1d52c43b16cfe
+statement: The leading bit conclusion applies to each sequence of primitive positive
+  integer cycles of growing least odd period Q with M the minimum, over the whole
+  lap or any subinterval with n/log M→∞.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f607107a004851e7beea74d164b29d30
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown.
+      - For each fixed 0<ε<1 the tested length is ≥ceil(ε log M) inside the first
+        floor(log M) digits and the period ≤floor(ε² log M/100). The exceptional set
+        need not be empty.
+    observed: {}
+  outcome:
+    name: Every cycle width
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The leading bit conclusion applies to each sequence of primitive positive
+        integer cycles of growing least odd period Q with M the minimum, over the
+        whole lap or any subinterval with n/log M→∞.
+  provenance:
+    evidence_ids:
+    - E-f607107a004851e7beea74d164b29d30
+    source_ids:
+    - S-ea54e6d91f0257c898cd67b2262db8e8
+    - S-661b6bedc86b579fa7f0a3ed7bbf547b
+    derivation:
+      kind: calculated
+      method: Every cycle width
+      inputs:
+      - For each fixed 0<ε<1 the tested length is ≥ceil(ε log M) inside the first
+        floor(log M) digits and the period ≤floor(ε² log M/100). The exceptional set
+        need not be empty.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

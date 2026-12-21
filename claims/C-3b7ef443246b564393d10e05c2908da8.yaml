@@ -1,0 +1,53 @@
+id: C-3b7ef443246b564393d10e05c2908da8
+statement: If an odd peak B is followed by a fall to ≤B^(1/4), four distinct dates
+  from the last floor(log B/(4β)) steps to the peak including both ends cannot have
+  equal pair sums of their leading floor(log B/2) bits modulo the corresponding power
+  of two, eventually.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-788c4e1f86cd515796b2115d3c3767d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider L distinct positive
+        odd integer departures with a_j≥1 and L+log x₀=O(N), N→∞, with arrival x_L
+        allowed to repeat. H_i=log x_i, d_i=H_i−min_{i≤j<L}H_j, U_i=2^(A_L−A_i)3^(i−L),
+        A_i preceding division counts. For a fixed finite prime set S containing 2,3
+        write s(x) for log of the S-part of |x|, h=log x_L−s(x_L). Select at most
+        fixed k distinct dates i<L. Take nonzero bounded integral c_i prime to three,
+        offsets 0≤b_i≤H_i integral, shift z integral of O(N) bits. Z=Σ c_i floor(x_i/2^b_i)+z.
+        Write e=max(log(1+|z|),max(d_i−b_i)), G=max(H_i−b_i), F=s(Z) if Z≠0 and F=G
+        otherwise.
+      - Nontrivial primitive integer cycles growing in least odd period. B is the
+        global odd maximum. The window fits by the polynomial minimum bound.
+    observed: {}
+  outcome:
+    name: Leading digits before a fourth-root drop
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If an odd peak B is followed by a fall to ≤B^(1/4), four distinct dates
+        from the last floor(log B/(4β)) steps to the peak including both ends cannot
+        have equal pair sums of their leading floor(log B/2) bits modulo the corresponding
+        power of two, eventually.
+  provenance:
+    evidence_ids:
+    - E-788c4e1f86cd515796b2115d3c3767d2
+    source_ids:
+    - S-92376640909652f6872d03915d7572d5
+    - S-661b6bedc86b579fa7f0a3ed7bbf547b
+    derivation:
+      kind: calculated
+      method: Leading digits before a fourth-root drop
+      inputs:
+      - Nontrivial primitive integer cycles growing in least odd period. B is the
+        global odd maximum. The window fits by the polynomial minimum bound.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

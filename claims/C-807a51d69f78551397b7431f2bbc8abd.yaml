@@ -1,0 +1,44 @@
+id: C-807a51d69f78551397b7431f2bbc8abd
+statement: If s B*>1/2 and s B* T*=o(1), then R_s≥1/6−o(1) for the distances and increments
+  of the real-scale bound.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8517c20f2f4858059eddcf8541faa0a5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational
+        odd cycle with common denominator q prime to six, minimum M, δ=P−λQ>0. Use
+        K dates p_i=floor(iQ/K) in odd time with any origin, 2≤K≤Q, X_i=x_{p_i}, preceding
+        division totals A_i, B*=max sampled X, W=B*/M, w=ceil(Q/K). E_i=Σ_{j<p_i}
+        log(1+1/(3x_j)), g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))).
+      - Primitive integer cycles with K comparable to Q/log Q. An aggregate bound
+        alone need not force a positive fraction of errors.
+    observed: {}
+  outcome:
+    name: Aggregate distance at a vanishing correction price
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If s B*>1/2 and s B* T*=o(1), then R_s≥1/6−o(1) for the distances and
+        increments of the real-scale bound.
+  provenance:
+    evidence_ids:
+    - E-8517c20f2f4858059eddcf8541faa0a5
+    source_ids:
+    - S-0a657ca5d2e55fb88e4626fab73e2899
+    derivation:
+      kind: calculated
+      method: Aggregate distance at a vanishing correction price
+      inputs:
+      - Primitive integer cycles with K comparable to Q/log Q. An aggregate bound
+        alone need not force a positive fraction of errors.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

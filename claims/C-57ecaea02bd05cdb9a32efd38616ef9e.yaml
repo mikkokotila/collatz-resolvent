@@ -1,0 +1,48 @@
+id: C-57ecaea02bd05cdb9a32efd38616ef9e
+statement: For each fixed A>0 at most (ceil(4/ε)+2)ceil(6/ε)ceil T marks occur in
+  any interval of at most AT dates, eventually. The coefficient is independent of
+  A.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b96773357c2456039db1eeaedd413328
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider n departure
+        dates x_i≥M on any positive path satisfying the odd recurrence with positive
+        integral division letters. Real states are allowed. M→∞, T=log M, 0<ε<1 fixed,
+        γ=ε²/100. Use any common σ>0. A mark requires integers b,p,q with 1≤q≤M^γ,
+        y=σ2^(−b)x_i in [1/2,M^(1−ε)] and |y−p/q|≤M^(−ε). Witnesses may vary by date.
+      - Uniform for each fixed A,ε with ineffective onset. Only the common σ must
+        stay fixed across the interval.
+    observed: {}
+  outcome:
+    name: Moving bit positions in a fixed window
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each fixed A>0 at most (ceil(4/ε)+2)ceil(6/ε)ceil T marks occur in
+        any interval of at most AT dates, eventually. The coefficient is independent
+        of A.
+  provenance:
+    evidence_ids:
+    - E-b96773357c2456039db1eeaedd413328
+    source_ids:
+    - S-ea54e6d91f0257c898cd67b2262db8e8
+    - S-a3430ac81fb05aa983858d09145dbc2c
+    - S-6ebc4093acdb5966ac5932f171257ee3
+    derivation:
+      kind: calculated
+      method: Moving bit positions in a fixed window
+      inputs:
+      - Uniform for each fixed A,ε with ineffective onset. Only the common σ must
+        stay fixed across the interval.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

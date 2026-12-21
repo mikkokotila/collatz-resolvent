@@ -1,0 +1,45 @@
+id: C-e521311de2505f53a82d9635a97b4d37
+statement: Any real matrix approximating every entry of the circulant with first column
+  v=2^(−P/K)b to error ≤Q^(−ε) has rank ≥min(t,Q^(2ε)) Q^(−o(1)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ef80ece48d7454e085a78cd3ea6b613c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. D=2^P−3^Q>0, δ=P−λQ,
+        u=2^(δ/K), K≥1 integral. In R=Z[1/6] take nonzero F=Σ f_j Z^j of degree <K,
+        T=Z^K−u^(−K), A=gcd(T,F) monic, H=T/A, J=F/A, t=deg H, D_H=2^(Pt/K)|H(1)|.
+        Assume D divides m F(1) over R, m positive integral, h=gcd(m,D_H). Take rational
+        a,d below or equal to all v₂(f_j)−Pj/K and v₃(f_j)+Qj/K respectively on the
+        support. Write b_j=2^(−a)3^(−d)u^(−j) f_j and E=Σ|b_j|².
+      - Fixed ε>0. K comparable to Q/log Q, δ=O(log Q), C_out=Q^o(1) for a fixed S,
+        max|v|≤Q^A for fixed A≥0. Absolute entrywise error.
+    observed: {}
+  outcome:
+    name: Rank at uniform absolute accuracy
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Any real matrix approximating every entry of the circulant with first
+        column v=2^(−P/K)b to error ≤Q^(−ε) has rank ≥min(t,Q^(2ε)) Q^(−o(1)).
+  provenance:
+    evidence_ids:
+    - E-ef80ece48d7454e085a78cd3ea6b613c
+    source_ids:
+    - S-40456d1595fd50ee92e73d389f0fa087
+    derivation:
+      kind: calculated
+      method: Rank at uniform absolute accuracy
+      inputs:
+      - Fixed ε>0. K comparable to Q/log Q, δ=O(log Q), C_out=Q^o(1) for a fixed S,
+        max|v|≤Q^A for fixed A≥0. Absolute entrywise error.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

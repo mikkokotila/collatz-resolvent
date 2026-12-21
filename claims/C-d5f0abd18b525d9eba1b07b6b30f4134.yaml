@@ -1,0 +1,46 @@
+id: C-d5f0abd18b525d9eba1b07b6b30f4134
+statement: At arbitrary cuts 0=t₀<⋯<t_k=Q, select m starts whose states at all cuts
+  are ≤Y. For u_i=ceil(log(Y/x_i)+δ), b_i(t)=2^(u_i+A_i(t)−floor(Pt/Q)), U_i(t)=b_i(t)x_{i+t},
+  every sampled U is integral, U_i(Q)=U_i(0), and 2^Δ U_i(t+1)=3U_i(t)+b_i(t). All
+  b_i(t)≤F=4·2^(2δ)Y/M.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-453e586271415527b6d9a94484d0b650
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of Q odd steps. Write T=log Q, M=min x, B=max x, δ=P−λQ and H₀=λ log
+        λ−β log β.
+      - A_i(t) sums the next t division letters and Δ is the increment of floor(Pt/Q).
+        Interior heights are unrestricted.
+    observed: {}
+  outcome:
+    name: Shared schedule
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At arbitrary cuts 0=t₀<⋯<t_k=Q, select m starts whose states at all cuts
+        are ≤Y. For u_i=ceil(log(Y/x_i)+δ), b_i(t)=2^(u_i+A_i(t)−floor(Pt/Q)), U_i(t)=b_i(t)x_{i+t},
+        every sampled U is integral, U_i(Q)=U_i(0), and 2^Δ U_i(t+1)=3U_i(t)+b_i(t).
+        All b_i(t)≤F=4·2^(2δ)Y/M.
+  provenance:
+    evidence_ids:
+    - E-453e586271415527b6d9a94484d0b650
+    source_ids:
+    - S-24129a8b7a8b5eabb0d660dc3d8f70c8
+    derivation:
+      kind: calculated
+      method: Shared schedule
+      inputs:
+      - A_i(t) sums the next t division letters and Δ is the increment of floor(Pt/Q).
+        Interior heights are unrestricted.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

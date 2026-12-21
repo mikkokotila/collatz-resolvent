@@ -1,0 +1,48 @@
+id: C-a71cea81831e53c18de4f936ded3c442
+statement: At K=(H₀+o(1))Q/log Q with C_out=Q^o(1), the required exponent of max|b|
+  is at least λ/H₀−o(1)>1.0526. This is a half power above the old full rank energy
+  consequence when the divisor costs are negligible.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f5dbb4e48851541b82a3a9c22f2db6fb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. D=2^P−3^Q>0, δ=P−λQ,
+        u=2^(δ/K), K≥1 integral. In R=Z[1/6] take nonzero F=Σ f_j Z^j of degree <K,
+        T=Z^K−u^(−K), A=gcd(T,F) monic, H=T/A, J=F/A, t=deg H, D_H=2^(Pt/K)|H(1)|.
+        Assume D divides m F(1) over R, m positive integral, h=gcd(m,D_H). Take rational
+        a,d below or equal to all v₂(f_j)−Pj/K and v₃(f_j)+Qj/K respectively on the
+        support. Write b_j=2^(−a)3^(−d)u^(−j) f_j and E=Σ|b_j|².
+      - H₀=λ log λ−β log β, δ=O(log Q). This is a restriction on a nonzero output,
+        with no construction forcing an impossible output.
+    observed: {}
+  outcome:
+    name: Comparison of the two maximum estimates
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At K=(H₀+o(1))Q/log Q with C_out=Q^o(1), the required exponent of max|b|
+        is at least λ/H₀−o(1)>1.0526. This is a half power above the old full rank
+        energy consequence when the divisor costs are negligible.
+  provenance:
+    evidence_ids:
+    - E-f5dbb4e48851541b82a3a9c22f2db6fb
+    source_ids:
+    - S-7c5625b9a30a5bfdb0db9e4e6dbac4cd
+    - S-8ec80317a6bc549f979ef27d3d0e0cef
+    derivation:
+      kind: calculated
+      method: Comparison of the two maximum estimates
+      inputs:
+      - H₀=λ log λ−β log β, δ=O(log Q). This is a restriction on a nonzero output,
+        with no construction forcing an impossible output.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

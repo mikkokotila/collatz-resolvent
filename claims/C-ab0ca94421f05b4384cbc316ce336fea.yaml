@@ -1,0 +1,40 @@
+id: C-ab0ca94421f05b4384cbc316ce336fea
+statement: For independent coefficients uniform on 0 through d−1, d≥2, the joint entropy
+  of sampled sums Σ c_i U_i(t_j) is ≤L=log(1+dmFM)+k[log(dF√m)+log(Q/k)+O(1)].
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6bb9154fc48358c8900c34b057fa07bf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of Q odd steps. Write T=log Q, M=min x, B=max x, δ=P−λQ and H₀=λ log
+        λ−β log β.
+      - m selected starts, k cuts before the return, U,F from the shared schedule.
+    observed: {}
+  outcome:
+    name: Entropy at all cuts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For independent coefficients uniform on 0 through d−1, d≥2, the joint
+        entropy of sampled sums Σ c_i U_i(t_j) is ≤L=log(1+dmFM)+k[log(dF√m)+log(Q/k)+O(1)].
+  provenance:
+    evidence_ids:
+    - E-6bb9154fc48358c8900c34b057fa07bf
+    source_ids:
+    - S-24129a8b7a8b5eabb0d660dc3d8f70c8
+    derivation:
+      kind: calculated
+      method: Entropy at all cuts
+      inputs:
+      - m selected starts, k cuts before the return, U,F from the shared schedule.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

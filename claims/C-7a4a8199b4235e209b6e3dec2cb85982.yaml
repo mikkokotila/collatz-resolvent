@@ -1,0 +1,44 @@
+id: C-7a4a8199b4235e209b6e3dec2cb85982
+statement: If gcd(P,Q)=1, no nonzero coefficient vector cancels at every date. When
+  Q=kw with regular cuts every nonzero all-cut cancellation uses starts from at least
+  two residue classes modulo w.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-40836d4b7bd950bd842cb31caa1d42b9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of Q odd steps. Write T=log Q, M=min x, B=max x, δ=P−λQ and H₀=λ log
+        λ−β log β.
+      - Shared schedule, all integer coefficients. A zero at every cut can coexist
+        with nonzero intermediate states.
+    observed: {}
+  outcome:
+    name: Full trace injectivity
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If gcd(P,Q)=1, no nonzero coefficient vector cancels at every date. When
+        Q=kw with regular cuts every nonzero all-cut cancellation uses starts from
+        at least two residue classes modulo w.
+  provenance:
+    evidence_ids:
+    - E-40836d4b7bd950bd842cb31caa1d42b9
+    source_ids:
+    - S-24129a8b7a8b5eabb0d660dc3d8f70c8
+    derivation:
+      kind: calculated
+      method: Full trace injectivity
+      inputs:
+      - Shared schedule, all integer coefficients. A zero at every cut can coexist
+        with nonzero intermediate states.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

@@ -1,0 +1,52 @@
+id: C-dd377e3ff93e50dc831b0c0efb6f713d
+statement: If x_L=2^o(N) and max d_i=o(N), all nonzero sparse sums with b_i=0 and
+  subpower shift on the 2^N scale have s(Z)=o(N). They cannot vanish if a selected
+  log height exceeds a fixed positive multiple of N. Different dates cannot contain
+  equal linear-length binary blocks at any pair of positions.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-53723e2194fb5234b2c3cfdc473150dc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider L distinct positive
+        odd integer departures with a_j≥1 and L+log x₀=O(N), N→∞, with arrival x_L
+        allowed to repeat. H_i=log x_i, d_i=H_i−min_{i≤j<L}H_j, U_i=2^(A_L−A_i)3^(i−L),
+        A_i preceding division counts. For a fixed finite prime set S containing 2,3
+        write s(x) for log of the S-part of |x|, h=log x_L−s(x_L). Select at most
+        fixed k distinct dates i<L. Take nonzero bounded integral c_i prime to three,
+        offsets 0≤b_i≤H_i integral, shift z integral of O(N) bits. Z=Σ c_i floor(x_i/2^b_i)+z.
+        Write e=max(log(1+|z|),max(d_i−b_i)), G=max(H_i−b_i), F=s(Z) if Z≠0 and F=G
+        otherwise.
+      - Distinct dates only. Includes a sublinear drawdown followed by a single reset.
+        No conclusion for arbitrary falls.
+    observed: {}
+  outcome:
+    name: Different dates before a substantial return
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If x_L=2^o(N) and max d_i=o(N), all nonzero sparse sums with b_i=0 and
+        subpower shift on the 2^N scale have s(Z)=o(N). They cannot vanish if a selected
+        log height exceeds a fixed positive multiple of N. Different dates cannot
+        contain equal linear-length binary blocks at any pair of positions.
+  provenance:
+    evidence_ids:
+    - E-53723e2194fb5234b2c3cfdc473150dc
+    source_ids:
+    - S-92376640909652f6872d03915d7572d5
+    derivation:
+      kind: calculated
+      method: Different dates before a substantial return
+      inputs:
+      - Distinct dates only. Includes a sublinear drawdown followed by a single reset.
+        No conclusion for arbitrary falls.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1

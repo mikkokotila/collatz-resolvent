@@ -1,0 +1,44 @@
+id: C-cb4723e725ee525ca6a749b5ee25c87a
+statement: Prescribing A_i=floor(iP/K), r_i=iP mod K and F=2^(2m+4), the family realizes
+  C_i/3^w=Fw·2^(r_i/K)+O_{m,B}(wK^(−3/2)) on every block, with distinct C_i of gcd
+  one.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2bd99293258f5bd591f9f6017d0ead38
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. For the spectral family
+        take ε sufficiently small positive, m large fixed and B sufficiently large
+        fixed after m. K grows, Q=Kw with w∼B log K, δ=P−λQ. H₀=λ log λ−β log β.
+      - The construction and the chosen spectral periods. The final division fills
+        the prescribed total.
+    observed: {}
+  outcome:
+    name: Distinct intercepts with target accuracy
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Prescribing A_i=floor(iP/K), r_i=iP mod K and F=2^(2m+4), the family realizes
+        C_i/3^w=Fw·2^(r_i/K)+O_{m,B}(wK^(−3/2)) on every block, with distinct C_i
+        of gcd one.
+  provenance:
+    evidence_ids:
+    - E-2bd99293258f5bd591f9f6017d0ead38
+    source_ids:
+    - S-c9c80745c6c55560b515f991fbef601f
+    derivation:
+      kind: calculated
+      method: Distinct intercepts with target accuracy
+      inputs:
+      - The construction and the chosen spectral periods. The final division fills
+        the prescribed total.
+edition:
+  submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
+  number: 1
