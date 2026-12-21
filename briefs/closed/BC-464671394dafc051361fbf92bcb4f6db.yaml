@@ -1,0 +1,887 @@
+schema_version: '1.3'
+id: BC-464671394dafc051361fbf92bcb4f6db
+submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+input_method: source_material
+submission_sha256: c612b8b2d27246a1cb033f8f65694000dc63bebb6b6abe9656bdc3b60e791f15
+completed_at: '2026-12-21T08:33:47.720075Z'
+claim_dispositions:
+- candidate_id: c-ce258941a8feb08aaceec63c415505f0
+  disposition: created
+  claim_id: C-24eeec917b6853519ec48dd939be43a7
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-b134b58d21631eedf5642b78b0715c80
+  disposition: created
+  claim_id: C-5c4b7990326a5ca8bdc63f78f9aac8c6
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-a809b73f8b94539eefd73e1f0e9010d2
+  disposition: created
+  claim_id: C-0982e7084a6a535da26d981b5342aee3
+  reason: The native replay confirms only this conditional linear check. The control
+    returns a counterexample to strict positivity without logarithmic independence.
+- candidate_id: c-3873d368f8351fe417989f81fd7dd664
+  disposition: created
+  claim_id: C-4c24e4bdeedc515e944bde7d95aa09be
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-1005ba35a128c782bfe601f422dee965
+  disposition: created
+  claim_id: C-fed489ef5db65b21a2926edfb6e8e849
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-90c22faefe77dd8e183f2def5d716ec2
+  disposition: created
+  claim_id: C-25e8e9412fee5d99a698f2cd3ce005fc
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-ea106e36f75588364034f3e1c9f5a391
+  disposition: created
+  claim_id: C-3505452ab55458409eadff3b6363cfe5
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-98895cd98595614a5043ef5433103a77
+  disposition: created
+  claim_id: C-59fb2138775b51d9a84222f28872d4e2
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-af2dd87fd963cde9d190cd5203251cbd
+  disposition: created
+  claim_id: C-e027b33978085b4c80628e61d79628fe
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-5bd1da979b24314cb26afbdfe96c27bb
+  disposition: created
+  claim_id: C-4c5a0929f8f256ec99440e6c815b5988
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-7372bb8e0d5aa1cf0ae6f15cd5bd85bc
+  disposition: created
+  claim_id: C-1e6838b0d8055bf6b3dc15fd9feb87d1
+  reason: The native replay supports only the stated linear implication. The orbit
+    argument is separate.
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-43f9f8f4d4c15e0387b47b845a71d606
+  reason: Read the ranking under the five stipulated alternatives. The second model
+    raises the cost of the longest diagnostic.
+- candidate_id: c-gap
+  disposition: created
+  claim_id: C-f319c5b2ab175515a32f3e6c1571515f
+  reason: The unshifted window gives the strict upper inequality. Translating every
+    state by one gives a nonnegative lower bound. Equality to zero would give 2^L=3^K
+    with L>0. The arc multiplier bound forces K>0. K=Q would make the remaining arc
+    all even, inconsistent with the interval. See the endpoint calculation.
+- candidate_id: c-zero
+  disposition: created
+  claim_id: C-f7a7b99e041657bc8738f8cda5415977
+  reason: Cycle states are units modulo 3. The a steps are even, so a<P and the two
+    arcs concatenate to one lap.
+- candidate_id: c-prop
+  disposition: created
+  claim_id: C-6287e20bacc65b918a2981f51503def8
+  reason: Transport the positive remainder forward while the multiplier is even and
+    back while the preceding odd count allows it. Even preimages double both quantities,
+    including when the power of 3 vanishes. At the two indicated positions the multiplier
+    is pure. Reduce even anchors by their initial halvings.
+- candidate_id: c-align
+  disposition: created
+  claim_id: C-2d3c9383ee0558518b13c2cee5a0a159
+  reason: Both signs are nonzero. On the common even portions cancellation is exact.
+    When one position has run ahead, its integer difference from the even comparison
+    value updates to R/2 or (3R+1)/2, preserving strict sign. Exchange roles for the
+    other overhang.
+- candidate_id: c-count
+  disposition: created
+  claim_id: C-18a04cf7991a5e60917b477efeac977c
+  reason: Every ancestor 2^j z_i in the initial halving run with r_i<2^(a_i−j) contributes
+    a contiguous interval of target times. These lengths form an arithmetic progression.
+    The unique reduced odd pair prevents a second count.
+- candidate_id: c-switch
+  disposition: created
+  claim_id: C-fd04339cf5515bc5b32f93237fa8f84e
+  reason: A positive-to-negative odd crossing gives 0<3r+1<2^a. Conversely, an odd
+    hit staying positive has its new normalized remainder no greater than the previous
+    one, still below 1. A nonpositive new exponent would make that normalized remainder
+    integral. Such hits cannot persist through a whole lap since the shifted odd values
+    form a permutation.
+- candidate_id: c-delay
+  disposition: created
+  claim_id: C-d503fefa28fb59f4aa2e2482e072e0ca
+  reason: While positive its normalized remainder w becomes at most 2^(1−v_i)w. After
+    a surviving drop it is strictly below 1/2, hence at most 1/2−1/d for the new dyadic
+    multiplier d. One more surviving step puts it below 1/4, so 3r+1≤4r<d forces the
+    change.
+- candidate_id: c-joint
+  disposition: created
+  claim_id: C-f08f87f06978578d9a4495bd08ec34c6
+  reason: The product of scaled odd ratios in each g-column is 1. A positive-to-negative
+    crossing requires 0<3r_i+1<2^a_i, so v_(i+K)<a_i. The shortcut window starting
+    at m_i=t_i therefore contains at least K+2 odd departures. Reverse orientation
+    by complementing the label and exchanging the endpoints.
+- candidate_id: c-example
+  disposition: created
+  claim_id: C-1de5437345b75d4ea2b9d56d3660ad0b
+  reason: The only possible indices are 0 and 5, with a_i=3 and −3. Their marks are
+    0 and 8 with b_s=1 and −1 respectively. This is a distinction between the specified
+    tests on a word. It gives no new whole-period exclusion.
+- candidate_id: c-chain
+  disposition: created
+  claim_id: C-d5588c30fb765680bcca7d8ed576f84c
+  reason: Compose the multipliers from the first state and sort the resulting labels
+    by chronological position. Consecutive differences including the endpoints have
+    positive second coordinate and gap. The integer linear functional is at least
+    one on each. Neighboring upper mediants about P/Q with a common lower parent yield
+    a decomposition attaining the dual bound.
+- candidate_id: c-packing
+  disposition: created
+  claim_id: C-b085baf1779d556a98fad360b6418d43
+  reason: A proper prefix gives a relation with multiplier a power of its base and
+    nonzero remainder by the unit property or oddness. The prefixes of one string
+    are nested. The chain bound applies to each such string.
+- candidate_id: c-factor
+  disposition: created
+  claim_id: C-9220c98473d659248c3420075edb34ae
+  reason: The affine identity shows integrality of the signed remainder after clearing
+    any negative exponent of two. At a mixed comparison with nonnegative exponents,
+    the multiplier of the starting value in the cleared difference is a multiple of
+    2^L−3^K. The denominator is odd, so removing a power of two preserves integrality.
+    These are precisely the steps needed in the three proofs.
+- candidate_id: c-rational
+  disposition: created
+  claim_id: C-a5ff9f266f33580ca2008bf974b24b8d
+  reason: Exhaust the alphabet, retain the least rotation when unique, reduce each
+    lap numerator, then check the denominator. The direct pair enumeration and the
+    formula agree on the retained word (1,1,2,4,3,4,1,2).
+- candidate_id: c-limits
+  disposition: created
+  claim_id: C-9d935772be4d5cd18665ec4191e70ac8
+  reason: The first two diagnostics have no sign discrepancy and fail projected factor
+    divisibility. For open pairs, the starts 1 and 3 merge on the odd clock. The initial
+    checker made both overstrong assumptions. Their failures, corrected conditions
+    and exact enumeration are retained in controls-initial.py, controls-initial.log,
+    controls.py and controls.json.
+created:
+  claims:
+  - claims/C-0982e7084a6a535da26d981b5342aee3.yaml
+  - claims/C-18a04cf7991a5e60917b477efeac977c.yaml
+  - claims/C-1de5437345b75d4ea2b9d56d3660ad0b.yaml
+  - claims/C-1e6838b0d8055bf6b3dc15fd9feb87d1.yaml
+  - claims/C-24eeec917b6853519ec48dd939be43a7.yaml
+  - claims/C-25e8e9412fee5d99a698f2cd3ce005fc.yaml
+  - claims/C-2d3c9383ee0558518b13c2cee5a0a159.yaml
+  - claims/C-3505452ab55458409eadff3b6363cfe5.yaml
+  - claims/C-43f9f8f4d4c15e0387b47b845a71d606.yaml
+  - claims/C-4c24e4bdeedc515e944bde7d95aa09be.yaml
+  - claims/C-4c5a0929f8f256ec99440e6c815b5988.yaml
+  - claims/C-59fb2138775b51d9a84222f28872d4e2.yaml
+  - claims/C-5c4b7990326a5ca8bdc63f78f9aac8c6.yaml
+  - claims/C-6287e20bacc65b918a2981f51503def8.yaml
+  - claims/C-9220c98473d659248c3420075edb34ae.yaml
+  - claims/C-9d935772be4d5cd18665ec4191e70ac8.yaml
+  - claims/C-a5ff9f266f33580ca2008bf974b24b8d.yaml
+  - claims/C-b085baf1779d556a98fad360b6418d43.yaml
+  - claims/C-d503fefa28fb59f4aa2e2482e072e0ca.yaml
+  - claims/C-d5588c30fb765680bcca7d8ed576f84c.yaml
+  - claims/C-e027b33978085b4c80628e61d79628fe.yaml
+  - claims/C-f08f87f06978578d9a4495bd08ec34c6.yaml
+  - claims/C-f319c5b2ab175515a32f3e6c1571515f.yaml
+  - claims/C-f7a7b99e041657bc8738f8cda5415977.yaml
+  - claims/C-fd04339cf5515bc5b32f93237fa8f84e.yaml
+  - claims/C-fed489ef5db65b21a2926edfb6e8e849.yaml
+  evidence:
+  - evidence/E-042ceb23ac285b21a8b443f15f14c07f.yaml
+  - evidence/E-0f2479de12cf5ed2a5829da8cfa19a62.yaml
+  - evidence/E-12349d7883945d499703cb3d42bf9a7d.yaml
+  - evidence/E-1f55e6dc24d4572f91f728ddb21049c5.yaml
+  - evidence/E-38d70079b3a5539e95b0004fab1babc8.yaml
+  - evidence/E-48eba9928ea355c7be1cc5cfc5871bf6.yaml
+  - evidence/E-4b2b1743ca135a6caba5a33e4ba1766a.yaml
+  - evidence/E-563b91e0311057e88e52b622c38643f6.yaml
+  - evidence/E-5d871c34829d5917a141f3b448a664ed.yaml
+  - evidence/E-6065fe2876f058039c7f2e61d35eabe5.yaml
+  - evidence/E-62b314e5db375d5584ab59bf0cbb7315.yaml
+  - evidence/E-6a0d396e45e2514eaa32aeaea109bc16.yaml
+  - evidence/E-6c834660477d53cbb4a03fa486bac152.yaml
+  - evidence/E-8c405ddafc305bd9af2cffb63bda4fa7.yaml
+  - evidence/E-91c80f0cb7225efa89f0caf8619a3dc0.yaml
+  - evidence/E-92c8a08912b5559ba2ce79ed3ff37515.yaml
+  - evidence/E-99d0b086d2af5a54b2b5d3bc1eb0f927.yaml
+  - evidence/E-b34089186c315206a7853dee68f7c777.yaml
+  - evidence/E-b40ca9f80c57576e8808580bf28e5a9c.yaml
+  - evidence/E-ca4bca36d42b573a99b253b2b784475f.yaml
+  - evidence/E-d304f38b10b255cf925bd1c170c2992c.yaml
+  - evidence/E-d41dcdfacf185e8a8e1be5aa2fffc12e.yaml
+  - evidence/E-d945cb089b235aeeb794ea52fa02ade2.yaml
+  - evidence/E-dedcf4617fc05cfbb9b8797731daccb1.yaml
+  - evidence/E-dfd99f65df055bc1a96c7c67cb40e0b9.yaml
+  - evidence/E-f869e8ea5e165319b40d2c074dc111f9.yaml
+  sources:
+  - sources/S-026bdec6ddf5547da2c611af2bfeb906.yaml
+  - sources/S-0e30f9e956a65c1b83698c880e2b908d.yaml
+  - sources/S-150895ab09a45704a3c4dbec9473e443.yaml
+  - sources/S-1a14d2f158cf5648b3c76b6a5866fec1.yaml
+  - sources/S-2dffcadad779540695a283f7379b4fa3.yaml
+  - sources/S-35083e2559865d92888ca3c4792355c5.yaml
+  - sources/S-3ba9463424d35b9386b5865b2ce89363.yaml
+  - sources/S-5def3c17f8a653efa36d7bbd4220c84e.yaml
+  - sources/S-7469851faffb58d5b970e6e66463eb2e.yaml
+  - sources/S-79f864c3118650bfa8833edf2ec4dfff.yaml
+  - sources/S-7b48e5f2c6255fba94624ca9d19c97b9.yaml
+  - sources/S-7d182643e94e5093bc71c0cce5c1a75c.yaml
+  - sources/S-98094004796e531bb6ff9a992c06aa25.yaml
+  - sources/S-9fb44ba7f20d59cca7d6a7451b92f4cf.yaml
+  - sources/S-afceb8c399c05f85b78c3cea3276dfad.yaml
+  - sources/S-d1f193cfb51e550193c550deb37f8dba.yaml
+  - sources/S-ed6ed145b1905094a486c0d3bd1941e0.yaml
+  - sources/S-f431213d94c6562b9a030448490d8631.yaml
+  - sources/S-f4d633e44bd95a4d84240e65c86d4412.yaml
+  graph:
+  - graph/R-00d6e3188d4353b386b4d8824864a3db.yaml
+  - graph/R-0b485f493022523286a21e8464b2fa7b.yaml
+  - graph/R-0ce7bc871b4159a1b571e804bd94e58e.yaml
+  - graph/R-2616b95a02075323a5f2d8b949cf7862.yaml
+  - graph/R-2ce8d89b48a650939ce908842eb97446.yaml
+  - graph/R-31933fdf68945d8db43480bb6fdbde2b.yaml
+  - graph/R-3d70833f366c517ebcd04c2e220c020d.yaml
+  - graph/R-41fa6ef0abe850ffbbb6cfdb516408e6.yaml
+  - graph/R-4b7675b7dade54ecb280690a6aeaff6c.yaml
+  - graph/R-4d9a4348c9e7573dbd34c9d6d919e5a4.yaml
+  - graph/R-5536301e4f4f53e6a0fefa8b9280a49f.yaml
+  - graph/R-5cee366c464d5eda8ca8c3b7c07b52f6.yaml
+  - graph/R-611058d80a91543a8157dbae5d653d7a.yaml
+  - graph/R-61440e58c59053d8b4a1317c8c1ef66c.yaml
+  - graph/R-65142767182355b59b5a4939b137c0c4.yaml
+  - graph/R-75432b1cc74856a6850ba2f845cedc8b.yaml
+  - graph/R-75f2fa28d73c588198940e5a77e5cc3d.yaml
+  - graph/R-7a28d9b8dbd55b259061f07084afd3d8.yaml
+  - graph/R-7f2f15695b54527d96a628270b353168.yaml
+  - graph/R-85c0a1e153ed548e84db7a79046d1e12.yaml
+  - graph/R-86e84bd11da15edcaf0aba6267d4b6d7.yaml
+  - graph/R-8795829c4a0f5d6fa9ecf8590a91cb6a.yaml
+  - graph/R-8e81d90a86f95b77b470a5ef3aa3f840.yaml
+  - graph/R-9a9bf6eac3e355dab15b68830fbd3a4c.yaml
+  - graph/R-a7152d0a302c58f083497cfef12bd048.yaml
+  - graph/R-a735c433e72a5903999b6549232c98fd.yaml
+  - graph/R-b8fb9eae4df350c7bcc43bb53a19b431.yaml
+  - graph/R-bd57b6a382e150778b0bca11d753532f.yaml
+  - graph/R-dcc1ecdf824354b6935f8b64ff759f42.yaml
+  - graph/R-e150d4b213d85e19a5eb402d758a6ddb.yaml
+  - graph/R-f5a60fbd976e5595ab9b5579a37e48a1.yaml
+  questions:
+  - questions/Q-47bfccd8b6f35b6cb6a73d4ade51f0df.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-0982e7084a6a535da26d981b5342aee3.yaml
+- claims/C-18a04cf7991a5e60917b477efeac977c.yaml
+- claims/C-1de5437345b75d4ea2b9d56d3660ad0b.yaml
+- claims/C-1e6838b0d8055bf6b3dc15fd9feb87d1.yaml
+- claims/C-24eeec917b6853519ec48dd939be43a7.yaml
+- claims/C-25e8e9412fee5d99a698f2cd3ce005fc.yaml
+- claims/C-2d3c9383ee0558518b13c2cee5a0a159.yaml
+- claims/C-3505452ab55458409eadff3b6363cfe5.yaml
+- claims/C-43f9f8f4d4c15e0387b47b845a71d606.yaml
+- claims/C-4c24e4bdeedc515e944bde7d95aa09be.yaml
+- claims/C-4c5a0929f8f256ec99440e6c815b5988.yaml
+- claims/C-59fb2138775b51d9a84222f28872d4e2.yaml
+- claims/C-5c4b7990326a5ca8bdc63f78f9aac8c6.yaml
+- claims/C-6287e20bacc65b918a2981f51503def8.yaml
+- claims/C-9220c98473d659248c3420075edb34ae.yaml
+- claims/C-9d935772be4d5cd18665ec4191e70ac8.yaml
+- claims/C-a5ff9f266f33580ca2008bf974b24b8d.yaml
+- claims/C-b085baf1779d556a98fad360b6418d43.yaml
+- claims/C-d503fefa28fb59f4aa2e2482e072e0ca.yaml
+- claims/C-d5588c30fb765680bcca7d8ed576f84c.yaml
+- claims/C-e027b33978085b4c80628e61d79628fe.yaml
+- claims/C-f08f87f06978578d9a4495bd08ec34c6.yaml
+- claims/C-f319c5b2ab175515a32f3e6c1571515f.yaml
+- claims/C-f7a7b99e041657bc8738f8cda5415977.yaml
+- claims/C-fd04339cf5515bc5b32f93237fa8f84e.yaml
+- claims/C-fed489ef5db65b21a2926edfb6e8e849.yaml
+- evidence/E-042ceb23ac285b21a8b443f15f14c07f.yaml
+- evidence/E-0f2479de12cf5ed2a5829da8cfa19a62.yaml
+- evidence/E-12349d7883945d499703cb3d42bf9a7d.yaml
+- evidence/E-1f55e6dc24d4572f91f728ddb21049c5.yaml
+- evidence/E-38d70079b3a5539e95b0004fab1babc8.yaml
+- evidence/E-48eba9928ea355c7be1cc5cfc5871bf6.yaml
+- evidence/E-4b2b1743ca135a6caba5a33e4ba1766a.yaml
+- evidence/E-563b91e0311057e88e52b622c38643f6.yaml
+- evidence/E-5d871c34829d5917a141f3b448a664ed.yaml
+- evidence/E-6065fe2876f058039c7f2e61d35eabe5.yaml
+- evidence/E-62b314e5db375d5584ab59bf0cbb7315.yaml
+- evidence/E-6a0d396e45e2514eaa32aeaea109bc16.yaml
+- evidence/E-6c834660477d53cbb4a03fa486bac152.yaml
+- evidence/E-8c405ddafc305bd9af2cffb63bda4fa7.yaml
+- evidence/E-91c80f0cb7225efa89f0caf8619a3dc0.yaml
+- evidence/E-92c8a08912b5559ba2ce79ed3ff37515.yaml
+- evidence/E-99d0b086d2af5a54b2b5d3bc1eb0f927.yaml
+- evidence/E-b34089186c315206a7853dee68f7c777.yaml
+- evidence/E-b40ca9f80c57576e8808580bf28e5a9c.yaml
+- evidence/E-ca4bca36d42b573a99b253b2b784475f.yaml
+- evidence/E-d304f38b10b255cf925bd1c170c2992c.yaml
+- evidence/E-d41dcdfacf185e8a8e1be5aa2fffc12e.yaml
+- evidence/E-d945cb089b235aeeb794ea52fa02ade2.yaml
+- evidence/E-dedcf4617fc05cfbb9b8797731daccb1.yaml
+- evidence/E-dfd99f65df055bc1a96c7c67cb40e0b9.yaml
+- evidence/E-f869e8ea5e165319b40d2c074dc111f9.yaml
+- graph/R-00d6e3188d4353b386b4d8824864a3db.yaml
+- graph/R-0b485f493022523286a21e8464b2fa7b.yaml
+- graph/R-0ce7bc871b4159a1b571e804bd94e58e.yaml
+- graph/R-2616b95a02075323a5f2d8b949cf7862.yaml
+- graph/R-2ce8d89b48a650939ce908842eb97446.yaml
+- graph/R-31933fdf68945d8db43480bb6fdbde2b.yaml
+- graph/R-3d70833f366c517ebcd04c2e220c020d.yaml
+- graph/R-41fa6ef0abe850ffbbb6cfdb516408e6.yaml
+- graph/R-4b7675b7dade54ecb280690a6aeaff6c.yaml
+- graph/R-4d9a4348c9e7573dbd34c9d6d919e5a4.yaml
+- graph/R-5536301e4f4f53e6a0fefa8b9280a49f.yaml
+- graph/R-5cee366c464d5eda8ca8c3b7c07b52f6.yaml
+- graph/R-611058d80a91543a8157dbae5d653d7a.yaml
+- graph/R-61440e58c59053d8b4a1317c8c1ef66c.yaml
+- graph/R-65142767182355b59b5a4939b137c0c4.yaml
+- graph/R-75432b1cc74856a6850ba2f845cedc8b.yaml
+- graph/R-75f2fa28d73c588198940e5a77e5cc3d.yaml
+- graph/R-7a28d9b8dbd55b259061f07084afd3d8.yaml
+- graph/R-7f2f15695b54527d96a628270b353168.yaml
+- graph/R-85c0a1e153ed548e84db7a79046d1e12.yaml
+- graph/R-86e84bd11da15edcaf0aba6267d4b6d7.yaml
+- graph/R-8795829c4a0f5d6fa9ecf8590a91cb6a.yaml
+- graph/R-8e81d90a86f95b77b470a5ef3aa3f840.yaml
+- graph/R-9a9bf6eac3e355dab15b68830fbd3a4c.yaml
+- graph/R-a7152d0a302c58f083497cfef12bd048.yaml
+- graph/R-a735c433e72a5903999b6549232c98fd.yaml
+- graph/R-b8fb9eae4df350c7bcc43bb53a19b431.yaml
+- graph/R-bd57b6a382e150778b0bca11d753532f.yaml
+- graph/R-dcc1ecdf824354b6935f8b64ff759f42.yaml
+- graph/R-e150d4b213d85e19a5eb402d758a6ddb.yaml
+- graph/R-f5a60fbd976e5595ab9b5579a37e48a1.yaml
+- questions/Q-47bfccd8b6f35b6cb6a73d4ade51f0df.yaml
+- sources/S-026bdec6ddf5547da2c611af2bfeb906.yaml
+- sources/S-0e30f9e956a65c1b83698c880e2b908d.yaml
+- sources/S-150895ab09a45704a3c4dbec9473e443.yaml
+- sources/S-1a14d2f158cf5648b3c76b6a5866fec1.yaml
+- sources/S-2dffcadad779540695a283f7379b4fa3.yaml
+- sources/S-35083e2559865d92888ca3c4792355c5.yaml
+- sources/S-3ba9463424d35b9386b5865b2ce89363.yaml
+- sources/S-5def3c17f8a653efa36d7bbd4220c84e.yaml
+- sources/S-7469851faffb58d5b970e6e66463eb2e.yaml
+- sources/S-79f864c3118650bfa8833edf2ec4dfff.yaml
+- sources/S-7b48e5f2c6255fba94624ca9d19c97b9.yaml
+- sources/S-7d182643e94e5093bc71c0cce5c1a75c.yaml
+- sources/S-98094004796e531bb6ff9a992c06aa25.yaml
+- sources/S-9fb44ba7f20d59cca7d6a7451b92f4cf.yaml
+- sources/S-afceb8c399c05f85b78c3cea3276dfad.yaml
+- sources/S-d1f193cfb51e550193c550deb37f8dba.yaml
+- sources/S-ed6ed145b1905094a486c0d3bd1941e0.yaml
+- sources/S-f431213d94c6562b9a030448490d8631.yaml
+- sources/S-f4d633e44bd95a4d84240e65c86d4412.yaml
+connection_review:
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-1005ba35a128c782bfe601f422dee965
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-3873d368f8351fe417989f81fd7dd664
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-5bd1da979b24314cb26afbdfe96c27bb
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-7372bb8e0d5aa1cf0ae6f15cd5bd85bc
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-90c22faefe77dd8e183f2def5d716ec2
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-98895cd98595614a5043ef5433103a77
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-a809b73f8b94539eefd73e1f0e9010d2
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-af2dd87fd963cde9d190cd5203251cbd
+- considered_claim_ids:
+  - C-6287e20bacc65b918a2981f51503def8
+  outcome: linked
+  reason: Uses the same remainder transport with arbitrary sign.
+  candidate_id: c-align
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-b134b58d21631eedf5642b78b0715c80
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-ce258941a8feb08aaceec63c415505f0
+- considered_claim_ids:
+  - C-f319c5b2ab175515a32f3e6c1571515f
+  outcome: linked
+  reason: Each intervening hit supplies an internal label and a complementary positive
+    gap.
+  candidate_id: c-chain
+- considered_claim_ids:
+  - C-6287e20bacc65b918a2981f51503def8
+  outcome: linked
+  reason: Supplies all target times and the odd representative.
+  candidate_id: c-count
+- considered_claim_ids:
+  - C-fd04339cf5515bc5b32f93237fa8f84e
+  outcome: linked
+  reason: Uses persistence through each surviving step.
+  candidate_id: c-delay
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-design
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Independent of any dynamical theorem as a conditional calculation. Shared
+    inputs are visible in the solver request. Application to the proof is reviewed
+    on the corresponding deduction.
+  candidate_id: c-ea106e36f75588364034f3e1c9f5a391
+- considered_claim_ids:
+  - C-f08f87f06978578d9a4495bd08ec34c6
+  outcome: linked
+  reason: Defines the simultaneous criterion that fails for this word.
+  candidate_id: c-example
+- considered_claim_ids:
+  - C-2d3c9383ee0558518b13c2cee5a0a159
+  - C-18a04cf7991a5e60917b477efeac977c
+  - C-f08f87f06978578d9a4495bd08ec34c6
+  outcome: linked
+  reason: Extends the proof using conditional integrality. Same counting formula with
+    conditional integrality. Extends the crossing proof to this single label.
+  candidate_id: c-factor
+- considered_claim_ids:
+  - C-24eeec917b6853519ec48dd939be43a7
+  - C-5c4b7990326a5ca8bdc63f78f9aac8c6
+  - C-0982e7084a6a535da26d981b5342aee3
+  - C-2c7782034d3a55f8a9b2bd60c19b01d2
+  outcome: linked
+  reason: Checks the linear upper or lower implication once the log comparison is
+    given. Checks the linear upper or lower implication once the log comparison is
+    given. The failed strengthening shows exactly why the proof uses multiplicative
+    independence. Both compare scaled states, but this implication has no width restriction.
+  candidate_id: c-gap
+- considered_claim_ids:
+  - C-2d3c9383ee0558518b13c2cee5a0a159
+  - C-fd04339cf5515bc5b32f93237fa8f84e
+  outcome: linked
+  reason: Identifies the mark of each change. Supplies the crossing criterion for
+    the odd remainder.
+  candidate_id: c-joint
+- considered_claim_ids:
+  - C-9220c98473d659248c3420075edb34ae
+  - C-d503fefa28fb59f4aa2e2482e072e0ca
+  outcome: linked
+  reason: The first two formal examples lack the denominator hypothesis. Open paths
+    can have zero remainder at a comparison.
+  candidate_id: c-limits
+- considered_claim_ids:
+  - C-d5588c30fb765680bcca7d8ed576f84c
+  - C-f7a7b99e041657bc8738f8cda5415977
+  outcome: linked
+  reason: Bounds all nested prefixes. Rules out a zero remainder for ternary or odd
+    dyadic pairs.
+  candidate_id: c-packing
+- considered_claim_ids:
+  - C-f319c5b2ab175515a32f3e6c1571515f
+  - C-4c24e4bdeedc515e944bde7d95aa09be
+  - C-fed489ef5db65b21a2926edfb6e8e849
+  - C-25e8e9412fee5d99a698f2cd3ce005fc
+  - C-3505452ab55458409eadff3b6363cfe5
+  - C-59fb2138775b51d9a84222f28872d4e2
+  - C-e027b33978085b4c80628e61d79628fe
+  - C-4c5a0929f8f256ec99440e6c815b5988
+  - C-1e6838b0d8055bf6b3dc15fd9feb87d1
+  outcome: linked
+  reason: Supplies the internal label and definitions. Conditional integer remainder
+    bound for a branch of the forward or backward step. Conditional integer remainder
+    bound for a branch of the forward or backward step. Conditional integer remainder
+    bound for a branch of the forward or backward step. Conditional integer remainder
+    bound for a branch of the forward or backward step. Conditional integer remainder
+    bound for a branch of the forward or backward step. Conditional integer remainder
+    bound for a branch of the forward or backward step. Conditional integer remainder
+    bound for a branch of the forward or backward step. Conditional integer remainder
+    bound for a branch of the forward or backward step.
+  candidate_id: c-prop
+- considered_claim_ids:
+  - C-9220c98473d659248c3420075edb34ae
+  outcome: linked
+  reason: Tests the formula on a rational example.
+  candidate_id: c-rational
+- considered_claim_ids:
+  - C-2d3c9383ee0558518b13c2cee5a0a159
+  - C-6287e20bacc65b918a2981f51503def8
+  outcome: linked
+  reason: Transfers sign changes between the clocks. Reduces each interval to an odd
+    binary hit.
+  candidate_id: c-switch
+- considered_claim_ids:
+  - C-f319c5b2ab175515a32f3e6c1571515f
+  outcome: linked
+  reason: Classifies the excluded boundary of the strict interval.
+  candidate_id: c-zero
+follow_up_gaps: []
+counts:
+  created_claims: 26
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 31
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 00b75fb39f69536365b3732b48b58076b95aacac18d07babaf3c15782f7d2afb
+model_decisions_sha256: 11e4a8c6e65b98c2f35b99d1a1cd8d3ca1e5dd49abc2ac24c4b2cdc67d161cd1
+admission_decisions:
+  claims:
+    c-ce258941a8feb08aaceec63c415505f0:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-b134b58d21631eedf5642b78b0715c80:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-a809b73f8b94539eefd73e1f0e9010d2:
+      action: accept
+      reason: The native replay confirms only this conditional linear check. The control
+        returns a counterexample to strict positivity without logarithmic independence.
+    c-3873d368f8351fe417989f81fd7dd664:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-1005ba35a128c782bfe601f422dee965:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-90c22faefe77dd8e183f2def5d716ec2:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-ea106e36f75588364034f3e1c9f5a391:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-98895cd98595614a5043ef5433103a77:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-af2dd87fd963cde9d190cd5203251cbd:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-5bd1da979b24314cb26afbdfe96c27bb:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-7372bb8e0d5aa1cf0ae6f15cd5bd85bc:
+      action: accept
+      reason: The native replay supports only the stated linear implication. The orbit
+        argument is separate.
+    c-design:
+      action: accept
+      reason: Read the ranking under the five stipulated alternatives. The second
+        model raises the cost of the longest diagnostic.
+    c-gap:
+      action: accept
+      reason: The unshifted window gives the strict upper inequality. Translating
+        every state by one gives a nonnegative lower bound. Equality to zero would
+        give 2^L=3^K with L>0. The arc multiplier bound forces K>0. K=Q would make
+        the remaining arc all even, inconsistent with the interval. See the endpoint
+        calculation.
+    c-zero:
+      action: accept
+      reason: Cycle states are units modulo 3. The a steps are even, so a<P and the
+        two arcs concatenate to one lap.
+    c-prop:
+      action: accept
+      reason: Transport the positive remainder forward while the multiplier is even
+        and back while the preceding odd count allows it. Even preimages double both
+        quantities, including when the power of 3 vanishes. At the two indicated positions
+        the multiplier is pure. Reduce even anchors by their initial halvings.
+    c-align:
+      action: accept
+      reason: Both signs are nonzero. On the common even portions cancellation is
+        exact. When one position has run ahead, its integer difference from the even
+        comparison value updates to R/2 or (3R+1)/2, preserving strict sign. Exchange
+        roles for the other overhang.
+    c-count:
+      action: accept
+      reason: Every ancestor 2^j z_i in the initial halving run with r_i<2^(a_i−j)
+        contributes a contiguous interval of target times. These lengths form an arithmetic
+        progression. The unique reduced odd pair prevents a second count.
+    c-switch:
+      action: accept
+      reason: A positive-to-negative odd crossing gives 0<3r+1<2^a. Conversely, an
+        odd hit staying positive has its new normalized remainder no greater than
+        the previous one, still below 1. A nonpositive new exponent would make that
+        normalized remainder integral. Such hits cannot persist through a whole lap
+        since the shifted odd values form a permutation.
+    c-delay:
+      action: accept
+      reason: While positive its normalized remainder w becomes at most 2^(1−v_i)w.
+        After a surviving drop it is strictly below 1/2, hence at most 1/2−1/d for
+        the new dyadic multiplier d. One more surviving step puts it below 1/4, so
+        3r+1≤4r<d forces the change.
+    c-joint:
+      action: accept
+      reason: The product of scaled odd ratios in each g-column is 1. A positive-to-negative
+        crossing requires 0<3r_i+1<2^a_i, so v_(i+K)<a_i. The shortcut window starting
+        at m_i=t_i therefore contains at least K+2 odd departures. Reverse orientation
+        by complementing the label and exchanging the endpoints.
+    c-example:
+      action: accept
+      reason: The only possible indices are 0 and 5, with a_i=3 and −3. Their marks
+        are 0 and 8 with b_s=1 and −1 respectively. This is a distinction between
+        the specified tests on a word. It gives no new whole-period exclusion.
+    c-chain:
+      action: accept
+      reason: Compose the multipliers from the first state and sort the resulting
+        labels by chronological position. Consecutive differences including the endpoints
+        have positive second coordinate and gap. The integer linear functional is
+        at least one on each. Neighboring upper mediants about P/Q with a common lower
+        parent yield a decomposition attaining the dual bound.
+    c-packing:
+      action: accept
+      reason: A proper prefix gives a relation with multiplier a power of its base
+        and nonzero remainder by the unit property or oddness. The prefixes of one
+        string are nested. The chain bound applies to each such string.
+    c-factor:
+      action: accept
+      reason: The affine identity shows integrality of the signed remainder after
+        clearing any negative exponent of two. At a mixed comparison with nonnegative
+        exponents, the multiplier of the starting value in the cleared difference
+        is a multiple of 2^L−3^K. The denominator is odd, so removing a power of two
+        preserves integrality. These are precisely the steps needed in the three proofs.
+    c-rational:
+      action: accept
+      reason: Exhaust the alphabet, retain the least rotation when unique, reduce
+        each lap numerator, then check the denominator. The direct pair enumeration
+        and the formula agree on the retained word (1,1,2,4,3,4,1,2).
+    c-limits:
+      action: accept
+      reason: The first two diagnostics have no sign discrepancy and fail projected
+        factor divisibility. For open pairs, the starts 1 and 3 merge on the odd clock.
+        The initial checker made both overstrong assumptions. Their failures, corrected
+        conditions and exact enumeration are retained in controls-initial.py, controls-initial.log,
+        controls.py and controls.json.
+  connection_review:
+    c-ce258941a8feb08aaceec63c415505f0:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-b134b58d21631eedf5642b78b0715c80:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-a809b73f8b94539eefd73e1f0e9010d2:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-3873d368f8351fe417989f81fd7dd664:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-1005ba35a128c782bfe601f422dee965:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-90c22faefe77dd8e183f2def5d716ec2:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-ea106e36f75588364034f3e1c9f5a391:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-98895cd98595614a5043ef5433103a77:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-af2dd87fd963cde9d190cd5203251cbd:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-5bd1da979b24314cb26afbdfe96c27bb:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-7372bb8e0d5aa1cf0ae6f15cd5bd85bc:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Independent of any dynamical theorem as a conditional calculation. Shared
+        inputs are visible in the solver request. Application to the proof is reviewed
+        on the corresponding deduction.
+    c-design:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-gap:
+      considered_claim_ids:
+      - c-ce258941a8feb08aaceec63c415505f0
+      - c-b134b58d21631eedf5642b78b0715c80
+      - c-a809b73f8b94539eefd73e1f0e9010d2
+      - C-2c7782034d3a55f8a9b2bd60c19b01d2
+      outcome: linked
+      reason: Checks the linear upper or lower implication once the log comparison
+        is given. Checks the linear upper or lower implication once the log comparison
+        is given. The failed strengthening shows exactly why the proof uses multiplicative
+        independence. Both compare scaled states, but this implication has no width
+        restriction.
+    c-zero:
+      considered_claim_ids:
+      - c-gap
+      outcome: linked
+      reason: Classifies the excluded boundary of the strict interval.
+    c-prop:
+      considered_claim_ids:
+      - c-gap
+      - c-3873d368f8351fe417989f81fd7dd664
+      - c-1005ba35a128c782bfe601f422dee965
+      - c-90c22faefe77dd8e183f2def5d716ec2
+      - c-ea106e36f75588364034f3e1c9f5a391
+      - c-98895cd98595614a5043ef5433103a77
+      - c-af2dd87fd963cde9d190cd5203251cbd
+      - c-5bd1da979b24314cb26afbdfe96c27bb
+      - c-7372bb8e0d5aa1cf0ae6f15cd5bd85bc
+      outcome: linked
+      reason: Supplies the internal label and definitions. Conditional integer remainder
+        bound for a branch of the forward or backward step. Conditional integer remainder
+        bound for a branch of the forward or backward step. Conditional integer remainder
+        bound for a branch of the forward or backward step. Conditional integer remainder
+        bound for a branch of the forward or backward step. Conditional integer remainder
+        bound for a branch of the forward or backward step. Conditional integer remainder
+        bound for a branch of the forward or backward step. Conditional integer remainder
+        bound for a branch of the forward or backward step. Conditional integer remainder
+        bound for a branch of the forward or backward step.
+    c-align:
+      considered_claim_ids:
+      - c-prop
+      outcome: linked
+      reason: Uses the same remainder transport with arbitrary sign.
+    c-count:
+      considered_claim_ids:
+      - c-prop
+      outcome: linked
+      reason: Supplies all target times and the odd representative.
+    c-switch:
+      considered_claim_ids:
+      - c-align
+      - c-prop
+      outcome: linked
+      reason: Transfers sign changes between the clocks. Reduces each interval to
+        an odd binary hit.
+    c-delay:
+      considered_claim_ids:
+      - c-switch
+      outcome: linked
+      reason: Uses persistence through each surviving step.
+    c-joint:
+      considered_claim_ids:
+      - c-align
+      - c-switch
+      outcome: linked
+      reason: Identifies the mark of each change. Supplies the crossing criterion
+        for the odd remainder.
+    c-example:
+      considered_claim_ids:
+      - c-joint
+      outcome: linked
+      reason: Defines the simultaneous criterion that fails for this word.
+    c-chain:
+      considered_claim_ids:
+      - c-gap
+      outcome: linked
+      reason: Each intervening hit supplies an internal label and a complementary
+        positive gap.
+    c-packing:
+      considered_claim_ids:
+      - c-chain
+      - c-zero
+      outcome: linked
+      reason: Bounds all nested prefixes. Rules out a zero remainder for ternary or
+        odd dyadic pairs.
+    c-factor:
+      considered_claim_ids:
+      - c-align
+      - c-count
+      - c-joint
+      outcome: linked
+      reason: Extends the proof using conditional integrality. Same counting formula
+        with conditional integrality. Extends the crossing proof to this single label.
+    c-rational:
+      considered_claim_ids:
+      - c-factor
+      outcome: linked
+      reason: Tests the formula on a rational example.
+    c-limits:
+      considered_claim_ids:
+      - c-factor
+      - c-delay
+      outcome: linked
+      reason: The first two formal examples lack the denominator hypothesis. Open
+        paths can have zero remainder at a comparison.
+  follow_up_gaps: []
+edition: 1

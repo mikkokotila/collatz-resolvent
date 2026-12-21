@@ -1,0 +1,35 @@
+id: C-24eeec917b6853519ec48dd939be43a7
+class: derived_inference
+statement: Milfoil solver evaluation under If 0 ≤ left,right ≤ full and right ≤ gap
+  < left, then gap < full. reported strictupper z3=supported.
+uncertainty: medium
+evidence_ids:
+- E-8c405ddafc305bd9af2cffb63bda4fa7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - If 0 ≤ left,right ≤ full and right ≤ gap < left, then gap < full.
+    observed: {}
+  outcome:
+    name: Milfoil solver evaluation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: strictupper z3=supported
+  provenance:
+    evidence_ids:
+    - E-8c405ddafc305bd9af2cffb63bda4fa7
+    source_ids:
+    - S-98094004796e531bb6ff9a992c06aa25
+    derivation:
+      kind: calculated
+      method: Milfoil solver evaluation
+      inputs:
+      - strictupper = If 0 ≤ left,right ≤ full and right ≤ gap < left, then gap <
+        full.
+edition:
+  submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+  number: 1

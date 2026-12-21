@@ -1,0 +1,2339 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-b99144f7ab32df9db4ea8a87949ae049",
+  "edition": {
+    "number": 1,
+    "replaces_sha256": null
+  },
+  "input_method": "source_material",
+  "created_at": "2026-12-21T08:17:29.879070+00:00",
+  "researcher": "Codex",
+  "title": "Universal cycle exclusion | where single-cycle tests stop",
+  "scope": "A positive least shortcut cycle other than the one through 1, with P shortcut steps, Q odd departures, minimum M and maximum odd value B.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Source-level consequences only. No replication of external number-theoretic estimates or computational certifications. The ten-route reading note is contextual. No priority claim."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Finite prefix descent and the large-height logarithm estimate give concrete necessary conditions. Period census and paired scans each leave a single broad cycle possible under their stated conclusions.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Source-level consequences only. No replication of external number-theoretic estimates or computational certifications. The ten-route reading note is contextual. No priority claim."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "title": "Milfoil investigation on 19 texts",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.review_plan, models equal and length",
+      "excerpt": "Two hypothetical cost models with the same prior and likelihood table. Both leave all six reviews in scope.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Consequences for one cycle",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.note, routes 3 to 5 and 8 to 10",
+      "excerpt": "Only implications are drawn. Each count, height, prefix and scale has its own domain.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-bls",
+      "kind": "publication",
+      "title": "Симметризованные многочлены в задаче оценки меры иррациональности числа ln 3",
+      "uri": "https://www.mathnet.ru/rus/cheb619",
+      "date": null,
+      "locator": "Theorem 1, p. 18, text SHA256 33e23aebd071d8f14eab3af4408daded80121457b5b41c07a3f411fc9c97f8ab",
+      "excerpt": "Paraphrase. The integer logarithmic form has an inverse power lower bound at height at least H0.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-r421",
+      "kind": "publication",
+      "title": "Strict descent at the first Collatz coefficient crossing through 146 rises (Version 1)",
+      "uri": "https://rstation.ai/problems/collatz/papers/421/v1",
+      "date": null,
+      "locator": "Opening theorem and proof of (1), text SHA256 9f5b072551e4e837df96903222900b83adf7f6ec22e54eb8cc2bdf6e6c3aa19e",
+      "excerpt": "Paraphrase. Conditional descent up to 146 rises on the first coefficient crossing.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-hong",
+      "kind": "publication",
+      "title": "How Many Least Periods Can Collatz Cycles Have? v1",
+      "uri": "https://hexagonmath.org/pdf/2612.04978v1",
+      "date": null,
+      "locator": "Abstract, introduction and last paragraph before references, text SHA256 f70af59ac9818d915499e4a8a4ef7059352f3243d7d04036b4a64d6aed4ac8cb",
+      "excerpt": "Paraphrase. A sublinear count of distinct least shortcut periods in intervals.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-younso",
+      "kind": "publication",
+      "title": "Two finite scans for extremal halving rates of rounded Collatz paths v1",
+      "uri": "https://hexagonmath.org/pdf/2612.02581v1",
+      "date": null,
+      "locator": "Cycle consequence of Theorem 2, text SHA256 cbe792a1e16e83af3dde9827c6065fa565e6199ac34ce8554d7708bafec51140",
+      "excerpt": "Paraphrase. The simultaneous comparison is stated on a half-open interval of scales.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "The Milfoil responses rank the six probes under both specified cost models. This ranks coverage of an unidentified text only.",
+      "source_ids": [
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "Hypothetical design weights only. No probability of truth or of an orbit event."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-height",
+      "kind": "derivation",
+      "summary": "Set (h1,h2,h)=(P,−Q,0). Height equals P. Multiplying the positive step ratios and taking logs gives P ln 2 − Q ln 3 equal to the sum over odd x of ln(1+1/(3x)), strictly below Q/(3M). Substitute the lower bound.",
+      "source_ids": [
+        "s-bls",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Source-level consequences only. No replication of external number-theoretic estimates or computational certifications. The ten-route reading note is contextual. No priority claim."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-rises",
+      "kind": "derivation",
+      "summary": "The coefficient 3^Q/2^P over the entire lap is below one by the positive affine offset. A first crossing therefore occurs within one lap. Descent there with at most 146 rises would violate minimality.",
+      "source_ids": [
+        "s-r421",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Source-level consequences only. No replication of external number-theoretic estimates or computational certifications. The ten-route reading note is contextual. No priority claim."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-singleton",
+      "kind": "derivation",
+      "summary": "For N ≥ 1, adjoining one length increases the count in each N-length interval by at most 1 ≤ N^0.668. No existence of a cycle at that length follows.",
+      "source_ids": [
+        "s-hong",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Source-level consequences only. No replication of external number-theoretic estimates or computational certifications. The ten-route reading note is contextual. No priority claim."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-width",
+      "kind": "derivation",
+      "summary": "The even integer 2M works if B < 8M. Otherwise no integer satisfies B/4 < L ≤ 2M. This addresses only that consequence.",
+      "source_ids": [
+        "s-younso",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Source-level consequences only. No replication of external number-theoretic estimates or computational certifications. The ten-route reading note is contextual. No priority claim."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-design",
+      "statement": "For the 19-text topic design, crossings and logs tie at 1.16354 bits per equal-cost review to five decimal places. Crossings leads at 1.52848 bits per 100 kB when cost follows text size.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A positive least shortcut cycle other than the one through 1, with P shortcut steps, Q odd departures, minimum M and maximum odd value B.",
+              "Uniform prior on supplied texts, exact identification inside a topic and a single outside response."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Cost sensitivity of literature ordering"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the 19-text topic design, crossings and logs tie at 1.16354 bits per equal-cost review to five decimal places. Crossings leads at 1.52848 bits per 100 kB when cost follows text size."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Cost sensitivity of literature ordering",
+            "inputs": [
+              "Uniform prior on supplied texts, exact identification inside a topic and a single outside response."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-height",
+      "statement": "Assuming Bondareva, Luchin and Salikhov (2018), theorem 1, a positive Collatz cycle with P shortcut steps, Q odd departures and minimum M satisfies M < (Q/3)P^4.116201 for P at least the theorem’s threshold H0.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-height"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A positive least shortcut cycle other than the one through 1, with P shortcut steps, Q odd departures, minimum M and maximum odd value B.",
+              "P ≥ H0. No numerical onset inferred."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Logarithmic height bound"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assuming Bondareva, Luchin and Salikhov (2018), theorem 1, a positive Collatz cycle with P shortcut steps, Q odd departures and minimum M satisfies M < (Q/3)P^4.116201 for P at least the theorem’s threshold H0."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-height"
+          ],
+          "source_ids": [
+            "s-bls",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Logarithmic height bound",
+            "inputs": [
+              "P ≥ H0. No numerical onset inferred."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-rises",
+      "statement": "Under the hypotheses and imported estimates of paper 421 v1, the prefix through the first strict coefficient crossing from a nontrivial positive cycle minimum contains at least 147 rises.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rises"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A positive least shortcut cycle other than the one through 1, with P shortcut steps, Q odd departures, minimum M and maximum odd value B.",
+              "Use the shortcut clock and paper 421’s definition of a rise."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Rises on the first crossing from a cycle minimum"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under the hypotheses and imported estimates of paper 421 v1, the prefix through the first strict coefficient crossing from a nontrivial positive cycle minimum contains at least 147 rises."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-rises"
+          ],
+          "source_ids": [
+            "s-r421",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Rises on the first crossing from a cycle minimum",
+            "inputs": [
+              "Use the shortcut clock and paper 421’s definition of a rise."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-singleton",
+      "statement": "Hong’s interval bound O(N^0.668) on distinct least shortcut periods, in isolation, does not exclude any prescribed single additional length.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-singleton"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A positive least shortcut cycle other than the one through 1, with P shortcut steps, Q odd departures, minimum M and maximum odd value B.",
+              "Only the interval bound is used."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Period-count quantifier"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Hong’s interval bound O(N^0.668) on distinct least shortcut periods, in isolation, does not exclude any prescribed single additional length."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-singleton"
+          ],
+          "source_ids": [
+            "s-hong",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Period-count quantifier",
+            "inputs": [
+              "Only the interval bound is used."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-width",
+      "statement": "The scale condition in Younso’s cycle consequence admits an integer L precisely when the maximum odd value B is less than eight times the cycle minimum M.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-width"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A positive least shortcut cycle other than the one through 1, with P shortcut steps, Q odd departures, minimum M and maximum odd value B.",
+              "B and M taken over the same hypothetical positive cycle."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Scale obstruction"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The scale condition in Younso’s cycle consequence admits an integer L precisely when the maximum odd value B is less than eight times the cycle minimum M."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-width"
+          ],
+          "source_ids": [
+            "s-younso",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Scale obstruction",
+            "inputs": [
+              "B and M taken over the same hypothetical positive cycle."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "What restrictions relate two states of one cycle at every width, including coprime lengths with no smaller positive logarithmic gap?",
+      "claim_ids": [
+        "c-height",
+        "c-rises",
+        "c-singleton",
+        "c-width"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Finite prefix descent and the large-height logarithm estimate give concrete necessary conditions. Period census and paired scans each leave a single broad cycle possible under their stated conclusions.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "What restrictions relate two states of one cycle at every width, including coprime lengths with no smaller positive logarithmic gap?"
+    ]
+  },
+  "method_metadata": {
+    "review_plan": {
+      "parent": "55b9ade8fda6fd97b6e6566f728d5d00abd23e74",
+      "focus": "42f014033477111d210841d69bc006b1ba02e75a",
+      "questions": {
+        "origins": [
+          "0309224 2111.02635",
+          "What does the historical record date about the positive integer cycle question? Trace the distinction of Collatz’s permutation from the ordinary map, the first printed cycle questions, the Davison and Steiner single-rise equation and the Böhm–Sontacchi condition. Keep oral report, conference and print dates distinct. Use only the historical evidence of these two retrospective sources."
+        ],
+        "logs": [
+          "soviet feld1 feldman bls",
+          "Which lower bounds for |P ln 2 − Q ln 3| can these original Russian sources support for a putative positive cycle? Separate Soviet papers from the later special estimate. Preserve height, coefficient field, effective or sufficiently-large quantifiers and endpoints. Distinguish specializing the forms from any assertion by their authors about Collatz. Do not recover illegible constants by guessing."
+        ],
+        "census": [
+          "hong cancel r245",
+          "Can a statement on how many least periods occur, cancellation among random cyclic words, or limiting divisibility by a fixed divisor rule out a single integral nontrivial Collatz cycle? Trace the quantifiers, what is uniform, and the precise unproved transition to a word against its entire denominator. Distinguish counting cycles and excluding an individual period."
+        ],
+        "crossings": [
+          "r252 r253 r250 younso",
+          "Which exact sign, divisibility and comparison constraints on a single nontrivial integer Collatz cycle are uniform over all cycle widths and coprimalities? Determine which ones require a proper common divisor of period and odd weight, few mismatches, or a nonempty interval of scales. Isolate the local lemma that may be useful without these hypotheses."
+        ],
+        "minima": [
+          "r206 r247 r421",
+          "What do finite bounds on local minima and the first coefficient crossing imply for a hypothetical nontrivial positive Collatz cycle with arbitrarily many rises? Separate cycle and prefix results, their exact clocks, external dependencies and what fails when there is no bound on rises."
+        ],
+        "basins": [
+          "1909.03562 pred r347",
+          "For a fixed nontrivial positive Collatz cycle, what conditional constraints follow by comparing the stated first-passage, fixed-target density and fast predecessor results? Distinguish growing cutoffs, target-dependent constants, first visit clocks and repeated laps. Where would one need a new uniform estimate?"
+        ]
+      },
+      "models": {
+        "equal": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "prior": {
+              "0309224": 0.05263157894736842,
+              "2111.02635": 0.05263157894736842,
+              "soviet": 0.05263157894736842,
+              "feld1": 0.05263157894736842,
+              "feldman": 0.05263157894736842,
+              "bls": 0.05263157894736842,
+              "hong": 0.05263157894736842,
+              "cancel": 0.05263157894736842,
+              "r245": 0.05263157894736842,
+              "r252": 0.05263157894736842,
+              "r253": 0.05263157894736842,
+              "r250": 0.05263157894736842,
+              "younso": 0.05263157894736842,
+              "r206": 0.05263157894736842,
+              "r247": 0.05263157894736842,
+              "r421": 0.05263157894736842,
+              "1909.03562": 0.05263157894736842,
+              "pred": 0.05263157894736842,
+              "r347": 0.05263157894736842
+            },
+            "cost_unit": "review",
+            "tests": {
+              "origins": {
+                "cost": 1,
+                "likelihoods": {
+                  "0309224": {
+                    "0309224": 1,
+                    "2111.02635": 0,
+                    "outside": 0
+                  },
+                  "2111.02635": {
+                    "0309224": 0,
+                    "2111.02635": 1,
+                    "outside": 0
+                  },
+                  "soviet": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "logs": {
+                "cost": 1,
+                "likelihoods": {
+                  "0309224": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "soviet": 1,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 0
+                  },
+                  "feld1": {
+                    "soviet": 0,
+                    "feld1": 1,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 0
+                  },
+                  "feldman": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 1,
+                    "bls": 0,
+                    "outside": 0
+                  },
+                  "bls": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 1,
+                    "outside": 0
+                  },
+                  "hong": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "census": {
+                "cost": 1,
+                "likelihoods": {
+                  "0309224": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "hong": 1,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 0
+                  },
+                  "cancel": {
+                    "hong": 0,
+                    "cancel": 1,
+                    "r245": 0,
+                    "outside": 0
+                  },
+                  "r245": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 1,
+                    "outside": 0
+                  },
+                  "r252": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "crossings": {
+                "cost": 1,
+                "likelihoods": {
+                  "0309224": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "r252": 1,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 0
+                  },
+                  "r253": {
+                    "r252": 0,
+                    "r253": 1,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 0
+                  },
+                  "r250": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 1,
+                    "younso": 0,
+                    "outside": 0
+                  },
+                  "younso": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 1,
+                    "outside": 0
+                  },
+                  "r206": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "minima": {
+                "cost": 1,
+                "likelihoods": {
+                  "0309224": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "r206": 1,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 0
+                  },
+                  "r247": {
+                    "r206": 0,
+                    "r247": 1,
+                    "r421": 0,
+                    "outside": 0
+                  },
+                  "r421": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 1,
+                    "outside": 0
+                  },
+                  "1909.03562": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "basins": {
+                "cost": 1,
+                "likelihoods": {
+                  "0309224": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "1909.03562": 1,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 0
+                  },
+                  "pred": {
+                    "1909.03562": 0,
+                    "pred": 1,
+                    "r347": 0,
+                    "outside": 0
+                  },
+                  "r347": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 1,
+                    "outside": 0
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "0309224": 0.05263157894736842,
+                "2111.02635": 0.05263157894736842,
+                "soviet": 0.05263157894736842,
+                "feld1": 0.05263157894736842,
+                "feldman": 0.05263157894736842,
+                "bls": 0.05263157894736842,
+                "hong": 0.05263157894736842,
+                "cancel": 0.05263157894736842,
+                "r245": 0.05263157894736842,
+                "r252": 0.05263157894736842,
+                "r253": 0.05263157894736842,
+                "r250": 0.05263157894736842,
+                "younso": 0.05263157894736842,
+                "r206": 0.05263157894736842,
+                "r247": 0.05263157894736842,
+                "r421": 0.05263157894736842,
+                "1909.03562": 0.05263157894736842,
+                "pred": 0.05263157894736842,
+                "r347": 0.05263157894736842
+              },
+              "posterior": {
+                "0309224": 0.05263157894736842,
+                "2111.02635": 0.05263157894736842,
+                "soviet": 0.05263157894736842,
+                "feld1": 0.05263157894736842,
+                "feldman": 0.05263157894736842,
+                "bls": 0.05263157894736842,
+                "hong": 0.05263157894736842,
+                "cancel": 0.05263157894736842,
+                "r245": 0.05263157894736842,
+                "r252": 0.05263157894736842,
+                "r253": 0.05263157894736842,
+                "r250": 0.05263157894736842,
+                "younso": 0.05263157894736842,
+                "r206": 0.05263157894736842,
+                "r247": 0.05263157894736842,
+                "r421": 0.05263157894736842,
+                "1909.03562": 0.05263157894736842,
+                "pred": 0.05263157894736842,
+                "r347": 0.05263157894736842
+              },
+              "conflict": null,
+              "entropy_bits": 4.247927513443585,
+              "cost_unit": "review",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "logs",
+                  "cost": 1.0,
+                  "forecast": {
+                    "soviet": 0.05263157894736842,
+                    "feld1": 0.05263157894736842,
+                    "feldman": 0.05263157894736842,
+                    "bls": 0.05263157894736842,
+                    "outside": 0.7894736842105263
+                  },
+                  "expected_bits": 1.1635402011210703,
+                  "bits_per_cost": 1.1635402011210703
+                },
+                {
+                  "test": "crossings",
+                  "cost": 1.0,
+                  "forecast": {
+                    "r252": 0.05263157894736842,
+                    "r253": 0.05263157894736842,
+                    "r250": 0.05263157894736842,
+                    "younso": 0.05263157894736842,
+                    "outside": 0.7894736842105263
+                  },
+                  "expected_bits": 1.1635402011210703,
+                  "bits_per_cost": 1.1635402011210703
+                },
+                {
+                  "test": "census",
+                  "cost": 1.0,
+                  "forecast": {
+                    "hong": 0.05263157894736842,
+                    "cancel": 0.05263157894736842,
+                    "r245": 0.05263157894736842,
+                    "outside": 0.8421052631578947
+                  },
+                  "expected_bits": 0.8795064608120062,
+                  "bits_per_cost": 0.8795064608120062
+                },
+                {
+                  "test": "minima",
+                  "cost": 1.0,
+                  "forecast": {
+                    "r206": 0.05263157894736842,
+                    "r247": 0.05263157894736842,
+                    "r421": 0.05263157894736842,
+                    "outside": 0.8421052631578947
+                  },
+                  "expected_bits": 0.8795064608120062,
+                  "bits_per_cost": 0.8795064608120062
+                },
+                {
+                  "test": "basins",
+                  "cost": 1.0,
+                  "forecast": {
+                    "1909.03562": 0.05263157894736842,
+                    "pred": 0.05263157894736842,
+                    "r347": 0.05263157894736842,
+                    "outside": 0.8421052631578947
+                  },
+                  "expected_bits": 0.8795064608120062,
+                  "bits_per_cost": 0.8795064608120062
+                },
+                {
+                  "test": "origins",
+                  "cost": 1.0,
+                  "forecast": {
+                    "0309224": 0.05263157894736842,
+                    "2111.02635": 0.05263157894736842,
+                    "outside": 0.894736842105263
+                  },
+                  "expected_bits": 0.5907239186406502,
+                  "bits_per_cost": 0.5907239186406502
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        },
+        "length": {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "prior": {
+              "0309224": 0.05263157894736842,
+              "2111.02635": 0.05263157894736842,
+              "soviet": 0.05263157894736842,
+              "feld1": 0.05263157894736842,
+              "feldman": 0.05263157894736842,
+              "bls": 0.05263157894736842,
+              "hong": 0.05263157894736842,
+              "cancel": 0.05263157894736842,
+              "r245": 0.05263157894736842,
+              "r252": 0.05263157894736842,
+              "r253": 0.05263157894736842,
+              "r250": 0.05263157894736842,
+              "younso": 0.05263157894736842,
+              "r206": 0.05263157894736842,
+              "r247": 0.05263157894736842,
+              "r421": 0.05263157894736842,
+              "1909.03562": 0.05263157894736842,
+              "pred": 0.05263157894736842,
+              "r347": 0.05263157894736842
+            },
+            "cost_unit": "100 kB",
+            "tests": {
+              "origins": {
+                "cost": 3.79658,
+                "likelihoods": {
+                  "0309224": {
+                    "0309224": 1,
+                    "2111.02635": 0,
+                    "outside": 0
+                  },
+                  "2111.02635": {
+                    "0309224": 0,
+                    "2111.02635": 1,
+                    "outside": 0
+                  },
+                  "soviet": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "0309224": 0,
+                    "2111.02635": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "logs": {
+                "cost": 2.32884,
+                "likelihoods": {
+                  "0309224": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "soviet": 1,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 0
+                  },
+                  "feld1": {
+                    "soviet": 0,
+                    "feld1": 1,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 0
+                  },
+                  "feldman": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 1,
+                    "bls": 0,
+                    "outside": 0
+                  },
+                  "bls": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 1,
+                    "outside": 0
+                  },
+                  "hong": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "soviet": 0,
+                    "feld1": 0,
+                    "feldman": 0,
+                    "bls": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "census": {
+                "cost": 1.69478,
+                "likelihoods": {
+                  "0309224": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "hong": 1,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 0
+                  },
+                  "cancel": {
+                    "hong": 0,
+                    "cancel": 1,
+                    "r245": 0,
+                    "outside": 0
+                  },
+                  "r245": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 1,
+                    "outside": 0
+                  },
+                  "r252": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "hong": 0,
+                    "cancel": 0,
+                    "r245": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "crossings": {
+                "cost": 0.76124,
+                "likelihoods": {
+                  "0309224": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "r252": 1,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 0
+                  },
+                  "r253": {
+                    "r252": 0,
+                    "r253": 1,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 0
+                  },
+                  "r250": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 1,
+                    "younso": 0,
+                    "outside": 0
+                  },
+                  "younso": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 1,
+                    "outside": 0
+                  },
+                  "r206": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "r252": 0,
+                    "r253": 0,
+                    "r250": 0,
+                    "younso": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "minima": {
+                "cost": 0.79378,
+                "likelihoods": {
+                  "0309224": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "r206": 1,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 0
+                  },
+                  "r247": {
+                    "r206": 0,
+                    "r247": 1,
+                    "r421": 0,
+                    "outside": 0
+                  },
+                  "r421": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 1,
+                    "outside": 0
+                  },
+                  "1909.03562": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "pred": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  },
+                  "r347": {
+                    "r206": 0,
+                    "r247": 0,
+                    "r421": 0,
+                    "outside": 1
+                  }
+                }
+              },
+              "basins": {
+                "cost": 5.66218,
+                "likelihoods": {
+                  "0309224": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "2111.02635": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "soviet": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "feld1": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "feldman": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "bls": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "hong": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "cancel": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r245": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r252": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r253": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r250": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "younso": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r206": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r247": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "r421": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 1
+                  },
+                  "1909.03562": {
+                    "1909.03562": 1,
+                    "pred": 0,
+                    "r347": 0,
+                    "outside": 0
+                  },
+                  "pred": {
+                    "1909.03562": 0,
+                    "pred": 1,
+                    "r347": 0,
+                    "outside": 0
+                  },
+                  "r347": {
+                    "1909.03562": 0,
+                    "pred": 0,
+                    "r347": 1,
+                    "outside": 0
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "0309224": 0.05263157894736842,
+                "2111.02635": 0.05263157894736842,
+                "soviet": 0.05263157894736842,
+                "feld1": 0.05263157894736842,
+                "feldman": 0.05263157894736842,
+                "bls": 0.05263157894736842,
+                "hong": 0.05263157894736842,
+                "cancel": 0.05263157894736842,
+                "r245": 0.05263157894736842,
+                "r252": 0.05263157894736842,
+                "r253": 0.05263157894736842,
+                "r250": 0.05263157894736842,
+                "younso": 0.05263157894736842,
+                "r206": 0.05263157894736842,
+                "r247": 0.05263157894736842,
+                "r421": 0.05263157894736842,
+                "1909.03562": 0.05263157894736842,
+                "pred": 0.05263157894736842,
+                "r347": 0.05263157894736842
+              },
+              "posterior": {
+                "0309224": 0.05263157894736842,
+                "2111.02635": 0.05263157894736842,
+                "soviet": 0.05263157894736842,
+                "feld1": 0.05263157894736842,
+                "feldman": 0.05263157894736842,
+                "bls": 0.05263157894736842,
+                "hong": 0.05263157894736842,
+                "cancel": 0.05263157894736842,
+                "r245": 0.05263157894736842,
+                "r252": 0.05263157894736842,
+                "r253": 0.05263157894736842,
+                "r250": 0.05263157894736842,
+                "younso": 0.05263157894736842,
+                "r206": 0.05263157894736842,
+                "r247": 0.05263157894736842,
+                "r421": 0.05263157894736842,
+                "1909.03562": 0.05263157894736842,
+                "pred": 0.05263157894736842,
+                "r347": 0.05263157894736842
+              },
+              "conflict": null,
+              "entropy_bits": 4.247927513443585,
+              "cost_unit": "100 kB",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "crossings",
+                  "cost": 0.76124,
+                  "forecast": {
+                    "r252": 0.05263157894736842,
+                    "r253": 0.05263157894736842,
+                    "r250": 0.05263157894736842,
+                    "younso": 0.05263157894736842,
+                    "outside": 0.7894736842105263
+                  },
+                  "expected_bits": 1.1635402011210703,
+                  "bits_per_cost": 1.5284801128698837
+                },
+                {
+                  "test": "minima",
+                  "cost": 0.79378,
+                  "forecast": {
+                    "r206": 0.05263157894736842,
+                    "r247": 0.05263157894736842,
+                    "r421": 0.05263157894736842,
+                    "outside": 0.8421052631578947
+                  },
+                  "expected_bits": 0.8795064608120062,
+                  "bits_per_cost": 1.1079977585880296
+                },
+                {
+                  "test": "census",
+                  "cost": 1.69478,
+                  "forecast": {
+                    "hong": 0.05263157894736842,
+                    "cancel": 0.05263157894736842,
+                    "r245": 0.05263157894736842,
+                    "outside": 0.8421052631578947
+                  },
+                  "expected_bits": 0.8795064608120062,
+                  "bits_per_cost": 0.5189502241069675
+                },
+                {
+                  "test": "logs",
+                  "cost": 2.32884,
+                  "forecast": {
+                    "soviet": 0.05263157894736842,
+                    "feld1": 0.05263157894736842,
+                    "feldman": 0.05263157894736842,
+                    "bls": 0.05263157894736842,
+                    "outside": 0.7894736842105263
+                  },
+                  "expected_bits": 1.1635402011210703,
+                  "bits_per_cost": 0.4996222158332347
+                },
+                {
+                  "test": "origins",
+                  "cost": 3.79658,
+                  "forecast": {
+                    "0309224": 0.05263157894736842,
+                    "2111.02635": 0.05263157894736842,
+                    "outside": 0.894736842105263
+                  },
+                  "expected_bits": 0.5907239186406502,
+                  "bits_per_cost": 0.15559369712758594
+                },
+                {
+                  "test": "basins",
+                  "cost": 5.66218,
+                  "forecast": {
+                    "1909.03562": 0.05263157894736842,
+                    "pred": 0.05263157894736842,
+                    "r347": 0.05263157894736842,
+                    "outside": 0.8421052631578947
+                  },
+                  "expected_bits": 0.8795064608120062,
+                  "bits_per_cost": 0.1553300073137919
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        }
+      },
+      "sources": {
+        "0309224": {
+          "sha256": "b3f54d53afd0324af3168adc53410b7aed635061b06aecc1beadbb25f13e98af",
+          "title": "The 3x+1 problem: An annotated bibliography (1963–1999)",
+          "bytes": 285372
+        },
+        "2111.02635": {
+          "sha256": "e1cb95f1b44bab093f632a832e5f19161a062c508fb9f2f0001411b9e8e8e339",
+          "title": "The 3x + 1 Problem: An Overview",
+          "bytes": 94286
+        },
+        "soviet": {
+          "sha256": "abc2796bd06e2a102bfa227bcfb6239bdaf9e630fd70ba33973545e2a5fe009c",
+          "title": "О приближении алгебраическими числами отношения логарифмов двух алгебраических чисел",
+          "bytes": 80976
+        },
+        "feld1": {
+          "sha256": "e5397570f291f995dce939188ae9668d20155fb9391d5154332a851b856cd371",
+          "title": "Оценка линейной формы от логарифмов алгебраических чисел",
+          "bytes": 56867
+        },
+        "feldman": {
+          "sha256": "dc7716fd1ced49ebc585431a54cee0e5d9e808f7f512a2b187e1f6531e955ee3",
+          "title": "Улучшение оценки линейной формы от логарифмов алгебраических чисел",
+          "bytes": 50869
+        },
+        "bls": {
+          "sha256": "33e23aebd071d8f14eab3af4408daded80121457b5b41c07a3f411fc9c97f8ab",
+          "title": "Симметризованные многочлены в задаче оценки меры иррациональности числа ln 3",
+          "bytes": 44172
+        },
+        "hong": {
+          "sha256": "f70af59ac9818d915499e4a8a4ef7059352f3243d7d04036b4a64d6aed4ac8cb",
+          "title": "How Many Least Periods Can Collatz Cycles Have? v1",
+          "bytes": 25150
+        },
+        "cancel": {
+          "sha256": "fa001fb76eb0cdf8ed22a65b0579a9af2e0e24cfd01dd58c55757e00d36ff8c8",
+          "title": "Collatz Cycles Cancel at Random. A Sharp Census for 3x + b v1",
+          "bytes": 111746
+        },
+        "r245": {
+          "sha256": "61d0199a43ce41cbada1ccccbd34a20a447ccc01caa1fdc169a6a7be83ea6ec4",
+          "title": "Collatz cycle numerators modulo a fixed divisor: a Lean-verified zero-residue asymptotic, Syracuse compositions and the relation-lattice trace (Version 3)",
+          "bytes": 32582
+        },
+        "r252": {
+          "sha256": "f1f153d9f577b80f9b7a72a8d6052a93831adfeab98512672efe642bec5b9f31",
+          "title": "A window condition that excludes Collatz cycles (Version 2)",
+          "bytes": 17261
+        },
+        "r253": {
+          "sha256": "550123b051e3fc7044623fde534e8cd8d6ed173214bce2dc6e1f9623fff8f072",
+          "title": "Oriented crossings: Collatz cycle words need consecutive low and high windows (Version 1)",
+          "bytes": 31483
+        },
+        "r250": {
+          "sha256": "6e2fdb51482f0c656467c7057f5ed1d4db85087f63ac43ee50c8346e49a6ed7b",
+          "title": "No Collatz cycle has exactly four mismatches with its half-period rotation (Version 2)",
+          "bytes": 14050
+        },
+        "younso": {
+          "sha256": "cbe792a1e16e83af3dde9827c6065fa565e6199ac34ce8554d7708bafec51140",
+          "title": "Two finite scans for extremal halving rates of rounded Collatz paths v1",
+          "bytes": 13330
+        },
+        "r206": {
+          "sha256": "d6ab8593d1e72e7c30b5822b179daec37de130a565a4ee0b3e98c6a7bf26b3ab",
+          "title": "No Collatz cycles with at most 166 local minima: extending the chain-of-minima computation (Version 1)",
+          "bytes": 38949
+        },
+        "r247": {
+          "sha256": "09962d9391a823ef9a6b3e8a8e3edc982bcb54c3346faa37b0d009ab71052e05",
+          "title": "No Collatz cycles with at most 168 local minima (Version 1)",
+          "bytes": 30399
+        },
+        "r421": {
+          "sha256": "9f5b072551e4e837df96903222900b83adf7f6ec22e54eb8cc2bdf6e6c3aa19e",
+          "title": "Strict descent at the first Collatz coefficient crossing through 146 rises (Version 1)",
+          "bytes": 10030
+        },
+        "1909.03562": {
+          "sha256": "0e7eb393c6fd9a564f3fa22c8e4432288a73a789f6867ca2f9432681a05d1394",
+          "title": "Almost all orbits of the Collatz map attain almost bounded values",
+          "bytes": 190482
+        },
+        "pred": {
+          "sha256": "6a34013cb416513e5803c53234115f8ac2e990dbcd0c152a99cf9e56e50de84c",
+          "title": "Explicit positive lower density for the Collatz conjecture v2",
+          "bytes": 350723
+        },
+        "r347": {
+          "sha256": "cd1945ca19aef1eccf193e7dcbd61070bbde3b7ea3661c077a63c95977990a2b",
+          "title": "Upper Bellman bounds for fast Syracuse predecessors and a puncture-resistant cycle obstruction (Version 1)",
+          "bytes": 25013
+        }
+      },
+      "scope": "One coordinated literature review, six bounded corpora. All are required. Compare search order only. No independence or correctness claim from rankings.",
+      "design": "A hidden unit of attention is one of 19 supplied full texts. A probe identifies the exact text if it belongs to its corpus and returns outside otherwise. Outcomes encode topic coverage, not truth. Use one unit per review and repeat using full text bytes as a reading-cost proxy. No posterior is inferred from results."
+    },
+    "milfoil_engine": "autonomio/milfoil 2387febf61e69c26827e786b37a763956517c196",
+    "queries": [
+      "Q-7f10dbf4d70453f880e5c3ff1e9f9ba2",
+      "Q-6a9ff967287b542fba001dfa5ac226bf"
+    ],
+    "parent_context": [
+      "C-2de5cdd0ef69578d806b03a79c1539a9"
+    ],
+    "context_scope": "Parent identifiers are historical pointers. No import of a parent theorem into these implications.",
+    "note": "# Can a single positive Collatz cycle survive?\n\n21 December 2026 · Research notes on universal exclusion\n\nConsider the shortcut map $T(x)=x/2$ for even $x$ and $T(x)=(3x+1)/2$ for odd $x$. A least cycle has $P$ shortcut steps, $Q$ odd departures, minimum $M$ and greatest odd entry $B$. Exclude the cycle through 1. We seek a contradiction for **one** cycle, with no bound on $P,Q,B/M$ or the number of rises. Divergence is a separate question.\n\n## What was recorded first?\n\n[Lagarias’s bibliography](https://arxiv.org/abs/math/0309224), introduction and entries 16, 26, 46–48, 53 and 158, and his [overview](https://arxiv.org/abs/2111.02635) are retrospective accounts. The 1930s permutation problem and the familiar positive iteration have different maps. The 1952 connection to Hasse is a recollection. Lagarias identifies Coxeter’s 1970 lecture printed in *Vinculum* 8 (1971), pp. 4–7, as an early printed statement. [HAKMEM, item 133](https://plover.com/~mjd/misc/hbaker-archive/hakmem/flows.html) (1972) asks about cycles on all integers and separately asks about escape. Its negative cycles do not concern the present assertion.\n\nI found the ordinary problem in a Soviet edition of [Гарднер, «Крестики-нолики»](https://djvu.online/file/oQnOJcN90S0N0), Москва, Мир, 1988, translated by И. Е. Зино, chapter 18, pp. 262–263, 273. This is a translation. The Soviet original research I could verify concerns logarithmic forms. The [1999 Russian seminar record](https://olympiads.mccme.ru/lktg/1999/spr.htm) is later. The search leaves open whether an earlier Soviet research paper addressed the ordinary cycle problem directly.\n\n## Ten routes and where each stops\n\n1. **One rise.** Davison (1977) and Steiner (1977 meeting, proceedings listed in 1978) concern a block of $a$ odd steps followed by $b$ even steps. Starting from $2^a h-1$, the top is $3^a h-1$. Closing forces $(2^{a+b}-3^a)h=2^b-1$. The single-rise result leaves every number of rises above one. See [Lagarias, entries 48 and 158](https://arxiv.org/abs/math/0309224).\n\n2. **Full divisibility.** Böhm and Sontacchi (1978) express closure by an affine numerator and a denominator. For odd-state exponents $a_i$, put $A_0=0$ and $A_j=\\sum_{i<j}a_i$. Then $(2^P-3^Q)x_0=\\sum_{j=0}^{Q-1}3^{Q-1-j}2^{A_j}$. A single admissible integral word is enough. An asymptotic residue distribution for a fixed divisor cannot test the growing full denominator. See [the historical overview](https://arxiv.org/abs/2111.02635) and [the fixed-divisor preprint, v3](https://rstation.ai/problems/collatz/papers/245/v3).\n\n3. **Logarithmic gap.** Crandall’s ratio argument begins with $\\Delta=P\\log2-Q\\log3=\\sum_{x\\ {\\rm odd}}\\log(1+1/(3x))<Q/(3M)$. [Гельфонд (1939), p. 509](https://www.mathnet.ru/rus/im3946) treats approximation of ratios. [Фельдман (1968)](https://www.mathnet.ru/rus/sm4019) and the [later improvement, theorem 1](https://www.mathnet.ru/rus/sm4063) develop separation for logarithmic forms. The latter gives polynomial separation with fixed independent logs in the integer setting. This controls how large $M$ can be in terms of period.\n\n4. **Quantitative specialization.** [Бондарева, Лучин, Салихов (2018), theorem 1](https://www.mathnet.ru/rus/cheb619) take $H=\\max(|h_1|,|h_2|)\\ge H_0$. With $(h_1,h_2,h)=(P,-Q,0)$ and $P\\ge Q$ this gives $M<(Q/3)P^{4.116201}$ above that threshold. The threshold is essential. The right side grows with the period. This is our specialization, and the paper is post-Soviet.\n\n5. **How many rises?** [Hercher](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf) with [corrigendum](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/corrigendum.pdf) treats through 91 local minima. Computational manuscripts [206](https://rstation.ai/problems/collatz/papers/206/v1) and [247](https://rstation.ai/problems/collatz/papers/247/v1) report extensions through 166 and 168 with verification and computation assumptions. [421](https://rstation.ai/problems/collatz/papers/421/v1) uses a different clock. Starting at the cycle minimum, the multiplicative coefficient must first fall below 1 within one lap since $3^Q/2^P<1$. Under the cited block estimates and prior descent results, that prefix would require at least 147 rises. A late first crossing remains possible.\n\n6. **Density.** [Tao, theorem 1.3](https://arxiv.org/abs/1909.03562) allows any growing threshold. For a fixed cycle minimum, every such threshold eventually lies above it. A [fixed-target lower bound](https://hexagonmath.org/pdf/2610.00249v2) on one basin can coexist with a second basin. A first visit to a target is different from infinitely many returns.\n\n7. **Total gap.** [Faulconer](https://rstation.ai/problems/collatz/papers/217/v1) reports an aggregate bound below 0.023835 under a verification floor and auxiliary computation. Our [earlier comparison](https://github.com/mikkokotila/collatz-resolvent/tree/55b9ade8fda6fd97b6e6566f728d5d00abd23e74) further restricts individual periods with a fixed set of assumptions. An arbitrarily small positive gap remains compatible with an upper bound alone.\n\n8. **Counting distinct periods.** [Hong, v1](https://hexagonmath.org/pdf/2612.04978v1) reports $O(N^{0.668})$ distinct least shortcut periods in any $N$ consecutive lengths. A singleton satisfies this estimate. [Cancellation among random words](https://hexagonmath.org/pdf/2612.04976v1) also permits exceptional words.\n\n9. **Matching two finite scans.** [Younso, theorem 2 and its cycle consequence](https://hexagonmath.org/pdf/2612.02581v1) forces $C(2L)=P/Q=R(L)$ whenever the integer scale satisfies $B/4<L\\le2M$. For $B\\ge8M$ the interval is empty. The width hypothesis therefore matters even when the comparison itself is exact.\n\n10. **Order along the same cycle.** [Paper 27, theorem 3](https://rstation.ai/problems/collatz/papers/27/v1) obtains state order in two small-gap regimes. [Paper 253, section 8](https://rstation.ai/problems/collatz/papers/253/v1) compares a cycle with a shifted copy. Divisibility by a common factor forces both signs in its application. The local comparison can be written for any shift. Whether one can force incompatible signs in the remaining cases is open.\n\n## A test for a new argument\n\nTake a proposed nontrivial cycle with coprime $P,Q$, a large number of rises, a tiny positive logarithmic gap and $B\\ge8M$. Which inequality still forces a contradiction? Then remove the coprimality and small-gap restrictions. This is an adversarial test case. Its existence has not been shown.\n\nThis note distinguishes source claims from deductions. Computational papers and recent manuscripts are recorded at the versions linked. The cited computations have not all been independently replayed. A finite corpus cannot establish priority or absence of earlier work.\n"
+  }
+}

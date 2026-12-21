@@ -1,0 +1,44 @@
+id: C-2d3c9383ee0558518b13c2cee5a0a159
+statement: For 0<L<P and 0<K<Q let t_i denote odd departure times unrolled, z_i=x_(t_i),
+  a_i=L+t_i−t_(i+K), b_s=k_s(L)−K for the next L-step odd count k_s(L), and m_i=max(t_i,t_(i+K)−L).
+  Then sign(x_(s+L)−3^b_s x_s)=sign(z_(i+K)−2^a_i z_i) for every m_(i−1)<s≤m_i.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-563b91e0311057e88e52b622c38643f6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer shortcut cycle of period P with Q odd departures. T(x)=(3x+1)/2
+        on odds and x/2 on evens. Δ=P ln 2−Q ln 3. No width restriction, verification
+        floor or coprimality assumption unless indicated. Sign and count formulas
+        use the definitions in method_metadata.replay proof.md.
+      - This comparison holds at every internal label including those with no crossing.
+    observed: {}
+  outcome:
+    name: Exact repetition of odd signs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 0<L<P and 0<K<Q let t_i denote odd departure times unrolled, z_i=x_(t_i),
+        a_i=L+t_i−t_(i+K), b_s=k_s(L)−K for the next L-step odd count k_s(L), and
+        m_i=max(t_i,t_(i+K)−L). Then sign(x_(s+L)−3^b_s x_s)=sign(z_(i+K)−2^a_i z_i)
+        for every m_(i−1)<s≤m_i.
+  provenance:
+    evidence_ids:
+    - E-563b91e0311057e88e52b622c38643f6
+    source_ids:
+    - S-3ba9463424d35b9386b5865b2ce89363
+    - S-150895ab09a45704a3c4dbec9473e443
+    - S-7d182643e94e5093bc71c0cce5c1a75c
+    derivation:
+      kind: calculated
+      method: Exact repetition of odd signs
+      inputs:
+      - This comparison holds at every internal label including those with no crossing.
+edition:
+  submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+  number: 1

@@ -1,0 +1,45 @@
+id: C-b085baf1779d556a98fad360b6418d43
+statement: For a positive cycle of type (P,Q), any infinite digit string starting
+  with a nonzero digit has at most H(P,Q) state prefixes in base 3 on the shortcut
+  clock and at most H(P,Q) odd-state prefixes in base 2. When H=1 the two respective
+  sets are prefix-free.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6065fe2876f058039c7f2e61d35eabe5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer shortcut cycle of period P with Q odd departures. T(x)=(3x+1)/2
+        on odds and x/2 on evens. Δ=P ln 2−Q ln 3. No width restriction, verification
+        floor or coprimality assumption unless indicated. Sign and count formulas
+        use the definitions in method_metadata.replay proof.md.
+      - Use canonical base expansions with no leading zeroes.
+    observed: {}
+  outcome:
+    name: Consequences for binary and ternary strings
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a positive cycle of type (P,Q), any infinite digit string starting
+        with a nonzero digit has at most H(P,Q) state prefixes in base 3 on the shortcut
+        clock and at most H(P,Q) odd-state prefixes in base 2. When H=1 the two respective
+        sets are prefix-free.
+  provenance:
+    evidence_ids:
+    - E-6065fe2876f058039c7f2e61d35eabe5
+    source_ids:
+    - S-3ba9463424d35b9386b5865b2ce89363
+    - S-9fb44ba7f20d59cca7d6a7451b92f4cf
+    - S-150895ab09a45704a3c4dbec9473e443
+    derivation:
+      kind: calculated
+      method: Consequences for binary and ternary strings
+      inputs:
+      - Use canonical base expansions with no leading zeroes.
+edition:
+  submission_id: RUN-464671394dafc051361fbf92bcb4f6db
+  number: 1
