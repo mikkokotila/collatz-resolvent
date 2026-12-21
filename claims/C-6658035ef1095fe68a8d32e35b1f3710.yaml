@@ -1,0 +1,47 @@
+id: C-6658035ef1095fe68a8d32e35b1f3710
+statement: An integer reversal requires Y=2^a X+r with r the least residue of Y modulo
+  2^a and 0<3r+1<2^a. For every b≥0 that same r must equal Y−2^a X modulo 3^b, computed
+  from the preceding b odd steps of both states. If one orientation loses every eligible
+  site then all Z are negative.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dce6df8d81d3549c8d00a8d33acd1ffe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least odd Collatz period Q≥2, shortcut sum P, gcd(P,Q)=1, and positive
+        valuations v with 2^P>3^Q. Take 0<K<Q and QL−PK=1. Write j=i+K, h=sum(v_i,...,v_(j−1))−L,
+        a=|h|, Z_i=2^max(h,0) z_j−2^max(−h,0) z_i on the unique positive rational
+        trace. No width or verification floor. Formal words need not be integer cycles.
+        At a positive to negative reversal take X=z_i and Y=z_j, exchanging them for
+        a negative to positive reversal.
+      - Both oriented comparisons are used. The binary condition uniquely recovers
+        the small representative.
+    observed: {}
+  outcome:
+    name: Paired necessary congruences
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An integer reversal requires Y=2^a X+r with r the least residue of Y modulo
+        2^a and 0<3r+1<2^a. For every b≥0 that same r must equal Y−2^a X modulo 3^b,
+        computed from the preceding b odd steps of both states. If one orientation
+        loses every eligible site then all Z are negative.
+  provenance:
+    evidence_ids:
+    - E-dce6df8d81d3549c8d00a8d33acd1ffe
+    source_ids:
+    - S-79a2653b7213538a94791b404d51b6aa
+    derivation:
+      kind: calculated
+      method: Paired necessary congruences
+      inputs:
+      - Both oriented comparisons are used. The binary condition uniquely recovers
+        the small representative.
+edition:
+  submission_id: RUN-6a1de7275fbc3be6787cb79acef53051
+  number: 1

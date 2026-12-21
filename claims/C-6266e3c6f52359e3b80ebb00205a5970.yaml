@@ -1,0 +1,43 @@
+id: C-6266e3c6f52359e3b80ebb00205a5970
+statement: With c=0 under the passing-reversal hypotheses, the arc condition holds
+  if every selected gap has at most b odd steps and the sum of valuations in each
+  of the two compared blocks of that gap is at most b log₂3.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-456a1121f6ea5f39b14e40230af8dd1a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least odd Collatz period Q≥2, shortcut sum P, gcd(P,Q)=1, and positive
+        valuations v with 2^P>3^Q. Take 0<K<Q and QL−PK=1. Write j=i+K, h=sum(v_i,...,v_(j−1))−L,
+        a=|h|, Z_i=2^max(h,0) z_j−2^max(−h,0) z_i on the unique positive rational
+        trace. No width or verification floor. Formal words need not be integer cycles.
+        At a positive to negative reversal take X=z_i and Y=z_j, exchanging them for
+        a negative to positive reversal.
+      - Sufficient only, and the availability of such arcs is open.
+    observed: {}
+  outcome:
+    name: A sufficient arc length condition
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With c=0 under the passing-reversal hypotheses, the arc condition holds
+        if every selected gap has at most b odd steps and the sum of valuations in
+        each of the two compared blocks of that gap is at most b log₂3.
+  provenance:
+    evidence_ids:
+    - E-456a1121f6ea5f39b14e40230af8dd1a
+    source_ids:
+    - S-60777a0353905dcf8436c25557234c9a
+    derivation:
+      kind: calculated
+      method: A sufficient arc length condition
+      inputs:
+      - Sufficient only, and the availability of such arcs is open.
+edition:
+  submission_id: RUN-6a1de7275fbc3be6787cb79acef53051
+  number: 1

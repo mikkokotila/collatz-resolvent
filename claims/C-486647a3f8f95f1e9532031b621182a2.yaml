@@ -1,0 +1,44 @@
+id: C-486647a3f8f95f1e9532031b621182a2
+statement: At b=0,1,2,3,4 the predeclared test excludes 14,199,730, 27,230,859, 34,577,225,
+  35,777,430 and 36,049,731 classes, respectively. At b=4 it leaves 47,185 without
+  a forced order and 14,139 forced-order B* passers.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-660b0b18bdb85758a7295ab39f255bae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive valuation words up to rotation, 2≤Q≤22, P=ceil(Q log₂3), gcd(P,Q)=1,
+        restricted to the 36,111,055 classes with proper label QL−PK=1 and both aligned
+        orientations available in the parent census. No floor, fixed width, extra
+        future bits or full integrality filter.
+      - The threshold B* is the preceding strengthened bound at every position. Each
+        total counts removals from the same baseline.
+    observed: {}
+  outcome:
+    name: Five nested tests on the previously unforced classes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At b=0,1,2,3,4 the predeclared test excludes 14,199,730, 27,230,859, 34,577,225,
+        35,777,430 and 36,049,731 classes, respectively. At b=4 it leaves 47,185 without
+        a forced order and 14,139 forced-order B* passers.
+  provenance:
+    evidence_ids:
+    - E-660b0b18bdb85758a7295ab39f255bae
+    source_ids:
+    - S-9246f72f6e475c42a07985950e3489b6
+    - S-79a2653b7213538a94791b404d51b6aa
+    derivation:
+      kind: calculated
+      method: Five nested tests on the previously unforced classes
+      inputs:
+      - The threshold B* is the preceding strengthened bound at every position. Each
+        total counts removals from the same baseline.
+edition:
+  submission_id: RUN-6a1de7275fbc3be6787cb79acef53051
+  number: 1

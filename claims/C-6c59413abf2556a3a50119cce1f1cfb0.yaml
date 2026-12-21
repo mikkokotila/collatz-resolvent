@@ -1,0 +1,46 @@
+id: C-6c59413abf2556a3a50119cce1f1cfb0
+statement: For every b≥1 the first failed predecessor test can be exactly b at both
+  actual reversals even after requiring Y−8X≡1 modulo 32. The variant fails modulo
+  64.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-32d9e2241e945fe18eb299c75785f39a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least odd Collatz period Q≥2, shortcut sum P, gcd(P,Q)=1, and positive
+        valuations v with 2^P>3^Q. Take 0<K<Q and QL−PK=1. Write j=i+K, h=sum(v_i,...,v_(j−1))−L,
+        a=|h|, Z_i=2^max(h,0) z_j−2^max(−h,0) z_i on the unique positive rational
+        trace. No width or verification floor. Formal words need not be integer cycles.
+        At a positive to negative reversal take X=z_i and Y=z_j, exchanging them for
+        a negative to positive reversal.
+      - Analytic control only. At a=3 this tests c=2 extra binary digits. The separate
+        zero-height obstruction still applies.
+    observed: {}
+  outcome:
+    name: Two extra future bits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every b≥1 the first failed predecessor test can be exactly b at both
+        actual reversals even after requiring Y−8X≡1 modulo 32. The variant fails
+        modulo 64.
+  provenance:
+    evidence_ids:
+    - E-32d9e2241e945fe18eb299c75785f39a
+    source_ids:
+    - S-5003565c21cc55c6ac910f7e8baafae0
+    - S-d45f246adc8b58a4a247d569705a3f32
+    derivation:
+      kind: calculated
+      method: Two extra future bits
+      inputs:
+      - Analytic control only. At a=3 this tests c=2 extra binary digits. The separate
+        zero-height obstruction still applies.
+edition:
+  submission_id: RUN-6a1de7275fbc3be6787cb79acef53051
+  number: 1

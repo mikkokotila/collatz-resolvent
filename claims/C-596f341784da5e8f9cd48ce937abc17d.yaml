@@ -1,0 +1,46 @@
+id: C-596f341784da5e8f9cd48ce937abc17d
+statement: At an actual formal reversal, let q be the signed trial remainder obeying
+  0<3|q|+1<2^a, |q|>0 and sign q=sign Z. If Z≡q modulo 2^(a+c)3^b with b,c≥0, either
+  the trace is integral or its reduced denominator d exceeds 2^c 3^(b+1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d27b05af1d405826b69f0c7c98b8d4c6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least odd Collatz period Q≥2, shortcut sum P, gcd(P,Q)=1, and positive
+        valuations v with 2^P>3^Q. Take 0<K<Q and QL−PK=1. Write j=i+K, h=sum(v_i,...,v_(j−1))−L,
+        a=|h|, Z_i=2^max(h,0) z_j−2^max(−h,0) z_i on the unique positive rational
+        trace. No width or verification floor. Formal words need not be integer cycles.
+        At a positive to negative reversal take X=z_i and Y=z_j, exchanging them for
+        a negative to positive reversal.
+      - Here and in the gap argument a congruence uses the inverse of the odd denominator
+        modulo the stated product, and q is an integer.
+    observed: {}
+  outcome:
+    name: Local depth and denominator
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At an actual formal reversal, let q be the signed trial remainder obeying
+        0<3|q|+1<2^a, |q|>0 and sign q=sign Z. If Z≡q modulo 2^(a+c)3^b with b,c≥0,
+        either the trace is integral or its reduced denominator d exceeds 2^c 3^(b+1).
+  provenance:
+    evidence_ids:
+    - E-d27b05af1d405826b69f0c7c98b8d4c6
+    source_ids:
+    - S-60777a0353905dcf8436c25557234c9a
+    - S-79a2653b7213538a94791b404d51b6aa
+    derivation:
+      kind: calculated
+      method: Local depth and denominator
+      inputs:
+      - Here and in the gap argument a congruence uses the inverse of the odd denominator
+        modulo the stated product, and q is an integer.
+edition:
+  submission_id: RUN-6a1de7275fbc3be6787cb79acef53051
+  number: 1

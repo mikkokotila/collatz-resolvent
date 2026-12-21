@@ -1,0 +1,49 @@
+id: C-3968fe59207751a3803e659253107565
+statement: Select a nonempty cyclic list of actual formal reversals passing the same
+  b,c checks with signed integral trials. For successive s,t put n=t−s>0, a_i=|h_i|,
+  R the sum over that arc of min(v_(i+K)+max(h_i,0),v_i+max(−h_i,0)), E=R+a_t−a_s.
+  If 3^n+2^E≤2^c 3^(b+1) on every selected arc, the trace is integral.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f6c8d0b20067549d8216667f2f0106b6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least odd Collatz period Q≥2, shortcut sum P, gcd(P,Q)=1, and positive
+        valuations v with 2^P>3^Q. Take 0<K<Q and QL−PK=1. Write j=i+K, h=sum(v_i,...,v_(j−1))−L,
+        a=|h|, Z_i=2^max(h,0) z_j−2^max(−h,0) z_i on the unique positive rational
+        trace. No width or verification floor. Formal words need not be integer cycles.
+        At a positive to negative reversal take X=z_i and Y=z_j, exchanging them for
+        a negative to positive reversal.
+      - The list may have one element. Actual reversals, their gap condition and the
+        small signed trials in the preceding result are essential hypotheses. No bound
+        on gaps is established.
+    observed: {}
+  outcome:
+    name: Gaps between selected reversals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Select a nonempty cyclic list of actual formal reversals passing the same
+        b,c checks with signed integral trials. For successive s,t put n=t−s>0, a_i=|h_i|,
+        R the sum over that arc of min(v_(i+K)+max(h_i,0),v_i+max(−h_i,0)), E=R+a_t−a_s.
+        If 3^n+2^E≤2^c 3^(b+1) on every selected arc, the trace is integral.
+  provenance:
+    evidence_ids:
+    - E-f6c8d0b20067549d8216667f2f0106b6
+    source_ids:
+    - S-60777a0353905dcf8436c25557234c9a
+    derivation:
+      kind: calculated
+      method: Gaps between selected reversals
+      inputs:
+      - The list may have one element. Actual reversals, their gap condition and the
+        small signed trials in the preceding result are essential hypotheses. No bound
+        on gaps is established.
+edition:
+  submission_id: RUN-6a1de7275fbc3be6787cb79acef53051
+  number: 1
