@@ -1,0 +1,47 @@
+id: C-a103e856eac15ce591b59592a803491a
+statement: No present condition forces even a second strict edge on a hypothetical
+  nontrivial integer cycle. Neither an upper bound on competing heights nor a contradiction
+  in the one-edge case has been obtained. No new individual period is excluded.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d036316969e35b0fab127cd972914db8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. G(y) is the maximum gain 3^r/2^h of a positive path into
+        y, including the empty path. A cut is an edge x→y with G(y)>G(x)3^(x mod 2)/2.
+        Use η=0.9442. Positive cycle of least shortcut period P with Q odd inputs,
+        minimum M, least positive basin source a, Δ=P ln2−Q ln3, d=gcd(P,Q) and k
+        strict cycle edges per lap.
+      - No claim about exceptional starts or full Collatz convergence.
+    observed: {}
+  outcome:
+    name: One strict edge remains unresolved
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No present condition forces even a second strict edge on a hypothetical
+        nontrivial integer cycle. Neither an upper bound on competing heights nor
+        a contradiction in the one-edge case has been obtained. No new individual
+        period is excluded.
+  provenance:
+    evidence_ids:
+    - E-d036316969e35b0fab127cd972914db8
+    source_ids:
+    - S-fe54d4a6dcfa5081b5cc045dea4f71f3
+    - S-68edfd64dc3e557e94ad4277a5c3980f
+    - S-9b754ca029ea55d5bf33ed4daa524f8a
+    derivation:
+      kind: calculated
+      method: One strict edge remains unresolved
+      inputs:
+      - No claim about exceptional starts or full Collatz convergence.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

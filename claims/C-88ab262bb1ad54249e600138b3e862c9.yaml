@@ -1,0 +1,39 @@
+id: C-88ab262bb1ad54249e600138b3e862c9
+statement: Write b=floor(log₂X−d). On eligible w, arrivals from the long sources affect
+  at most X^(θ+o(1))+O(2^(b H₂(0.60))) original starts.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5569d9af40845c689ce265a1930f4e2d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Original word w of length d with s ones gives y=g(n+F),
+        g=3^s/2^d. A competing word with t ones in h steps has m=α(n+F)−F_v, α=2^(h−d)3^(s−t).
+      - Includes paths that never exit. No upper bound on height or duration.
+    observed: {}
+  outcome:
+    name: Counting arrivals by their continuations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Write b=floor(log₂X−d). On eligible w, arrivals from the long sources
+        affect at most X^(θ+o(1))+O(2^(b H₂(0.60))) original starts.
+  provenance:
+    evidence_ids:
+    - E-5569d9af40845c689ce265a1930f4e2d
+    source_ids:
+    - S-0201817eac645a41978bde44f18c5158
+    derivation:
+      kind: calculated
+      method: Counting arrivals by their continuations
+      inputs:
+      - Includes paths that never exit. No upper bound on height or duration.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

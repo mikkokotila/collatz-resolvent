@@ -1,0 +1,43 @@
+id: C-2d2ce9f99c08599c8c7612c542063e4e
+statement: The conditional density with H>26 is above 0.28049073 on each of the 17
+  exceptional classes, with mean between 0.34083165 and 0.39577479. On the example
+  at 43 the conditional density with H>43 lies between 0.31578760 and 0.37276408.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c3fe347be09c568cb88d4db1e42de22e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Classes n=b+2^d k with 2≤b≤2^d+1 and k≥0. A survivor admits
+        no uniform strictly smaller visitor on one fixed parity word. Write s for
+        the original odd input count.
+      - Only the specified examples at 26 and 43.
+    observed: {}
+  outcome:
+    name: Failure of the anchor leaves positive densities
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The conditional density with H>26 is above 0.28049073 on each of the 17
+        exceptional classes, with mean between 0.34083165 and 0.39577479. On the example
+        at 43 the conditional density with H>43 lies between 0.31578760 and 0.37276408.
+  provenance:
+    evidence_ids:
+    - E-c3fe347be09c568cb88d4db1e42de22e
+    source_ids:
+    - S-9b754ca029ea55d5bf33ed4daa524f8a
+    - S-0201817eac645a41978bde44f18c5158
+    derivation:
+      kind: calculated
+      method: Failure of the anchor leaves positive densities
+      inputs:
+      - Only the specified examples at 26 and 43.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

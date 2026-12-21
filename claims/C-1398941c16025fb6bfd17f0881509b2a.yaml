@@ -1,0 +1,42 @@
+id: C-1398941c16025fb6bfd17f0881509b2a
+statement: If m is the least positive start reaching y, then m≤y/G(y)≤m+O(m^η). Hence
+  y/G(y) stays within O(a^η) above a everywhere along the orbit of the least basin
+  source a of a cycle.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d89e16e6307e57f4806bbe4c71fac6a1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. G(y) is the maximum gain 3^r/2^h of a positive path into
+        y, including the empty path. A cut is an edge x→y with G(y)>G(x)3^(x mod 2)/2.
+        Use η=0.9442.
+      - A basin source need not be a cycle state.
+    observed: {}
+  outcome:
+    name: Least ancestor controls gain
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If m is the least positive start reaching y, then m≤y/G(y)≤m+O(m^η). Hence
+        y/G(y) stays within O(a^η) above a everywhere along the orbit of the least
+        basin source a of a cycle.
+  provenance:
+    evidence_ids:
+    - E-d89e16e6307e57f4806bbe4c71fac6a1
+    source_ids:
+    - S-bf524502e29d5f4ca9e44d177f2e858a
+    derivation:
+      kind: calculated
+      method: Least ancestor controls gain
+      inputs:
+      - A basin source need not be a cycle state.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1
