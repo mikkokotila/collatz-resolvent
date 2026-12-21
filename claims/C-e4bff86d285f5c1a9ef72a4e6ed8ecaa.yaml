@@ -1,0 +1,41 @@
+id: C-e4bff86d285f5c1a9ef72a4e6ed8ecaa
+statement: With r=(1−2^568)3^(−971) mod 2^3125 the start 2^971 r−1+13317·2^4096 belongs
+  to the actual supplied 4096 candidate set and first drops at 1539.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-279095711758554b9933101318a1d60f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Supplied CertifiedCompression standalone proof, tree 9b4f5006. The ordinary
+        goal is reaching one, d counts shortcut steps and h counts odd inputs.
+    observed: {}
+  outcome:
+    name: Descending survivor
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With r=(1−2^568)3^(−971) mod 2^3125 the start 2^971 r−1+13317·2^4096 belongs
+        to the actual supplied 4096 candidate set and first drops at 1539.
+  provenance:
+    evidence_ids:
+    - E-279095711758554b9933101318a1d60f
+    source_ids:
+    - S-27cd6e5013625e44b3ff93bff1c7db0c
+    - S-5dac81c813e658daa3b9b0c4ed5be986
+    derivation:
+      kind: calculated
+      method: Descending survivor
+      inputs:
+      - Supplied CertifiedCompression standalone proof, tree 9b4f5006. The ordinary
+        goal is reaching one, d counts shortcut steps and h counts odd inputs.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

@@ -1,0 +1,45 @@
+id: C-108bee0964f051e9b2a1c56bd563e063
+statement: The million floor and five trits give approximately 4.47916423·10^(−34)
+  percent at 2048 and 2.22881059·10^(−65) percent at 4096. The latter saves 27.479032
+  percent from the exact supplied population.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-bfdc912d0984521395a5564aa3b9df3b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+    observed: {}
+  outcome:
+    name: Tighter counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The million floor and five trits give approximately 4.47916423·10^(−34)
+        percent at 2048 and 2.22881059·10^(−65) percent at 4096. The latter saves
+        27.479032 percent from the exact supplied population.
+  provenance:
+    evidence_ids:
+    - E-bfdc912d0984521395a5564aa3b9df3b
+    source_ids:
+    - S-be51b4ae383f56b281d9119186aec35c
+    - S-1a4152ab846353b0abdec1202f10133d
+    derivation:
+      kind: calculated
+      method: Tighter counts
+      inputs:
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

@@ -1,0 +1,43 @@
+id: C-891d50ab3b37596a92464c4229b6bfce
+statement: On any closed return with odd count Q and length P, integer slack sums
+  to vP−uQ. For vP−uQ=1 exactly one edge is strict.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-113def248fe3583b9fa4396e9fa96b55
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the
+        target of an edge where the preceding optimum extended through the edge loses
+        strictly.
+    observed: {}
+  outcome:
+    name: Unit determinant
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On any closed return with odd count Q and length P, integer slack sums
+        to vP−uQ. For vP−uQ=1 exactly one edge is strict.
+  provenance:
+    evidence_ids:
+    - E-113def248fe3583b9fa4396e9fa96b55
+    source_ids:
+    - S-1cf6f5b3072257bf977d9797833c29a8
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    derivation:
+      kind: calculated
+      method: Unit determinant
+      inputs:
+      - λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the
+        target of an edge where the preceding optimum extended through the edge loses
+        strictly.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

@@ -1,0 +1,42 @@
+id: C-67111f9e1c8c5ca7bd0077bac188ba79
+statement: Every one of the first 49 pairs has such a symbolic survivor with primitive
+  periodic suffix even at L=1000000.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5ff1f8214c4153d6b4a9c3a9cea2edd8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - L=100000 or 1000000. Only the stated symbolic prefix and residue tests. Each
+        finite prefix can have a different integer witness.
+    observed: {}
+  outcome:
+    name: No new period via these predicates alone
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every one of the first 49 pairs has such a symbolic survivor with primitive
+        periodic suffix even at L=1000000.
+  provenance:
+    evidence_ids:
+    - E-5ff1f8214c4153d6b4a9c3a9cea2edd8
+    source_ids:
+    - S-4ad89f357fb857efb1346acb76c76426
+    - S-1a4152ab846353b0abdec1202f10133d
+    - S-be51b4ae383f56b281d9119186aec35c
+    derivation:
+      kind: calculated
+      method: No new period via these predicates alone
+      inputs:
+      - L=100000 or 1000000. Only the stated symbolic prefix and residue tests. Each
+        finite prefix can have a different integer witness.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

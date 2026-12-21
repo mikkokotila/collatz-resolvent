@@ -1,0 +1,42 @@
+id: C-8bbf93b3db045e1983969b0a7ab53e8c
+statement: Every basin member n in [a,a(1+1/25000)] passes the full combined starting
+  tests and the five-trit inequalities at L=100000 at every depth from 23 on.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-12bc318336f6513fbd21c4d8df5208d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Any nontrivial positive cycle basin, a its least source. Combine the two preceding
+        starting masks and the five-trit necessary test.
+    observed: {}
+  outcome:
+    name: Relative interval
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every basin member n in [a,a(1+1/25000)] passes the full combined starting
+        tests and the five-trit inequalities at L=100000 at every depth from 23 on.
+  provenance:
+    evidence_ids:
+    - E-12bc318336f6513fbd21c4d8df5208d2
+    source_ids:
+    - S-4ad89f357fb857efb1346acb76c76426
+    - S-1a4152ab846353b0abdec1202f10133d
+    - S-be51b4ae383f56b281d9119186aec35c
+    derivation:
+      kind: calculated
+      method: Relative interval
+      inputs:
+      - Any nontrivial positive cycle basin, a its least source. Combine the two preceding
+        starting masks and the five-trit necessary test.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

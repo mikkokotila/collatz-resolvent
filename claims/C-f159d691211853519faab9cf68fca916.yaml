@@ -1,0 +1,43 @@
+id: C-f159d691211853519faab9cf68fca916
+statement: For 15≤h≤4096 and 23≤d≤4096 the pure growth threshold at L=100000 is equivalent
+  to 485h>306d. All 12 binary counts and product bounds are reproduced exactly.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b74dd627c0185b09bbe1e50453655d6d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+    observed: {}
+  outcome:
+    name: Matching thresholds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 15≤h≤4096 and 23≤d≤4096 the pure growth threshold at L=100000 is equivalent
+        to 485h>306d. All 12 binary counts and product bounds are reproduced exactly.
+  provenance:
+    evidence_ids:
+    - E-b74dd627c0185b09bbe1e50453655d6d
+    source_ids:
+    - S-1a4152ab846353b0abdec1202f10133d
+    - S-536768c019a95fbb9760d5830fd2b053
+    derivation:
+      kind: calculated
+      method: Matching thresholds
+      inputs:
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

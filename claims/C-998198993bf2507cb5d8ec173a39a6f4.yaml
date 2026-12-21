@@ -1,0 +1,43 @@
+id: C-998198993bf2507cb5d8ec173a39a6f4
+statement: For true versus tilted winners at any vertex, different signatures require
+  at least v extra odd inputs for the true one. Strict defeat in tilted score requires
+  at least H extra. Here 0<w<δ.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7130bdb380295ec5810ae2c8b1208273
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u,
+        δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q.
+    observed: {}
+  outcome:
+    name: Two thresholds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For true versus tilted winners at any vertex, different signatures require
+        at least v extra odd inputs for the true one. Strict defeat in tilted score
+        requires at least H extra. Here 0<w<δ.
+  provenance:
+    evidence_ids:
+    - E-7130bdb380295ec5810ae2c8b1208273
+    source_ids:
+    - S-bc11ae46ae3a566f9b10b0cef562f92d
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    derivation:
+      kind: calculated
+      method: Two thresholds
+      inputs:
+      - Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u,
+        δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

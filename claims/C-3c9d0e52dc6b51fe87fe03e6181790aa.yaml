@@ -1,0 +1,46 @@
+id: C-3c9d0e52dc6b51fe87fe03e6181790aa
+statement: Before first repetition a first strict tilted loss at s odd inputs requires
+  a+C(s)≥(a+d)2^(δ+w ceil((Q−s)/v)), C(s)=Σ_{j<s} 2^floor(jλ)/3^(j+1). For v≤Q and
+  3a ln2≥Q² no strict loss occurs before Q odd departures.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c73a60bef30e5753a3312db864f9b13f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin
+        source, first entry e after H steps with R odd departures. Here H is the entry
+        time. Let d be a lower bound for the distance to every other basin source
+        and F the additive offset in price A=a+F.
+    observed: {}
+  outcome:
+    name: Early strict loss
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Before first repetition a first strict tilted loss at s odd inputs requires
+        a+C(s)≥(a+d)2^(δ+w ceil((Q−s)/v)), C(s)=Σ_{j<s} 2^floor(jλ)/3^(j+1). For v≤Q
+        and 3a ln2≥Q² no strict loss occurs before Q odd departures.
+  provenance:
+    evidence_ids:
+    - E-c73a60bef30e5753a3312db864f9b13f
+    source_ids:
+    - S-ac8ec3406fab5d0da7f80f1f3ecfc7c9
+    derivation:
+      kind: calculated
+      method: Early strict loss
+      inputs:
+      - Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin
+        source, first entry e after H steps with R odd departures. Here H is the entry
+        time. Let d be a lower bound for the distance to every other basin source
+        and F the additive offset in price A=a+F.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

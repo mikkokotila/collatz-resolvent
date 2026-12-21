@@ -1,0 +1,42 @@
+id: C-354c0137f54d59f8a3ba783a4e08c23c
+statement: At 4 a true winner from 3 ties the tilted empty path. At 1982 a true winner
+  from 927 ties the tilted path from 1321 of opposite last parity. At 991 the path
+  from 927 still wins truly but loses strictly to the empty path for the tilt.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-188ef331991c528bae8cec68efc59b9c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Local integer controls using (P,Q,u,v)=(8,5,3,2) only. No cycle claim.
+    observed: {}
+  outcome:
+    name: Disagreement on integers
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At 4 a true winner from 3 ties the tilted empty path. At 1982 a true winner
+        from 927 ties the tilted path from 1321 of opposite last parity. At 991 the
+        path from 927 still wins truly but loses strictly to the empty path for the
+        tilt.
+  provenance:
+    evidence_ids:
+    - E-188ef331991c528bae8cec68efc59b9c
+    source_ids:
+    - S-ac8ec3406fab5d0da7f80f1f3ecfc7c9
+    - S-571c30ebd40653ccbebbb3453c85579e
+    derivation:
+      kind: calculated
+      method: Disagreement on integers
+      inputs:
+      - Local integer controls using (P,Q,u,v)=(8,5,3,2) only. No cycle claim.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

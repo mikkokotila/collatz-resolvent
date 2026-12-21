@@ -1,0 +1,43 @@
+id: C-c04a0e8e941350c1b098f1dd7f027683
+statement: For k≥0 the first six steps from 64k+15 reach 81k+20, also reached in one
+  step from 54k+13.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5c3a82f900c4539aa55f46e34268f08e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+    observed: {}
+  outcome:
+    name: Example progression
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For k≥0 the first six steps from 64k+15 reach 81k+20, also reached in
+        one step from 54k+13.
+  provenance:
+    evidence_ids:
+    - E-5c3a82f900c4539aa55f46e34268f08e
+    source_ids:
+    - S-1a4152ab846353b0abdec1202f10133d
+    - S-536768c019a95fbb9760d5830fd2b053
+    derivation:
+      kind: calculated
+      method: Example progression
+      inputs:
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

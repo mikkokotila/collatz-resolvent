@@ -1,0 +1,44 @@
+id: C-1e97eac19d6156e48f91a82b55ddd148
+statement: At P=46,Q=29,D=39409, minimum 2608127, there are no tilted ties but two
+  true cuts at zero and six. At six the true entrant (59,91) in odds and steps beats
+  (6,7), with the smallest possible strict excess 53 at 19/12.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ce9b0aba33a95d2099038997ae45a3ba
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Control only. Positive numerators with even halving and odd update (3x+D)/2.
+        Reduced cycle denominator D coprime to six. Compare full incoming winners
+        with the closest admissible lower determinant-one tilt.
+    observed: {}
+  outcome:
+    name: Strict reversal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At P=46,Q=29,D=39409, minimum 2608127, there are no tilted ties but two
+        true cuts at zero and six. At six the true entrant (59,91) in odds and steps
+        beats (6,7), with the smallest possible strict excess 53 at 19/12.
+  provenance:
+    evidence_ids:
+    - E-ce9b0aba33a95d2099038997ae45a3ba
+    source_ids:
+    - S-a0068897f0e6596ba2039dd6291ee596
+    derivation:
+      kind: calculated
+      method: Strict reversal
+      inputs:
+      - Control only. Positive numerators with even halving and odd update (3x+D)/2.
+        Reduced cycle denominator D coprime to six. Compare full incoming winners
+        with the closest admissible lower determinant-one tilt.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

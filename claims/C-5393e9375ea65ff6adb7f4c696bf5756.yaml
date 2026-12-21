@@ -1,0 +1,43 @@
+id: C-5393e9375ea65ff6adb7f4c696bf5756
+statement: If B/D>λ and (λ,B/D] contains no fraction of denominator at most Q+R, the
+  selected count is at most DP−BQ. No maximum for this upper score is needed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3f6a28d034005bff84a105a70e7f424e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - For true log gain λr−h take any nonempty subset of strict arrival dates on
+        a least cycle. Their winning odd counts lie in an interval of span R. No small-gap
+        or width premise.
+    observed: {}
+  outcome:
+    name: Upper side
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If B/D>λ and (λ,B/D] contains no fraction of denominator at most Q+R,
+        the selected count is at most DP−BQ. No maximum for this upper score is needed.
+  provenance:
+    evidence_ids:
+    - E-3f6a28d034005bff84a105a70e7f424e
+    source_ids:
+    - S-1cf6f5b3072257bf977d9797833c29a8
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    derivation:
+      kind: calculated
+      method: Upper side
+      inputs:
+      - For true log gain λr−h take any nonempty subset of strict arrival dates on
+        a least cycle. Their winning odd counts lie in an interval of span R. No small-gap
+        or width premise.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

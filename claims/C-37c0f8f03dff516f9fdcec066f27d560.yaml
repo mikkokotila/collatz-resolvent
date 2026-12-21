@@ -1,0 +1,44 @@
+id: C-37c0f8f03dff516f9fdcec066f27d560
+statement: For P≤27,D≤71515 plus P=46,D≤39409 and P=65,D≤17021, 5428 eligible cycles
+  have eight cut-set discrepancies. Five at 27 include one displaced sole cut. Three
+  at 46 include one tie-free case. The 263 at 65 keep their cuts.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-171f1b96e74a57368d77e158811b4508
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Control only. Positive numerators with even halving and odd update (3x+D)/2.
+        Reduced cycle denominator D coprime to six. Compare full incoming winners
+        with the closest admissible lower determinant-one tilt.
+    observed: {}
+  outcome:
+    name: Rational census
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For P≤27,D≤71515 plus P=46,D≤39409 and P=65,D≤17021, 5428 eligible cycles
+        have eight cut-set discrepancies. Five at 27 include one displaced sole cut.
+        Three at 46 include one tie-free case. The 263 at 65 keep their cuts.
+  provenance:
+    evidence_ids:
+    - E-171f1b96e74a57368d77e158811b4508
+    source_ids:
+    - S-a0068897f0e6596ba2039dd6291ee596
+    derivation:
+      kind: calculated
+      method: Rational census
+      inputs:
+      - Control only. Positive numerators with even halving and odd update (3x+D)/2.
+        Reduced cycle denominator D coprime to six. Compare full incoming winners
+        with the closest admissible lower determinant-one tilt.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1
