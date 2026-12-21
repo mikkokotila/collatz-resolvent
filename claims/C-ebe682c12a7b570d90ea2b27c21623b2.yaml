@@ -1,0 +1,52 @@
+id: C-ebe682c12a7b570d90ea2b27c21623b2
+statement: In the retained class the transported difference V(Y)−V(Y′) modulo 2^p
+  determines the full integer difference B(Y)−B(Y′) eventually. The other term U determines
+  X up to at most 1+k2^(λβk) possibilities.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4cd00a42adf75bf8a9721a4838d7fc9f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Assume a sequence violating the count in S1. Keep the largest class with common
+        r=J_k, first l with l+λJ_l≥λr and r₁=J_l. X and Y are its initial and final
+        words. β=0.00002, ε=0.000001, p=ceil(λr₁+(ε+λβ)k).
+      - U,V,B as defined in the transport proof. Asymptotic and uniform in the aligned
+        block location.
+    observed: {}
+  outcome:
+    name: Separation of signed differences
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the retained class the transported difference V(Y)−V(Y′) modulo 2^p
+        determines the full integer difference B(Y)−B(Y′) eventually. The other term
+        U determines X up to at most 1+k2^(λβk) possibilities.
+  provenance:
+    evidence_ids:
+    - E-4cd00a42adf75bf8a9721a4838d7fc9f
+    source_ids:
+    - S-8fe731e39c9e55259272bfd11b4cce80
+    - S-dffbfd8ff7775e548e2ea92ea0925b4d
+    - S-e1ad7e58be085ace9116b8af0782b5ed
+    derivation:
+      kind: calculated
+      method: Separation of signed differences
+      inputs:
+      - Assume a sequence violating the count in S1. Keep the largest class with common
+        r=J_k, first l with l+λJ_l≥λr and r₁=J_l. X and Y are its initial and final
+        words. β=0.00002, ε=0.000001, p=ceil(λr₁+(ε+λβ)k).
+      - U,V,B as defined in the transport proof. Asymptotic and uniform in the aligned
+        block location.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

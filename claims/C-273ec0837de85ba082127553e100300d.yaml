@@ -1,0 +1,43 @@
+id: C-273ec0837de85ba082127553e100300d
+statement: There are 2524 retained starts, 77 of 244 groups with dependent word supports
+  and 1262 retained starts needing the additional carry after translation. There are
+  94777 passing bit checks on 15018 signed pairs. At k=10 and p=7 signed differences
+  −14 and 23 have the same transported residue 43.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c1c75f31aaf15c8eb89b2351a6348d0f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All 98256 inputs in aligned blocks with 4≤k≤14 and q=0,1,2^40+7. Test only
+        the indicated finite arithmetic.
+      - The support size for sextuples is computed as a sum of powers. The words are
+        not sampled as independent across the split.
+    observed: {}
+  outcome:
+    name: Small failures and support checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: There are 2524 retained starts, 77 of 244 groups with dependent word supports
+        and 1262 retained starts needing the additional carry after translation. There
+        are 94777 passing bit checks on 15018 signed pairs. At k=10 and p=7 signed
+        differences −14 and 23 have the same transported residue 43.
+  provenance:
+    evidence_ids:
+    - E-c1c75f31aaf15c8eb89b2351a6348d0f
+    source_ids:
+    - S-8906b85f79055159b7648a9d0a3edcf8
+    derivation:
+      kind: calculated
+      method: Small failures and support checks
+      inputs:
+      - The support size for sextuples is computed as a sum of powers. The words are
+        not sampled as independent across the split.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

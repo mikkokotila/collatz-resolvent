@@ -1,0 +1,44 @@
+id: C-41cd60340df55a1487c2db9d86c262c8
+statement: Uniformly in q≥0, fewer than 2^(0.9442k) integers n in [q2^k,(q+1)2^k)
+  satisfy J_t(n)≥αt−0.00002k for every t through ceil(1.53k), for all sufficiently
+  large k.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8204a77d1ad45615b920b4dce92916bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Aligned blocks and integer q. The contradiction includes the linear slack
+        in all numerator and entropy costs.
+    observed: {}
+  outcome:
+    name: Prefix count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Uniformly in q≥0, fewer than 2^(0.9442k) integers n in [q2^k,(q+1)2^k)
+        satisfy J_t(n)≥αt−0.00002k for every t through ceil(1.53k), for all sufficiently
+        large k.
+  provenance:
+    evidence_ids:
+    - E-8204a77d1ad45615b920b4dce92916bd
+    source_ids:
+    - S-8fe731e39c9e55259272bfd11b4cce80
+    derivation:
+      kind: calculated
+      method: Prefix count
+      inputs:
+      - Aligned blocks and integer q. The contradiction includes the linear slack
+        in all numerator and entropy costs.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

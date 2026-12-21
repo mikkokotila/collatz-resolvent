@@ -1,0 +1,42 @@
+id: C-efff916bbb4b5bf9bdc2674685be0bde
+statement: The number of cycles of least shortcut period P≤N, including those with
+  coincident periods, is O(N^3.88652).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-680c9bc713055599a2401b787c0fa0e2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Prefix P≤N only.
+    observed: {}
+  outcome:
+    name: Cycles including multiplicities
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The number of cycles of least shortcut period P≤N, including those with
+        coincident periods, is O(N^3.88652).
+  provenance:
+    evidence_ids:
+    - E-680c9bc713055599a2401b787c0fa0e2
+    source_ids:
+    - S-22e8ff5849695cbc9e50e9ca39135719
+    - S-0ea8c2bd255059199641c90e7899f6ed
+    - S-23eaee6ffe4d5b5a9e9f6f9572af53f1
+    derivation:
+      kind: calculated
+      method: Cycles including multiplicities
+      inputs:
+      - Prefix P≤N only.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

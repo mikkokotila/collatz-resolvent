@@ -1,0 +1,39 @@
+id: C-bdf433a8a5ac5ade80c1abe3fb475d6b
+statement: Among cycles with P≤N the number of distinct ratios Q/P is O(N^0.48565).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0529d0719b09594dac4a8e94ad83468f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - No logarithmic lower bound required. Prefix P≤N only.
+    observed: {}
+  outcome:
+    name: Distinct ratios
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among cycles with P≤N the number of distinct ratios Q/P is O(N^0.48565).
+  provenance:
+    evidence_ids:
+    - E-0529d0719b09594dac4a8e94ad83468f
+    source_ids:
+    - S-22e8ff5849695cbc9e50e9ca39135719
+    - S-23eaee6ffe4d5b5a9e9f6f9572af53f1
+    derivation:
+      kind: calculated
+      method: Distinct ratios
+      inputs:
+      - No logarithmic lower bound required. Prefix P≤N only.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1
