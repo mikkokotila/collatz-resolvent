@@ -1,0 +1,45 @@
+id: C-328b530c10c15f558e33cf4c18ae1145
+statement: The maximum integer score over all arrivals to every positive y exists.
+  Each winning path starts at a point of maximum score zero and traverses only edges
+  of zero slack. The converse also holds.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dbbe0c035bd0580f83e654525c48dda3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut T, halving evens and applying (3x+1)/2 to odds.
+        P counts steps on a return, Q its odd departures. No least period required.
+        All arrivals allowed, including empty paths.
+      - λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the
+        target of an edge where the preceding optimum extended through the edge loses
+        strictly.
+    observed: {}
+  outcome:
+    name: Integer score
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The maximum integer score over all arrivals to every positive y exists.
+        Each winning path starts at a point of maximum score zero and traverses only
+        edges of zero slack. The converse also holds.
+  provenance:
+    evidence_ids:
+    - E-dbbe0c035bd0580f83e654525c48dda3
+    source_ids:
+    - S-1cf6f5b3072257bf977d9797833c29a8
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    derivation:
+      kind: calculated
+      method: Integer score
+      inputs:
+      - λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the
+        target of an edge where the preceding optimum extended through the edge loses
+        strictly.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

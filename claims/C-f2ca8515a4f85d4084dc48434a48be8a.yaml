@@ -1,0 +1,43 @@
+id: C-f2ca8515a4f85d4084dc48434a48be8a
+statement: All integers from 2 through 1000000 descend strictly in at most 176 shortcut
+  steps. The scan used 3484856 steps.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5ffb8f6aef1856d9a7e9f6e81e38c22f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+    observed: {}
+  outcome:
+    name: Direct small starts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All integers from 2 through 1000000 descend strictly in at most 176 shortcut
+        steps. The scan used 3484856 steps.
+  provenance:
+    evidence_ids:
+    - E-5ffb8f6aef1856d9a7e9f6e81e38c22f
+    source_ids:
+    - S-be51b4ae383f56b281d9119186aec35c
+    - S-1a4152ab846353b0abdec1202f10133d
+    derivation:
+      kind: calculated
+      method: Direct small starts
+      inputs:
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

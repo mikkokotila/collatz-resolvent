@@ -1,0 +1,44 @@
+id: C-b7991cdd3148528f8602c5fb42e156a9
+statement: Along any infinite family of distinct cycles eventually every true gain
+  maximizing source at every cycle vertex lies in [a,a(1+1/25000)] and passes the
+  five-trit tests at L=100000. No effective threshold is given.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-520bb44a5a56545bb2998bae33e93cae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Any nontrivial positive cycle basin, a its least source. Combine the two preceding
+        starting masks and the five-trit necessary test.
+    observed: {}
+  outcome:
+    name: Transfer to all winners
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Along any infinite family of distinct cycles eventually every true gain
+        maximizing source at every cycle vertex lies in [a,a(1+1/25000)] and passes
+        the five-trit tests at L=100000. No effective threshold is given.
+  provenance:
+    evidence_ids:
+    - E-520bb44a5a56545bb2998bae33e93cae
+    source_ids:
+    - S-4ad89f357fb857efb1346acb76c76426
+    - S-1a4152ab846353b0abdec1202f10133d
+    - S-be51b4ae383f56b281d9119186aec35c
+    derivation:
+      kind: calculated
+      method: Transfer to all winners
+      inputs:
+      - Any nontrivial positive cycle basin, a its least source. Combine the two preceding
+        starting masks and the five-trit necessary test.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

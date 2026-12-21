@@ -1,0 +1,46 @@
+id: C-157a5ca4dfe255a7a0976475883edff1
+statement: The formal witness survives the combined starting masks but fails the five-trit
+  comparison at step 1539 at both floors. Its endpoint residue modulo 243 is 122 with
+  gain 3/2.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9df6c324797e5967ab05542fe04253e3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - The floors are 100000 and 1000000. Test the supplied 4096-step instance and
+        arbitrary finite continuations of control words. Distinguish the Lean-checked
+        example from the family checked mathematically and computationally.
+    observed: {}
+  outcome:
+    name: Five trits catch the example
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The formal witness survives the combined starting masks but fails the
+        five-trit comparison at step 1539 at both floors. Its endpoint residue modulo
+        243 is 122 with gain 3/2.
+  provenance:
+    evidence_ids:
+    - E-9df6c324797e5967ab05542fe04253e3
+    source_ids:
+    - S-5dac81c813e658daa3b9b0c4ed5be986
+    - S-4ad89f357fb857efb1346acb76c76426
+    - S-be51b4ae383f56b281d9119186aec35c
+    derivation:
+      kind: calculated
+      method: Five trits catch the example
+      inputs:
+      - The floors are 100000 and 1000000. Test the supplied 4096-step instance and
+        arbitrary finite continuations of control words. Distinguish the Lean-checked
+        example from the family checked mathematically and computationally.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

@@ -1,0 +1,46 @@
+id: C-c40f057da54251678d0b7229a8dcd9fa
+statement: Given genuine first entry, its low H source bits and v max(J,0) ternary
+  digits of the lift suffice to decide if the unique tilted cut is at e. If the original
+  is truly maximizing no lift digits are needed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-412e864fe2845f718c4f41b6e1015eb1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ.
+        Let a be the least basin source, first entry e after H steps with R odd departures.
+        Here H is the entry time. Let d be a lower bound for the distance to every
+        other basin source and F the additive offset in price A=a+F.
+    observed: {}
+  outcome:
+    name: Entry decision
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Given genuine first entry, its low H source bits and v max(J,0) ternary
+        digits of the lift suffice to decide if the unique tilted cut is at e. If
+        the original is truly maximizing no lift digits are needed.
+  provenance:
+    evidence_ids:
+    - E-412e864fe2845f718c4f41b6e1015eb1
+    source_ids:
+    - S-ac8ec3406fab5d0da7f80f1f3ecfc7c9
+    derivation:
+      kind: calculated
+      method: Entry decision
+      inputs:
+      - Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ.
+        Let a be the least basin source, first entry e after H steps with R odd departures.
+        Here H is the entry time. Let d be a lower bound for the distance to every
+        other basin source and F the additive offset in price A=a+F.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

@@ -1,0 +1,49 @@
+id: C-aec74f51dc635ffc81276a67189eb69f
+statement: Only Q=137528045312 and 890638885193 admit a lower determinant-one tilt
+  among the 49. Both have closest lower 1193652440098/753110839881. At either candidate
+  any two cuts require winning arrivals separated by at least 753110839881 odd inputs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e49aeabe95765a8b9ec4a8e946917c1a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Assume convergence below F=2075 times 2^60 and the preceding computer-assisted
+        conditions. Least odd period clock with unrestricted width. Apply both rational
+        denominator criteria to all 49 supplied pairs through one trillion. Use 110-term
+        rational bounds on ln 2 and ln 3. No existence inference.
+    observed: {}
+  outcome:
+    name: Two unit pairs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Only Q=137528045312 and 890638885193 admit a lower determinant-one tilt
+        among the 49. Both have closest lower 1193652440098/753110839881. At either
+        candidate any two cuts require winning arrivals separated by at least 753110839881
+        odd inputs.
+  provenance:
+    evidence_ids:
+    - E-e49aeabe95765a8b9ec4a8e946917c1a
+    source_ids:
+    - S-e7ff210f3ab052d195cd7091ac907421
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    - S-bc11ae46ae3a566f9b10b0cef562f92d
+    derivation:
+      kind: calculated
+      method: Two unit pairs
+      inputs:
+      - Assume convergence below F=2075 times 2^60 and the preceding computer-assisted
+        conditions. Least odd period clock with unrestricted width. Apply both rational
+        denominator criteria to all 49 supplied pairs through one trillion. Use 110-term
+        rational bounds on ln 2 and ln 3. No existence inference.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

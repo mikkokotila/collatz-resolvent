@@ -1,0 +1,47 @@
+id: C-8519625658fa5a129fba6bdb2e988ca5
+statement: Generate the adjacent mediant bracket of λ. For the lower denominator test
+  take the cheapest lower record with v>R. Stop once v>R and the upper endpoint is
+  at most P/Q. For the upper test take the first upper record with D>Q+R. Both costs
+  are minimal for their respective tests.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c879afb7e0af5d03b76a17b71f606ee8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on
+        the total span of their winning counts. Apply the estimates separately to
+        each span R≥0.
+    observed: {}
+  outcome:
+    name: Denominator optimization
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Generate the adjacent mediant bracket of λ. For the lower denominator
+        test take the cheapest lower record with v>R. Stop once v>R and the upper
+        endpoint is at most P/Q. For the upper test take the first upper record with
+        D>Q+R. Both costs are minimal for their respective tests.
+  provenance:
+    evidence_ids:
+    - E-c879afb7e0af5d03b76a17b71f606ee8
+    source_ids:
+    - S-1cf6f5b3072257bf977d9797833c29a8
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    derivation:
+      kind: calculated
+      method: Denominator optimization
+      inputs:
+      - For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on
+        the total span of their winning counts. Apply the estimates separately to
+        each span R≥0.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

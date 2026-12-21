@@ -1,0 +1,41 @@
+id: C-c125b23935fb544fb6b55157c472ab10
+statement: If the number of true cuts exceeds A+1 some true winning arrival exceeds
+  the previous winner extended to it by at least H odd departures.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-96b3049c84a350218f900af91def0db9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation,
+        w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q.
+    observed: {}
+  outcome:
+    name: Many cuts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If the number of true cuts exceeds A+1 some true winning arrival exceeds
+        the previous winner extended to it by at least H odd departures.
+  provenance:
+    evidence_ids:
+    - E-96b3049c84a350218f900af91def0db9
+    source_ids:
+    - S-bc11ae46ae3a566f9b10b0cef562f92d
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    derivation:
+      kind: calculated
+      method: Many cuts
+      inputs:
+      - Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation,
+        w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

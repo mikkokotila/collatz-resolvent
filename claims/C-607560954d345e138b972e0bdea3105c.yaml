@@ -1,0 +1,44 @@
+id: C-607560954d345e138b972e0bdea3105c
+statement: For the modified family the date-1539 endpoint has capped incoming gain
+  one for every odd budget from one through nineteen.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fc865f63c6755f458727eb3505c238a9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - The floors are 100000 and 1000000. Test the supplied 4096-step instance and
+        arbitrary finite continuations of control words. Distinguish the Lean-checked
+        example from the family checked mathematically and computationally.
+    observed: {}
+  outcome:
+    name: Endpoint alone
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the modified family the date-1539 endpoint has capped incoming gain
+        one for every odd budget from one through nineteen.
+  provenance:
+    evidence_ids:
+    - E-fc865f63c6755f458727eb3505c238a9
+    source_ids:
+    - S-5dac81c813e658daa3b9b0c4ed5be986
+    - S-4ad89f357fb857efb1346acb76c76426
+    - S-be51b4ae383f56b281d9119186aec35c
+    derivation:
+      kind: calculated
+      method: Endpoint alone
+      inputs:
+      - The floors are 100000 and 1000000. Test the supplied 4096-step instance and
+        arbitrary finite continuations of control words. Distinguish the Lean-checked
+        example from the family checked mathematically and computationally.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

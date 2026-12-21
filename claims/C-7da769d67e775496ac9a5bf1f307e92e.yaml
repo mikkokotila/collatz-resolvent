@@ -1,0 +1,43 @@
+id: C-7da769d67e775496ac9a5bf1f307e92e
+statement: Every true cut with winning odd count below v is also tilted. If every
+  true cut has count below H−Q, the tilted cut is true and all true winners on the
+  cycle maximize the tilt.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4550d3cf8ad85003a8d05afcfc63a5b2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation,
+        w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q.
+    observed: {}
+  outcome:
+    name: Transfer of a cut
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every true cut with winning odd count below v is also tilted. If every
+        true cut has count below H−Q, the tilted cut is true and all true winners
+        on the cycle maximize the tilt.
+  provenance:
+    evidence_ids:
+    - E-4550d3cf8ad85003a8d05afcfc63a5b2
+    source_ids:
+    - S-bc11ae46ae3a566f9b10b0cef562f92d
+    - S-35d7d77a824450eeaa0033ea7180bf8d
+    derivation:
+      kind: calculated
+      method: Transfer of a cut
+      inputs:
+      - Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation,
+        w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

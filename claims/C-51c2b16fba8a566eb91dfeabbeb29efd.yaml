@@ -1,0 +1,44 @@
+id: C-51c2b16fba8a566eb91dfeabbeb29efd
+statement: At P=27,Q=17,D=71515, minimum 5184757, the tilted cut is at zero, the only
+  true cut at six. At the minimum a true winner has 65 odd inputs and 103 steps, strictly
+  losing to the tilted empty path.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cd29711e59675bb18caa60361891350f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Fixed denominator rational controls, positive numerator dynamics. P counts
+        steps in a least cycle and Q counts odd departures. All positive numerator
+        arrivals and the empty path compete.
+      - Control only. Positive numerators with even halving and odd update (3x+D)/2.
+        Reduced cycle denominator D coprime to six. Compare full incoming winners
+        with the closest admissible lower determinant-one tilt.
+    observed: {}
+  outcome:
+    name: Cut moves
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At P=27,Q=17,D=71515, minimum 5184757, the tilted cut is at zero, the
+        only true cut at six. At the minimum a true winner has 65 odd inputs and 103
+        steps, strictly losing to the tilted empty path.
+  provenance:
+    evidence_ids:
+    - E-cd29711e59675bb18caa60361891350f
+    source_ids:
+    - S-a0068897f0e6596ba2039dd6291ee596
+    derivation:
+      kind: calculated
+      method: Cut moves
+      inputs:
+      - Control only. Positive numerators with even halving and odd update (3x+D)/2.
+        Reduced cycle denominator D coprime to six. Compare full incoming winners
+        with the closest admissible lower determinant-one tilt.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

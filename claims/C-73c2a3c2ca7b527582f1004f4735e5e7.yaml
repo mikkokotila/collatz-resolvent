@@ -1,0 +1,46 @@
+id: C-73c2a3c2ca7b527582f1004f4735e5e7
+statement: With joint starting weights and five endpoint trits at the same floor 100000,
+  surviving percentages are approximately 4.49741131·10^(−34) at 2048 and 2.23462125·10^(−65)
+  at 4096, reductions of 26.461241 and 27.289965 percent from the exact supplied populations.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6c3e0251c80f57c6ad03a4b579349257
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+    observed: {}
+  outcome:
+    name: Stronger arithmetic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With joint starting weights and five endpoint trits at the same floor
+        100000, surviving percentages are approximately 4.49741131·10^(−34) at 2048
+        and 2.23462125·10^(−65) at 4096, reductions of 26.461241 and 27.289965 percent
+        from the exact supplied populations.
+  provenance:
+    evidence_ids:
+    - E-6c3e0251c80f57c6ad03a4b579349257
+    source_ids:
+    - S-1a4152ab846353b0abdec1202f10133d
+    - S-536768c019a95fbb9760d5830fd2b053
+    derivation:
+      kind: calculated
+      method: Stronger arithmetic
+      inputs:
+      - Compare the same shortcut depths 23 through 4096 and blocks of 19683 times
+        2^d consecutive starts. New continuation counts are arithmetic, using a previously
+        verified recurrence and shared starting masks.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1

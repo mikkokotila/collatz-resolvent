@@ -1,0 +1,43 @@
+id: C-b8e3607f13705ded808e9885ad5ad73b
+statement: A positive start at least 100000 with no descent has 485h>306d at every
+  positive date, hence at least 2585 odd departures through 4096. The strict power
+  test for this slope first holds at floor 99781.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3eab6912b377590da39642f9c99b9fc8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
+        shortcut period P, odd count Q. An arrival with r odd departures in h steps
+        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Supplied CertifiedCompression standalone proof, tree 9b4f5006. The ordinary
+        goal is reaching one, d counts shortcut steps and h counts odd inputs.
+    observed: {}
+  outcome:
+    name: Necessary growth
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A positive start at least 100000 with no descent has 485h>306d at every
+        positive date, hence at least 2585 odd departures through 4096. The strict
+        power test for this slope first holds at floor 99781.
+  provenance:
+    evidence_ids:
+    - E-3eab6912b377590da39642f9c99b9fc8
+    source_ids:
+    - S-536768c019a95fbb9760d5830fd2b053
+    - S-27cd6e5013625e44b3ff93bff1c7db0c
+    derivation:
+      kind: calculated
+      method: Necessary growth
+      inputs:
+      - Supplied CertifiedCompression standalone proof, tree 9b4f5006. The ordinary
+        goal is reaching one, d counts shortcut steps and h counts odd inputs.
+edition:
+  submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
+  number: 1
