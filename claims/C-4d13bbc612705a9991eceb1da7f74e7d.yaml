@@ -1,0 +1,41 @@
+id: C-4d13bbc612705a9991eceb1da7f74e7d
+statement: If log B=O(T) then βm+V≤2βQ+o(Q).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b832a2d4da90577d8f0ad103cb6cdaba
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. M and B are the least and greatest odd
+        states. a_i counts divisions in 2^a_i x_{i+1}=3x_i+1. T tends to infinity.
+        Assume T=o(Q). Disjoint stretches of length ≥εT on the first lap match disjoint
+        stretches in cyclic order on the second at nonzero lags within o(T) of one
+        reference lag. m counts matched dates and V divisions in one copy. Fixed ε>0.
+      - Maximum hypothesis covers the entire lap.
+    observed: {}
+  outcome:
+    name: Lap with a height cap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If log B=O(T) then βm+V≤2βQ+o(Q).
+  provenance:
+    evidence_ids:
+    - E-b832a2d4da90577d8f0ad103cb6cdaba
+    source_ids:
+    - S-8cadfb101ff55418aaebc11a38c12ec6
+    derivation:
+      kind: calculated
+      method: Lap with a height cap
+      inputs:
+      - Maximum hypothesis covers the entire lap.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

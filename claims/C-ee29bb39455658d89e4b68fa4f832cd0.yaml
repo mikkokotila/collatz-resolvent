@@ -1,0 +1,42 @@
+id: C-ee29bb39455658d89e4b68fa4f832cd0
+statement: If log B=O(log Q), the minimum of s(h) over nonzero rotations divided by
+  Q/log Q tends to infinity.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-accea850811b52b9844cb2e5ab615c38
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. M and B are the least and greatest odd
+        states. a_i counts divisions in 2^a_i x_{i+1}=3x_i+1. T tends to infinity.
+        For any nonidentity rotation h, let s=s(h) count unequal individual letters
+        a_i and a_{i+h}. Put n=Q/s and F=mean log x_i.
+      - Primitive integer cycles. No explicit growth rate or threshold.
+    observed: {}
+  outcome:
+    name: Polynomial maximum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If log B=O(log Q), the minimum of s(h) over nonzero rotations divided
+        by Q/log Q tends to infinity.
+  provenance:
+    evidence_ids:
+    - E-accea850811b52b9844cb2e5ab615c38
+    source_ids:
+    - S-8871403de80c56e48822910c673c65f6
+    derivation:
+      kind: calculated
+      method: Polynomial maximum
+      inputs:
+      - Primitive integer cycles. No explicit growth rate or threshold.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

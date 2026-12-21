@@ -1,0 +1,43 @@
+id: C-6154864b827a56a0a2ee668e0e112163
+statement: If the mean log x_i is O(T), then m≤(2β/λ+o(1))Q, with leading coefficient
+  below .738141.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d3cab17763f75d008154fb9f5eee4af7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. M and B are the least and greatest odd
+        states. a_i counts divisions in 2^a_i x_{i+1}=3x_i+1. T tends to infinity.
+        Assume T=o(Q). Disjoint stretches of length ≥εT on the first lap match disjoint
+        stretches in cyclic order on the second at nonzero lags within o(T) of one
+        reference lag. m counts matched dates and V divisions in one copy. Fixed ε>0.
+      - No maximum cap. The conclusion bounds length only.
+    observed: {}
+  outcome:
+    name: Lap with a mean cap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If the mean log x_i is O(T), then m≤(2β/λ+o(1))Q, with leading coefficient
+        below .738141.
+  provenance:
+    evidence_ids:
+    - E-d3cab17763f75d008154fb9f5eee4af7
+    source_ids:
+    - S-8cadfb101ff55418aaebc11a38c12ec6
+    derivation:
+      kind: calculated
+      method: Lap with a mean cap
+      inputs:
+      - No maximum cap. The conclusion bounds length only.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

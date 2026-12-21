@@ -1,0 +1,45 @@
+id: C-bd1d2337e2d65100bcecfa67b0f77994
+statement: Two different lists from the same directed edge with unmarked source and
+  no wraps, equal transition count and total advances each ≤W cannot end at one vertex.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4f21089d19225c13b2e3597a377ea560
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. P successive shortcut
+        dates y_i of a positive integer path using y/2 on even and (3y+1)/2 on odd
+        states. For fixed sign τ=±1 take ordered pairs satisfying |y_i+τy_j−D|≤Δ for
+        D>0, Δ≥0. Dates used at most once in each role. N=log(D/(1+Δ)), W=min(P,floor(N/100)),
+        H=2ceil(P/W) when N≥100.
+      - N≥100. Choose the next or second next incidence at each transition. Use the
+        mark tolerance 2^(−N+20W) and rational height cap 2^(20W).
+    observed: {}
+  outcome:
+    name: Path collisions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Two different lists from the same directed edge with unmarked source and
+        no wraps, equal transition count and total advances each ≤W cannot end at
+        one vertex.
+  provenance:
+    evidence_ids:
+    - E-4f21089d19225c13b2e3597a377ea560
+    source_ids:
+    - S-0ebfd731651650b996e8a9c492109ddf
+    derivation:
+      kind: calculated
+      method: Path collisions
+      inputs:
+      - N≥100. Choose the next or second next incidence at each transition. Use the
+        mark tolerance 2^(−N+20W) and rational height cap 2^(20W).
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

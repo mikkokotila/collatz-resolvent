@@ -1,0 +1,42 @@
+id: C-537d7ae0b13159b488b3c26a5f6ece70
+statement: For V divisions in one copy of each match, λν(m−m_*)+V−m≤β(n_X+n_Y)+log(X₀Y₀)+o(T).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d10c5ea4d1fd5dacb2cba1f12b11e288
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Two positive odd path
+        segments X,Y of lengths n_X,n_Y=O(T), logs in [κT,CT] for fixed 0<κ≤C, T→∞.
+        States distinct within each segment and prime to three. Boundedly many disjoint
+        matching letter blocks per track with distinct paired starts p_i,q_i. Let
+        A,B be prefix division totals and s_i=2^(A_{p_i}−B_{q_i})3^(q_i−p_i). Length
+        m counts matched dates once and m_* the largest total for one exact s_i. Set
+        ν=1/2, or 1 for equal order with each paired starting log ratio o(T).
+      - No concentration needed beyond the bounds on both segments.
+    observed: {}
+  outcome:
+    name: Keeping divisions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For V divisions in one copy of each match, λν(m−m_*)+V−m≤β(n_X+n_Y)+log(X₀Y₀)+o(T).
+  provenance:
+    evidence_ids:
+    - E-d10c5ea4d1fd5dacb2cba1f12b11e288
+    source_ids:
+    - S-0ba9646f7fa058b8bdd5747eb21809cc
+    derivation:
+      kind: calculated
+      method: Keeping divisions
+      inputs:
+      - No concentration needed beyond the bounds on both segments.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

@@ -1,0 +1,42 @@
+id: C-59886a59def159e884b674e90d892dd8
+statement: Two different starts ≤2^(CT) must have a divergent number of mismatches
+  within the next floor(DT) letters if D>2C/(2−λ).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cb703d7ce4d55240947558b2baf72eda
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. M and B are the least and greatest odd
+        states. a_i counts divisions in 2^a_i x_{i+1}=3x_i+1. T tends to infinity.
+        For any nonidentity rotation h, let s=s(h) count unequal individual letters
+        a_i and a_{i+h}. Put n=Q/s and F=mean log x_i.
+      - Fixed C,D>0, wraps allowed. No assumption T=o(Q).
+    observed: {}
+  outcome:
+    name: Two low starts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Two different starts ≤2^(CT) must have a divergent number of mismatches
+        within the next floor(DT) letters if D>2C/(2−λ).
+  provenance:
+    evidence_ids:
+    - E-cb703d7ce4d55240947558b2baf72eda
+    source_ids:
+    - S-8871403de80c56e48822910c673c65f6
+    derivation:
+      kind: calculated
+      method: Two low starts
+      inputs:
+      - Fixed C,D>0, wraps allowed. No assumption T=o(Q).
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1
