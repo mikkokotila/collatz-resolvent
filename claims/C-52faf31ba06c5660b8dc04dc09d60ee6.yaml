@@ -1,0 +1,44 @@
+id: C-52faf31ba06c5660b8dc04dc09d60ee6
+statement: If gcd(P,K)=4 the joint rank R is at least 3K/4 for every stride. With
+  w=1 this is the rank of the full orbit.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-bc58034b070a5e6798b9e46bc91469c7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive odd
+        integer or rational cycles, common reduced denominator q coprime to six. Use
+        Q=Kw and all regular cuts iw. A lane consists of starts r+jw for fixed 0≤r<w.
+        Set y_j=2^L_j x_{r+jw} with L_j the cumulative total from r through jw steps.
+        Let H be its monic minimal shift annihilator, t=deg H, g=gcd(P,K), n=K/g and
+        b=P/g.
+      - Joint across all starts, including the split case n even.
+    observed: {}
+  outcome:
+    name: Three-quarter rank
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If gcd(P,K)=4 the joint rank R is at least 3K/4 for every stride. With
+        w=1 this is the rank of the full orbit.
+  provenance:
+    evidence_ids:
+    - E-bc58034b070a5e6798b9e46bc91469c7
+    source_ids:
+    - S-8a064319315d5e6580707d10a24e711b
+    - S-8ef76156a91a5b1ab55aa220f80b4c2e
+    derivation:
+      kind: calculated
+      method: Three-quarter rank
+      inputs:
+      - Joint across all starts, including the split case n even.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

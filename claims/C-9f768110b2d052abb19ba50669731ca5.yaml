@@ -1,0 +1,47 @@
+id: C-9f768110b2d052abb19ba50669731ca5
+statement: For the lane containing a global maximum B and global minimum M taken over
+  the entire cycle, log((B+1)/(M+1))≤δ+β(wt−1)≤δ+β(wR−1). Within one lane the bound
+  relative to its own minimum and maximum is δ+βw(t−1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c737dd4c18c35a81be3bc5e9390b8fcd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive odd
+        integer or rational cycles, common reduced denominator q coprime to six. Use
+        Q=Kw and all regular cuts iw. A lane consists of starts r+jw for fixed 0≤r<w.
+        Set y_j=2^L_j x_{r+jw} with L_j the cumulative total from r through jw steps.
+        Let H be its monic minimal shift annihilator, t=deg H, g=gcd(P,K), n=K/g and
+        b=P/g.
+      - t refers to the lane of B in the first estimate. R is the rank of the whole
+        regular grid. The global minimum may be in another lane.
+    observed: {}
+  outcome:
+    name: Width from rank
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the lane containing a global maximum B and global minimum M taken
+        over the entire cycle, log((B+1)/(M+1))≤δ+β(wt−1)≤δ+β(wR−1). Within one lane
+        the bound relative to its own minimum and maximum is δ+βw(t−1).
+  provenance:
+    evidence_ids:
+    - E-c737dd4c18c35a81be3bc5e9390b8fcd
+    source_ids:
+    - S-1c524001778c564ba78aad61bb484ed8
+    derivation:
+      kind: calculated
+      method: Width from rank
+      inputs:
+      - t refers to the lane of B in the first estimate. R is the rank of the whole
+        regular grid. The global minimum may be in another lane.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

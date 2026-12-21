@@ -1,0 +1,48 @@
+id: C-eaf6caea2b0a5c44b479776782e5bdbc
+statement: At all but o(Q) dates A_i(l)≤f_i+f_{i+h}+εT for all matched lengths l≤LT
+  at the chosen lag. Equivalently up to o(T) one may use λl≤f_i+f_{i+h+l}+εT, or swap
+  the tracks.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-03319d03142457f48cb6ca327286ca46
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. T≥log Q, T=o(Q), h nonzero modulo Q,
+        M and B the least and greatest odd states. Set f_i=log(x_i/M), A_i(l) the
+        total divisions on l steps from i. A match at i means identical letters starting
+        at i and i+h for l steps.
+      - Every fixed ε,L>0, arbitrary width. Uniform count in the lag, separate exceptional
+        set for each lag.
+    observed: {}
+  outcome:
+    name: Matched division totals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At all but o(Q) dates A_i(l)≤f_i+f_{i+h}+εT for all matched lengths l≤LT
+        at the chosen lag. Equivalently up to o(T) one may use λl≤f_i+f_{i+h+l}+εT,
+        or swap the tracks.
+  provenance:
+    evidence_ids:
+    - E-03319d03142457f48cb6ca327286ca46
+    source_ids:
+    - S-c9d7aeeff23f54a78b51e35903acc7c6
+    - S-e1f9aaa7725b5d5f8c3ea3afa9e920ce
+    - S-b3b43501e7da5966af334eb7ff889da7
+    derivation:
+      kind: calculated
+      method: Matched division totals
+      inputs:
+      - Every fixed ε,L>0, arbitrary width. Uniform count in the lag, separate exceptional
+        set for each lag.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

@@ -1,0 +1,43 @@
+id: C-36d6c56814e7502c9239e125d4f77267
+statement: A represented order d contributes nφ(d) roots, except possibly for n even
+  and d congruent to 4 modulo 8, when it contributes at least half that many.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c475579347fb5eccb5c342baf8984ba8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive odd
+        integer or rational cycles, common reduced denominator q coprime to six. Use
+        Q=Kw and all regular cuts iw. A lane consists of starts r+jw for fixed 0≤r<w.
+        Set y_j=2^L_j x_{r+jw} with L_j the cumulative total from r through jw steps.
+        Let H be its monic minimal shift annihilator, t=deg H, g=gcd(P,K), n=K/g and
+        b=P/g.
+      - Each represented packet. Counting does not require coprimality.
+    observed: {}
+  outcome:
+    name: Minimum degree per retained order
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A represented order d contributes nφ(d) roots, except possibly for n even
+        and d congruent to 4 modulo 8, when it contributes at least half that many.
+  provenance:
+    evidence_ids:
+    - E-c475579347fb5eccb5c342baf8984ba8
+    source_ids:
+    - S-8ef76156a91a5b1ab55aa220f80b4c2e
+    derivation:
+      kind: calculated
+      method: Minimum degree per retained order
+      inputs:
+      - Each represented packet. Counting does not require coprimality.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

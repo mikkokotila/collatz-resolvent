@@ -1,0 +1,44 @@
+id: C-a83d7bedc30a54a2a0f967a9c68da22e
+statement: For unequal positive integers X,Y the reduced heights of X/Y and (3X+1)/(3Y+1)
+  have product at least 3 max(X,Y).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4222ef2b5ae25d658c68bb050b665481
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. T≥log Q, T=o(Q), h nonzero modulo Q,
+        M and B the least and greatest odd states. Set f_i=log(x_i/M), A_i(l) the
+        total divisions on l steps from i. A match at i means identical letters starting
+        at i and i+h for l steps.
+      - Height means maximum of numerator and denominator. No orbit premise needed
+        for the algebra.
+    observed: {}
+  outcome:
+    name: Two consecutive ratios
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For unequal positive integers X,Y the reduced heights of X/Y and (3X+1)/(3Y+1)
+        have product at least 3 max(X,Y).
+  provenance:
+    evidence_ids:
+    - E-4222ef2b5ae25d658c68bb050b665481
+    source_ids:
+    - S-c9d7aeeff23f54a78b51e35903acc7c6
+    derivation:
+      kind: calculated
+      method: Two consecutive ratios
+      inputs:
+      - Height means maximum of numerator and denominator. No orbit premise needed
+        for the algebra.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

@@ -1,0 +1,45 @@
+id: C-8c43aec1cffe5cd39bda184db589e0c7
+statement: The rank of a lane of normalized cut columns is t. For any collection of
+  lanes the joint rank R is the degree of the least common multiple of the corresponding
+  H.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7695d0573c6a5831b744066554076b98
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive odd
+        integer or rational cycles, common reduced denominator q coprime to six. Use
+        Q=Kw and all regular cuts iw. A lane consists of starts r+jw for fixed 0≤r<w.
+        Set y_j=2^L_j x_{r+jw} with L_j the cumulative total from r through jw steps.
+        Let H be its monic minimal shift annihilator, t=deg H, g=gcd(P,K), n=K/g and
+        b=P/g.
+      - Regular grids only.
+    observed: {}
+  outcome:
+    name: Regular grid rank
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The rank of a lane of normalized cut columns is t. For any collection
+        of lanes the joint rank R is the degree of the least common multiple of the
+        corresponding H.
+  provenance:
+    evidence_ids:
+    - E-7695d0573c6a5831b744066554076b98
+    source_ids:
+    - S-8ef76156a91a5b1ab55aa220f80b4c2e
+    derivation:
+      kind: calculated
+      method: Regular grid rank
+      inputs:
+      - Regular grids only.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

@@ -1,0 +1,43 @@
+id: C-440239fb13535fa1b8cd5ecdbde0930f
+statement: An exactly solvable projected graph has at most b(H)=min(H²,2H+floor(H²/4))
+  edges, counting loops and singles.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a06df1c68c0e52d9a77b005c981a103f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles. R counts rises a_i=1, r(S) counts unordered pairs of different dates
+        with x_i+x_j=S. In a projected graph a vertex is a window of dates, and s_t=3^t
+        2^(−A_t) from the window origin with cumulative A_t. An edge imposes s_t X_c+s_u
+        X_d=1 with distinct incidence dates, or s_t X_c=1 for a single. Variables
+        are positive rationals.
+      - H windows.
+    observed: {}
+  outcome:
+    name: Window count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An exactly solvable projected graph has at most b(H)=min(H²,2H+floor(H²/4))
+        edges, counting loops and singles.
+  provenance:
+    evidence_ids:
+    - E-a06df1c68c0e52d9a77b005c981a103f
+    source_ids:
+    - S-9074fbfe1ef45d9493d7dc9c6988f0f2
+    derivation:
+      kind: calculated
+      method: Window count
+      inputs:
+      - H windows.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

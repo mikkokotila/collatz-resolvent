@@ -1,0 +1,41 @@
+id: C-ecbbefbea7495d9297f57750245de5ac
+statement: q divides |H(3^w)| which divides 2^P−3^Q. In particular q≤(2^(P/K)+3^w)^t.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4c2f28b40fe4578f894751348b081bca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive odd
+        integer or rational cycles, common reduced denominator q coprime to six. Use
+        Q=Kw and all regular cuts iw. A lane consists of starts r+jw for fixed 0≤r<w.
+        Set y_j=2^L_j x_{r+jw} with L_j the cumulative total from r through jw steps.
+        Let H be its monic minimal shift annihilator, t=deg H, g=gcd(P,K), n=K/g and
+        b=P/g.
+      - All sampled lanes.
+    observed: {}
+  outcome:
+    name: Rank and common denominator
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: q divides |H(3^w)| which divides 2^P−3^Q. In particular q≤(2^(P/K)+3^w)^t.
+  provenance:
+    evidence_ids:
+    - E-4c2f28b40fe4578f894751348b081bca
+    source_ids:
+    - S-8ef76156a91a5b1ab55aa220f80b4c2e
+    derivation:
+      kind: calculated
+      method: Rank and common denominator
+      inputs:
+      - All sampled lanes.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1
