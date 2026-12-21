@@ -10,10 +10,10 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
-        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
-        width restriction. Assume convergence below the named even floor F.
-      - No width bound. F is the verification floor when a floor is needed.
+      - Any finite positive shortcut path or set of departures. G(x) is the maximum
+        gain 3^r/2^h of a positive arrival including the empty one. Here F>0 is a
+        weight scale, without assuming nonconvergence.
+      - Any shortcut horizon H≥1 and real slope c. Write o=x modulo two.
     observed: {}
   outcome:
     name: Why keep boundary terms
@@ -33,7 +33,7 @@ envelope:
       kind: calculated
       method: Why keep boundary terms
       inputs:
-      - No width bound. F is the verification floor when a floor is needed.
+      - Any shortcut horizon H≥1 and real slope c. Write o=x modulo two.
 edition:
   submission_id: RUN-c0e10f04b82e70e38612775845c74a36
   number: 1

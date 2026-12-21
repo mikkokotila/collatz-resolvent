@@ -2780,7 +2780,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
+              "Positive integer shortcut map. Conditional statements about a possible nontrivial cycle and its basin.",
               "No width bound. F is the verification floor when a floor is needed."
             ]
           },
@@ -2825,7 +2825,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
+              "Positive integer shortcut map. Conditional statements about a possible nontrivial cycle and its basin.",
               "No width bound. F is the verification floor when a floor is needed."
             ]
           },
@@ -2860,7 +2860,7 @@
     },
     {
       "id": "c-price",
-      "statement": "For weight w=o(F/x−c) at shortcut input x, let S_j sum j consecutive weights, C=−min S_j on 0≤j<H, D=(min S_j on 1≤j≤H)_+, R=(−C−S_H)_+. With b=x/G(x), U=3F ln b−C, slack σ=ln(2G(Tx)/(3^o G(x))) and η=o(F/x−3F ln(1+1/(3x))), D=U(Tx)−U(x)−co+3Fσ+η+R.",
+      "statement": "For H≥1 and odd indicator o, take weight w=o(F/x−c) at shortcut input x. Let S_j sum j consecutive weights, C=−min S_j on 0≤j<H, D=(min S_j on 1≤j≤H)_+, R=(−C−S_H)_+. With b=x/G(x), U=3F ln b−C, slack σ=ln(2G(Tx)/(3^o G(x))) and η=o(F/x−3F ln(1+1/(3x))), D=U(Tx)−U(x)−co+3Fσ+η+R.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2870,8 +2870,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
-              "No width bound. F is the verification floor when a floor is needed."
+              "Any finite positive shortcut path or set of departures. G(x) is the maximum gain 3^r/2^h of a positive arrival including the empty one. Here F>0 is a weight scale, without assuming nonconvergence.",
+              "Any shortcut horizon H≥1 and real slope c. Write o=x modulo two."
             ]
           },
           "observed": {}
@@ -2883,7 +2883,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For weight w=o(F/x−c) at shortcut input x, let S_j sum j consecutive weights, C=−min S_j on 0≤j<H, D=(min S_j on 1≤j≤H)_+, R=(−C−S_H)_+. With b=x/G(x), U=3F ln b−C, slack σ=ln(2G(Tx)/(3^o G(x))) and η=o(F/x−3F ln(1+1/(3x))), D=U(Tx)−U(x)−co+3Fσ+η+R."
+            "text": "For H≥1 and odd indicator o, take weight w=o(F/x−c) at shortcut input x. Let S_j sum j consecutive weights, C=−min S_j on 0≤j<H, D=(min S_j on 1≤j≤H)_+, R=(−C−S_H)_+. With b=x/G(x), U=3F ln b−C, slack σ=ln(2G(Tx)/(3^o G(x))) and η=o(F/x−3F ln(1+1/(3x))), D=U(Tx)−U(x)−co+3Fσ+η+R."
           }
         },
         "provenance": {
@@ -2897,7 +2897,7 @@
             "kind": "calculated",
             "method": "Boundary identity",
             "inputs": [
-              "No width bound. F is the verification floor when a floor is needed."
+              "Any shortcut horizon H≥1 and real slope c. Write o=x modulo two."
             ]
           }
         }
@@ -2905,7 +2905,7 @@
     },
     {
       "id": "c-union",
-      "statement": "For any set of distinct departures the U term sums to Σ_y U(y)(indegree in the set minus membership). On a path n→y with gain g and r odd departures the D sum is 3F ln(b_y/n)+3F ln(G(y)/g)−cr+C(n)−C(y)+Σ(η+R).",
+      "statement": "For any finite set of distinct departures the U term sums to Σ_y U(y)(indegree in the set minus membership). On a path n→y with gain g and r odd departures the D sum is 3F ln(b_y/n)+3F ln(G(y)/g)−cr+C(n)−C(y)+Σ(η+R).",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2915,8 +2915,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
-              "No width bound. F is the verification floor when a floor is needed."
+              "Any finite positive shortcut path or set of departures. G(x) is the maximum gain 3^r/2^h of a positive arrival including the empty one. Here F>0 is a weight scale, without assuming nonconvergence.",
+              "Any shortcut horizon H≥1 and real slope c. Write o=x modulo two."
             ]
           },
           "observed": {}
@@ -2928,7 +2928,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For any set of distinct departures the U term sums to Σ_y U(y)(indegree in the set minus membership). On a path n→y with gain g and r odd departures the D sum is 3F ln(b_y/n)+3F ln(G(y)/g)−cr+C(n)−C(y)+Σ(η+R)."
+            "text": "For any finite set of distinct departures the U term sums to Σ_y U(y)(indegree in the set minus membership). On a path n→y with gain g and r odd departures the D sum is 3F ln(b_y/n)+3F ln(G(y)/g)−cr+C(n)−C(y)+Σ(η+R)."
           }
         },
         "provenance": {
@@ -2942,7 +2942,7 @@
             "kind": "calculated",
             "method": "Incidence conservation",
             "inputs": [
-              "No width bound. F is the verification floor when a floor is needed."
+              "Any shortcut horizon H≥1 and real slope c. Write o=x modulo two."
             ]
           }
         }
@@ -2960,8 +2960,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
-              "No width bound. F is the verification floor when a floor is needed."
+              "Any finite positive shortcut path or set of departures. G(x) is the maximum gain 3^r/2^h of a positive arrival including the empty one. Here F>0 is a weight scale, without assuming nonconvergence.",
+              "Any shortcut horizon H≥1 and real slope c. Write o=x modulo two."
             ]
           },
           "observed": {}
@@ -2987,7 +2987,7 @@
             "kind": "calculated",
             "method": "Why keep boundary terms",
             "inputs": [
-              "No width bound. F is the verification floor when a floor is needed."
+              "Any shortcut horizon H≥1 and real slope c. Write o=x modulo two."
             ]
           }
         }
@@ -2995,7 +2995,7 @@
     },
     {
       "id": "c-paths",
-      "statement": "At H=96 each previous row pays for the cycle reverse deficit and the sum of clipped incoming terms in dual (4) on disjoint lists outside the cycle. Each initial nonunit costs at most 1−c. Conditional on convergence below F=2075 times 2^60, all widths.",
+      "statement": "At H=96 each previous row pays for the cycle reverse deficit and the sum of clipped incoming terms in dual (4) on disjoint lists outside the cycle. For these slopes each initial nonunit costs at most 1−c. Conditional on convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3018,7 +3018,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "At H=96 each previous row pays for the cycle reverse deficit and the sum of clipped incoming terms in dual (4) on disjoint lists outside the cycle. Each initial nonunit costs at most 1−c. Conditional on convergence below F=2075 times 2^60, all widths."
+            "text": "At H=96 each previous row pays for the cycle reverse deficit and the sum of clipped incoming terms in dual (4) on disjoint lists outside the cycle. For these slopes each initial nonunit costs at most 1−c. Conditional on convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -3040,7 +3040,7 @@
     },
     {
       "id": "c-equal",
-      "statement": "At c=0.488 through length 28, odd-first words satisfying the strict homogeneous screen have no duplicate (odd count, affine numerator modulo 3 to that count) at the same length. At length 28 there are 419267 retained words.",
+      "statement": "At c=0.488 through length 28, odd-first words with c max_i x_i < min_j A_j/j in the homogeneous screen of proof §4 have no duplicate (odd count, affine numerator modulo 3 to that count) at the same length. At length 28 there are 419267 retained words.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3050,7 +3050,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
+              "Finite binary words. Homogeneous approximation without a nontrivial cycle premise.",
               "Restricted finite search in homogeneous words. No cycle or nonconvergence hypothesis."
             ]
           },
@@ -3063,7 +3063,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "At c=0.488 through length 28, odd-first words satisfying the strict homogeneous screen have no duplicate (odd count, affine numerator modulo 3 to that count) at the same length. At length 28 there are 419267 retained words."
+            "text": "At c=0.488 through length 28, odd-first words with c max_i x_i < min_j A_j/j in the homogeneous screen of proof §4 have no duplicate (odd count, affine numerator modulo 3 to that count) at the same length. At length 28 there are 419267 retained words."
           }
         },
         "provenance": {
@@ -3085,7 +3085,7 @@
     },
     {
       "id": "c-lifts",
-      "statement": "The 288 row assignments, including repetitions across slopes, send a unit y with word u to a smaller unit w=(ay+b)/2^d with word v and equal endpoint after n and n−d steps. Source lengths are at most 14. Conditional on convergence below F=2075 times 2^60, all widths.",
+      "statement": "The 288 row assignments, including repetitions across slopes, send a start y>F coprime to three with word u to a smaller unit w=(ay+b)/2^d with word v and equal endpoint after n and n−d steps. Source lengths are at most 14. Conditional on convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3108,7 +3108,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The 288 row assignments, including repetitions across slopes, send a unit y with word u to a smaller unit w=(ay+b)/2^d with word v and equal endpoint after n and n−d steps. Source lengths are at most 14. Conditional on convergence below F=2075 times 2^60, all widths."
+            "text": "The 288 row assignments, including repetitions across slopes, send a start y>F coprime to three with word u to a smaller unit w=(ay+b)/2^d with word v and equal endpoint after n and n−d steps. Source lengths are at most 14. Conditional on convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -3315,7 +3315,7 @@
     },
     {
       "id": "c-filter",
-      "statement": "The finite key estimate applies after dropping a prefix-free family of source words. Each key is an odd-first 64-bit word and one unit trit in a bin of width 3 times 2^64. Boundary deductions remain valid. Conditional on convergence below F=2075 times 2^60, all widths.",
+      "statement": "The finite key estimate applies after dropping the validated prefix-free source family for that slope, with injective charge transfer to retained keys. Each key is an odd-first 64-bit word and one unit trit in a bin of width 3 times 2^64. Boundary deductions remain valid. Conditional on convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3338,7 +3338,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The finite key estimate applies after dropping a prefix-free family of source words. Each key is an odd-first 64-bit word and one unit trit in a bin of width 3 times 2^64. Boundary deductions remain valid. Conditional on convergence below F=2075 times 2^60, all widths."
+            "text": "The finite key estimate applies after dropping the validated prefix-free source family for that slope, with injective charge transfer to retained keys. Each key is an odd-first 64-bit word and one unit trit in a bin of width 3 times 2^64. Boundary deductions remain valid. Conditional on convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -5851,7 +5851,7 @@
     },
     {
       "id": "c-progress",
-      "statement": "There are 6220315787398997549 survivors, down 1600001380829809609 (20.46 percent) from the draft, 6.43 percent from the preceding study, and 78.57 percent below the frozen reference. Conditional on convergence below F=2075 times 2^60, all widths.",
+      "statement": "Cumulatively through Q≤10^21, above the prior cutoff Q>137500000000, there are 6220315787398997549 survivors, down 1600001380829809609 (20.46 percent) from the draft, 6.43 percent from the preceding study, and 78.57 percent below the frozen reference. Conditional on convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5862,7 +5862,7 @@
           "asserted": {
             "conditions": [
               "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
-              "Numerical results use convergence below F=2075 times 2^60."
+              "Numerical results use convergence below F=2075 times 2^60. Cumulative interval 137500000000<Q≤10^21."
             ]
           },
           "observed": {}
@@ -5874,7 +5874,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "There are 6220315787398997549 survivors, down 1600001380829809609 (20.46 percent) from the draft, 6.43 percent from the preceding study, and 78.57 percent below the frozen reference. Conditional on convergence below F=2075 times 2^60, all widths."
+            "text": "Cumulatively through Q≤10^21, above the prior cutoff Q>137500000000, there are 6220315787398997549 survivors, down 1600001380829809609 (20.46 percent) from the draft, 6.43 percent from the preceding study, and 78.57 percent below the frozen reference. Conditional on convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -5888,7 +5888,7 @@
             "kind": "calculated",
             "method": "Through 10^21",
             "inputs": [
-              "Numerical results use convergence below F=2075 times 2^60."
+              "Numerical results use convergence below F=2075 times 2^60. Cumulative interval 137500000000<Q≤10^21."
             ]
           }
         }
@@ -7156,7 +7156,7 @@
     },
     {
       "id": "c-blocks",
-      "statement": "For m disjoint climbs of total positive log base 1.5 growth T in state plus one, 0.533040008777(T−100m)<Q(0.556343872224−3MΔ/Q). For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
+      "statement": "For m shortcut arcs sharing no departure in one least lap with total positive log base 1.5 growth T in state plus one, 0.533040008777(T−100m)<Q(0.556343872224−3MΔ/Q). For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -7179,7 +7179,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For m disjoint climbs of total positive log base 1.5 growth T in state plus one, 0.533040008777(T−100m)<Q(0.556343872224−3MΔ/Q). For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
+            "text": "For m shortcut arcs sharing no departure in one least lap with total positive log base 1.5 growth T in state plus one, 0.533040008777(T−100m)<Q(0.556343872224−3MΔ/Q). For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -7516,7 +7516,7 @@
     },
     {
       "id": "c-delay",
-      "statement": "For chains of the earlier 185 arrows starting at y and ending at z, total delay S≤162 ln((y−5)/(z−5))<162 ln(y/F). They synchronize after S+18 and 18 steps respectively but T^S y>z. Conditional on convergence below F=2075 times 2^60, all widths.",
+      "statement": "For nonempty chains of the earlier 185 arrows from nonconvergent active starts y to z, total delay S≤162 ln((y−5)/(z−5))<162 ln(y/F). They synchronize after S+18 and 18 steps respectively but T^S y>z. Conditional on convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -7539,7 +7539,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For chains of the earlier 185 arrows starting at y and ending at z, total delay S≤162 ln((y−5)/(z−5))<162 ln(y/F). They synchronize after S+18 and 18 steps respectively but T^S y>z. Conditional on convergence below F=2075 times 2^60, all widths."
+            "text": "For nonempty chains of the earlier 185 arrows from nonconvergent active starts y to z, total delay S≤162 ln((y−5)/(z−5))<162 ln(y/F). They synchronize after S+18 and 18 steps respectively but T^S y>z. Conditional on convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -7561,7 +7561,7 @@
     },
     {
       "id": "c-discard",
-      "statement": "Drop starts with t≤18+162 ln(y/F) departures left. This costs less than 360/F per finite list in log units. Retained starts cannot use the same terminal charge. Conditional on convergence below F=2075 times 2^60, all widths.",
+      "statement": "On pairwise disjoint simple transient departure lists outside a cycle, drop active starts y with t≤18+162 ln(y/F) departures left. This costs less than 360/F per finite list in log units. Retained starts cannot use the same terminal charge. Conditional on convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -7584,7 +7584,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Drop starts with t≤18+162 ln(y/F) departures left. This costs less than 360/F per finite list in log units. Retained starts cannot use the same terminal charge. Conditional on convergence below F=2075 times 2^60, all widths."
+            "text": "On pairwise disjoint simple transient departure lists outside a cycle, drop active starts y with t≤18+162 ln(y/F) departures left. This costs less than 360/F per finite list in log units. Retained starts cannot use the same terminal charge. Conditional on convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -7831,7 +7831,7 @@
     },
     {
       "id": "c-candidate",
-      "statement": "The two-trit prefix comparison with the best incoming gain permits 368600, 171381400 and 49612987370 classes modulo 9 times 2^h at h=22,32,41. Exact and 10^(−13) decisions agree through 41. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
+      "statement": "The prefix comparison against the gain using at most two odd predecessors permits 368600, 171381400 and 49612987370 classes modulo 9 times 2^h at h=22,32,41. Exact and 10^(−13) decisions agree through 41.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -7841,8 +7841,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Necessary two-trit prefix test for any positive shortcut path with gain within a factor 1+10^(−13) of maximum or exactly maximal.",
+              "Prefix length through 41, including multiplicity of the initial trit pairs."
             ]
           },
           "observed": {}
@@ -7854,7 +7854,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The two-trit prefix comparison with the best incoming gain permits 368600, 171381400 and 49612987370 classes modulo 9 times 2^h at h=22,32,41. Exact and 10^(−13) decisions agree through 41. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
+            "text": "The prefix comparison against the gain using at most two odd predecessors permits 368600, 171381400 and 49612987370 classes modulo 9 times 2^h at h=22,32,41. Exact and 10^(−13) decisions agree through 41."
           }
         },
         "provenance": {
@@ -7868,7 +7868,7 @@
             "kind": "calculated",
             "method": "Prefix counts",
             "inputs": [
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Prefix length through 41, including multiplicity of the initial trit pairs."
             ]
           }
         }

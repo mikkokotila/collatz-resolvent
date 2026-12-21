@@ -1,7 +1,8 @@
 id: C-4ff0172827c958849c86fa285253caf7
-statement: At c=0.488 through length 28, odd-first words satisfying the strict homogeneous
-  screen have no duplicate (odd count, affine numerator modulo 3 to that count) at
-  the same length. At length 28 there are 419267 retained words.
+statement: At c=0.488 through length 28, odd-first words with c max_i x_i < min_j
+  A_j/j in the homogeneous screen of proof §4 have no duplicate (odd count, affine
+  numerator modulo 3 to that count) at the same length. At length 28 there are 419267
+  retained words.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -11,9 +12,8 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
-        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
-        width restriction. Assume convergence below the named even floor F.
+      - Finite binary words. Homogeneous approximation without a nontrivial cycle
+        premise.
       - Restricted finite search in homogeneous words. No cycle or nonconvergence
         hypothesis.
     observed: {}
@@ -23,9 +23,10 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: At c=0.488 through length 28, odd-first words satisfying the strict homogeneous
-        screen have no duplicate (odd count, affine numerator modulo 3 to that count)
-        at the same length. At length 28 there are 419267 retained words.
+      text: At c=0.488 through length 28, odd-first words with c max_i x_i < min_j
+        A_j/j in the homogeneous screen of proof §4 have no duplicate (odd count,
+        affine numerator modulo 3 to that count) at the same length. At length 28
+        there are 419267 retained words.
   provenance:
     evidence_ids:
     - E-ca4893a71b3355a3b75c1b3ad33ca48e
