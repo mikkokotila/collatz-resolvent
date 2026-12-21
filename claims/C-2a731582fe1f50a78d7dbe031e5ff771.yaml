@@ -1,0 +1,43 @@
+id: C-2a731582fe1f50a78d7dbe031e5ff771
+statement: For all cycles of minimum at least M the sum of their Δ is O(M^(−0.0558)).
+  For 0<D≤1 the count of cycles with Δ≥D is O(D^(−0.9442)). The sum of Δ^u over cycles
+  converges for each u>0.9442.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f93bb533eba9588fb078182249337a60
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Each distinct cycle counted once.
+    observed: {}
+  outcome:
+    name: Aggregate reciprocal weight
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For all cycles of minimum at least M the sum of their Δ is O(M^(−0.0558)).
+        For 0<D≤1 the count of cycles with Δ≥D is O(D^(−0.9442)). The sum of Δ^u over
+        cycles converges for each u>0.9442.
+  provenance:
+    evidence_ids:
+    - E-f93bb533eba9588fb078182249337a60
+    source_ids:
+    - S-22e8ff5849695cbc9e50e9ca39135719
+    - S-23eaee6ffe4d5b5a9e9f6f9572af53f1
+    derivation:
+      kind: calculated
+      method: Aggregate reciprocal weight
+      inputs:
+      - Each distinct cycle counted once.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

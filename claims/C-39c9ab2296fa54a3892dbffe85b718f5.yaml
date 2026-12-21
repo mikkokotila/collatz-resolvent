@@ -1,0 +1,45 @@
+id: C-39c9ab2296fa54a3892dbffe85b718f5
+statement: Under the log hypothesis in (P2), each of the three clocks has O(N^ρ) distinct
+  least lengths in any N consecutive positive lengths, with ρ=μη/(1+(1+μ)η), η=0.9442.
+  If the hypothesis is available for every μ>2 then every exponent above 2η/(1+3η)
+  suffices.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1c00d82b85c25973941258e0d4c2deb6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Conditional. No reliance on a conjectural improvement of a logarithmic form.
+    observed: {}
+  outcome:
+    name: Power for distinct periods
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the log hypothesis in (P2), each of the three clocks has O(N^ρ)
+        distinct least lengths in any N consecutive positive lengths, with ρ=μη/(1+(1+μ)η),
+        η=0.9442. If the hypothesis is available for every μ>2 then every exponent
+        above 2η/(1+3η) suffices.
+  provenance:
+    evidence_ids:
+    - E-1c00d82b85c25973941258e0d4c2deb6
+    source_ids:
+    - S-22e8ff5849695cbc9e50e9ca39135719
+    - S-23eaee6ffe4d5b5a9e9f6f9572af53f1
+    derivation:
+      kind: calculated
+      method: Power for distinct periods
+      inputs:
+      - Conditional. No reliance on a conjectural improvement of a logarithmic form.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

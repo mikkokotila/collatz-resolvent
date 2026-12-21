@@ -1,0 +1,48 @@
+id: C-78b6efd7137b5133ac92cea9ff98d866
+statement: With S=U+V modulo 2^p, F and d from S2, one has 6H(S)≥F(k−l)−6d(a−e)k−6·1.344
+  k(D₂+I)+H(X)−6kI−λβk−O(log k) for the retained distribution.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-359c63a2a7e65bf6b5080eab28bf8b99
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Assume a sequence violating the count in S1. Keep the largest class with common
+        r=J_k, first l with l+λJ_l≥λr and r₁=J_l. X and Y are its initial and final
+        words. β=0.00002, ε=0.000001, p=ceil(λr₁+(ε+λβ)k).
+      - ak=r−αk, ek=r₁−αl, kI is mutual information and kD₂ is final word divergence
+        from product Bernoulli α.
+    observed: {}
+  outcome:
+    name: Conditional entropy comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With S=U+V modulo 2^p, F and d from S2, one has 6H(S)≥F(k−l)−6d(a−e)k−6·1.344
+        k(D₂+I)+H(X)−6kI−λβk−O(log k) for the retained distribution.
+  provenance:
+    evidence_ids:
+    - E-359c63a2a7e65bf6b5080eab28bf8b99
+    source_ids:
+    - S-8fe731e39c9e55259272bfd11b4cce80
+    derivation:
+      kind: calculated
+      method: Conditional entropy comparison
+      inputs:
+      - Assume a sequence violating the count in S1. Keep the largest class with common
+        r=J_k, first l with l+λJ_l≥λr and r₁=J_l. X and Y are its initial and final
+        words. β=0.00002, ε=0.000001, p=ceil(λr₁+(ε+λβ)k).
+      - ak=r−αk, ek=r₁−αl, kI is mutual information and kD₂ is final word divergence
+        from product Bernoulli α.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

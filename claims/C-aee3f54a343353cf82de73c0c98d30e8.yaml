@@ -1,0 +1,43 @@
+id: C-aee3f54a343353cf82de73c0c98d30e8
+statement: Assume |p ln2−q ln3|≫H^(−μ) for nonzero integer pairs of height H=max(|p|,|q|),
+  μ≥2. For each L=P,Q or P+Q and 0<D≤1, the number of integer pairs in m<L≤m+N, 0<Δ≤D
+  is O(1+ND+(N^μ D)^(1/(1+μ))).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1e40d302d6a55297bfdfc4827ab44768
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Conditional on the indicated uniform logarithmic lower bound, N≥3, m≥0.
+    observed: {}
+  outcome:
+    name: Lattice in each of three clocks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assume |p ln2−q ln3|≫H^(−μ) for nonzero integer pairs of height H=max(|p|,|q|),
+        μ≥2. For each L=P,Q or P+Q and 0<D≤1, the number of integer pairs in m<L≤m+N,
+        0<Δ≤D is O(1+ND+(N^μ D)^(1/(1+μ))).
+  provenance:
+    evidence_ids:
+    - E-1e40d302d6a55297bfdfc4827ab44768
+    source_ids:
+    - S-22e8ff5849695cbc9e50e9ca39135719
+    - S-23eaee6ffe4d5b5a9e9f6f9572af53f1
+    derivation:
+      kind: calculated
+      method: Lattice in each of three clocks
+      inputs:
+      - Conditional on the indicated uniform logarithmic lower bound, N≥3, m≥0.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

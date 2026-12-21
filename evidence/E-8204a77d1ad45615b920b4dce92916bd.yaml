@@ -1,0 +1,17 @@
+id: E-8204a77d1ad45615b920b4dce92916bd
+kind: derivation
+summary: Bound the next p output bits by cross entropy. The sum residue costs only
+  a bounded carry. Subtract 5.77 times the normalized entropy budget, retain both
+  marginal costs and complete two squares. The upper constant is below 0.034390 and
+  the lower above 0.034392.
+source_ids:
+- S-8fe731e39c9e55259272bfd11b4cce80
+independent: false
+limitations:
+- Ineffective constants and thresholds. These estimates allow infinitely many cycles.
+  The numerical comparison is with Hong v1 at fixed denominator one using the same
+  published logarithmic form estimate. No new individual period exclusion.
+premise_claim_ids:
+- C-78b6efd7137b5133ac92cea9ff98d866
+claim_ids:
+- C-41cd60340df55a1487c2db9d86c262c8

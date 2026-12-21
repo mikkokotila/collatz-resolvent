@@ -1,0 +1,48 @@
+id: C-d3d6644814ed58ef9c5e2ddaac2047f0
+statement: For a fixed logarithmic slack the prefix test through 3k/2 admits fewer
+  than 2^(0.94663k) starts on every aligned block of size 2^k for sufficiently large
+  even k. The adaptive two-copy calculation gives O(m^0.9465) labelled images from
+  m consecutive integers for every h≥50000 ceil(log₂ m).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-18fb61e7c741528e8e00fcae4ef19d31
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Boundary J_t≥αt−C log₂k with fixed C>0 for the first estimate. Labels are
+        (T^h n,J_h(n)). Superseded estimates.
+    observed: {}
+  outcome:
+    name: Two-copy bounds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a fixed logarithmic slack the prefix test through 3k/2 admits fewer
+        than 2^(0.94663k) starts on every aligned block of size 2^k for sufficiently
+        large even k. The adaptive two-copy calculation gives O(m^0.9465) labelled
+        images from m consecutive integers for every h≥50000 ceil(log₂ m).
+  provenance:
+    evidence_ids:
+    - E-18fb61e7c741528e8e00fcae4ef19d31
+    source_ids:
+    - S-03776241ae2d59e1aa507b334dff6a7a
+    - S-e1ad7e58be085ace9116b8af0782b5ed
+    - S-dffbfd8ff7775e548e2ea92ea0925b4d
+    derivation:
+      kind: calculated
+      method: Two-copy bounds
+      inputs:
+      - Boundary J_t≥αt−C log₂k with fixed C>0 for the first estimate. Labels are
+        (T^h n,J_h(n)). Superseded estimates.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1

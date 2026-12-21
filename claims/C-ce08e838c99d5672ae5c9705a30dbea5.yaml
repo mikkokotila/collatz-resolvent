@@ -1,0 +1,43 @@
+id: C-ce08e838c99d5672ae5c9705a30dbea5
+statement: The union of all positive integer cycles contains at most O(m^0.9442) points
+  in every m consecutive integers. The largest shortcut state on a cycle of least
+  shortcut period P is at least a constant times P^(1/0.9442).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b3978dd8d3f1545886d4041fb6d79e22
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shortcut Collatz T on nonnegative integers. J_t counts odd inputs through
+        time t−1. For cycles use positive integers only, P least shortcut period,
+        Q odd inputs in one lap, Δ=P ln2−Q ln3. λ=log₂3, α=1/λ, θ=H₂(α), c=log₂(α/(1−α)),
+        η=0.9442. Entropies and divergences in bits. No width cap or verification
+        floor.
+      - Shortcut maximum, possibly even. No claim on the maximum odd state.
+    observed: {}
+  outcome:
+    name: All periodic states together
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The union of all positive integer cycles contains at most O(m^0.9442)
+        points in every m consecutive integers. The largest shortcut state on a cycle
+        of least shortcut period P is at least a constant times P^(1/0.9442).
+  provenance:
+    evidence_ids:
+    - E-b3978dd8d3f1545886d4041fb6d79e22
+    source_ids:
+    - S-8fe731e39c9e55259272bfd11b4cce80
+    - S-22e8ff5849695cbc9e50e9ca39135719
+    derivation:
+      kind: calculated
+      method: All periodic states together
+      inputs:
+      - Shortcut maximum, possibly even. No claim on the maximum odd state.
+edition:
+  submission_id: RUN-12cdf4afcb0830fea5d23f1e3151ff12
+  number: 1
