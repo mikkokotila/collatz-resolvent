@@ -1,0 +1,40 @@
+id: C-6d3d328b39d45df69033b61442db360b
+statement: Below 2^j the cycle and k disjoint transient lists have at most 2^(0.95j)+k(j²+j)
+  departures for j≥1. The extra tail from j=759 costs less than k/F for k>0. Conditional
+  on convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-45bbbfc7d40955b0a9f0deaadd65aa29
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Tail with finite lists
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Below 2^j the cycle and k disjoint transient lists have at most 2^(0.95j)+k(j²+j)
+        departures for j≥1. The extra tail from j=759 costs less than k/F for k>0.
+        Conditional on convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-45bbbfc7d40955b0a9f0deaadd65aa29
+    source_ids:
+    - S-94e11049c9465a23b335ca299c25168c
+    derivation:
+      kind: calculated
+      method: Tail with finite lists
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-c0e10f04b82e70e38612775845c74a36
+  number: 1

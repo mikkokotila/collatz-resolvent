@@ -1,0 +1,40 @@
+id: C-6ed7ffabed475e78a801ab53d126dd18
+statement: For any set of distinct departures the U term sums to Σ_y U(y)(indegree
+  in the set minus membership). On a path n→y with gain g and r odd departures the
+  D sum is 3F ln(b_y/n)+3F ln(G(y)/g)−cr+C(n)−C(y)+Σ(η+R).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cab798d95af159cf9b3715009be32729
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - No width bound. F is the verification floor when a floor is needed.
+    observed: {}
+  outcome:
+    name: Incidence conservation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any set of distinct departures the U term sums to Σ_y U(y)(indegree
+        in the set minus membership). On a path n→y with gain g and r odd departures
+        the D sum is 3F ln(b_y/n)+3F ln(G(y)/g)−cr+C(n)−C(y)+Σ(η+R).
+  provenance:
+    evidence_ids:
+    - E-cab798d95af159cf9b3715009be32729
+    source_ids:
+    - S-94e11049c9465a23b335ca299c25168c
+    derivation:
+      kind: calculated
+      method: Incidence conservation
+      inputs:
+      - No width bound. F is the verification floor when a floor is needed.
+edition:
+  submission_id: RUN-c0e10f04b82e70e38612775845c74a36
+  number: 1

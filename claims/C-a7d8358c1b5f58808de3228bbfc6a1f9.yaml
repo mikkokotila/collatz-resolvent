@@ -1,0 +1,40 @@
+id: C-a7d8358c1b5f58808de3228bbfc6a1f9
+statement: Set p=x/(FG(x)), d=o ln(1+1/(3x)). Then p(Tx)=p(x)exp(d−σ), each σ≥0 and
+  Σσ=Δ. On a lap, a/F≤p≤(M/F)exp(Δ) for cycle minimum M and basin minimum a. Conditional
+  on convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3a70ac8e8f775675ba6f4808f9d9ba50
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Competition at an edge
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Set p=x/(FG(x)), d=o ln(1+1/(3x)). Then p(Tx)=p(x)exp(d−σ), each σ≥0 and
+        Σσ=Δ. On a lap, a/F≤p≤(M/F)exp(Δ) for cycle minimum M and basin minimum a.
+        Conditional on convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-3a70ac8e8f775675ba6f4808f9d9ba50
+    source_ids:
+    - S-7ed84c520ad859aab16de1333ff5c35f
+    derivation:
+      kind: calculated
+      method: Competition at an edge
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-c0e10f04b82e70e38612775845c74a36
+  number: 1
