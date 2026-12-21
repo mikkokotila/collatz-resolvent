@@ -1,9 +1,11 @@
-id: E-cf0efd73a04b5c0b8f779c267ce866a3
+id: E-9ed8d0e890ea5ddb91060834955aaae3
 kind: derivation
-summary: The verifier checks the eight dates and the signed identities directly.
+summary: The 13 constant uses 2^20883>3^13000. At m=832 the size test passes conditional
+  on M≤2^328. None of the sampled single-path comparisons triggers the size test,
+  whereas the separate four-path control does.
 source_ids:
 - S-ad32f0f3fe9c5d9c9c593c61da0ffc4e
-- S-6c1906d91a935ff5b363b580af298796
+- S-3538a3af3a6352ccaac4e28a76f2f5d8
 independent: false
 limitations:
 - Proposed mathematical arguments with internal checks. No external certification,
@@ -11,4 +13,4 @@ limitations:
   only. Rational controls do not establish an integer cycle.
 premise_claim_ids: []
 claim_ids:
-- C-3a5a550cf0fa55b693f6add48eb5aa3d
+- C-614aee585a1259b2954bae5a460e5465

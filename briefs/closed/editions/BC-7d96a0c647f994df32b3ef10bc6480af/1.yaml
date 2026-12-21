@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-7d96a0c647f994df32b3ef10bc6480af
 submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
 input_method: source_material
-submission_sha256: 108a40c1246b43f2b6b6fa892a6f12ffe51acf4280bdbf541938eb9f1098b2c7
-completed_at: '2026-12-21T16:43:30.359994Z'
+submission_sha256: e27f8a270f2fb10311521b540d55f966b46b1d6444b9176a8540cfea81ab781f
+completed_at: '2026-12-21T16:47:05.332453Z'
 claim_dispositions:
 - candidate_id: c-d3cf5b7ab49411356f335d2ec3f90940
   disposition: created
@@ -230,6 +230,12 @@ claim_dispositions:
   reason: Discard oversized letters and the o(m) dates with excessive local division
     total. The histogram cost is o(m) and the one global sum costs (λ−1)m+O(log Q)
     bits. A greater digit range leaves the record costs of the same order.
+- candidate_id: c-denomlimit
+  disposition: created
+  claim_id: C-d84ff6e319d75878b81e8c90b38ab8bc
+  reason: The arc bound would impose log q≤λaQ+o(Q), contradicting the lower bound
+    (λ−1/2−o(1))Q. This is the reason for the explicit denominator correction to the
+    scope of the integer subset result.
 - candidate_id: c-arcverify
   disposition: created
   claim_id: C-614aee585a1259b2954bae5a460e5465
@@ -471,6 +477,7 @@ created:
   - claims/C-c07e7d9d489f5a2689f36b31f74e745d.yaml
   - claims/C-c16b35d35b335efe972e6113b21778cf.yaml
   - claims/C-d76c08bd772b5a97ac6fbf2d0b9fd3d4.yaml
+  - claims/C-d84ff6e319d75878b81e8c90b38ab8bc.yaml
   - claims/C-d86962d00c625de3a87aa240cb032fc1.yaml
   - claims/C-de0f378941655f0e90d72d1f48beb9eb.yaml
   - claims/C-de535c788d2f578883a95d796dc607c7.yaml
@@ -490,31 +497,32 @@ created:
   - evidence/E-0331edd8e5285b3db36fbcaf375a9bbe.yaml
   - evidence/E-034fe08102355ad3911a4bd315e8055e.yaml
   - evidence/E-03eab4be76fb5f7f99ede0d7a7add89a.yaml
-  - evidence/E-0a574756433e5ebba938a887d25cc6ed.yaml
+  - evidence/E-06fb3d9d6beb5b3aa4fcec2ccd67d77d.yaml
   - evidence/E-0bcd87381d2251fd9eed5865f1b4a6d4.yaml
   - evidence/E-0d7bfa709f825f9db83a4fb382eaf7b6.yaml
-  - evidence/E-0e8bc30eb38f568e846b6ed00cf56809.yaml
   - evidence/E-103e8aee0881541091a8757b81179c69.yaml
   - evidence/E-10b1f794713d578a9ccb310a4a2a5641.yaml
   - evidence/E-1409d3db04175af09660adc912c2c608.yaml
-  - evidence/E-17896e38705a5f78b5d48a39c097801d.yaml
   - evidence/E-18ae2394670d526c8d389fa7145ba156.yaml
   - evidence/E-1ff068c7586b5121a21716a6236a748e.yaml
+  - evidence/E-2b6f4b173cd95eb9a1a84ba2d7d9c4c5.yaml
+  - evidence/E-2de5c2d059465b6cb55130ab4f019b20.yaml
   - evidence/E-2df712dd6d445734a54dc8afa79c48e4.yaml
-  - evidence/E-37ef22dfc1d4502c961aa8341701d6f4.yaml
+  - evidence/E-30698a2780785727beafa75c4ceb1a79.yaml
   - evidence/E-3a0db0536de55056b0209d77d4a9935d.yaml
   - evidence/E-3c7319f1b5da56d695551180645272fc.yaml
+  - evidence/E-3cbccb0bea23591fbcf3711e624691b3.yaml
   - evidence/E-4215fe5a7cef5d91bbeb9e6ef72df436.yaml
   - evidence/E-43439defdf785f1f93387729ddabdc11.yaml
   - evidence/E-44134a8d2c69584da6f0d5f0955ab38c.yaml
-  - evidence/E-4c676b5521c75fd79648e291a7377620.yaml
   - evidence/E-51d586c2a51c5a82b7b04899eab7e415.yaml
   - evidence/E-555f7b46512d5e59a48e0a5fe9f61d8c.yaml
   - evidence/E-59cea2c191d2586e84442edecf1357f1.yaml
   - evidence/E-5ab9c4372753530f9994fd5c987e2287.yaml
   - evidence/E-5bc4456782fa5b619c4bf625b992f350.yaml
-  - evidence/E-65a5470553d35fd5849863c42be27c48.yaml
+  - evidence/E-5ee2a91c76d85321a0983946efacf525.yaml
   - evidence/E-6bacf9ab29e85d3295c05656b6af4570.yaml
+  - evidence/E-75dda89a0b60551eb70f67d6da199b1d.yaml
   - evidence/E-78dd8c4c61c95384b6bc70c3136e0549.yaml
   - evidence/E-797b5c2089d85a18aac0420bcc3e7992.yaml
   - evidence/E-79e696ec65d0551c921d723c2aad33f2.yaml
@@ -523,34 +531,34 @@ created:
   - evidence/E-7e0e73f61782506ab480abe68fc015f2.yaml
   - evidence/E-8305cc5939b352bf984364c7b1a000c8.yaml
   - evidence/E-85337ed40508504b97bdf8a7bee38a26.yaml
+  - evidence/E-8c18adf4867b5e7d83b84ddd7de888a2.yaml
   - evidence/E-8e9f365c7b575afeb1e91e2615a9e4e6.yaml
   - evidence/E-962acc5367435f81b3c95e7703862579.yaml
   - evidence/E-96e64a30bc34596ba10533164b8efd34.yaml
+  - evidence/E-9854f51f2a495c3c961719eb5685e871.yaml
   - evidence/E-9ab01c8856ca595686c6579348b1d04f.yaml
-  - evidence/E-a32bd96535475c5791629fd579bdca74.yaml
+  - evidence/E-9e19b72cf8025d29bfaba5ce484615da.yaml
+  - evidence/E-9ed8d0e890ea5ddb91060834955aaae3.yaml
+  - evidence/E-b43cdd82bafe55b7bfeb7f441a7fd8bd.yaml
   - evidence/E-b445a8fc51295c8ab1d65146b16eada6.yaml
   - evidence/E-b4a71ab933245aecb8b4674b727e8a62.yaml
   - evidence/E-ba0b8a5847ca57078ee93ce96e9031da.yaml
-  - evidence/E-ba67bb8d958459b285ba94bc71305e04.yaml
   - evidence/E-bc62834eff0d5a9bab20b545aab99efb.yaml
   - evidence/E-beed7b3098685d44b509b30bed01848b.yaml
+  - evidence/E-c1c889792f505024a1f5c3dc0db81bbd.yaml
   - evidence/E-c3174da8bc3656a38c264dcf0006d826.yaml
   - evidence/E-c3ecf250b54e5cd682cb42589bd505bf.yaml
   - evidence/E-c539adb412f0519aabbb9f75ad45b723.yaml
   - evidence/E-c5ce114f9c2858dbb5d4653411bb7800.yaml
   - evidence/E-cbd8894ff7fd5163b162b5a63f71ef81.yaml
-  - evidence/E-cd3e968f850855e49a9d46505c74dc31.yaml
-  - evidence/E-cf0efd73a04b5c0b8f779c267ce866a3.yaml
-  - evidence/E-d6a156b8a0b451bf9a24745ec854fea9.yaml
+  - evidence/E-d0eda8d1194e583db134eaead6534d5c.yaml
   - evidence/E-d6de67566544555dbf4ea0325dd683e1.yaml
   - evidence/E-d9fd6bdf564459569c4755ce061509aa.yaml
   - evidence/E-da04a7039b4a50829a4be4bd61cc7b93.yaml
-  - evidence/E-de80b7cdb106594fb2daa87c7d3e98a7.yaml
   - evidence/E-e18d3e851470552d98308772316d2032.yaml
   - evidence/E-e1c196ecd52d58c2b7c016b4c0b27874.yaml
   - evidence/E-e559361b9d845cee8af7403327808d25.yaml
   - evidence/E-ec888a64abfa59c1a3baf1cb7a8f5bd4.yaml
-  - evidence/E-f52a34e2a48a5f13aba43a041b129d2e.yaml
   - evidence/E-f68a17f556055d60a4d4f42de44dc3ca.yaml
   - evidence/E-f7728112b8335e2885eba35f294df4de.yaml
   - evidence/E-f7cdb4b3c3b95f92a3e0fa24496d759a.yaml
@@ -562,6 +570,7 @@ created:
   - sources/S-0fc69a678d6f5a80989f1c64d91f75f7.yaml
   - sources/S-175ae170878c5e65a2c38ec4d29c9ea9.yaml
   - sources/S-1f8b08a6a01d562c905b4d508389501e.yaml
+  - sources/S-3538a3af3a6352ccaac4e28a76f2f5d8.yaml
   - sources/S-37f6c07260895e86aeed9cf4cc1ad130.yaml
   - sources/S-3dbb9ee835f85643824ec2b091acaeda.yaml
   - sources/S-44cfb1cf08c554c69dcac7b72bfe8722.yaml
@@ -569,7 +578,6 @@ created:
   - sources/S-60cccc9ec24b541296780ccd9a0af8b5.yaml
   - sources/S-63e31cf71bc9578b978e9c86c2a991ca.yaml
   - sources/S-69ce086e9dd856abbed0cf72b064ffa9.yaml
-  - sources/S-6c1906d91a935ff5b363b580af298796.yaml
   - sources/S-72b189db95ae53fe937a754fa5bb9f22.yaml
   - sources/S-76d7f21d8fa359a5a0b6cfbcb20a6cd6.yaml
   - sources/S-789b963d09a75acb860e8869d1cc6224.yaml
@@ -672,6 +680,8 @@ created:
   - graph/R-9d5017c8c57c55c4a32ce9ccd641736a.yaml
   - graph/R-a4ca4228c31f52d884e41ff7f0d52855.yaml
   - graph/R-a68b5cc106255cbcb1772cac90bf7edc.yaml
+  - graph/R-a72b22fc0b615e88af3903c04398b049.yaml
+  - graph/R-a9b04ec27a93554ba7f20ad3e680d25f.yaml
   - graph/R-ad88cf9f3e675aeca59fee3f4aa845f4.yaml
   - graph/R-b03074990cf65c57902dc4cead09c9d5.yaml
   - graph/R-b1a24bec06075ac28c6cb58ba2ea2dc0.yaml
@@ -681,6 +691,7 @@ created:
   - graph/R-c434bef266b05568aa88d17c7d6d1d07.yaml
   - graph/R-c780f5ed693c5a6f94e8fcd2c4129f13.yaml
   - graph/R-cb9931e88920529483ff120b13a645b7.yaml
+  - graph/R-cd53a872aae65e368209dcd15cc7a7f6.yaml
   - graph/R-cdcac946843055de8123c1630b9e1f7b.yaml
   - graph/R-ce76fd5027265d3b9eb9970288e3437a.yaml
   - graph/R-ceaadb0e4135522388739d255e7c4ec0.yaml
@@ -779,6 +790,7 @@ touched_files:
 - claims/C-c07e7d9d489f5a2689f36b31f74e745d.yaml
 - claims/C-c16b35d35b335efe972e6113b21778cf.yaml
 - claims/C-d76c08bd772b5a97ac6fbf2d0b9fd3d4.yaml
+- claims/C-d84ff6e319d75878b81e8c90b38ab8bc.yaml
 - claims/C-d86962d00c625de3a87aa240cb032fc1.yaml
 - claims/C-de0f378941655f0e90d72d1f48beb9eb.yaml
 - claims/C-de535c788d2f578883a95d796dc607c7.yaml
@@ -797,31 +809,32 @@ touched_files:
 - evidence/E-0331edd8e5285b3db36fbcaf375a9bbe.yaml
 - evidence/E-034fe08102355ad3911a4bd315e8055e.yaml
 - evidence/E-03eab4be76fb5f7f99ede0d7a7add89a.yaml
-- evidence/E-0a574756433e5ebba938a887d25cc6ed.yaml
+- evidence/E-06fb3d9d6beb5b3aa4fcec2ccd67d77d.yaml
 - evidence/E-0bcd87381d2251fd9eed5865f1b4a6d4.yaml
 - evidence/E-0d7bfa709f825f9db83a4fb382eaf7b6.yaml
-- evidence/E-0e8bc30eb38f568e846b6ed00cf56809.yaml
 - evidence/E-103e8aee0881541091a8757b81179c69.yaml
 - evidence/E-10b1f794713d578a9ccb310a4a2a5641.yaml
 - evidence/E-1409d3db04175af09660adc912c2c608.yaml
-- evidence/E-17896e38705a5f78b5d48a39c097801d.yaml
 - evidence/E-18ae2394670d526c8d389fa7145ba156.yaml
 - evidence/E-1ff068c7586b5121a21716a6236a748e.yaml
+- evidence/E-2b6f4b173cd95eb9a1a84ba2d7d9c4c5.yaml
+- evidence/E-2de5c2d059465b6cb55130ab4f019b20.yaml
 - evidence/E-2df712dd6d445734a54dc8afa79c48e4.yaml
-- evidence/E-37ef22dfc1d4502c961aa8341701d6f4.yaml
+- evidence/E-30698a2780785727beafa75c4ceb1a79.yaml
 - evidence/E-3a0db0536de55056b0209d77d4a9935d.yaml
 - evidence/E-3c7319f1b5da56d695551180645272fc.yaml
+- evidence/E-3cbccb0bea23591fbcf3711e624691b3.yaml
 - evidence/E-4215fe5a7cef5d91bbeb9e6ef72df436.yaml
 - evidence/E-43439defdf785f1f93387729ddabdc11.yaml
 - evidence/E-44134a8d2c69584da6f0d5f0955ab38c.yaml
-- evidence/E-4c676b5521c75fd79648e291a7377620.yaml
 - evidence/E-51d586c2a51c5a82b7b04899eab7e415.yaml
 - evidence/E-555f7b46512d5e59a48e0a5fe9f61d8c.yaml
 - evidence/E-59cea2c191d2586e84442edecf1357f1.yaml
 - evidence/E-5ab9c4372753530f9994fd5c987e2287.yaml
 - evidence/E-5bc4456782fa5b619c4bf625b992f350.yaml
-- evidence/E-65a5470553d35fd5849863c42be27c48.yaml
+- evidence/E-5ee2a91c76d85321a0983946efacf525.yaml
 - evidence/E-6bacf9ab29e85d3295c05656b6af4570.yaml
+- evidence/E-75dda89a0b60551eb70f67d6da199b1d.yaml
 - evidence/E-78dd8c4c61c95384b6bc70c3136e0549.yaml
 - evidence/E-797b5c2089d85a18aac0420bcc3e7992.yaml
 - evidence/E-79e696ec65d0551c921d723c2aad33f2.yaml
@@ -830,34 +843,34 @@ touched_files:
 - evidence/E-7e0e73f61782506ab480abe68fc015f2.yaml
 - evidence/E-8305cc5939b352bf984364c7b1a000c8.yaml
 - evidence/E-85337ed40508504b97bdf8a7bee38a26.yaml
+- evidence/E-8c18adf4867b5e7d83b84ddd7de888a2.yaml
 - evidence/E-8e9f365c7b575afeb1e91e2615a9e4e6.yaml
 - evidence/E-962acc5367435f81b3c95e7703862579.yaml
 - evidence/E-96e64a30bc34596ba10533164b8efd34.yaml
+- evidence/E-9854f51f2a495c3c961719eb5685e871.yaml
 - evidence/E-9ab01c8856ca595686c6579348b1d04f.yaml
-- evidence/E-a32bd96535475c5791629fd579bdca74.yaml
+- evidence/E-9e19b72cf8025d29bfaba5ce484615da.yaml
+- evidence/E-9ed8d0e890ea5ddb91060834955aaae3.yaml
+- evidence/E-b43cdd82bafe55b7bfeb7f441a7fd8bd.yaml
 - evidence/E-b445a8fc51295c8ab1d65146b16eada6.yaml
 - evidence/E-b4a71ab933245aecb8b4674b727e8a62.yaml
 - evidence/E-ba0b8a5847ca57078ee93ce96e9031da.yaml
-- evidence/E-ba67bb8d958459b285ba94bc71305e04.yaml
 - evidence/E-bc62834eff0d5a9bab20b545aab99efb.yaml
 - evidence/E-beed7b3098685d44b509b30bed01848b.yaml
+- evidence/E-c1c889792f505024a1f5c3dc0db81bbd.yaml
 - evidence/E-c3174da8bc3656a38c264dcf0006d826.yaml
 - evidence/E-c3ecf250b54e5cd682cb42589bd505bf.yaml
 - evidence/E-c539adb412f0519aabbb9f75ad45b723.yaml
 - evidence/E-c5ce114f9c2858dbb5d4653411bb7800.yaml
 - evidence/E-cbd8894ff7fd5163b162b5a63f71ef81.yaml
-- evidence/E-cd3e968f850855e49a9d46505c74dc31.yaml
-- evidence/E-cf0efd73a04b5c0b8f779c267ce866a3.yaml
-- evidence/E-d6a156b8a0b451bf9a24745ec854fea9.yaml
+- evidence/E-d0eda8d1194e583db134eaead6534d5c.yaml
 - evidence/E-d6de67566544555dbf4ea0325dd683e1.yaml
 - evidence/E-d9fd6bdf564459569c4755ce061509aa.yaml
 - evidence/E-da04a7039b4a50829a4be4bd61cc7b93.yaml
-- evidence/E-de80b7cdb106594fb2daa87c7d3e98a7.yaml
 - evidence/E-e18d3e851470552d98308772316d2032.yaml
 - evidence/E-e1c196ecd52d58c2b7c016b4c0b27874.yaml
 - evidence/E-e559361b9d845cee8af7403327808d25.yaml
 - evidence/E-ec888a64abfa59c1a3baf1cb7a8f5bd4.yaml
-- evidence/E-f52a34e2a48a5f13aba43a041b129d2e.yaml
 - evidence/E-f68a17f556055d60a4d4f42de44dc3ca.yaml
 - evidence/E-f7728112b8335e2885eba35f294df4de.yaml
 - evidence/E-f7cdb4b3c3b95f92a3e0fa24496d759a.yaml
@@ -950,6 +963,8 @@ touched_files:
 - graph/R-9d5017c8c57c55c4a32ce9ccd641736a.yaml
 - graph/R-a4ca4228c31f52d884e41ff7f0d52855.yaml
 - graph/R-a68b5cc106255cbcb1772cac90bf7edc.yaml
+- graph/R-a72b22fc0b615e88af3903c04398b049.yaml
+- graph/R-a9b04ec27a93554ba7f20ad3e680d25f.yaml
 - graph/R-ad88cf9f3e675aeca59fee3f4aa845f4.yaml
 - graph/R-b03074990cf65c57902dc4cead09c9d5.yaml
 - graph/R-b1a24bec06075ac28c6cb58ba2ea2dc0.yaml
@@ -959,6 +974,7 @@ touched_files:
 - graph/R-c434bef266b05568aa88d17c7d6d1d07.yaml
 - graph/R-c780f5ed693c5a6f94e8fcd2c4129f13.yaml
 - graph/R-cb9931e88920529483ff120b13a645b7.yaml
+- graph/R-cd53a872aae65e368209dcd15cc7a7f6.yaml
 - graph/R-cdcac946843055de8123c1630b9e1f7b.yaml
 - graph/R-ce76fd5027265d3b9eb9970288e3437a.yaml
 - graph/R-ceaadb0e4135522388739d255e7c4ec0.yaml
@@ -990,6 +1006,7 @@ touched_files:
 - sources/S-0fc69a678d6f5a80989f1c64d91f75f7.yaml
 - sources/S-175ae170878c5e65a2c38ec4d29c9ea9.yaml
 - sources/S-1f8b08a6a01d562c905b4d508389501e.yaml
+- sources/S-3538a3af3a6352ccaac4e28a76f2f5d8.yaml
 - sources/S-37f6c07260895e86aeed9cf4cc1ad130.yaml
 - sources/S-3dbb9ee835f85643824ec2b091acaeda.yaml
 - sources/S-44cfb1cf08c554c69dcac7b72bfe8722.yaml
@@ -997,7 +1014,6 @@ touched_files:
 - sources/S-60cccc9ec24b541296780ccd9a0af8b5.yaml
 - sources/S-63e31cf71bc9578b978e9c86c2a991ca.yaml
 - sources/S-69ce086e9dd856abbed0cf72b064ffa9.yaml
-- sources/S-6c1906d91a935ff5b363b580af298796.yaml
 - sources/S-72b189db95ae53fe937a754fa5bb9f22.yaml
 - sources/S-76d7f21d8fa359a5a0b6cfbcb20a6cd6.yaml
 - sources/S-789b963d09a75acb860e8869d1cc6224.yaml
@@ -1120,6 +1136,14 @@ connection_review:
   reason: The logical scope is limited to the exact linear premises supplied to this
     solver.
   candidate_id: c-d3cf5b7ab49411356f335d2ec3f90940
+- considered_claim_ids:
+  - C-2f0dae8615e45ad29951e798ba264119
+  - C-583ef3d642935be6a30960185560a74e
+  - C-25827ed93bd750cd8cee99c70c7f7a06
+  outcome: linked
+  reason: Any such relation bounds the denominator. Supplies the high-denominator
+    example. The integer restriction is essential.
+  candidate_id: c-denomlimit
 - considered_claim_ids:
   - C-a70fc634a9bf58bfbab6ab2b8c288a74
   outcome: linked
@@ -1460,17 +1484,17 @@ connection_review:
   candidate_id: c-two
 follow_up_gaps: []
 counts:
-  created_claims: 72
+  created_claims: 73
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 121
+  created_connectors: 124
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: cae12a8dc49508f257e08854e129049c0a2f13e3a5bf2bbfbd8063938ff01ac7
-model_decisions_sha256: 391f9192293a99755ae4db09f11d6275b03521748658fe440a48f6280343ea8f
+model_decisions_sha256: 0f80b48f8212bfa38805c368104ebc5f4f1c15b012be7e17272ffe518575d9a8
 admission_decisions:
   claims:
     c-d3cf5b7ab49411356f335d2ec3f90940:
@@ -1660,6 +1684,11 @@ admission_decisions:
       reason: Discard oversized letters and the o(m) dates with excessive local division
         total. The histogram cost is o(m) and the one global sum costs (λ−1)m+O(log
         Q) bits. A greater digit range leaves the record costs of the same order.
+    c-denomlimit:
+      action: accept
+      reason: The arc bound would impose log q≤λaQ+o(Q), contradicting the lower bound
+        (λ−1/2−o(1))Q. This is the reason for the explicit denominator correction
+        to the scope of the integer subset result.
     c-arcverify:
       action: accept
       reason: The 13 constant uses 2^20883>3^13000. At m=832 the size test passes
@@ -2056,6 +2085,14 @@ admission_decisions:
       outcome: linked
       reason: Dimension of the large fiber. Normalized translation. Parsing estimate.
         Logarithmic bound for the minimum. Power in the record count.
+    c-denomlimit:
+      considered_claim_ids:
+      - c-arc
+      - c-alignedfamily
+      - c-subset
+      outcome: linked
+      reason: Any such relation bounds the denominator. Supplies the high-denominator
+        example. The integer restriction is essential.
     c-arcverify:
       considered_claim_ids:
       - c-arc

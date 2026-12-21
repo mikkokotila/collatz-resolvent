@@ -1,10 +1,12 @@
 id: C-25827ed93bd750cd8cee99c70c7f7a06
-statement: For a subset of at least Q^ε starts with x_i≤Q^C the one-anchor bounded-support
-  argument leaves at most O(Q^(2ε/3)) dimensions unmatched.
+statement: In a primitive positive integer cycle with q=1, on any subset of at least
+  Q^ε starts with x_i≤Q^C there are independent bounded-support signed zero-sum relations
+  spanning all but O(Q^(2ε/3)) dimensions and balancing total histograms from the
+  initial anchor through a fixed multiple of log Q steps.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
-- E-de80b7cdb106594fb2daa87c7d3e98a7
+- E-d0eda8d1194e583db134eaead6534d5c
 state: active
 envelope:
   scope:
@@ -16,7 +18,9 @@ envelope:
         x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
         denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
         from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
-        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the
+        unrestricted width result the target trajectories are primitive positive integer
+        cycles, q=1.
       - Fixed positive ε,C and fixed multiple of log Q. No assertion that this many
         low starts are available.
     observed: {}
@@ -26,13 +30,15 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: For a subset of at least Q^ε starts with x_i≤Q^C the one-anchor bounded-support
-        argument leaves at most O(Q^(2ε/3)) dimensions unmatched.
+      text: In a primitive positive integer cycle with q=1, on any subset of at least
+        Q^ε starts with x_i≤Q^C there are independent bounded-support signed zero-sum
+        relations spanning all but O(Q^(2ε/3)) dimensions and balancing total histograms
+        from the initial anchor through a fixed multiple of log Q steps.
   provenance:
     evidence_ids:
-    - E-de80b7cdb106594fb2daa87c7d3e98a7
+    - E-d0eda8d1194e583db134eaead6534d5c
     source_ids:
-    - S-6c1906d91a935ff5b363b580af298796
+    - S-3538a3af3a6352ccaac4e28a76f2f5d8
     derivation:
       kind: calculated
       method: Restricting to low starting states

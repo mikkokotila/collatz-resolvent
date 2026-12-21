@@ -1,14 +1,14 @@
 id: C-f5d20a3a35e6550486150ea694ab8b05
-statement: When B≤Q^C for fixed C, a greedy partition with threshold .96T−6log T gives
-  k≤(H/.96+o(1))Q/T occurrences and k−o(k) independent balanced signed relations,
-  each within a label and of bounded support. For any fixed list of anchor offsets
-  and fixed R>0 they can balance cumulative histograms and normalized signed sums
-  over RT steps after every anchor, with zero signed intercept sums on every anchor
-  gap.
+statement: On primitive positive integer cycles with q=1 and B≤Q^C for fixed C, a
+  greedy partition with threshold .96T−6log T gives k≤(H/.96+o(1))Q/T occurrences
+  and k−o(k) independent balanced signed relations, each within a label and of bounded
+  support. For any fixed list of anchor offsets and fixed R>0 they can balance cumulative
+  histograms and normalized signed sums over RT steps after every anchor, with zero
+  signed intercept sums on every anchor gap.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
-- E-a32bd96535475c5791629fd579bdca74
+- E-9e19b72cf8025d29bfaba5ce484615da
 state: active
 envelope:
   scope:
@@ -20,7 +20,9 @@ envelope:
         x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
         denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
         from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
-        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the
+        unrestricted width result the target trajectories are primitive positive integer
+        cycles, q=1.
       - The relations and support bound depend on the chosen anchors and R. Include
         zero and the lap end. No uniform bound on B/M is needed.
     observed: {}
@@ -30,17 +32,17 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: When B≤Q^C for fixed C, a greedy partition with threshold .96T−6log T
-        gives k≤(H/.96+o(1))Q/T occurrences and k−o(k) independent balanced signed
-        relations, each within a label and of bounded support. For any fixed list
-        of anchor offsets and fixed R>0 they can balance cumulative histograms and
-        normalized signed sums over RT steps after every anchor, with zero signed
-        intercept sums on every anchor gap.
+      text: On primitive positive integer cycles with q=1 and B≤Q^C for fixed C, a
+        greedy partition with threshold .96T−6log T gives k≤(H/.96+o(1))Q/T occurrences
+        and k−o(k) independent balanced signed relations, each within a label and
+        of bounded support. For any fixed list of anchor offsets and fixed R>0 they
+        can balance cumulative histograms and normalized signed sums over RT steps
+        after every anchor, with zero signed intercept sums on every anchor gap.
   provenance:
     evidence_ids:
-    - E-a32bd96535475c5791629fd579bdca74
+    - E-9e19b72cf8025d29bfaba5ce484615da
     source_ids:
-    - S-6c1906d91a935ff5b363b580af298796
+    - S-3538a3af3a6352ccaac4e28a76f2f5d8
     derivation:
       kind: calculated
       method: Bounded supports at a rate below λ

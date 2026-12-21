@@ -84,7 +84,7 @@
       "title": "Signed dependencies",
       "uri": null,
       "date": null,
-      "locator": "method_metadata.replay, local/proof.md, L1–L7",
+      "locator": "method_metadata.replay, local/proof.md, L1–L8",
       "excerpt": "Short arcs, histograms, level sums and a largest-gap argument.",
       "access": "inspected"
     },
@@ -902,6 +902,23 @@
         "c-hist",
         "C-3bcad5437b415f4295be4a43bfd73d8e",
         "C-2290ee6147ba56c792f994eddfe3858e"
+      ]
+    },
+    {
+      "id": "e-denomlimit",
+      "kind": "derivation",
+      "summary": "The arc bound would impose log q≤λaQ+o(Q), contradicting the lower bound (λ−1/2−o(1))Q. This is the reason for the explicit denominator correction to the scope of the integer subset result.",
+      "source_ids": [
+        "s-local",
+        "s-norm"
+      ],
+      "independent": false,
+      "limitations": [
+        "Proposed mathematical arguments with internal checks. No external certification, effective threshold or universal cycle exclusion. Finite tests verify identities only. Rational controls do not establish an integer cycle."
+      ],
+      "premise_claim_ids": [
+        "c-arc",
+        "c-alignedfamily"
       ]
     },
     {
@@ -2743,7 +2760,7 @@
     },
     {
       "id": "c-arc",
-      "statement": "A nonzero signed relation supported from p to p+L, L<Q, c_p≠0, requires q to divide Σ_{j=0}^L c_{p+j}3^j2^(A_p(L)−A_p(j)). This coefficient is a unit at three. Hence log q≤λL+log(B/M)+D+log Σ|c_i|.",
+      "statement": "On a closed primitive positive rational cycle a nonzero signed relation supported from p to p+L, L<Q, c_p≠0, requires q to divide Σ_{j=0}^L c_{p+j}3^j2^(A_p(L)−A_p(j)). This coefficient is a unit at three. Hence log q≤λL+log(B/M)+D+log Σ|c_i|.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2766,7 +2783,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "A nonzero signed relation supported from p to p+L, L<Q, c_p≠0, requires q to divide Σ_{j=0}^L c_{p+j}3^j2^(A_p(L)−A_p(j)). This coefficient is a unit at three. Hence log q≤λL+log(B/M)+D+log Σ|c_i|."
+            "text": "On a closed primitive positive rational cycle a nonzero signed relation supported from p to p+L, L<Q, c_p≠0, requires q to divide Σ_{j=0}^L c_{p+j}3^j2^(A_p(L)−A_p(j)). This coefficient is a unit at three. Hence log q≤λL+log(B/M)+D+log Σ|c_i|."
           }
         },
         "provenance": {
@@ -3059,7 +3076,7 @@
     },
     {
       "id": "c-fixed",
-      "statement": "When B≤Q^C for fixed C, a greedy partition with threshold .96T−6log T gives k≤(H/.96+o(1))Q/T occurrences and k−o(k) independent balanced signed relations, each within a label and of bounded support. For any fixed list of anchor offsets and fixed R>0 they can balance cumulative histograms and normalized signed sums over RT steps after every anchor, with zero signed intercept sums on every anchor gap.",
+      "statement": "On primitive positive integer cycles with q=1 and B≤Q^C for fixed C, a greedy partition with threshold .96T−6log T gives k≤(H/.96+o(1))Q/T occurrences and k−o(k) independent balanced signed relations, each within a label and of bounded support. For any fixed list of anchor offsets and fixed R>0 they can balance cumulative histograms and normalized signed sums over RT steps after every anchor, with zero signed intercept sums on every anchor gap.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3069,7 +3086,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).",
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the unrestricted width result the target trajectories are primitive positive integer cycles, q=1.",
               "The relations and support bound depend on the chosen anchors and R. Include zero and the lap end. No uniform bound on B/M is needed."
             ]
           },
@@ -3082,7 +3099,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "When B≤Q^C for fixed C, a greedy partition with threshold .96T−6log T gives k≤(H/.96+o(1))Q/T occurrences and k−o(k) independent balanced signed relations, each within a label and of bounded support. For any fixed list of anchor offsets and fixed R>0 they can balance cumulative histograms and normalized signed sums over RT steps after every anchor, with zero signed intercept sums on every anchor gap."
+            "text": "On primitive positive integer cycles with q=1 and B≤Q^C for fixed C, a greedy partition with threshold .96T−6log T gives k≤(H/.96+o(1))Q/T occurrences and k−o(k) independent balanced signed relations, each within a label and of bounded support. For any fixed list of anchor offsets and fixed R>0 they can balance cumulative histograms and normalized signed sums over RT steps after every anchor, with zero signed intercept sums on every anchor gap."
           }
         },
         "provenance": {
@@ -3104,7 +3121,7 @@
     },
     {
       "id": "c-subset",
-      "statement": "For a subset of at least Q^ε starts with x_i≤Q^C the one-anchor bounded-support argument leaves at most O(Q^(2ε/3)) dimensions unmatched.",
+      "statement": "In a primitive positive integer cycle with q=1, on any subset of at least Q^ε starts with x_i≤Q^C there are independent bounded-support signed zero-sum relations spanning all but O(Q^(2ε/3)) dimensions and balancing total histograms from the initial anchor through a fixed multiple of log Q steps.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3114,7 +3131,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).",
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the unrestricted width result the target trajectories are primitive positive integer cycles, q=1.",
               "Fixed positive ε,C and fixed multiple of log Q. No assertion that this many low starts are available."
             ]
           },
@@ -3127,7 +3144,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For a subset of at least Q^ε starts with x_i≤Q^C the one-anchor bounded-support argument leaves at most O(Q^(2ε/3)) dimensions unmatched."
+            "text": "In a primitive positive integer cycle with q=1, on any subset of at least Q^ε starts with x_i≤Q^C there are independent bounded-support signed zero-sum relations spanning all but O(Q^(2ε/3)) dimensions and balancing total histograms from the initial anchor through a fixed multiple of log Q steps."
           }
         },
         "provenance": {
@@ -3149,7 +3166,7 @@
     },
     {
       "id": "c-levels",
-      "statement": "With B≤Q^C and any R=Q^o(1) prescribed offsets the H+o(1) partition can have k−o(k) independent signed relations of support O_C(RT²) within individual labels. Counts and ordinary signed state sums vanish separately at every cumulative division level at all those offsets.",
+      "statement": "On primitive positive integer cycles with q=1, B≤Q^C and any R=Q^o(1) prescribed offsets the H+o(1) partition can have k−o(k) independent signed relations of support O_C(RT²) within individual labels. Counts and ordinary signed state sums vanish separately at every cumulative division level at all those offsets.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3159,7 +3176,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).",
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the unrestricted width result the target trajectories are primitive positive integer cycles, q=1.",
               "Take R≥1 and include zero. The offsets are chosen before the relations."
             ]
           },
@@ -3172,7 +3189,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "With B≤Q^C and any R=Q^o(1) prescribed offsets the H+o(1) partition can have k−o(k) independent signed relations of support O_C(RT²) within individual labels. Counts and ordinary signed state sums vanish separately at every cumulative division level at all those offsets."
+            "text": "On primitive positive integer cycles with q=1, B≤Q^C and any R=Q^o(1) prescribed offsets the H+o(1) partition can have k−o(k) independent signed relations of support O_C(RT²) within individual labels. Counts and ordinary signed state sums vanish separately at every cumulative division level at all those offsets."
           }
         },
         "provenance": {
@@ -3194,7 +3211,7 @@
     },
     {
       "id": "c-all",
-      "statement": "For q=1, log Q=o(m), m≤Q, parse the first m letters from M at .96log m−6log log m. At least (2−λ−o(1))m independent signed relations balance cumulative histograms separately by regular label and position through floor(m^.015) steps, with global zero normalized state sums. Allowing coefficients up to ceil(log m) raises dimension to m−o(m).",
+      "statement": "On a closed primitive positive integer cycle with q=1, log Q=o(m), m≤Q, parse the first m letters from M at .96log m−6log log m. At least (2−λ−o(1))m independent signed relations balance cumulative histograms separately by regular label and position through floor(m^.015) steps, with global zero normalized state sums. Allowing coefficients up to ceil(log m) raises dimension to m−o(m).",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3204,7 +3221,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).",
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the unrestricted width result the target trajectories are primitive positive integer cycles, q=1.",
               "No per-label cancellation of ordinary sums is asserted. For a threshold coefficient 1−θ the same argument works at exponent ν<θ/2 with 0<θ<1."
             ]
           },
@@ -3217,7 +3234,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For q=1, log Q=o(m), m≤Q, parse the first m letters from M at .96log m−6log log m. At least (2−λ−o(1))m independent signed relations balance cumulative histograms separately by regular label and position through floor(m^.015) steps, with global zero normalized state sums. Allowing coefficients up to ceil(log m) raises dimension to m−o(m)."
+            "text": "On a closed primitive positive integer cycle with q=1, log Q=o(m), m≤Q, parse the first m letters from M at .96log m−6log log m. At least (2−λ−o(1))m independent signed relations balance cumulative histograms separately by regular label and position through floor(m^.015) steps, with global zero normalized state sums. Allowing coefficients up to ceil(log m) raises dimension to m−o(m)."
           }
         },
         "provenance": {
@@ -3238,6 +3255,52 @@
       }
     },
     {
+      "id": "c-denomlimit",
+      "statement": "The equal-intercept rational controls have polynomial real heights but no nonzero signed relation within any arc of length ≤aQ for fixed a<1−1/(2λ). In particular the low-subset conclusion fails on ceil(√Q) consecutive states if q=1 is dropped.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-denomlimit"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown.",
+              "These controls have bounded real width and exponentially large denominator. The example concerns arbitrary low subsets."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Counterexample to using real heights alone"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The equal-intercept rational controls have polynomial real heights but no nonzero signed relation within any arc of length ≤aQ for fixed a<1−1/(2λ). In particular the low-subset conclusion fails on ceil(√Q) consecutive states if q=1 is dropped."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-denomlimit"
+          ],
+          "source_ids": [
+            "s-local",
+            "s-norm"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Counterexample to using real heights alone",
+            "inputs": [
+              "These controls have bounded real width and exponentially large denominator. The example concerns arbitrary low subsets."
+            ]
+          }
+        }
+      }
+    },
+    {
       "id": "c-arcverify",
       "statement": "On 172 rational controls 170344 signed arc equations were checked. Six vanished, all at q>1. A separate 255-path test checked 104645 histogram matches, 318650 translations and 1133 anchor pairs.",
       "class": "derived_inference",
@@ -3249,7 +3312,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).",
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown.",
               "Small finite computations only."
             ]
           },
@@ -3295,7 +3358,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count from i over t letters. Signed means coefficients in {−1,0,1}, balanced means coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).",
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown.",
               "Open integer path, no inference of cycle closure."
             ]
           },
@@ -3752,7 +3815,7 @@
           "asserted": {
             "conditions": [
               "T is the shortcut Collatz map on nonnegative integers. J_t counts odd inputs through time t−1. Use binary entropy and logs in bits, λ=log₂3, α=1/λ, θ=H₂(α). Consider n=n₀+d i for 0≤i<2^k, n₀≥0, odd d≤2^(Ck) supported on a fixed finite set of primes, fixed C. The prefix test requires J_t≥αt−βk through ceil(1.53k), β either .00002 or .000002. All limiting thresholds are ineffective.",
-              "Use the uniform law of the retained starts, normalized by k, 0<s<1."
+              "Use the uniform law of the retained starts with common r=J_k, l, r₁=J_l, minimizing date and odd count there. Normalize divergences by k, 0<s<1."
             ]
           },
           "observed": {}
@@ -3778,7 +3841,7 @@
             "kind": "calculated",
             "method": "Split using the second minimum",
             "inputs": [
-              "Use the uniform law of the retained starts, normalized by k, 0<s<1."
+              "Use the uniform law of the retained starts with common r=J_k, l, r₁=J_l, minimizing date and odd count there. Normalize divergences by k, 0<s<1."
             ]
           }
         }
@@ -3842,7 +3905,7 @@
           "asserted": {
             "conditions": [
               "T is the shortcut Collatz map on nonnegative integers. J_t counts odd inputs through time t−1. Use binary entropy and logs in bits, λ=log₂3, α=1/λ, θ=H₂(α). Consider n=n₀+d i for 0≤i<2^k, n₀≥0, odd d≤2^(Ck) supported on a fixed finite set of primes, fixed C. The prefix test requires J_t≥αt−βk through ceil(1.53k), β either .00002 or .000002. All limiting thresholds are ineffective.",
-              "Groups with .49<p/k<.530, λr₁/k>.48 and .63<J_k/k<.640, and k large."
+              "Groups with common r=J_k, l, r₁=J_l, minimizing date and odd count there and with .49<p/k<.530, λr₁/k>.48 and .63<J_k/k<.640, and k large."
             ]
           },
           "observed": {}
@@ -3870,7 +3933,7 @@
             "kind": "calculated",
             "method": "Recovering both signed numerator differences",
             "inputs": [
-              "Groups with .49<p/k<.530, λr₁/k>.48 and .63<J_k/k<.640, and k large."
+              "Groups with common r=J_k, l, r₁=J_l, minimizing date and odd count there and with .49<p/k<.530, λr₁/k>.48 and .63<J_k/k<.640, and k large."
             ]
           }
         }
@@ -5346,6 +5409,42 @@
     },
     {
       "id": "r-57",
+      "from": "c-denomlimit",
+      "to": "c-arc",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Any such relation bounds the denominator.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-denomlimit"
+      ]
+    },
+    {
+      "id": "r-58",
+      "from": "c-denomlimit",
+      "to": "c-alignedfamily",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the high-denominator example.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-denomlimit"
+      ]
+    },
+    {
+      "id": "r-59",
+      "from": "c-denomlimit",
+      "to": "c-subset",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The integer restriction is essential.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-denomlimit"
+      ]
+    },
+    {
+      "id": "r-60",
       "from": "c-arcverify",
       "to": "c-arc",
       "type": "coupling",
@@ -5357,7 +5456,7 @@
       ]
     },
     {
-      "id": "r-58",
+      "id": "r-61",
       "from": "c-arcverify",
       "to": "c-hist",
       "type": "coupling",
@@ -5369,7 +5468,7 @@
       ]
     },
     {
-      "id": "r-59",
+      "id": "r-62",
       "from": "c-arcverify",
       "to": "c-forced",
       "type": "coupling",
@@ -5381,7 +5480,7 @@
       ]
     },
     {
-      "id": "r-60",
+      "id": "r-63",
       "from": "c-switch",
       "to": "c-hist",
       "type": "coupling",
@@ -5393,7 +5492,7 @@
       ]
     },
     {
-      "id": "r-61",
+      "id": "r-64",
       "from": "c-switch",
       "to": "C-f311370aa0d05bfdb59310899b0edd87",
       "type": "coupling",
@@ -5405,7 +5504,7 @@
       ]
     },
     {
-      "id": "r-62",
+      "id": "r-65",
       "from": "c-row",
       "to": "c-hist",
       "type": "coupling",
@@ -5417,7 +5516,7 @@
       ]
     },
     {
-      "id": "r-63",
+      "id": "r-66",
       "from": "c-digits",
       "to": "c-row",
       "type": "dependency",
@@ -5429,7 +5528,7 @@
       ]
     },
     {
-      "id": "r-64",
+      "id": "r-67",
       "from": "c-growth",
       "to": "c-digits",
       "type": "dependency",
@@ -5441,7 +5540,7 @@
       ]
     },
     {
-      "id": "r-65",
+      "id": "r-68",
       "from": "c-fixedtype",
       "to": "c-digits",
       "type": "dependency",
@@ -5453,7 +5552,7 @@
       ]
     },
     {
-      "id": "r-66",
+      "id": "r-69",
       "from": "c-mixed",
       "to": "c-growth",
       "type": "dependency",
@@ -5465,7 +5564,7 @@
       ]
     },
     {
-      "id": "r-67",
+      "id": "r-70",
       "from": "c-mixed",
       "to": "C-feb4cb6717f15c1eb9b1e928e4649453",
       "type": "dependency",
@@ -5477,7 +5576,7 @@
       ]
     },
     {
-      "id": "r-68",
+      "id": "r-71",
       "from": "c-mixed",
       "to": "C-38025c26d1fa520aa918d8100e413aa1",
       "type": "dependency",
@@ -5489,7 +5588,7 @@
       ]
     },
     {
-      "id": "r-69",
+      "id": "r-72",
       "from": "c-mixed",
       "to": "C-794e8dad79bb5b0682f0d4f9575cc4d7",
       "type": "dependency",
@@ -5501,7 +5600,7 @@
       ]
     },
     {
-      "id": "r-70",
+      "id": "r-73",
       "from": "c-fixedmix",
       "to": "c-mixed",
       "type": "dependency",
@@ -5513,7 +5612,7 @@
       ]
     },
     {
-      "id": "r-71",
+      "id": "r-74",
       "from": "c-fixedmix",
       "to": "c-fixedtype",
       "type": "dependency",
@@ -5525,7 +5624,7 @@
       ]
     },
     {
-      "id": "r-72",
+      "id": "r-75",
       "from": "c-four",
       "to": "c-row",
       "type": "dependency",
@@ -5537,7 +5636,7 @@
       ]
     },
     {
-      "id": "r-73",
+      "id": "r-76",
       "from": "c-four",
       "to": "C-a347ecfcf5e85665abdd6b39a2e56f7a",
       "type": "coupling",
@@ -5549,7 +5648,7 @@
       ]
     },
     {
-      "id": "r-74",
+      "id": "r-77",
       "from": "c-scale",
       "to": "c-growth",
       "type": "coupling",
@@ -5561,7 +5660,7 @@
       ]
     },
     {
-      "id": "r-75",
+      "id": "r-78",
       "from": "c-diameter",
       "to": "c-digits",
       "type": "coupling",
@@ -5573,7 +5672,7 @@
       ]
     },
     {
-      "id": "r-76",
+      "id": "r-79",
       "from": "c-diameter",
       "to": "c-growth",
       "type": "coupling",
@@ -5585,7 +5684,7 @@
       ]
     },
     {
-      "id": "r-77",
+      "id": "r-80",
       "from": "c-splitmin",
       "to": "C-41cd60340df55a1487c2db9d86c262c8",
       "type": "coupling",
@@ -5597,7 +5696,7 @@
       ]
     },
     {
-      "id": "r-78",
+      "id": "r-81",
       "from": "c-signed",
       "to": "c-lift",
       "type": "dependency",
@@ -5609,7 +5708,7 @@
       ]
     },
     {
-      "id": "r-79",
+      "id": "r-82",
       "from": "c-signed",
       "to": "c-splitmin",
       "type": "dependency",
@@ -5621,7 +5720,7 @@
       ]
     },
     {
-      "id": "r-80",
+      "id": "r-83",
       "from": "c-ambiguity",
       "to": "c-signed",
       "type": "coupling",
@@ -5633,7 +5732,7 @@
       ]
     },
     {
-      "id": "r-81",
+      "id": "r-84",
       "from": "c-prefixfinite",
       "to": "c-signed",
       "type": "coupling",
@@ -5645,7 +5744,7 @@
       ]
     },
     {
-      "id": "r-82",
+      "id": "r-85",
       "from": "c-prefixfinite",
       "to": "c-lift",
       "type": "coupling",
@@ -5657,7 +5756,7 @@
       ]
     },
     {
-      "id": "r-83",
+      "id": "r-86",
       "from": "c-two",
       "to": "c-signed",
       "type": "dependency",
@@ -5669,7 +5768,7 @@
       ]
     },
     {
-      "id": "r-84",
+      "id": "r-87",
       "from": "c-two",
       "to": "c-splitmin",
       "type": "dependency",
@@ -5681,7 +5780,7 @@
       ]
     },
     {
-      "id": "r-85",
+      "id": "r-88",
       "from": "c-predict",
       "to": "c-two",
       "type": "coupling",
@@ -5693,7 +5792,7 @@
       ]
     },
     {
-      "id": "r-86",
+      "id": "r-89",
       "from": "c-cells",
       "to": "c-concave",
       "type": "dependency",
@@ -5705,7 +5804,7 @@
       ]
     },
     {
-      "id": "r-87",
+      "id": "r-90",
       "from": "c-cells",
       "to": "c-5ed1147cdff8398d803d7db5dc7a8012",
       "type": "coupling",
@@ -5717,7 +5816,7 @@
       ]
     },
     {
-      "id": "r-88",
+      "id": "r-91",
       "from": "c-oddstride",
       "to": "c-predict",
       "type": "dependency",
@@ -5729,7 +5828,7 @@
       ]
     },
     {
-      "id": "r-89",
+      "id": "r-92",
       "from": "c-oddstride",
       "to": "c-cells",
       "type": "dependency",
@@ -5741,7 +5840,7 @@
       ]
     },
     {
-      "id": "r-90",
+      "id": "r-93",
       "from": "c-oddstride",
       "to": "c-signed",
       "type": "dependency",
@@ -5753,7 +5852,7 @@
       ]
     },
     {
-      "id": "r-91",
+      "id": "r-94",
       "from": "c-oddstride",
       "to": "c-splitmin",
       "type": "dependency",
@@ -5765,7 +5864,7 @@
       ]
     },
     {
-      "id": "r-92",
+      "id": "r-95",
       "from": "c-oddstride",
       "to": "c-two",
       "type": "coupling",
@@ -5777,7 +5876,7 @@
       ]
     },
     {
-      "id": "r-93",
+      "id": "r-96",
       "from": "c-images",
       "to": "c-oddstride",
       "type": "dependency",
@@ -5789,7 +5888,7 @@
       ]
     },
     {
-      "id": "r-94",
+      "id": "r-97",
       "from": "c-images",
       "to": "C-32b8911e5a335b428236b951bddfb2ed",
       "type": "coupling",
@@ -5801,7 +5900,7 @@
       ]
     },
     {
-      "id": "r-95",
+      "id": "r-98",
       "from": "c-packing",
       "to": "c-images",
       "type": "dependency",
@@ -5813,7 +5912,7 @@
       ]
     },
     {
-      "id": "r-96",
+      "id": "r-99",
       "from": "c-packing",
       "to": "C-ce08e838c99d5672ae5c9705a30dbea5",
       "type": "coupling",
@@ -5825,7 +5924,7 @@
       ]
     },
     {
-      "id": "r-97",
+      "id": "r-100",
       "from": "c-history",
       "to": "c-oddstride",
       "type": "dependency",
@@ -5837,7 +5936,7 @@
       ]
     },
     {
-      "id": "r-98",
+      "id": "r-101",
       "from": "c-joint",
       "to": "c-oddstride",
       "type": "dependency",
@@ -5849,7 +5948,7 @@
       ]
     },
     {
-      "id": "r-99",
+      "id": "r-102",
       "from": "c-joint",
       "to": "c-history",
       "type": "dependency",
@@ -5861,7 +5960,7 @@
       ]
     },
     {
-      "id": "r-100",
+      "id": "r-103",
       "from": "c-needed",
       "to": "c-history",
       "type": "dependency",
@@ -5873,7 +5972,7 @@
       ]
     },
     {
-      "id": "r-101",
+      "id": "r-104",
       "from": "c-tail",
       "to": "c-packing",
       "type": "dependency",
@@ -5885,7 +5984,7 @@
       ]
     },
     {
-      "id": "r-102",
+      "id": "r-105",
       "from": "c-tail",
       "to": "C-2a731582fe1f50a78d7dbe031e5ff771",
       "type": "coupling",
@@ -5897,7 +5996,7 @@
       ]
     },
     {
-      "id": "r-103",
+      "id": "r-106",
       "from": "c-ratios",
       "to": "c-tail",
       "type": "dependency",
@@ -5909,7 +6008,7 @@
       ]
     },
     {
-      "id": "r-104",
+      "id": "r-107",
       "from": "c-ratios",
       "to": "C-bdf433a8a5ac5ade80c1abe3fb475d6b",
       "type": "coupling",
@@ -5921,7 +6020,7 @@
       ]
     },
     {
-      "id": "r-105",
+      "id": "r-108",
       "from": "c-allcycles",
       "to": "c-tail",
       "type": "dependency",
@@ -5933,7 +6032,7 @@
       ]
     },
     {
-      "id": "r-106",
+      "id": "r-109",
       "from": "c-allcycles",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -5945,7 +6044,7 @@
       ]
     },
     {
-      "id": "r-107",
+      "id": "r-110",
       "from": "c-allcycles",
       "to": "C-efff916bbb4b5bf9bdc2674685be0bde",
       "type": "coupling",
@@ -5957,7 +6056,7 @@
       ]
     },
     {
-      "id": "r-108",
+      "id": "r-111",
       "from": "c-period",
       "to": "c-tail",
       "type": "dependency",
@@ -5969,7 +6068,7 @@
       ]
     },
     {
-      "id": "r-109",
+      "id": "r-112",
       "from": "c-period",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -5981,7 +6080,7 @@
       ]
     },
     {
-      "id": "r-110",
+      "id": "r-113",
       "from": "c-period",
       "to": "C-7294cb4e273f59cebde73a946d58f73f",
       "type": "coupling",
@@ -5993,7 +6092,7 @@
       ]
     },
     {
-      "id": "r-111",
+      "id": "r-114",
       "from": "c-period",
       "to": "c-03b1015986e293ecceb74981a8956da9",
       "type": "coupling",
@@ -6005,7 +6104,7 @@
       ]
     },
     {
-      "id": "r-112",
+      "id": "r-115",
       "from": "c-goal",
       "to": "c-norm",
       "type": "dependency",
@@ -6017,7 +6116,7 @@
       ]
     },
     {
-      "id": "r-113",
+      "id": "r-116",
       "from": "c-goal",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -6029,7 +6128,7 @@
       ]
     },
     {
-      "id": "r-114",
+      "id": "r-117",
       "from": "c-goal",
       "to": "C-3bcad5437b415f4295be4a43bfd73d8e",
       "type": "dependency",
@@ -6041,7 +6140,7 @@
       ]
     },
     {
-      "id": "r-115",
+      "id": "r-118",
       "from": "c-goal",
       "to": "c-inadequate",
       "type": "coupling",
@@ -6053,7 +6152,7 @@
       ]
     },
     {
-      "id": "r-116",
+      "id": "r-119",
       "from": "c-goal",
       "to": "c-every",
       "type": "coupling",
@@ -6065,7 +6164,7 @@
       ]
     },
     {
-      "id": "r-117",
+      "id": "r-120",
       "from": "c-goal",
       "to": "c-all",
       "type": "coupling",
@@ -6077,7 +6176,7 @@
       ]
     },
     {
-      "id": "r-118",
+      "id": "r-121",
       "from": "c-goal",
       "to": "c-diameter",
       "type": "coupling",
@@ -6089,7 +6188,7 @@
       ]
     },
     {
-      "id": "r-119",
+      "id": "r-122",
       "from": "c-goal",
       "to": "c-2f326430194f0574c8078b78b231b098",
       "type": "coupling",
@@ -6101,7 +6200,7 @@
       ]
     },
     {
-      "id": "r-120",
+      "id": "r-123",
       "from": "c-goal",
       "to": "c-f5bb6a8a1d58f73b8c903e044255cfdf",
       "type": "coupling",
@@ -8653,7 +8752,7 @@
       }
     },
     "replay": {
-      "README.md": "# Can repeated blocks be counted together?\n\nThe [single private model](https://github.com/mikkokotila/collatz-resolvent) was read at 54182d416d4d3ad9aa70f502eb34f71a8a9f80bf. Question Q-dbcfd5f475585605a60ec9cc90767e7f led to 46 scoped claims, 197 adjacent links, 96 additional claims, 11 contexts and all 52 previous siblings in a ledger of 926. No conflicting claims were returned for that query. The preflight includes the earlier archive and the prior controls. The collection is a single investigation with related analytic and adversarial tests. Milfoil selected joint integer constraints under both schedules. The scores use the stipulated priors and costs only.\n\n## Findings and scope\n\nThe determinant in global/proof.md counts all occurrences in one calculation. See global/live.md if a factor vanishes. The new residue restriction in global/residues.md uses that extension. It works for any modulus coprime to the denominator. The bounds become weak when many residues appear or the sampled states are high. At logarithmic block lengths, charging half a log per block through Parseval does not include the cost of the adjusted intercepts. For example, with distinct phases and no zero evaluations a sufficient additional condition in the notation of the determinant is\n$$\n \\log G+\\tfrac K2\\log m+K\\max_i\\log |c_i h_i|\\le(\\lambda-\\epsilon)Q\n$$\nfor some fixed $\\epsilon>0$. Indeed on integer cycles $\\log D=\\lambda Q+O(\\log Q)$ by the log-form bound. At the previous parse price $K\\le(H+o(1))Q/\\log Q$, one could afford $\\max_i\\log|c_i h_i|\\le .55\\log Q$ and $\\log G=o(Q)$, since $1.05H<\\lambda$. A gap remains even if there is just one unit of uncontrolled log cost per occurrence. When some evaluations vanish the modified right side and the product on surviving roots must be used instead. No general choice of potentials achieves the required saving.\n\nThe signed dependencies in local/proof.md explain a different obstruction. An arc of 13 times the rounded-up binary log of the odd period already forces a relation, and many relations can persist across shifts. The grouping in control/proof.md makes a joint test decisive on a subclass with a rapid ascent. Its 306-letter witness is different from the one in admission 13. Its terminal letter is 28 instead of 79. The broad random controls can be selected to avoid sparse relations. No argument forces all integer cycles into the controlled subclass.\n\nThe progression and interval proofs in stride/proof.md are strengthened by audit/sharp.md. The exponent in the last version is .94336. Count distinct states, even if a given cycle is traversed more than once. The result on translated period intervals uses the logarithm estimate in the Russian paper previously checked for the model. The earlier uniform bound used .9442. The current proof counts the possible **number** of distinct lengths. It makes no identification of individual periods. There is no update to the frozen period manuscript.\n\n## Reproduction and corrections\n\nRun bash replay from the extraction directory on a POSIX host with Python 3.11 or newer and assertions enabled. Use bash replay milfoil for the extra calls with PY set to the Milfoil environment's Python and PYTHONPATH set to an export of milfoil, formalgen and kernelplan from SolverGen 2387febf61e69c26827e786b37a763956517c196. Each invocation had an allowance of 600 seconds and 2 GiB. The native receipts check the listed linear implications. External source results, the analytic arguments and limiting quantifiers need mathematical review.\n\nThe workspace design.py requires the original checkout. replan.py reproduces the stored requests in isolation. The first planning request used range(7) to emit laws for eight scenarios. Milfoil rejected it before any ranking with the message “one_pair needs positive finite cost and one law per hypothesis.” design.py uses len(pri) and the frozen response is for the corrected request. The failed configuration is preserved by this exact change. The two exploratory scripts search.py and directions.py were floating point ranking aids. The latter is run from the parent of multi and the former also from there. An exploratory grid initially asserted a sign across all parameter combinations, then skipped the infeasible ones. No proof relies on either script. The first numerical proof draft omitted the ambiguity in the first residue, corrected before review with the charge in stride/proof.md. The first directed precheck at .94336 used an insufficient .0085 bound on excess. audit/sharp.md includes the corrected .0086 check. The original rotation failure is saved separately. The original local reports cited in this archive are addressed relative to the research workspace. The replay itself uses no such paths.\n\n",
+      "README.md": "# Can repeated blocks be counted together?\n\nThe [single private model](https://github.com/mikkokotila/collatz-resolvent) was read at 54182d416d4d3ad9aa70f502eb34f71a8a9f80bf. Question Q-dbcfd5f475585605a60ec9cc90767e7f led to 46 scoped claims, 197 adjacent links, 96 additional claims, 11 contexts and all 52 previous siblings in a ledger of 926. No conflicting claims were returned for that query. The preflight includes the earlier archive and the prior controls. The collection is a single investigation with related analytic and adversarial tests. Milfoil selected joint integer constraints under both schedules. The scores use the stipulated priors and costs only.\n\n## Findings and scope\n\nThe determinant in global/proof.md counts all occurrences in one calculation. See global/live.md if a factor vanishes. The new residue restriction in global/residues.md uses that extension. It works for any modulus coprime to the denominator. The bounds become weak when many residues appear or the sampled states are high. At logarithmic block lengths, charging half a log per block through Parseval does not include the cost of the adjusted intercepts. For example, with distinct phases and no zero evaluations a sufficient additional condition in the notation of the determinant is\n$$\n \\log G+\\tfrac K2\\log m+K\\max_i\\log |c_i h_i|\\le(\\lambda-\\epsilon)Q\n$$\nfor some fixed $\\epsilon>0$. Indeed on integer cycles $\\log D=\\lambda Q+O(\\log Q)$ by the log-form bound. At the previous parse price $K\\le(H+o(1))Q/\\log Q$, one could afford $\\max_i\\log|c_i h_i|\\le .55\\log Q$ and $\\log G=o(Q)$, since $1.05H<\\lambda$. A gap remains even if there is just one unit of uncontrolled log cost per occurrence. When some evaluations vanish the modified right side and the product on surviving roots must be used instead. No general choice of potentials achieves the required saving.\n\nThe polynomial-height and subset results in local/proof.md require integer states. Its final section supplies the counterexample found during scope review. The signed dependencies in local/proof.md explain a different obstruction. An arc of 13 times the rounded-up binary log of the odd period already forces a relation, and many relations can persist across shifts. The grouping in control/proof.md makes a joint test decisive on a subclass with a rapid ascent. Its 306-letter witness is different from the one in admission 13. Its terminal letter is 28 instead of 79. The broad random controls can be selected to avoid sparse relations. No argument forces all integer cycles into the controlled subclass.\n\nThe progression and interval proofs in stride/proof.md are strengthened by audit/sharp.md. The exponent in the last version is .94336. Count distinct states, even if a given cycle is traversed more than once. The result on translated period intervals uses the logarithm estimate in the Russian paper previously checked for the model. The earlier uniform bound used .9442. The current proof counts the possible **number** of distinct lengths. It makes no identification of individual periods. There is no update to the frozen period manuscript.\n\n## Reproduction and corrections\n\nRun bash replay from the extraction directory on a POSIX host with Python 3.11 or newer and assertions enabled. Use bash replay milfoil for the extra calls with PY set to the Milfoil environment's Python and PYTHONPATH set to an export of milfoil, formalgen and kernelplan from SolverGen 2387febf61e69c26827e786b37a763956517c196. Each invocation had an allowance of 600 seconds and 2 GiB. The native receipts check the listed linear implications. External source results, the analytic arguments and limiting quantifiers need mathematical review.\n\nThe workspace design.py requires the original checkout. replan.py reproduces the stored requests in isolation. The first planning request used range(7) to emit laws for eight scenarios. Milfoil rejected it before any ranking with the message “one_pair needs positive finite cost and one law per hypothesis.” design.py uses len(pri) and the frozen response is for the corrected request. The failed configuration is preserved by this exact change. The two exploratory scripts search.py and directions.py were floating point ranking aids. The latter is run from the parent of multi and the former also from there. An exploratory grid initially asserted a sign across all parameter combinations, then skipped the infeasible ones. No proof relies on either script. The first numerical proof draft omitted the ambiguity in the first residue, corrected before review with the charge in stride/proof.md. The first directed precheck at .94336 used an insufficient .0085 bound on excess. audit/sharp.md includes the corrected .0086 check. The original rotation failure is saved separately. The original local reports cited in this archive are addressed relative to the research workspace. The replay itself uses no such paths.\n\n",
       "audit/review.md": "# Audit of the two conditional directions on a progression\n\nI read the selected round at model revision `54182d416d4d3ad9aa70f502eb34f71a8a9f80bf`. The current checks concern the draft in `../stride`. Identifiers below refer to that draft and its certificate.\n\n| Input | SHA-256 |\n| --- | --- |\n| proof.md | b0ca1db8e26b28220705a44d21566eb633515cc1d9fec9c00589a59858e8d8d4 |\n| cert.py | 1c1f0eb6cfd4c12a872ce17b2ef291cb0de2ab44070a463d1d2761dc8bf85980 |\n| cert.json | 330db83c706f6d9394118e8b5917a390acde76b9a663a243a96835d8a8d6e4b7 |\n| rangecheck.py | 9dafc28b60987580892e66d25fd897ccedb43ffb43806b9a2b4500c6874126e1 |\n\n**Outcome.** I found no counterexample or missing logical step in the stated implications. This is an internal mathematical audit, contingent on the cited integral Subspace Theorem and, for the period estimates, the stated two-logarithm bound. The numerical certificate was reproduced byte for byte with `cd ../stride && python3 -B cert.py | cmp - cert.json`. Its role is scalar verification. The limiting statements remain ineffective.\n\n## Progression and arithmetic transport\n\nThe parity map on the original indices is bijective modulo $2^k$ because the stride $d$ is odd. The constant $n_0$ enters the endpoint as a fixed term modulo $d3^r$. Inverting two is legitimate even if the stride itself contains powers of three. The varying part of $y/(d3^r)$ ranges over an interval of length $1+o(1)$, regardless of $n_0$. This bounds the number of carries, without bounding the absolute size of those carries.\n\nFor $V$ and $U$, equality of two transported differences produces $D=2^{t+p}A-MB$. Both $|2^pA|<2M$ and $|D|\\le 2^{p-\\epsilon k/3}$ hold eventually. The claimed bound $|B|\\le4\\cdot2^t$ follows immediately for $M=M_2$. For $M=M_1$ the same conclusion follows from $M_1\\ge2^{.48k}$, $p<.53k$ and $t=k$. The normalized product for the two coordinates is bounded by $|D||A|/M$ because every prime divisor of $M$ is in the fixed set. With a fixed polynomial stride bound in $2^k$ this yields a fixed negative power of the vector height. On any rational line with nonzero coordinates the difference of 2-adic valuations is fixed, contradicting $v_2(W)-v_2(Z)\\ge p-2$. This argument would need revision for a growing prime set.\n\nIf $A=0$, a nonzero $D$ must be a multiple of $M$. The size bound excludes this for $V$. For $U$, two eligible signed differences can still differ by a multiple of $M_1$. Each signed difference lies in $[-k2^{\\lambda\\beta k}3^{r_1},k2^{\\lambda\\beta k}3^{r_1}]$, leaving at most $1+2k2^{\\lambda\\beta k}/d$ alternatives. The cost in the reversed direction is therefore at most $(m-1)(\\lambda\\beta k+O(\\log k))$. In the forward direction there is one cost for recovering $X$ from $U$. A direct counterexample to unconditional signed recovery at small stride is $d=1$, length three, weight one, numerators $1$ and $4$. Both reduce to the same residue modulo three, though their integer difference is nonzero. This is a local example of ambiguity, without any assertion of an integer cycle.\n\n## Entropy and coefficients\n\nFor the forward inequality let $\\Delta_i=S_i-S_1=V_i-V_1$ in the binary residue group. Conditioning on the full sample $Y_1,\\ldots,Y_m$ gives\n$$\nH(S_1\\mid\\Delta_2,\\ldots,\\Delta_m)\\ge H(U\\mid Y_1,\\ldots,Y_m)\n\\ge H(X)-H(X\\mid U)-m I(X;Y).\n$$\nHere $I(X;Y)$ is unnormalized. The second inequality follows from subadditivity of the unconditional sample entropy and exact conditional independence given $X$. Since the integer numerator differences are determined, one may take their low bits, and then condition in the bit chain on all earlier parity prefixes and the common word. This conditioning does not reveal the current borrow-dependent XOR. Its entropy follows from independent new bits with possibly different conditional biases, since a fixed total makes the triangular complements known. In the reverse direction, first subtract the ambiguity bound from the entropy of the vector of full numerator differences. Only then take low bits and apply the same conditioning. This order avoids assuming any independence after disambiguation.\n\nWriting $t=2w-1$, the weighted main term before comparison with (6) is\n$$\n(F+\\theta)/m-2t(s-1/2)(F-\\theta)/m.\n$$\nThe weighted centered terms moved to the upper bound are\n$$\n2d_0(wa-te)+(2c/m)((1-w)a+te).\n$$\nThe two marginal losses have coefficients $2w/m+2(1-w)b$ and $2(1-w)/m+2wb$. The mutual information coefficient is $2+2b$. Substitution of the split identity and the precision gives exactly the draft's $G,X_0,Y_0,R,L$. The substitution $a=(e+a-2h)-e+2h$ gives the last completing-square inequality. The maximum over unconstrained real squares can only enlarge the upper bound. The interval logarithm code uses endpoints rounded outwards and the geometric tail after 38 terms, so the positive certified gaps survive rounding.\n\n## Counting implications\n\n- On the lower band the log telescope loses at most $\\log_2 C+O(t/M)$. A fixed $\\delta>0$ keeps $r/k$ bounded when $3^r\\le M^{1-\\delta}$. For the joint bound, a source progression of stride $2^u3^r$ has endpoint stride $3^{r+J_u}$ since its first $u$ parity bits are fixed. Its intersection with the endpoint band is contiguous in the progression index. Padding that segment to the size dictated by the **source** length keeps the stride within the polynomial range, even if very few endpoints remain.\n- The history bound concerns arrivals counted once per distinct state, equivalently one lap per primitive cycle. Counting repeated laps would invalidate it. Fixed history implies a fixed arrival residue. No converse is needed.\n- First failure fixes the weight because its permissible interval has width $\\alpha<1$. The diameter bound applies to each time group, regardless of the initial interval location. The inequality $C_0\\sigma>1.53$ absorbs the ceiling in $t$, and $\\sigma<\\lambda\\beta$ absorbs the floor in $b$. Summing over groups costs a polynomial factor against exponential scale contraction.\n- On the positive cycles the dyadic reciprocal tail is $O(M^{\\eta-1})$. For large gaps split at minimum $1/D$, counting the small minima and charging the remaining gaps against the tail. For the ratio count, triangles from the origin to successive distinct rays have disjoint interiors, area at least $\\ln3/2$, and lie inside the stated rectangle. For translated lengths the lattice covolumes in $(L,\\Delta)$ are respectively $\\ln3,\\ln2,\\ln6$ for $L=P,Q,P+Q$. The shortest-vector estimate follows for differences of pairs, with the log-form bound applied to signed coefficients. The area comparison is equivalent to $\\mu>1+\\eta$. The rounded exponents for ratios and lengths require the longer-clock row of the original certificate.\n- The AP theorem by itself counts qualifying prefixes. It does not bound arbitrary cycle occupation in every progression without the minimum-band or equivalent prefix hypothesis. No inference to all-cycle exclusion follows from these counts.\n",
       "audit/sharp.json": "{\n  \"G\": [\n    \"414125522657/200000000000\",\n    \"1035313806643/500000000000\"\n  ],\n  \"R\": [\n    \"1917857142857/500000000000\",\n    \"767142857143/200000000000\"\n  ],\n  \"S\": [\n    \"2978571428571/1000000000000\",\n    \"744642857143/250000000000\"\n  ],\n  \"X\": [\n    \"102896952623/200000000000\",\n    \"128621190779/250000000000\"\n  ],\n  \"Y\": [\n    \"202586333859/250000000000\",\n    \"810345335437/1000000000000\"\n  ],\n  \"cells\": 512,\n  \"dual_upper_bounds\": [\n    \"223574799/125000000000\",\n    \"1310839051/200000000000\",\n    \"3159147753/500000000000\"\n  ],\n  \"g\": [\n    \"34390422923/1000000000000\",\n    \"8597605731/250000000000\"\n  ],\n  \"locations\": [\n    \"329/512\",\n    \"21/32\",\n    \"311/512\"\n  ],\n  \"long\": {\n    \"cost\": [\n      \"430471/100000000\",\n      \"430471/100000000\"\n    ],\n    \"cycles\": [\n      \"3033640137/781250000\",\n      \"3033640137/781250000\"\n    ],\n    \"eta\": [\n      \"2948/3125\",\n      \"2948/3125\"\n    ],\n    \"fee\": [\n      \"15137947/1000000000000\",\n      \"3784487/250000000000\"\n    ],\n    \"gap\": [\n      \"15231567/250000000000\",\n      \"60926269/1000000000000\"\n    ],\n    \"height\": [\n      \"1060040705563/1000000000000\",\n      \"265010176391/250000000000\"\n    ],\n    \"period\": [\n      \"166614309973/250000000000\",\n      \"666457239893/1000000000000\"\n    ],\n    \"ratios\": [\n      \"485427301169/1000000000000\",\n      \"48542730117/100000000000\"\n    ],\n    \"rhs\": [\n      \"17164748327/500000000000\",\n      \"6865899331/200000000000\"\n    ]\n  },\n  \"short\": {\n    \"cost\": [\n      \"430471/100000000\",\n      \"430471/100000000\"\n    ],\n    \"cycles\": [\n      \"19416120117/5000000000\",\n      \"19416120117/5000000000\"\n    ],\n    \"eta\": [\n      \"4717/5000\",\n      \"4717/5000\"\n    ],\n    \"fee\": [\n      \"5371211/40000000000\",\n      \"33570069/250000000000\"\n    ],\n    \"gap\": [\n      \"6189197/50000000000\",\n      \"123783941/1000000000000\"\n    ],\n    \"height\": [\n      \"66249735001/62500000000\",\n      \"1059995760017/1000000000000\"\n    ],\n    \"period\": [\n      \"666462089849/1000000000000\",\n      \"13329241797/20000000000\"\n    ],\n    \"ratios\": [\n      \"485437892353/1000000000000\",\n      \"242718946177/500000000000\"\n    ],\n    \"rhs\": [\n      \"17133319491/500000000000\",\n      \"34266638983/1000000000000\"\n    ]\n  }\n}\n",
       "audit/sharp.md": "# Conditioning on each bit's common predictive mean\n\nThis strengthens the proposed [progression argument](../stride/proof.md) audited in [review.md](review.md). Keep $m=7$, $\\epsilon=10^{-6}$ and the prefix horizon $\\lceil1.53k\\rceil$. The same conclusions hold with these pairs of exponents and tolerances.\n\n| $\\eta$ | $\\beta$ | $C_0$ |\n|---|---|---|\n| .94340 | .00002 | 50000 |\n| .94336 | .000002 | 500000 |\n\nIn particular the exponent $.94336$ applies to all periodic points in an arbitrary integer interval. For fixed $C>0$ the prefix estimate is uniform over odd strides $d\\le2^{Ck}$ supported on a fixed finite prime set. As in the original, the interval compression induction is for stride one. The theorem is asymptotic and ineffective. No exclusion of an individual cycle follows.\n\nKeep the split (3), the notation for $X,Y,D_1,D_2,I$ and the original $g,F,d_0$. Here all the word divergences and mutual information are divided by $k$. The prebounds now give $a<.0086$, $.477<s<.507$, $e<.0285$ and $.49<p/k<.530$. The same proof uses $(e-sa)^2\\le(\\theta-\\eta+c\\beta+o(1))\\ln2/8$. The transport estimates still hold, since $p/k=.5+\\lambda(a+e-h)/2+\\epsilon+\\lambda\\beta+O(1/k)$ and $a\\ge h$, $e\\ge-\\beta$, so $\\lambda r_1/k>.48$ eventually. The signed difference recovery for $U$ retains the ambiguity cost from the original argument.\n\n## Exact entropy before a scalar bound\n\nLet $F_7(z)$ be the entropy of the six relative XORs of seven independent Bernoulli-$z$ bits, so $F_7(\\alpha)=F$. Write\n$$\nW(z)=\\frac{F_7(z)-F}{7}+d_0(z-\\alpha)+D(z).\n$$\nFor a sampled chunk $A$ and the common chunk $B$ write\n$$\np_i(B)=\\Pr(A_i=1\\mid B),\\qquad z_i=\\Pr(A_i=1\\mid B,A_{<i}).\n$$\nThe entropy in the original proof is conditioned on all sampled prefixes and on $B$. Each observed bit group has the same entropy as the six relative XORs of the actual parity bits, because all borrows and complements are known under that conditioning. To average **this entropy**, introduce the pure relative XOR vector $Z_i$ without complements. Given $B$, the seven current parity bits are independent Bernoulli-$p_i(B)$ under the copying rule. Their joint information about the seven earlier prefixes is $7\\mathbb E[D_2(z_i\\|p_i(B))\\mid B]$. Data processing therefore gives\n$$\nH(Z_i\\mid B,\\text{all earlier prefixes})\\ge\n\\mathbb E F_7(p_i(B))-7\\mathbb E D_2(z_i\\|p_i(B)).\n$$\nThe use of the pure XOR is essential here because the complements can depend on the sampled prefixes. At $p_i(B)=0,1$ the conditional bit is deterministic.\n\nBy the chain rule, $\\mathbb E D_2(z_i\\|p_i(B))=\\mathbb E D(z_i)-\\mathbb E D(p_i(B))$. Consequently summing over the sampled chunk gives the original bit lower bound with $b=1$ **plus**\n$$\n7k\\mathcal W_A,\\qquad \\mathcal W_A=k^{-1}\\sum_{i\\in A}\\mathbb E W(p_i(B)).\n$$\nIndeed $\\sum_{i\\in A}\\mathbb E D(z_i)=k(D_A+I)$, where $D_A$ is $D_1$ or $D_2$. The terms $\\mathcal W_A$ can have either sign and must be retained. The other costs, including conditioning to recover the common chunk, are unchanged.\n\n## Weighted inequality\n\nUse $w=.75$ for sampling $Y$ given $X$, $1-w$ for the reverse, and $\\tau=4.55$. With the conventions of the original proof, set\n$$\n\\begin{aligned}\nG&=\\lambda(\\theta+(2w-1)(F-\\theta)/7),\\\\\nX_0&=G+2c+2wd_0+(1-w)2c/7-\\tau c,\\\\\nY_0&=2\\lambda\\theta-G+(2w-1)(2c/7-2d_0),\\\\\nR&=\\tau-2w/7-2(1-w),\\qquad S=\\tau-2(1-w)/7-2w,\\\\\nE&=2\\theta\\epsilon+[2c+2\\theta\\lambda+2\\lambda(w+6(1-w))/7]\\beta.\n\\end{aligned}\n$$\nCharge $\\tau(D_1+D_2+I+ca)\\le\\tau(\\theta-\\eta)+o(1)$. The weighted comparison with (6) now reads\n$$\n\\begin{aligned}\ng\\le {}&\\tau(\\theta-\\eta)+E+X_0a+Y_0e-Gh\\\\\n&-RD_1-SD_2-(\\tau-4)I-2(1-w)\\mathcal W_X-2w\\mathcal W_Y+o(1).\n\\end{aligned} \\tag{A}\n$$\nWe have $G>2X_0>0$. Rewrite the linear term as\n$$\n(Y_0-X_0)e-X_0(h-e)+X_0(a-h)+(2X_0-G)h.\n$$\nThe three centered weights before the last term correspond, respectively, to $X$, the part of $Y$ ending at the common minimum, and the rest of $Y$. The last term is at most $(G-2X_0)\\beta$.\n\n## Paying for the centered weights\n\nFor a chunk $A$ let $q_i=\\mathbb E p_i(B)$. Two bounds follow from the divergence chain rule and convexity,\n$$\n\\sum_{i\\in A}D(q_i)\\le kD_A,\\qquad\n\\sum_{i\\in A}\\mathbb E D(p_i(B))\\le k(D_A+I).\n$$\nFor each of the three portions choose the indicated constants.\n\n| Portion | $r$ | $\\gamma$ | $\\omega$ | $t$ | $u$ | $v$ |\n|---|---|---|---|---|---|---|\n| $X$ | $R$ | .14 | .5 | $Y_0-X_0$ | .643 | .00181 |\n| $Y$ before minimum | $S$ | .41 | 1.5 | $-X_0$ | .6065 | .00658 |\n| $Y$ after minimum | $S$ | .41 | 1.5 | $X_0$ | .6565 | .00658 |\n\nThe constant $.41$ multiplies the full sum over $Y$ just once. Since $.14+.41=\\tau-4$ and $0<\\gamma<r$, the charges on the second line of (A) dominate the sum over all sites, divided by $k$, of\n$$\n(r-\\gamma)D(q_i)+\\gamma\\mathbb E D(p_i(B))+\\omega\\mathbb E W(p_i(B)).\n$$\nFor each row and all $z\\in[0,1]$, put $b_*=(r-\\gamma)D'(u)$ and $a_*=b_*(u-\\alpha)-(r-\\gamma)D(u)$. The scalar certificate proves\n$$\na_*+(t-b_*)(z-\\alpha)-\\gamma D(z)-\\omega W(z)\\le v. \\tag{B}\n$$\nBy the tangent bound $(r-\\gamma)D(q_i)\\ge b_*(q_i-\\alpha)-a_*$, taking the expectation of (B) proves that each site's linear contribution $t(q_i-\\alpha)$ minus its charges is at most $v$. Summing gives\n$$\ng\\le \\tau(\\theta-\\eta)+E+(G-2X_0)\\beta+\n.477\\cdot.00181+.523\\cdot.00658+o(1).\n$$\nThe constant part on the right is strictly less than $g$. The directed lower bounds on the gaps are $.00012378394$ and $.000060926268$, respectively. This proves both prefix estimates.\n\n## Why the scalar certificate covers the continuum\n\nFor $0<z<1$ put $q_j=z^j(1-z)^{7-j}+z^{7-j}(1-z)^j$ for $0\\le j\\le7$. Then\n$$ F_7(z)=-\\sum_{j=0}^6 {6\\choose j}q_j\\log_2 q_j. $$\nThe sequence $q_j$ is log-convex, being the sum of two positive geometric sequences. In differentiating twice, one term is $-\\sum_j {6\\choose j}(q_j')^2/(q_j\\ln2)\\le0$. The remaining term is $-\\sum_j{6\\choose j}q_j''\\log_2 q_j$. To see its sign, freeze $L_j=\\log_2 q_j(z)$ at the given $z$ and use $L_j=L_{7-j}$. For a variable $x$,\n$$\n\\sum_{j=0}^6 {6\\choose j}q_j(x)L_j\n=\\sum_{j=0}^7 {7\\choose j}x^j(1-x)^{7-j}L_j.\n$$\nThe second derivative at $x=z$ is $42$ times the binomial average with five trials of $L_{j+2}-2L_{j+1}+L_j$, which is nonnegative. Hence $F_7$ is concave, including the endpoints by continuity.\n\nSubdivide $[0,1]$ into 512 equal closed cells. On each cell lower-bound $F_7$ by its chord and $D$ by its midpoint tangent. Both occur with nonpositive coefficients in the left side of (B), so this gives an affine upper bound throughout the cell. The certificate checks both endpoints of each upper bound by exact rational enclosures. The respective maxima are below $.001789$, $.006319$, and $.006555$ in table order. In the JSON the two $Y$ rows are printed in the opposite order. Reproduce with `python3 -B sharp.py | cmp - sharp.json`, using the audited `../stride/rangecheck.py` for arithmetic. The first longer-clock precheck had used $a<.0085$, which did not follow from the deficit. Its corrected bound $a<.0086$ fits all later inequalities. No numerical grid approximation of the inequality between endpoints is assumed.\n\n## Scope of the consequences\n\nKeep the original first-dip induction and the translated lattice argument. For $\\eta=.94336$, the bounds become $1/\\eta>1.06004$, $\\eta/(1+\\eta)<.48543$, $\\mu\\eta<3.88306$ and $\\mu\\eta/(1+(1+\\mu)\\eta)<.66646$ with $\\mu=4.116201$. The last two remain contingent on the same log-form input. The history example with $M=Q^{2+o(1)}$ and a positive fraction of $Q$ arrivals in the lower band gives at least $Q^{.05664-o(1)}$ distinct histories at $r=\\lfloor\\tfrac12\\log_3 M\\rfloor$. The power refers to that occupancy hypothesis. It supplies no universal lower-band occupancy or universal cycle exclusion.\n",
@@ -8674,7 +8773,7 @@
       "global/sample.py": "\"\"\"Two intercepts, four residue classes. All comparisons use exact integers.\"\"\"\nfrom math import gcd,isqrt\nfrom fractions import Fraction as R\nimport json\ndef C(w):\n    a=b=0\n    for v in w:\n        b=3*b+(1<<a)\n        a+=v\n    return b\ndef example():\n    k=101;w=64;Q=k*w;P=(3**Q).bit_length()\n    D=2**P-3**Q\n    v,s=divmod(P,k)\n    assert 0<D<3**Q and gcd(P,k)==1 and (3**w).bit_length()==v+1\n    t=[(3**j).bit_length()-1 for j in range(w+1)]\n    a=[t[i+1]-t[i] for i in range(w)]\n    b=a.copy();b[0],b[1]=b[1],b[0];b[-1]+=1\n    bits=[(j+1)*s//k-j*s//k for j in range(k)]\n    # Choose pairs of adjacent positions to interchange, keeping discrepancy bounded.\n    for j in range(0,k-1,4):bits[j],bits[j+1]=bits[j+1],bits[j]\n    assert len(set(zip(bits,bits[1:]+bits[:1])))==4\n    pieces=[b if u else a for u in bits]\n    G=(1<<v)*3**w\n    seq=sum(pieces,[])\n    assert sum(seq)==P and gcd(D,G)==1\n    x0=C(seq);x=x0;minimum=x;samplemax=0;classes={}\n    for i,ai in enumerate(seq):\n        if i%w==0:\n            j=i//w\n            samplemax=max(samplemax,x)\n            key=bits[j-1],bits[j]\n            value=x*pow(D,-1,G)%G\n            assert classes.setdefault(key,value)==value\n        minimum=min(minimum,x)\n        nxt=3*x+D\n        assert x%2==1 and nxt%(1<<ai)==0\n        x=nxt>>ai\n    assert x==x0 and len(set(classes.values()))==4 and C(a)!=C(b)\n    W=(samplemax+minimum-1)//minimum\n    q=D//gcd(x,D)\n    # t=k. Use D itself in place of its lower bound. Raise the norm inequality to 10.\n    # q^10 >= D^10 G^(2k) / (G^10 k^(5k) 2^(10P) (6(w+2)W 8)^(10k)).\n    lb=D**10*G**(2*k)//(G**10*k**(5*k)*2**(10*P)*(48*(w+2)*W)**(10*k))\n    assert 1<lb<=q**10\n    return dict(k=k,w=w,Q=Q,P=P,A=C(a),B=C(b),high=s,classes=len(classes),W_ceil=W,bits_G=G.bit_length(),lower_bits_floor=(lb.bit_length()-1)//10,denominator_bits=q.bit_length())\ndef split():\n    # Sophie Germain split on eighth degree. Upper quadratic discarded at one of the conjugate pairs.\n    p=R(3,4);b=R(9,32)\n    assert p*p==2*b and b*b==R(81,1024)\n    d=2**20-3**8\n    u=2**5*(1+p+b);v=2**5*(1-p+b)\n    assert u*v*(2**10-3**4)==d\n    return dict(full=d,discarded=int(u),remaining=int(d/u))\nassert __debug__\nprint(json.dumps(dict(example=example(),split=split()),indent=2))\n\n",
       "local/check.json": "{\n  \"anchor_pairs\": 1133,\n  \"conditional_example\": {\n    \"M_at_most_power_of_two\": 328,\n    \"m\": 832\n  },\n  \"histogram_matches\": 104645,\n  \"open_paths\": 255,\n  \"primitive_cycles\": 172,\n  \"separate_paths_size_trigger\": {\n    \"exits\": [\n      1,\n      103,\n      1,\n      103\n    ],\n    \"horizon\": 13,\n    \"starts\": [\n      11,\n      517,\n      5,\n      523\n    ],\n    \"totals\": [\n      28,\n      23,\n      28,\n      23\n    ]\n  },\n  \"signed_arc_equations\": 170344,\n  \"size_trigger\": 0,\n  \"switched_example\": {\n    \"horizon\": 8,\n    \"offsets\": [\n      8,\n      10,\n      0,\n      18\n    ],\n    \"seed\": 27,\n    \"starts\": [\n      91,\n      103,\n      27,\n      167\n    ]\n  },\n  \"threshold_exponents\": [\n    20883,\n    13000\n  ],\n  \"translated_checks\": 318650,\n  \"vanishing_at_q_above_one\": 6,\n  \"vanishing_relations\": 6,\n  \"zero_matches\": 538\n}\n",
       "local/check.py": "\"\"\"Finite exact arithmetic for L1-L3. Run with Python 3 and assertions enabled.\"\"\"\nfrom itertools import product, combinations\nfrom math import gcd\nimport json\n\nif not __debug__:\n    raise RuntimeError(\"Enable assertions\")\n\n# 13(2-log_2 3)>5117/1000. No bound on the implicit constant is assumed.\nassert 2**(26000 - 5117) > 3**13000\ns = 64\nm = 13*s\nMcap = 2**((5117*s+999)//1000)\nassert 4**m > (m+1)*(2**m + 2*(Mcap+1)*3**m)\nout = dict(threshold_exponents=[20883, 13000],\n           conditional_example=dict(m=m, M_at_most_power_of_two=Mcap.bit_length()-1))\n\n\ndef prefixes(word):\n    a, w = [0], [0]\n    for v in word:\n        w.append(3*w[-1] + 2**a[-1])\n        a.append(a[-1]+v)\n    return a, w\n\n\ncycles = arcs = genuine = nonintegral = 0\nfor n in range(2, 7):\n    for word in product((1, 2, 3), repeat=n):\n        if any(word[i:]+word[:i] <= word for i in range(1, n)):\n            continue  # one representative per primitive circular word\n        P = sum(word)\n        gap = 2**P - 3**n\n        if gap <= 0:\n            continue\n        cycles += 1\n        g = gcd(prefixes(word)[1][-1], gap)\n        q = gap//g\n        X = []\n        for i in range(n):\n            intercept = prefixes(word[i:]+word[:i])[1][-1]\n            assert gcd(intercept, gap) == g\n            X.append(intercept//g)\n        for i, v in enumerate(word):\n            assert 2**v*X[(i+1)%n] == 3*X[i]+q\n        for p in range(n):\n            A, W = prefixes(word[p:]+word[:p])\n            for L in range(1, n):\n                for mid in product((-1, 0, 1), repeat=L-1):\n                    for last in (-1, 1):\n                        c = (1,)+mid+(last,)\n                        weight = [x*2**(A[L]-A[j]) for j, x in enumerate(c)]\n                        F = sum(v*3**j for j, v in enumerate(weight))\n                        G = sum(v*W[j] for j, v in enumerate(weight))\n                        z = sum(x*X[(p+j)%n] for j, x in enumerate(c))\n                        assert F % 3 and F*X[p] + G*q == z*2**A[L]\n                        assert abs(F)*min(X)*3**n <= 3**L*max(X)*2**P*sum(map(abs, c))\n                        if not z:\n                            assert F % q == 0 and abs(F) >= q\n                            genuine += 1\n                            nonintegral += int(q > 1)\n                        arcs += 1\nout.update(primitive_cycles=cycles, signed_arc_equations=arcs,\n           vanishing_relations=genuine, vanishing_at_q_above_one=nonintegral)\n\npaths = matches = tested = zero = threshold = gap_sums = 0\nwitness = None\nfor seed in range(3, 512, 2):\n    X, a = [seed], []\n    while X[-1] > 1 and len(a) < 32:\n        y = 3*X[-1]+1\n        v = (y & -y).bit_length()-1\n        a.append(v)\n        X.append(y >> v)\n    assert len(set(X)) == len(X)\n    paths += 1\n    data = [prefixes(a[i:i+10]) for i in range(len(X))]\n    for t in range(1, min(10, len(a)-3)+1):\n        seen = {}\n        for pair in combinations(range(len(X)-t), 2):\n            key = tuple(tuple(sorted(data[i][0][r] for i in pair)) for r in range(t))\n            if key not in seen:\n                seen[key] = pair\n                continue\n            idx = pair + seen[key]\n            if len(set(idx)) < 4:\n                continue\n            c = (1, 1, -1, -1)\n            z = sum(v*X[i] for i, v in zip(idx, c))\n            matches += 1\n            low = min(data[i][0][t] for i in idx)\n            assert z % 2**low == 0\n            if 2**t > 4*max(X[i] for i in idx):\n                assert z == 0\n                threshold += 1\n            anchors = []\n            for r in range(t+1):\n                assert sum(v*data[i][1][r] for i,v in zip(idx,c)) == 0\n                assert sum(v*X[i+r]*2**data[i][0][r] for i,v in zip(idx,c)) == 3**r*z\n                tested += 1\n                if not z and len({data[i][0][r] for i in idx}) == 1:\n                    anchors.append(r)\n            if not z:\n                zero += 1\n                for u,v in combinations(anchors,2):\n                    assert sum(sign*prefixes(a[i+u:i+v])[1][-1] for i,sign in zip(idx,c)) == 0\n                    gap_sums += 1\n                switch = { (data[idx[0]][0][r] < data[idx[1]][0][r]) ==\n                           (data[idx[2]][0][r] < data[idx[3]][0][r])\n                           for r in range(t) if data[idx[0]][0][r] != data[idx[1]][0][r] }\n                if len(switch) == 2 and (witness is None or t > witness[\"horizon\"]):\n                    witness = dict(seed=seed, offsets=idx, starts=[X[i] for i in idx], horizon=t)\nout.update(open_paths=paths, histogram_matches=matches, translated_checks=tested,\n           zero_matches=zero, size_trigger=threshold, anchor_pairs=gap_sums,\n           switched_example=witness)\n# Separate exact size-trigger control on four paths, allowing repeated states.\nstarts = (11, 517, 5, 523)\nx = list(starts)\ntotals = [0]*4\nfor r in range(13):\n    assert sorted(totals[:2]) == sorted(totals[2:])\n    for j in range(4):\n        z = 3*x[j]+1\n        v = (z & -z).bit_length()-1\n        totals[j] += v\n        x[j] = z >> v\nz = sum(starts[:2])-sum(starts[2:])\nassert 2**13 > 4*max(starts) and z == 0\nassert sum(y*(2**u)*c for y,u,c in zip(x,totals,(1,1,-1,-1))) == 3**13*z\nout[\"separate_paths_size_trigger\"] = dict(starts=starts, horizon=13, exits=x, totals=totals)\nprint(json.dumps(out, indent=2, sort_keys=True))\n",
-      "local/proof.md": "# Signed relations among many occurrences\n\nThis is a proposed analytic result for the joint integer constraints test at 54182d4. It addresses the dependence of growing families and gives a separator from [the previous high-entropy controls](../../blocks/control/proof.md). No external priority or effective complete exclusion is claimed. Logs are binary, $\\lambda=\\log 3$, $\\beta=\\lambda-1$, $H=\\lambda\\log\\lambda-\\beta\\log\\beta$.\n\n## L1. Exact identities and an obstruction from the denominator\n\nUse the primitive positive odd cycle $2^{a_i}x_{i+1}=3x_i+1$ of least period $Q$, allowing odd rational states of common reduced denominator $q$ coprime to six. Put $M=\\min x_i$, $B=\\max x_i$, $P=\\sum a_i$, $D=P-\\lambda Q$, and\n$$\n A_i(t)=\\sum_{j<t}a_{i+j},\\quad\n W_i(t)=\\sum_{j<t}3^{t-1-j}2^{A_i(j)},\\quad\n 2^{A_i(t)}x_{i+t}=3^t x_i+W_i(t).\n$$\nAll time sums here start at zero. For $0\\le t\\le Q$,\n$$\n A_i(t)=\\lambda t+\\log x_i-\\log x_{i+t}+E_i(t),\\qquad\n 0\\le E_i(t)=\\sum_{j<t}\\log(1+1/(3x_{i+j}))\\le D.\n$$\nFor integer cycles $D=O(\\log Q)$ by distinctness, and $M\\ll Q^{5.117}$ by the minimum bound in [Frequent §1](../../../../world/frequent/lead/report.md). In fact the only input needed for the latter is $D\\gg Q^{-4.117}$ via $P/\\lambda$ and $D\\le Q/(3M\\ln2)$. Also $x_{i+1}+1\\le (3/2)(x_i+1)$ holds for every positive state.\n\nA signed relation is a nonzero vector $c_i\\in\\{-1,0,1\\}$ with $\\sum_i c_i x_i=0$. It is balanced if $\\sum_i c_i=0$. Distinct dates occur at most once in such a sum. For any relation supported on $p,p+1,\\ldots,p+L$ with $c_p\\ne0$, $L<Q$, substituting the equations and multiplying by $2^{A_p(L)}$ gives\n$$\n q\\mid F=\\sum_{j=0}^L c_{p+j}3^j2^{A_p(L)-A_p(j)},\\qquad\n F\\not\\equiv0\\pmod 3.\n$$\nIndeed $F x_p$ is an integer and the first coefficient is a unit at three. More generally the same holds for any integer coefficients with $3\\nmid c_p$. Applying the ratio identity to each suffix gives\n$$\n \\boxed{\\log q\\le\\lambda L+\\log(B/M)+D+\\log\\sum |c_i|.} \\tag{1}\n$$\nThis is an exact finite constraint. For instance, a short signed relation cannot be an identity for all seeds following the same forward letters. Its real intercept equation determines a unique candidate $x_p$.\n\nFor the controls of [Blocks §2–6](../../blocks/control/proof.md), $\\log(B/M)=\\mu Q+O(1)$, $D=O(1/Q)$ and $\\log q\\ge(H-\\epsilon)Q$. The parameter $\\mu>0$ can be arbitrarily small. For each fixed $a<H/\\lambda$ choose $\\epsilon,\\mu$ small enough. Then no signed relation is supported on **any** arc of length $aQ$ or less for all sufficiently large $Q$. This also covers arcs crossing the giant last division, and coefficients of size $2^{o(Q)}$ with leading coefficient prime to three. It uses the denominator conclusion of those controls. It does not show that the preliminary pairwise mixed tests alone imply this obstruction.\n\n## L2. A signed relation is unavoidable on every integer cycle\n\nStart at the minimum. The sum of the first $m$ states is at most $2(M+1)(3/2)^m$. If\n$$\n 2^m>(m+1)(1+2(M+1)(3/2)^m),\\qquad m\\le Q, \\tag{2}\n$$\ntwo subsets have equal size and equal sum. Cancelling common members gives a balanced signed relation. Thus for instance $m=13\\lceil\\log Q\\rceil$ suffices for all sufficiently large integer cycles by the recorded minimum estimate, since $13(1-\\beta)>5.117$. The onset here inherits that estimate. This implication also holds on any integer trajectory segment satisfying (2) with the first state replacing $M$. The closure input is the supply of a low initial state. The relations by themselves cannot exclude such segments.\n\nHere is a useful exact strengthening of pigeonholing. Suppose a list of $m$ integer columns has at most $U$ different subset sums. The signed differences of subsets with equal sums span a rational space of dimension at least $m-\\log U$. Indeed a largest fiber contains at least $2^m/U$ points of the binary cube. Any affine space of dimension $d$ injects into $d$ coordinate positions by a nonzero minor, so contains at most $2^d$ cube vertices. A second version, producing bounded support, is to find equal sums among all $h$-subsets whenever $\\binom{m}{h}>U_h$, the number of possible $h$-subset records. Remove one nonzero coordinate of the resulting relation and repeat. All these relations are independent by their successive pivots, and have support at most $2h$.\n\n## L3. Simultaneous translated equations\n\nFor chosen starts $i$ and coefficients $c_i$ define histogram balance at a time $t$ by\n$$\n \\sum_{i:A_i(t)=a} c_i=0\\quad\\text{for every }a.\n$$\nBalance through $t-1$ makes $\\sum c_iW_i(t)=0$ term by term. Consequently\n$$\n \\sum_i c_i2^{A_i(t)}x_{i+t}=3^t\\sum_i c_i x_i. \\tag{3}\n$$\nOn integer paths the right side is divisible by $2^{\\min_i A_i(t)}$, with the minimum over the support. Hence if $x_i\\le Q^C$ there and $2^t>Q^C\\sum|c_i|$, histogram balance through $t-1$ alone forces the initial ordinary signed sum to vanish. Then (3) vanishes simultaneously at every intervening date. On rational paths one must insert $q$ in the strict size test. This is precisely where rational controls escape.\n\nAt a finite list of anchor times $0=t_0<t_1<\\cdots<t_r=Q$, if $A_i(t_j)$ is constant across the chosen starts at each anchor and the ordinary signed sums vanish at all anchors, then **on every gap and every union of consecutive gaps**\n$$\n \\sum_i c_i W_{i+t_j}(t_l-t_j)=0\\qquad (j<l). \\tag{4}\n$$\nBoth endpoint sums vanish and the gap division total is common. It suffices to force the ordinary sums by (3) on windows *beginning* at the anchors, even when the gaps are much longer. This gives many-position versions of the translation requirement in [Ring §5](../../../../world/ring/phase/report.md), with different hypotheses. Ring controls four positions and the number of translations of a single triple. The following bounded support may be very large and no comparable count for one fixed shape follows.\n\n## L4. Bounded support at a cost below λ on all polynomial-height cycles\n\nLet $T=\\log Q$. Suppose $B\\le Q^C$ for a fixed $C$. Fix any finite number of anchor offsets, possibly varying with $Q$, and any $K>0$. For fixed $0<\\theta<1$ apply the greedy partition of [Blocks §1](../../blocks/control/proof.md) with bit budget $(1-\\theta)T-6\\log T$ in place of $T-6\\log T$. Every letter is $O_C(T)$, so there are no oversize exceptions eventually. Each piece still has $O(T)$ letters and $O_C(T)$ divisions by L1. Thus the number $k$ of occurrences, and number $J$ of labels, satisfy\n$$\n k\\asymp Q/T,\\qquad\n k\\le (H/(1-\\theta)+o(1))Q/T,\\qquad\n J=O(Q^{1-\\theta}/T^5).\n$$\nThese follow directly from the original mass count and $O(\\log T)$ overflow. For example $\\theta=.04$ gives $H/.96<1.569<\\lambda$.\n\n**Claim.** On the $k$ occurrence starts there are $k-o(k)$ linearly independent balanced signed relations, each involving occurrences of just one label and at most $2h$ starts, with $h$ a fixed integer depending only on the constants. They obey (4) simultaneously at all chosen anchors. Beginning at each anchor, every relation balances histograms and has zero normalized sum (3) for at least $KT$ consecutive steps. The positions in all copies are on one common integer cycle. Neither a bound on $B/M$ independent of $Q$ nor a particular distribution of division sizes is required.\n\n**Proof.** Include anchor 0 and use $N=\\lceil (K+C+2)T\\rceil$ steps at every anchor, with cyclic indexing. First group each label by its vector of anchor totals $A_i(t_j)$. At each time there are $O_C(T)$ possibilities by L1. On each anchor window write $b_i(t)=A_{i+t_j}(t)$ for $0\\le t\\le N$. These sequences are nondecreasing and $b_i(N)\\le C_1 T$ for fixed $C_1$ by L1. Group further by the entire coarse sequence $\\lfloor b_i(t)/L\\rfloor$ at every anchor, for a sufficiently large fixed integer $L$. By stars and bars the number of such sequences at one anchor is at most\n$$\n \\binom{N+1+\\lfloor C_1 T/L\\rfloor}{\\lfloor C_1 T/L\\rfloor}.\n$$\nIts log is $O_{K,C}(T\\log L/L)$ for large fixed $L$. Choose $L$ so that even after multiplying over the fixed anchors, the extra grouping including anchor totals costs at most $Q^{\\theta/3}$ classes per label.\n\nIn one class the exact totals $b_i(t)$ lie among at most $L$ levels for each anchor and date. The histograms of an $h$-subset thus have at most $(h+1)^{r' L(N+1)}$ possibilities, with $r'$ the number of sampled windows. For any class of at least $Q^{\\theta/3}$ occurrences, $\\log\\binom{\\lceil Q^{\\theta/3}\\rceil}{h}$ has leading coefficient $h\\theta/3$ in $T$. Choose $h$ fixed so\n$$\n h\\theta/3> r' L(K+C+2)\\log(h+1).\n$$\nThe bounded-support version of L2 produces independent signed relations until fewer than $Q^{\\theta/3}$ starts remain per class. These leftovers total $O(JQ^{2\\theta/3})=o(k)$. Since $2^N>2hQ^C$, integer divisibility in L3 forces the ordinary sums at each anchor to vanish. This proves the claim. Exact zero normalized sums also hold through the common label, from its affine rule.\n\nA version without a global height assumption starts with any $Q^\\epsilon$ or more dates with $x_i\\le Q^C$. Use one window at time zero. L1 still bounds $b_i(N)$ since its ending state is at least one. Ignore the label partition and use $\\epsilon$ in place of $\\theta$. All but $O(Q^{2\\epsilon/3})$ of the input dimension is then attained. The proof does not give a positive-power supply of such low states in an arbitrary integer cycle.\n\n## L5. Original H coefficient and growing windows\n\nFor polynomial height there is also a version with any $R=Q^{o(1)}$ prescribed offsets and the original $H+o(1)$ coefficient. Include the offset zero. Decrease the greedy budget to $T-6\\log T-2\\log(R+1)$, retaining $k\\asymp Q/T$ and $J=O(Q/(T^5(R+1)^2))$. For each label, at each offset $t$, record separately for each possible $A_i(t)$ both the selected count and the sum of the **ordinary integer** states $x_{i+t}$. There are $O_C(T)$ levels, so all subset records take at most $O_C(RT^2)$ bits per label. Each record is additive. Repeatedly applying L2 within groups of $O_C(RT^2)$ columns larger than that bit bound, removing a pivot each time, leaves at most $O_C(JRT^2)=o(k)$ unused pivots.\n\nThus $k-o(k)$ independent signed relations of support $O_C(RT^2)=Q^{o(1)}$ balance both the counts and the state sums **level by level** at every prescribed offset. This includes windows much longer than any fixed power of $\\log Q$ if desired. Equation (3) then has both sides zero at selected dates, even if intervening dates were not observed. Across any two selected offsets $s<t$ the corresponding signed sum of the gap intercepts weighted by $2^{A_i(s)}$ vanishes by subtraction. Unweighted gap sums follow when the anchor totals are equal as in L4. No assertion about a universal signed relation for every choice of offsets is intended. The relation family is chosen after the offsets.\n\n## L6. A uniform result with no height or width assumption\n\nFor any primitive integer cycle and large $Q$, let $m\\le Q$ with $m/\\log Q\\to\\infty$. Start at the minimum. Parse its first $m$ letters using the mass rule of Blocks §1, now with threshold $.96\\log m-6\\log\\log m$. This is valid because $A_0(m)\\le\\lambda m+D$ from the minimum. There are $O(m^{.96}/(\\log m)^5)$ distinct regular labels, and $O(m/(\\log m)^2)$ exceptional singletons of arbitrary size, discarded for this argument. Include every regular letter position as a possible date and group by label and position inside that label. The number of groups is $O(m^{.96}/(\\log m)^4)$.\n\nPut $N=\\lfloor m^{.015}\\rfloor$. The sum of $A_i(N)$ over these dates is at most $N A_0(m+N)=O(Nm)$ by positivity and L1, adding a lap if needed. Discard $o(m)$ dates with $A_i(N)>N\\log m$. At all remaining dates, enforce histogram balance through $N$ separately in each group. All subset records together take\n$$\n O\\left(\\frac{m^{.96}}{(\\log m)^4}(N+1)(N\\log m+1)\\log m\\right)=o(m)\n$$\nbits. Also record one ordinary state sum across all dates. By L2 this takes at most $\\beta m+O(\\log Q)$ bits. Hence on these $m$ dates the independent signed relations have dimension at least\n$$\n \\boxed{(1-\\beta-o(1))m.} \\tag{5}\n$$\nEach such relation balances cumulative division histograms separately within corresponding copies of each labeled position throughout $N$ consecutive dates, and has **global** zero normalized state sums throughout by (3). The ordinary state sum is imposed only globally. We have no conclusion that it vanishes separately within each label. This distinction matters for high excursions.\n\nAllowing coefficients of absolute value at most $\\lceil\\log m\\rceil$ gives dimension $m-o(m)$. Take the analogous box of nonnegative input coefficients bounded by that number in the counting argument of L2. The histogram bound is unchanged in order, and the number of bits for the total sum increases by $O(\\log\\log m)$. Divide the bound for all outputs by the log of the alphabet size in the fiber argument. The resulting integer differences need not have leading coefficient prime to three, so (1) is only being asserted for those satisfying its stated condition.\n\nThe exponents in (5) may be varied. For threshold $(1-\\theta)\\log m-6\\log\\log m$, any $0<\\nu<\\theta/2$ gives the same conclusion with $N=\\lfloor m^\\nu\\rfloor$. For $m=Q$ the coefficient $H/(1-\\theta)$ stays below $\\lambda$ whenever $\\theta<1-H/\\lambda$. For $m=o(Q)$ one can separately parse the remaining $Q-m$ letters at the original rate since their total is at most $P=\\lambda(Q-m)+o(Q)$. This gives the original $H+o(1)$ coefficient overall when $m/\\log m=o(Q/\\log Q)$.\n\n## L7. Sparse relations elsewhere on the rational controls\n\nIn addition to (1), the independent full-block random construction of [Blocks §2–4](../../blocks/control/proof.md) excludes signed relations even on widely separated supports. With probability tending to one there is none of support at most $h$ whenever $h^2\\log Q=o(Q)$. The proof uses the fixed alphabet, fixed block length and positive proportions of both letter parities there.\n\nFor a prescribed signed support of size at most $h$, choose its first date $p$ just after a largest gap, of length at least $Q/h$. Put $s=\\lfloor Q/(4h)\\rfloor$. Reveal the forward arc from $p$ through the final supported date, hence the affine formulas for every supported state in terms of $x_p$. The coefficient of $x_p$ in the relation is a unit at three since the earliest coefficient is $\\pm1$ and all later slopes are divisible by three. Thus the relation prescribes one residue of $x_p$ modulo $3^s$. The unrevealed gap before $p$ contains the last $s-1$ letters needed for the backward parity test, apart from bounded boundary or exceptional positions. The forward arc can exceed half a lap here. The reason conditioning still works is that the gap exceeds $s$ by at least $3s$, and full blocks in the gap are independent of every revealed block.\n\nIndeed each regular backward step fixes the parity of the preceding letter and determines the next required residue after that letter is exposed. With independent letters its conditional chance is bounded above by the larger parity mass $b<1$. Conditioning each full block of length $K_0$ to its chosen type costs at most $(K_0+1)^{d_0}$ for the alphabet size $d_0$. The fixed choices in the control proof have $b(K_0+1)^{d_0/K_0}<1$. Removing boundedly many boundary or exceptional letters therefore leaves a bound $O(\\exp(-c s))$ uniformly. The number of signed supports is at most $\\sum_{j\\le h}\\binom Qj2^j=\\exp(O(h\\log Q))$. This proves the assertion. This high-probability restriction may be imposed jointly with the high-probability tests in the original construction. It is an ensemble statement, unlike the deterministic short-arc exclusion (1).\n\n## Scope\n\nThe relations here use exact arithmetic and growing lists. They show a serious loss if a proposed uniform proof requires independence of all repeated starts over bounded coefficients even at a **single finite period**. They do not measure the dimension of a stabilized space of sequences over fixed rational forms in the Subspace Theorem, and they neither prove nor refute the proposed $k\\log Q$ inequality. Relations forced by (2) also occur on open integer paths. The nonintegral controls reveal why the denominator matters, but excluding them does not exclude closed integer cycles. A remaining test would use (4) to upper-bound repeated signed identities on one closed orbit, allowing the support size in L4 and accounting for the possibility of high excursions in L6.\n\n## L8. Exact replay\n\nRun `python3 check.py | diff -u check.json -` in this directory, with assertions enabled. Inputs are in the script. The margin for 13 is checked as $2^{20883}>3^{13000}$. A separate finite check verifies (2) at $m=832$ **conditional** on $M\\le2^{328}$. This does not verify the implied constant in the literature or give an onset.\n\nFor all primitive circular words with letters in $\\{1,2,3\\}$, lengths two through six and positive drift, one representative each, the checker verifies 170,344 signed arc equations on 172 rational cycles. Six vanish, all at $q>1$. Thus a signed relation alone need not imply integrality. The tests on 255 open integer paths check 104,645 histogram matches against a first representative and 318,650 translated identities, with 1,133 anchor-pair checks. On the path from 27 the starts at offsets $(8,10,0,18)$ give $91+103=27+167$ and matching histograms at dates zero through seven, with a switch in the pairing. None of the sampled one-path comparisons triggers the strict size condition of L3. A separate four-path control $(11,517,5,523)$ triggers it at 13 steps, with repeated states allowed. This is a check of the integer identity, not of distinctness in a cycle. Finite tests do not establish the asymptotic results.\n",
+      "local/proof.md": "# Signed relations among many occurrences\n\nThis is a proposed analytic result for the joint integer constraints test at 54182d4. It addresses the dependence of growing families and gives a separator from [the previous high-entropy controls](../../blocks/control/proof.md). No external priority or effective complete exclusion is claimed. Logs are binary, $\\lambda=\\log 3$, $\\beta=\\lambda-1$, $H=\\lambda\\log\\lambda-\\beta\\log\\beta$.\n\n## L1. Exact identities and an obstruction from the denominator\n\nUse the primitive positive odd cycle $2^{a_i}x_{i+1}=3x_i+1$ of least period $Q$, allowing odd rational states of common reduced denominator $q$ coprime to six. Put $M=\\min x_i$, $B=\\max x_i$, $P=\\sum a_i$, $D=P-\\lambda Q$, and\n$$\n A_i(t)=\\sum_{j<t}a_{i+j},\\quad\n W_i(t)=\\sum_{j<t}3^{t-1-j}2^{A_i(j)},\\quad\n 2^{A_i(t)}x_{i+t}=3^t x_i+W_i(t).\n$$\nAll time sums here start at zero. For $0\\le t\\le Q$,\n$$\n A_i(t)=\\lambda t+\\log x_i-\\log x_{i+t}+E_i(t),\\qquad\n 0\\le E_i(t)=\\sum_{j<t}\\log(1+1/(3x_{i+j}))\\le D.\n$$\nFor integer cycles $D=O(\\log Q)$ by distinctness, and $M\\ll Q^{5.117}$ by the minimum bound in [Frequent §1](../../../../world/frequent/lead/report.md). In fact the only input needed for the latter is $D\\gg Q^{-4.117}$ via $P/\\lambda$ and $D\\le Q/(3M\\ln2)$. Also $x_{i+1}+1\\le (3/2)(x_i+1)$ holds for every positive state.\n\nA signed relation is a nonzero vector $c_i\\in\\{-1,0,1\\}$ with $\\sum_i c_i x_i=0$. It is balanced if $\\sum_i c_i=0$. Distinct dates occur at most once in such a sum. For any relation supported on $p,p+1,\\ldots,p+L$ with $c_p\\ne0$, $L<Q$, substituting the equations and multiplying by $2^{A_p(L)}$ gives\n$$\n q\\mid F=\\sum_{j=0}^L c_{p+j}3^j2^{A_p(L)-A_p(j)},\\qquad\n F\\not\\equiv0\\pmod 3.\n$$\nIndeed $F x_p$ is an integer and the first coefficient is a unit at three. More generally the same holds for any integer coefficients with $3\\nmid c_p$. Applying the ratio identity to each suffix gives\n$$\n \\boxed{\\log q\\le\\lambda L+\\log(B/M)+D+\\log\\sum |c_i|.} \\tag{1}\n$$\nThis is an exact finite constraint. For instance, a short signed relation cannot be an identity for all seeds following the same forward letters. Its real intercept equation determines a unique candidate $x_p$.\n\nFor the controls of [Blocks §2–6](../../blocks/control/proof.md), $\\log(B/M)=\\mu Q+O(1)$, $D=O(1/Q)$ and $\\log q\\ge(H-\\epsilon)Q$. The parameter $\\mu>0$ can be arbitrarily small. For each fixed $a<H/\\lambda$ choose $\\epsilon,\\mu$ small enough. Then no signed relation is supported on **any** arc of length $aQ$ or less for all sufficiently large $Q$. This also covers arcs crossing the giant last division, and coefficients of size $2^{o(Q)}$ with leading coefficient prime to three. It uses the denominator conclusion of those controls. It does not show that the preliminary pairwise mixed tests alone imply this obstruction.\n\n## L2. A signed relation is unavoidable on every integer cycle\n\nStart at the minimum. The sum of the first $m$ states is at most $2(M+1)(3/2)^m$. If\n$$\n 2^m>(m+1)(1+2(M+1)(3/2)^m),\\qquad m\\le Q, \\tag{2}\n$$\ntwo subsets have equal size and equal sum. Cancelling common members gives a balanced signed relation. Thus for instance $m=13\\lceil\\log Q\\rceil$ suffices for all sufficiently large integer cycles by the recorded minimum estimate, since $13(1-\\beta)>5.117$. The onset here inherits that estimate. This implication also holds on any integer trajectory segment satisfying (2) with the first state replacing $M$. The closure input is the supply of a low initial state. The relations by themselves cannot exclude such segments.\n\nHere is a useful exact strengthening of pigeonholing. Suppose a list of $m$ integer columns has at most $U$ different subset sums. The signed differences of subsets with equal sums span a rational space of dimension at least $m-\\log U$. Indeed a largest fiber contains at least $2^m/U$ points of the binary cube. Any affine space of dimension $d$ injects into $d$ coordinate positions by a nonzero minor, so contains at most $2^d$ cube vertices. A second version, producing bounded support, is to find equal sums among all $h$-subsets whenever $\\binom{m}{h}>U_h$, the number of possible $h$-subset records. Remove one nonzero coordinate of the resulting relation and repeat. All these relations are independent by their successive pivots, and have support at most $2h$.\n\n## L3. Simultaneous translated equations\n\nFor chosen starts $i$ and coefficients $c_i$ define histogram balance at a time $t$ by\n$$\n \\sum_{i:A_i(t)=a} c_i=0\\quad\\text{for every }a.\n$$\nBalance through $t-1$ makes $\\sum c_iW_i(t)=0$ term by term. Consequently\n$$\n \\sum_i c_i2^{A_i(t)}x_{i+t}=3^t\\sum_i c_i x_i. \\tag{3}\n$$\nOn integer paths the right side is divisible by $2^{\\min_i A_i(t)}$, with the minimum over the support. Hence if $x_i\\le Q^C$ there and $2^t>Q^C\\sum|c_i|$, histogram balance through $t-1$ alone forces the initial ordinary signed sum to vanish. Then (3) vanishes simultaneously at every intervening date. On rational paths one must insert $q$ in the strict size test. This is precisely where rational controls escape.\n\nAt a finite list of anchor times $0=t_0<t_1<\\cdots<t_r=Q$, if $A_i(t_j)$ is constant across the chosen starts at each anchor and the ordinary signed sums vanish at all anchors, then **on every gap and every union of consecutive gaps**\n$$\n \\sum_i c_i W_{i+t_j}(t_l-t_j)=0\\qquad (j<l). \\tag{4}\n$$\nBoth endpoint sums vanish and the gap division total is common. It suffices to force the ordinary sums by (3) on windows *beginning* at the anchors, even when the gaps are much longer. This gives many-position versions of the translation requirement in [Ring §5](../../../../world/ring/phase/report.md), with different hypotheses. Ring controls four positions and the number of translations of a single triple. The following bounded support may be very large and no comparable count for one fixed shape follows.\n\n## L4. Bounded support at a cost below λ on all polynomial-height cycles\n\nLet $T=\\log Q$. Suppose $B\\le Q^C$ for a fixed $C$. Fix any finite number of anchor offsets, possibly varying with $Q$, and any $K>0$. For fixed $0<\\theta<1$ apply the greedy partition of [Blocks §1](../../blocks/control/proof.md) with bit budget $(1-\\theta)T-6\\log T$ in place of $T-6\\log T$. Every letter is $O_C(T)$, so there are no oversize exceptions eventually. Each piece still has $O(T)$ letters and $O_C(T)$ divisions by L1. Thus the number $k$ of occurrences, and number $J$ of labels, satisfy\n$$\n k\\asymp Q/T,\\qquad\n k\\le (H/(1-\\theta)+o(1))Q/T,\\qquad\n J=O(Q^{1-\\theta}/T^5).\n$$\nThese follow directly from the original mass count and $O(\\log T)$ overflow. For example $\\theta=.04$ gives $H/.96<1.569<\\lambda$.\n\n**Claim.** On the $k$ occurrence starts there are $k-o(k)$ linearly independent balanced signed relations, each involving occurrences of just one label and at most $2h$ starts, with $h$ a fixed integer depending only on the constants. They obey (4) simultaneously at all chosen anchors. Beginning at each anchor, every relation balances histograms and has zero normalized sum (3) for at least $KT$ consecutive steps. The positions in all copies are on one common integer cycle. Neither a bound on $B/M$ independent of $Q$ nor a particular distribution of division sizes is required.\n\n**Proof.** Include anchor 0 and use $N=\\lceil (K+C+2)T\\rceil$ steps at every anchor, with cyclic indexing. First group each label by its vector of anchor totals $A_i(t_j)$. At each time there are $O_C(T)$ possibilities by L1. On each anchor window write $b_i(t)=A_{i+t_j}(t)$ for $0\\le t\\le N$. These sequences are nondecreasing and $b_i(N)\\le C_1 T$ for fixed $C_1$ by L1. Group further by the entire coarse sequence $\\lfloor b_i(t)/L\\rfloor$ at every anchor, for a sufficiently large fixed integer $L$. By stars and bars the number of such sequences at one anchor is at most\n$$\n \\binom{N+1+\\lfloor C_1 T/L\\rfloor}{\\lfloor C_1 T/L\\rfloor}.\n$$\nIts log is $O_{K,C}(T\\log L/L)$ for large fixed $L$. Choose $L$ so that even after multiplying over the fixed anchors, the extra grouping including anchor totals costs at most $Q^{\\theta/3}$ classes per label.\n\nIn one class the exact totals $b_i(t)$ lie among at most $L$ levels for each anchor and date. The histograms of an $h$-subset thus have at most $(h+1)^{r' L(N+1)}$ possibilities, with $r'$ the number of sampled windows. For any class of at least $Q^{\\theta/3}$ occurrences, $\\log\\binom{\\lceil Q^{\\theta/3}\\rceil}{h}$ has leading coefficient $h\\theta/3$ in $T$. Choose $h$ fixed so\n$$\n h\\theta/3> r' L(K+C+2)\\log(h+1).\n$$\nThe bounded-support version of L2 produces independent signed relations until fewer than $Q^{\\theta/3}$ starts remain per class. These leftovers total $O(JQ^{2\\theta/3})=o(k)$. Since $2^N>2hQ^C$, integer divisibility in L3 forces the ordinary sums at each anchor to vanish. This proves the claim. Exact zero normalized sums also hold through the common label, from its affine rule.\n\nA version without a global height assumption starts with any $Q^\\epsilon$ or more dates with $x_i\\le Q^C$. Use one window at time zero. L1 still bounds $b_i(N)$ since its ending state is at least one. Ignore the label partition and use $\\epsilon$ in place of $\\theta$. All but $O(Q^{2\\epsilon/3})$ of the input dimension is then attained. The proof does not give a positive-power supply of such low states in an arbitrary integer cycle.\n\n## L5. Original H coefficient and growing windows\n\nFor polynomial height there is also a version with any $R=Q^{o(1)}$ prescribed offsets and the original $H+o(1)$ coefficient. Include the offset zero. Decrease the greedy budget to $T-6\\log T-2\\log(R+1)$, retaining $k\\asymp Q/T$ and $J=O(Q/(T^5(R+1)^2))$. For each label, at each offset $t$, record separately for each possible $A_i(t)$ both the selected count and the sum of the **ordinary integer** states $x_{i+t}$. There are $O_C(T)$ levels, so all subset records take at most $O_C(RT^2)$ bits per label. Each record is additive. Repeatedly applying L2 within groups of $O_C(RT^2)$ columns larger than that bit bound, removing a pivot each time, leaves at most $O_C(JRT^2)=o(k)$ unused pivots.\n\nThus $k-o(k)$ independent signed relations of support $O_C(RT^2)=Q^{o(1)}$ balance both the counts and the state sums **level by level** at every prescribed offset. This includes windows much longer than any fixed power of $\\log Q$ if desired. Equation (3) then has both sides zero at selected dates, even if intervening dates were not observed. Across any two selected offsets $s<t$ the corresponding signed sum of the gap intercepts weighted by $2^{A_i(s)}$ vanishes by subtraction. Unweighted gap sums follow when the anchor totals are equal as in L4. No assertion about a universal signed relation for every choice of offsets is intended. The relation family is chosen after the offsets.\n\n## L6. A uniform result with no height or width assumption\n\nFor any primitive integer cycle and large $Q$, let $m\\le Q$ with $m/\\log Q\\to\\infty$. Start at the minimum. Parse its first $m$ letters using the mass rule of Blocks §1, now with threshold $.96\\log m-6\\log\\log m$. This is valid because $A_0(m)\\le\\lambda m+D$ from the minimum. There are $O(m^{.96}/(\\log m)^5)$ distinct regular labels, and $O(m/(\\log m)^2)$ exceptional singletons of arbitrary size, discarded for this argument. Include every regular letter position as a possible date and group by label and position inside that label. The number of groups is $O(m^{.96}/(\\log m)^4)$.\n\nPut $N=\\lfloor m^{.015}\\rfloor$. The sum of $A_i(N)$ over these dates is at most $N A_0(m+N)=O(Nm)$ by positivity and L1, adding a lap if needed. Discard $o(m)$ dates with $A_i(N)>N\\log m$. At all remaining dates, enforce histogram balance through $N$ separately in each group. All subset records together take\n$$\n O\\left(\\frac{m^{.96}}{(\\log m)^4}(N+1)(N\\log m+1)\\log m\\right)=o(m)\n$$\nbits. Also record one ordinary state sum across all dates. By L2 this takes at most $\\beta m+O(\\log Q)$ bits. Hence on these $m$ dates the independent signed relations have dimension at least\n$$\n \\boxed{(1-\\beta-o(1))m.} \\tag{5}\n$$\nEach such relation balances cumulative division histograms separately within corresponding copies of each labeled position throughout $N$ consecutive dates, and has **global** zero normalized state sums throughout by (3). The ordinary state sum is imposed only globally. We have no conclusion that it vanishes separately within each label. This distinction matters for high excursions.\n\nAllowing coefficients of absolute value at most $\\lceil\\log m\\rceil$ gives dimension $m-o(m)$. Take the analogous box of nonnegative input coefficients bounded by that number in the counting argument of L2. The histogram bound is unchanged in order, and the number of bits for the total sum increases by $O(\\log\\log m)$. Divide the bound for all outputs by the log of the alphabet size in the fiber argument. The resulting integer differences need not have leading coefficient prime to three, so (1) is only being asserted for those satisfying its stated condition.\n\nThe exponents in (5) may be varied. For threshold $(1-\\theta)\\log m-6\\log\\log m$, any $0<\\nu<\\theta/2$ gives the same conclusion with $N=\\lfloor m^\\nu\\rfloor$. For $m=Q$ the coefficient $H/(1-\\theta)$ stays below $\\lambda$ whenever $\\theta<1-H/\\lambda$. For $m=o(Q)$ one can separately parse the remaining $Q-m$ letters at the original rate since their total is at most $P=\\lambda(Q-m)+o(Q)$. This gives the original $H+o(1)$ coefficient overall when $m/\\log m=o(Q/\\log Q)$.\n\n## L7. Sparse relations elsewhere on the rational controls\n\nIn addition to (1), the independent full-block random construction of [Blocks §2–4](../../blocks/control/proof.md) excludes signed relations even on widely separated supports. With probability tending to one there is none of support at most $h$ whenever $h^2\\log Q=o(Q)$. The proof uses the fixed alphabet, fixed block length and positive proportions of both letter parities there.\n\nFor a prescribed signed support of size at most $h$, choose its first date $p$ just after a largest gap, of length at least $Q/h$. Put $s=\\lfloor Q/(4h)\\rfloor$. Reveal the forward arc from $p$ through the final supported date, hence the affine formulas for every supported state in terms of $x_p$. The coefficient of $x_p$ in the relation is a unit at three since the earliest coefficient is $\\pm1$ and all later slopes are divisible by three. Thus the relation prescribes one residue of $x_p$ modulo $3^s$. The unrevealed gap before $p$ contains the last $s-1$ letters needed for the backward parity test, apart from bounded boundary or exceptional positions. The forward arc can exceed half a lap here. The reason conditioning still works is that the gap exceeds $s$ by at least $3s$, and full blocks in the gap are independent of every revealed block.\n\nIndeed each regular backward step fixes the parity of the preceding letter and determines the next required residue after that letter is exposed. With independent letters its conditional chance is bounded above by the larger parity mass $b<1$. Conditioning each full block of length $K_0$ to its chosen type costs at most $(K_0+1)^{d_0}$ for the alphabet size $d_0$. The fixed choices in the control proof have $b(K_0+1)^{d_0/K_0}<1$. Removing boundedly many boundary or exceptional letters therefore leaves a bound $O(\\exp(-c s))$ uniformly. The number of signed supports is at most $\\sum_{j\\le h}\\binom Qj2^j=\\exp(O(h\\log Q))$. This proves the assertion. This high-probability restriction may be imposed jointly with the high-probability tests in the original construction. It is an ensemble statement, unlike the deterministic short-arc exclusion (1).\n\n## Scope\n\nThe relations here use exact arithmetic and growing lists. They show a serious loss if a proposed uniform proof requires independence of all repeated starts over bounded coefficients even at a **single finite period**. They do not measure the dimension of a stabilized space of sequences over fixed rational forms in the Subspace Theorem, and they neither prove nor refute the proposed $k\\log Q$ inequality. Relations forced by (2) also occur on open integer paths. The nonintegral controls reveal why the denominator matters, but excluding them does not exclude closed integer cycles. A remaining test would use (4) to upper-bound repeated signed identities on one closed orbit, allowing the support size in L4 and accounting for the possibility of high excursions in L6.\n\n## L8. Exact replay\n\nRun `python3 check.py | diff -u check.json -` in this directory, with assertions enabled. Inputs are in the script. The margin for 13 is checked as $2^{20883}>3^{13000}$. A separate finite check verifies (2) at $m=832$ **conditional** on $M\\le2^{328}$. This does not verify the implied constant in the literature or give an onset.\n\nFor all primitive circular words with letters in $\\{1,2,3\\}$, lengths two through six and positive drift, one representative each, the checker verifies 170,344 signed arc equations on 172 rational cycles. Six vanish, all at $q>1$. Thus a signed relation alone need not imply integrality. The tests on 255 open integer paths check 104,645 histogram matches against a first representative and 318,650 translated identities, with 1,133 anchor-pair checks. On the path from 27 the starts at offsets $(8,10,0,18)$ give $91+103=27+167$ and matching histograms at dates zero through seven, with a switch in the pairing. None of the sampled one-path comparisons triggers the strict size condition of L3. A separate four-path control $(11,517,5,523)$ triggers it at 13 steps, with repeated states allowed. This is a check of the integer identity, not of distinctness in a cycle. Finite tests do not establish the asymptotic results.\n\n## L8. Why the denominator condition matters\n\nL4 and L5 assume a primitive positive **integer** cycle, including in the low-subset version. In particular one cannot infer signed dependencies on arbitrary low subsets solely from polynomial real heights. Take the equal-intercept controls of global/proof.md with $\\log q\\ge(\\lambda-1/2-o(1))Q$, bounded real width, $P-\\lambda Q<1/K$, and polynomial real heights. By (1) there is no nonzero signed relation within **any** arc of length at most $aQ$ for fixed $a<1-1/(2\\lambda)$. All $\\lceil\\sqrt Q\\rceil$ consecutive states are therefore an example of a polynomial-height subset with no such relation. The unrestricted rational extension of the low-subset claim fails. This argument concerns the subset version. For the other versions the integer hypothesis is kept because the histogram divisibility and level-record proofs use it.\n\n",
       "native.py": "\"\"\"Linear parts of the residue, histogram and seven-copy estimates and controls, on the pinned Milfoil engine.\"\"\"\nimport json,os,sys\nfrom pathlib import Path\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.findings import evidence_rows\nfrom milfoil.resolvent import record_for\nos.chdir(Path(__file__).resolve().parent)\nchecks={}\ndef linear(k,op,n):return dict(coefficients=k,op=op,rhs=n)\ndef test(ident,text,typ,assumptions,target,want='supported'):\n names=sorted({x for p in assumptions+[target] for x in p['coefficients']})\n z=dict(variables={x:typ for x in names},assumptions=assumptions,target=target)\n req=dict(version='milfoil/v1',operation='evaluate',claims=[dict(id=ident,statement=text,question='mathematical_possibility',assumptions=['Use only the inequalities encoded in the solver request. Variables are '+typ+'. No cycle existence assumption or exponential identity is tested by this solver.'],parameters=dict(z3=z),stages=[dict(solvers=['z3'])])])\n resp=agent.run(req);assert resp['ok'],str(resp)[:900]\n repeat=agent.run(req)\n assert repeat==resp\n row=list(evidence_rows(resp['result']))[0]\n print(ident,row['status'],flush=True)\n if row['status']!=want:raise ValueError(str(row)[:920])\n check=dict(request=req,response=resp,receipt_id=digest([req,resp]),purpose=text)\n checks[ident]=dict(check=check,record=record_for(check,True))\nc=linear\np=[c({'lam':10000000000},'>=',15849625007),c({'lam':10000000000},'<=',15849625008)]\ntest('five','For the two-sided residue estimate with at most five boundary classes, log₂3 divided by three exceeds 0.5283.','real',p,c({'lam':10000},'>',15849))\ntest('six','For six boundary classes the same leading term 2 log₂3 / 7 exceeds 0.5.','real',p,c({'lam':4},'>',7),'counterexample')\ntest('twelve','A first-arc support allowance 12 log₂Q overcomes the exponent 5.117 in the minimum bound by 12(2−λ)>5.117.','real',p,c({'lam':12000},'<',18883),'counterexample')\ntest('thirteen','A first-arc support allowance 13 log₂Q overcomes the exponent 5.117 by 13(2−λ)>5.117.','real',p,c({'lam':13000},'<',20883))\ntest('horizon','The chosen histogram count loses a strictly sublinear power with a .96 parse budget and two factors of exponent .015.','real',[c({'b':100},'==',96),c({'f':1000},'==',15)],c({'b':1,'f':2},'<',1))\ntest('coprime','At normalized height cost u and adjusted log cost v, paying 0.5 per occurrence plus u+v below 0.5 stays below the unit index budget.','real',[c({'u':2,'v':2},'<',1),c({'cost':2,'u':-2,'v':-2},'==',1)],c({'cost':1},'<',1))\ntest('reduced','The same control u+v<0.5 forces a cost below 1 if the copy coefficient is raised to 0.90228.','real',[c({'u':2,'v':2},'<',1),c({'cost':100000,'u':-100000,'v':-100000},'==',90228)],c({'cost':1},'<',1),'counterexample')\ntest('charges','The two predictor charges 0.14 and 0.41 pay exactly the excess of 4.55 over four.','real',[c({'x':100},'==',14),c({'y':100},'==',41),c({'tau':100},'==',455)],c({'tau':1,'x':-1,'y':-1},'==',4))\ntest('gap','With η=.94336 and μ=4.116201 the balanced exponent r=ηz, z+5.116201r=μ is below .66646.','real',[c({'r':100000,'z':-94336},'==',0),c({'z':1000000,'r':5116201},'==',4116201)],c({'r':100000},'<',66646))\npath=Path('native.json')\nif path.exists():assert checks==json.loads(path.read_bytes())\nelse:path.write_text(json.dumps(checks,indent=2,ensure_ascii=False)+'\\n')\n",
       "plan.json": "{\n  \"preflight\": {\n    \"revision\": \"54182d416d4d3ad9aa70f502eb34f71a8a9f80bf\",\n    \"query\": \"Q-dbcfd5f475585605a60ec9cc90767e7f\",\n    \"inputs\": {\n      \"research-state.json\": \"4e4ac0a07da65c049034f580f6fd8888a611dde3e9fabc70c653005679888392\",\n      \"adjacent.json\": \"e402809c6f5c0b18d51e09b1d0d91f4478e476d20c8eb27c031a9fae6fd497a8\",\n      \"ledger.json\": \"3f331900bf1637571c6f1acad518892cea742b5e2b8d9910d75c0b64aa56c47a\"\n    },\n    \"siblings\": [\n      \"C-040258cda193533aa91427f65dd6d23e\",\n      \"C-08f3b5c7b5ef53a6ae23567b72647920\",\n      \"C-093ca35a33c85b9bacfa145ca43ecaea\",\n      \"C-0963ecc649235420ae67d692ba891b8e\",\n      \"C-0c8686135f785eaaa688e965a425299c\",\n      \"C-0f15d525a18b521bab64806c9d25537c\",\n      \"C-0fa4c96a695a5aac9c59248292ca2683\",\n      \"C-14de3f0622075c20bf72f5330bbe65da\",\n      \"C-16369c3ebbd85701a0c728629d5e81a6\",\n      \"C-1a1af666e52253cdbea3bf886f454515\",\n      \"C-2a736a43be8e5d809ff8a7f8c1b0d76f\",\n      \"C-2ff7882794ab567ba9d339793f3dde23\",\n      \"C-3515edd95805595cbecdca7eb7b51660\",\n      \"C-35b7e3a40dca50928130615c8ac6a840\",\n      \"C-38025c26d1fa520aa918d8100e413aa1\",\n      \"C-3bcad5437b415f4295be4a43bfd73d8e\",\n      \"C-3ea5c5673baf5347b85241ce0b81ad45\",\n      \"C-425a1577df30529f8bdb1d055b5ef344\",\n      \"C-43d664cd79a35a479e2f354638af2870\",\n      \"C-4d879ce9f8af5e3b9db0b36205e5a42b\",\n      \"C-5a306879c14e524994939a2440c8fe71\",\n      \"C-5a70fbb3c4545647b06a5c5a01f3ae15\",\n      \"C-5ba1a38c0c46557eb623f14ccea9f410\",\n      \"C-62d546624d955249aa2e888eacdd9a0b\",\n      \"C-65a7e60f785e51bd9a9b32c53cd48b65\",\n      \"C-6c444666e2e55244b10891833288fe2a\",\n      \"C-6c7e87e30b96596484af1e6a0ca6efcc\",\n      \"C-6c9920b5fa3b53dd92d700e524731d18\",\n      \"C-6cac2060587757bf82e2e392f87865f0\",\n      \"C-794e8dad79bb5b0682f0d4f9575cc4d7\",\n      \"C-7f7ad04179f553868b6eb6ddc4ac26d1\",\n      \"C-848e0c13ef2251498f7a7136ac927983\",\n      \"C-85b54b5e97a358539a2508dba5c8846d\",\n      \"C-8bd5ac368aa759fcb6b1234f83a56fc0\",\n      \"C-8d529a541d75597cb28bee94c1324d82\",\n      \"C-920324081efd50908830ee3d78bd1132\",\n      \"C-941e8fcb257958a3ad58440fca72d6a3\",\n      \"C-a0e9bd0acd8557bc9fdb09862ffd28a7\",\n      \"C-a347ecfcf5e85665abdd6b39a2e56f7a\",\n      \"C-a70fc634a9bf58bfbab6ab2b8c288a74\",\n      \"C-ae4c1692b2f85a9685ae2c725d6cfacd\",\n      \"C-b3510724331b515e964990ea3efae2eb\",\n      \"C-baa89370c06f5fec98273c8496daa502\",\n      \"C-c4a7a1a5e8ce5cd5a415b39b19b928ed\",\n      \"C-d27d436be9f255c484c7b5e453c007e1\",\n      \"C-d46dcedf35a05e2688cba343eb9c4711\",\n      \"C-d5155f2f3ed657758c3174bdd262a1ec\",\n      \"C-dc2d12efbe4257e68262887c2d5a613a\",\n      \"C-e5b5ab7d3bf65ed286d91077d8fbe675\",\n      \"C-eeea394ce77d586db998f80ae89aa79d\",\n      \"C-f577a5646d03574fad97ab15c259b924\",\n      \"C-feb4cb6717f15c1eb9b1e928e4649453\"\n    ],\n    \"parents\": [\n      \"RUN-7bf6ce40cb6448163e876d4d3e94724f\"\n    ],\n    \"source_texts\": {\n      \"blocks/theorem.md\": \"0aeb089a1e7edced8db27c671a17ed000b71592961bbe20de384a68034586efc\",\n      \"blocks/context.md\": \"6f54f5f8c6a698809a9e5ac5a20d3605d60c4082c520b7f39b0d09a2b1ce23fd\",\n      \"blocks/review/audit.md\": \"7c8c9cc2e874737af9966f16428a443e35de0240cebca442c658a4eb2f44a4a9\",\n      \"blocks/control/proof.md\": \"6abbb37685f290dca2f603cd5f24019701d48104f1c49aa0ebff52fc5657f784\",\n      \"blocks/cost/proof.md\": \"1a08f6c5c163931e01e8103b7bd410badb5f370cef9f5c50a5963baf42a9b168\",\n      \"blocks/analytic/proof.md\": \"0c650fa07b243dd544f39b906d2dbb3b61c5e43bdb5f97c69619d881f4234095\",\n      \"../../world/ceiling/shadow/report.md\": \"fa747b9b95eb24456f892a4652d7611de2429fa395a248317f4c0f3344b6845e\",\n      \"letters/theorem.md\": \"d45b2c773543f5b50b0679c3945cbc95a0daa41af8a0a0cbc3b675a0dbfc0434\",\n      \"letters/analytic/proof.md\": \"9df13d735cadcb0fc1ac6bd90a0c752b15378cd1abbbcaef91741d6484b1d8cb\",\n      \"letters/analytic/denominator.md\": \"2c58538f6ed6fb11a18823ad70be12f63544c4b8ed3c4ce7163dee12fade6aed\",\n      \"letters/control/proof.md\": \"f593ccf2d630faee02f2e47aa39c0a1b1aae0970f2004fea2d066efffaacba9d\",\n      \"letters/context.md\": \"fbb7ac4f1ec1535f1d741c1248c9f5c3a41f3a3884abd8efaaa6a51be3c12502\",\n      \"letters/adverse/audit.md\": \"796ce6e8f62aececd6d551072ee890cc7ee3aa5c8cfda424a81ec4d4927a9f10\",\n      \"forced/control/proof.md\": \"793b347fbe5d45b8179a313d55b8adc1abca06487af83abe4393538a0c2d0640\",\n      \"../../world/spring/compression/report.md\": \"b2c36a9576164af392e7a566e7623ceb09006108bc5083b4e7b30cb59c299888\",\n      \"../../world/summit/words/report.md\": \"780fb825ee5df8351591222bed5b2c7cc87212c4f0c3e8e96147d1519d0081dd\",\n      \"../../world/summit/lead/report.md\": \"112a221b9ff5a3076758676eaacf9bf7184d019bfee3a20844e3d19f238c4a71\",\n      \"../../world/frequent/lead/report.md\": \"7d22bb6dba8f87cc323ee0641ba4f8bdd5611b4d7a678e31195e2c2457b15c81\",\n      \"../../world/integral/summary.md\": \"e6c741a22f7f34890bc41186ea2c45e8b2c00c68b12b2fbf12f30b7a081793ce\",\n      \"notes/continuity.md\": \"2808a933eb80cc4616b080d35a91086366bea8cff0dfa37015f157ea13d6f87c\"\n    },\n    \"engine\": \"2387febf61e69c26827e786b37a763956517c196\"\n  },\n  \"question\": \"Can many copies of short blocks in one closed integer cycle be charged simultaneously? Seek a uniform loss bound at the k log Q budget, or a mechanism excluding the irregular rational controls while retaining polynomial-height cases.\",\n  \"hypotheses\": [\n    \"control fails\",\n    \"no additional cut restriction\",\n    \"bounded multiplicity gains only\",\n    \"uniform multiplicity gain on low paths\",\n    \"uniform arithmetic constraint on high excursions\",\n    \"uniform combination remains below the required savings\",\n    \"unbounded periods excluded\",\n    \"all nontrivial cycles excluded\"\n  ],\n  \"scope\": \"Ordinary primitive positive integer cycles, Q odd departures and P total halvings, no numerical floor or width hypothesis. Inspect both asymptotic and finite errors. Compare joint congruences, short integral relations of repeated states and the full closure equation with the prior height and union inequalities. Test on blocks controls with large terminal drop and on words with polynomial-height states. Seek a cost for every repeat simultaneously. Retain failed transfers from the rational to the integer setting. No credit for merely counting words.\",\n  \"resources\": \"600 seconds and 2 GiB per finite invocation. Analytic comparisons plus exact recurrence, cost and falsification checks. Diagnostic scores apply to these priors only.\",\n  \"models\": {\n    \"even\": {\n      \"request\": {\n        \"version\": \"milfoil/v1\",\n        \"operation\": \"investigate\",\n        \"prior\": {\n          \"h0\": 0.125,\n          \"h1\": 0.125,\n          \"h2\": 0.125,\n          \"h3\": 0.125,\n          \"h4\": 0.125,\n          \"h5\": 0.125,\n          \"h6\": 0.125,\n          \"h7\": 0.125\n        },\n        \"cost_unit\": \"relative effort\",\n        \"tests\": {\n          \"one_pair\": {\n            \"cost\": 0.73,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"low_height\": {\n            \"cost\": 0.88,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1\n              }\n            }\n          },\n          \"joint_integer_constraints\": {\n            \"cost\": 1.25,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 1,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 1,\n                \"o6\": 0\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 1\n              }\n            }\n          },\n          \"control_denominator\": {\n            \"cost\": 0.74,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"combined\": {\n            \"cost\": 1.72,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 1,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 1,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 1,\n                \"o7\": 0\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 1\n              }\n            }\n          }\n        }\n      },\n      \"response\": {\n        \"version\": \"milfoil/v1\",\n        \"ok\": true,\n        \"result\": {\n          \"prior\": {\n            \"h0\": 0.125,\n            \"h1\": 0.125,\n            \"h2\": 0.125,\n            \"h3\": 0.125,\n            \"h4\": 0.125,\n            \"h5\": 0.125,\n            \"h6\": 0.125,\n            \"h7\": 0.125\n          },\n          \"posterior\": {\n            \"h0\": 0.125,\n            \"h1\": 0.125,\n            \"h2\": 0.125,\n            \"h3\": 0.125,\n            \"h4\": 0.125,\n            \"h5\": 0.125,\n            \"h6\": 0.125,\n            \"h7\": 0.125\n          },\n          \"conflict\": null,\n          \"entropy_bits\": 3.0,\n          \"cost_unit\": \"relative effort\",\n          \"history\": [],\n          \"ranking\": [\n            {\n              \"test\": \"joint_integer_constraints\",\n              \"cost\": 1.25,\n              \"forecast\": {\n                \"o0\": 0.125,\n                \"o1\": 0.125,\n                \"o2\": 0.125,\n                \"o3\": 0.125,\n                \"o4\": 0.125,\n                \"o5\": 0.125,\n                \"o6\": 0.25\n              },\n              \"expected_bits\": 2.75,\n              \"bits_per_cost\": 2.2\n            },\n            {\n              \"test\": \"low_height\",\n              \"cost\": 0.88,\n              \"forecast\": {\n                \"o0\": 0.125,\n                \"o1\": 0.375,\n                \"o2\": 0.25,\n                \"o3\": 0.25\n              },\n              \"expected_bits\": 1.9056390622295662,\n              \"bits_per_cost\": 2.16549893435178\n            },\n            {\n              \"test\": \"control_denominator\",\n              \"cost\": 0.74,\n              \"forecast\": {\n                \"o0\": 0.125,\n                \"o1\": 0.375,\n                \"o2\": 0.5\n              },\n              \"expected_bits\": 1.4056390622295662,\n              \"bits_per_cost\": 1.8995122462561707\n            },\n            {\n              \"test\": \"combined\",\n              \"cost\": 1.72,\n              \"forecast\": {\n                \"o0\": 0.125,\n                \"o1\": 0.125,\n                \"o2\": 0.125,\n                \"o3\": 0.125,\n                \"o4\": 0.125,\n                \"o5\": 0.125,\n                \"o6\": 0.125,\n                \"o7\": 0.125\n              },\n              \"expected_bits\": 3.0,\n              \"bits_per_cost\": 1.744186046511628\n            },\n            {\n              \"test\": \"one_pair\",\n              \"cost\": 0.73,\n              \"forecast\": {\n                \"o0\": 0.125,\n                \"o1\": 0.125,\n                \"o2\": 0.75\n              },\n              \"expected_bits\": 1.061278124459133,\n              \"bits_per_cost\": 1.4538056499440177\n            }\n          ],\n          \"assumption\": \"Test outcomes are independent conditional on the hypothesis.\"\n        }\n      }\n    },\n    \"conservative\": {\n      \"request\": {\n        \"version\": \"milfoil/v1\",\n        \"operation\": \"investigate\",\n        \"prior\": {\n          \"h0\": 0.05263157894736842,\n          \"h1\": 0.21052631578947367,\n          \"h2\": 0.21052631578947367,\n          \"h3\": 0.15789473684210525,\n          \"h4\": 0.15789473684210525,\n          \"h5\": 0.10526315789473684,\n          \"h6\": 0.05263157894736842,\n          \"h7\": 0.05263157894736842\n        },\n        \"cost_unit\": \"relative effort\",\n        \"tests\": {\n          \"one_pair\": {\n            \"cost\": 0.68,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"low_height\": {\n            \"cost\": 0.84,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1\n              }\n            }\n          },\n          \"joint_integer_constraints\": {\n            \"cost\": 1.29,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 1,\n                \"o5\": 0,\n                \"o6\": 0\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 1,\n                \"o6\": 0\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 1\n              }\n            }\n          },\n          \"control_denominator\": {\n            \"cost\": 0.8,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1\n              }\n            }\n          },\n          \"combined\": {\n            \"cost\": 1.6,\n            \"likelihoods\": {\n              \"h0\": {\n                \"o0\": 1,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h1\": {\n                \"o0\": 0,\n                \"o1\": 1,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h2\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 1,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h3\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 1,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h4\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 1,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h5\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 1,\n                \"o6\": 0,\n                \"o7\": 0\n              },\n              \"h6\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 1,\n                \"o7\": 0\n              },\n              \"h7\": {\n                \"o0\": 0,\n                \"o1\": 0,\n                \"o2\": 0,\n                \"o3\": 0,\n                \"o4\": 0,\n                \"o5\": 0,\n                \"o6\": 0,\n                \"o7\": 1\n              }\n            }\n          }\n        }\n      },\n      \"response\": {\n        \"version\": \"milfoil/v1\",\n        \"ok\": true,\n        \"result\": {\n          \"prior\": {\n            \"h0\": 0.05263157894736842,\n            \"h1\": 0.21052631578947367,\n            \"h2\": 0.21052631578947367,\n            \"h3\": 0.15789473684210525,\n            \"h4\": 0.15789473684210525,\n            \"h5\": 0.10526315789473684,\n            \"h6\": 0.05263157894736842,\n            \"h7\": 0.05263157894736842\n          },\n          \"posterior\": {\n            \"h0\": 0.05263157894736842,\n            \"h1\": 0.21052631578947367,\n            \"h2\": 0.21052631578947367,\n            \"h3\": 0.15789473684210525,\n            \"h4\": 0.15789473684210525,\n            \"h5\": 0.10526315789473684,\n            \"h6\": 0.05263157894736842,\n            \"h7\": 0.05263157894736842\n          },\n          \"conflict\": null,\n          \"entropy_bits\": 2.80004461847901,\n          \"cost_unit\": \"relative effort\",\n          \"history\": [],\n          \"ranking\": [\n            {\n              \"test\": \"joint_integer_constraints\",\n              \"cost\": 1.29,\n              \"forecast\": {\n                \"o0\": 0.05263157894736842,\n                \"o1\": 0.21052631578947367,\n                \"o2\": 0.21052631578947367,\n                \"o3\": 0.15789473684210525,\n                \"o4\": 0.15789473684210525,\n                \"o5\": 0.10526315789473684,\n                \"o6\": 0.10526315789473684\n              },\n              \"expected_bits\": 2.694781460584273,\n              \"bits_per_cost\": 2.0889778764219167\n            },\n            {\n              \"test\": \"low_height\",\n              \"cost\": 0.84,\n              \"forecast\": {\n                \"o0\": 0.05263157894736842,\n                \"o1\": 0.5789473684210527,\n                \"o2\": 0.2631578947368421,\n                \"o3\": 0.10526315789473684\n              },\n              \"expected_bits\": 1.5288018145253182,\n              \"bits_per_cost\": 1.8200021601491883\n            },\n            {\n              \"test\": \"combined\",\n              \"cost\": 1.6,\n              \"forecast\": {\n                \"o0\": 0.05263157894736842,\n                \"o1\": 0.21052631578947367,\n                \"o2\": 0.21052631578947367,\n                \"o3\": 0.15789473684210525,\n                \"o4\": 0.15789473684210525,\n                \"o5\": 0.10526315789473684,\n                \"o6\": 0.05263157894736842,\n                \"o7\": 0.05263157894736842\n              },\n              \"expected_bits\": 2.80004461847901,\n              \"bits_per_cost\": 1.7500278865493812\n            },\n            {\n              \"test\": \"control_denominator\",\n              \"cost\": 0.8,\n              \"forecast\": {\n                \"o0\": 0.05263157894736842,\n                \"o1\": 0.5789473684210527,\n                \"o2\": 0.3684210526315789\n              },\n              \"expected_bits\": 1.210810026106033,\n              \"bits_per_cost\": 1.5135125326325412\n            },\n            {\n              \"test\": \"one_pair\",\n              \"cost\": 0.68,\n              \"forecast\": {\n                \"o0\": 0.05263157894736842,\n                \"o1\": 0.21052631578947367,\n                \"o2\": 0.7368421052631579\n              },\n              \"expected_bits\": 1.0214554656116666,\n              \"bits_per_cost\": 1.5021403906053918\n            }\n          ],\n          \"assumption\": \"Test outcomes are independent conditional on the hypothesis.\"\n        }\n      }\n    }\n  }\n}\n",
       "replan.py": "from pathlib import Path\nimport json\nfrom milfoil import agent\nm=json.loads(Path(__file__).with_name('plan.json').read_text())\nfor name,item in m['models'].items():\n    assert agent.run(item['request'])==item['response']\n    print(name,item['response']['result']['ranking'][0]['test'])\n",
@@ -8689,7 +8788,7 @@
       "stride/search.py": "from math import *\nl=log2(3);z=1/l;t=-z*log2(z)-(1-z)*log2(1-z);c=log2(z/(1-z))\nfor m in range(2,20):\n q=[z**j*(1-z)**(m-j)+z**(m-j)*(1-z)**j for j in range(m+1)]\n F=-sum(comb(m-1,j)*q[j]*log2(q[j])for j in range(m))\n d=sum(comb(m-1,j)*z**j*(1-z)**(m-1-j)*log2(q[j+1]/q[j]) for j in range(m))\n g=(F-(m-1)*t)/m\n b=1+(m-1)/4*max(log(q[j+2]*q[j]/q[j+1]**2) for j in range(m-1))\n A=2*c+2*d+l*(t+(F-t)/m)\n B=l*(t-(F-t)/m)-2*d+2*c/m\n def score(tau):\n  x=A+B-tau*c;y=A-tau*c\n  loss=x*x/(4*5.64*(tau-2/m))+y*y/(4*5.49*(tau-2*b))\n  return t-(g-loss)/tau\n e,u=min((score(j/1000),j/1000)for j in range(ceil(2000+2000*b),9000))\n print(m,round(b,5),round(g,6),u,round(e,8))\n"
     },
     "hashes": {
-      "README.md": "28548a8feb4a6343c6f44c7568c3a340181432d10fa415df2fb7376c70c3aece",
+      "README.md": "dcdff123431e3978590f51f4e728f728796bd31417e4b98ee539d182844df62c",
       "audit/review.md": "0f17de86f2237b5af3a53015eedc7bae182abda6ca38a28f21451425da2a13c5",
       "audit/sharp.json": "cc735a87b844cd1585a7ce3330f4aaf31072adcab826d5ee5486ae1e2e190e85",
       "audit/sharp.md": "e9d16bbe9aa03d6c7788de39be83b74c6b3d7208d00ccb296818c101e2d6a428",
@@ -8710,7 +8809,7 @@
       "global/sample.py": "f01628fd938ab9d09b9622dad2c81ef2dc693aa862e64fef943a290b89030ecf",
       "local/check.json": "3b272225ac9e7892152242cba06968dacb6b0cafd98a89afd3175eca5c8cb09d",
       "local/check.py": "b77707525a3a96f80a4993adbc23e33a42e174b097f5c5a0bd7077379a1f36e6",
-      "local/proof.md": "1141904185de3f6e7c4aae36a067b80db01a932fdb8bd4dfaa203cd7e2be08e9",
+      "local/proof.md": "690295b53d4558abf89ba30133d218c6e7e4a49ecec61decd0c0531ae8c86117",
       "native.py": "e3649160ffa407306e7d4c7f02ca2372adcd236cb7e885d64b8a3a040ea85557",
       "plan.json": "39669445b95002574c111f5c0b9e3209ac3b61c7fd65f450822e5951f7f0755e",
       "replan.py": "5f10bd87ab864fa3e2b4146d3e3fdbdbbf081463202a4c0869f701d3df60b81b",
