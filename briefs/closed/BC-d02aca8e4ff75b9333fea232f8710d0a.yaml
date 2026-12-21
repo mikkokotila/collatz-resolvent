@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-d02aca8e4ff75b9333fea232f8710d0a
 submission_id: RUN-d02aca8e4ff75b9333fea232f8710d0a
 input_method: source_material
-submission_sha256: d7bf89a2860d2562ef469500514e3a94965f2094597cac93aa78d161ca57725f
-completed_at: '2026-12-21T13:58:44.595990Z'
+submission_sha256: 906623da6222e61436f0596712755a5f1504b1d79f3e8e39803178a62f807f78
+completed_at: '2026-12-21T14:03:14.851899Z'
 claim_dispositions:
 - candidate_id: c-3d55d7a90aafe1a6f04d61cc7d4ad028
   disposition: created
@@ -70,6 +70,11 @@ claim_dispositions:
   claim_id: C-6917db168e6456ac899e8ade98757552
   reason: Sections 7–8 use agreement intervals, reciprocal charge and the two directions
     of the short-shift tables. The numerical arrays were replayed.
+- candidate_id: c-trivial
+  disposition: created
+  claim_id: C-4abc9fe2b7ce5b9fba68d9ea78b2e4ed
+  reason: The two steps are 1 to 2 and 2 to 1. Comparing 10 to 01 gives two unequal
+    positions. The previous report explicitly excluded this cycle.
 - candidate_id: c-fixed
   disposition: created
   claim_id: C-0592aed542f65ca585da026388eccac6
@@ -537,6 +542,11 @@ claim_dispositions:
   claim_id: C-a22d597730745a0687f0e82ef6d8107d
   reason: Run frequency/replay.py with the five pinned files. The inequalities verify
     the indicated exponent arithmetic only.
+- candidate_id: c-driftcontrol
+  disposition: created
+  claim_id: C-fbb4d8f447f45de2a2149e1a3a2b19ae
+  reason: With N=1 and δ=ε(1)>0 the centered summand ε(1)/δ−1 is zero. This confirms
+    the restriction stated in Drift.
 created:
   claims:
   - claims/C-02e4ee2c68875a2c938d182c51e6ae78.yaml
@@ -562,6 +572,7 @@ created:
   - claims/C-45d7469ff867583aa645e314bfb9d907.yaml
   - claims/C-4701b9fd574757179449a89e8e30f9a8.yaml
   - claims/C-49c724dc5e17544b85f7224db4b0f716.yaml
+  - claims/C-4abc9fe2b7ce5b9fba68d9ea78b2e4ed.yaml
   - claims/C-4b590f6f6b765a0f88a2a8f09a855f91.yaml
   - claims/C-533d84d3d60d5c76956965e48f2cb398.yaml
   - claims/C-5462f51982275bda8bb4c239f87e293b.yaml
@@ -624,6 +635,7 @@ created:
   - claims/C-ea1be014fd4f581a87f0cdf79c05d3ac.yaml
   - claims/C-f311370aa0d05bfdb59310899b0edd87.yaml
   - claims/C-fa50bf5961da531b9707070866a73b16.yaml
+  - claims/C-fbb4d8f447f45de2a2149e1a3a2b19ae.yaml
   - claims/C-fbd357dd1895599f9098cc7f92df693a.yaml
   evidence:
   - evidence/E-03a4db568aea5da099ae8371ba3bfac2.yaml
@@ -676,6 +688,7 @@ created:
   - evidence/E-9a094a6086245205af1795ce867ef481.yaml
   - evidence/E-9e42d57e90ff5b3fb26e5eb8bfd2fd5d.yaml
   - evidence/E-9fff12923b5554c4ac40106735457d64.yaml
+  - evidence/E-a1cecd9fb7045e04960cadeeed041704.yaml
   - evidence/E-a2be5667751653768bb2888238dbe2f6.yaml
   - evidence/E-a5e0a34d2593566ebb0201b659dc1e36.yaml
   - evidence/E-a6c0ee10096d555a874b8e7bf824d846.yaml
@@ -700,6 +713,7 @@ created:
   - evidence/E-cbafb8cc1a555a6a80658654720bc8cb.yaml
   - evidence/E-cc23254d99e45f90a7a5f68b3205620a.yaml
   - evidence/E-cda38225e7e251dfadf9b7706cebbd1a.yaml
+  - evidence/E-d2018f99950d53b78dde1649e9b34eea.yaml
   - evidence/E-d4845eff69ea5ea7a85245194efb3a5a.yaml
   - evidence/E-dee46cc507e6571fa8b99f6dd0f67657.yaml
   - evidence/E-dfde64fd94915a4da52c7c2869fd5ce2.yaml
@@ -800,6 +814,7 @@ created:
   - graph/R-25b99060362f57d5a358720f6847d3b4.yaml
   - graph/R-25c7285745f6527780e4d5486def1bd8.yaml
   - graph/R-26607fae3c325a3c9fc72a3e9207ec52.yaml
+  - graph/R-2847bf2cd925501bafef271b9ed514fa.yaml
   - graph/R-29e12cf5f76a5c82a3493076edd3f756.yaml
   - graph/R-2a8e3a70871f505988798ac49fdf7fc8.yaml
   - graph/R-2c20391846af5bbcbdc81bdc7c6f3f0f.yaml
@@ -865,6 +880,7 @@ created:
   - graph/R-bf18d4d080cb5c648e514b1ce0630452.yaml
   - graph/R-c0bb8c846804597ca576a0aa6dbc03d4.yaml
   - graph/R-c19f4c382f805145bdc056ea2839bbb0.yaml
+  - graph/R-c336f242af0f50ff93bc490b21fcde44.yaml
   - graph/R-ca0dddcd881c5c74ad1a5513fcab96a0.yaml
   - graph/R-cae72911311b5505873fa3d00231020e.yaml
   - graph/R-cd4fb0846fe65addbe1a3d37e0620d3a.yaml
@@ -878,6 +894,7 @@ created:
   - graph/R-d64ea85c0c265107b467092e388ab71a.yaml
   - graph/R-db7f27b9e300557f83a821d2b72b3b4b.yaml
   - graph/R-e1002d4b40a1584f85ab41a7dede7926.yaml
+  - graph/R-e15f58b864c458499764e3928fb1bd4e.yaml
   - graph/R-e26f59029531553a926f8f5f9df38989.yaml
   - graph/R-e36e7568fde95164ba35120549a4a43c.yaml
   - graph/R-e8831b11f3d75b1ea101c95c763e3f33.yaml
@@ -886,6 +903,7 @@ created:
   - graph/R-ebd28a7074ff51769cfbb146251f9075.yaml
   - graph/R-ee818b91022751c6964c3c5098b7608a.yaml
   - graph/R-f0d7a04991075ee4a0482becfb9011c3.yaml
+  - graph/R-f293d672ba6a5baf8136e3e8a32be98c.yaml
   - graph/R-f57725686d9f502a8b7bc4b9f41240f8.yaml
   - graph/R-ff406289195d5688a8586f1a326ea30d.yaml
   questions:
@@ -924,6 +942,7 @@ touched_files:
 - claims/C-45d7469ff867583aa645e314bfb9d907.yaml
 - claims/C-4701b9fd574757179449a89e8e30f9a8.yaml
 - claims/C-49c724dc5e17544b85f7224db4b0f716.yaml
+- claims/C-4abc9fe2b7ce5b9fba68d9ea78b2e4ed.yaml
 - claims/C-4b590f6f6b765a0f88a2a8f09a855f91.yaml
 - claims/C-533d84d3d60d5c76956965e48f2cb398.yaml
 - claims/C-5462f51982275bda8bb4c239f87e293b.yaml
@@ -986,6 +1005,7 @@ touched_files:
 - claims/C-ea1be014fd4f581a87f0cdf79c05d3ac.yaml
 - claims/C-f311370aa0d05bfdb59310899b0edd87.yaml
 - claims/C-fa50bf5961da531b9707070866a73b16.yaml
+- claims/C-fbb4d8f447f45de2a2149e1a3a2b19ae.yaml
 - claims/C-fbd357dd1895599f9098cc7f92df693a.yaml
 - evidence/E-03a4db568aea5da099ae8371ba3bfac2.yaml
 - evidence/E-051e41655a6f53599442de5caccb2e49.yaml
@@ -1037,6 +1057,7 @@ touched_files:
 - evidence/E-9a094a6086245205af1795ce867ef481.yaml
 - evidence/E-9e42d57e90ff5b3fb26e5eb8bfd2fd5d.yaml
 - evidence/E-9fff12923b5554c4ac40106735457d64.yaml
+- evidence/E-a1cecd9fb7045e04960cadeeed041704.yaml
 - evidence/E-a2be5667751653768bb2888238dbe2f6.yaml
 - evidence/E-a5e0a34d2593566ebb0201b659dc1e36.yaml
 - evidence/E-a6c0ee10096d555a874b8e7bf824d846.yaml
@@ -1061,6 +1082,7 @@ touched_files:
 - evidence/E-cbafb8cc1a555a6a80658654720bc8cb.yaml
 - evidence/E-cc23254d99e45f90a7a5f68b3205620a.yaml
 - evidence/E-cda38225e7e251dfadf9b7706cebbd1a.yaml
+- evidence/E-d2018f99950d53b78dde1649e9b34eea.yaml
 - evidence/E-d4845eff69ea5ea7a85245194efb3a5a.yaml
 - evidence/E-dee46cc507e6571fa8b99f6dd0f67657.yaml
 - evidence/E-dfde64fd94915a4da52c7c2869fd5ce2.yaml
@@ -1080,6 +1102,7 @@ touched_files:
 - graph/R-25b99060362f57d5a358720f6847d3b4.yaml
 - graph/R-25c7285745f6527780e4d5486def1bd8.yaml
 - graph/R-26607fae3c325a3c9fc72a3e9207ec52.yaml
+- graph/R-2847bf2cd925501bafef271b9ed514fa.yaml
 - graph/R-29e12cf5f76a5c82a3493076edd3f756.yaml
 - graph/R-2a8e3a70871f505988798ac49fdf7fc8.yaml
 - graph/R-2c20391846af5bbcbdc81bdc7c6f3f0f.yaml
@@ -1145,6 +1168,7 @@ touched_files:
 - graph/R-bf18d4d080cb5c648e514b1ce0630452.yaml
 - graph/R-c0bb8c846804597ca576a0aa6dbc03d4.yaml
 - graph/R-c19f4c382f805145bdc056ea2839bbb0.yaml
+- graph/R-c336f242af0f50ff93bc490b21fcde44.yaml
 - graph/R-ca0dddcd881c5c74ad1a5513fcab96a0.yaml
 - graph/R-cae72911311b5505873fa3d00231020e.yaml
 - graph/R-cd4fb0846fe65addbe1a3d37e0620d3a.yaml
@@ -1158,6 +1182,7 @@ touched_files:
 - graph/R-d64ea85c0c265107b467092e388ab71a.yaml
 - graph/R-db7f27b9e300557f83a821d2b72b3b4b.yaml
 - graph/R-e1002d4b40a1584f85ab41a7dede7926.yaml
+- graph/R-e15f58b864c458499764e3928fb1bd4e.yaml
 - graph/R-e26f59029531553a926f8f5f9df38989.yaml
 - graph/R-e36e7568fde95164ba35120549a4a43c.yaml
 - graph/R-e8831b11f3d75b1ea101c95c763e3f33.yaml
@@ -1166,6 +1191,7 @@ touched_files:
 - graph/R-ebd28a7074ff51769cfbb146251f9075.yaml
 - graph/R-ee818b91022751c6964c3c5098b7608a.yaml
 - graph/R-f0d7a04991075ee4a0482becfb9011c3.yaml
+- graph/R-f293d672ba6a5baf8136e3e8a32be98c.yaml
 - graph/R-f57725686d9f502a8b7bc4b9f41240f8.yaml
 - graph/R-ff406289195d5688a8586f1a326ea30d.yaml
 - questions/Q-e7e8373ceb605c36a2b253fbb252e68b.yaml
@@ -1288,6 +1314,13 @@ connection_review:
   reason: Within this submission the other findings use separate premises. No evidential
     reliance on a previous submission is required for this calculation.
   candidate_id: c-design
+- considered_claim_ids:
+  - C-a5fc6830d73158238c36a2c6e9a07201
+  - C-4abc9fe2b7ce5b9fba68d9ea78b2e4ed
+  outcome: linked
+  reason: Tests the range assertion on the excluded cycle. Same two shortcut states
+    on the odd clock.
+  candidate_id: c-driftcontrol
 - considered_claim_ids:
   - C-0b47d20a514354a5861495099d4c9e4a
   outcome: linked
@@ -1766,19 +1799,26 @@ connection_review:
   reason: Within this submission the other findings use separate premises. No evidential
     reliance on a previous submission is required for this calculation.
   candidate_id: c-sumcheck
+- considered_claim_ids:
+  - C-6917db168e6456ac899e8ade98757552
+  - C-65ff54228897534d89d13b9a7d2b2df9
+  outcome: linked
+  reason: Preserves the omitted scope condition in the historical summary. Also requires
+    a nontrivial cycle.
+  candidate_id: c-trivial
 follow_up_gaps: []
 counts:
-  created_claims: 86
+  created_claims: 88
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 95
+  created_connectors: 99
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: a6458aa522c267b03a35137e15acf7634bd50dd99dfe0fa7ff351aa55428840b
-model_decisions_sha256: 11323a99ac7dcdfc56ea60468b05d96811af10fb875df6de52d3bcf6a20c0287
+model_decisions_sha256: 11ec53684bcd7f24b88e42079a3fb3e2987e98707cce2d792f260e04457b1630
 admission_decisions:
   claims:
     c-3d55d7a90aafe1a6f04d61cc7d4ad028:
@@ -1835,6 +1875,10 @@ admission_decisions:
       action: accept
       reason: Sections 7–8 use agreement intervals, reciprocal charge and the two
         directions of the short-shift tables. The numerical arrays were replayed.
+    c-trivial:
+      action: accept
+      reason: The two steps are 1 to 2 and 2 to 1. Comparing 10 to 01 gives two unequal
+        positions. The previous report explicitly excluded this cycle.
     c-fixed:
       action: accept
       reason: The product identity gives Q=137528045312. Replay the signed walk and
@@ -2238,6 +2282,10 @@ admission_decisions:
       action: accept
       reason: Run frequency/replay.py with the five pinned files. The inequalities
         verify the indicated exponent arithmetic only.
+    c-driftcontrol:
+      action: accept
+      reason: With N=1 and δ=ε(1)>0 the centered summand ε(1)/δ−1 is zero. This confirms
+        the restriction stated in Drift.
   connection_review:
     c-3d55d7a90aafe1a6f04d61cc7d4ad028:
       considered_claim_ids: []
@@ -2311,6 +2359,13 @@ admission_decisions:
       outcome: linked
       reason: Controls the maximum period in the contradiction. Adds low-visit restrictions
         to strengthen the same comparison.
+    c-trivial:
+      considered_claim_ids:
+      - c-prev
+      - c-all
+      outcome: linked
+      reason: Preserves the omitted scope condition in the historical summary. Also
+        requires a nontrivial cycle.
     c-fixed:
       considered_claim_ids:
       - c-all
@@ -2758,5 +2813,12 @@ admission_decisions:
       outcome: linked
       reason: Finite pair control. Lower exponent calculation. Upper exponent for
         periods. Conditional open step.
+    c-driftcontrol:
+      considered_claim_ids:
+      - c-early4
+      - c-trivial
+      outcome: linked
+      reason: Tests the range assertion on the excluded cycle. Same two shortcut states
+        on the odd clock.
   follow_up_gaps: []
 edition: 1

@@ -1000,6 +1000,20 @@
       ]
     },
     {
+      "id": "e-trivial",
+      "kind": "derivation",
+      "summary": "The two steps are 1 to 2 and 2 to 1. Comparing 10 to 01 gives two unequal positions. The previous report explicitly excluded this cycle.",
+      "source_ids": [
+        "s-wedge",
+        "s-low"
+      ],
+      "independent": false,
+      "limitations": [
+        "Research proofs remain unformalized. Verification floors are inputs. Replay and admission do not establish mathematical truth. Archived source statements retain their source limitations. Trajectory-only studies and full raw solver inventories are outside this review."
+      ],
+      "premise_claim_ids": []
+    },
+    {
       "id": "e-fixed",
       "kind": "derivation",
       "summary": "The product identity gives Q=137528045312. Replay the signed walk and the representative count at window 83 with the factorization P=3·72658931539.",
@@ -1994,6 +2008,19 @@
         "Research proofs remain unformalized. Verification floors are inputs. Replay and admission do not establish mathematical truth. Archived source statements retain their source limitations. Trajectory-only studies and full raw solver inventories are outside this review."
       ],
       "premise_claim_ids": []
+    },
+    {
+      "id": "e-driftcontrol",
+      "kind": "derivation",
+      "summary": "With N=1 and δ=ε(1)>0 the centered summand ε(1)/δ−1 is zero. This confirms the restriction stated in Drift.",
+      "source_ids": [
+        "s-early4"
+      ],
+      "independent": false,
+      "limitations": [
+        "Research proofs remain unformalized. Verification floors are inputs. Replay and admission do not establish mathematical truth. Archived source statements retain their source limitations. Trajectory-only studies and full raw solver inventories are outside this review."
+      ],
+      "premise_claim_ids": []
     }
   ],
   "claims": [
@@ -2505,7 +2532,7 @@
     },
     {
       "id": "c-prev",
-      "statement": "At verification through 2^71 the preceding archived calculation gave at least 102 parity differences at every nonzero shift.",
+      "statement": "Assuming convergence through 2^71 and the stated logarithm separation, the preceding archived calculation gave at least 102 parity differences at every nonzero shift on nontrivial positive integer cycles.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2528,7 +2555,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "At verification through 2^71 the preceding archived calculation gave at least 102 parity differences at every nonzero shift."
+            "text": "Assuming convergence through 2^71 and the stated logarithm separation, the preceding archived calculation gave at least 102 parity differences at every nonzero shift on nontrivial positive integer cycles."
           }
         },
         "provenance": {
@@ -2545,6 +2572,52 @@
             "method": "Preceding 102-bit calculation",
             "inputs": [
               "Historical intermediate result. Superseded for this floor."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-trivial",
+      "statement": "The positive shortcut cycle through 1 has period two and parity word 10. Its unique nonidentity shift has two mismatches. Dropping nontriviality would falsify both uniform finite claims even with the verification assumption.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-trivial"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Recovery from ordinary positive Collatz cycle research. P is the least shortcut period for T(x)=x/2 on even inputs and (3x+1)/2 on odds. Q counts odd departures. Gap Δ=P ln2−Q ln3. Each result retains its own hypotheses and clock.",
+              "Applies to the all-period finite statements, not to asymptotic statements."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Why the nontrivial hypothesis matters"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The positive shortcut cycle through 1 has period two and parity word 10. Its unique nonidentity shift has two mismatches. Dropping nontriviality would falsify both uniform finite claims even with the verification assumption."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-trivial"
+          ],
+          "source_ids": [
+            "s-wedge",
+            "s-low"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Why the nontrivial hypothesis matters",
+            "inputs": [
+              "Applies to the all-period finite statements, not to asymptotic statements."
             ]
           }
         }
@@ -3517,7 +3590,7 @@
     },
     {
       "id": "c-early3",
-      "statement": "Drift proposes a crossing for every odd time offset h=1,…,N−1 in a least odd cycle of length N, even when total halvings K are coprime to N. At some date t, if a counts halvings in the next h odd steps, r=2^((hK−Na)/N) satisfies 0<x_(t+h)−r x_t<(r−1)/3.",
+      "statement": "Drift proposes a crossing for every odd time offset h=1,…,N−1 on a nontrivial positive cycle of least odd period N, even when total halvings K are coprime to N. At some date t, if a counts halvings in the next h odd steps, r=2^((hK−Na)/N) satisfies 0<x_(t+h)−r x_t<(r−1)/3.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3540,7 +3613,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Drift proposes a crossing for every odd time offset h=1,…,N−1 in a least odd cycle of length N, even when total halvings K are coprime to N. At some date t, if a counts halvings in the next h odd steps, r=2^((hK−Na)/N) satisfies 0<x_(t+h)−r x_t<(r−1)/3."
+            "text": "Drift proposes a crossing for every odd time offset h=1,…,N−1 on a nontrivial positive cycle of least odd period N, even when total halvings K are coprime to N. At some date t, if a counts halvings in the next h odd steps, r=2^((hK−Na)/N) satisfies 0<x_(t+h)−r x_t<(r−1)/3."
           }
         },
         "provenance": {
@@ -3562,7 +3635,7 @@
     },
     {
       "id": "c-early4",
-      "statement": "Drift proposes that for one least N-step positive odd cycle, ε(x)=log₂(1+1/(3x)), δ the mean ε and D_t=Σ_{i<t}(ε(x_i)/δ−1), each real interval I captures O((1+|I|)N^(1−1/15000)) of the N dates. The range is at least a constant times N^(1/15000).",
+      "statement": "Drift proposes that for a nontrivial positive cycle of least odd period N, ε(x)=log₂(1+1/(3x)), δ the mean ε and D_t=Σ_{i<t}(ε(x_i)/δ−1), each real interval I captures O((1+|I|)N^(1−1/15000)) of the N dates. The range is at least a constant times N^(1/15000).",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3585,7 +3658,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Drift proposes that for one least N-step positive odd cycle, ε(x)=log₂(1+1/(3x)), δ the mean ε and D_t=Σ_{i<t}(ε(x_i)/δ−1), each real interval I captures O((1+|I|)N^(1−1/15000)) of the N dates. The range is at least a constant times N^(1/15000)."
+            "text": "Drift proposes that for a nontrivial positive cycle of least odd period N, ε(x)=log₂(1+1/(3x)), δ the mean ε and D_t=Σ_{i<t}(ε(x_i)/δ−1), each real interval I captures O((1+|I|)N^(1−1/15000)) of the N dates. The range is at least a constant times N^(1/15000)."
           }
         },
         "provenance": {
@@ -3607,7 +3680,7 @@
     },
     {
       "id": "c-early5",
-      "statement": "Drift proposes that in a least N-step positive odd cycle the ranks of D_t=Σ_{i<t}(ε(x_i)/δ−1) and the ranks of the fractional parts of log₂ x_t intersect on any two rank intervals I,J in |I||J|/N+O(N^(1−1/97500)) dates. Here ε(x)=log₂(1+1/(3x)) and δ is its mean.",
+      "statement": "Drift proposes that on a nontrivial positive cycle of least odd period N the ranks of D_t=Σ_{i<t}(ε(x_i)/δ−1) and the ranks of the fractional parts of log₂ x_t intersect on any two rank intervals I,J in |I||J|/N+O(N^(1−1/97500)) dates. Here ε(x)=log₂(1+1/(3x)) and δ is its mean.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3630,7 +3703,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Drift proposes that in a least N-step positive odd cycle the ranks of D_t=Σ_{i<t}(ε(x_i)/δ−1) and the ranks of the fractional parts of log₂ x_t intersect on any two rank intervals I,J in |I||J|/N+O(N^(1−1/97500)) dates. Here ε(x)=log₂(1+1/(3x)) and δ is its mean."
+            "text": "Drift proposes that on a nontrivial positive cycle of least odd period N the ranks of D_t=Σ_{i<t}(ε(x_i)/δ−1) and the ranks of the fractional parts of log₂ x_t intersect on any two rank intervals I,J in |I||J|/N+O(N^(1−1/97500)) dates. Here ε(x)=log₂(1+1/(3x)) and δ is its mean."
           }
         },
         "provenance": {
@@ -5899,6 +5972,51 @@
           }
         }
       }
+    },
+    {
+      "id": "c-driftcontrol",
+      "statement": "The odd cycle through 1 has one term. Its normalized correction equals its own mean divided by itself, so the cumulative centered discrepancy is identically zero. A strictly positive lower bound for its range requires exclusion of the trivial cycle.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-driftcontrol"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "One nonzero odd state on the positive shortcut cycle through 1.",
+              "Odd period N=1."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "One-state discrepancy control"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The odd cycle through 1 has one term. Its normalized correction equals its own mean divided by itself, so the cumulative centered discrepancy is identically zero. A strictly positive lower bound for its range requires exclusion of the trivial cycle."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-driftcontrol"
+          ],
+          "source_ids": [
+            "s-early4"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "One-state discrepancy control",
+            "inputs": [
+              "Odd period N=1."
+            ]
+          }
+        }
+      }
     }
   ],
   "connectors": [
@@ -6072,6 +6190,30 @@
     },
     {
       "id": "r-14",
+      "from": "c-trivial",
+      "to": "c-prev",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Preserves the omitted scope condition in the historical summary.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-trivial"
+      ]
+    },
+    {
+      "id": "r-15",
+      "from": "c-trivial",
+      "to": "c-all",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Also requires a nontrivial cycle.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-trivial"
+      ]
+    },
+    {
+      "id": "r-16",
       "from": "c-fixed",
       "to": "c-all",
       "type": "coupling",
@@ -6083,7 +6225,7 @@
       ]
     },
     {
-      "id": "r-15",
+      "id": "r-17",
       "from": "c-fixed",
       "to": "C-12f7521fecef552fac3fed7cdcd1ee02",
       "type": "coupling",
@@ -6095,7 +6237,7 @@
       ]
     },
     {
-      "id": "r-16",
+      "id": "r-18",
       "from": "c-qual",
       "to": "c-height",
       "type": "dependency",
@@ -6107,7 +6249,7 @@
       ]
     },
     {
-      "id": "r-17",
+      "id": "r-19",
       "from": "c-qual",
       "to": "C-1104163b247154c7b267cf71b5aba06b",
       "type": "coupling",
@@ -6119,7 +6261,7 @@
       ]
     },
     {
-      "id": "r-18",
+      "id": "r-20",
       "from": "c-rate",
       "to": "c-height",
       "type": "dependency",
@@ -6131,7 +6273,7 @@
       ]
     },
     {
-      "id": "r-19",
+      "id": "r-21",
       "from": "c-rate",
       "to": "c-qual",
       "type": "coupling",
@@ -6143,7 +6285,7 @@
       ]
     },
     {
-      "id": "r-20",
+      "id": "r-22",
       "from": "c-piece",
       "to": "c-rate",
       "type": "coupling",
@@ -6155,7 +6297,7 @@
       ]
     },
     {
-      "id": "r-21",
+      "id": "r-23",
       "from": "c-minima",
       "to": "c-piece",
       "type": "dependency",
@@ -6167,7 +6309,7 @@
       ]
     },
     {
-      "id": "r-22",
+      "id": "r-24",
       "from": "c-minima",
       "to": "c-height",
       "type": "dependency",
@@ -6179,7 +6321,7 @@
       ]
     },
     {
-      "id": "r-23",
+      "id": "r-25",
       "from": "c-gap",
       "to": "c-sumcheck",
       "type": "dependency",
@@ -6191,7 +6333,7 @@
       ]
     },
     {
-      "id": "r-24",
+      "id": "r-26",
       "from": "c-gap",
       "to": "C-d1e273a8188158c7ad1c4be55e7565b5",
       "type": "coupling",
@@ -6203,7 +6345,7 @@
       ]
     },
     {
-      "id": "r-25",
+      "id": "r-27",
       "from": "c-gap",
       "to": "C-2a731582fe1f50a78d7dbe031e5ff771",
       "type": "coupling",
@@ -6215,7 +6357,7 @@
       ]
     },
     {
-      "id": "r-26",
+      "id": "r-28",
       "from": "c-density",
       "to": "c-gap",
       "type": "dependency",
@@ -6227,7 +6369,7 @@
       ]
     },
     {
-      "id": "r-27",
+      "id": "r-29",
       "from": "c-density",
       "to": "C-a9704349f5ec52fd81abcf7581b63934",
       "type": "coupling",
@@ -6239,7 +6381,7 @@
       ]
     },
     {
-      "id": "r-28",
+      "id": "r-30",
       "from": "c-paper",
       "to": "C-a9704349f5ec52fd81abcf7581b63934",
       "type": "dependency",
@@ -6251,7 +6393,7 @@
       ]
     },
     {
-      "id": "r-29",
+      "id": "r-31",
       "from": "c-paper",
       "to": "C-c94231208e005997b77ebaf421cabdcf",
       "type": "dependency",
@@ -6263,7 +6405,7 @@
       ]
     },
     {
-      "id": "r-30",
+      "id": "r-32",
       "from": "c-paper",
       "to": "c-gap",
       "type": "coupling",
@@ -6275,7 +6417,7 @@
       ]
     },
     {
-      "id": "r-31",
+      "id": "r-33",
       "from": "c-gapcontrols",
       "to": "c-f9ab14328bc58e337a9648636f1d76e0",
       "type": "coupling",
@@ -6287,7 +6429,7 @@
       ]
     },
     {
-      "id": "r-32",
+      "id": "r-34",
       "from": "c-gapcontrols",
       "to": "c-sumcheck",
       "type": "coupling",
@@ -6299,7 +6441,7 @@
       ]
     },
     {
-      "id": "r-33",
+      "id": "r-35",
       "from": "c-letters",
       "to": "c-qual",
       "type": "coupling",
@@ -6311,7 +6453,7 @@
       ]
     },
     {
-      "id": "r-34",
+      "id": "r-36",
       "from": "c-letters",
       "to": "c-all",
       "type": "coupling",
@@ -6323,7 +6465,7 @@
       ]
     },
     {
-      "id": "r-35",
+      "id": "r-37",
       "from": "c-lettergap",
       "to": "c-letters",
       "type": "coupling",
@@ -6335,7 +6477,7 @@
       ]
     },
     {
-      "id": "r-36",
+      "id": "r-38",
       "from": "c-short",
       "to": "c-letters",
       "type": "coupling",
@@ -6347,7 +6489,7 @@
       ]
     },
     {
-      "id": "r-37",
+      "id": "r-39",
       "from": "c-half",
       "to": "c-letters",
       "type": "coupling",
@@ -6359,7 +6501,7 @@
       ]
     },
     {
-      "id": "r-38",
+      "id": "r-40",
       "from": "c-p414",
       "to": "c-letters",
       "type": "coupling",
@@ -6371,7 +6513,7 @@
       ]
     },
     {
-      "id": "r-39",
+      "id": "r-41",
       "from": "c-p414",
       "to": "c-all",
       "type": "coupling",
@@ -6383,7 +6525,7 @@
       ]
     },
     {
-      "id": "r-40",
+      "id": "r-42",
       "from": "c-p113",
       "to": "C-512918dba723534e89ed3e9bd482480b",
       "type": "coupling",
@@ -6395,7 +6537,7 @@
       ]
     },
     {
-      "id": "r-41",
+      "id": "r-43",
       "from": "c-p403",
       "to": "c-letters",
       "type": "coupling",
@@ -6407,7 +6549,7 @@
       ]
     },
     {
-      "id": "r-42",
+      "id": "r-44",
       "from": "c-irr",
       "to": "C-39c9ab2296fa54a3892dbffe85b718f5",
       "type": "coupling",
@@ -6419,7 +6561,7 @@
       ]
     },
     {
-      "id": "r-43",
+      "id": "r-45",
       "from": "c-irr",
       "to": "C-7294cb4e273f59cebde73a946d58f73f",
       "type": "coupling",
@@ -6431,7 +6573,7 @@
       ]
     },
     {
-      "id": "r-44",
+      "id": "r-46",
       "from": "c-early0",
       "to": "C-0b47d20a514354a5861495099d4c9e4a",
       "type": "coupling",
@@ -6443,7 +6585,7 @@
       ]
     },
     {
-      "id": "r-45",
+      "id": "r-47",
       "from": "c-early1",
       "to": "c-early0",
       "type": "coupling",
@@ -6455,7 +6597,7 @@
       ]
     },
     {
-      "id": "r-46",
+      "id": "r-48",
       "from": "c-early2",
       "to": "c-early0",
       "type": "coupling",
@@ -6467,7 +6609,7 @@
       ]
     },
     {
-      "id": "r-47",
+      "id": "r-49",
       "from": "c-early4",
       "to": "c-early3",
       "type": "coupling",
@@ -6479,7 +6621,7 @@
       ]
     },
     {
-      "id": "r-48",
+      "id": "r-50",
       "from": "c-early5",
       "to": "c-early4",
       "type": "coupling",
@@ -6491,7 +6633,7 @@
       ]
     },
     {
-      "id": "r-49",
+      "id": "r-51",
       "from": "c-early9",
       "to": "c-early8",
       "type": "coupling",
@@ -6503,7 +6645,7 @@
       ]
     },
     {
-      "id": "r-50",
+      "id": "r-52",
       "from": "c-early11",
       "to": "c-early10",
       "type": "coupling",
@@ -6515,7 +6657,7 @@
       ]
     },
     {
-      "id": "r-51",
+      "id": "r-53",
       "from": "c-early12",
       "to": "c-early11",
       "type": "coupling",
@@ -6527,7 +6669,7 @@
       ]
     },
     {
-      "id": "r-52",
+      "id": "r-54",
       "from": "c-early13",
       "to": "c-early10",
       "type": "coupling",
@@ -6539,7 +6681,7 @@
       ]
     },
     {
-      "id": "r-53",
+      "id": "r-55",
       "from": "c-early14",
       "to": "c-early13",
       "type": "coupling",
@@ -6551,7 +6693,7 @@
       ]
     },
     {
-      "id": "r-54",
+      "id": "r-56",
       "from": "c-early15",
       "to": "c-early14",
       "type": "coupling",
@@ -6563,7 +6705,7 @@
       ]
     },
     {
-      "id": "r-55",
+      "id": "r-57",
       "from": "c-early17",
       "to": "c-early10",
       "type": "coupling",
@@ -6575,7 +6717,7 @@
       ]
     },
     {
-      "id": "r-56",
+      "id": "r-58",
       "from": "c-early17",
       "to": "c-early16",
       "type": "coupling",
@@ -6587,7 +6729,7 @@
       ]
     },
     {
-      "id": "r-57",
+      "id": "r-59",
       "from": "c-early18",
       "to": "c-early11",
       "type": "coupling",
@@ -6599,7 +6741,7 @@
       ]
     },
     {
-      "id": "r-58",
+      "id": "r-60",
       "from": "c-early19",
       "to": "c-early18",
       "type": "coupling",
@@ -6611,7 +6753,7 @@
       ]
     },
     {
-      "id": "r-59",
+      "id": "r-61",
       "from": "c-legacy0",
       "to": "C-0b47d20a514354a5861495099d4c9e4a",
       "type": "coupling",
@@ -6623,7 +6765,7 @@
       ]
     },
     {
-      "id": "r-60",
+      "id": "r-62",
       "from": "c-legacy2",
       "to": "c-legacy1",
       "type": "coupling",
@@ -6635,7 +6777,7 @@
       ]
     },
     {
-      "id": "r-61",
+      "id": "r-63",
       "from": "c-legacy3",
       "to": "c-legacy1",
       "type": "coupling",
@@ -6647,7 +6789,7 @@
       ]
     },
     {
-      "id": "r-62",
+      "id": "r-64",
       "from": "c-legacy3",
       "to": "c-early0",
       "type": "coupling",
@@ -6659,7 +6801,7 @@
       ]
     },
     {
-      "id": "r-63",
+      "id": "r-65",
       "from": "c-legacy5",
       "to": "c-legacy4",
       "type": "coupling",
@@ -6671,7 +6813,7 @@
       ]
     },
     {
-      "id": "r-64",
+      "id": "r-66",
       "from": "c-legacy5",
       "to": "c-early16",
       "type": "coupling",
@@ -6683,7 +6825,7 @@
       ]
     },
     {
-      "id": "r-65",
+      "id": "r-67",
       "from": "c-legacy7",
       "to": "c-legacy6",
       "type": "coupling",
@@ -6695,7 +6837,7 @@
       ]
     },
     {
-      "id": "r-66",
+      "id": "r-68",
       "from": "c-legacy8",
       "to": "c-legacy6",
       "type": "coupling",
@@ -6707,7 +6849,7 @@
       ]
     },
     {
-      "id": "r-67",
+      "id": "r-69",
       "from": "c-legacy10",
       "to": "c-legacy9",
       "type": "coupling",
@@ -6719,7 +6861,7 @@
       ]
     },
     {
-      "id": "r-68",
+      "id": "r-70",
       "from": "c-legacy12",
       "to": "c-legacy11",
       "type": "coupling",
@@ -6731,7 +6873,7 @@
       ]
     },
     {
-      "id": "r-69",
+      "id": "r-71",
       "from": "c-legacy13",
       "to": "c-legacy11",
       "type": "coupling",
@@ -6743,7 +6885,7 @@
       ]
     },
     {
-      "id": "r-70",
+      "id": "r-72",
       "from": "c-legacy14",
       "to": "c-legacy13",
       "type": "coupling",
@@ -6755,7 +6897,7 @@
       ]
     },
     {
-      "id": "r-71",
+      "id": "r-73",
       "from": "c-legacy15",
       "to": "c-legacy13",
       "type": "coupling",
@@ -6767,7 +6909,7 @@
       ]
     },
     {
-      "id": "r-72",
+      "id": "r-74",
       "from": "c-legacy17",
       "to": "c-legacy16",
       "type": "coupling",
@@ -6779,7 +6921,7 @@
       ]
     },
     {
-      "id": "r-73",
+      "id": "r-75",
       "from": "c-frequency0",
       "to": "C-0b47d20a514354a5861495099d4c9e4a",
       "type": "coupling",
@@ -6791,7 +6933,7 @@
       ]
     },
     {
-      "id": "r-74",
+      "id": "r-76",
       "from": "c-frequency0",
       "to": "c-legacy16",
       "type": "coupling",
@@ -6803,7 +6945,7 @@
       ]
     },
     {
-      "id": "r-75",
+      "id": "r-77",
       "from": "c-frequency1",
       "to": "c-frequency0",
       "type": "coupling",
@@ -6815,7 +6957,7 @@
       ]
     },
     {
-      "id": "r-76",
+      "id": "r-78",
       "from": "c-frequency2",
       "to": "c-legacy5",
       "type": "coupling",
@@ -6827,7 +6969,7 @@
       ]
     },
     {
-      "id": "r-77",
+      "id": "r-79",
       "from": "c-frequency3",
       "to": "c-frequency1",
       "type": "coupling",
@@ -6839,7 +6981,7 @@
       ]
     },
     {
-      "id": "r-78",
+      "id": "r-80",
       "from": "c-frequency5",
       "to": "c-frequency4",
       "type": "coupling",
@@ -6851,7 +6993,7 @@
       ]
     },
     {
-      "id": "r-79",
+      "id": "r-81",
       "from": "c-frequency6",
       "to": "c-frequency5",
       "type": "coupling",
@@ -6863,7 +7005,7 @@
       ]
     },
     {
-      "id": "r-80",
+      "id": "r-82",
       "from": "c-frequency7",
       "to": "c-frequency5",
       "type": "coupling",
@@ -6875,7 +7017,7 @@
       ]
     },
     {
-      "id": "r-81",
+      "id": "r-83",
       "from": "c-frequency8",
       "to": "c-frequency7",
       "type": "coupling",
@@ -6887,7 +7029,7 @@
       ]
     },
     {
-      "id": "r-82",
+      "id": "r-84",
       "from": "c-frequency9",
       "to": "c-frequency5",
       "type": "coupling",
@@ -6899,7 +7041,7 @@
       ]
     },
     {
-      "id": "r-83",
+      "id": "r-85",
       "from": "c-frequency10",
       "to": "c-frequency9",
       "type": "coupling",
@@ -6911,7 +7053,7 @@
       ]
     },
     {
-      "id": "r-84",
+      "id": "r-86",
       "from": "c-frequency11",
       "to": "c-frequency9",
       "type": "coupling",
@@ -6923,7 +7065,7 @@
       ]
     },
     {
-      "id": "r-85",
+      "id": "r-87",
       "from": "c-frequency12",
       "to": "c-frequency11",
       "type": "coupling",
@@ -6935,7 +7077,7 @@
       ]
     },
     {
-      "id": "r-86",
+      "id": "r-88",
       "from": "c-frequency13",
       "to": "c-frequency11",
       "type": "coupling",
@@ -6947,7 +7089,7 @@
       ]
     },
     {
-      "id": "r-87",
+      "id": "r-89",
       "from": "c-frequency14",
       "to": "c-frequency13",
       "type": "coupling",
@@ -6959,7 +7101,7 @@
       ]
     },
     {
-      "id": "r-88",
+      "id": "r-90",
       "from": "c-frequency15",
       "to": "c-frequency13",
       "type": "coupling",
@@ -6971,7 +7113,7 @@
       ]
     },
     {
-      "id": "r-89",
+      "id": "r-91",
       "from": "c-frequency16",
       "to": "c-frequency15",
       "type": "coupling",
@@ -6983,7 +7125,7 @@
       ]
     },
     {
-      "id": "r-90",
+      "id": "r-92",
       "from": "c-frequency16",
       "to": "c-frequency5",
       "type": "coupling",
@@ -6995,7 +7137,7 @@
       ]
     },
     {
-      "id": "r-91",
+      "id": "r-93",
       "from": "c-finitepairs",
       "to": "c-frequency12",
       "type": "coupling",
@@ -7007,7 +7149,7 @@
       ]
     },
     {
-      "id": "r-92",
+      "id": "r-94",
       "from": "c-finitepairs",
       "to": "c-frequency5",
       "type": "coupling",
@@ -7019,7 +7161,7 @@
       ]
     },
     {
-      "id": "r-93",
+      "id": "r-95",
       "from": "c-finitepairs",
       "to": "c-frequency6",
       "type": "coupling",
@@ -7031,7 +7173,7 @@
       ]
     },
     {
-      "id": "r-94",
+      "id": "r-96",
       "from": "c-finitepairs",
       "to": "c-frequency16",
       "type": "coupling",
@@ -7040,6 +7182,30 @@
       "uncertainty": "medium",
       "evidence_ids": [
         "e-finitepairs"
+      ]
+    },
+    {
+      "id": "r-97",
+      "from": "c-driftcontrol",
+      "to": "c-early4",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Tests the range assertion on the excluded cycle.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-driftcontrol"
+      ]
+    },
+    {
+      "id": "r-98",
+      "from": "c-driftcontrol",
+      "to": "c-trivial",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Same two shortcut states on the odd clock.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-driftcontrol"
       ]
     }
   ],
@@ -15324,7 +15490,7 @@
       "control-archive.out": "low 0.1.0.dev82 64 sha256:fb9273cefc4cc50a821df90b23eab075b88d10130f10796768a8e0ae1a9d9e7a True\nwedge 0.1.0.dev82 128 sha256:767c371fa7f8f05a6a3b1e9a182b4990fa2e894322d20200ced71b35afa19637 True\narch 0.1.0.dev82 80 sha256:935208ab02edbbe1a2c1f4e0ae7417996f3dddf76b60bcc33f76ae40f3770ec8 True\n",
       "control-current.out": "low 0.1.0.dev100 64 sha256:3d55d7a90aafe1a6f04d61cc7d4ad0282c8358224388c66040381ac47230ffbe False\nwedge 0.1.0.dev100 128 sha256:29aba62377da70d80ee156eb166f6ee31b61b8c158a3b609221911bee7b97a84 False\narch 0.1.0.dev100 80 sha256:f9ab14328bc58e337a9648636f1d76e0f50d3836199a60bec41263c7ad44e5be False\n",
       "controls.py": "\"\"\"Replay three archive controls. Under dev82 require the actual stored response. Under current require matching predictions.\"\"\"\nimport json,sys,resource,signal\nfrom pathlib import Path\nfrom milfoil import agent,__version__\nfrom milfoil.manifest import digest\nassert __debug__\nsignal.alarm(600)\nroot=Path(__file__).resolve().parent\nresult={}\nif __version__!='0.1.0.dev82':\n    from milfoil.resolvent import record_for\nfor k in ('low','wedge','arch'):\n    b=root/'original'/k\n    req,stored,scope=(json.loads((b/(name+'.json')).read_bytes())for name in ('request','response','scope'))\n    got=agent.run(req)\n    assert got['ok'] and agent.run(req)==got\n    assert got['result']['result']==stored['result']['result']\n    rows=got['result']['result']['rows']\n    y=[r['predictions']['baseline']['state']for r in rows]\n    if k=='arch':assert y==[729*j+182 for j in range(80)]\n    else:\n        n,a,c,m,i=(64,2187,4819,2048,39)if k=='low'else (128,81,89,128,119)\n        assert y==[(a*j+c)%m for j in range(n)] and len(set(y))==n and y.index(0)==i\n    print(k,__version__,len(rows),digest([req,got]),got==stored,flush=True)\n    if __version__=='0.1.0.dev82':\n        assert stored==got\n    else:\n        check=dict(request=req,response=got,receipt_id=digest([req,got]),purpose=scope['purpose'])\n        result[k]=dict(check=check,record=record_for(check,True,finding=dict(statement=scope['statement'],reading=None)))\nif result:\n    p=root/'native.json'\n    if p.exists():assert json.loads(p.read_bytes())==result\n    else:p.write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\\n')\nassert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss<1024**3//(1 if sys.platform=='darwin' else 1024)\n",
-      "early/claims.json": "[\n  {\n    \"file\": \"outputs/Collatz-order.html\",\n    \"locator\": \"§§1–3, (1)\",\n    \"statement\": \"Order proposes that an odd Collatz cycle of least odd period u, total halvings K and odd minimum M has at least gcd(K,u)−1 distinct odd visits at or above 9M+2. No verification floor or width restriction enters.\",\n    \"reason\": \"The folded rank rotation has d=gcd(K,u) components. Reversal edges with a common larger endpoint have mutually adjacent smaller endpoints. At least d−1 distinct upper endpoints must connect the components. Each supplies a distinct high state, either itself or a successor. For d=1 the count is vacuous.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-order.html\",\n    \"locator\": \"§3, (2), and §§4–7, (3), (10)\",\n    \"statement\": \"Order proposes the following refinements for odd minimum M, maximum B, least odd period u, total halvings K and d=gcd(K,u)≥2. For B<12M the excess B−9M−2 is at least 108(d−2). For B≤9.09M the proposed lower bound is 9·10^12(d−2), and also (17/3)((d−1)/3)^(500/369) when d≥3.\",\n    \"reason\": \"Below 12M, each reversal has form (x,8x+1) with x congruent to 11 modulo 12 and a distinct visit at 9x+2. The narrower interval uses a finite backward and forward separation test and a separate count of exponent words. These stronger calculations were not rerun here.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-order.html\",\n    \"locator\": \"§3, An exact condition even when the period counts are coprime\",\n    \"statement\": \"For odd cycle maximum B<24M+5 with odd minimum M, Order identifies the reversals as disjoint pairs (x,8x+1) or (x,16x+1) of cycle states. Drawing the r pairs as chords in cyclic time, the archive gives gcd(K,u)=1+r−rank over F₂ of their alternation matrix, where K counts halvings in u least odd steps.\",\n    \"reason\": \"The only other possible partner 16x+3 has odd successor 24x+5 above the maximum. Labeling cycles of the uncorrected rank rotation over F₂ gives one free initial label and one variable for each chord, constrained by interlacing. The matrix has zero diagonal.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-drift.html\",\n    \"locator\": \"§§1–2, (2)–(3)\",\n    \"statement\": \"Drift proposes a crossing for every odd time offset h=1,…,N−1 in a least odd cycle of length N, even when total halvings K are coprime to N. At some date t, if a counts halvings in the next h odd steps, r=2^((hK−Na)/N) satisfies 0<x_(t+h)−r x_t<(r−1)/3.\",\n    \"reason\": \"The cumulative centered logarithmic excesses are distinct. Their cyclic differences at offset h sum to zero. A change from positive to negative gives both strict inequalities by using the next odd step. This order differs from sorting by folded values.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-drift.html\",\n    \"locator\": \"§§1, 3–6, 8, (1)\",\n    \"statement\": \"Drift proposes that for one least N-step positive odd cycle, ε(x)=log₂(1+1/(3x)), δ the mean ε and D_t=Σ_{i<t}(ε(x_i)/δ−1), each real interval I captures O((1+|I|)N^(1−1/15000)) of the N dates. The range is at least a constant times N^(1/15000).\",\n    \"reason\": \"The argument limits dates capable of paying for a return to a thin band, then counts rounded exponential samples using a binary restriction and a logarithmic separation estimate. It is asymptotic and gives no calendar of exceptional dates at a fixed offset.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-drift.html\",\n    \"locator\": \"§9, (8)\",\n    \"statement\": \"Drift proposes that in a least N-step positive odd cycle the ranks of D_t=Σ_{i<t}(ε(x_i)/δ−1) and the ranks of the fractional parts of log₂ x_t intersect on any two rank intervals I,J in |I||J|/N+O(N^(1−1/97500)) dates. Here ε(x)=log₂(1+1/(3x)) and δ is its mean.\",\n    \"reason\": \"A downward crossing of a level must begin within one unit. The thin-band bound limits the number of runs of membership in I. On each short run a rotation discrepancy estimate controls the second rank. This is a deterministic marginal count, with no assertion of probabilistic independence.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-spacing.html\",\n    \"locator\": \"§§1, 3–7, (1)\",\n    \"statement\": \"Spacing proposes that for fixed c<4, sufficiently long least odd cycles of period u and minimum M≤q^3.00001 have at least a positive constant times log u odd visits above cM separated pairwise by at least u^0.0034 odd steps in circular time. Here q is the reduced denominator of total halvings divided by u.\",\n    \"reason\": \"Averaging several comparison coefficients permits shifting losses to a common center. The separated selection strengthens an earlier count that allowed a single cluster. The additional condition on M is essential to this version.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-beyond-four.html\",\n    \"locator\": \"Opening bound, §§1–6\",\n    \"statement\": \"Assuming convergence of every positive integer below 2^71 as cited there, Beyond Four proposes B>4.000000256M for any nontrivial positive odd cycle with least odd period u≤2^1000000 or odd minimum M≤2^2190460, where B denotes the largest odd state.\",\n    \"reason\": \"Fold the values into one interval, bound exceptions to convexity, count gaps backward and compare the resulting size constraint with continued-fraction certificates. The historical estimate extends beyond the period cap 2^100000 of later stronger width estimates. Its large finite certificates were not rerun here.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-switches.html\",\n    \"locator\": \"§§1–3, 5, Overlap criterion\",\n    \"statement\": \"Switches reports that under its common branch and folding assumptions, tests indexed by a finite set I using offsets (2i−9,2i+9,2i−8,2i+8) can all lose strict sign at a crossing precisely when the graph on I joining differences 8 and 9 is bipartite. Thus any 16 of 17 consecutive translates can do so, while all 17 cannot.\",\n    \"reason\": \"The test is W₂+W₃−W₁−W₄ on the report’s rescaled columns. Sharing a column forces opposite signs. A coloring supplies matching height assignments and backward congruences lift them to finite positive odd paths. The paths need not close into one cycle.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-aligned.html\",\n    \"locator\": \"§§1–5, Counting starts in one cycle\",\n    \"statement\": \"Aligned proposes at most 64Mg²/(u·3^(L−1)) starting ranks for an uninterrupted run of simultaneous sign loss at every crossing of five adjacent translated tests in a sufficiently long least odd cycle with minimum M and odd maximum below 4M. The sorted stride satisfies 0<22g<u, the time span is at least L odd steps and the block stays unsplit by the fold.\",\n    \"reason\": \"The scope is the §1 branch schedule with successive gaps 5 or 7, starting and ending with 5 and no successive sevens. The test compares the outer pair two steps earlier. Two weighted second differences must pay at least 3^(L−1)/4 against a total budget ≤4Mg²/u per shift. The argument does not force any such run.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-restarts.html\",\n    \"locator\": \"§§1–4, especially §3 and the final pair in farey.json\",\n    \"statement\": \"Restarts proposes that if every state plus one is at least 2^42357 and the least ordinary period is at most 2^21183, it must be h(P+Q) with h=1,…,22 for the fixed coprime pair in work/counterexample/content/pair.json. Odd steps number hQ and halvings number hP. The first candidate exceeds 2^21178 ordinary steps.\",\n    \"reason\": \"With R=2^21177, the reported enclosures include 1.123<Q/R<1.124 and 2.904<(P+Q)/R<2.905. The cycle product makes the absolute integer determinant times ln 2 smaller than ln 2. This is a necessary list in a restricted region, with no existence assertion and no restriction on longer periods.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§1, (2)–(4)\",\n    \"statement\": \"Rotation records an exact integer closure criterion for any positive division counts a_i on hQ odd departures of total hP for the candidate pair. With T_i the prefix sum before i and A=Σ 3^(hQ−1−i)2^T_i, closure is equivalent to (2^(hP)−3^(hQ)) dividing A. Divisibility by 2^P−3^Q alone is only necessary in general when h>1.\",\n    \"reason\": \"The initial state is forced by the affine recurrence. Every rotated denominator divides both the odd full denominator and a power of two if the initial state is integral. Positive odd numerators force the prescribed counts. Least period and height still need separate tests.\"\n  },\n  {\n    \"file\": \"work/world/continuation/counter/report.md\",\n    \"locator\": \"Fixed-seed control\",\n    \"statement\": \"The archived counterexample to sufficiency of the reduced denominator uses (P,Q)=(5,3), h=2 and halving counts (1,1,1,1,1,5). Its numerator 665 is divisible by 5 but has remainder 75 modulo 295. The periodic state is 133/59. Positive integer 1599 follows one copy of the word.\",\n    \"reason\": \"Here 2^5−3^3=5 and 2^10−3^6=295. Agreement on a finite prefix does not realize the periodic rational solution. This control uses a small pair outside the 22 candidates.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§2, Numerical scale and the order of the columns\",\n    \"statement\": \"For each of the 22 high-cycle candidates with least odd period hQ and hP halvings, Rotation defines lifts v_i by subtracting floor(iP/Q) from cumulative halvings and shifting the minimum to zero. When h≥2 some column i modulo Q has lift spread at least three, and two odd states in it have ratio at least 8 exp(−hδ), δ=P ln2−Q ln3.\",\n    \"reason\": \"Subtract column minima and multiply each odd state by two raised to its reduced lift. If all lifts were at most two, the resulting Q-step map on a column would be nondecreasing. An increasing permutation of distinct values cannot be a single h-cycle for h≥2. Order independently supplies the stronger global peak bound 9M+2 for common divisors.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§3, (6)–(7)\",\n    \"statement\": \"Rotation reports that for the fixed 22 candidate count pairs, set v_i to cumulative halvings minus floor(iP/Q), translated to minimum zero, and c_j=Σ_{Pi≡j mod Q}2^v_i. The rank list (c_j) has no proper cyclic period and cannot be constant on each of k equal consecutive blocks from rank zero for k dividing Q with k≤2^10584.\",\n    \"reason\": \"The lifts drop by at most one at each date. Binary carries bound the largest coefficient when there are few distinct values. Periodicity forces constancy. Equal blocks lead to a nonzero resultant with X^k−2 too small to contain 2^P−3^Q.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§§4–5, (8)\",\n    \"statement\": \"Under the 22 candidates’ minimum-plus-one floor 2^42357 and ordinary period cap 2^21183, Rotation proposes disagreement above 9% between actual halving counts and every mechanical word of slope P/Q. More than 5% of odd dates have count 1 instead of 2. Shortcut parity differs from each mechanical word of slope Q/P on more than 6.3% of its dates.\",\n    \"reason\": \"A mechanical word consists of successive floor increments at fixed slope and intercept. More than 58% of dates have distinct small-state windows at the stated scales. Weighted counts of these windows and their limited reference patterns give the rates. Distances to external mechanical words are different from distances to rotations of the orbit itself.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-windows.html\",\n    \"locator\": \"Opening table and §§1–6\",\n    \"statement\": \"Windows reports that N≥2^21177 consecutive distinct odd states each at least M with 2^71≤M≤2^42362 require over 4,367 visits per million above 4M and over 20 per million above 5.11M. More than 10.3 visits per million above 5.11M can be selected with gaps of at least 35,646 odd steps.\",\n    \"reason\": \"A phase selection yields disjoint paired windows. The proposed finite count bounds failed windows using a four-piece Fourier inequality and integer restrictions on the two middle pieces. The archive reports agreement of two implementations. The spacing on a linear stretch does not imply the same wraparound gap.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-windows.html\",\n    \"locator\": \"§1, Application to the cycle search, superseding Rotation §6\",\n    \"statement\": \"Windows reports that all 22 high-cycle candidates satisfy the long-window conditions when M denotes the least odd state. Thus two consecutive lift levels cannot cover a cycle, including h=1. The earlier conditional range 3.5% to 14% for the fraction of threes under this hypothesis no longer describes a surviving case.\",\n    \"reason\": \"The hQ odd count exceeds 2^21177 and the product formula gives M<Q/(3δ)<2^42362 for δ=P ln2−Q ln3. Two lift levels imply all odd values are below 4M by the rank-order estimate, contradicting the high visits. Words using more levels can still pass this test.\"\n  },\n  {\n    \"file\": \"work/counterexample/content/argument.md\",\n    \"locator\": \"Claim and §§1–4\",\n    \"statement\": \"Content proposes that for the fixed pair in pair.json and 1≤h≤22, no positive integer cycle with hQ odd steps and hP halvings has rank polynomial C=Σ c_j X^(Q−1−j) equal to an integer times a product of cyclotomic polynomials, even allowing repetitions. Here c_j sums 2^v_i over Pi≡j mod Q, with v_i the nonnegative lifts of Rotation §1.\",\n    \"reason\": \"This removes the earlier content restriction. A short rotation towards an edge bounds the normalized coefficients. Covering all lift levels by the possible binary carries forces log₂ gcd(c_j)<Q/10. The cyclotomic resultant then cannot pay the required denominator.\"\n  },\n  {\n    \"file\": \"work/world/continuation/counter/proof.md\",\n    \"locator\": \"§§1–4, (2)–(7), with the three cases stated in report.md\",\n    \"statement\": \"The archived continuation extends the 22-pair rank-polynomial exclusion. Write C/g=FE for positive content g, cyclotomic product F and nonconstant integer E of degree d and multiplicative Mahler measure ≤2^B, integer B≥1. It proposes exclusion if 20B(d+c)≤Q, with c=80 generally, 4 if either edge coefficient of E is ±1, or 0 for h=1.\",\n    \"reason\": \"With α^Q=2 and α^P=3 modulo 2^P−3^Q, a short binomial relation bounds the cost of E. Separate content and cyclotomic bounds keep the combined size below the denominator. The test only uses the specified count pairs, without assuming the earlier height floor. It leaves large exceptional factors open.\"\n  }\n]\n",
+      "early/claims.json": "[\n  {\n    \"file\": \"outputs/Collatz-order.html\",\n    \"locator\": \"§§1–3, (1)\",\n    \"statement\": \"Order proposes that an odd Collatz cycle of least odd period u, total halvings K and odd minimum M has at least gcd(K,u)−1 distinct odd visits at or above 9M+2. No verification floor or width restriction enters.\",\n    \"reason\": \"The folded rank rotation has d=gcd(K,u) components. Reversal edges with a common larger endpoint have mutually adjacent smaller endpoints. At least d−1 distinct upper endpoints must connect the components. Each supplies a distinct high state, either itself or a successor. For d=1 the count is vacuous.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-order.html\",\n    \"locator\": \"§3, (2), and §§4–7, (3), (10)\",\n    \"statement\": \"Order proposes the following refinements for odd minimum M, maximum B, least odd period u, total halvings K and d=gcd(K,u)≥2. For B<12M the excess B−9M−2 is at least 108(d−2). For B≤9.09M the proposed lower bound is 9·10^12(d−2), and also (17/3)((d−1)/3)^(500/369) when d≥3.\",\n    \"reason\": \"Below 12M, each reversal has form (x,8x+1) with x congruent to 11 modulo 12 and a distinct visit at 9x+2. The narrower interval uses a finite backward and forward separation test and a separate count of exponent words. These stronger calculations were not rerun here.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-order.html\",\n    \"locator\": \"§3, An exact condition even when the period counts are coprime\",\n    \"statement\": \"For odd cycle maximum B<24M+5 with odd minimum M, Order identifies the reversals as disjoint pairs (x,8x+1) or (x,16x+1) of cycle states. Drawing the r pairs as chords in cyclic time, the archive gives gcd(K,u)=1+r−rank over F₂ of their alternation matrix, where K counts halvings in u least odd steps.\",\n    \"reason\": \"The only other possible partner 16x+3 has odd successor 24x+5 above the maximum. Labeling cycles of the uncorrected rank rotation over F₂ gives one free initial label and one variable for each chord, constrained by interlacing. The matrix has zero diagonal.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-drift.html\",\n    \"locator\": \"§§1–2, (2)–(3)\",\n    \"statement\": \"Drift proposes a crossing for every odd time offset h=1,…,N−1 on a nontrivial positive cycle of least odd period N, even when total halvings K are coprime to N. At some date t, if a counts halvings in the next h odd steps, r=2^((hK−Na)/N) satisfies 0<x_(t+h)−r x_t<(r−1)/3.\",\n    \"reason\": \"The cumulative centered logarithmic excesses are distinct. Their cyclic differences at offset h sum to zero. A change from positive to negative gives both strict inequalities by using the next odd step. This order differs from sorting by folded values.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-drift.html\",\n    \"locator\": \"§§1, 3–6, 8, (1)\",\n    \"statement\": \"Drift proposes that for a nontrivial positive cycle of least odd period N, ε(x)=log₂(1+1/(3x)), δ the mean ε and D_t=Σ_{i<t}(ε(x_i)/δ−1), each real interval I captures O((1+|I|)N^(1−1/15000)) of the N dates. The range is at least a constant times N^(1/15000).\",\n    \"reason\": \"The argument limits dates capable of paying for a return to a thin band, then counts rounded exponential samples using a binary restriction and a logarithmic separation estimate. It is asymptotic and gives no calendar of exceptional dates at a fixed offset.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-drift.html\",\n    \"locator\": \"§9, (8)\",\n    \"statement\": \"Drift proposes that on a nontrivial positive cycle of least odd period N the ranks of D_t=Σ_{i<t}(ε(x_i)/δ−1) and the ranks of the fractional parts of log₂ x_t intersect on any two rank intervals I,J in |I||J|/N+O(N^(1−1/97500)) dates. Here ε(x)=log₂(1+1/(3x)) and δ is its mean.\",\n    \"reason\": \"A downward crossing of a level must begin within one unit. The thin-band bound limits the number of runs of membership in I. On each short run a rotation discrepancy estimate controls the second rank. This is a deterministic marginal count, with no assertion of probabilistic independence.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-spacing.html\",\n    \"locator\": \"§§1, 3–7, (1)\",\n    \"statement\": \"Spacing proposes that for fixed c<4, sufficiently long least odd cycles of period u and minimum M≤q^3.00001 have at least a positive constant times log u odd visits above cM separated pairwise by at least u^0.0034 odd steps in circular time. Here q is the reduced denominator of total halvings divided by u.\",\n    \"reason\": \"Averaging several comparison coefficients permits shifting losses to a common center. The separated selection strengthens an earlier count that allowed a single cluster. The additional condition on M is essential to this version.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-beyond-four.html\",\n    \"locator\": \"Opening bound, §§1–6\",\n    \"statement\": \"Assuming convergence of every positive integer below 2^71 as cited there, Beyond Four proposes B>4.000000256M for any nontrivial positive odd cycle with least odd period u≤2^1000000 or odd minimum M≤2^2190460, where B denotes the largest odd state.\",\n    \"reason\": \"Fold the values into one interval, bound exceptions to convexity, count gaps backward and compare the resulting size constraint with continued-fraction certificates. The historical estimate extends beyond the period cap 2^100000 of later stronger width estimates. Its large finite certificates were not rerun here.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-switches.html\",\n    \"locator\": \"§§1–3, 5, Overlap criterion\",\n    \"statement\": \"Switches reports that under its common branch and folding assumptions, tests indexed by a finite set I using offsets (2i−9,2i+9,2i−8,2i+8) can all lose strict sign at a crossing precisely when the graph on I joining differences 8 and 9 is bipartite. Thus any 16 of 17 consecutive translates can do so, while all 17 cannot.\",\n    \"reason\": \"The test is W₂+W₃−W₁−W₄ on the report’s rescaled columns. Sharing a column forces opposite signs. A coloring supplies matching height assignments and backward congruences lift them to finite positive odd paths. The paths need not close into one cycle.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-aligned.html\",\n    \"locator\": \"§§1–5, Counting starts in one cycle\",\n    \"statement\": \"Aligned proposes at most 64Mg²/(u·3^(L−1)) starting ranks for an uninterrupted run of simultaneous sign loss at every crossing of five adjacent translated tests in a sufficiently long least odd cycle with minimum M and odd maximum below 4M. The sorted stride satisfies 0<22g<u, the time span is at least L odd steps and the block stays unsplit by the fold.\",\n    \"reason\": \"The scope is the §1 branch schedule with successive gaps 5 or 7, starting and ending with 5 and no successive sevens. The test compares the outer pair two steps earlier. Two weighted second differences must pay at least 3^(L−1)/4 against a total budget ≤4Mg²/u per shift. The argument does not force any such run.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-restarts.html\",\n    \"locator\": \"§§1–4, especially §3 and the final pair in farey.json\",\n    \"statement\": \"Restarts proposes that if every state plus one is at least 2^42357 and the least ordinary period is at most 2^21183, it must be h(P+Q) with h=1,…,22 for the fixed coprime pair in work/counterexample/content/pair.json. Odd steps number hQ and halvings number hP. The first candidate exceeds 2^21178 ordinary steps.\",\n    \"reason\": \"With R=2^21177, the reported enclosures include 1.123<Q/R<1.124 and 2.904<(P+Q)/R<2.905. The cycle product makes the absolute integer determinant times ln 2 smaller than ln 2. This is a necessary list in a restricted region, with no existence assertion and no restriction on longer periods.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§1, (2)–(4)\",\n    \"statement\": \"Rotation records an exact integer closure criterion for any positive division counts a_i on hQ odd departures of total hP for the candidate pair. With T_i the prefix sum before i and A=Σ 3^(hQ−1−i)2^T_i, closure is equivalent to (2^(hP)−3^(hQ)) dividing A. Divisibility by 2^P−3^Q alone is only necessary in general when h>1.\",\n    \"reason\": \"The initial state is forced by the affine recurrence. Every rotated denominator divides both the odd full denominator and a power of two if the initial state is integral. Positive odd numerators force the prescribed counts. Least period and height still need separate tests.\"\n  },\n  {\n    \"file\": \"work/world/continuation/counter/report.md\",\n    \"locator\": \"Fixed-seed control\",\n    \"statement\": \"The archived counterexample to sufficiency of the reduced denominator uses (P,Q)=(5,3), h=2 and halving counts (1,1,1,1,1,5). Its numerator 665 is divisible by 5 but has remainder 75 modulo 295. The periodic state is 133/59. Positive integer 1599 follows one copy of the word.\",\n    \"reason\": \"Here 2^5−3^3=5 and 2^10−3^6=295. Agreement on a finite prefix does not realize the periodic rational solution. This control uses a small pair outside the 22 candidates.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§2, Numerical scale and the order of the columns\",\n    \"statement\": \"For each of the 22 high-cycle candidates with least odd period hQ and hP halvings, Rotation defines lifts v_i by subtracting floor(iP/Q) from cumulative halvings and shifting the minimum to zero. When h≥2 some column i modulo Q has lift spread at least three, and two odd states in it have ratio at least 8 exp(−hδ), δ=P ln2−Q ln3.\",\n    \"reason\": \"Subtract column minima and multiply each odd state by two raised to its reduced lift. If all lifts were at most two, the resulting Q-step map on a column would be nondecreasing. An increasing permutation of distinct values cannot be a single h-cycle for h≥2. Order independently supplies the stronger global peak bound 9M+2 for common divisors.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§3, (6)–(7)\",\n    \"statement\": \"Rotation reports that for the fixed 22 candidate count pairs, set v_i to cumulative halvings minus floor(iP/Q), translated to minimum zero, and c_j=Σ_{Pi≡j mod Q}2^v_i. The rank list (c_j) has no proper cyclic period and cannot be constant on each of k equal consecutive blocks from rank zero for k dividing Q with k≤2^10584.\",\n    \"reason\": \"The lifts drop by at most one at each date. Binary carries bound the largest coefficient when there are few distinct values. Periodicity forces constancy. Equal blocks lead to a nonzero resultant with X^k−2 too small to contain 2^P−3^Q.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-rotation.html\",\n    \"locator\": \"§§4–5, (8)\",\n    \"statement\": \"Under the 22 candidates’ minimum-plus-one floor 2^42357 and ordinary period cap 2^21183, Rotation proposes disagreement above 9% between actual halving counts and every mechanical word of slope P/Q. More than 5% of odd dates have count 1 instead of 2. Shortcut parity differs from each mechanical word of slope Q/P on more than 6.3% of its dates.\",\n    \"reason\": \"A mechanical word consists of successive floor increments at fixed slope and intercept. More than 58% of dates have distinct small-state windows at the stated scales. Weighted counts of these windows and their limited reference patterns give the rates. Distances to external mechanical words are different from distances to rotations of the orbit itself.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-windows.html\",\n    \"locator\": \"Opening table and §§1–6\",\n    \"statement\": \"Windows reports that N≥2^21177 consecutive distinct odd states each at least M with 2^71≤M≤2^42362 require over 4,367 visits per million above 4M and over 20 per million above 5.11M. More than 10.3 visits per million above 5.11M can be selected with gaps of at least 35,646 odd steps.\",\n    \"reason\": \"A phase selection yields disjoint paired windows. The proposed finite count bounds failed windows using a four-piece Fourier inequality and integer restrictions on the two middle pieces. The archive reports agreement of two implementations. The spacing on a linear stretch does not imply the same wraparound gap.\"\n  },\n  {\n    \"file\": \"outputs/Collatz-windows.html\",\n    \"locator\": \"§1, Application to the cycle search, superseding Rotation §6\",\n    \"statement\": \"Windows reports that all 22 high-cycle candidates satisfy the long-window conditions when M denotes the least odd state. Thus two consecutive lift levels cannot cover a cycle, including h=1. The earlier conditional range 3.5% to 14% for the fraction of threes under this hypothesis no longer describes a surviving case.\",\n    \"reason\": \"The hQ odd count exceeds 2^21177 and the product formula gives M<Q/(3δ)<2^42362 for δ=P ln2−Q ln3. Two lift levels imply all odd values are below 4M by the rank-order estimate, contradicting the high visits. Words using more levels can still pass this test.\"\n  },\n  {\n    \"file\": \"work/counterexample/content/argument.md\",\n    \"locator\": \"Claim and §§1–4\",\n    \"statement\": \"Content proposes that for the fixed pair in pair.json and 1≤h≤22, no positive integer cycle with hQ odd steps and hP halvings has rank polynomial C=Σ c_j X^(Q−1−j) equal to an integer times a product of cyclotomic polynomials, even allowing repetitions. Here c_j sums 2^v_i over Pi≡j mod Q, with v_i the nonnegative lifts of Rotation §1.\",\n    \"reason\": \"This removes the earlier content restriction. A short rotation towards an edge bounds the normalized coefficients. Covering all lift levels by the possible binary carries forces log₂ gcd(c_j)<Q/10. The cyclotomic resultant then cannot pay the required denominator.\"\n  },\n  {\n    \"file\": \"work/world/continuation/counter/proof.md\",\n    \"locator\": \"§§1–4, (2)–(7), with the three cases stated in report.md\",\n    \"statement\": \"The archived continuation extends the 22-pair rank-polynomial exclusion. Write C/g=FE for positive content g, cyclotomic product F and nonconstant integer E of degree d and multiplicative Mahler measure ≤2^B, integer B≥1. It proposes exclusion if 20B(d+c)≤Q, with c=80 generally, 4 if either edge coefficient of E is ±1, or 0 for h=1.\",\n    \"reason\": \"With α^Q=2 and α^P=3 modulo 2^P−3^Q, a short binomial relation bounds the cost of E. Separate content and cyclotomic bounds keep the combined size below the denominator. The test only uses the specified count pairs, without assuming the earlier height floor. It leaves large exceptional factors open.\"\n  }\n]\n",
       "early/pair.json": "{\n  \"H\": 42357,\n  \"r\": 21177,\n  \"p\": \"0x38fbc63d91ac650f55fb1ccba0a1f394b9f81792971239f454580ecb4792e92c36902e31e58c5a37255c8f12e7c9edf22f34c10c1f6f75f9bf7fb86d7cf587cd7e8dc1611ceb627efdb021e31cf57b1866b07438d10dd33301b730754cba6e4051aa25bee3f2cdf6354c01f33b3ad28aa953a325bce649b6012c24782dc3e38ea9e401d7b141df8bbd7f431027c6eca82bc069835c30ce80a3cc1f9847c24928b6dd20c18ef232d8da097023264d75537386f1a500ed67e8a988cfd59c3503c96ac5e75985940590b5331b8f391e65850147a29b38f32cc9b1096f478cb8088550ecf2250eb2bcaa07193a3b31c9463a08e159046efd4fdc2bca0afc1494594d5ccf22a872e103a822c92a7b2277b22ae86f22198df85793af15ec30c1dfd6fbec38d56db514f4d5a620adbc00457cb244835afe1c5b6ebc80a77fe3a1c8e0f5fb785e0aed2db550b35e10e06ffefc148aeb764988cb4abff2b5bfa8ba034d59e1834aa076897a843ddbd957968c13b7b39a07770d31c21ce043f38f7403281d01a11b8ea4d9bf1056a61c07cc6260852700ed803c758b3bb3b559b24a685e49a85661cfca8ef01843400a3beb648a47c04063f6becb06b48f0d4955fdba42501a7b2d22bd93af15259ef1f3a8ef92b9c85ff117f3888aad3445ed18e97c935f5963d23b884d1a859c2f00ade5854d7a8833faa31a4cafcfab07170e40dfcce6f5995e5b8919850d0ff3cb88ced90c01e58d63a9bb1f9b396a38c5006ddebf3f0589e549df0c635d86fbd26ec0ff37cc6e9b9042200250f72006c2dd6102c1e966ae30ab02f44bf04872ee8da700ab1ef4f343617ee573abb023d92e95eea459c23b5402d871869e7f3e958f4b15b7b3fa1ad70b30b27b68063266bfe666eb5df8eecdfb1c149158ab5a5ee78cff6d1b76e532864121f4d1da1ce6afb6583f382bb15eec98c613fc37bad4d7db90b698bb94ff3969760c9e041c42b0febd2ea64af74833c93c5f348322422883bff71d9de64022b312f166dca474730303366d173bcffbe01aaad3a8a19b4d5c3621527d3aa4220ea59303e6cb589ed0e11d89e25cb36e2ce8c209caa893c42c3a488e336ae9dc2ab85c7f61dedcb57e0dee38403bd56ef70fc133c80ccf64ede7560c49302125c5651537b0f2e5c4c5acb751b5a92caff3ada71347eb4ca8a66eab4cd95b3875ebc7fe2a6eaf216c82c9bd3f5146f2f0f1da0e29a5b3d0f9e0da8a0ab5afd83e6db63c3823368dba12d07bf57154380957b3a42c915de0d1cbf71c998c06c13a0776c704e81b26e66e82a7d00e0c303a7aead7d759cba9fc4f4a78399e89a2aee4b2ca90c63c4793fe77f39c56ac3f1b8468acbea3e47af079d0ee741a46bf50ed13fd19ca281715a54004ca5cd6af53eb9f022ae4f51f93149d86e556542bfc3118c60ccdbf8e96cea3bb2b303ec4b13e6ed734e4fb57d6cba7b7b023359fb941a1b99c7025f02e65dddd9a4a59578511fb80908e5cbe2206ed1f5009d8602b2e315b2ab3b834c00f57ec2b1241d9ea51a1541ce9a96a6a8a5e228cf4ef2ad0e65ea492dda9750952795f27444c0a33eff1aa10345d87f720e5bae0db246b94948c1e2948e8d5bab745463687ab78518318c41f49b4583187fc47161bb3e6415a09d34036cee91f71fbc3f44c4d4f0ce63c3dcf87f3aa2aac7876a5008c598218f0d77d714cf3c19ac8da841b6fe91269008cd70aa6a5f4a1969aad83e52dfb4eaa19c0c8ced4a2750df37ed7d19269d1eeda9d5f6110b49c692026b8b8de683fd0c7faacab223999ce8bd4f4402760a66a028cc4255868551549a4afcb841bcfd941e7452520682004d90416dc88a1f04608b5d105b0370ee610c7febf80c18c6dcc01f99b9aaf5a7e465b581674cc4073a1f4ad9cfeba5ed8758de7b9f5b4278ae0c7541429f52f40032ab04a3bc425ccb4bde13154dc78c9df6e3a95cb7aabdee99ebcb53e83d8114b5dc859e74f63576a8e2c6feaf2c7244352f08c651afa8d42080fcbf553074383d4b2ffa8f9cc743cf0874836dafe7bbffe8f35f420414b716e7a532f051c4227e0b487ec3372eb1e089e752b297d8741b4c6999cc899cf5a417e7cea5c4b7e9b4f3736a669347e9a651b4a639fd377b7d226468a77a974cc6538c761bb55b5a0367812c8f5ef0631c99483bc3146037f8e21c14b086fe3f29a9692def3fe15ce46e44aa53953c99a0b04e7f92d9c4b6d70815de4a9fa0ffe2e318f9b3027dbfee9fe0f97dabb8f727aa3d8277af7dab06a2bf88bcdb40032cd9c575c6caa83226a4998216232d497880cd48d86def4b69bdbfc99bdcfe7ba8828723641d4974da314680491e06bb2c4bfa9431e6f14c791381c340aa212e7f7f61f611aed14c7d4eb932b7fc1280f2fc0b70a2c8a91b73d29c9964679d3cababd8e35d3061d25b5ce457c2f2736e54cd7957c09d51638777bea4efe2953a8bc05ecd0451628cf758536f5ea4b958cfa4979313e1903119a57f6473565bb5e3226c36e22e0bfa80bc94e961a4fa7f0ebbfa8302f1334cf4406e243a936ebc580abbf4e02e104bc27af56aded7be3261abea88721d54ce954bfc8fc377341ddc9c433766b6b872426f4c84b4dfc81c8fd93638e8447928cf25ad34f2576977f3c06e7ecec0398911b208f103fa6f8727016257a186e684b8e7f226601a1f604c0edb59edaadc103543fcfd4085756f0ac2241d67225e2b401f17f8f812aeb3803ce879d72962140e02ef0b74b51fc385f4b541d8b66318e805c26cd08b0d1be7a2d61f2d5c3bdf015ae65dea19b7176df35d78363ed2f1c0643116938b28e1ef10993fc56c20ddae79d24ff3d4b2f2d679fc437825a3b5ba996ed2fdad97cd33a8c21b0e4abeb1c3123475f2770d9acee32cf9121cf6d9ccb695a30fcd6a1b21d787453cdda056bc963e197f59be9bb3235387411dd7524c3338d8b3f2f6fba5a3ded0487bc35bb061563170de9671a96af5d478321a5ac998cbbb8705b482ff8e57575dba65e48e265052efdf7402c03f7c340c18020c123e03fc4f6852b729b91ac12008986863ca9a13e6fe5f7d0982dab94fee9d5eb695f4f8d59d6d4c5381ca0c92c41a789a4e8db345bf97eb20a37b6506c43c1d79befb3e6df9d647b97faf770d1999fa68a188e1083e14293c99155ae6663129971e6d754219074669678d4487705b4c2cc80197aa4d504b9b0a922f488f2b8399e9cfd71e4eff57729224724be5371d05471723afa1faae952605dde608e46d3bb4f3e6eef08f02bfecc08fb5042f14d37ccce98b04069a828ee96242447e03fc48a079101ba77d0035e9920311bf0cdcfe1e09e95c82a0aea8ae9eb089771f90da872c0276045e97e210b2f58143894fbabacf7b8ae4c42ed2cd42d642249f9ec7c3f44d10d4375eca43e93c277995759da05c2d6aa7d4949e95b9f4b41e5774ea1b1e96e62f900a43dbf0318313ee7d3f685ec8f9b754099d8301414cfe1926c5a1a844cdaa572018d5189f9f3e4d63e7f10f8417b1f117443364e90121b2f1370761d59497e26ad07d394ccb6f189905b12db8362044b79b0e776fa07e1856e61e4bfd9d62cec658bc8f0b0b1106375a7ff3eeeaeca1d8139823ada554ab0e5b4f4e2713c5bbdfb59a4b6babc9788b29b3245df671ac6f76ca6627e4b0455fbdc55f526429b5e469910587d2f8fb29e8232eafd553075267ef128cfd1d6322159a457da72fbafd\",\n  \"q\": \"0x23f3dc6378be89a5aa6f188b958023fc228cb33b1714ea0e8b5947f1663f910ac2bb53137f1f8a9377d39f048202f28291f6b4013b03b0af5aa91b0ffb627edf966becf318ef97d48e5ded0dfc2223880958c755ab2c755fca8791dcc57aee81a269657ab2c0f1ae9bf9ff34f745cda3386f00d1c3de3a1100d6eaf102d7e84eea155c0e8ab2b57d3d639ca96efd91c8275f682de611ea5bf76eddaea0eb18690b7d89ab8138a7d554f480f632388922c740736ea1101049fb63297eaf042f943fde02ad45398896073df514920d892a5598b24cb644c994739d520bce7c35f4a90bc6f168e2a73915e363e2c6e11a29326f2d4fbf52be44f9dc1b0482f7f12c0d448bdd2a6e7a4598e68da432a174157148a62070d27313c55b6fd4ea33a3bb974ac15fb4fe2a5e089ef653a968955c268161fbd234caab11a690bcb9a0d66e9fb6e8cf5efb55e5da104a656149962eaac6df4d87fc1f37a51b0b4106774f172a38bba583f2bf126086f9f9132fbfad1883572b43ea5156389d1fc23263ce646029768b53343a863c0b8a75bb07e0cffe79757c09528ca239ad217d3d38ffec43e40edfefc84bc43893c655a33325c909b5c250ecfc251a7d332203c74332ff51e6a3a3c07886e7e32d3c0b08a3ad3ef1aefec4e3b0d3df8860859a83150e6d812e176de4cb22ac434b4116207cfe7d168cbab1989fb77e8ac838472c2184a99ef23340aea6de2e5c4c344a3932d7033336d06a4dd25b295ab70767ad5144bb15ef7bf1742a2a8ff93a81d55544b135a27dd2bcc704ecb79b98e0852ca6f30a22d921437c286c6afc22381a7b268e5f3b1b40d201db73b2a197dda749c37b28332352b7ad884efeb9fb48f46df8fbbb82ca75a568f4c70c42224cdae713ae9a84db4f5c83ec004c7331f7c63e308c7c661b06dac20f13af2efdc4dd507ce3066024e426673eb607aa06c8c9f51f57a37c6045b65da2bc3bfe81d1f2625a97035d7e2066b157d4a99b9fbe2a64848d3bb62546942cbd7a4f5e9d0bf15998f47412d5a27b635669fb56f2cad907767502150b546ad3494083f0fc206ecad8766b5cc426cc42eda5a84446d0ad26b67d8d238d4421c5b51b7ac59ea5d7627dcd02f51252ad057421106d73e979961a719ea2a516c97db420c3e1e9122b7835e9743358d923d0ad468dfc691bb95a6b6fffe0456d8df26efa8154beef8f463bbc528574f2085992a76e5127a89a609d0628a87b70627b15307930fc088f35ddbcee887194c621e38e7e6f6543607c256940418cca0712ad3b00002dc455587419b54af71cafc79dcc8c03b6db970ba7f145d0070ecd6f1e8930e4c63392078bcb29d8f4aa675d94277501cc03b2e09da8c560597f3e5338ce98e39283ef8768a7b4a09de466e9ba8b5e3548a22156af9864b63b380a63b98ec7ac3ac17de68074706dc29f69deb4012430f69890414a8dde5821925a705f36a754be6c891d5551b698187a329fcd3bee5beaefd9cb15a3fa98db546336a1d41553f07b095f82cb20a0d5aa02f1bfe4945fe4c182035049f908cc0ae8746ba3e0faa86e3e261c1443eda99a5127dc3ed4f60d9c16fa744db4ecc5001cf570821eebdff4a2fbb2c25afaae15b2584b639fad45bb8dac6ec20d24abb846ec0f20033bcb9b0b304dc0e5b5d0e59a56d9bc45296bfb1de1679f2985593e42b0d2f5e1ded2dc915101ec2a590a487c920cf93af6d9a2109b2fa9b4387779ec5e599c46cd2b502904e9cafd2afeb42a130a1958c23849c689ea78cc25f267fca960593013a90714a22b35944e59a79b3aeb6461364759b3dbe1d84cc7ecb712cd5d7077dc72ae69a9f0b9c0b4235e480e64800806a649452724d553709da5438710365d2ca5e1fa5e53a2d958ea8f1c22839e9d98f644918248474c6721c1a846d672ae2c9aed46b620a6e060c7b654578a66caa1685b0cbd5a31278064223c4e4fa0d7f5a70621d4242df8ee6982b460a6bc0b74510dd93ef4fd6a6ceb3481bb477689ac24ec5c2c2f135f8a7563b0ca0ffee95ebbba9b96eedca63a10dbdc65f3dc85f4a136124a23d3e4f1abcb89dfceb403c791084b2e5336da31e26184f4b4a8b306bfabd14734dafb1f3f0882f072ea418b6b011c0d93eb2c77f149e162f90153479b6dc95f85a7af8ae13fcebb198c7f0809340230a17b6025102a394fbafa981d0b8cc211577ca6aba9e792769e61050827c74063ce5f9b7a00f39e24ffeeb707b9c2758ef10f3d027a682a9bf69a0d6045ee307807a290f56899e0cf56cb974c1a4b6c1b83994862ae5186eefdd314ee55f9325a6394175886b8c6112e4e2f13958614ac77b76585b64b46f948553c30ba1c5bc0b16a4a00c4dc2e44393eb2d02b6c3e0f3718cfddf37feb03f8db0532b982452a48a8e3ca9f00cf07865e60c893b8770a59316875ce409a6350f9b81e61f97659cf31e186c2509685ca6ba1ffc501e6e4e9ff44b573345a6b1a24b5017bc8d9a4e239b7ddbd62192285449ded8089517d7589ddd9a2de971a478a8cde6f58fe29e21e3b65283a38fc6362af9b21490349779d34e7abb7ec323780769624eba3aceb1fd6e4d29b76ea5152274716fa26bc0613fa898aac14f72052eb262efef5eab7cbd2884a967441851f4609f35d4ee2aa59acf047b67c7de9e0ff363c7463485e9334907f20366f634f8fd6a9866fe5849dc88be8cfea4fd0cd5673a0443e730472241b7cb6914e1868180b3c7a2b09a3f50eaa5d7fe01f4e54cce86afe34743c0f4144373becda72b59420bacd36f0f1c6f51946db37d2045b80e2e5ddc30012013d243e17d0f9b70828679c9462d24089c625a8e007a4c58ab98a93673911dde5779f45a0d400e3c08c5a2fe65a750465b8d5ea192f828f51d453f440b77d5aa04c2bea38366cf61040294cd31783d03890050bd961d4182c334cc67e3d769686172f0a9bc6308ac1ccd539a12bc25e299cd7065ae7dfb5e63615debc0d48d29c36af38d7b4eadcb13f064e8a8bbd37d69050f735507f869f7e72fd3bdda5894f81e664910f38308eeecf2b1874c99ddb57f947c7ac7184e580e173f1a8b71f192a946f47dd05d3e4261ffb665a67d60340cfbb1ac320024d4d48e8f04f0cf15afd7cc33edd42c36bacc2d15daefff662e0a8a0513d67365a909f2d0cbcd08e21c7c1a7bd4f174785ba2045ccb3910674a9418b695f6aa3252a11bfd42de8d8b2652a80d573a83577e45a127cff6aa47b4a237376175f143626c44b8c8c7bdf08aa1d7eee115a65f798c124ee857176d2ea0a28d7434000c86ceeabd179fb9e969037360fe9823e5e6cc77b614a56952d97c597f940c86e80301b95dceb0ffb0494db547411ac76f0fbc337a25dab9afa7beb335ac7a5b611303e6b4ba74151606edb54c51d0d19375bb60b95f792ffd76c0bf1472527781e8c255623d69c7fdacc9ad4e39faa6d9e6a975847fa12e45e474070eb820fdbfd237d0cb12727af6428edc048e92721728551cf255ef02eb5cd32935e1aa990ffc06c0424067f68a51b62dab6c6640fe407e723f89d9d9ce84af8eb104ffcc66ef59d1d7e6199e8a57ad49310f70d142bc5d657e1c119ecf5494a78418773b78182df89670fdae60a91a17f888ebb1098695bcdea4571f4ac5b4287c667539a18f36e66f5b324689204f6bf568409e1ac71d800a5d7c96e2182996109cb12d1700cf521cb3599be48b9dad3fc3dbac945b\"\n}\n",
       "early/scope.md": "# Early cycle records\n\nThe 20 entries in claims.json describe prior proposals. I read the relevant proof passages and checked attribution and scope against the archive and the model at 11105da. This was an evidence review, without rerunning the large calculations. The old odd period u corresponds to the current Q. In the 22-case series only, the capital P,Q in the references denote the fixed coprime pair, so actual odd period and shortcut length are hQ and hP.\n\nThe rotation/pair.json member in outputs/Collatz-windows-replay.zip equals work/counterexample/content/pair.json byte for byte. Its SHA256 is 57b29a32be59648442d8d497f9feeb79d0f353afb7418881ee781ce98a6ae23f.\n\nI omitted trajectory-only reports, narrower intermediate bounds displaced by later ones, detailed finite transition tables and secondary consequences. In particular, spacing subsumes earlier clustered counts at its stated minimum assumption. Beyond Four has a longer effective cutoff than several later, numerically stronger width statements. The 22-case two-level scenario in Rotation §6 is excluded by Windows §1. The conditional content argument in Rotation §3 was strengthened by Content and then extended to small exceptional factors in the continuation. A separate high-degree temporal-support test remains in work/world/continuation/counter/arc.md. None of these exclusions removes a full candidate length for arbitrary words.\n",
       "finite-cross.out": "23081051507512240943 52014097885392711410 126878921676 254922177892620967 4119740611411616377\nsecond grid passed\n",
