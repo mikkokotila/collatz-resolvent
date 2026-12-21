@@ -1,0 +1,44 @@
+id: C-186b864b71db52f3bffa967825e905d7
+statement: At L=100000, h=307, d=486 and G_1=3/2, the growth upper bound passes while
+  replacing (3+1/L)^h by 3^h rejects. Counts genuinely differ at 512 and 1024.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-857d8239f1605ca6b51be75b4d4bf4bf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Continuation on the intersection from 23 shortcuts with p=1,3,5. Compare the
+        same 19683·2^d blocks. Opposite-direction counts share the initial masks,
+        and numerical checks are separate from formal theorem proofs.
+    observed: {}
+  outcome:
+    name: Failure of the raw-gain substitution
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At L=100000, h=307, d=486 and G_1=3/2, the growth upper bound passes while
+        replacing (3+1/L)^h by 3^h rejects. Counts genuinely differ at 512 and 1024.
+  provenance:
+    evidence_ids:
+    - E-857d8239f1605ca6b51be75b4d4bf4bf
+    source_ids:
+    - S-811b612bb19a54c68c42a251880fce88
+    - S-6a87bc03deeb5d04ba44a3cccff7c38f
+    - S-53946d91f1755c159b995f3a95203ecb
+    derivation:
+      kind: calculated
+      method: Failure of the raw-gain substitution
+      inputs:
+      - Continuation on the intersection from 23 shortcuts with p=1,3,5. Compare the
+        same 19683·2^d blocks. Opposite-direction counts share the initial masks,
+        and numerical checks are separate from formal theorem proofs.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

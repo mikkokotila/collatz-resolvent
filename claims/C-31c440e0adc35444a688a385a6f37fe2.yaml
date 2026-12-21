@@ -1,0 +1,43 @@
+id: C-31c440e0adc35444a688a385a6f37fe2
+statement: The supplied ternary page and weighted test at precision d bound the surviving
+  fraction by (10538/19683)10^(−d) on blocks of size 19683·2^(82d), d positive.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-77b98bdcb06354c5a4670b42641f3281
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+    observed: {}
+  outcome:
+    name: Supplied arbitrary precision
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The supplied ternary page and weighted test at precision d bound the surviving
+        fraction by (10538/19683)10^(−d) on blocks of size 19683·2^(82d), d positive.
+  provenance:
+    evidence_ids:
+    - E-77b98bdcb06354c5a4670b42641f3281
+    source_ids:
+    - S-9474e273646d5c219fd96dfd26ca9d63
+    - S-f55d0ce3e84559478a709e931595e7cb
+    derivation:
+      kind: calculated
+      method: Supplied arbitrary precision
+      inputs:
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

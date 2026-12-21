@@ -1,0 +1,41 @@
+id: C-ee70ab6b02295f208df8dd5a49ee2635
+statement: A gap of 4, 8 or 12 protects every prefix through respectively 21, 41 or
+  57 odd departures. The independent single-path bounds were 16, 32 and 49.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7950976d82305dc98c0798339b773a1a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+    observed: {}
+  outcome:
+    name: Paired odd horizons
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A gap of 4, 8 or 12 protects every prefix through respectively 21, 41
+        or 57 odd departures. The independent single-path bounds were 16, 32 and 49.
+  provenance:
+    evidence_ids:
+    - E-7950976d82305dc98c0798339b773a1a
+    source_ids:
+    - S-d812146d6d3251b8aea8e61c8262fb4e
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Paired odd horizons
+      inputs:
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

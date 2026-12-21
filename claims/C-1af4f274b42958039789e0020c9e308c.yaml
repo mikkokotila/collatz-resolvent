@@ -1,0 +1,43 @@
+id: C-1af4f274b42958039789e0020c9e308c
+statement: Ordinary positive cycles all reach one iff repetition implies reaching
+  one on starts retained by both the binary page and the new ternary tree. All positive
+  weighted precisions may be imposed as well.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e7d5a4dc385f5242af0384bc98805da2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+    observed: {}
+  outcome:
+    name: Ordinary cycle reduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive cycles all reach one iff repetition implies reaching
+        one on starts retained by both the binary page and the new ternary tree. All
+        positive weighted precisions may be imposed as well.
+  provenance:
+    evidence_ids:
+    - E-e7d5a4dc385f5242af0384bc98805da2
+    source_ids:
+    - S-2ea01cc3e4b05e42a96f45b20d8db99b
+    - S-c57f386a1f0e5373bc4ae67edd1d0ac0
+    derivation:
+      kind: calculated
+      method: Ordinary cycle reduction
+      inputs:
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

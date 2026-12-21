@@ -1,0 +1,47 @@
+id: C-5129fbf56b6e546d8c0d6bffb0c9c89a
+statement: Suppose every other eligible source is at least a+d. If A<a+d the entry
+  edge is strict. If EA<a+d it is the only one. Before first repetition all prefixes
+  through s odd inputs are uniquely maximizing whenever C(s)=Σ_{j<s} 2^floor(j log₂3)/3^(j+1)<d.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-153881766af25a2394065d97ffcf681b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - A positive cycle with least shortcut period P and Q odd inputs. Write a for
+        its least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+    observed: {}
+  outcome:
+    name: Early protection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Suppose every other eligible source is at least a+d. If A<a+d the entry
+        edge is strict. If EA<a+d it is the only one. Before first repetition all
+        prefixes through s odd inputs are uniquely maximizing whenever C(s)=Σ_{j<s}
+        2^floor(j log₂3)/3^(j+1)<d.
+  provenance:
+    evidence_ids:
+    - E-153881766af25a2394065d97ffcf681b
+    source_ids:
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Early protection
+      inputs:
+      - A positive cycle with least shortcut period P and Q odd inputs. Write a for
+        its least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

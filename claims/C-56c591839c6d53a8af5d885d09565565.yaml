@@ -1,0 +1,46 @@
+id: C-56c591839c6d53a8af5d885d09565565
+statement: No visitor with at most s odd departures wins on the surviving binary branches.
+  For s+q with 1≤q≤p split at the last s odd departures. The matched suffix starts
+  at z=2^e n+c, e≥0, 2^e+c≥1. For a strict slope improvement the q-odd prefix has
+  length u≤floor(q log₂3)−e.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e6dd075597df5e63b33023844c9cf679
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Binary depth d and extra odd budget p. Test 1≤p≤7 at d=20 and 1≤p≤9 at d=23.
+        Original odd count s. Positive n≥2. Visitors are measured at the endpoint
+        after d steps.
+    observed: {}
+  outcome:
+    name: Complete finite comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No visitor with at most s odd departures wins on the surviving binary
+        branches. For s+q with 1≤q≤p split at the last s odd departures. The matched
+        suffix starts at z=2^e n+c, e≥0, 2^e+c≥1. For a strict slope improvement the
+        q-odd prefix has length u≤floor(q log₂3)−e.
+  provenance:
+    evidence_ids:
+    - E-e6dd075597df5e63b33023844c9cf679
+    source_ids:
+    - S-746b35227e3654bab084cd3c5f742746
+    derivation:
+      kind: calculated
+      method: Complete finite comparison
+      inputs:
+      - Binary depth d and extra odd budget p. Test 1≤p≤7 at d=20 and 1≤p≤9 at d=23.
+        Original odd count s. Positive n≥2. Visitors are measured at the endpoint
+        after d steps.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

@@ -1,0 +1,41 @@
+id: C-b245134bb750542da05e5b22be0b7a74
+statement: The least visitor to 1393112 is 183067. Its 89-step path has 58 odd inputs
+  and normalized correction strictly between 4 and 6.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6bf652ecf6c65dba84358528fa798fcc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+    observed: {}
+  outcome:
+    name: A finite price above four
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The least visitor to 1393112 is 183067. Its 89-step path has 58 odd inputs
+        and normalized correction strictly between 4 and 6.
+  provenance:
+    evidence_ids:
+    - E-6bf652ecf6c65dba84358528fa798fcc
+    source_ids:
+    - S-d812146d6d3251b8aea8e61c8262fb4e
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: A finite price above four
+      inputs:
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

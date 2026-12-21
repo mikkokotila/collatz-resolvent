@@ -1,0 +1,47 @@
+id: C-ab522497a42e5e7bb7a53cb697797269
+statement: Let A be the price of the path from a through e. Every maximizing source
+  before first repetition along that orbit lies in [a,EA] with G=1 at its start. The
+  number of strict cycle edges is at most the number of such eligible basin starts.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-59770bc0f29f5c55a1f2ccc158395e03
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - A positive cycle with least shortcut period P and Q odd inputs. Write a for
+        its least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+    observed: {}
+  outcome:
+    name: All relevant starts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Let A be the price of the path from a through e. Every maximizing source
+        before first repetition along that orbit lies in [a,EA] with G=1 at its start.
+        The number of strict cycle edges is at most the number of such eligible basin
+        starts.
+  provenance:
+    evidence_ids:
+    - E-59770bc0f29f5c55a1f2ccc158395e03
+    source_ids:
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: All relevant starts
+      inputs:
+      - A positive cycle with least shortcut period P and Q odd inputs. Write a for
+        its least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

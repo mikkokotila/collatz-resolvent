@@ -1,0 +1,42 @@
+id: C-ecb3f63996235a64ae84aa47aa6b4f4c
+statement: The Current source and Forge merge samples use different source restrictions
+  or clocks. The earlier unlimited visitor bounds are also distinct from this finite
+  budget.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-40501fe1f5615f5792143ae29c4639be
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Comparison at (d,p)=(20,7) and (23,9) respectively. Hold the endpoint depth
+        and extra odd budget fixed within each comparison.
+    observed: {}
+  outcome:
+    name: Comparison limits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Current source and Forge merge samples use different source restrictions
+        or clocks. The earlier unlimited visitor bounds are also distinct from this
+        finite budget.
+  provenance:
+    evidence_ids:
+    - E-40501fe1f5615f5792143ae29c4639be
+    source_ids:
+    - S-746b35227e3654bab084cd3c5f742746
+    derivation:
+      kind: calculated
+      method: Comparison limits
+      inputs:
+      - Comparison at (d,p)=(20,7) and (23,9) respectively. Hold the endpoint depth
+        and extra odd budget fixed within each comparison.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

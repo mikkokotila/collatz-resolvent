@@ -1,0 +1,40 @@
+id: C-099181b5f96b5391a86d4a1c129ef2b4
+statement: On the starting frontier for n≥100000 the supplied prefix test exactly
+  characterizes no strict drop through each depth up to 1024.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-598978a11aac5041ae24a29053ee44ec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Supplied FrontierStudy.zip with 23 and 9 starting pages. Shortcut depth 23
+        through 1024. Later dates use a growth test with floor 100000.
+    observed: {}
+  outcome:
+    name: No descent equivalence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On the starting frontier for n≥100000 the supplied prefix test exactly
+        characterizes no strict drop through each depth up to 1024.
+  provenance:
+    evidence_ids:
+    - E-598978a11aac5041ae24a29053ee44ec
+    source_ids:
+    - S-3cfd2156940c5053bc3f8ad0d0bb1712
+    derivation:
+      kind: calculated
+      method: No descent equivalence
+      inputs:
+      - Supplied FrontierStudy.zip with 23 and 9 starting pages. Shortcut depth 23
+        through 1024. Later dates use a growth test with floor 100000.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

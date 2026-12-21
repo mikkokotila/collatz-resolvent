@@ -1,0 +1,44 @@
+id: C-88d9604cc32b503facdd0f8fe8d45db5
+statement: PR 45 head a07e992 and its merge have identical trees. All 1156 archive
+  entries checked, 348 reports and corresponding Lean sources reproduced exactly,
+  including one 5n+1 case.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4ff39655c8205ef09efc6b01d0d2cdfc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Source replay of the supplied dependencies archive including both the main
+        map and a separately identified 5n+1 control.
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+    observed: {}
+  outcome:
+    name: Dependency replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 45 head a07e992 and its merge have identical trees. All 1156 archive
+        entries checked, 348 reports and corresponding Lean sources reproduced exactly,
+        including one 5n+1 case.
+  provenance:
+    evidence_ids:
+    - E-4ff39655c8205ef09efc6b01d0d2cdfc
+    source_ids:
+    - S-9474e273646d5c219fd96dfd26ca9d63
+    - S-f55d0ce3e84559478a709e931595e7cb
+    derivation:
+      kind: calculated
+      method: Dependency replay
+      inputs:
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

@@ -1,0 +1,41 @@
+id: C-7eb5613a18b75106857551d505f1fc11
+statement: 151 checked progression rules leave 9880 ternary representatives modulo
+  19683. The first applicable j=0 through 4 remove 9145,436,165,53 and 4 respectively.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a67101e17bbc59738229a3f94b0adad9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+    observed: {}
+  outcome:
+    name: New ternary tree
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 151 checked progression rules leave 9880 ternary representatives modulo
+        19683. The first applicable j=0 through 4 remove 9145,436,165,53 and 4 respectively.
+  provenance:
+    evidence_ids:
+    - E-a67101e17bbc59738229a3f94b0adad9
+    source_ids:
+    - S-2ea01cc3e4b05e42a96f45b20d8db99b
+    - S-c57f386a1f0e5373bc4ae67edd1d0ac0
+    derivation:
+      kind: calculated
+      method: New ternary tree
+      inputs:
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

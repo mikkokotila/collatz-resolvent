@@ -1,0 +1,42 @@
+id: C-0be5e984ee255154a1360680b6bc367e
+statement: The first surviving pairs in this relaxation occur at 22, 42 and 58 odd
+  inputs. For gap four a witness is 16016736251 modulo 2^34 with 22 and 29 odd inputs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1be16cf843ea521984b700bf3abb66da
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+    observed: {}
+  outcome:
+    name: Paired check boundary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first surviving pairs in this relaxation occur at 22, 42 and 58 odd
+        inputs. For gap four a witness is 16016736251 modulo 2^34 with 22 and 29 odd
+        inputs.
+  provenance:
+    evidence_ids:
+    - E-1be16cf843ea521984b700bf3abb66da
+    source_ids:
+    - S-d812146d6d3251b8aea8e61c8262fb4e
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Paired check boundary
+      inputs:
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

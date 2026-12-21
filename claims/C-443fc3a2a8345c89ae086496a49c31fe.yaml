@@ -1,0 +1,44 @@
+id: C-443fc3a2a8345c89ae086496a49c31fe
+statement: If c is the first index attaining L, the cycle has exactly one strict edge
+  iff L_i≥EL for all i<c. That edge ends at c.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-39bfc4f3482c5f028d543eb370f4b52d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - A positive cycle with least shortcut period P and Q odd inputs. Write a for
+        its least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+    observed: {}
+  outcome:
+    name: Single strict edge
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If c is the first index attaining L, the cycle has exactly one strict
+        edge iff L_i≥EL for all i<c. That edge ends at c.
+  provenance:
+    evidence_ids:
+    - E-39bfc4f3482c5f028d543eb370f4b52d
+    source_ids:
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Single strict edge
+      inputs:
+      - A positive cycle with least shortcut period P and Q odd inputs. Write a for
+        its least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

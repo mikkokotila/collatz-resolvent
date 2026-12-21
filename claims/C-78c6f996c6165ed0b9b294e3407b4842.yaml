@@ -1,0 +1,40 @@
+id: C-78c6f996c6165ed0b9b294e3407b4842
+statement: Among t, 2t+1 and 4t+3 the middle agrees with a neighbor on every invariant.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-95e4b6a97ad15f81a73cc9ff8dde7fc1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+    observed: {}
+  outcome:
+    name: Neighboring orbits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among t, 2t+1 and 4t+3 the middle agrees with a neighbor on every invariant.
+  provenance:
+    evidence_ids:
+    - E-95e4b6a97ad15f81a73cc9ff8dde7fc1
+    source_ids:
+    - S-2ea01cc3e4b05e42a96f45b20d8db99b
+    - S-c57f386a1f0e5373bc4ae67edd1d0ac0
+    - S-746b35227e3654bab084cd3c5f742746
+    derivation:
+      kind: calculated
+      method: Neighboring orbits
+      inputs:
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

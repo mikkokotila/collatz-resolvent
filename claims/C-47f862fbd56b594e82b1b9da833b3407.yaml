@@ -1,0 +1,45 @@
+id: C-47f862fbd56b594e82b1b9da833b3407
+statement: After an odd update, exactly 2·3^(p−1) unit residues are sufficient and
+  necessary to preserve all future gain outputs. This also distinguishes survival
+  for arbitrary real initial allowances.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dc796d138cbd5ece9273883e30200aef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - The representation must preserve G_p after every future parity string on the
+        indicated residue domain, p≥1. No claim of minimality for a fixed numerical
+        total or restricted reachability.
+    observed: {}
+  outcome:
+    name: Sharp unit state count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: After an odd update, exactly 2·3^(p−1) unit residues are sufficient and
+        necessary to preserve all future gain outputs. This also distinguishes survival
+        for arbitrary real initial allowances.
+  provenance:
+    evidence_ids:
+    - E-dc796d138cbd5ece9273883e30200aef
+    source_ids:
+    - S-6a87bc03deeb5d04ba44a3cccff7c38f
+    - S-811b612bb19a54c68c42a251880fce88
+    derivation:
+      kind: calculated
+      method: Sharp unit state count
+      inputs:
+      - The representation must preserve G_p after every future parity string on the
+        indicated residue domain, p≥1. No claim of minimality for a fixed numerical
+        total or restricted reachability.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

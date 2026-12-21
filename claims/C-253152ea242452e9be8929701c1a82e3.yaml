@@ -1,0 +1,46 @@
+id: C-253152ea242452e9be8929701c1a82e3
+statement: The five-trit register needs at most 162 unit residues per height. The
+  initial histogram has 640 occupied height-residue pairs. With one or three trits
+  it has 17 or 106 respectively.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ed030ef7f9f458db8869788e6b00754f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Continuation on the intersection from 23 shortcuts with p=1,3,5. Compare the
+        same 19683·2^d blocks. Opposite-direction counts share the initial masks,
+        and numerical checks are separate from formal theorem proofs.
+    observed: {}
+  outcome:
+    name: Root occupancy
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The five-trit register needs at most 162 unit residues per height. The
+        initial histogram has 640 occupied height-residue pairs. With one or three
+        trits it has 17 or 106 respectively.
+  provenance:
+    evidence_ids:
+    - E-ed030ef7f9f458db8869788e6b00754f
+    source_ids:
+    - S-811b612bb19a54c68c42a251880fce88
+    - S-6a87bc03deeb5d04ba44a3cccff7c38f
+    - S-53946d91f1755c159b995f3a95203ecb
+    derivation:
+      kind: calculated
+      method: Root occupancy
+      inputs:
+      - Continuation on the intersection from 23 shortcuts with p=1,3,5. Compare the
+        same 19683·2^d blocks. Opposite-direction counts share the initial masks,
+        and numerical checks are separate from formal theorem proofs.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

@@ -1,0 +1,45 @@
+id: C-cd8ab40b1186585f8d99623e5d4f6048
+statement: For every P≥2, D=2^P−3 gives a least-period P numerator cycle from 1 with
+  exactly P−1 cuts.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c3bfaf3e8eaa51978d99ed81905605f9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer numerators x on a fixed common denominator D with gcd(D,6)=1.
+        The map halves even x and sends odd x to (3x+D)/2. A path with h odd inputs
+        in i steps has gain 3^h/2^i. G is its maximum at an endpoint over all positive
+        visitors. A cut is an incoming edge where the propagated gain is strictly
+        below G.
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
+    observed: {}
+  outcome:
+    name: Arbitrarily many changes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every P≥2, D=2^P−3 gives a least-period P numerator cycle from 1 with
+        exactly P−1 cuts.
+  provenance:
+    evidence_ids:
+    - E-c3bfaf3e8eaa51978d99ed81905605f9
+    source_ids:
+    - S-5e41e0e101c55e26b68728f7a98cc4a5
+    - S-fa0ec98ec1fc57ddb6792c70de8ddc0f
+    derivation:
+      kind: calculated
+      method: Arbitrarily many changes
+      inputs:
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

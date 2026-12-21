@@ -1,0 +1,44 @@
+id: C-6140e1425ea859f18f394e077538bfc5
+statement: At (16,10,6487) the single cut at the minimum has a maximizing visitor
+  from 681 with 48 steps and 32 odd inputs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-613754470bda547ca08eb47021c2a5d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer numerators x on a fixed common denominator D with gcd(D,6)=1.
+        The map halves even x and sends odd x to (3x+D)/2. A path with h odd inputs
+        in i steps has gain 3^h/2^i. G is its maximum at an endpoint over all positive
+        visitors. A cut is an incoming edge where the propagated gain is strictly
+        below G.
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
+    observed: {}
+  outcome:
+    name: Longer than a lap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At (16,10,6487) the single cut at the minimum has a maximizing visitor
+        from 681 with 48 steps and 32 odd inputs.
+  provenance:
+    evidence_ids:
+    - E-613754470bda547ca08eb47021c2a5d2
+    source_ids:
+    - S-fa0ec98ec1fc57ddb6792c70de8ddc0f
+    derivation:
+      kind: calculated
+      method: Longer than a lap
+      inputs:
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

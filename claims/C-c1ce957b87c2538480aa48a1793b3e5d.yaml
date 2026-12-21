@@ -1,0 +1,46 @@
+id: C-c1ce957b87c2538480aa48a1793b3e5d
+statement: A known arrival gain g at cycle numerator y bounds the optimal price everywhere
+  on the lap by (2^P/3^Q)y/g. This permits finite start enumeration and exact gain
+  comparison without a cutoff on arrival heights.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d90d8039df2959f5be8c21642ca8f97f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer numerators x on a fixed common denominator D with gcd(D,6)=1.
+        The map halves even x and sends odd x to (3x+D)/2. A path with h odd inputs
+        in i steps has gain 3^h/2^i. G is its maximum at an endpoint over all positive
+        visitors. A cut is an incoming edge where the propagated gain is strictly
+        below G.
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
+    observed: {}
+  outcome:
+    name: Full rational comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A known arrival gain g at cycle numerator y bounds the optimal price everywhere
+        on the lap by (2^P/3^Q)y/g. This permits finite start enumeration and exact
+        gain comparison without a cutoff on arrival heights.
+  provenance:
+    evidence_ids:
+    - E-d90d8039df2959f5be8c21642ca8f97f
+    source_ids:
+    - S-fa0ec98ec1fc57ddb6792c70de8ddc0f
+    derivation:
+      kind: calculated
+      method: Full rational comparison
+      inputs:
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1
