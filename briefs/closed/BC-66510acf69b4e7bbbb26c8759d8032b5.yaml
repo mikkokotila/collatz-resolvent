@@ -1,0 +1,864 @@
+schema_version: '1.3'
+id: BC-66510acf69b4e7bbbb26c8759d8032b5
+submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+input_method: source_material
+submission_sha256: cc32f581fd5d2dd9a980d085dc5c7fa5cf4bbb6c346869b517d5b918a97a547e
+completed_at: '2026-12-21T10:23:38.061572Z'
+claim_dispositions:
+- candidate_id: c-368c920426ecfdd5cc69876e6555fb91
+  disposition: created
+  claim_id: C-2d55ea73ea2f5387a36a06e58fa7ecc9
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-8e0e9634360bd5699c0c97de4d2f3e4f
+  disposition: created
+  claim_id: C-9bccfaa2d3c65162bc5ced755c592330
+  reason: Conditional linear result as recorded. Counterexamples concern only the
+    specified weakened conditions.
+- candidate_id: c-1ac2f86d7e3c2994c099bda89973986a
+  disposition: created
+  claim_id: C-a86894b032295359a77024e20de97fd8
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-98a256f13e1eb8ed07035c33f6496b8c
+  disposition: created
+  claim_id: C-1f3c596e955157e6a872b68a46670000
+  reason: Conditional linear result as recorded. Counterexamples concern only the
+    specified weakened conditions.
+- candidate_id: c-f6a9eb15821046f66f6470b3d52ac5d0
+  disposition: created
+  claim_id: C-5dcf6727d23c5b82a2d4029a5c6a307d
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-9bdbc58c2ae13c4fb1d4d590bac9d089
+  disposition: created
+  claim_id: C-1a7fe4d733f25f5ca15327d532d2f4d8
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-01a1361ac4c7b6821c5fb0bb0b755ff4
+  disposition: created
+  claim_id: C-255230d7dbf65efe9e60a95e82ab5e0e
+  reason: Conditional linear result as recorded. Counterexamples concern only the
+    specified weakened conditions.
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-b6400cc1818253da9b19c279dce8cedb
+  reason: The joint approach includes the second design’s focus on width changes.
+    This ranking has sensitivity to the stipulated costs.
+- candidate_id: c-code
+  disposition: created
+  claim_id: C-9ffbec02643e5847a0fe8ebebbe26ef9
+  reason: Unroll modulo 2^n. The two exponent lists are increasing, so each truncated
+    mask assigns its entries to an initial segment of the marked times. Average the
+    mask weights, then apply entropy subadditivity and concavity.
+- candidate_id: c-blank
+  disposition: created
+  claim_id: C-3c53fca790c85be29f1c4d1ff5a9d276
+  reason: Divide by 2^|h|. Starting from a blank, the cumulative exponent is the larger
+    of the two division totals. The unrolled error through lag t≤M is O(Rt). Compare
+    to the lower bound for |t ln3−u ln2|. At longer lags use X≤B.
+- candidate_id: c-density
+  disposition: created
+  claim_id: C-2460ccccb8b458bfb453ca348ee91cea
+  reason: Sum code capacities and multiplicities over dyadic sizes. Small magnitudes
+    require a nearby mismatch. Scan disjoint witness intervals to transfer local density
+    to global density.
+- candidate_id: c-variation
+  disposition: created
+  claim_id: C-182a4fff5a475d90bd4ae875b7197067
+  reason: Sum drops of the sliding complementary log mass using the unremoved part
+    of its first window as a lower bound. Alternatively divide every outgoing charge
+    by the offset.
+- candidate_id: c-poly
+  disposition: created
+  claim_id: C-63047fe3f1fd5afa8ef36298db6f37d9
+  reason: Repeated magnitudes require a nonzero log form paid for by cyclic variation.
+    Jensen bounds each multiplicity. Entropy then forces density. For arbitrary L
+    either at least half the positions mismatch or one agreement bounds D≤Δ+ln R.
+- candidate_id: c-all_signs
+  disposition: created
+  claim_id: C-4ff57a94b5505e37921ad344baa3aaaa
+  reason: A repeated magnitude controls min(1,|E_i−D|) by lag to power μ times local
+    reciprocal charge. Apply Hölder by magnitude class, then Jensen and the entropy
+    bound. The signed average could still be carried by a small number of outliers.
+- candidate_id: c-tail
+  disposition: created
+  claim_id: C-0a9bb31b1ee253a48ec57de03c5a56f4
+  reason: For a dyadic band of length 2^k, count heavy parity words by the binomial
+    tail. The remaining terminal values occupy a smaller interval and are distinct
+    because the shortcut map permutes the cycle. Sum bands.
+- candidate_id: c-local
+  disposition: created
+  claim_id: C-91f788644756580f895f496c83fb057c
+  reason: For most low starts the forward average of the two reciprocal sequences
+    is always at most 8A/r. This gives a localized duplicate bound. Dyadic decoding
+    and disjoint forward intervals yield the claim. Complement the label if D<0.
+- candidate_id: c-mass
+  disposition: created
+  claim_id: C-d34622b2764054bdbebfdda7287225b2
+  reason: Choose Λ=1/p. Either r≤p or (H1) bounds r by a constant times p ln(2/p).
+    Each low visit contributes at most 1/M. Use the trivial bound for p>1/2, and the
+    log-form input for the last implication.
+- candidate_id: c-chain
+  disposition: created
+  claim_id: C-a64f38e78ffd5921b0bc88c20aa85eda
+  reason: Two cheap labels have an inexpensive difference by subadditivity. Both orientations
+    of the offset estimate force their log gaps to be in strict chronological order.
+    Each successive interval spends at least one unit of bP−aQ. Sum positive log gaps
+    and use convexity for the second count.
+- candidate_id: c-quantile
+  disposition: created
+  claim_id: C-497e9d96b5a15a2fa44498b26efbef48
+  reason: Translate r cheap labels repeatedly by one with maximum determinant, then
+    complement. The determinant intervals in different layers are disjoint, and the
+    number of inexpensive lengths is bounded.
+- candidate_id: c-free
+  disposition: created
+  claim_id: C-f16c24b97cba5bb79458d74bb34f5b20
+  reason: Retain the factor D in the upper bound on the magnitude of the signed comparison.
+    Count exactly m occupied intervals by coprimality. Rational bounds on the logarithms
+    certify opposite signs at 779507 and 779508.
+- candidate_id: c-frequency
+  disposition: created
+  claim_id: C-e45a844db9d753c0a50e95af3f91ff77
+  reason: For any repeated pair of equal magnitudes a nonzero lag has a logarithmic
+    error paid by the local log corrections and variation. Use the determinant inequality
+    for 176251/111202 and sum over a lap.
+- candidate_id: c-crt
+  disposition: created
+  claim_id: C-7ff7c8e7df005a52b889dad1ccad9557
+  reason: The preceding blank count u gives a divisor 3^u. The outgoing exponent S
+    fixes a residue modulo 2^S. When S+αu≥n the pair h,u identifies at most one possible
+    negative Z. For other positions use the strict size bound. The outgoing exponent
+    is at most n+1 by integer rounding.
+- candidate_id: c-arcs
+  disposition: created
+  claim_id: C-f3c16a3e7e18504ca6149041967e453b
+  reason: The time of any cumulative exponent below n has at most floor((2b+Δ/ln2)/α)+1
+    possible values. Count starting heights and subsequent ordered exponents, times
+    and heights. Each prefix reducing modulo 2^n determines one starting difference.
+- candidate_id: c-table
+  disposition: created
+  claim_id: C-12f7521fecef552fac3fed7cdcd1ee02
+  reason: For each width assumption the exact table applies the certified repeat cap,
+    the two-modulus inequality, a single-interval estimate and the recorded first-crossing
+    estimates. The ratio assumptions are additional and separate.
+- candidate_id: c-controls
+  disposition: created
+  claim_id: C-97eee878f22e586cba83699ad74caf72
+  reason: Recompute the trace and both exponent masks. Enumerate interval pairs and
+    the costs of differences on the same word. Check distinct representatives with
+    both moduli and retain examples for the omissions.
+created:
+  claims:
+  - claims/C-0a9bb31b1ee253a48ec57de03c5a56f4.yaml
+  - claims/C-12f7521fecef552fac3fed7cdcd1ee02.yaml
+  - claims/C-182a4fff5a475d90bd4ae875b7197067.yaml
+  - claims/C-1a7fe4d733f25f5ca15327d532d2f4d8.yaml
+  - claims/C-1f3c596e955157e6a872b68a46670000.yaml
+  - claims/C-2460ccccb8b458bfb453ca348ee91cea.yaml
+  - claims/C-255230d7dbf65efe9e60a95e82ab5e0e.yaml
+  - claims/C-2d55ea73ea2f5387a36a06e58fa7ecc9.yaml
+  - claims/C-3c53fca790c85be29f1c4d1ff5a9d276.yaml
+  - claims/C-497e9d96b5a15a2fa44498b26efbef48.yaml
+  - claims/C-4ff57a94b5505e37921ad344baa3aaaa.yaml
+  - claims/C-5dcf6727d23c5b82a2d4029a5c6a307d.yaml
+  - claims/C-63047fe3f1fd5afa8ef36298db6f37d9.yaml
+  - claims/C-7ff7c8e7df005a52b889dad1ccad9557.yaml
+  - claims/C-91f788644756580f895f496c83fb057c.yaml
+  - claims/C-97eee878f22e586cba83699ad74caf72.yaml
+  - claims/C-9bccfaa2d3c65162bc5ced755c592330.yaml
+  - claims/C-9ffbec02643e5847a0fe8ebebbe26ef9.yaml
+  - claims/C-a64f38e78ffd5921b0bc88c20aa85eda.yaml
+  - claims/C-a86894b032295359a77024e20de97fd8.yaml
+  - claims/C-b6400cc1818253da9b19c279dce8cedb.yaml
+  - claims/C-d34622b2764054bdbebfdda7287225b2.yaml
+  - claims/C-e45a844db9d753c0a50e95af3f91ff77.yaml
+  - claims/C-f16c24b97cba5bb79458d74bb34f5b20.yaml
+  - claims/C-f3c16a3e7e18504ca6149041967e453b.yaml
+  evidence:
+  - evidence/E-0d9700cbf76552b49bc1038979bb0944.yaml
+  - evidence/E-16d7b5d06dc65d63a2a9370d0b1c742f.yaml
+  - evidence/E-2ab6fa8c3d605258a342d8530c467ef7.yaml
+  - evidence/E-36293248fafa56f48ff231b673905cf5.yaml
+  - evidence/E-3d3c2af6a4655c58a7dc064c371703a9.yaml
+  - evidence/E-3f58dc16f2c459c185b5470b2c284564.yaml
+  - evidence/E-4888a9201d88550fb5b1ac216cdced9e.yaml
+  - evidence/E-5b6757607b575e589991850d10bdfa53.yaml
+  - evidence/E-6198b8f0f51c5998ba008335e1f1dede.yaml
+  - evidence/E-67b7ee5ac57a5a8586f9792c123eba31.yaml
+  - evidence/E-77984bf868f657b1963b8a6e2517b0ae.yaml
+  - evidence/E-8724397ac917539e86a8dc47b8e5d603.yaml
+  - evidence/E-89677cf34c4d5607bab8e86a8d85f158.yaml
+  - evidence/E-8a1b6cb2d93850bd9b2b1bd9c0d835ad.yaml
+  - evidence/E-93915d67055b53348f7099195ecccc3b.yaml
+  - evidence/E-a4ad5fb5465c500386012090cd01cfcc.yaml
+  - evidence/E-ad1b2e31d4055b668e0fee9e5ab4bd3b.yaml
+  - evidence/E-b447b210155b583e8028e21527e39968.yaml
+  - evidence/E-c1e81ed291c053a59d8f72b7e8b328a0.yaml
+  - evidence/E-ca44114e0ca25d4983da24d5cf7b5990.yaml
+  - evidence/E-cb15d591271051a4898e42e8e43a7c49.yaml
+  - evidence/E-d42fccde341050bca26002d901beec3f.yaml
+  - evidence/E-d57af99eda515bdbaaff6f1bfc2fb251.yaml
+  - evidence/E-d76758f51385545cb929c15755767b08.yaml
+  - evidence/E-e737b710759f5b19a04db1a76a2d5ac9.yaml
+  sources:
+  - sources/S-06c248e8446951f392f5e9cf844bde22.yaml
+  - sources/S-1a79c6a0272a56ed8066eb8c9b9acf8d.yaml
+  - sources/S-24317d681b4e515fae4e70b1a9d13591.yaml
+  - sources/S-3dae160e1474581aa7a0d4cb543dda7f.yaml
+  - sources/S-746a0e8c5874509290e4aa2b0a0d1070.yaml
+  - sources/S-80fc9cdec873555eae7b7354bd2e926f.yaml
+  - sources/S-8f688ad3c96153429eb79c077578b3ae.yaml
+  - sources/S-93f2565ca78e5daf976390fa572ec7fd.yaml
+  - sources/S-94fb2a30b4f3594898765ba7058a48af.yaml
+  - sources/S-bbd96a4b1fdd58e980e54b10d95ee2b0.yaml
+  - sources/S-c6234b7f05a157a6ac35b9abb0ab6dd7.yaml
+  - sources/S-e92e9c3139ea5feb91276275292cb744.yaml
+  - sources/S-f3644301f0fe522fb8742f499fc8c7b6.yaml
+  - sources/S-f499e2f8c2b453c9998c64b6c6e78622.yaml
+  - sources/S-fe6af5342adb5eba8e6c00887f08c5b2.yaml
+  graph:
+  - graph/R-07da0328c4a7547eaf21cd38c2d46662.yaml
+  - graph/R-113a5f72d5d05ade8d8d04bfed090205.yaml
+  - graph/R-19f4988bdcb256ae9814adad96207ba5.yaml
+  - graph/R-1acac6d0b4965433abf3265905812acc.yaml
+  - graph/R-2a0cee6514c15acb92835b1ce182ebe0.yaml
+  - graph/R-33ef9e3c468f5c76b9fa84e51367b872.yaml
+  - graph/R-35d440231c895cb6948f1a943c16955f.yaml
+  - graph/R-3eb9475a364d54a6b66cba54c7c449a7.yaml
+  - graph/R-42fb9b8e5c7658d58d1c14abb7a049cd.yaml
+  - graph/R-476223ef98385e3d9cd4e62e0ef3eece.yaml
+  - graph/R-49572910180e5ed48ee6fc2e4ccf060e.yaml
+  - graph/R-4c3d0e10dc80501eb6e1e4a088ea890e.yaml
+  - graph/R-5592138c34185771a09374dc2bc31e39.yaml
+  - graph/R-58319228032d5119a359bfcb4692b814.yaml
+  - graph/R-5eb054819f4c5efead64043decfed325.yaml
+  - graph/R-6160da1136cd564c9053c596fc8edc4f.yaml
+  - graph/R-65391e0d61fc559389e310b16a551cc2.yaml
+  - graph/R-6646346646bb5811b83229a104520eeb.yaml
+  - graph/R-6689b3f196fd5da08c2850e7b9e42980.yaml
+  - graph/R-6f3876f136405264949579d4320db4f7.yaml
+  - graph/R-74d30f32e4a65f8b8a576f4e56a830c6.yaml
+  - graph/R-7b2c805c200158888c5243ac81e75e52.yaml
+  - graph/R-7e3aa011b5025e868c016aeeca372b17.yaml
+  - graph/R-8b9188d1a9175cf696300b5dae75b3dc.yaml
+  - graph/R-978cf7bb3e2155cb8df552cdcb7d0142.yaml
+  - graph/R-a0f00fe0bc685bc6bc1d67a331c69002.yaml
+  - graph/R-a0f1058ef2595d12b6fa3817d87eac63.yaml
+  - graph/R-a1259263c3955dbdb59fa9247a8c7847.yaml
+  - graph/R-ac3cde213ef05d4dbe5a79ee8365f0dc.yaml
+  - graph/R-acb5ec76ca0951f7aead046dd9785795.yaml
+  - graph/R-b6a4027b4fb6503991dc25c80a1cf7b3.yaml
+  - graph/R-be334375824c5d69ad4e248a2d40b187.yaml
+  - graph/R-be7864a3a5d6556ba86b5d55b8566d79.yaml
+  - graph/R-c8f23e1e5c735260956b502c4f709b82.yaml
+  - graph/R-ca9965570a6d57a2a1bfe499d3d05ae9.yaml
+  - graph/R-cc475fa6214c5879bed7d2296e8aef82.yaml
+  - graph/R-e7f597bd6bd45f11a8ef4b0eebae7fdf.yaml
+  - graph/R-eb0eb1b2706c589f92887bcb6526d553.yaml
+  - graph/R-eb6be5c137935c2f88939b8461a855e6.yaml
+  - graph/R-f2856c37efd459f5ae2d96209082dbad.yaml
+  - graph/R-f419e8c5206f515580775e870b48b19a.yaml
+  - graph/R-f49c0e38d51553858f9af6c6b5379185.yaml
+  - graph/R-f89a8fb29f7b5f1f834c9bc991f10d11.yaml
+  - graph/R-ffdc280bb2ad51e2aec351cd0c9e801e.yaml
+  questions:
+  - questions/Q-47616da1d02f5c6eb91e7a8107a31c4d.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-0a9bb31b1ee253a48ec57de03c5a56f4.yaml
+- claims/C-12f7521fecef552fac3fed7cdcd1ee02.yaml
+- claims/C-182a4fff5a475d90bd4ae875b7197067.yaml
+- claims/C-1a7fe4d733f25f5ca15327d532d2f4d8.yaml
+- claims/C-1f3c596e955157e6a872b68a46670000.yaml
+- claims/C-2460ccccb8b458bfb453ca348ee91cea.yaml
+- claims/C-255230d7dbf65efe9e60a95e82ab5e0e.yaml
+- claims/C-2d55ea73ea2f5387a36a06e58fa7ecc9.yaml
+- claims/C-3c53fca790c85be29f1c4d1ff5a9d276.yaml
+- claims/C-497e9d96b5a15a2fa44498b26efbef48.yaml
+- claims/C-4ff57a94b5505e37921ad344baa3aaaa.yaml
+- claims/C-5dcf6727d23c5b82a2d4029a5c6a307d.yaml
+- claims/C-63047fe3f1fd5afa8ef36298db6f37d9.yaml
+- claims/C-7ff7c8e7df005a52b889dad1ccad9557.yaml
+- claims/C-91f788644756580f895f496c83fb057c.yaml
+- claims/C-97eee878f22e586cba83699ad74caf72.yaml
+- claims/C-9bccfaa2d3c65162bc5ced755c592330.yaml
+- claims/C-9ffbec02643e5847a0fe8ebebbe26ef9.yaml
+- claims/C-a64f38e78ffd5921b0bc88c20aa85eda.yaml
+- claims/C-a86894b032295359a77024e20de97fd8.yaml
+- claims/C-b6400cc1818253da9b19c279dce8cedb.yaml
+- claims/C-d34622b2764054bdbebfdda7287225b2.yaml
+- claims/C-e45a844db9d753c0a50e95af3f91ff77.yaml
+- claims/C-f16c24b97cba5bb79458d74bb34f5b20.yaml
+- claims/C-f3c16a3e7e18504ca6149041967e453b.yaml
+- evidence/E-0d9700cbf76552b49bc1038979bb0944.yaml
+- evidence/E-16d7b5d06dc65d63a2a9370d0b1c742f.yaml
+- evidence/E-2ab6fa8c3d605258a342d8530c467ef7.yaml
+- evidence/E-36293248fafa56f48ff231b673905cf5.yaml
+- evidence/E-3d3c2af6a4655c58a7dc064c371703a9.yaml
+- evidence/E-3f58dc16f2c459c185b5470b2c284564.yaml
+- evidence/E-4888a9201d88550fb5b1ac216cdced9e.yaml
+- evidence/E-5b6757607b575e589991850d10bdfa53.yaml
+- evidence/E-6198b8f0f51c5998ba008335e1f1dede.yaml
+- evidence/E-67b7ee5ac57a5a8586f9792c123eba31.yaml
+- evidence/E-77984bf868f657b1963b8a6e2517b0ae.yaml
+- evidence/E-8724397ac917539e86a8dc47b8e5d603.yaml
+- evidence/E-89677cf34c4d5607bab8e86a8d85f158.yaml
+- evidence/E-8a1b6cb2d93850bd9b2b1bd9c0d835ad.yaml
+- evidence/E-93915d67055b53348f7099195ecccc3b.yaml
+- evidence/E-a4ad5fb5465c500386012090cd01cfcc.yaml
+- evidence/E-ad1b2e31d4055b668e0fee9e5ab4bd3b.yaml
+- evidence/E-b447b210155b583e8028e21527e39968.yaml
+- evidence/E-c1e81ed291c053a59d8f72b7e8b328a0.yaml
+- evidence/E-ca44114e0ca25d4983da24d5cf7b5990.yaml
+- evidence/E-cb15d591271051a4898e42e8e43a7c49.yaml
+- evidence/E-d42fccde341050bca26002d901beec3f.yaml
+- evidence/E-d57af99eda515bdbaaff6f1bfc2fb251.yaml
+- evidence/E-d76758f51385545cb929c15755767b08.yaml
+- evidence/E-e737b710759f5b19a04db1a76a2d5ac9.yaml
+- graph/R-07da0328c4a7547eaf21cd38c2d46662.yaml
+- graph/R-113a5f72d5d05ade8d8d04bfed090205.yaml
+- graph/R-19f4988bdcb256ae9814adad96207ba5.yaml
+- graph/R-1acac6d0b4965433abf3265905812acc.yaml
+- graph/R-2a0cee6514c15acb92835b1ce182ebe0.yaml
+- graph/R-33ef9e3c468f5c76b9fa84e51367b872.yaml
+- graph/R-35d440231c895cb6948f1a943c16955f.yaml
+- graph/R-3eb9475a364d54a6b66cba54c7c449a7.yaml
+- graph/R-42fb9b8e5c7658d58d1c14abb7a049cd.yaml
+- graph/R-476223ef98385e3d9cd4e62e0ef3eece.yaml
+- graph/R-49572910180e5ed48ee6fc2e4ccf060e.yaml
+- graph/R-4c3d0e10dc80501eb6e1e4a088ea890e.yaml
+- graph/R-5592138c34185771a09374dc2bc31e39.yaml
+- graph/R-58319228032d5119a359bfcb4692b814.yaml
+- graph/R-5eb054819f4c5efead64043decfed325.yaml
+- graph/R-6160da1136cd564c9053c596fc8edc4f.yaml
+- graph/R-65391e0d61fc559389e310b16a551cc2.yaml
+- graph/R-6646346646bb5811b83229a104520eeb.yaml
+- graph/R-6689b3f196fd5da08c2850e7b9e42980.yaml
+- graph/R-6f3876f136405264949579d4320db4f7.yaml
+- graph/R-74d30f32e4a65f8b8a576f4e56a830c6.yaml
+- graph/R-7b2c805c200158888c5243ac81e75e52.yaml
+- graph/R-7e3aa011b5025e868c016aeeca372b17.yaml
+- graph/R-8b9188d1a9175cf696300b5dae75b3dc.yaml
+- graph/R-978cf7bb3e2155cb8df552cdcb7d0142.yaml
+- graph/R-a0f00fe0bc685bc6bc1d67a331c69002.yaml
+- graph/R-a0f1058ef2595d12b6fa3817d87eac63.yaml
+- graph/R-a1259263c3955dbdb59fa9247a8c7847.yaml
+- graph/R-ac3cde213ef05d4dbe5a79ee8365f0dc.yaml
+- graph/R-acb5ec76ca0951f7aead046dd9785795.yaml
+- graph/R-b6a4027b4fb6503991dc25c80a1cf7b3.yaml
+- graph/R-be334375824c5d69ad4e248a2d40b187.yaml
+- graph/R-be7864a3a5d6556ba86b5d55b8566d79.yaml
+- graph/R-c8f23e1e5c735260956b502c4f709b82.yaml
+- graph/R-ca9965570a6d57a2a1bfe499d3d05ae9.yaml
+- graph/R-cc475fa6214c5879bed7d2296e8aef82.yaml
+- graph/R-e7f597bd6bd45f11a8ef4b0eebae7fdf.yaml
+- graph/R-eb0eb1b2706c589f92887bcb6526d553.yaml
+- graph/R-eb6be5c137935c2f88939b8461a855e6.yaml
+- graph/R-f2856c37efd459f5ae2d96209082dbad.yaml
+- graph/R-f419e8c5206f515580775e870b48b19a.yaml
+- graph/R-f49c0e38d51553858f9af6c6b5379185.yaml
+- graph/R-f89a8fb29f7b5f1f834c9bc991f10d11.yaml
+- graph/R-ffdc280bb2ad51e2aec351cd0c9e801e.yaml
+- questions/Q-47616da1d02f5c6eb91e7a8107a31c4d.yaml
+- sources/S-06c248e8446951f392f5e9cf844bde22.yaml
+- sources/S-1a79c6a0272a56ed8066eb8c9b9acf8d.yaml
+- sources/S-24317d681b4e515fae4e70b1a9d13591.yaml
+- sources/S-3dae160e1474581aa7a0d4cb543dda7f.yaml
+- sources/S-746a0e8c5874509290e4aa2b0a0d1070.yaml
+- sources/S-80fc9cdec873555eae7b7354bd2e926f.yaml
+- sources/S-8f688ad3c96153429eb79c077578b3ae.yaml
+- sources/S-93f2565ca78e5daf976390fa572ec7fd.yaml
+- sources/S-94fb2a30b4f3594898765ba7058a48af.yaml
+- sources/S-bbd96a4b1fdd58e980e54b10d95ee2b0.yaml
+- sources/S-c6234b7f05a157a6ac35b9abb0ab6dd7.yaml
+- sources/S-e92e9c3139ea5feb91276275292cb744.yaml
+- sources/S-f3644301f0fe522fb8742f499fc8c7b6.yaml
+- sources/S-f499e2f8c2b453c9998c64b6c6e78622.yaml
+- sources/S-fe6af5342adb5eba8e6c00887f08c5b2.yaml
+connection_review:
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-01a1361ac4c7b6821c5fb0bb0b755ff4
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-1ac2f86d7e3c2994c099bda89973986a
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-368c920426ecfdd5cc69876e6555fb91
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-8e0e9634360bd5699c0c97de4d2f3e4f
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-98a256f13e1eb8ed07035c33f6496b8c
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-9bdbc58c2ae13c4fb1d4d590bac9d089
+- considered_claim_ids:
+  - C-9ffbec02643e5847a0fe8ebebbe26ef9
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Limits entropy in terms of support. Controls the lag error.
+  candidate_id: c-all_signs
+- considered_claim_ids:
+  - C-9ffbec02643e5847a0fe8ebebbe26ef9
+  - C-deabc25e869a5ec097b3308bd9efa7c6
+  - C-2d55ea73ea2f5387a36a06e58fa7ecc9
+  - C-9bccfaa2d3c65162bc5ced755c592330
+  outcome: linked
+  reason: Uses the same two ordered exponent lists and times. The exponent starting
+    at a defect has length at most n+1 for the stated sign and size bounds. One case
+    of the minimum exponent comparison. Without an upper bound the corresponding implication
+    fails.
+  candidate_id: c-arcs
+- considered_claim_ids:
+  - C-deabc25e869a5ec097b3308bd9efa7c6
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Supplies the rescaled recurrence. Controls all nonzero lags after handling
+    bounded heights separately.
+  candidate_id: c-blank
+- considered_claim_ids:
+  - C-63047fe3f1fd5afa8ef36298db6f37d9
+  - C-743415ba465f51f797bc7fc5847c85cf
+  - C-a86894b032295359a77024e20de97fd8
+  - C-1f3c596e955157e6a872b68a46670000
+  outcome: linked
+  reason: Forbids inexpensive exterior gaps. Bounds the sum of the positive log gaps.
+    One strict sum inequality. Failure without one cost bound.
+  candidate_id: c-chain
+- considered_claim_ids:
+  - C-deabc25e869a5ec097b3308bd9efa7c6
+  outcome: linked
+  reason: Uses the comparison recurrence and nonzero integer differences.
+  candidate_id: c-code
+- considered_claim_ids:
+  - C-f16c24b97cba5bb79458d74bb34f5b20
+  - C-9ffbec02643e5847a0fe8ebebbe26ef9
+  - C-7ff7c8e7df005a52b889dad1ccad9557
+  - C-497e9d96b5a15a2fa44498b26efbef48
+  - C-a64f38e78ffd5921b0bc88c20aa85eda
+  outcome: linked
+  reason: Tests the occupied endpoint sum. Discriminates incomplete records. Checks
+    paired moduli in the scaled recurrence. Finite implication with an empirical outside
+    threshold. Checks label-difference cost and positive segments.
+  candidate_id: c-controls
+- considered_claim_ids:
+  - C-deabc25e869a5ec097b3308bd9efa7c6
+  - C-5dcf6727d23c5b82a2d4029a5c6a307d
+  - C-1a7fe4d733f25f5ca15327d532d2f4d8
+  - C-255230d7dbf65efe9e60a95e82ab5e0e
+  outcome: linked
+  reason: Used for the incoming and outgoing congruences. Linear exceptional inequality
+    for n=47. Linear aggregation for n=47. Weaker assumptions do not guarantee this
+    linear step.
+  candidate_id: c-crt
+- considered_claim_ids:
+  - C-9ffbec02643e5847a0fe8ebebbe26ef9
+  - C-3c53fca790c85be29f1c4d1ff5a9d276
+  - C-5f640e5879f356b28b45e7c5518fe3f1
+  outcome: linked
+  reason: Bounds distinct values with few marks. Bounds frequency of each such value.
+    The earlier unbounded product did not supply a positive density at fixed width.
+  candidate_id: c-density
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-design
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-f6a9eb15821046f66f6470b3d52ac5d0
+- considered_claim_ids:
+  - C-deabc25e869a5ec097b3308bd9efa7c6
+  - C-c671fcbf598d5404a09ef73f11f7811c
+  - C-539950bbed8f5a608a86676a91d070fc
+  - C-9f1a73abd6f35f009b9f460e9864e8d1
+  outcome: linked
+  reason: Uses the adjacent gap recurrence. The previous threshold was 779443. Tightens
+    the earlier finite argument. Uses the occupied levels in the single-shift setting.
+  candidate_id: c-free
+- considered_claim_ids:
+  - C-182a4fff5a475d90bd4ae875b7197067
+  - C-deabc25e869a5ec097b3308bd9efa7c6
+  outcome: linked
+  reason: Yields V≤Δ+2Δ/(D−Δ) using the strictly positive offsets. Supplies nonvanishing
+    magnitudes.
+  candidate_id: c-frequency
+- considered_claim_ids:
+  - C-0a9bb31b1ee253a48ec57de03c5a56f4
+  - C-9ffbec02643e5847a0fe8ebebbe26ef9
+  - C-3c53fca790c85be29f1c4d1ff5a9d276
+  outcome: linked
+  reason: Bounds exp(Δ) uniformly. Decodes bounded magnitudes. Localizes the same
+    duplicate argument.
+  candidate_id: c-local
+- considered_claim_ids:
+  - C-91f788644756580f895f496c83fb057c
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Gives the count for the chosen threshold. Supplies the lower bound on Δ
+    for the last inequality.
+  candidate_id: c-mass
+- considered_claim_ids:
+  - C-182a4fff5a475d90bd4ae875b7197067
+  - C-9ffbec02643e5847a0fe8ebebbe26ef9
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Limits the sum over successive returns. Upper bounds information at a random
+    start. Gives polynomial separation of both lags and log offset.
+  candidate_id: c-poly
+- considered_claim_ids:
+  - C-a64f38e78ffd5921b0bc88c20aa85eda
+  outcome: linked
+  reason: Caps the total number of distinct inexpensive labels.
+  candidate_id: c-quantile
+- considered_claim_ids:
+  - C-e45a844db9d753c0a50e95af3f91ff77
+  - C-7ff7c8e7df005a52b889dad1ccad9557
+  - C-f3c16a3e7e18504ca6149041967e453b
+  - C-f16c24b97cba5bb79458d74bb34f5b20
+  outcome: linked
+  reason: Gives the multiplicity certificate. Combines the two adjacent moduli. Gives
+    the additional candidate bounds. Distinguish the comparison without a width cap.
+  candidate_id: c-table
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-tail
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-variation
+follow_up_gaps: []
+counts:
+  created_claims: 25
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 44
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 609d1aef2e9bbdb326ba120ce2de9d109eff2df1c0e90e07657177606309df4d
+model_decisions_sha256: a558c7ac5de59100ac242d778efa117cc768d4e4fbfea38bf01c80be0742e860
+admission_decisions:
+  claims:
+    c-368c920426ecfdd5cc69876e6555fb91:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-8e0e9634360bd5699c0c97de4d2f3e4f:
+      action: accept
+      reason: Conditional linear result as recorded. Counterexamples concern only
+        the specified weakened conditions.
+    c-1ac2f86d7e3c2994c099bda89973986a:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-98a256f13e1eb8ed07035c33f6496b8c:
+      action: accept
+      reason: Conditional linear result as recorded. Counterexamples concern only
+        the specified weakened conditions.
+    c-f6a9eb15821046f66f6470b3d52ac5d0:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-9bdbc58c2ae13c4fb1d4d590bac9d089:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-01a1361ac4c7b6821c5fb0bb0b755ff4:
+      action: accept
+      reason: Conditional linear result as recorded. Counterexamples concern only
+        the specified weakened conditions.
+    c-design:
+      action: accept
+      reason: The joint approach includes the second design’s focus on width changes.
+        This ranking has sensitivity to the stipulated costs.
+    c-code:
+      action: accept
+      reason: Unroll modulo 2^n. The two exponent lists are increasing, so each truncated
+        mask assigns its entries to an initial segment of the marked times. Average
+        the mask weights, then apply entropy subadditivity and concavity.
+    c-blank:
+      action: accept
+      reason: Divide by 2^|h|. Starting from a blank, the cumulative exponent is the
+        larger of the two division totals. The unrolled error through lag t≤M is O(Rt).
+        Compare to the lower bound for |t ln3−u ln2|. At longer lags use X≤B.
+    c-density:
+      action: accept
+      reason: Sum code capacities and multiplicities over dyadic sizes. Small magnitudes
+        require a nearby mismatch. Scan disjoint witness intervals to transfer local
+        density to global density.
+    c-variation:
+      action: accept
+      reason: Sum drops of the sliding complementary log mass using the unremoved
+        part of its first window as a lower bound. Alternatively divide every outgoing
+        charge by the offset.
+    c-poly:
+      action: accept
+      reason: Repeated magnitudes require a nonzero log form paid for by cyclic variation.
+        Jensen bounds each multiplicity. Entropy then forces density. For arbitrary
+        L either at least half the positions mismatch or one agreement bounds D≤Δ+ln
+        R.
+    c-all_signs:
+      action: accept
+      reason: A repeated magnitude controls min(1,|E_i−D|) by lag to power μ times
+        local reciprocal charge. Apply Hölder by magnitude class, then Jensen and
+        the entropy bound. The signed average could still be carried by a small number
+        of outliers.
+    c-tail:
+      action: accept
+      reason: For a dyadic band of length 2^k, count heavy parity words by the binomial
+        tail. The remaining terminal values occupy a smaller interval and are distinct
+        because the shortcut map permutes the cycle. Sum bands.
+    c-local:
+      action: accept
+      reason: For most low starts the forward average of the two reciprocal sequences
+        is always at most 8A/r. This gives a localized duplicate bound. Dyadic decoding
+        and disjoint forward intervals yield the claim. Complement the label if D<0.
+    c-mass:
+      action: accept
+      reason: Choose Λ=1/p. Either r≤p or (H1) bounds r by a constant times p ln(2/p).
+        Each low visit contributes at most 1/M. Use the trivial bound for p>1/2, and
+        the log-form input for the last implication.
+    c-chain:
+      action: accept
+      reason: Two cheap labels have an inexpensive difference by subadditivity. Both
+        orientations of the offset estimate force their log gaps to be in strict chronological
+        order. Each successive interval spends at least one unit of bP−aQ. Sum positive
+        log gaps and use convexity for the second count.
+    c-quantile:
+      action: accept
+      reason: Translate r cheap labels repeatedly by one with maximum determinant,
+        then complement. The determinant intervals in different layers are disjoint,
+        and the number of inexpensive lengths is bounded.
+    c-free:
+      action: accept
+      reason: Retain the factor D in the upper bound on the magnitude of the signed
+        comparison. Count exactly m occupied intervals by coprimality. Rational bounds
+        on the logarithms certify opposite signs at 779507 and 779508.
+    c-frequency:
+      action: accept
+      reason: For any repeated pair of equal magnitudes a nonzero lag has a logarithmic
+        error paid by the local log corrections and variation. Use the determinant
+        inequality for 176251/111202 and sum over a lap.
+    c-crt:
+      action: accept
+      reason: The preceding blank count u gives a divisor 3^u. The outgoing exponent
+        S fixes a residue modulo 2^S. When S+αu≥n the pair h,u identifies at most
+        one possible negative Z. For other positions use the strict size bound. The
+        outgoing exponent is at most n+1 by integer rounding.
+    c-arcs:
+      action: accept
+      reason: The time of any cumulative exponent below n has at most floor((2b+Δ/ln2)/α)+1
+        possible values. Count starting heights and subsequent ordered exponents,
+        times and heights. Each prefix reducing modulo 2^n determines one starting
+        difference.
+    c-table:
+      action: accept
+      reason: For each width assumption the exact table applies the certified repeat
+        cap, the two-modulus inequality, a single-interval estimate and the recorded
+        first-crossing estimates. The ratio assumptions are additional and separate.
+    c-controls:
+      action: accept
+      reason: Recompute the trace and both exponent masks. Enumerate interval pairs
+        and the costs of differences on the same word. Check distinct representatives
+        with both moduli and retain examples for the omissions.
+  connection_review:
+    c-368c920426ecfdd5cc69876e6555fb91:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-8e0e9634360bd5699c0c97de4d2f3e4f:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-1ac2f86d7e3c2994c099bda89973986a:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-98a256f13e1eb8ed07035c33f6496b8c:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-f6a9eb15821046f66f6470b3d52ac5d0:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-9bdbc58c2ae13c4fb1d4d590bac9d089:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-01a1361ac4c7b6821c5fb0bb0b755ff4:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-design:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-code:
+      considered_claim_ids:
+      - C-deabc25e869a5ec097b3308bd9efa7c6
+      outcome: linked
+      reason: Uses the comparison recurrence and nonzero integer differences.
+    c-blank:
+      considered_claim_ids:
+      - C-deabc25e869a5ec097b3308bd9efa7c6
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Supplies the rescaled recurrence. Controls all nonzero lags after handling
+        bounded heights separately.
+    c-density:
+      considered_claim_ids:
+      - c-code
+      - c-blank
+      - C-5f640e5879f356b28b45e7c5518fe3f1
+      outcome: linked
+      reason: Bounds distinct values with few marks. Bounds frequency of each such
+        value. The earlier unbounded product did not supply a positive density at
+        fixed width.
+    c-variation:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-poly:
+      considered_claim_ids:
+      - c-variation
+      - c-code
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Limits the sum over successive returns. Upper bounds information at
+        a random start. Gives polynomial separation of both lags and log offset.
+    c-all_signs:
+      considered_claim_ids:
+      - c-code
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Limits entropy in terms of support. Controls the lag error.
+    c-tail:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-local:
+      considered_claim_ids:
+      - c-tail
+      - c-code
+      - c-blank
+      outcome: linked
+      reason: Bounds exp(Δ) uniformly. Decodes bounded magnitudes. Localizes the same
+        duplicate argument.
+    c-mass:
+      considered_claim_ids:
+      - c-local
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Gives the count for the chosen threshold. Supplies the lower bound on
+        Δ for the last inequality.
+    c-chain:
+      considered_claim_ids:
+      - c-poly
+      - C-743415ba465f51f797bc7fc5847c85cf
+      - c-1ac2f86d7e3c2994c099bda89973986a
+      - c-98a256f13e1eb8ed07035c33f6496b8c
+      outcome: linked
+      reason: Forbids inexpensive exterior gaps. Bounds the sum of the positive log
+        gaps. One strict sum inequality. Failure without one cost bound.
+    c-quantile:
+      considered_claim_ids:
+      - c-chain
+      outcome: linked
+      reason: Caps the total number of distinct inexpensive labels.
+    c-free:
+      considered_claim_ids:
+      - C-deabc25e869a5ec097b3308bd9efa7c6
+      - C-c671fcbf598d5404a09ef73f11f7811c
+      - C-539950bbed8f5a608a86676a91d070fc
+      - C-9f1a73abd6f35f009b9f460e9864e8d1
+      outcome: linked
+      reason: Uses the adjacent gap recurrence. The previous threshold was 779443.
+        Tightens the earlier finite argument. Uses the occupied levels in the single-shift
+        setting.
+    c-frequency:
+      considered_claim_ids:
+      - c-variation
+      - C-deabc25e869a5ec097b3308bd9efa7c6
+      outcome: linked
+      reason: Yields V≤Δ+2Δ/(D−Δ) using the strictly positive offsets. Supplies nonvanishing
+        magnitudes.
+    c-crt:
+      considered_claim_ids:
+      - C-deabc25e869a5ec097b3308bd9efa7c6
+      - c-f6a9eb15821046f66f6470b3d52ac5d0
+      - c-9bdbc58c2ae13c4fb1d4d590bac9d089
+      - c-01a1361ac4c7b6821c5fb0bb0b755ff4
+      outcome: linked
+      reason: Used for the incoming and outgoing congruences. Linear exceptional inequality
+        for n=47. Linear aggregation for n=47. Weaker assumptions do not guarantee
+        this linear step.
+    c-arcs:
+      considered_claim_ids:
+      - c-code
+      - C-deabc25e869a5ec097b3308bd9efa7c6
+      - c-368c920426ecfdd5cc69876e6555fb91
+      - c-8e0e9634360bd5699c0c97de4d2f3e4f
+      outcome: linked
+      reason: Uses the same two ordered exponent lists and times. The exponent starting
+        at a defect has length at most n+1 for the stated sign and size bounds. One
+        case of the minimum exponent comparison. Without an upper bound the corresponding
+        implication fails.
+    c-table:
+      considered_claim_ids:
+      - c-frequency
+      - c-crt
+      - c-arcs
+      - c-free
+      outcome: linked
+      reason: Gives the multiplicity certificate. Combines the two adjacent moduli.
+        Gives the additional candidate bounds. Distinguish the comparison without
+        a width cap.
+    c-controls:
+      considered_claim_ids:
+      - c-free
+      - c-code
+      - c-crt
+      - c-quantile
+      - c-chain
+      outcome: linked
+      reason: Tests the occupied endpoint sum. Discriminates incomplete records. Checks
+        paired moduli in the scaled recurrence. Finite implication with an empirical
+        outside threshold. Checks label-difference cost and positive segments.
+  follow_up_gaps: []
+edition: 1

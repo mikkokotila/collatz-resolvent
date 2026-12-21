@@ -1,0 +1,42 @@
+id: C-7ff7c8e7df005a52b889dad1ccad9557
+statement: If B/M≤2^b, |Z_i|<2^n, |h_i|≤H≤n and N bounds multiplicity of |Z_i|, then
+  at these upper shifts P+αQ≤(n+α)m+(n+1)2H(1+floor(n/α))N.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8724397ac917539e86a8dc47b8e5d603
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor. Fix Q=137528045312,
+        P=217976794617. Reference length K=72057431991 and target L=114208327604 satisfy
+        QL−PK=1. Upper targets use L=ceil(KP/Q).
+      - Use D>Δ so the sign is fixed. Here H bounds |h_i|.
+    observed: {}
+  outcome:
+    name: Paired moduli and width-dependent bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If B/M≤2^b, |Z_i|<2^n, |h_i|≤H≤n and N bounds multiplicity of |Z_i|, then
+        at these upper shifts P+αQ≤(n+α)m+(n+1)2H(1+floor(n/α))N.
+  provenance:
+    evidence_ids:
+    - E-8724397ac917539e86a8dc47b8e5d603
+    source_ids:
+    - S-fe6af5342adb5eba8e6c00887f08c5b2
+    derivation:
+      kind: calculated
+      method: Paired moduli and width-dependent bound
+      inputs:
+      - Use D>Δ so the sign is fixed. Here H bounds |h_i|.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1

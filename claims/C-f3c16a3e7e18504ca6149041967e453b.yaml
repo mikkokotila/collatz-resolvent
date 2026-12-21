@@ -1,0 +1,46 @@
+id: C-f3c16a3e7e18504ca6149041967e453b
+statement: Under the specified width band, integer bounds n,H and multiplicity N,
+  the k-gap estimate (F5) follows from the number of codes for the first cumulative
+  exponent to reach n.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b447b210155b583e8028e21527e39968
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor. Fix Q=137528045312,
+        P=217976794617. Reference length K=72057431991 and target L=114208327604 satisfy
+        QL−PK=1. Upper targets use L=ceil(KP/Q).
+      - Bounds as in (F4) and n<Q. Formula and six tested choices in finite.md and
+        finite.py.
+    observed: {}
+  outcome:
+    name: Encoding the first crossing on consecutive gaps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the specified width band, integer bounds n,H and multiplicity N,
+        the k-gap estimate (F5) follows from the number of codes for the first cumulative
+        exponent to reach n.
+  provenance:
+    evidence_ids:
+    - E-b447b210155b583e8028e21527e39968
+    source_ids:
+    - S-fe6af5342adb5eba8e6c00887f08c5b2
+    derivation:
+      kind: calculated
+      method: Encoding the first crossing on consecutive gaps
+      inputs:
+      - Bounds as in (F4) and n<Q. Formula and six tested choices in finite.md and
+        finite.py.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1

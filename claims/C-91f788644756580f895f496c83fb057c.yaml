@@ -1,0 +1,43 @@
+id: C-91f788644756580f895f496c83fb057c
+statement: For any integer L and Λ≥1 put A=mean(1/z_i), r=fraction of states z_i≤Λ/A.
+  If r>0 then p≫r/ln(2Λ/r), at every width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-77984bf868f657b1963b8a6e2517b0ae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor.
+      - Absolute constants. A here is the reciprocal average, distinct from the prefix
+        sequence.
+    observed: {}
+  outcome:
+    name: Harmonic mean cutoff
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any integer L and Λ≥1 put A=mean(1/z_i), r=fraction of states z_i≤Λ/A.
+        If r>0 then p≫r/ln(2Λ/r), at every width.
+  provenance:
+    evidence_ids:
+    - E-77984bf868f657b1963b8a6e2517b0ae
+    source_ids:
+    - S-f499e2f8c2b453c9998c64b6c6e78622
+    - S-746a0e8c5874509290e4aa2b0a0d1070
+    derivation:
+      kind: calculated
+      method: Harmonic mean cutoff
+      inputs:
+      - Absolute constants. A here is the reciprocal average, distinct from the prefix
+        sequence.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1

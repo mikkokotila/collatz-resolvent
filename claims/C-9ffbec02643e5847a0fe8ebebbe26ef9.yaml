@@ -1,0 +1,42 @@
+id: C-9ffbec02643e5847a0fe8ebebbe26ef9
+statement: For Z_i=2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i and n=ceil(log₂(2 max|Z|+1)),
+  three n-bit masks of weight at most the number of defects in the forward n positions
+  recover Z_i. At uniform i, H(Z_i)≤3n H₂(min(p,1/2)) bits.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-67b7ee5ac57a5a8586f9792c123eba31
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor.
+      - H₂ is binary entropy. The same derivation works with arbitrary integral L.
+    observed: {}
+  outcome:
+    name: Sparse binary decoding
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For Z_i=2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i and n=ceil(log₂(2 max|Z|+1)),
+        three n-bit masks of weight at most the number of defects in the forward n
+        positions recover Z_i. At uniform i, H(Z_i)≤3n H₂(min(p,1/2)) bits.
+  provenance:
+    evidence_ids:
+    - E-67b7ee5ac57a5a8586f9792c123eba31
+    source_ids:
+    - S-746a0e8c5874509290e4aa2b0a0d1070
+    derivation:
+      kind: calculated
+      method: Sparse binary decoding
+      inputs:
+      - H₂ is binary entropy. The same derivation works with arbitrary integral L.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1

@@ -1,0 +1,50 @@
+id: C-a64f38e78ffd5921b0bc88c20aa85eda
+statement: For some absolute c>0 let T=cQ s/ln(e/s), s=ln(2Q)/ln(2B) and J=min(bP−aQ)
+  over positive integers b and integers a with a/b<α. At most J−1 lengths have any
+  integer target with m<T. Their number plus one is O(Q^(μ/(μ+1)) Δ^(1/(μ+1))). At
+  polynomial width all but o(Q) lengths must have a positive mismatch fraction uniformly
+  over targets.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a4ad5fb5465c500386012090cd01cfcc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least nontrivial ordinary positive integer cycle. Q odd states z_i, P halvings,
+        2^v_i z_(i+1)=3z_i+1. Prefix sums A_i extended cyclically with A_(i+Q)=A_i+P.
+        Minimum M, maximum B, R=B/M, Δ=P ln2−Q ln3, α=log₂3, μ=4.116201. For 0<K<Q
+        and integer L set h_i=A_(i+K)−A_i−L, m=# nonzero h_i, p=m/Q and D=L ln2−K
+        ln3. Default L=ceil(KP/Q) unless specified. No verification floor.
+      - A label and its complement have the same count. The threshold is chosen small
+        enough that the offset estimate holds with twice the threshold.
+    observed: {}
+  outcome:
+    name: Joint order and count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For some absolute c>0 let T=cQ s/ln(e/s), s=ln(2Q)/ln(2B) and J=min(bP−aQ)
+        over positive integers b and integers a with a/b<α. At most J−1 lengths have
+        any integer target with m<T. Their number plus one is O(Q^(μ/(μ+1)) Δ^(1/(μ+1))).
+        At polynomial width all but o(Q) lengths must have a positive mismatch fraction
+        uniformly over targets.
+  provenance:
+    evidence_ids:
+    - E-a4ad5fb5465c500386012090cd01cfcc
+    source_ids:
+    - S-f3644301f0fe522fb8742f499fc8c7b6
+    - S-746a0e8c5874509290e4aa2b0a0d1070
+    - S-3dae160e1474581aa7a0d4cb543dda7f
+    derivation:
+      kind: calculated
+      method: Joint order and count
+      inputs:
+      - A label and its complement have the same count. The threshold is chosen small
+        enough that the offset estimate holds with twice the threshold.
+edition:
+  submission_id: RUN-66510acf69b4e7bbbb26c8759d8032b5
+  number: 1
