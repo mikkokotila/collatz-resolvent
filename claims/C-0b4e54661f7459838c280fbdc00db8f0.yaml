@@ -1,0 +1,44 @@
+id: C-0b4e54661f7459838c280fbdc00db8f0
+statement: Fix k. Suppose n consecutive parity bits are split into at most k pieces,
+  each internally periodic with its own period at most h<P. If h=o(n) then log₂(x+1)≥(1−o(1))n
+  for the initial integer state x. In general n≤C_k h+2log₂(x+1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-448a411af0a4501186a1e1cffa2f0706
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - Pieces may be shorter than their comparison period. No divisibility of P by
+        those periods is required.
+    observed: {}
+  outcome:
+    name: Intervals made from short repeated patterns
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fix k. Suppose n consecutive parity bits are split into at most k pieces,
+        each internally periodic with its own period at most h<P. If h=o(n) then log₂(x+1)≥(1−o(1))n
+        for the initial integer state x. In general n≤C_k h+2log₂(x+1).
+  provenance:
+    evidence_ids:
+    - E-448a411af0a4501186a1e1cffa2f0706
+    source_ids:
+    - S-c2d87f5941995daba330e4848c0a2fa6
+    - S-de5ac2a4b8d751e3b4b7d6604011066d
+    derivation:
+      kind: calculated
+      method: Intervals made from short repeated patterns
+      inputs:
+      - Pieces may be shorter than their comparison period. No divisibility of P by
+        those periods is required.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

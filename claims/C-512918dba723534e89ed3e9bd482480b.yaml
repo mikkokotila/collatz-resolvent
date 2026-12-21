@@ -1,0 +1,47 @@
+id: C-512918dba723534e89ed3e9bd482480b
+statement: If Q≥3 and 0<L ln2−K ln3<Δ, then Q≤(2log₂Q+1)(λ^(m+1)−1)/(λ−1)−1. This
+  includes the case QL=PK.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-56ec46666a2b5d6c9004d16d1542ae35
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Finite. No logarithmic form threshold required.
+    observed: {}
+  outcome:
+    name: Finite inequality for interior labels
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If Q≥3 and 0<L ln2−K ln3<Δ, then Q≤(2log₂Q+1)(λ^(m+1)−1)/(λ−1)−1. This
+        includes the case QL=PK.
+  provenance:
+    evidence_ids:
+    - E-56ec46666a2b5d6c9004d16d1542ae35
+    source_ids:
+    - S-4ca6f52bc3985caf8011d34b4039ff9d
+    - S-3d7c9445a7455dd6a69cdccf6e0f5904
+    - S-2d9ed73959d0594881495064218b2482
+    derivation:
+      kind: calculated
+      method: Finite inequality for interior labels
+      inputs:
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Finite. No logarithmic form threshold required.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

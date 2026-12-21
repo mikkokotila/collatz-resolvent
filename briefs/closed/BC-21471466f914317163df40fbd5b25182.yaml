@@ -1,0 +1,1136 @@
+schema_version: '1.3'
+id: BC-21471466f914317163df40fbd5b25182
+submission_id: RUN-21471466f914317163df40fbd5b25182
+input_method: source_material
+submission_sha256: 7b8916c042130aca5a155aa6b5608d9daf1bfdea97ee940b4356178d9fbafbd1
+completed_at: '2026-12-21T13:32:08.103508Z'
+claim_dispositions:
+- candidate_id: c-1ac21533f7db58c07623b746e1a00b98
+  disposition: created
+  claim_id: C-506bf6cdfbfd5d5eb03b871b7896b8dc
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-a4242291103311ea7a3dfb38b6da9661
+  disposition: created
+  claim_id: C-d683c16e2ca55e6ab271cdae756bd8ff
+  reason: Conditional linear result as recorded. Counterexamples concern only the
+    specified weakened conditions.
+- candidate_id: c-6fd053636f421ad9547f9f512468cd74
+  disposition: created
+  claim_id: C-6f24eb4b938a58a6a292adac508373f3
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-8ef8229d7ba53f96265ece11af592eb3
+  disposition: created
+  claim_id: C-e33c46b05fd55670a8c5b5b1ee51efdf
+  reason: Conditional linear result as recorded. Counterexamples concern only the
+    specified weakened conditions.
+- candidate_id: c-36bf18c34cd83d3cd6b323d63c9c4273
+  disposition: created
+  claim_id: C-a6f81aad161651c6ae4faccbe0700ce2
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-804d149ab74512ed92573345f5a090de
+  disposition: created
+  claim_id: C-43b622bb637d5a3598a2724f9854c1e8
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-e35d5d28cec76f0653dc06307ef49bb0
+  disposition: created
+  claim_id: C-a2a903130a6a59efad4fb9c80000b7c2
+  reason: Conditional linear result as recorded. Counterexamples concern only the
+    specified weakened conditions.
+- candidate_id: c-6bac17f9f41471d745c9cbc9fdcf3df2
+  disposition: created
+  claim_id: C-9d4da12290675849b40242bd39422cbf
+  reason: Replayed conditional linear implication only.
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-297612c231385a86a67d9352f4f3c155
+  reason: Use both winners. Their rankings depend on the weights and costs.
+- candidate_id: c-run
+  disposition: created
+  claim_id: C-ddcb2900d4925b4c81fc296ad89d60f8
+  reason: The range of L-window weights is at most s/2 by variation. At each mark
+    one partner is M. A run of length t forces 2^t to divide a nonzero difference.
+    Iterate the growth estimate through successive mismatches.
+- candidate_id: c-marks
+  disposition: created
+  claim_id: C-d6701127a22d5db9bec8427b4c951529
+  reason: The b marked blocks have odd counts whose range is at most s/2 because translation
+    is transitive. Center any j blocks by comparing their mean to the other b−j. At
+    least one interval has at most floor(s/b) mismatches.
+- candidate_id: c-finite
+  disposition: created
+  claim_id: C-a91cce917f6151218aef9ac1540ca341
+  reason: The 104 bounded bands use one rational witness each for log base 3 of 2.
+    A global bound covers P≥2^141. The uncentered calculation gave 496 and 1952 at
+    order 16. The centered calculation improves or ties all 735 entries.
+- candidate_id: c-comparison
+  disposition: created
+  claim_id: C-33100797d61151cbad7e99dd768481cb
+  reason: Use Q>137500000000 and P>λQ. Preserve the strict second endpoint of the
+    comparison paper. It has additional observations for special shifts.
+- candidate_id: c-many
+  disposition: created
+  claim_id: C-04dc86464e335f0580edf9e633d4af57
+  reason: Mark a multiples of L, control both initial sizes by summation and apply
+    the run estimate in disjoint intervals. For the second result mark s+1 multiples
+    and use the pigeonhole principle.
+- candidate_id: c-near
+  disposition: created
+  claim_id: C-88c226eeda5e510b86ef8541283b1fdf
+  reason: Use many marked intervals to get a distance d≤P^(1−ξ). At lag d the log
+    ratio is O_C(ln P), so growth of both partners per step is too small to span one
+    lap with the available matching runs if d/ln P is unbounded.
+- candidate_id: c-template
+  disposition: created
+  claim_id: C-d4b7d1792b7455c79c4592a59650ce69
+  reason: The rational periodic solution has odd denominator. After clearing, each
+    difference is nonzero and an agreement run gives a power of two dividing its first
+    difference. Bound the height by centered prefix counts.
+- candidate_id: c-cut
+  disposition: created
+  claim_id: C-bed1e942cbdf5edaa6a37e23e50e7544
+  reason: Work on a smallest rational linear subspace recurring infinitely often.
+    Compare bases at infinity, 2 and 3. A smaller start separates the first coordinate
+    in time from the terminal form. Projection across that cut forces a zero chronological
+    prefix.
+- candidate_id: c-far
+  disposition: created
+  claim_id: C-9d2b14badf3f5d1f934a598319880d0a
+  reason: Average over intervals with at most a fixed number of errors and length
+    near (b+1)P/e. The coefficients after clearing the denominator have logarithmic
+    size O(g). Take the limit before increasing b. Use the prefix estimate for H.
+- candidate_id: c-minority
+  disposition: created
+  claim_id: C-60261aa825b45f5681571cbd6c7e4c7e
+  reason: Choose the majority on each coset. If the minority set has size e≥2t, the
+    floor(e/(2t))-fold sumset has size at most 4e/3 by overlaps. Disjoint neighborhoods
+    along a shortest path give the reverse bound.
+- candidate_id: c-spectrum
+  disposition: created
+  claim_id: C-9dd57274aa7858c6877344a41fced7fb
+  reason: If there are too many rotations then g≤P/|S| and e<2t. In the smaller range
+    the elementary bounds already conflict. At the endpoint suppose |S|/t diverges,
+    forcing ge=o(P).
+- candidate_id: c-pieces
+  disposition: created
+  claim_id: C-0b4e54661f7459838c280fbdc00db8f0
+  reason: Use the product of the odd denominators of the k comparison orbits. Errors
+    occur only at piece boundaries. Equality anywhere with any such orbit would force
+    a smaller period. If the second conclusion fails, the first applies along a contradicting
+    sequence.
+- candidate_id: c-short
+  disposition: created
+  claim_id: C-a8f9d82684a9512d8e54d522e49e7c7d
+  reason: Begin at the minimum. Cut after every b mismatches. Within each interval
+    split just after the mismatches into at most b+1 pieces of internal period h.
+    For any proposed logarithmic bound take b fixed and sufficiently large to contradict
+    the length of one lap.
+- candidate_id: c-order
+  disposition: created
+  claim_id: C-1104163b247154c7b267cf71b5aba06b
+  reason: The bounded multiple has to be exactly zero modulo P because a positive
+    small distance would have at most q times as many mismatches. Use the separated
+    marks at fixed order and count elements of each order.
+- candidate_id: c-transfer
+  disposition: created
+  claim_id: C-08baf2bfba7752a68ac7c8abf982b5f8
+  reason: Each successful start is odd at both ends. Two strict majority sets of odd
+    starts must intersect and arrival times at a common start increase strictly with
+    K. Since P/Q is bounded asymptotically, apply the spectrum result at 2t.
+- candidate_id: c-prefix
+  disposition: created
+  claim_id: C-12f5eb1d5ccd5fd7b195ed874089364c
+  reason: Unroll the two shifted orbits separately and truncate by exponent. Unequal
+    stop times leave different powers of three since every cycle state is a unit at
+    three. Equal times reduce to a nonzero shifted difference.
+- candidate_id: c-local
+  disposition: created
+  claim_id: C-3ef3fa46774458eeafbe8795cb8b7e1f
+  reason: At most 2b signed terms survive. A minimal rational subspace argument at
+    infinity, 2 and 3 would project to a vanishing partial sum if the start were too
+    small. Count incidences with the next ceil(2J) positions and then increase b.
+- candidate_id: c-repeats
+  disposition: created
+  claim_id: C-9434e7f145db5a8d92321174c20833ce
+  reason: Remove the starts admitting an interval of high defect density. On each
+    dyadic band count the remaining magnitudes by three sparse masks and the binomial
+    tail. The return distances per magnitude in each direction sum to Q.
+- candidate_id: c-drops
+  disposition: created
+  claim_id: C-2e913ba388045887895e5b0458407250
+  reason: A repeat forces a nonnegligible logarithmic correction somewhere on each
+    arc. Bound the other corrections up to the first such position forward and from
+    the last such position backward. In reverse start one state after the defect.
+- candidate_id: c-quantile
+  disposition: created
+  claim_id: C-b05bb65076b85f1d82babd3b9a004266
+  reason: Take the complementary label if necessary. After an interval scan controls
+    the two reciprocal sums, a low blank with a short repeat has X_i^(1/2) bounded
+    by a constant times Λ divided by the removed fraction. Combine L3 and L5 with
+    the explicit forward drop estimate preceding L7.
+- candidate_id: c-width
+  disposition: created
+  claim_id: C-91757352278754aab058348ec1880e07
+  reason: Take Λ=exp(C/p) for arbitrary fixed C, then use Λ=1/p to bound the number
+    of low states and charge the reciprocal sum. The inequalities QA/4≤Δ≤QA/3 relate
+    the scales.
+- candidate_id: c-window
+  disposition: created
+  claim_id: C-23cd2d1260cb5922a8acea5bfb1d0554
+  reason: Orient the comparison by complementing so L ln2≥K ln3. Start at the minimum,
+    skip initial defects and take intervals starting at blanks with at most b defects
+    each. L1 bounds their lengths by the logarithm of the starting difference. For
+    each proposed logarithmic upper bound take b fixed and sufficiently large.
+- candidate_id: c-internal
+  disposition: created
+  claim_id: C-512918dba723534e89ed3e9bd482480b
+  reason: The difference at each blank is at most (exp(Δ)−1) times the state. From
+    the minimum the initial constant is bounded by Q squared. A run of blanks gives
+    divisibility by a power of two. Iterate the bound for consecutive runs.
+- candidate_id: c-controls
+  disposition: created
+  claim_id: C-e00fac2fea245273aef8aa051f726d43
+  reason: Retain the original failing checker. Restrict its unit assertion to words
+    with a one. Check 27610 cleared piece transitions and 9351 nonzero boundaries.
+    A one-bit length-40 control has 40 rotations at distance at most two.
+created:
+  claims:
+  - claims/C-04dc86464e335f0580edf9e633d4af57.yaml
+  - claims/C-08baf2bfba7752a68ac7c8abf982b5f8.yaml
+  - claims/C-0b4e54661f7459838c280fbdc00db8f0.yaml
+  - claims/C-1104163b247154c7b267cf71b5aba06b.yaml
+  - claims/C-12f5eb1d5ccd5fd7b195ed874089364c.yaml
+  - claims/C-23cd2d1260cb5922a8acea5bfb1d0554.yaml
+  - claims/C-297612c231385a86a67d9352f4f3c155.yaml
+  - claims/C-2e913ba388045887895e5b0458407250.yaml
+  - claims/C-33100797d61151cbad7e99dd768481cb.yaml
+  - claims/C-3ef3fa46774458eeafbe8795cb8b7e1f.yaml
+  - claims/C-43b622bb637d5a3598a2724f9854c1e8.yaml
+  - claims/C-506bf6cdfbfd5d5eb03b871b7896b8dc.yaml
+  - claims/C-512918dba723534e89ed3e9bd482480b.yaml
+  - claims/C-60261aa825b45f5681571cbd6c7e4c7e.yaml
+  - claims/C-6f24eb4b938a58a6a292adac508373f3.yaml
+  - claims/C-88c226eeda5e510b86ef8541283b1fdf.yaml
+  - claims/C-91757352278754aab058348ec1880e07.yaml
+  - claims/C-9434e7f145db5a8d92321174c20833ce.yaml
+  - claims/C-9d2b14badf3f5d1f934a598319880d0a.yaml
+  - claims/C-9d4da12290675849b40242bd39422cbf.yaml
+  - claims/C-9dd57274aa7858c6877344a41fced7fb.yaml
+  - claims/C-a2a903130a6a59efad4fb9c80000b7c2.yaml
+  - claims/C-a6f81aad161651c6ae4faccbe0700ce2.yaml
+  - claims/C-a8f9d82684a9512d8e54d522e49e7c7d.yaml
+  - claims/C-a91cce917f6151218aef9ac1540ca341.yaml
+  - claims/C-b05bb65076b85f1d82babd3b9a004266.yaml
+  - claims/C-bed1e942cbdf5edaa6a37e23e50e7544.yaml
+  - claims/C-d4b7d1792b7455c79c4592a59650ce69.yaml
+  - claims/C-d6701127a22d5db9bec8427b4c951529.yaml
+  - claims/C-d683c16e2ca55e6ab271cdae756bd8ff.yaml
+  - claims/C-ddcb2900d4925b4c81fc296ad89d60f8.yaml
+  - claims/C-e00fac2fea245273aef8aa051f726d43.yaml
+  - claims/C-e33c46b05fd55670a8c5b5b1ee51efdf.yaml
+  evidence:
+  - evidence/E-112f65a6494450d6b0c116cbfa9cbfdf.yaml
+  - evidence/E-140ffb78aeaf5ba581f700bc52eb90ce.yaml
+  - evidence/E-17dc90533c4a50baaf50fe91d3ed5281.yaml
+  - evidence/E-18318bad1d9f5269845cebb0def37cd0.yaml
+  - evidence/E-237430fd79ef5b4cb71e570bb3043585.yaml
+  - evidence/E-2fdb309b92885a9e93fdbc9d695ea2c7.yaml
+  - evidence/E-39534eebf231576cbd7045d0b6d03ab6.yaml
+  - evidence/E-448a411af0a4501186a1e1cffa2f0706.yaml
+  - evidence/E-450dea1f47925125a1487ae71d4caa8a.yaml
+  - evidence/E-45457b55281856998779a6168e81689d.yaml
+  - evidence/E-4d7377659fa6526981eec1718726c517.yaml
+  - evidence/E-564125d61b1659bba47f939ce46508b6.yaml
+  - evidence/E-5658791c70855f4e9a8ee43f1adebee7.yaml
+  - evidence/E-56ec46666a2b5d6c9004d16d1542ae35.yaml
+  - evidence/E-5e39918562175116aca94c4e6963e7a9.yaml
+  - evidence/E-64435b02722757fc8be53eaafc94dba8.yaml
+  - evidence/E-64ade7eaaeda524d9c3ca72c80deed6e.yaml
+  - evidence/E-6a429d7253325f5fab554ddce9e1a6d1.yaml
+  - evidence/E-74d7666e9fb35ae7af22c847a1e70f6e.yaml
+  - evidence/E-7f76057da1e15256b1717e561818750e.yaml
+  - evidence/E-8c482d6e64115442b351827b9211f057.yaml
+  - evidence/E-9db0838c544553f99f217a1d813ac81e.yaml
+  - evidence/E-ac9015df60ac5d7da5a953b74c3b9109.yaml
+  - evidence/E-c11e1dd12d7b5329bf681e6664f11f3d.yaml
+  - evidence/E-c7453cadf8f85a818a6b8fbb9593d417.yaml
+  - evidence/E-cb579c8ce6315d90ab16a6a9bd574fcf.yaml
+  - evidence/E-d5e898c5abba5f3989a2fd5c741ecdc4.yaml
+  - evidence/E-e0ee0592240b55f7924155a049fa9934.yaml
+  - evidence/E-e7623035358c5e469552110225b25fd8.yaml
+  - evidence/E-f2d5fb0ebeca5782aa85e08c8bf565e7.yaml
+  - evidence/E-f752b35ef44c565c860b7eeac7d13c52.yaml
+  - evidence/E-fc03e60f4d32505380c07a06821faafc.yaml
+  - evidence/E-fd7f5a1b2d955bd0a8d0043934b9e508.yaml
+  sources:
+  - sources/S-0bbd8c4e240d5bf2968e85fd759eea75.yaml
+  - sources/S-105d58519fdd5c1ca3c64b87fe131808.yaml
+  - sources/S-2085b4082b8a5eb69b7156ba62340dcd.yaml
+  - sources/S-2d9ed73959d0594881495064218b2482.yaml
+  - sources/S-3d7c9445a7455dd6a69cdccf6e0f5904.yaml
+  - sources/S-3e992d8e695a53ef9a82a1328ae40974.yaml
+  - sources/S-4106bb752c8051d3b0d938bac5908a21.yaml
+  - sources/S-457fc5d7358f5388b6112bbc1cfd99e4.yaml
+  - sources/S-4ca6f52bc3985caf8011d34b4039ff9d.yaml
+  - sources/S-4d3ea0bc043b57a388ac6975e15c3f97.yaml
+  - sources/S-683c4d8a661e5a238db837bea2a5d595.yaml
+  - sources/S-68cd73d5cde55e9d83f381e4f172669c.yaml
+  - sources/S-7d88b85b92805988b97c69f9a0746fe4.yaml
+  - sources/S-9093688a575c5312a4a844ad5fb99d7e.yaml
+  - sources/S-955696a4cee75bf7ac4a0d8672a1c11e.yaml
+  - sources/S-a445793d74c8507d994680cc13fa3122.yaml
+  - sources/S-b23aa87c48ce57a883d294038180716e.yaml
+  - sources/S-ba6985440c595669ba821c3b8e328ef0.yaml
+  - sources/S-bd667a35f01f58269f431ec8312c9cd5.yaml
+  - sources/S-c2d87f5941995daba330e4848c0a2fa6.yaml
+  - sources/S-de5ac2a4b8d751e3b4b7d6604011066d.yaml
+  - sources/S-f5400ede9e955508a4e51d2c89e06903.yaml
+  graph:
+  - graph/R-011247cec314532eaa2da96f1677a0ea.yaml
+  - graph/R-0128770f408e58e7903362b46b07808b.yaml
+  - graph/R-0543d4d3ad9c5927b4fe1c3498c93fe5.yaml
+  - graph/R-0626738a77025c92a3dc8fb9591ba0db.yaml
+  - graph/R-077e6aa916625420a23001217f22fa01.yaml
+  - graph/R-0961dc5cee455699bcf457b667b1693e.yaml
+  - graph/R-0d334dad55fa5ffb9a0d43d3c9282940.yaml
+  - graph/R-0d7d0e463963569db8f25dd9a60d93fd.yaml
+  - graph/R-12a0684471e55beeaa7394edbc688fb0.yaml
+  - graph/R-146ae081f1d45912ad84ee18c659a414.yaml
+  - graph/R-15961961eef45cda978fa93b894e31df.yaml
+  - graph/R-1cd615ab81705d73a0327ad5f08f6128.yaml
+  - graph/R-1eea797ee89e58ce9f09ca096b43ecbe.yaml
+  - graph/R-1fbbdd6cb38c533f9fb2a71735eb2788.yaml
+  - graph/R-209e76391bcc548494fa3399331658fb.yaml
+  - graph/R-23cd5cd160f0502eb27c1f615e508ce2.yaml
+  - graph/R-25c40c46f0cd5cb39b66ec8c1d58d28a.yaml
+  - graph/R-25d3967adf7159618c177407c8e1932d.yaml
+  - graph/R-27353aac22b9561aa07b226ee9da7ff8.yaml
+  - graph/R-27f957aad1b95d428cdafdcd38e46c8a.yaml
+  - graph/R-305cae3ab8835032b6d8d8ec0f06aa09.yaml
+  - graph/R-315b40d402ff504fb593232e22acf05f.yaml
+  - graph/R-3a2435f5dff35d7fa59eb12624b9149c.yaml
+  - graph/R-3a6cfbf6bc71507aa383f4dbab9353ab.yaml
+  - graph/R-42796b3775345de99633c3ccb961d4a3.yaml
+  - graph/R-4e8cbcd00bc65987ac0b1b0627703cba.yaml
+  - graph/R-555b2cf164b559e8bfa5354f1224c3c1.yaml
+  - graph/R-55d549157dd45b7aa2a773f5f73c7501.yaml
+  - graph/R-591191f83aa05f4fa9ecd529db595ed6.yaml
+  - graph/R-6109416ac598592f96124b4cf9cd552a.yaml
+  - graph/R-6dd73b63f7a5519387bf60d3fe4e6f7c.yaml
+  - graph/R-7605af6e14e65a25854c8c62ae99ca73.yaml
+  - graph/R-761136cf73255af4891ecee2da23668f.yaml
+  - graph/R-798cb6fe2f245569b210328677c0bd26.yaml
+  - graph/R-7aef5409032a5086869af1ebac333519.yaml
+  - graph/R-7e636c99b28254e893cd0d0a9fac1f36.yaml
+  - graph/R-82ac606256835a7ab62365360ad0ff44.yaml
+  - graph/R-931aac0e8b245d208a314b0344acbc9b.yaml
+  - graph/R-97eb55646b7d5037b34d191da6e9ed43.yaml
+  - graph/R-ab99e157bd4d555090cde8976e13aa69.yaml
+  - graph/R-af861d248fc45593b23f0a415d59df10.yaml
+  - graph/R-b21692170ec55968a0ace9a7e02e93a7.yaml
+  - graph/R-b7e8fcb0fd715f10ac6694fb1fd6391f.yaml
+  - graph/R-bc63b02d0982574cafb8738d1dae702b.yaml
+  - graph/R-c1006de8b4b25be5b536631a59adb9fe.yaml
+  - graph/R-c108c8519359513cac216882f867e74b.yaml
+  - graph/R-c13abfacd2805350bc61f6ed95b64464.yaml
+  - graph/R-c2c6ec5187545e9d90e08dd9975dd1da.yaml
+  - graph/R-c32cc6d7136750118539548a2350ad77.yaml
+  - graph/R-ce2341c85fb756fe8272ede565e4b6f2.yaml
+  - graph/R-d1161df410a65347a3e8b57d6993d894.yaml
+  - graph/R-d88aeefb2eed50458e6bf4e00d7dfb0d.yaml
+  - graph/R-d8934db745135419bd0a50cf2e5bac68.yaml
+  - graph/R-de4ff6728be453efa1c8a406bfa1f896.yaml
+  - graph/R-dea92efce4f954298668eceea4c69aa5.yaml
+  - graph/R-e95664c66fd05898b9b5c3765283c8a2.yaml
+  - graph/R-edb5d558d7f25ac2b87d3401afa41861.yaml
+  - graph/R-f103a019d24a57878e1ad009a4907f3b.yaml
+  - graph/R-f61f9553c50c57f3b8036c27065628a8.yaml
+  - graph/R-f7b8a7622aae537ca2aba7ad08933e0a.yaml
+  questions:
+  - questions/Q-47dc840ef2145965990a60e134eaa9a6.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-04dc86464e335f0580edf9e633d4af57.yaml
+- claims/C-08baf2bfba7752a68ac7c8abf982b5f8.yaml
+- claims/C-0b4e54661f7459838c280fbdc00db8f0.yaml
+- claims/C-1104163b247154c7b267cf71b5aba06b.yaml
+- claims/C-12f5eb1d5ccd5fd7b195ed874089364c.yaml
+- claims/C-23cd2d1260cb5922a8acea5bfb1d0554.yaml
+- claims/C-297612c231385a86a67d9352f4f3c155.yaml
+- claims/C-2e913ba388045887895e5b0458407250.yaml
+- claims/C-33100797d61151cbad7e99dd768481cb.yaml
+- claims/C-3ef3fa46774458eeafbe8795cb8b7e1f.yaml
+- claims/C-43b622bb637d5a3598a2724f9854c1e8.yaml
+- claims/C-506bf6cdfbfd5d5eb03b871b7896b8dc.yaml
+- claims/C-512918dba723534e89ed3e9bd482480b.yaml
+- claims/C-60261aa825b45f5681571cbd6c7e4c7e.yaml
+- claims/C-6f24eb4b938a58a6a292adac508373f3.yaml
+- claims/C-88c226eeda5e510b86ef8541283b1fdf.yaml
+- claims/C-91757352278754aab058348ec1880e07.yaml
+- claims/C-9434e7f145db5a8d92321174c20833ce.yaml
+- claims/C-9d2b14badf3f5d1f934a598319880d0a.yaml
+- claims/C-9d4da12290675849b40242bd39422cbf.yaml
+- claims/C-9dd57274aa7858c6877344a41fced7fb.yaml
+- claims/C-a2a903130a6a59efad4fb9c80000b7c2.yaml
+- claims/C-a6f81aad161651c6ae4faccbe0700ce2.yaml
+- claims/C-a8f9d82684a9512d8e54d522e49e7c7d.yaml
+- claims/C-a91cce917f6151218aef9ac1540ca341.yaml
+- claims/C-b05bb65076b85f1d82babd3b9a004266.yaml
+- claims/C-bed1e942cbdf5edaa6a37e23e50e7544.yaml
+- claims/C-d4b7d1792b7455c79c4592a59650ce69.yaml
+- claims/C-d6701127a22d5db9bec8427b4c951529.yaml
+- claims/C-d683c16e2ca55e6ab271cdae756bd8ff.yaml
+- claims/C-ddcb2900d4925b4c81fc296ad89d60f8.yaml
+- claims/C-e00fac2fea245273aef8aa051f726d43.yaml
+- claims/C-e33c46b05fd55670a8c5b5b1ee51efdf.yaml
+- evidence/E-112f65a6494450d6b0c116cbfa9cbfdf.yaml
+- evidence/E-140ffb78aeaf5ba581f700bc52eb90ce.yaml
+- evidence/E-17dc90533c4a50baaf50fe91d3ed5281.yaml
+- evidence/E-18318bad1d9f5269845cebb0def37cd0.yaml
+- evidence/E-237430fd79ef5b4cb71e570bb3043585.yaml
+- evidence/E-2fdb309b92885a9e93fdbc9d695ea2c7.yaml
+- evidence/E-39534eebf231576cbd7045d0b6d03ab6.yaml
+- evidence/E-448a411af0a4501186a1e1cffa2f0706.yaml
+- evidence/E-450dea1f47925125a1487ae71d4caa8a.yaml
+- evidence/E-45457b55281856998779a6168e81689d.yaml
+- evidence/E-4d7377659fa6526981eec1718726c517.yaml
+- evidence/E-564125d61b1659bba47f939ce46508b6.yaml
+- evidence/E-5658791c70855f4e9a8ee43f1adebee7.yaml
+- evidence/E-56ec46666a2b5d6c9004d16d1542ae35.yaml
+- evidence/E-5e39918562175116aca94c4e6963e7a9.yaml
+- evidence/E-64435b02722757fc8be53eaafc94dba8.yaml
+- evidence/E-64ade7eaaeda524d9c3ca72c80deed6e.yaml
+- evidence/E-6a429d7253325f5fab554ddce9e1a6d1.yaml
+- evidence/E-74d7666e9fb35ae7af22c847a1e70f6e.yaml
+- evidence/E-7f76057da1e15256b1717e561818750e.yaml
+- evidence/E-8c482d6e64115442b351827b9211f057.yaml
+- evidence/E-9db0838c544553f99f217a1d813ac81e.yaml
+- evidence/E-ac9015df60ac5d7da5a953b74c3b9109.yaml
+- evidence/E-c11e1dd12d7b5329bf681e6664f11f3d.yaml
+- evidence/E-c7453cadf8f85a818a6b8fbb9593d417.yaml
+- evidence/E-cb579c8ce6315d90ab16a6a9bd574fcf.yaml
+- evidence/E-d5e898c5abba5f3989a2fd5c741ecdc4.yaml
+- evidence/E-e0ee0592240b55f7924155a049fa9934.yaml
+- evidence/E-e7623035358c5e469552110225b25fd8.yaml
+- evidence/E-f2d5fb0ebeca5782aa85e08c8bf565e7.yaml
+- evidence/E-f752b35ef44c565c860b7eeac7d13c52.yaml
+- evidence/E-fc03e60f4d32505380c07a06821faafc.yaml
+- evidence/E-fd7f5a1b2d955bd0a8d0043934b9e508.yaml
+- graph/R-011247cec314532eaa2da96f1677a0ea.yaml
+- graph/R-0128770f408e58e7903362b46b07808b.yaml
+- graph/R-0543d4d3ad9c5927b4fe1c3498c93fe5.yaml
+- graph/R-0626738a77025c92a3dc8fb9591ba0db.yaml
+- graph/R-077e6aa916625420a23001217f22fa01.yaml
+- graph/R-0961dc5cee455699bcf457b667b1693e.yaml
+- graph/R-0d334dad55fa5ffb9a0d43d3c9282940.yaml
+- graph/R-0d7d0e463963569db8f25dd9a60d93fd.yaml
+- graph/R-12a0684471e55beeaa7394edbc688fb0.yaml
+- graph/R-146ae081f1d45912ad84ee18c659a414.yaml
+- graph/R-15961961eef45cda978fa93b894e31df.yaml
+- graph/R-1cd615ab81705d73a0327ad5f08f6128.yaml
+- graph/R-1eea797ee89e58ce9f09ca096b43ecbe.yaml
+- graph/R-1fbbdd6cb38c533f9fb2a71735eb2788.yaml
+- graph/R-209e76391bcc548494fa3399331658fb.yaml
+- graph/R-23cd5cd160f0502eb27c1f615e508ce2.yaml
+- graph/R-25c40c46f0cd5cb39b66ec8c1d58d28a.yaml
+- graph/R-25d3967adf7159618c177407c8e1932d.yaml
+- graph/R-27353aac22b9561aa07b226ee9da7ff8.yaml
+- graph/R-27f957aad1b95d428cdafdcd38e46c8a.yaml
+- graph/R-305cae3ab8835032b6d8d8ec0f06aa09.yaml
+- graph/R-315b40d402ff504fb593232e22acf05f.yaml
+- graph/R-3a2435f5dff35d7fa59eb12624b9149c.yaml
+- graph/R-3a6cfbf6bc71507aa383f4dbab9353ab.yaml
+- graph/R-42796b3775345de99633c3ccb961d4a3.yaml
+- graph/R-4e8cbcd00bc65987ac0b1b0627703cba.yaml
+- graph/R-555b2cf164b559e8bfa5354f1224c3c1.yaml
+- graph/R-55d549157dd45b7aa2a773f5f73c7501.yaml
+- graph/R-591191f83aa05f4fa9ecd529db595ed6.yaml
+- graph/R-6109416ac598592f96124b4cf9cd552a.yaml
+- graph/R-6dd73b63f7a5519387bf60d3fe4e6f7c.yaml
+- graph/R-7605af6e14e65a25854c8c62ae99ca73.yaml
+- graph/R-761136cf73255af4891ecee2da23668f.yaml
+- graph/R-798cb6fe2f245569b210328677c0bd26.yaml
+- graph/R-7aef5409032a5086869af1ebac333519.yaml
+- graph/R-7e636c99b28254e893cd0d0a9fac1f36.yaml
+- graph/R-82ac606256835a7ab62365360ad0ff44.yaml
+- graph/R-931aac0e8b245d208a314b0344acbc9b.yaml
+- graph/R-97eb55646b7d5037b34d191da6e9ed43.yaml
+- graph/R-ab99e157bd4d555090cde8976e13aa69.yaml
+- graph/R-af861d248fc45593b23f0a415d59df10.yaml
+- graph/R-b21692170ec55968a0ace9a7e02e93a7.yaml
+- graph/R-b7e8fcb0fd715f10ac6694fb1fd6391f.yaml
+- graph/R-bc63b02d0982574cafb8738d1dae702b.yaml
+- graph/R-c1006de8b4b25be5b536631a59adb9fe.yaml
+- graph/R-c108c8519359513cac216882f867e74b.yaml
+- graph/R-c13abfacd2805350bc61f6ed95b64464.yaml
+- graph/R-c2c6ec5187545e9d90e08dd9975dd1da.yaml
+- graph/R-c32cc6d7136750118539548a2350ad77.yaml
+- graph/R-ce2341c85fb756fe8272ede565e4b6f2.yaml
+- graph/R-d1161df410a65347a3e8b57d6993d894.yaml
+- graph/R-d88aeefb2eed50458e6bf4e00d7dfb0d.yaml
+- graph/R-d8934db745135419bd0a50cf2e5bac68.yaml
+- graph/R-de4ff6728be453efa1c8a406bfa1f896.yaml
+- graph/R-dea92efce4f954298668eceea4c69aa5.yaml
+- graph/R-e95664c66fd05898b9b5c3765283c8a2.yaml
+- graph/R-edb5d558d7f25ac2b87d3401afa41861.yaml
+- graph/R-f103a019d24a57878e1ad009a4907f3b.yaml
+- graph/R-f61f9553c50c57f3b8036c27065628a8.yaml
+- graph/R-f7b8a7622aae537ca2aba7ad08933e0a.yaml
+- questions/Q-47dc840ef2145965990a60e134eaa9a6.yaml
+- sources/S-0bbd8c4e240d5bf2968e85fd759eea75.yaml
+- sources/S-105d58519fdd5c1ca3c64b87fe131808.yaml
+- sources/S-2085b4082b8a5eb69b7156ba62340dcd.yaml
+- sources/S-2d9ed73959d0594881495064218b2482.yaml
+- sources/S-3d7c9445a7455dd6a69cdccf6e0f5904.yaml
+- sources/S-3e992d8e695a53ef9a82a1328ae40974.yaml
+- sources/S-4106bb752c8051d3b0d938bac5908a21.yaml
+- sources/S-457fc5d7358f5388b6112bbc1cfd99e4.yaml
+- sources/S-4ca6f52bc3985caf8011d34b4039ff9d.yaml
+- sources/S-4d3ea0bc043b57a388ac6975e15c3f97.yaml
+- sources/S-683c4d8a661e5a238db837bea2a5d595.yaml
+- sources/S-68cd73d5cde55e9d83f381e4f172669c.yaml
+- sources/S-7d88b85b92805988b97c69f9a0746fe4.yaml
+- sources/S-9093688a575c5312a4a844ad5fb99d7e.yaml
+- sources/S-955696a4cee75bf7ac4a0d8672a1c11e.yaml
+- sources/S-a445793d74c8507d994680cc13fa3122.yaml
+- sources/S-b23aa87c48ce57a883d294038180716e.yaml
+- sources/S-ba6985440c595669ba821c3b8e328ef0.yaml
+- sources/S-bd667a35f01f58269f431ec8312c9cd5.yaml
+- sources/S-c2d87f5941995daba330e4848c0a2fa6.yaml
+- sources/S-de5ac2a4b8d751e3b4b7d6604011066d.yaml
+- sources/S-f5400ede9e955508a4e51d2c89e06903.yaml
+connection_review:
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-1ac21533f7db58c07623b746e1a00b98
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-36bf18c34cd83d3cd6b323d63c9c4273
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-6bac17f9f41471d745c9cbc9fdcf3df2
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-6fd053636f421ad9547f9f512468cd74
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-804d149ab74512ed92573345f5a090de
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-8ef8229d7ba53f96265ece11af592eb3
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-a4242291103311ea7a3dfb38b6da9661
+- considered_claim_ids:
+  - C-a91cce917f6151218aef9ac1540ca341
+  outcome: linked
+  reason: Provides the two new thresholds.
+  candidate_id: c-comparison
+- considered_claim_ids:
+  - C-12f5eb1d5ccd5fd7b195ed874089364c
+  - C-08baf2bfba7752a68ac7c8abf982b5f8
+  - C-0b4e54661f7459838c280fbdc00db8f0
+  - C-60261aa825b45f5681571cbd6c7e4c7e
+  outcome: linked
+  reason: Tests exponent cuts with unequal times. Tests both strict and tight transfer.
+    Tests short pieces and denominator clearing. Demonstrates the need for the template
+    alternative.
+  candidate_id: c-controls
+- considered_claim_ids:
+  - C-43b622bb637d5a3598a2724f9854c1e8
+  - C-a2a903130a6a59efad4fb9c80000b7c2
+  outcome: linked
+  reason: Scalar product exponent cancellation. Failure without the saving on the
+    initial size.
+  candidate_id: c-cut
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-design
+- considered_claim_ids:
+  - C-3ef3fa46774458eeafbe8795cb8b7e1f
+  - C-9434e7f145db5a8d92321174c20833ce
+  - C-743415ba465f51f797bc7fc5847c85cf
+  - C-0a9bb31b1ee253a48ec57de03c5a56f4
+  outcome: linked
+  reason: Gives growth of typical magnitudes. Provides both short return arcs. Supplies
+    a lower bound for the logarithmic correction. Bounds the total correction in one
+    lap.
+  candidate_id: c-drops
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The solver checks the stated linear system alone. The mathematical use is
+    reviewed with its own premises.
+  candidate_id: c-e35d5d28cec76f0653dc06307ef49bb0
+- considered_claim_ids:
+  - C-bed1e942cbdf5edaa6a37e23e50e7544
+  - C-d4b7d1792b7455c79c4592a59650ce69
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Local lower bound on starting differences. Bounds the height and cleared
+    coefficients. Controls log M in the second limit.
+  candidate_id: c-far
+- considered_claim_ids:
+  - C-d6701127a22d5db9bec8427b4c951529
+  - C-ddcb2900d4925b4c81fc296ad89d60f8
+  - C-adcba53c73e2529e841c7554798ebd07
+  outcome: linked
+  reason: Order-specific test. General test for every nonzero rotation. Earlier work
+    on the four-mismatch half-turn.
+  candidate_id: c-finite
+- considered_claim_ids:
+  - C-ddcb2900d4925b4c81fc296ad89d60f8
+  - C-12f5eb1d5ccd5fd7b195ed874089364c
+  outcome: linked
+  reason: Uses the same geometric run calculation. The difference recurrence gives
+    divisibility on a run of blanks.
+  candidate_id: c-internal
+- considered_claim_ids:
+  - C-12f5eb1d5ccd5fd7b195ed874089364c
+  - C-bed1e942cbdf5edaa6a37e23e50e7544
+  outcome: linked
+  reason: Excludes the projected cancellation. Related argument ordered by time instead
+    of exponent.
+  candidate_id: c-local
+- considered_claim_ids:
+  - C-ddcb2900d4925b4c81fc296ad89d60f8
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Estimates every marked interval. Controls the minimum.
+  candidate_id: c-many
+- considered_claim_ids:
+  - C-ddcb2900d4925b4c81fc296ad89d60f8
+  - C-6f24eb4b938a58a6a292adac508373f3
+  - C-e33c46b05fd55670a8c5b5b1ee51efdf
+  outcome: linked
+  reason: Provides the run argument starting from a size cap. Two-coordinate centering
+    check. Failure without the centering equality.
+  candidate_id: c-marks
+- considered_claim_ids:
+  - C-a6f81aad161651c6ae4faccbe0700ce2
+  outcome: linked
+  reason: Arithmetic step for the sumset estimate.
+  candidate_id: c-minority
+- considered_claim_ids:
+  - C-04dc86464e335f0580edf9e633d4af57
+  - C-ddcb2900d4925b4c81fc296ad89d60f8
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Provides an approximate return. Supplies growth on successive runs. Provides
+    the starting size bound.
+  candidate_id: c-near
+- considered_claim_ids:
+  - C-88c226eeda5e510b86ef8541283b1fdf
+  - C-a8f9d82684a9512d8e54d522e49e7c7d
+  - C-04dc86464e335f0580edf9e633d4af57
+  outcome: linked
+  reason: Supplies the bounded multiple. Excludes every nonzero small remainder. Provides
+    the coefficient at fixed order.
+  candidate_id: c-order
+- considered_claim_ids:
+  - C-bed1e942cbdf5edaa6a37e23e50e7544
+  - C-d4b7d1792b7455c79c4592a59650ce69
+  outcome: linked
+  reason: Bounds the cleared initial difference. Same rational trajectory construction
+    for each piece.
+  candidate_id: c-pieces
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-prefix
+- considered_claim_ids:
+  - C-2e913ba388045887895e5b0458407250
+  - C-3ef3fa46774458eeafbe8795cb8b7e1f
+  - C-9434e7f145db5a8d92321174c20833ce
+  - C-743415ba465f51f797bc7fc5847c85cf
+  - C-0a9bb31b1ee253a48ec57de03c5a56f4
+  outcome: linked
+  reason: Uses the forward return calculation before discarding a vanishing fraction.
+    Bounds small magnitudes. Counts long returns. The power controls the chosen return
+    length. Uniform gap bound.
+  candidate_id: c-quantile
+- considered_claim_ids:
+  - C-9ffbec02643e5847a0fe8ebebbe26ef9
+  outcome: linked
+  reason: Use the same mask recovery at the local dyadic precision.
+  candidate_id: c-repeats
+- considered_claim_ids:
+  - C-506bf6cdfbfd5d5eb03b871b7896b8dc
+  - C-d683c16e2ca55e6ab271cdae756bd8ff
+  outcome: linked
+  reason: Rounded linear implication for one advance. Failure without the run bound.
+  candidate_id: c-run
+- considered_claim_ids:
+  - C-0b4e54661f7459838c280fbdc00db8f0
+  - C-743415ba465f51f797bc7fc5847c85cf
+  - C-9d4da12290675849b40242bd39422cbf
+  outcome: linked
+  reason: Bounds every interval by its initial size and h. Bounds the initial size
+    of the first interval. Rounded linear implication for one interval.
+  candidate_id: c-short
+- considered_claim_ids:
+  - C-60261aa825b45f5681571cbd6c7e4c7e
+  - C-d4b7d1792b7455c79c4592a59650ce69
+  - C-9d2b14badf3f5d1f934a598319880d0a
+  - C-743415ba465f51f797bc7fc5847c85cf
+  outcome: linked
+  reason: Produces the template. Suffices in the smaller range. Excludes the unbounded
+    ratio at the endpoint. Bounds the elementary term log M.
+  candidate_id: c-spectrum
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-template
+- considered_claim_ids:
+  - C-9dd57274aa7858c6877344a41fced7fb
+  - C-1d6086dfa9d75a4cae4709eaf68643d8
+  outcome: linked
+  reason: Counts the eligible rotations. Earlier count for selected lifts under conditions
+    on the common divisor.
+  candidate_id: c-transfer
+- considered_claim_ids:
+  - C-b05bb65076b85f1d82babd3b9a004266
+  - C-d34622b2764054bdbebfdda7287225b2
+  - C-63047fe3f1fd5afa8ef36298db6f37d9
+  - C-2a731582fe1f50a78d7dbe031e5ff771
+  outcome: linked
+  reason: Gives both choices of the low threshold. Improves the earlier big O estimate
+    along p→0. Related width result with exterior labels. Complementary aggregate
+    weight over all cycles.
+  candidate_id: c-width
+- considered_claim_ids:
+  - C-3ef3fa46774458eeafbe8795cb8b7e1f
+  - C-0a9bb31b1ee253a48ec57de03c5a56f4
+  - C-743415ba465f51f797bc7fc5847c85cf
+  - C-1104163b247154c7b267cf71b5aba06b
+  outcome: linked
+  reason: Bounds the length of each interval. Bounds Δ. Bounds the minimum polynomially.
+    On the parity clock the directly analogous statement requires growing order.
+  candidate_id: c-window
+follow_up_gaps: []
+counts:
+  created_claims: 33
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 60
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 4023c8f1f933d517c5df66d4920a52df3df2abb377cb95457658753d80e9f89b
+model_decisions_sha256: 03230b44e71b3aed93e682fb009378e5795944f23947c9032f35ae603bd9aec0
+admission_decisions:
+  claims:
+    c-1ac21533f7db58c07623b746e1a00b98:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-a4242291103311ea7a3dfb38b6da9661:
+      action: accept
+      reason: Conditional linear result as recorded. Counterexamples concern only
+        the specified weakened conditions.
+    c-6fd053636f421ad9547f9f512468cd74:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-8ef8229d7ba53f96265ece11af592eb3:
+      action: accept
+      reason: Conditional linear result as recorded. Counterexamples concern only
+        the specified weakened conditions.
+    c-36bf18c34cd83d3cd6b323d63c9c4273:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-804d149ab74512ed92573345f5a090de:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-e35d5d28cec76f0653dc06307ef49bb0:
+      action: accept
+      reason: Conditional linear result as recorded. Counterexamples concern only
+        the specified weakened conditions.
+    c-6bac17f9f41471d745c9cbc9fdcf3df2:
+      action: accept
+      reason: Replayed conditional linear implication only.
+    c-design:
+      action: accept
+      reason: Use both winners. Their rankings depend on the weights and costs.
+    c-run:
+      action: accept
+      reason: The range of L-window weights is at most s/2 by variation. At each mark
+        one partner is M. A run of length t forces 2^t to divide a nonzero difference.
+        Iterate the growth estimate through successive mismatches.
+    c-marks:
+      action: accept
+      reason: The b marked blocks have odd counts whose range is at most s/2 because
+        translation is transitive. Center any j blocks by comparing their mean to
+        the other b−j. At least one interval has at most floor(s/b) mismatches.
+    c-finite:
+      action: accept
+      reason: The 104 bounded bands use one rational witness each for log base 3 of
+        2. A global bound covers P≥2^141. The uncentered calculation gave 496 and
+        1952 at order 16. The centered calculation improves or ties all 735 entries.
+    c-comparison:
+      action: accept
+      reason: Use Q>137500000000 and P>λQ. Preserve the strict second endpoint of
+        the comparison paper. It has additional observations for special shifts.
+    c-many:
+      action: accept
+      reason: Mark a multiples of L, control both initial sizes by summation and apply
+        the run estimate in disjoint intervals. For the second result mark s+1 multiples
+        and use the pigeonhole principle.
+    c-near:
+      action: accept
+      reason: Use many marked intervals to get a distance d≤P^(1−ξ). At lag d the
+        log ratio is O_C(ln P), so growth of both partners per step is too small to
+        span one lap with the available matching runs if d/ln P is unbounded.
+    c-template:
+      action: accept
+      reason: The rational periodic solution has odd denominator. After clearing,
+        each difference is nonzero and an agreement run gives a power of two dividing
+        its first difference. Bound the height by centered prefix counts.
+    c-cut:
+      action: accept
+      reason: Work on a smallest rational linear subspace recurring infinitely often.
+        Compare bases at infinity, 2 and 3. A smaller start separates the first coordinate
+        in time from the terminal form. Projection across that cut forces a zero chronological
+        prefix.
+    c-far:
+      action: accept
+      reason: Average over intervals with at most a fixed number of errors and length
+        near (b+1)P/e. The coefficients after clearing the denominator have logarithmic
+        size O(g). Take the limit before increasing b. Use the prefix estimate for
+        H.
+    c-minority:
+      action: accept
+      reason: Choose the majority on each coset. If the minority set has size e≥2t,
+        the floor(e/(2t))-fold sumset has size at most 4e/3 by overlaps. Disjoint
+        neighborhoods along a shortest path give the reverse bound.
+    c-spectrum:
+      action: accept
+      reason: If there are too many rotations then g≤P/|S| and e<2t. In the smaller
+        range the elementary bounds already conflict. At the endpoint suppose |S|/t
+        diverges, forcing ge=o(P).
+    c-pieces:
+      action: accept
+      reason: Use the product of the odd denominators of the k comparison orbits.
+        Errors occur only at piece boundaries. Equality anywhere with any such orbit
+        would force a smaller period. If the second conclusion fails, the first applies
+        along a contradicting sequence.
+    c-short:
+      action: accept
+      reason: Begin at the minimum. Cut after every b mismatches. Within each interval
+        split just after the mismatches into at most b+1 pieces of internal period
+        h. For any proposed logarithmic bound take b fixed and sufficiently large
+        to contradict the length of one lap.
+    c-order:
+      action: accept
+      reason: The bounded multiple has to be exactly zero modulo P because a positive
+        small distance would have at most q times as many mismatches. Use the separated
+        marks at fixed order and count elements of each order.
+    c-transfer:
+      action: accept
+      reason: Each successful start is odd at both ends. Two strict majority sets
+        of odd starts must intersect and arrival times at a common start increase
+        strictly with K. Since P/Q is bounded asymptotically, apply the spectrum result
+        at 2t.
+    c-prefix:
+      action: accept
+      reason: Unroll the two shifted orbits separately and truncate by exponent. Unequal
+        stop times leave different powers of three since every cycle state is a unit
+        at three. Equal times reduce to a nonzero shifted difference.
+    c-local:
+      action: accept
+      reason: At most 2b signed terms survive. A minimal rational subspace argument
+        at infinity, 2 and 3 would project to a vanishing partial sum if the start
+        were too small. Count incidences with the next ceil(2J) positions and then
+        increase b.
+    c-repeats:
+      action: accept
+      reason: Remove the starts admitting an interval of high defect density. On each
+        dyadic band count the remaining magnitudes by three sparse masks and the binomial
+        tail. The return distances per magnitude in each direction sum to Q.
+    c-drops:
+      action: accept
+      reason: A repeat forces a nonnegligible logarithmic correction somewhere on
+        each arc. Bound the other corrections up to the first such position forward
+        and from the last such position backward. In reverse start one state after
+        the defect.
+    c-quantile:
+      action: accept
+      reason: Take the complementary label if necessary. After an interval scan controls
+        the two reciprocal sums, a low blank with a short repeat has X_i^(1/2) bounded
+        by a constant times Λ divided by the removed fraction. Combine L3 and L5 with
+        the explicit forward drop estimate preceding L7.
+    c-width:
+      action: accept
+      reason: Take Λ=exp(C/p) for arbitrary fixed C, then use Λ=1/p to bound the number
+        of low states and charge the reciprocal sum. The inequalities QA/4≤Δ≤QA/3
+        relate the scales.
+    c-window:
+      action: accept
+      reason: Orient the comparison by complementing so L ln2≥K ln3. Start at the
+        minimum, skip initial defects and take intervals starting at blanks with at
+        most b defects each. L1 bounds their lengths by the logarithm of the starting
+        difference. For each proposed logarithmic upper bound take b fixed and sufficiently
+        large.
+    c-internal:
+      action: accept
+      reason: The difference at each blank is at most (exp(Δ)−1) times the state.
+        From the minimum the initial constant is bounded by Q squared. A run of blanks
+        gives divisibility by a power of two. Iterate the bound for consecutive runs.
+    c-controls:
+      action: accept
+      reason: Retain the original failing checker. Restrict its unit assertion to
+        words with a one. Check 27610 cleared piece transitions and 9351 nonzero boundaries.
+        A one-bit length-40 control has 40 rotations at distance at most two.
+  connection_review:
+    c-1ac21533f7db58c07623b746e1a00b98:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-a4242291103311ea7a3dfb38b6da9661:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-6fd053636f421ad9547f9f512468cd74:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-8ef8229d7ba53f96265ece11af592eb3:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-36bf18c34cd83d3cd6b323d63c9c4273:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-804d149ab74512ed92573345f5a090de:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-e35d5d28cec76f0653dc06307ef49bb0:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-6bac17f9f41471d745c9cbc9fdcf3df2:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The solver checks the stated linear system alone. The mathematical use
+        is reviewed with its own premises.
+    c-design:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-run:
+      considered_claim_ids:
+      - c-1ac21533f7db58c07623b746e1a00b98
+      - c-a4242291103311ea7a3dfb38b6da9661
+      outcome: linked
+      reason: Rounded linear implication for one advance. Failure without the run
+        bound.
+    c-marks:
+      considered_claim_ids:
+      - c-run
+      - c-6fd053636f421ad9547f9f512468cd74
+      - c-8ef8229d7ba53f96265ece11af592eb3
+      outcome: linked
+      reason: Provides the run argument starting from a size cap. Two-coordinate centering
+        check. Failure without the centering equality.
+    c-finite:
+      considered_claim_ids:
+      - c-marks
+      - c-run
+      - C-adcba53c73e2529e841c7554798ebd07
+      outcome: linked
+      reason: Order-specific test. General test for every nonzero rotation. Earlier
+        work on the four-mismatch half-turn.
+    c-comparison:
+      considered_claim_ids:
+      - c-finite
+      outcome: linked
+      reason: Provides the two new thresholds.
+    c-many:
+      considered_claim_ids:
+      - c-run
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Estimates every marked interval. Controls the minimum.
+    c-near:
+      considered_claim_ids:
+      - c-many
+      - c-run
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Provides an approximate return. Supplies growth on successive runs.
+        Provides the starting size bound.
+    c-template:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-cut:
+      considered_claim_ids:
+      - c-804d149ab74512ed92573345f5a090de
+      - c-e35d5d28cec76f0653dc06307ef49bb0
+      outcome: linked
+      reason: Scalar product exponent cancellation. Failure without the saving on
+        the initial size.
+    c-far:
+      considered_claim_ids:
+      - c-cut
+      - c-template
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Local lower bound on starting differences. Bounds the height and cleared
+        coefficients. Controls log M in the second limit.
+    c-minority:
+      considered_claim_ids:
+      - c-36bf18c34cd83d3cd6b323d63c9c4273
+      outcome: linked
+      reason: Arithmetic step for the sumset estimate.
+    c-spectrum:
+      considered_claim_ids:
+      - c-minority
+      - c-template
+      - c-far
+      - C-743415ba465f51f797bc7fc5847c85cf
+      outcome: linked
+      reason: Produces the template. Suffices in the smaller range. Excludes the unbounded
+        ratio at the endpoint. Bounds the elementary term log M.
+    c-pieces:
+      considered_claim_ids:
+      - c-cut
+      - c-template
+      outcome: linked
+      reason: Bounds the cleared initial difference. Same rational trajectory construction
+        for each piece.
+    c-short:
+      considered_claim_ids:
+      - c-pieces
+      - C-743415ba465f51f797bc7fc5847c85cf
+      - c-6bac17f9f41471d745c9cbc9fdcf3df2
+      outcome: linked
+      reason: Bounds every interval by its initial size and h. Bounds the initial
+        size of the first interval. Rounded linear implication for one interval.
+    c-order:
+      considered_claim_ids:
+      - c-near
+      - c-short
+      - c-many
+      outcome: linked
+      reason: Supplies the bounded multiple. Excludes every nonzero small remainder.
+        Provides the coefficient at fixed order.
+    c-transfer:
+      considered_claim_ids:
+      - c-spectrum
+      - C-1d6086dfa9d75a4cae4709eaf68643d8
+      outcome: linked
+      reason: Counts the eligible rotations. Earlier count for selected lifts under
+        conditions on the common divisor.
+    c-prefix:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-local:
+      considered_claim_ids:
+      - c-prefix
+      - c-cut
+      outcome: linked
+      reason: Excludes the projected cancellation. Related argument ordered by time
+        instead of exponent.
+    c-repeats:
+      considered_claim_ids:
+      - C-9ffbec02643e5847a0fe8ebebbe26ef9
+      outcome: linked
+      reason: Use the same mask recovery at the local dyadic precision.
+    c-drops:
+      considered_claim_ids:
+      - c-local
+      - c-repeats
+      - C-743415ba465f51f797bc7fc5847c85cf
+      - C-0a9bb31b1ee253a48ec57de03c5a56f4
+      outcome: linked
+      reason: Gives growth of typical magnitudes. Provides both short return arcs.
+        Supplies a lower bound for the logarithmic correction. Bounds the total correction
+        in one lap.
+    c-quantile:
+      considered_claim_ids:
+      - c-drops
+      - c-local
+      - c-repeats
+      - C-743415ba465f51f797bc7fc5847c85cf
+      - C-0a9bb31b1ee253a48ec57de03c5a56f4
+      outcome: linked
+      reason: Uses the forward return calculation before discarding a vanishing fraction.
+        Bounds small magnitudes. Counts long returns. The power controls the chosen
+        return length. Uniform gap bound.
+    c-width:
+      considered_claim_ids:
+      - c-quantile
+      - C-d34622b2764054bdbebfdda7287225b2
+      - C-63047fe3f1fd5afa8ef36298db6f37d9
+      - C-2a731582fe1f50a78d7dbe031e5ff771
+      outcome: linked
+      reason: Gives both choices of the low threshold. Improves the earlier big O
+        estimate along p→0. Related width result with exterior labels. Complementary
+        aggregate weight over all cycles.
+    c-window:
+      considered_claim_ids:
+      - c-local
+      - C-0a9bb31b1ee253a48ec57de03c5a56f4
+      - C-743415ba465f51f797bc7fc5847c85cf
+      - c-order
+      outcome: linked
+      reason: Bounds the length of each interval. Bounds Δ. Bounds the minimum polynomially.
+        On the parity clock the directly analogous statement requires growing order.
+    c-internal:
+      considered_claim_ids:
+      - c-run
+      - c-prefix
+      outcome: linked
+      reason: Uses the same geometric run calculation. The difference recurrence gives
+        divisibility on a run of blanks.
+    c-controls:
+      considered_claim_ids:
+      - c-prefix
+      - c-transfer
+      - c-pieces
+      - c-minority
+      outcome: linked
+      reason: Tests exponent cuts with unequal times. Tests both strict and tight
+        transfer. Tests short pieces and denominator clearing. Demonstrates the need
+        for the template alternative.
+  follow_up_gaps: []
+edition: 1

@@ -1,0 +1,45 @@
+id: C-33100797d61151cbad7e99dd768481cb
+statement: Assuming convergence through 1536·2^60 and Hercher Corollary 29, all nontrivial
+  positive cycles satisfy the 46-bit bound. For the same cycles paper 218 v3 Corollary
+  3(c) gives min(24,b). At P>2^100 the comparison is 136 against min(110,b).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9db0838c544553f99f217a1d813ac81e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - Only the general numerical corollary compared. No record claim or independent
+        verification of the convergence floor.
+    observed: {}
+  outcome:
+    name: Comparable period assumptions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assuming convergence through 1536·2^60 and Hercher Corollary 29, all nontrivial
+        positive cycles satisfy the 46-bit bound. For the same cycles paper 218 v3
+        Corollary 3(c) gives min(24,b). At P>2^100 the comparison is 136 against min(110,b).
+  provenance:
+    evidence_ids:
+    - E-9db0838c544553f99f217a1d813ac81e
+    source_ids:
+    - S-3e992d8e695a53ef9a82a1328ae40974
+    - S-9093688a575c5312a4a844ad5fb99d7e
+    - S-955696a4cee75bf7ac4a0d8672a1c11e
+    derivation:
+      kind: calculated
+      method: Comparable period assumptions
+      inputs:
+      - Only the general numerical corollary compared. No record claim or independent
+        verification of the convergence floor.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

@@ -1,0 +1,46 @@
+id: C-9434e7f145db5a8d92321174c20833ce
+statement: For any fixed λ₀>0 and J≥1, at most O_{λ₀}(m+Q·2^(−λ₀J/2)) starts with
+  X_i≥2^J lack a repeat of that magnitude within X_i^λ₀ positions in either direction.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c7453cadf8f85a818a6b8fbb9593d417
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Counts occurrences on one periodically extended orbit.
+    observed: {}
+  outcome:
+    name: Frequent repetitions of a magnitude
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any fixed λ₀>0 and J≥1, at most O_{λ₀}(m+Q·2^(−λ₀J/2)) starts with
+        X_i≥2^J lack a repeat of that magnitude within X_i^λ₀ positions in either
+        direction.
+  provenance:
+    evidence_ids:
+    - E-c7453cadf8f85a818a6b8fbb9593d417
+    source_ids:
+    - S-3d7c9445a7455dd6a69cdccf6e0f5904
+    derivation:
+      kind: calculated
+      method: Frequent repetitions of a magnitude
+      inputs:
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Counts occurrences on one periodically extended orbit.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

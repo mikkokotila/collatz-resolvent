@@ -1,0 +1,41 @@
+id: C-ddcb2900d4925b4c81fc296ad89d60f8
+statement: For C=log₂(M+1)+Δ/ln2+λs(L)/2, β=λ−1 and F(j,C)=(C+1)(λ^(j+1)−1)/β−1 one
+  has P≤F(s(L),C). Separately P−L≤F(j₁,C) and L≤F(j₂,C), with j₁ and j₂ the mismatches
+  before and from P−L when starting at M.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-64ade7eaaeda524d9c3ca72c80deed6e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - All nonidentity rotations, including order two.
+    observed: {}
+  outcome:
+    name: Forward runs from two marks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For C=log₂(M+1)+Δ/ln2+λs(L)/2, β=λ−1 and F(j,C)=(C+1)(λ^(j+1)−1)/β−1 one
+        has P≤F(s(L),C). Separately P−L≤F(j₁,C) and L≤F(j₂,C), with j₁ and j₂ the
+        mismatches before and from P−L when starting at M.
+  provenance:
+    evidence_ids:
+    - E-64ade7eaaeda524d9c3ca72c80deed6e
+    source_ids:
+    - S-2d9ed73959d0594881495064218b2482
+    derivation:
+      kind: calculated
+      method: Forward runs from two marks
+      inputs:
+      - All nonidentity rotations, including order two.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

@@ -1,0 +1,40 @@
+id: C-a8f9d82684a9512d8e54d522e49e7c7d
+statement: Uniformly for 1≤h≤P^(1−δ) and any fixed δ>0, s(h)/ln P tends to infinity
+  as P grows.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-39534eebf231576cbd7045d0b6d03ab6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - Threshold ineffective even at fixed δ.
+    observed: {}
+  outcome:
+    name: All short nonzero lags
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Uniformly for 1≤h≤P^(1−δ) and any fixed δ>0, s(h)/ln P tends to infinity
+        as P grows.
+  provenance:
+    evidence_ids:
+    - E-39534eebf231576cbd7045d0b6d03ab6
+    source_ids:
+    - S-c2d87f5941995daba330e4848c0a2fa6
+    - S-0bbd8c4e240d5bf2968e85fd759eea75
+    derivation:
+      kind: calculated
+      method: All short nonzero lags
+      inputs:
+      - Threshold ineffective even at fixed δ.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

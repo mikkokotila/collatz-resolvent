@@ -1,0 +1,48 @@
+id: C-3ef3fa46774458eeafbe8795cb8b7e1f
+statement: For fixed b, on any n consecutive positions with at most b defects, log₂
+  X_i≥(1−o(1))R at the initial position as R grows. Uniformly for J tending to infinity
+  the number of positions with X_i≤2^J is o(mJ).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-64435b02722757fc8be53eaafc94dba8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Ineffective. Arbitrarily large individual exponents permitted.
+    observed: {}
+  outcome:
+    name: Cost of sparse windows at their starting point
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For fixed b, on any n consecutive positions with at most b defects, log₂
+        X_i≥(1−o(1))R at the initial position as R grows. Uniformly for J tending
+        to infinity the number of positions with X_i≤2^J is o(mJ).
+  provenance:
+    evidence_ids:
+    - E-64435b02722757fc8be53eaafc94dba8
+    source_ids:
+    - S-3d7c9445a7455dd6a69cdccf6e0f5904
+    - S-68cd73d5cde55e9d83f381e4f172669c
+    derivation:
+      kind: calculated
+      method: Cost of sparse windows at their starting point
+      inputs:
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Ineffective. Arbitrarily large individual exponents permitted.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

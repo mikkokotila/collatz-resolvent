@@ -1,0 +1,42 @@
+id: C-04dc86464e335f0580edf9e633d4af57
+statement: For each fixed a≥2 and positive D=min_{1≤j<a} ||jL||_P one has s(L)≥a log_λ
+  D−O_a(log log P), where the norm measures distance to a multiple of P. Some 1≤q≤s(L)
+  has ||qL||_P=O(s(L)^2).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e7623035358c5e469552110225b25fd8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - As P increases. log M=O(log P) follows from the logarithmic form.
+    observed: {}
+  outcome:
+    name: Separated multiples of one shift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each fixed a≥2 and positive D=min_{1≤j<a} ||jL||_P one has s(L)≥a
+        log_λ D−O_a(log log P), where the norm measures distance to a multiple of
+        P. Some 1≤q≤s(L) has ||qL||_P=O(s(L)^2).
+  provenance:
+    evidence_ids:
+    - E-e7623035358c5e469552110225b25fd8
+    source_ids:
+    - S-2d9ed73959d0594881495064218b2482
+    - S-0bbd8c4e240d5bf2968e85fd759eea75
+    derivation:
+      kind: calculated
+      method: Separated multiples of one shift
+      inputs:
+      - As P increases. log M=O(log P) follows from the logarithmic form.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

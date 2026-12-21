@@ -1,0 +1,40 @@
+id: C-88c226eeda5e510b86ef8541283b1fdf
+statement: For fixed C>0, s(L)≤C ln P implies ||qL||_P=O_C(ln P) for some bounded
+  q≥1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-45457b55281856998779a6168e81689d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - Eventually along cycles as P grows.
+    observed: {}
+  outcome:
+    name: Near a small-order rotation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For fixed C>0, s(L)≤C ln P implies ||qL||_P=O_C(ln P) for some bounded
+        q≥1.
+  provenance:
+    evidence_ids:
+    - E-45457b55281856998779a6168e81689d
+    source_ids:
+    - S-683c4d8a661e5a238db837bea2a5d595
+    - S-2d9ed73959d0594881495064218b2482
+    derivation:
+      kind: calculated
+      method: Near a small-order rotation
+      inputs:
+      - Eventually along cycles as P grows.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

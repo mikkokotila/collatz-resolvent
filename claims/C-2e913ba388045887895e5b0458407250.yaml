@@ -1,0 +1,48 @@
+id: C-2e913ba388045887895e5b0458407250
+statement: When p→0, for every fixed 0<ξ<1 all but o(Q) starts are blanks with defects
+  j₊ and j₋ in the next and previous X_i^ξ positions. Both X_j 2^(−|h_j|)≤X_i^ξ. At
+  each of j₊ and j₋+1 the smaller partner is at most max(z_i,z_(i+K)) X_i^(−1+ξ).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fc03e60f4d32505380c07a06821faafc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - A blank means h_i=0. Partners at j are z_j and z_(j+K).
+    observed: {}
+  outcome:
+    name: Two nearby drops
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: When p→0, for every fixed 0<ξ<1 all but o(Q) starts are blanks with defects
+        j₊ and j₋ in the next and previous X_i^ξ positions. Both X_j 2^(−|h_j|)≤X_i^ξ.
+        At each of j₊ and j₋+1 the smaller partner is at most max(z_i,z_(i+K)) X_i^(−1+ξ).
+  provenance:
+    evidence_ids:
+    - E-fc03e60f4d32505380c07a06821faafc
+    source_ids:
+    - S-3d7c9445a7455dd6a69cdccf6e0f5904
+    - S-0bbd8c4e240d5bf2968e85fd759eea75
+    derivation:
+      kind: calculated
+      method: Two nearby drops
+      inputs:
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - A blank means h_i=0. Partners at j are z_j and z_(j+K).
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1
