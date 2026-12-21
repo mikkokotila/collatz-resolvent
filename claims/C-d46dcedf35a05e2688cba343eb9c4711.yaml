@@ -1,0 +1,45 @@
+id: C-d46dcedf35a05e2688cba343eb9c4711
+statement: With the same 80k-step climb and a 70k-step descent using two and three
+  divisions, ordinary retained depth for the designated repeated pair is at least
+  80kλ−88k+O(1), strictly exceeding 20kλ by a linear margin.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4b534bdb8053517d97930905e4e2e671
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider n→∞ steps on
+        odd numerators 2^a X_next=3X+q with positive q prime to six, X positive odd
+        units at three, distinct departures, A_n=Σa=O(n) and log(X_0+q)=O(n). Partition
+        into boundedly many pieces. Each label j has one length w_j and one letter
+        list except possibly its last letter. A_p is the division sum before p and
+        C_j the integer affine intercept.
+      - Rational words in C4 with P=ceil(150kλ).
+    observed: {}
+  outcome:
+    name: Distributed descent control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With the same 80k-step climb and a 70k-step descent using two and three
+        divisions, ordinary retained depth for the designated repeated pair is at
+        least 80kλ−88k+O(1), strictly exceeding 20kλ by a linear margin.
+  provenance:
+    evidence_ids:
+    - E-4b534bdb8053517d97930905e4e2e671
+    source_ids:
+    - S-074d2ce7d18b58d883cf37e014fcf418
+    derivation:
+      kind: calculated
+      method: Distributed descent control
+      inputs:
+      - Rational words in C4 with P=ceil(150kλ).
+edition:
+  submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
+  number: 1

@@ -1,0 +1,44 @@
+id: C-b3510724331b515e964990ea3efae2eb
+statement: In least positive integer cycles of growing Q, for any bounded list of
+  dates the sum of s_S(x_i) is ≤β times the total number of one-division departures
+  plus o(Q). Even shifts of subexponential size on scale Q are also permitted.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1effc0ed9d845b12bedf8b33bdfc4f3c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Path of L steps on distinct
+        positive odd integers. Scale N→∞ with L+log x₀=O(N). Write W=log x₀ plus total
+        upward log variation, S a fixed finite set of primes containing 2 and 3, m
+        the number of odd primes in S, s_S(y) the log of the part of |y| supported
+        on S.
+      - Full cycle, counting distinct states once. No shared pieces required.
+    observed: {}
+  outcome:
+    name: Peak-independent prime budget
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In least positive integer cycles of growing Q, for any bounded list of
+        dates the sum of s_S(x_i) is ≤β times the total number of one-division departures
+        plus o(Q). Even shifts of subexponential size on scale Q are also permitted.
+  provenance:
+    evidence_ids:
+    - E-1effc0ed9d845b12bedf8b33bdfc4f3c
+    source_ids:
+    - S-43167cb0a14755b5b1e53bd0e917ba4b
+    derivation:
+      kind: calculated
+      method: Peak-independent prime budget
+      inputs:
+      - Full cycle, counting distinct states once. No shared pieces required.
+edition:
+  submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
+  number: 1

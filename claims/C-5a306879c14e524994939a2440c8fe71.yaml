@@ -1,0 +1,46 @@
+id: C-5a306879c14e524994939a2440c8fe71
+statement: At a=−1 the paths beginning at 2^(l+1)−1 follow l letters one. At a=1 those
+  beginning at 2^(2l+1)+1 follow l letters two. In each case all adjusted coordinates
+  coincide and the differences have size at least 2^l supported on two and three.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-eb64a19b82db524dac62819664c97834
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Path of L steps on distinct
+        positive odd integers. Scale N→∞ with L+log x₀=O(N). Write W=log x₀ plus total
+        upward log variation, S a fixed finite set of primes containing 2 and 3, m
+        the number of odd primes in S, s_S(y) the log of the part of |y| supported
+        on S.
+      - Arbitrarily long integer paths, not necessarily closed.
+    observed: {}
+  outcome:
+    name: Failure of counting every periodic hit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At a=−1 the paths beginning at 2^(l+1)−1 follow l letters one. At a=1
+        those beginning at 2^(2l+1)+1 follow l letters two. In each case all adjusted
+        coordinates coincide and the differences have size at least 2^l supported
+        on two and three.
+  provenance:
+    evidence_ids:
+    - E-eb64a19b82db524dac62819664c97834
+    source_ids:
+    - S-43167cb0a14755b5b1e53bd0e917ba4b
+    - S-82b55fa868b953e7839138358cb9dbfc
+    derivation:
+      kind: calculated
+      method: Failure of counting every periodic hit
+      inputs:
+      - Arbitrarily long integer paths, not necessarily closed.
+edition:
+  submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
+  number: 1

@@ -1,0 +1,52 @@
+id: C-35b7e3a40dca50928130615c8ac6a840
+statement: Under log q=o(n) the normalized cost on the right of (1) has lower limit
+  at least Σ_j L_j+U₂. L_j is the greatest accumulation point of the limiting compact
+  set of normalized within-label departure totals, zero for a finite set. U₂ is the
+  union length of [d−min(V,V′),d], with d and V,V′ the limits of v₂(X_p−X_p′) and
+  the two division totals divided by n.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-66c5ac41fec65c92889017200af89fee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider n→∞ steps on
+        odd numerators 2^a X_next=3X+q with positive q prime to six, X positive odd
+        units at three, distinct departures, A_n=Σa=O(n) and log(X_0+q)=O(n). Partition
+        into boundedly many pieces. Each label j has one length w_j and one letter
+        list except possibly its last letter. A_p is the division sum before p and
+        C_j the integer affine intercept.
+      - Take Hausdorff limits along a subsequence. If max a=o(n) each L_j is the full
+        normalized piece total.
+    observed: {}
+  outcome:
+    name: Cut by accumulated divisions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under log q=o(n) the normalized cost on the right of (1) has lower limit
+        at least Σ_j L_j+U₂. L_j is the greatest accumulation point of the limiting
+        compact set of normalized within-label departure totals, zero for a finite
+        set. U₂ is the union length of [d−min(V,V′),d], with d and V,V′ the limits
+        of v₂(X_p−X_p′) and the two division totals divided by n.
+  provenance:
+    evidence_ids:
+    - E-66c5ac41fec65c92889017200af89fee
+    source_ids:
+    - S-2514dbfa284e53d3b87aa8684b26ed39
+    - S-bb4f84440c595c32a35545ec37900cc3
+    derivation:
+      kind: calculated
+      method: Cut by accumulated divisions
+      inputs:
+      - Take Hausdorff limits along a subsequence. If max a=o(n) each L_j is the full
+        normalized piece total.
+edition:
+  submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
+  number: 1

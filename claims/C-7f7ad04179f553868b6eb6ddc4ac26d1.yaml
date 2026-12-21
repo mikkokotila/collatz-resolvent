@@ -1,0 +1,51 @@
+id: C-7f7ad04179f553868b6eb6ddc4ac26d1
+statement: For log q=o(n), choose any pairs of different starts p,p′ of the same label.
+  Write U for the length of the union of [v₃(X_p−X_p′),v₃(X_p−X_p′)+w_j] over all
+  chosen pairs. Then λ(Σ_j w_j+U)≤log X_0+log X_n+Σ_j log(q C_j)+o(n). Each label
+  is counted once.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c0bc7b2d480e5c2ba5e1e4541d800e91
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Consider n→∞ steps on
+        odd numerators 2^a X_next=3X+q with positive q prime to six, X positive odd
+        units at three, distinct departures, A_n=Σa=O(n) and log(X_0+q)=O(n). Partition
+        into boundedly many pieces. Each label j has one length w_j and one letter
+        list except possibly its last letter. A_p is the division sum before p and
+        C_j the integer affine intercept.
+      - Fixed bound on the number of pieces and labels. No upper bound on the number
+        of changes at any global rotation.
+    observed: {}
+  outcome:
+    name: Arbitrary placements of repeated pieces
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For log q=o(n), choose any pairs of different starts p,p′ of the same
+        label. Write U for the length of the union of [v₃(X_p−X_p′),v₃(X_p−X_p′)+w_j]
+        over all chosen pairs. Then λ(Σ_j w_j+U)≤log X_0+log X_n+Σ_j log(q C_j)+o(n).
+        Each label is counted once.
+  provenance:
+    evidence_ids:
+    - E-c0bc7b2d480e5c2ba5e1e4541d800e91
+    source_ids:
+    - S-e47a7e88566b591a9c80460e4fffa5e0
+    - S-bb4f84440c595c32a35545ec37900cc3
+    - S-2514dbfa284e53d3b87aa8684b26ed39
+    derivation:
+      kind: calculated
+      method: Arbitrary placements of repeated pieces
+      inputs:
+      - Fixed bound on the number of pieces and labels. No upper bound on the number
+        of changes at any global rotation.
+edition:
+  submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
+  number: 1
