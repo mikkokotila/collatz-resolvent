@@ -1,0 +1,45 @@
+id: C-b017891af01457beafe1fa6de7079b46
+statement: Assuming verification below 2^71 and the recovered total gap bound, every
+  interval of N consecutive positive odd-period values, 1≤N≤10^29, realizes fewer
+  than 0.207428429√N+766 distinct Q. For a trillion consecutive values the bound is
+  at most 207595. The starting value is unrestricted.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fee020801ee55e8e94d623ed1d2ff270
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Realized Q counted once. No assumptions on the width or on how far out the
+        interval starts.
+    observed: {}
+  outcome:
+    name: Any translate through 10^29 terms
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assuming verification below 2^71 and the recovered total gap bound, every
+        interval of N consecutive positive odd-period values, 1≤N≤10^29, realizes
+        fewer than 0.207428429√N+766 distinct Q. For a trillion consecutive values
+        the bound is at most 207595. The starting value is unrestricted.
+  provenance:
+    evidence_ids:
+    - E-fee020801ee55e8e94d623ed1d2ff270
+    source_ids:
+    - S-45c3d353e4685fefa3e0a3158070e82f
+    derivation:
+      kind: calculated
+      method: Any translate through 10^29 terms
+      inputs:
+      - Realized Q counted once. No assumptions on the width or on how far out the
+        interval starts.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1

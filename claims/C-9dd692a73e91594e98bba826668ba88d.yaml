@@ -1,0 +1,55 @@
+id: C-9dd692a73e91594e98bba826668ba88d
+statement: Under verification below F=2075 times 2^60 and the indicated charge certificates,
+  any two stretches of either shortcut length 3758434950341 or 3872643277945 within
+  one lap with end/start ratio in [1−9·10^−14,2.99] must share a departure. This includes
+  equal lengths. At most one nontrivial cycle can have any such stretch.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3cbac326fbd75db6a9b3fed5ffcdd5eb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Mark any stretch of 3758434950341 or 3872643277945 consecutive shortcut departures
+        within one lap whose final state divided by its starting state is in [1−9·10^−14,2.99].
+      - Use F=2075 times 2^60. Assume convergence below F, Q>137500000000, the 0.541
+        prefix, the archived 25 rows and gap bounds where invoked. G0=10580237664102933069824/443902449389746650087423,
+        G1=14796553482899141197/660602880000000000000, G2=14911867/10^9. No change
+        to endpoints, clocks or paper and companion program slopes.
+    observed: {}
+  outcome:
+    name: Incompatibility inside a single least cycle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under verification below F=2075 times 2^60 and the indicated charge certificates,
+        any two stretches of either shortcut length 3758434950341 or 3872643277945
+        within one lap with end/start ratio in [1−9·10^−14,2.99] must share a departure.
+        This includes equal lengths. At most one nontrivial cycle can have any such
+        stretch.
+  provenance:
+    evidence_ids:
+    - E-3cbac326fbd75db6a9b3fed5ffcdd5eb
+    source_ids:
+    - S-9cfcc7d5f6815440a03fcb633b886f6b
+    - S-9ad50943ca3651b6b74453b457267eae
+    derivation:
+      kind: calculated
+      method: Incompatibility inside a single least cycle
+      inputs:
+      - Mark any stretch of 3758434950341 or 3872643277945 consecutive shortcut departures
+        within one lap whose final state divided by its starting state is in [1−9·10^−14,2.99].
+      - Use F=2075 times 2^60. Assume convergence below F, Q>137500000000, the 0.541
+        prefix, the archived 25 rows and gap bounds where invoked. G0=10580237664102933069824/443902449389746650087423,
+        G1=14796553482899141197/660602880000000000000, G2=14911867/10^9. No change
+        to endpoints, clocks or paper and companion program slopes.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1

@@ -1,0 +1,18 @@
+id: E-899465a59dc850289e33ba16e993d00d
+kind: derivation
+summary: Filter negative gaps explicitly. A wider price search at 10^15 reduced the
+  upper integer from 6431887 via 6431884 to 6431882. The exact verifier in cuts.py
+  checks membership, changes and every residual. No claim follows from a failed optimizer.
+source_ids:
+- S-31f3fb1c28cc5f3995d941b51b2c8914
+- S-b1563ce040b65056aff986ff323a77ad
+- S-73ca0da09c86545e8947497cabd8ca39
+independent: false
+limitations:
+- The period and shared constraints are necessary only. Attainment concerns numerical
+  subsets, not existence of cycles. External convergence, earlier arithmetic and any
+  cited asymptotic premises retain their original scope. No proof assistant checked
+  the analytic deductions.
+premise_claim_ids: []
+claim_ids:
+- C-63b52449a2135637871ba6871c47be49

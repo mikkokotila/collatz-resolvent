@@ -1,0 +1,63 @@
+id: C-19b85a00a14752c1a2dec4a1199a1623
+statement: At F=2075 times 2^60, for 1≤Q≤10^23 and 10^22<Q≤10^23 respectively, the
+  G1 individual counts are 3182613639044469929540 and 2908286276139792091705, G2 counts
+  are 2132624776657449521943 and 1936194891416620568849. After the total G2 budget
+  alone the two maxima are 65594628702 and 62228528689. The exact maxima under all
+  26 shared bounds are 65594628702 and 62228528689.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-492defe2e734502ea6be970b8a8ffa30
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Use F=2075 times 2^60. Assume convergence below F, Q>137500000000, the 0.541
+        prefix, the archived 25 rows and gap bounds where invoked. G0=10580237664102933069824/443902449389746650087423,
+        G1=14796553482899141197/660602880000000000000, G2=14911867/10^9. No change
+        to endpoints, clocks or paper and companion program slopes.
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+      - The total budget alone is imposed on the G2 individual list. No existence
+        of cycles inferred.
+    observed: {}
+  outcome:
+    name: Counts at 10^23
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F=2075 times 2^60, for 1≤Q≤10^23 and 10^22<Q≤10^23 respectively, the
+        G1 individual counts are 3182613639044469929540 and 2908286276139792091705,
+        G2 counts are 2132624776657449521943 and 1936194891416620568849. After the
+        total G2 budget alone the two maxima are 65594628702 and 62228528689. The
+        exact maxima under all 26 shared bounds are 65594628702 and 62228528689.
+  provenance:
+    evidence_ids:
+    - E-492defe2e734502ea6be970b8a8ffa30
+    source_ids:
+    - S-6e96a16825395737a5c7ed3ad3d7ddcb
+    - S-b1563ce040b65056aff986ff323a77ad
+    - S-73ca0da09c86545e8947497cabd8ca39
+    derivation:
+      kind: calculated
+      method: Counts at 10^23
+      inputs:
+      - Use F=2075 times 2^60. Assume convergence below F, Q>137500000000, the 0.541
+        prefix, the archived 25 rows and gap bounds where invoked. G0=10580237664102933069824/443902449389746650087423,
+        G1=14796553482899141197/660602880000000000000, G2=14911867/10^9. No change
+        to endpoints, clocks or paper and companion program slopes.
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+      - The total budget alone is imposed on the G2 individual list. No existence
+        of cycles inferred.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1
