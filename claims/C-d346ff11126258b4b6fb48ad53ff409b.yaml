@@ -1,0 +1,46 @@
+id: C-d346ff11126258b4b6fb48ad53ff409b
+statement: For N≥10^8 group dates by floor(10^(−6)N) rises, with a possible final
+  partial group. Discarding at most twice the group count in pairs leaves all relevant
+  endpoints in each group inside min(P,floor(N/100)) consecutive shortcut dates.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b6cf03becac25381bd565e13c3e2b54b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Odd endpoints on one
+        primitive positive integer cycle. R counts letters equal to one. Ordered pairs
+        satisfying |x_i+x_j−D|≤Δ with no repeated dates in either role. D>0, Δ≥0,
+        N=log(D/(1+Δ)).
+      - Nontrivial primitive integer cycles. All odd states exceed three. Discard
+        pairs with small endpoints.
+    observed: {}
+  outcome:
+    name: Short intervals measured in rises
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For N≥10^8 group dates by floor(10^(−6)N) rises, with a possible final
+        partial group. Discarding at most twice the group count in pairs leaves all
+        relevant endpoints in each group inside min(P,floor(N/100)) consecutive shortcut
+        dates.
+  provenance:
+    evidence_ids:
+    - E-b6cf03becac25381bd565e13c3e2b54b
+    source_ids:
+    - S-e09d1995738f5c479f7dde3b8afaad0d
+    derivation:
+      kind: calculated
+      method: Short intervals measured in rises
+      inputs:
+      - Nontrivial primitive integer cycles. All odd states exceed three. Discard
+        pairs with small endpoints.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

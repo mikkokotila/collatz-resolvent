@@ -1,0 +1,41 @@
+id: C-ec0b2855fed0526a8629b82dd5bb6371
+statement: If log B=O(T) and log(B/M)=o(T) then m=o(Q).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d3e42b116f055c51ab251eab83392bb9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. M and B are the least and greatest odd
+        states. a_i counts divisions in 2^a_i x_{i+1}=3x_i+1. T tends to infinity.
+        Assume T=o(Q). Disjoint stretches of length ≥εT on the first lap match disjoint
+        stretches in cyclic order on the second at nonzero lags within o(T) of one
+        reference lag. m counts matched dates and V divisions in one copy. Fixed ε>0.
+      - All heights satisfy the stated bounds.
+    observed: {}
+  outcome:
+    name: Negligible matched length
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If log B=O(T) and log(B/M)=o(T) then m=o(Q).
+  provenance:
+    evidence_ids:
+    - E-d3e42b116f055c51ab251eab83392bb9
+    source_ids:
+    - S-8cadfb101ff55418aaebc11a38c12ec6
+    derivation:
+      kind: calculated
+      method: Negligible matched length
+      inputs:
+      - All heights satisfy the stated bounds.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

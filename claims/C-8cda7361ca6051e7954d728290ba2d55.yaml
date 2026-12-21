@@ -1,0 +1,45 @@
+id: C-8cda7361ca6051e7954d728290ba2d55
+statement: For fixed l,d, across all lags the count of such unordered matches is O((1+P/((l+1)λ+log
+  d))log(2+P)). For two-sided maximal matches one may pool all l,d with the same 3^l
+  d.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-634083ff867558e68ad4bd52c4e51afb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. One primitive positive
+        integer cycle. R counts rises a_i=1. On the odd clock compare two distinct
+        starts with l common letters followed by unequal letters. Put d equal to the
+        odd part of the positive absolute difference of the starting states.
+      - Effective. Both endpoints in the output use the shortcut clock. The label
+        need not be the same word.
+    observed: {}
+  outcome:
+    name: All lags at one target
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For fixed l,d, across all lags the count of such unordered matches is
+        O((1+P/((l+1)λ+log d))log(2+P)). For two-sided maximal matches one may pool
+        all l,d with the same 3^l d.
+  provenance:
+    evidence_ids:
+    - E-634083ff867558e68ad4bd52c4e51afb
+    source_ids:
+    - S-43dc67839af051899282544e04e5a7fc
+    derivation:
+      kind: calculated
+      method: All lags at one target
+      inputs:
+      - Effective. Both endpoints in the output use the shortcut clock. The label
+        need not be the same word.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

@@ -1,0 +1,49 @@
+id: C-aa2b0b8fa55f5bb096e374e06303c07b
+statement: With log B=O(T), both the division bound βm+V≤2βQ+o(Q) and its narrow-width
+  consequence m=o(Q) when log(B/M)=o(T) persist for independent reference shifts on
+  o(Q/T) arcs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-97f8a503c3a45d5f93f886e4da56159e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. M and B are the least and greatest odd
+        states. a_i counts divisions in 2^a_i x_{i+1}=3x_i+1. T tends to infinity.
+        Assume T=o(Q). Disjoint stretches of length ≥εT on the first lap match disjoint
+        stretches in cyclic order on the second at nonzero lags within o(T) of one
+        reference lag. m counts matched dates and V divisions in one copy. Fixed ε>0.
+      - Disjoint arcs covering one lap. Selected source stretches belong to their
+        arcs. Enforce ordering, disjointness and uniform small lag displacement within
+        each arc only.
+    observed: {}
+  outcome:
+    name: Independent offsets on long arcs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With log B=O(T), both the division bound βm+V≤2βQ+o(Q) and its narrow-width
+        consequence m=o(Q) when log(B/M)=o(T) persist for independent reference shifts
+        on o(Q/T) arcs.
+  provenance:
+    evidence_ids:
+    - E-97f8a503c3a45d5f93f886e4da56159e
+    source_ids:
+    - S-8cadfb101ff55418aaebc11a38c12ec6
+    derivation:
+      kind: calculated
+      method: Independent offsets on long arcs
+      inputs:
+      - Disjoint arcs covering one lap. Selected source stretches belong to their
+        arcs. Enforce ordering, disjointness and uniform small lag displacement within
+        each arc only.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

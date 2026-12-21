@@ -1,0 +1,44 @@
+id: C-cfc16e859eed5553817e14d75ac45999
+statement: For N≥100 after deleting all marked-to-marked edges the remaining count
+  m is less than 10H(3+log H).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a0e341bbdc4f5f0392c7f1dd8f341248
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. P successive shortcut
+        dates y_i of a positive integer path using y/2 on even and (3y+1)/2 on odd
+        states. For fixed sign τ=±1 take ordered pairs satisfying |y_i+τy_j−D|≤Δ for
+        D>0, Δ≥0. Dates used at most once in each role. N=log(D/(1+Δ)), W=min(P,floor(N/100)),
+        H=2ceil(P/W) when N≥100.
+      - Marks use the rational tolerance and height in graph/proof.md §3. Choices
+        are cyclic in each window. No independence of orbit dates assumed.
+    observed: {}
+  outcome:
+    name: Branching from an unmarked vertex
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For N≥100 after deleting all marked-to-marked edges the remaining count
+        m is less than 10H(3+log H).
+  provenance:
+    evidence_ids:
+    - E-a0e341bbdc4f5f0392c7f1dd8f341248
+    source_ids:
+    - S-0ebfd731651650b996e8a9c492109ddf
+    derivation:
+      kind: calculated
+      method: Branching from an unmarked vertex
+      inputs:
+      - Marks use the rational tolerance and height in graph/proof.md §3. Choices
+        are cyclic in each window. No independence of orbit dates assumed.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

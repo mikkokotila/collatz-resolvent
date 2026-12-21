@@ -1,0 +1,46 @@
+id: C-6ee44b82b2d45e3ca6939e041bcf1b32
+statement: For N≥100, edges between marked windows number at most H+H log(2HW), or
+  2H+H log H/2 for odd incidences.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9f0c4b024f9b50b4a8ac4cb2c1a8dc51
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. P successive shortcut
+        dates y_i of a positive integer path using y/2 on even and (3y+1)/2 on odd
+        states. For fixed sign τ=±1 take ordered pairs satisfying |y_i+τy_j−D|≤Δ for
+        D>0, Δ≥0. Dates used at most once in each role. N=log(D/(1+Δ)), W=min(P,floor(N/100)),
+        H=2ceil(P/W) when N≥100.
+      - One vertex per W-date window per role. Mark if starting value divided by D
+        is within 2^(−N+20W) of a rational of numerator magnitude and positive denominator
+        ≤2^(20W).
+    observed: {}
+  outcome:
+    name: Rational approximations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For N≥100, edges between marked windows number at most H+H log(2HW), or
+        2H+H log H/2 for odd incidences.
+  provenance:
+    evidence_ids:
+    - E-9f0c4b024f9b50b4a8ac4cb2c1a8dc51
+    source_ids:
+    - S-0ebfd731651650b996e8a9c492109ddf
+    derivation:
+      kind: calculated
+      method: Rational approximations
+      inputs:
+      - One vertex per W-date window per role. Mark if starting value divided by D
+        is within 2^(−N+20W) of a rational of numerator magnitude and positive denominator
+        ≤2^(20W).
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

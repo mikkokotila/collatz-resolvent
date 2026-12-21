@@ -1,0 +1,44 @@
+id: C-07962e9799b6550eb75e2796e89c3b8a
+statement: The fraction with log x_i≤Cn is at most 1/b+o(1), b=Q/gcd(h,Q). More generally
+  it is at most 1/r+o(1) for r distinct rotations of distance O(s) each.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b09e612a3cf959dd82653ed558daa95d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. M and B are the least and greatest odd
+        states. a_i counts divisions in 2^a_i x_{i+1}=3x_i+1. T tends to infinity.
+        For any nonidentity rotation h, let s=s(h) count unequal individual letters
+        a_i and a_{i+h}. Put n=Q/s and F=mean log x_i.
+      - C positive and fixed. In the generalization r is fixed and one rotation may
+        be the identity.
+    observed: {}
+  outcome:
+    name: Low states at related lags
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The fraction with log x_i≤Cn is at most 1/b+o(1), b=Q/gcd(h,Q). More generally
+        it is at most 1/r+o(1) for r distinct rotations of distance O(s) each.
+  provenance:
+    evidence_ids:
+    - E-b09e612a3cf959dd82653ed558daa95d
+    source_ids:
+    - S-8871403de80c56e48822910c673c65f6
+    derivation:
+      kind: calculated
+      method: Low states at related lags
+      inputs:
+      - C positive and fixed. In the generalization r is fixed and one rotation may
+        be the identity.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1

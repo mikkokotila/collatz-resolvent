@@ -1,0 +1,42 @@
+id: C-3d5a6b54b5b853f5a10efd3eb63ad30c
+statement: If a fixed positive fraction of dates is matched and Δ≤D^(1−ε), D grows
+  at most polynomially in P.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-097da2c0c6405bfcbfe8f735fb9e4572
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. P successive shortcut
+        dates y_i of a positive integer path using y/2 on even and (3y+1)/2 on odd
+        states. For fixed sign τ=±1 take ordered pairs satisfying |y_i+τy_j−D|≤Δ for
+        D>0, Δ≥0. Dates used at most once in each role. N=log(D/(1+Δ)), W=min(P,floor(N/100)),
+        H=2ceil(P/W) when N≥100.
+      - P grows, fixed ε>0. This permits small targets.
+    observed: {}
+  outcome:
+    name: Large matchings
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If a fixed positive fraction of dates is matched and Δ≤D^(1−ε), D grows
+        at most polynomially in P.
+  provenance:
+    evidence_ids:
+    - E-097da2c0c6405bfcbfe8f735fb9e4572
+    source_ids:
+    - S-dc252630e05a5ae98a96c7781ea46cd2
+    derivation:
+      kind: calculated
+      method: Large matchings
+      inputs:
+      - P grows, fixed ε>0. This permits small targets.
+edition:
+  submission_id: RUN-0a0b3f8d8ce07830185d3951956a0d37
+  number: 1
