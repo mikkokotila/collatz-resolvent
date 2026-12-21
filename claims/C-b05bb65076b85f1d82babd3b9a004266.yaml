@@ -1,0 +1,48 @@
+id: C-b05bb65076b85f1d82babd3b9a004266
+statement: Write A for the mean reciprocal of the odd states and r for the positive
+  fraction with z_i≤Λ/A, Λ≥1. Then m ln(2Λ/r)/(rQ) tends to infinity as Λ/r tends
+  to infinity.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6a429d7253325f5fab554ddce9e1a6d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Uses quantitative return and drop estimates, including when r tends to zero.
+    observed: {}
+  outcome:
+    name: Low visits versus window errors
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Write A for the mean reciprocal of the odd states and r for the positive
+        fraction with z_i≤Λ/A, Λ≥1. Then m ln(2Λ/r)/(rQ) tends to infinity as Λ/r
+        tends to infinity.
+  provenance:
+    evidence_ids:
+    - E-6a429d7253325f5fab554ddce9e1a6d1
+    source_ids:
+    - S-3d7c9445a7455dd6a69cdccf6e0f5904
+    - S-0bbd8c4e240d5bf2968e85fd759eea75
+    derivation:
+      kind: calculated
+      method: Low visits versus window errors
+      inputs:
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - Uses quantitative return and drop estimates, including when r tends to zero.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

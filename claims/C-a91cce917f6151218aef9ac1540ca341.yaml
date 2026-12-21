@@ -1,0 +1,45 @@
+id: C-a91cce917f6151218aef9ac1540ca341
+statement: At least 46 bits differ at every nonzero rotation if P≥217000000000 and
+  at least 136 if P≥2^100. At orders 2,3,4,5,8,16 respectively the lower bounds are
+  86,126,160,196,296,528 and 270,400,528,656,1024,1984 in those two ranges.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5658791c70855f4e9a8ee43f1adebee7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - P floor supplied directly. Values are lower bounds from the tests, with no
+        assertion of attainability.
+    observed: {}
+  outcome:
+    name: Explicit rotation thresholds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At least 46 bits differ at every nonzero rotation if P≥217000000000 and
+        at least 136 if P≥2^100. At orders 2,3,4,5,8,16 respectively the lower bounds
+        are 86,126,160,196,296,528 and 270,400,528,656,1024,1984 in those two ranges.
+  provenance:
+    evidence_ids:
+    - E-5658791c70855f4e9a8ee43f1adebee7
+    source_ids:
+    - S-3e992d8e695a53ef9a82a1328ae40974
+    - S-7d88b85b92805988b97c69f9a0746fe4
+    - S-2d9ed73959d0594881495064218b2482
+    derivation:
+      kind: calculated
+      method: Explicit rotation thresholds
+      inputs:
+      - P floor supplied directly. Values are lower bounds from the tests, with no
+        assertion of attainability.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

@@ -1,0 +1,43 @@
+id: C-91757352278754aab058348ec1880e07
+statement: For p→0 and B the maximum odd state, p ln(z_i Δ/Q) tends to infinity in
+  probability at a uniform index i. Thus p ln(BΔ/Q) and p ln(B/M) tend to infinity.
+  Also MΔ=o(m ln(2Q/m)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-140ffb78aeaf5ba581f700bc52eb90ce
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - No constraint on the sign of QL−PK. A sparse shift has not been forced.
+    observed: {}
+  outcome:
+    name: Consequences at sparse labels
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For p→0 and B the maximum odd state, p ln(z_i Δ/Q) tends to infinity in
+        probability at a uniform index i. Thus p ln(BΔ/Q) and p ln(B/M) tend to infinity.
+        Also MΔ=o(m ln(2Q/m)).
+  provenance:
+    evidence_ids:
+    - E-140ffb78aeaf5ba581f700bc52eb90ce
+    source_ids:
+    - S-3d7c9445a7455dd6a69cdccf6e0f5904
+    derivation:
+      kind: calculated
+      method: Consequences at sparse labels
+      inputs:
+      - No constraint on the sign of QL−PK. A sparse shift has not been forced.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

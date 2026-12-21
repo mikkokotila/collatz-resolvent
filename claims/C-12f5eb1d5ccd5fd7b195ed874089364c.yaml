@@ -1,0 +1,47 @@
+id: C-12f5eb1d5ccd5fd7b195ed874089364c
+statement: For any n and any real cut the partial sum F in L2 never vanishes. At the
+  cut R it is divisible by 2^R and contains at most twice as many remaining terms
+  besides the initial term as there are defects in the interval.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-112f65a6494450d6b0c116cbfa9cbfdf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - A defect means h_i≠0.
+    observed: {}
+  outcome:
+    name: Two exponent lists cut at a common value
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any n and any real cut the partial sum F in L2 never vanishes. At
+        the cut R it is divisible by 2^R and contains at most twice as many remaining
+        terms besides the initial term as there are defects in the interval.
+  provenance:
+    evidence_ids:
+    - E-112f65a6494450d6b0c116cbfa9cbfdf
+    source_ids:
+    - S-3d7c9445a7455dd6a69cdccf6e0f5904
+    derivation:
+      kind: calculated
+      method: Two exponent lists cut at a common value
+      inputs:
+      - X_i=|2^max(h_i,0) z_(i+K)−2^max(−h_i,0) z_i|, r_i=min(v_i+max(−h_i,0),v_(i+K)+max(h_i,0)),
+        R the sum of r over the interval.
+      - A defect means h_i≠0.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

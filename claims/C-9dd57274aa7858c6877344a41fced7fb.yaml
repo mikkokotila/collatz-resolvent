@@ -1,0 +1,43 @@
+id: C-9dd57274aa7858c6877344a41fced7fb
+statement: On a least positive integer cycle the number of rotations with s≤t, including
+  the identity, is O_C(t) for integers 1≤t≤C√P at every fixed C. For t=o(√P) it is
+  at most 16t eventually.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fd7f5a1b2d955bd0a8d0043934b9e508
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - Uniform as P increases. No effective crossover.
+    observed: {}
+  outcome:
+    name: Number of near rotations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a least positive integer cycle the number of rotations with s≤t, including
+        the identity, is O_C(t) for integers 1≤t≤C√P at every fixed C. For t=o(√P)
+        it is at most 16t eventually.
+  provenance:
+    evidence_ids:
+    - E-fd7f5a1b2d955bd0a8d0043934b9e508
+    source_ids:
+    - S-683c4d8a661e5a238db837bea2a5d595
+    - S-de5ac2a4b8d751e3b4b7d6604011066d
+    - S-0bbd8c4e240d5bf2968e85fd759eea75
+    derivation:
+      kind: calculated
+      method: Number of near rotations
+      inputs:
+      - Uniform as P increases. No effective crossover.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

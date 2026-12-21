@@ -1,0 +1,42 @@
+id: C-bed1e942cbdf5edaa6a37e23e50e7544
+statement: For 2Z_(t+1)=3^w_t Z_t + E_t with binary w_t, nonzero integer Z_t and at
+  most a fixed number of nonzero integer errors E_t of magnitude 2^o(n), one has log₂|Z_0|≥(1−o(1))n
+  on intervals of length n tending to infinity.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-450dea1f47925125a1487ae71d4caa8a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - Fixed rational forms at the three places after selecting a subsequence. Ineffective.
+    observed: {}
+  outcome:
+    name: Sparse integral recurrence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 2Z_(t+1)=3^w_t Z_t + E_t with binary w_t, nonzero integer Z_t and
+        at most a fixed number of nonzero integer errors E_t of magnitude 2^o(n),
+        one has log₂|Z_0|≥(1−o(1))n on intervals of length n tending to infinity.
+  provenance:
+    evidence_ids:
+    - E-450dea1f47925125a1487ae71d4caa8a
+    source_ids:
+    - S-de5ac2a4b8d751e3b4b7d6604011066d
+    - S-68cd73d5cde55e9d83f381e4f172669c
+    derivation:
+      kind: calculated
+      method: Sparse integral recurrence
+      inputs:
+      - Fixed rational forms at the three places after selecting a subsequence. Ineffective.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

@@ -1,0 +1,40 @@
+id: C-d6701127a22d5db9bec8427b4c951529
+statement: For order b=P/gcd(P,L)≥2 set c_b=floor(b/2)ceil(b/2)/b. With U≥log₂(M+1)+Δ/ln2,
+  a necessary inequality is P≤bF(floor(s(L)/b),U+c_b λs(L)/2).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7f76057da1e15256b1717e561818750e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - F as in A1.
+    observed: {}
+  outcome:
+    name: Centered counts at all marks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For order b=P/gcd(P,L)≥2 set c_b=floor(b/2)ceil(b/2)/b. With U≥log₂(M+1)+Δ/ln2,
+        a necessary inequality is P≤bF(floor(s(L)/b),U+c_b λs(L)/2).
+  provenance:
+    evidence_ids:
+    - E-7f76057da1e15256b1717e561818750e
+    source_ids:
+    - S-2d9ed73959d0594881495064218b2482
+    - S-3e992d8e695a53ef9a82a1328ae40974
+    derivation:
+      kind: calculated
+      method: Centered counts at all marks
+      inputs:
+      - F as in A1.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

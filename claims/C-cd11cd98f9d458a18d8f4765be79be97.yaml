@@ -1,0 +1,50 @@
+id: C-cd11cd98f9d458a18d8f4765be79be97
+statement: At Q>137500000000 using Lagarias Lemma 2.2(1) where required, the 46-bit
+  and 86-bit half-turn thresholds reproduce carry_finch paper 388 v2 Corollary 2,
+  with 46 for arbitrary nonidentity shifts. For order b the multiplier of λs/2 changes
+  from floor(b/2) in Theorem 1 there to floor(b/2)ceil(b/2)/b here, with an added
+  Δ/ln2 in the entry bound.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4da19b6e29c85d90ba159b205b3e53e1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - At Q>137500000000 one has P>217000000000. No comparison of optimal constants.
+        No recheck of the Lean supplement.
+    observed: {}
+  outcome:
+    name: Closest numerical comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q>137500000000 using Lagarias Lemma 2.2(1) where required, the 46-bit
+        and 86-bit half-turn thresholds reproduce carry_finch paper 388 v2 Corollary
+        2, with 46 for arbitrary nonidentity shifts. For order b the multiplier of
+        λs/2 changes from floor(b/2) in Theorem 1 there to floor(b/2)ceil(b/2)/b here,
+        with an added Δ/ln2 in the entry bound.
+  provenance:
+    evidence_ids:
+    - E-4da19b6e29c85d90ba159b205b3e53e1
+    source_ids:
+    - S-971195f6a4fc5176b517fe745d01d069
+    - S-2d9ed73959d0594881495064218b2482
+    - S-3e992d8e695a53ef9a82a1328ae40974
+    - S-7d88b85b92805988b97c69f9a0746fe4
+    derivation:
+      kind: calculated
+      method: Closest numerical comparison
+      inputs:
+      - At Q>137500000000 one has P>217000000000. No comparison of optimal constants.
+        No recheck of the Lean supplement.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

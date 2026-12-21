@@ -1,0 +1,44 @@
+id: C-08baf2bfba7752a68ac7c8abf982b5f8
+statement: For an observed window total L, s(L)≤2m. Given L, at most one K has m<Q/2.
+  For each fixed C the number of K admitting any target with m≤t is O_C(t) for integers
+  1≤t≤C√P as P grows.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cb579c8ce6315d90ab16a6a9bd574fcf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor. On the odd clock write 2^v_i z_(i+1)=3z_i+1.
+        For 0<K<Q and integer L let h_i be the sum of K consecutive v starting at
+        i minus L, m the number of nonzero h_i, p=m/Q. No coprimality assumption.
+      - Window sums only. Individual unequal valuations can misalign many later bits.
+    observed: {}
+  outcome:
+    name: Near returns on the two clocks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For an observed window total L, s(L)≤2m. Given L, at most one K has m<Q/2.
+        For each fixed C the number of K admitting any target with m≤t is O_C(t) for
+        integers 1≤t≤C√P as P grows.
+  provenance:
+    evidence_ids:
+    - E-cb579c8ce6315d90ab16a6a9bd574fcf
+    source_ids:
+    - S-c2d87f5941995daba330e4848c0a2fa6
+    - S-683c4d8a661e5a238db837bea2a5d595
+    derivation:
+      kind: calculated
+      method: Near returns on the two clocks
+      inputs:
+      - Window sums only. Individual unequal valuations can misalign many later bits.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1

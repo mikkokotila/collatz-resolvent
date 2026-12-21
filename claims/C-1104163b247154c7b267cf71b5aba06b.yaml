@@ -1,0 +1,49 @@
+id: C-1104163b247154c7b267cf71b5aba06b
+statement: For each fixed C>0 and sufficiently large P, s(L)≤C log_λ P requires order
+  b≤floor C. Hence for growing order s(L)/ln P tends to infinity. Uniformly for order
+  at least a and fixed integer a≥2, s(L)≥a log_λ P−O_a(log log P). At most Σ φ(b)
+  nonidentity shifts meet the upper bound, summed over 2≤b≤floor C dividing P.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-287f4781dcc451d2ab60c2a6f7deab6f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive integer cycle of the shortcut Collatz map T with odd branch
+        (3x+1)/2. P shortcut steps, Q odd inputs, M minimum, Δ=P ln2−Q ln3, λ=log₂3.
+        s(L) is parity Hamming distance to rotation L with 0<L<P unless stated. No
+        width cap or default verification floor.
+      - Asymptotic lower bounds, no effective threshold or conclusion that any rotation
+        meets the upper bound.
+    observed: {}
+  outcome:
+    name: Growth classified by rotation order
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each fixed C>0 and sufficiently large P, s(L)≤C log_λ P requires order
+        b≤floor C. Hence for growing order s(L)/ln P tends to infinity. Uniformly
+        for order at least a and fixed integer a≥2, s(L)≥a log_λ P−O_a(log log P).
+        At most Σ φ(b) nonidentity shifts meet the upper bound, summed over 2≤b≤floor
+        C dividing P.
+  provenance:
+    evidence_ids:
+    - E-287f4781dcc451d2ab60c2a6f7deab6f
+    source_ids:
+    - S-c2d87f5941995daba330e4848c0a2fa6
+    - S-2d9ed73959d0594881495064218b2482
+    - S-683c4d8a661e5a238db837bea2a5d595
+    - S-971195f6a4fc5176b517fe745d01d069
+    derivation:
+      kind: calculated
+      method: Growth classified by rotation order
+      inputs:
+      - Asymptotic lower bounds, no effective threshold or conclusion that any rotation
+        meets the upper bound.
+edition:
+  submission_id: RUN-21471466f914317163df40fbd5b25182
+  number: 1
