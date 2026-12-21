@@ -1,0 +1,48 @@
+id: C-18f1057918ff509faa028cea81c6eef8
+statement: For a bounded labeled partition with identical letters and distinct starting
+  states per label the total length after the first copy of each label is at most
+  2CT k b_s(k)/λ+o(T).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-742a3fd268b957f18e39ec7b35b4aa25
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Fixed k segments of at
+        most DT odd steps 2^a x_next=3x+1 with positive odd integer states. Positive
+        letters, T→∞, fixed D. Segments may overlap. Write A_{c,p} for cumulative
+        divisions on track c up to position p and M_{c,p}=2^A_{c,p}3^(−p). Keep a
+        bounded list of pairs. For 0<s<1 use b_s(k)=1+log(k/(1−s))/(1−exp(−s/(2 ln
+        2))). Assume starting logs between κT and CT up to o(T) with fixed C≥κ>0,
+        and log range o(T) separately within each track. Match identical letter blocks
+        disjoint per track with unequal paired integer states. m counts matched length
+        once per pair.
+      - No overlap of partition elements on the same segment.
+    observed: {}
+  outcome:
+    name: Length after the first copy
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a bounded labeled partition with identical letters and distinct starting
+        states per label the total length after the first copy of each label is at
+        most 2CT k b_s(k)/λ+o(T).
+  provenance:
+    evidence_ids:
+    - E-742a3fd268b957f18e39ec7b35b4aa25
+    source_ids:
+    - S-7496004e25325a86b50e4938d3caa1c0
+    derivation:
+      kind: calculated
+      method: Length after the first copy
+      inputs:
+      - No overlap of partition elements on the same segment.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

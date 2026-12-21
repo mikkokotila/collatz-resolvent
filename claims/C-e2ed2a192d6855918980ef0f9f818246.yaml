@@ -1,0 +1,45 @@
+id: C-e2ed2a192d6855918980ef0f9f818246
+statement: If all but o(Q) dates have x_i≤M Q^ρ₀ for ρ₀<ρ then A=Q−o(Q) and S_{D,k}/Q
+  tends to one when Q grows first and then D grows with log(2k)=o(D).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8fc6e5dcef6e586c9cb9303518285840
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). Use U=log Q
+        and b=log(λ/β). Use the greedy coding partition from Blocks, control §1, C-3bcad54.
+        A completed regular word has coding cost between U−O(log U) and U. Keep completed
+        words occurring at least U² times whose start x_i≤M Q^ρ with 0≤ρ<1/b. A counts
+        retained occurrence lengths. Group windows of floor(DU) dates, with one possible
+        shorter window, arbitrarily into sets of at most k. S_{D,k} counts word lengths
+        once per group in which a retained copy starts.
+      - k=k(D) is fixed in each inner limit. Storage may be shared across groups.
+    observed: {}
+  outcome:
+    name: Retention of the entire lap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If all but o(Q) dates have x_i≤M Q^ρ₀ for ρ₀<ρ then A=Q−o(Q) and S_{D,k}/Q
+        tends to one when Q grows first and then D grows with log(2k)=o(D).
+  provenance:
+    evidence_ids:
+    - E-8fc6e5dcef6e586c9cb9303518285840
+    source_ids:
+    - S-d2bf7057e8c25be98fb185ee5f101134
+    derivation:
+      kind: calculated
+      method: Retention of the entire lap
+      inputs:
+      - k=k(D) is fixed in each inner limit. Storage may be shared across groups.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

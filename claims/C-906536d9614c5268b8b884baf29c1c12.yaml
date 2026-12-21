@@ -1,0 +1,49 @@
+id: C-906536d9614c5268b8b884baf29c1c12
+statement: On a segment starting at X with log X=O(t), m_n=2^A 3^(−n), A total divisions,
+  n,A=O(t), suppose m_n x_n=X+Σ s_bY_{j(b)}. Then A≤log X+Σ_j(log|Y_j|−v₂(Y_j)−λv₃(Y_j))+o(t).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-75f358308229566598d1db7d81f4be95
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). In the following
+        local test use F=min_{0≤j≤D_Q T} x_{i+j}, G₀=log(x_i/F), G₁=log(x_{i+h}/F).
+        Assume D_Q→∞. Consider every T≥1 with log x_i≤CT, every nonzero forward lag
+        h<Q with h≤KT and every common block length l≤LT. Fixed C,K,L,ε>0.
+      - Bounded list on growing scale t. Each added term has magnitude ≤X2^(−ct) for
+        fixed c>0. Signed monomial multipliers at 2,3 with O(t) exponents. Nonzero
+        rational labels of O(t) bits and common outside denominator of o(t) bits.
+        Count each label once.
+    observed: {}
+  outcome:
+    name: One-track increment inequality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a segment starting at X with log X=O(t), m_n=2^A 3^(−n), A total divisions,
+        n,A=O(t), suppose m_n x_n=X+Σ s_bY_{j(b)}. Then A≤log X+Σ_j(log|Y_j|−v₂(Y_j)−λv₃(Y_j))+o(t).
+  provenance:
+    evidence_ids:
+    - E-75f358308229566598d1db7d81f4be95
+    source_ids:
+    - S-64bf403c1add59eb83b2cb55560f9185
+    - S-8859d7aea6dd5da2bafaff5da5b624f9
+    derivation:
+      kind: calculated
+      method: One-track increment inequality
+      inputs:
+      - Bounded list on growing scale t. Each added term has magnitude ≤X2^(−ct) for
+        fixed c>0. Signed monomial multipliers at 2,3 with O(t) exponents. Nonzero
+        rational labels of O(t) bits and common outside denominator of o(t) bits.
+        Count each label once.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

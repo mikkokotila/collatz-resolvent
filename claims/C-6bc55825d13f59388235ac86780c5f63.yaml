@@ -1,0 +1,45 @@
+id: C-6bc55825d13f59388235ac86780c5f63
+statement: The finite replay covers 4096 overlap cases, 4096 overlays, 4096 substitution
+  cases, 61440 integer gaps, 43526 gap cases with high starts and four primitive controls.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c2c2cc964fe9555191a0dcd23f9624a4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). Now T=log Q.
+        Partition into windows of floor(DT) dates with a possible final shorter one.
+        Low means x_i≤Q^C and N counts low dates. Assign any A low starts references
+        of length ceil(aT) in arbitrary stored strings with at most r substitutions.
+        R counts the union length of referenced locations separately in each window,
+        summed over windows. Fixed C,a>0, integer r≥0 and D sufficiently large.
+      - Finite identities only.
+    observed: {}
+  outcome:
+    name: Overlay and overlap checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The finite replay covers 4096 overlap cases, 4096 overlays, 4096 substitution
+        cases, 61440 integer gaps, 43526 gap cases with high starts and four primitive
+        controls.
+  provenance:
+    evidence_ids:
+    - E-c2c2cc964fe9555191a0dcd23f9624a4
+    source_ids:
+    - S-8e48035bf8d95dbcb2226a457e448fec
+    derivation:
+      kind: calculated
+      method: Overlay and overlap checks
+      inputs:
+      - Finite identities only.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

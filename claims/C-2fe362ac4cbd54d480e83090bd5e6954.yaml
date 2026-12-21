@@ -1,0 +1,43 @@
+id: C-2fe362ac4cbd54d480e83090bd5e6954
+statement: When each vertex subset S has rank at least |S|/k, total weighted edge
+  count with multiplicity is at most N b_s(k) for N vertices, b_s(k)=1+log(k/(1−s))/(1−exp(−s/(2
+  ln 2))), 0<s<1. In particular b_{3/4}(k)<1+2.4 log(4k).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7ffefdd744b259be97ac4b9a2e326eb5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite rational vector space with subspaces W_j and nonnegative weights p_j
+        satisfying Σ p_j dim(W_j∩U)≤dim U on every subspace U. Binary Shannon entropy.
+        For the graph applications vertices carry vectors v_i and each label j specifies
+        a matching with stipulated differences v_i−a v_l in W_j nonzero, a nonzero
+        rational possibly varying by edge.
+      - Fixed finite graph, k≥1. No independence assumption on the edge differences.
+    observed: {}
+  outcome:
+    name: Number of weighted edges
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: When each vertex subset S has rank at least |S|/k, total weighted edge
+        count with multiplicity is at most N b_s(k) for N vertices, b_s(k)=1+log(k/(1−s))/(1−exp(−s/(2
+        ln 2))), 0<s<1. In particular b_{3/4}(k)<1+2.4 log(4k).
+  provenance:
+    evidence_ids:
+    - E-7ffefdd744b259be97ac4b9a2e326eb5
+    source_ids:
+    - S-db109341f2fe5d4cb98ce1a89a8676e7
+    - S-8f4bf701a6e3599887db069e67dc13e3
+    derivation:
+      kind: calculated
+      method: Number of weighted edges
+      inputs:
+      - Fixed finite graph, k≥1. No independence assumption on the edge differences.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

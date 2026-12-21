@@ -1,0 +1,38 @@
+id: C-8281d59b2f815e6e9c9deccec7ab7302
+statement: For every finitely supported random vector X, Σ p_j H(X | X mod W_j)≤H(X).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-aa71baf8160b5f38b3cb84d73a101a1d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite rational vector space with subspaces W_j and nonnegative weights p_j
+        satisfying Σ p_j dim(W_j∩U)≤dim U on every subspace U. Binary Shannon entropy.
+        For the graph applications vertices carry vectors v_i and each label j specifies
+        a matching with stipulated differences v_i−a v_l in W_j nonzero, a nonzero
+        rational possibly varying by edge.
+      - The coset of X is observed. No independence of different observations required.
+    observed: {}
+  outcome:
+    name: Entropy of the fibers
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every finitely supported random vector X, Σ p_j H(X | X mod W_j)≤H(X).
+  provenance:
+    evidence_ids:
+    - E-aa71baf8160b5f38b3cb84d73a101a1d
+    source_ids:
+    - S-db109341f2fe5d4cb98ce1a89a8676e7
+    derivation:
+      kind: calculated
+      method: Entropy of the fibers
+      inputs:
+      - The coset of X is observed. No independence of different observations required.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

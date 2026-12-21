@@ -1,0 +1,46 @@
+id: C-23c75c5c211c57dca0f90700c6edc66f
+statement: At all but o(Q) dates simultaneously A_i(l)≤G₀+max(G₀,G₁)+εT, and A_i(l)≤G₀+εT
+  for h≤η_Q T with any prescribed η_Q→0. In particular T=log x_i is allowed at C=1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9c78b660ddf5543fb9fe408c8eafa681
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). In the following
+        local test use F=min_{0≤j≤D_Q T} x_{i+j}, G₀=log(x_i/F), G₁=log(x_{i+h}/F).
+        Assume D_Q→∞. Consider every T≥1 with log x_i≤CT, every nonzero forward lag
+        h<Q with h≤KT and every common block length l≤LT. Fixed C,K,L,ε>0.
+      - The exceptional set covers all specified scales and nearby forward lags together.
+        The stronger subscale statement retains the starting height cap.
+    observed: {}
+  outcome:
+    name: Adaptive scales at once
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At all but o(Q) dates simultaneously A_i(l)≤G₀+max(G₀,G₁)+εT, and A_i(l)≤G₀+εT
+        for h≤η_Q T with any prescribed η_Q→0. In particular T=log x_i is allowed
+        at C=1.
+  provenance:
+    evidence_ids:
+    - E-9c78b660ddf5543fb9fe408c8eafa681
+    source_ids:
+    - S-64bf403c1add59eb83b2cb55560f9185
+    - S-486278976f515bf5968c9f6dea6e3391
+    derivation:
+      kind: calculated
+      method: Adaptive scales at once
+      inputs:
+      - The exceptional set covers all specified scales and nearby forward lags together.
+        The stronger subscale statement retains the starting height cap.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1

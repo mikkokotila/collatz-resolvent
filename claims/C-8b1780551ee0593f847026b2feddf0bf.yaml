@@ -1,0 +1,48 @@
+id: C-8b1780551ee0593f847026b2feddf0bf
+statement: The simultaneous bad fraction for the two local tests is bounded in upper
+  limit by O(log(2D)/D) for each sufficiently large fixed D.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d6cd839767d854b1a10b7438be119219
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Growing primitive positive
+        integer cycles of Q odd steps with minimum M, f_i=log(x_i/M). In the following
+        local test use F=min_{0≤j≤D_Q T} x_{i+j}, G₀=log(x_i/F), G₁=log(x_{i+h}/F).
+        Assume D_Q→∞. Consider every T≥1 with log x_i≤CT, every nonzero forward lag
+        h<Q with h≤KT and every common block length l≤LT. Fixed C,K,L,ε>0.
+      - Use shorter floors over Dt within dyadic classes. For the second test take
+        h≤η_Q T for a prescribed η_Q→0. If Dt spans a full lap, the minimum bound
+        rules out the violation.
+    observed: {}
+  outcome:
+    name: Local count over scales
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The simultaneous bad fraction for the two local tests is bounded in upper
+        limit by O(log(2D)/D) for each sufficiently large fixed D.
+  provenance:
+    evidence_ids:
+    - E-d6cd839767d854b1a10b7438be119219
+    source_ids:
+    - S-64bf403c1add59eb83b2cb55560f9185
+    - S-486278976f515bf5968c9f6dea6e3391
+    - S-845bc727b89654f29ffa57b0204647db
+    derivation:
+      kind: calculated
+      method: Local count over scales
+      inputs:
+      - Use shorter floors over Dt within dyadic classes. For the second test take
+        h≤η_Q T for a prescribed η_Q→0. If Dt spans a full lap, the minimum bound
+        rules out the violation.
+edition:
+  submission_id: RUN-69dbb17c95712e8afc8f94d4263742a6
+  number: 1
