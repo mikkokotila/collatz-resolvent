@@ -1,0 +1,44 @@
+id: C-5db22d41a3715975aeb9995fae9857df
+statement: For sufficiently large B and 0.6<g/B<0.77 a length B binary word of weight
+  g starting in one has prefix discrepancy at most 17 and every pair of distinct complete
+  length floor(B/3) substrings differs at least B/128 times.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cb2818589c27548ab5afc776aefaa7c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Least positive odd Collatz cycles of odd period Q (number of odd steps, with
+        either parity of Q allowed). Letters a_i count divisions by two after 3x+1.
+        P=sum a_i, λ=log₂3, β=λ−1, D=P−λQ. s(h) counts unequal individual letters
+        at a nonzero rotation modulo Q, ρ=min s(h). Positive rational cycles. In this
+        part F=2075·2^60 and Δ=P ln2−Q ln3. M and H denote the least and greatest
+        rational odd states. E(l) is the sum of ln(1+1/(3x)) over l odd departures.
+        No integer-cycle existence inferred.
+      - Distinct starting positions, not necessarily disjoint substrings.
+    observed: {}
+  outcome:
+    name: Separated base substrings
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For sufficiently large B and 0.6<g/B<0.77 a length B binary word of weight
+        g starting in one has prefix discrepancy at most 17 and every pair of distinct
+        complete length floor(B/3) substrings differs at least B/128 times.
+  provenance:
+    evidence_ids:
+    - E-cb2818589c27548ab5afc776aefaa7c5
+    source_ids:
+    - S-3422548c42c65a8d83e70dd9d359d3a6
+    derivation:
+      kind: calculated
+      method: Separated base substrings
+      inputs:
+      - Distinct starting positions, not necessarily disjoint substrings.
+edition:
+  submission_id: RUN-fca505f579174aacf950d49cbc727357
+  number: 1
