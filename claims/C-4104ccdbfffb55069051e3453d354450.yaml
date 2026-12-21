@@ -1,0 +1,41 @@
+id: C-4104ccdbfffb55069051e3453d354450
+statement: For n=54480511+2^26 k, T^26(n)=T^27(2n−3)=104838941+3^17 k. For n≡1 mod
+  9 this is also T^29(8(n−1)/9−1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b07482026e825db9a102fa2a47ea34dc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Classes n=b+2^d k with 2≤b≤2^d+1 and k≥0. A survivor admits
+        no uniform strictly smaller visitor on one fixed parity word. Write s for
+        the original odd input count.
+      - All k≥0 on the stated progressions.
+    observed: {}
+  outcome:
+    name: An explicit encounter
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For n=54480511+2^26 k, T^26(n)=T^27(2n−3)=104838941+3^17 k. For n≡1 mod
+        9 this is also T^29(8(n−1)/9−1).
+  provenance:
+    evidence_ids:
+    - E-b07482026e825db9a102fa2a47ea34dc
+    source_ids:
+    - S-3d8b34a6f5eb57228ba56f65cc88bba0
+    - S-ef90c394399f5595a67e13c2b68f4af2
+    derivation:
+      kind: calculated
+      method: An explicit encounter
+      inputs:
+      - All k≥0 on the stated progressions.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

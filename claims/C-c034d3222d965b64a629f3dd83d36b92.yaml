@@ -1,0 +1,41 @@
+id: C-c034d3222d965b64a629f3dd83d36b92
+statement: At q additional odds the strict slope wins on an eligible word use O((1+d)3^(θq))
+  residue classes, θ=H₂(1/log₂3). Beyond J the sum of their uniform ternary probabilities
+  is O((1+d)3^(-(1−θ)J)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-386dce90f1e8572598f1f99596837803
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Original word w of length d with s ones gives y=g(n+F),
+        g=3^s/2^d. A competing word with t ones in h steps has m=α(n+F)−F_v, α=2^(h−d)3^(s−t).
+      - H₂ denotes binary entropy. Count congruences before taking unions.
+    observed: {}
+  outcome:
+    name: How many trits matter
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At q additional odds the strict slope wins on an eligible word use O((1+d)3^(θq))
+        residue classes, θ=H₂(1/log₂3). Beyond J the sum of their uniform ternary
+        probabilities is O((1+d)3^(-(1−θ)J)).
+  provenance:
+    evidence_ids:
+    - E-386dce90f1e8572598f1f99596837803
+    source_ids:
+    - S-0201817eac645a41978bde44f18c5158
+    derivation:
+      kind: calculated
+      method: How many trits matter
+      inputs:
+      - H₂ denotes binary entropy. Count congruences before taking unions.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

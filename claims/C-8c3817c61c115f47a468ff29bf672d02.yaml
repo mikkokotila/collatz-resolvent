@@ -1,0 +1,40 @@
+id: C-8c3817c61c115f47a468ff29bf672d02
+statement: On the depth-25 word of 24 zeroes followed by a one, b=2^24 gives F=2^24/3,
+  so the survivor bound is false for arbitrary binary words.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-19ba1599e4a453fea8c68567aa51617c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Classes n=b+2^d k with 2≤b≤2^d+1 and k≥0. A survivor admits
+        no uniform strictly smaller visitor on one fixed parity word. Write s for
+        the original odd input count.
+      - Control on a discarded word.
+    observed: {}
+  outcome:
+    name: Why the survivor condition is needed
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On the depth-25 word of 24 zeroes followed by a one, b=2^24 gives F=2^24/3,
+        so the survivor bound is false for arbitrary binary words.
+  provenance:
+    evidence_ids:
+    - E-19ba1599e4a453fea8c68567aa51617c
+    source_ids:
+    - S-e95959a65c815c148892c5d02f5fe892
+    derivation:
+      kind: calculated
+      method: Why the survivor condition is needed
+      inputs:
+      - Control on a discarded word.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

@@ -1,0 +1,40 @@
+id: C-08f21699ce735afd9e1ac150cc48e2a7
+statement: In the induced graph on 1 to 1024 the gain and slack checks cover 17316
+  simple path candidates. Of 853 included edges 450 are strict.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-098ba7fd3d2151658b61fe9b5db8a892
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Capped graph with the maximum gain computed over paths entirely
+        in the box. A strict edge beats the extension of a maximizing path into its
+        tail.
+      - Paths leaving the box can change the maxima. No global density.
+    observed: {}
+  outcome:
+    name: Bounds of the graph control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the induced graph on 1 to 1024 the gain and slack checks cover 17316
+        simple path candidates. Of 853 included edges 450 are strict.
+  provenance:
+    evidence_ids:
+    - E-098ba7fd3d2151658b61fe9b5db8a892
+    source_ids:
+    - S-68edfd64dc3e557e94ad4277a5c3980f
+    derivation:
+      kind: calculated
+      method: Bounds of the graph control
+      inputs:
+      - Paths leaving the box can change the maxima. No global density.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

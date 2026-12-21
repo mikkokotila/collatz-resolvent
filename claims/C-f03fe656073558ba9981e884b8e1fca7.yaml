@@ -1,0 +1,43 @@
+id: C-f03fe656073558ba9981e884b8e1fca7
+statement: If QΔ≤ln2/16, at most d+2Δ(H₀+Q)/ln2 cuts have maximizing paths with odd
+  count at most H₀. If d=1 and k≥2, some maximizing path has odd count at least ln2/Δ−2Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fafd41c19643580d83c698344fc74f49
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. G(y) is the maximum gain 3^r/2^h of a positive path into
+        y, including the empty path. A cut is an edge x→y with G(y)>G(x)3^(x mod 2)/2.
+        Use η=0.9442. Positive cycle of least shortcut period P with Q odd inputs,
+        minimum M, least positive basin source a, Δ=P ln2−Q ln3, d=gcd(P,Q) and k
+        strict cycle edges per lap.
+      - H₀≥0. Elementary comparison with no compression premise.
+    observed: {}
+  outcome:
+    name: Spacing counts at the strict edges
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If QΔ≤ln2/16, at most d+2Δ(H₀+Q)/ln2 cuts have maximizing paths with odd
+        count at most H₀. If d=1 and k≥2, some maximizing path has odd count at least
+        ln2/Δ−2Q.
+  provenance:
+    evidence_ids:
+    - E-fafd41c19643580d83c698344fc74f49
+    source_ids:
+    - S-ceb23e574ac756bbb556a540fddf83bb
+    derivation:
+      kind: calculated
+      method: Spacing counts at the strict edges
+      inputs:
+      - H₀≥0. Elementary comparison with no compression premise.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

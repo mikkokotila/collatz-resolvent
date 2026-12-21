@@ -1,0 +1,42 @@
+id: C-3c8e45de1080590ebbad07b55b058b33
+statement: The number of strict edges from a up to first entry is O(a^(η²)), independently
+  of the transient length. This bound also holds for k.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-459dbe9105d15c2eb437752a6eafd3ca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. G(y) is the maximum gain 3^r/2^h of a positive path into
+        y, including the empty path. A cut is an edge x→y with G(y)>G(x)3^(x mod 2)/2.
+        Use η=0.9442. Positive cycle of least shortcut period P with Q odd inputs,
+        minimum M, least positive basin source a, Δ=P ln2−Q ln3, d=gcd(P,Q) and k
+        strict cycle edges per lap.
+      - Uses μ=4.116201. Ineffective asymptotic thresholds.
+    observed: {}
+  outcome:
+    name: Transient count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The number of strict edges from a up to first entry is O(a^(η²)), independently
+        of the transient length. This bound also holds for k.
+  provenance:
+    evidence_ids:
+    - E-459dbe9105d15c2eb437752a6eafd3ca
+    source_ids:
+    - S-bf524502e29d5f4ca9e44d177f2e858a
+    derivation:
+      kind: calculated
+      method: Transient count
+      inputs:
+      - Uses μ=4.116201. Ineffective asymptotic thresholds.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

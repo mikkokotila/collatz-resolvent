@@ -1,0 +1,43 @@
+id: C-3e86399d54215f6488cfe32d4f030996
+statement: Per matched suffix correction (e,c), an inverse word of q letters totaling
+  u first crossing 2^(e+u)<3^q costs at most 4^(−e) times its probability under independent
+  letter probabilities 3/4^a. The total price beyond E in excess e is at most s/(6·2^E)+1/(3·4^E).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-586063e9f4d55182898057890fba16ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Original word w of length d with s ones gives y=g(n+F),
+        g=3^s/2^d. A competing word with t ones in h steps has m=α(n+F)−F_v, α=2^(h−d)3^(s−t).
+      - For eligible words. This is a union bound.
+    observed: {}
+  outcome:
+    name: Cost of unlimited inverse extensions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Per matched suffix correction (e,c), an inverse word of q letters totaling
+        u first crossing 2^(e+u)<3^q costs at most 4^(−e) times its probability under
+        independent letter probabilities 3/4^a. The total price beyond E in excess
+        e is at most s/(6·2^E)+1/(3·4^E).
+  provenance:
+    evidence_ids:
+    - E-586063e9f4d55182898057890fba16ed
+    source_ids:
+    - S-08ffe1a9aa2a55dab5c5592fc9ca800d
+    - S-0201817eac645a41978bde44f18c5158
+    derivation:
+      kind: calculated
+      method: Cost of unlimited inverse extensions
+      inputs:
+      - For eligible words. This is a union bound.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

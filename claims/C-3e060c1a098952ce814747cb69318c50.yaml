@@ -1,0 +1,44 @@
+id: C-3e060c1a098952ce814747cb69318c50
+statement: With QΔ≤ln2/16 and ν=k−d≥1, at least 5ν/8 incoming paths use more than
+  ν ln2/(8Δ) odd inputs before cycle entry. As Δ tends to zero more than 3ν/8 paths
+  must reach off-cycle heights ≫(ν²/Δ)^(1/η).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-593326ec2adc53ab81fb1da20aa21adc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. G(y) is the maximum gain 3^r/2^h of a positive path into
+        y, including the empty path. A cut is an edge x→y with G(y)>G(x)3^(x mod 2)/2.
+        Use η=0.9442. Positive cycle of least shortcut period P with Q odd inputs,
+        minimum M, least positive basin source a, Δ=P ln2−Q ln3, d=gcd(P,Q) and k
+        strict cycle edges per lap.
+      - The height conclusion uses compression. The count of long paths does not.
+    observed: {}
+  outcome:
+    name: Many extremely long incoming paths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With QΔ≤ln2/16 and ν=k−d≥1, at least 5ν/8 incoming paths use more than
+        ν ln2/(8Δ) odd inputs before cycle entry. As Δ tends to zero more than 3ν/8
+        paths must reach off-cycle heights ≫(ν²/Δ)^(1/η).
+  provenance:
+    evidence_ids:
+    - E-593326ec2adc53ab81fb1da20aa21adc
+    source_ids:
+    - S-ceb23e574ac756bbb556a540fddf83bb
+    derivation:
+      kind: calculated
+      method: Many extremely long incoming paths
+      inputs:
+      - The height conclusion uses compression. The count of long paths does not.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

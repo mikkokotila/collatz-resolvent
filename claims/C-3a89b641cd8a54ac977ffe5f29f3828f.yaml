@@ -1,0 +1,43 @@
+id: C-3a89b641cd8a54ac977ffe5f29f3828f
+statement: At n=8796092769727+2^43 k, T^43(n)=T^44(2n−3)=T^47(16n−1). No uniform smaller
+  word works, but the first alternative gives a visit when n≡1 mod 9 and the second
+  when 3^7 divides n.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-abec3654c176563e93fe0d2c7969c946
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Classes n=b+2^d k with 2≤b≤2^d+1 and k≥0. A survivor admits
+        no uniform strictly smaller visitor on one fixed parity word. Write s for
+        the original odd input count.
+      - This single class at 43 is eligible. No census at that depth.
+    observed: {}
+  outcome:
+    name: Two references on one longer class
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At n=8796092769727+2^43 k, T^43(n)=T^44(2n−3)=T^47(16n−1). No uniform
+        smaller word works, but the first alternative gives a visit when n≡1 mod 9
+        and the second when 3^7 divides n.
+  provenance:
+    evidence_ids:
+    - E-abec3654c176563e93fe0d2c7969c946
+    source_ids:
+    - S-ef90c394399f5595a67e13c2b68f4af2
+    - S-3d8b34a6f5eb57228ba56f65cc88bba0
+    derivation:
+      kind: calculated
+      method: Two references on one longer class
+      inputs:
+      - This single class at 43 is eligible. No census at that depth.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

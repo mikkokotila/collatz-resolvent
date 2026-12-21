@@ -1,0 +1,41 @@
+id: C-122f6ab8a5c150fd917c716d60965507
+statement: For the 17 exceptions on the specified ternary progressions the first extra
+  odd count is exactly two or six respectively.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ab00e3a8bae758f8ad77c0457ef47927
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. Classes n=b+2^d k with 2≤b≤2^d+1 and k≥0. A survivor admits
+        no uniform strictly smaller visitor on one fixed parity word. Write s for
+        the original odd input count.
+      - No minimal-cost assertion outside those ternary progressions.
+    observed: {}
+  outcome:
+    name: Exact first extra odd cost on those progressions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the 17 exceptions on the specified ternary progressions the first
+        extra odd count is exactly two or six respectively.
+  provenance:
+    evidence_ids:
+    - E-ab00e3a8bae758f8ad77c0457ef47927
+    source_ids:
+    - S-3d8b34a6f5eb57228ba56f65cc88bba0
+    - S-ef90c394399f5595a67e13c2b68f4af2
+    derivation:
+      kind: calculated
+      method: Exact first extra odd cost on those progressions
+      inputs:
+      - No minimal-cost assertion outside those ternary progressions.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1

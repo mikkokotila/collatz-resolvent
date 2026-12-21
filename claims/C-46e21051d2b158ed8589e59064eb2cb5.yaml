@@ -1,0 +1,43 @@
+id: C-46e21051d2b158ed8589e59064eb2cb5
+statement: Uniformly in width, k≪(aΔ)^η+a^(η²/(1+η))≪Q^0.9442+a^0.458551. In particular
+  k=o(Q) along growing periods if a=o(Q^((1+η)/η²)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b4071183d4835afabcae842958809d7e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz on positive integers. T halves even inputs and sends odd
+        x to (3x+1)/2. H(n) is the first i with T^i(n)=T^h(m) for some positive m<n,
+        h≥0, or infinity. G(y) is the maximum gain 3^r/2^h of a positive path into
+        y, including the empty path. A cut is an edge x→y with G(y)>G(x)3^(x mod 2)/2.
+        Use η=0.9442. Positive cycle of least shortcut period P with Q odd inputs,
+        minimum M, least positive basin source a, Δ=P ln2−Q ln3, d=gcd(P,Q) and k
+        strict cycle edges per lap.
+      - No assertion that a obeys the indicated growth condition. Ineffective input.
+    observed: {}
+  outcome:
+    name: Stronger bound on a closed lap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Uniformly in width, k≪(aΔ)^η+a^(η²/(1+η))≪Q^0.9442+a^0.458551. In particular
+        k=o(Q) along growing periods if a=o(Q^((1+η)/η²)).
+  provenance:
+    evidence_ids:
+    - E-b4071183d4835afabcae842958809d7e
+    source_ids:
+    - S-ceb23e574ac756bbb556a540fddf83bb
+    - S-bf524502e29d5f4ca9e44d177f2e858a
+    derivation:
+      kind: calculated
+      method: Stronger bound on a closed lap
+      inputs:
+      - No assertion that a obeys the indicated growth condition. Ineffective input.
+edition:
+  submission_id: RUN-a6057e7be7c3612036f2e62fcfb12ca1
+  number: 1
