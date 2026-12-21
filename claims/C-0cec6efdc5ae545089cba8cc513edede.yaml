@@ -1,0 +1,44 @@
+id: C-0cec6efdc5ae545089cba8cc513edede
+statement: At c=120/400, depth 4, 2 subcells and 96 shortcut departures, the sum of
+  D_H on distinct cycle starts is at most 1364481967885285685/400. Thus Σ(3FΔ−cQ)_+
+  ≤ 1364481967885285685/400 and individually 3FΔ < cQ+1364481967885285685/400. Assume
+  convergence below F=2075 times 2^60. All cycle widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e3d81447f49c5913ae1d3f47f190a5d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+    observed: {}
+  outcome:
+    name: Charge at 120/400
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At c=120/400, depth 4, 2 subcells and 96 shortcut departures, the sum
+        of D_H on distinct cycle starts is at most 1364481967885285685/400. Thus Σ(3FΔ−cQ)_+
+        ≤ 1364481967885285685/400 and individually 3FΔ < cQ+1364481967885285685/400.
+        Assume convergence below F=2075 times 2^60. All cycle widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-e3d81447f49c5913ae1d3f47f190a5d1
+    source_ids:
+    - S-854522488c08516281df124f26ee41c4
+    derivation:
+      kind: calculated
+      method: Charge at 120/400
+      inputs:
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

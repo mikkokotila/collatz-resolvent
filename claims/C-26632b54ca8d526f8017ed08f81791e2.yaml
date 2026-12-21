@@ -1,0 +1,46 @@
+id: C-26632b54ca8d526f8017ed08f81791e2
+statement: Directed upper rounding of layers on the geometric grid bounds each date
+  separately. Independently rounding the backward expected remaining payments gives
+  another upper bound. Cycle applications assume convergence below F=2^71 or F=2075
+  times 2^60.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3b0107e464015970852621261c0f50b5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+    observed: {}
+  outcome:
+    name: Forward and backward enclosures
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Directed upper rounding of layers on the geometric grid bounds each date
+        separately. Independently rounding the backward expected remaining payments
+        gives another upper bound. Cycle applications assume convergence below F=2^71
+        or F=2075 times 2^60.
+  provenance:
+    evidence_ids:
+    - E-3b0107e464015970852621261c0f50b5
+    source_ids:
+    - S-b75a586b7b225bc094a7e0dffc75eefd
+    - S-a60940f219955339974d16609659e53b
+    - S-f7b4e84b080e50a190f9d1de83d40805
+    derivation:
+      kind: calculated
+      method: Forward and backward enclosures
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

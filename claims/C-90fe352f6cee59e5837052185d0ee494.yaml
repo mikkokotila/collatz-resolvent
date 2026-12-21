@@ -1,0 +1,49 @@
+id: C-90fe352f6cee59e5837052185d0ee494
+statement: Among d=2,…,6 with the base prices, added transfers and grid 32768, depth
+  four gives the smallest computed ceiling at both floors. With table F and d=4, the
+  old-transfer values at grids 8192 and 32768 round up to 0.014639136602784119 and
+  0.014632421278731418, and added transfers at 32768 give 0.014483457385554806. Cycle
+  applications assume convergence below F=2^71 or F=2075 times 2^60.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-76668f5a490c592898b4f2c8326ae2d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+    observed: {}
+  outcome:
+    name: Depth control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among d=2,…,6 with the base prices, added transfers and grid 32768, depth
+        four gives the smallest computed ceiling at both floors. With table F and
+        d=4, the old-transfer values at grids 8192 and 32768 round up to 0.014639136602784119
+        and 0.014632421278731418, and added transfers at 32768 give 0.014483457385554806.
+        Cycle applications assume convergence below F=2^71 or F=2075 times 2^60.
+  provenance:
+    evidence_ids:
+    - E-76668f5a490c592898b4f2c8326ae2d5
+    source_ids:
+    - S-8410a340c89e5adeaa70de2da5c25beb
+    - S-540de892f2bb589b99faf686a8a1ef5f
+    - S-b75a586b7b225bc094a7e0dffc75eefd
+    - S-a60940f219955339974d16609659e53b
+    derivation:
+      kind: calculated
+      method: Depth control
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

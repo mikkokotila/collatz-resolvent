@@ -1,0 +1,45 @@
+id: C-657b3e60bb0f536cbff5d0caa751d026
+statement: The candidate count falls in 17 of 18 disjoint bands and 17 of 18 cumulative
+  ranges against each of the draft, previous and frozen HWF columns. Previously 10
+  disjoint bands improved against the draft. The seven added bands end at 10^15 through
+  10^21. Assume convergence below F=2075 times 2^60. All cycle widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-995ebc55a7525e14b2669e8dc7e51720
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+    observed: {}
+  outcome:
+    name: Bands improved
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The candidate count falls in 17 of 18 disjoint bands and 17 of 18 cumulative
+        ranges against each of the draft, previous and frozen HWF columns. Previously
+        10 disjoint bands improved against the draft. The seven added bands end at
+        10^15 through 10^21. Assume convergence below F=2075 times 2^60. All cycle
+        widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-995ebc55a7525e14b2669e8dc7e51720
+    source_ids:
+    - S-97c009f1130c5765afc6565791150555
+    derivation:
+      kind: calculated
+      method: Bands improved
+      inputs:
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

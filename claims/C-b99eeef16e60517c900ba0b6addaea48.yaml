@@ -1,0 +1,44 @@
+id: C-b99eeef16e60517c900ba0b6addaea48
+statement: An initial auxiliary lower estimate used the wrong sign on the fourth-order
+  correction, yielding invalid proposed ceilings 0.014483265609 and 0.014497263577
+  with the common tail. Neither is used.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-bfd9724ed9c6551b87d6baef3205923a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+    observed: {}
+  outcome:
+    name: Rejected auxiliary implementation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An initial auxiliary lower estimate used the wrong sign on the fourth-order
+        correction, yielding invalid proposed ceilings 0.014483265609 and 0.014497263577
+        with the common tail. Neither is used.
+  provenance:
+    evidence_ids:
+    - E-bfd9724ed9c6551b87d6baef3205923a
+    source_ids:
+    - S-f7b4e84b080e50a190f9d1de83d40805
+    - S-8410a340c89e5adeaa70de2da5c25beb
+    - S-540de892f2bb589b99faf686a8a1ef5f
+    derivation:
+      kind: calculated
+      method: Rejected auxiliary implementation
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

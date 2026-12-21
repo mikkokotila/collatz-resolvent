@@ -1,0 +1,44 @@
+id: C-f5d8ed569884518d8189345121bab35f
+statement: For B_j the full parity mean with deletions and the specified monotone
+  weights, ΣΔ ≤ (2/27) Σ_{j=18}^752 (w_j−w_{j+1}) B_j + tail. Cycle applications assume
+  convergence below F=2^71 or F=2075 times 2^60.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-51f3cdb5a55a5e6ea3d570fd468cc2d9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+    observed: {}
+  outcome:
+    name: Positive coefficients
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For B_j the full parity mean with deletions and the specified monotone
+        weights, ΣΔ ≤ (2/27) Σ_{j=18}^752 (w_j−w_{j+1}) B_j + tail. Cycle applications
+        assume convergence below F=2^71 or F=2075 times 2^60.
+  provenance:
+    evidence_ids:
+    - E-51f3cdb5a55a5e6ea3d570fd468cc2d9
+    source_ids:
+    - S-f7b4e84b080e50a190f9d1de83d40805
+    - S-8410a340c89e5adeaa70de2da5c25beb
+    - S-540de892f2bb589b99faf686a8a1ef5f
+    derivation:
+      kind: calculated
+      method: Positive coefficients
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

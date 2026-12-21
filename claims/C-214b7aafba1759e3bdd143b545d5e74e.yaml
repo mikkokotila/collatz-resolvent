@@ -1,0 +1,40 @@
+id: C-214b7aafba1759e3bdd143b545d5e74e
+statement: For periodic weights, if B is the maximum nonnegative preceding sum over
+  fewer than H dates and L the reversed negative charge, then w_i+L_i=D_{i−H+1}+B_{i+1}−B_i.
+  No assumption on drift or lap length is needed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fe6565a24a665bc4904acbf89f6d8e22
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Exact reverse deficit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For periodic weights, if B is the maximum nonnegative preceding sum over
+        fewer than H dates and L the reversed negative charge, then w_i+L_i=D_{i−H+1}+B_{i+1}−B_i.
+        No assumption on drift or lap length is needed.
+  provenance:
+    evidence_ids:
+    - E-fe6565a24a665bc4904acbf89f6d8e22
+    source_ids:
+    - S-6eff79fc9754547a8b48f1145048809c
+    derivation:
+      kind: calculated
+      method: Exact reverse deficit
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

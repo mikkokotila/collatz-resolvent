@@ -1,0 +1,42 @@
+id: C-ea07b3f8a6ac5a66aaf4e696616a6b14
+statement: The sum of subcell scores minus each internal point score still covers
+  the finite charge of every represented key in a bin. Assume convergence below F=2075
+  times 2^60. All cycle widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-719441b481e65924b7af8fde5ae86225
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+    observed: {}
+  outcome:
+    name: Cell boundaries
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The sum of subcell scores minus each internal point score still covers
+        the finite charge of every represented key in a bin. Assume convergence below
+        F=2075 times 2^60. All cycle widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-719441b481e65924b7af8fde5ae86225
+    source_ids:
+    - S-854522488c08516281df124f26ee41c4
+    derivation:
+      kind: calculated
+      method: Cell boundaries
+      inputs:
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

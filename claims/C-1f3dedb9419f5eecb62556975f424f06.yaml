@@ -1,0 +1,43 @@
+id: C-1f3dedb9419f5eecb62556975f424f06
+statement: The shifted future minimum pays 3Δ per lap. Only odd inputs x in 2 or 8
+  modulo 9 can pay positive amounts. These exceed 3F/2 and pay at most c_infinity(x)/(x−5)
+  ≤ 6/x. Cycle applications assume convergence below F=2^71 or F=2075 times 2^60.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-97fb5333660055a697ecf7677b13a0f2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+    observed: {}
+  outcome:
+    name: Positive charges
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The shifted future minimum pays 3Δ per lap. Only odd inputs x in 2 or
+        8 modulo 9 can pay positive amounts. These exceed 3F/2 and pay at most c_infinity(x)/(x−5)
+        ≤ 6/x. Cycle applications assume convergence below F=2^71 or F=2075 times
+        2^60.
+  provenance:
+    evidence_ids:
+    - E-97fb5333660055a697ecf7677b13a0f2
+    source_ids:
+    - S-f7b4e84b080e50a190f9d1de83d40805
+    derivation:
+      kind: calculated
+      method: Positive charges
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1
