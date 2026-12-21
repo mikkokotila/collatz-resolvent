@@ -1,0 +1,47 @@
+id: C-8dc55f8db4fc5efab626d57d4a78279d
+statement: Sample seven conditionally independent parity chunks given the common chunk.
+  At a bit let p be its probability given the common chunk and z its probability also
+  given the earlier bits in that copy. The entropy of the relative XOR vector conditional
+  on the common chunk and earlier prefixes is ≥E F₇(p)−7 E D₂(z‖p).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-59cea2c191d2586e84442edecf1357f1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - T is the shortcut Collatz map on nonnegative integers. J_t counts odd inputs
+        through time t−1. Use binary entropy and logs in bits, λ=log₂3, α=1/λ, θ=H₂(α).
+        Consider n=n₀+d i for 0≤i<2^k, n₀≥0, odd d≤2^(Ck) supported on a fixed finite
+        set of primes, fixed C. The prefix test requires J_t≥αt−βk through ceil(1.53k),
+        β either .00002 or .000002. All limiting thresholds are ineffective.
+      - F₇(p) is the relative XOR entropy of seven independent Bernoulli p bits. D₂
+        is binary relative entropy.
+    observed: {}
+  outcome:
+    name: Conditional mean bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Sample seven conditionally independent parity chunks given the common
+        chunk. At a bit let p be its probability given the common chunk and z its
+        probability also given the earlier bits in that copy. The entropy of the relative
+        XOR vector conditional on the common chunk and earlier prefixes is ≥E F₇(p)−7
+        E D₂(z‖p).
+  provenance:
+    evidence_ids:
+    - E-59cea2c191d2586e84442edecf1357f1
+    source_ids:
+    - S-789b963d09a75acb860e8869d1cc6224
+    derivation:
+      kind: calculated
+      method: Conditional mean bound
+      inputs:
+      - F₇(p) is the relative XOR entropy of seven independent Bernoulli p bits. D₂
+        is binary relative entropy.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

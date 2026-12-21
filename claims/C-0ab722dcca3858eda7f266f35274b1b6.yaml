@@ -1,0 +1,44 @@
+id: C-0ab722dcca3858eda7f266f35274b1b6
+statement: For m integer columns giving at most U different subset sums, signed differences
+  within equal records span dimension ≥m−log U. With digits through b≥1 the analogous
+  lower bound is m−log U/log(b+1) for the corresponding output count.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-14a06d848c9e5a26878cc923539640b0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures
+        x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
+        denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
+        from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).
+      - The dimension here is over the rationals for a single finite data set.
+    observed: {}
+  outcome:
+    name: Dimension of equal-record differences
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For m integer columns giving at most U different subset sums, signed differences
+        within equal records span dimension ≥m−log U. With digits through b≥1 the
+        analogous lower bound is m−log U/log(b+1) for the corresponding output count.
+  provenance:
+    evidence_ids:
+    - E-14a06d848c9e5a26878cc923539640b0
+    source_ids:
+    - S-e3ba38fa399456109ed17997321c3ab2
+    derivation:
+      kind: calculated
+      method: Dimension of equal-record differences
+      inputs:
+      - The dimension here is over the rationals for a single finite data set.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

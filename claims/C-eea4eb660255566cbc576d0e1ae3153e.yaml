@@ -1,0 +1,44 @@
+id: C-eea4eb660255566cbc576d0e1ae3153e
+statement: Of 65408 progression starts tested, 2097 met the stricter no-dip condition
+  across 901 groups. A shifted carry occurred 1082 times. Among 3063 U and 3282 V
+  pair checks one and nineteen finite exceptions respectively were logged relative
+  to the first seen residue representative.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b4a71ab933245aecb8b4674b727e8a62
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - T is the shortcut Collatz map on nonnegative integers. J_t counts odd inputs
+        through time t−1. Use binary entropy and logs in bits, λ=log₂3, α=1/λ, θ=H₂(α).
+        Consider n=n₀+d i for 0≤i<2^k, n₀≥0, odd d≤2^(Ck) supported on a fixed finite
+        set of primes, fixed C. The prefix test requires J_t≥αt−βk through ceil(1.53k),
+        β either .00002 or .000002. All limiting thresholds are ineffective.
+      - Exact arithmetic at lengths 4 through 12. Small-scale separation can fail.
+    observed: {}
+  outcome:
+    name: Finite exceptions and carry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Of 65408 progression starts tested, 2097 met the stricter no-dip condition
+        across 901 groups. A shifted carry occurred 1082 times. Among 3063 U and 3282
+        V pair checks one and nineteen finite exceptions respectively were logged
+        relative to the first seen residue representative.
+  provenance:
+    evidence_ids:
+    - E-b4a71ab933245aecb8b4674b727e8a62
+    source_ids:
+    - S-d620c5a2e9d25e468e911c9be6a5eb33
+    derivation:
+      kind: calculated
+      method: Finite exceptions and carry
+      inputs:
+      - Exact arithmetic at lengths 4 through 12. Small-scale separation can fail.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

@@ -1,0 +1,47 @@
+id: C-1e4b56eb76b957eca13bb953fac7766f
+statement: Under the split and precision bounds of stride/proof.md, at p=ceil(λr₁+(.000001+λβ)k),
+  transported differences modulo 2^p recover the signed Y numerator difference exactly
+  and the signed X numerator difference modulo d3^r₁ with at most 1+O(k2^(λβk)) alternatives.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-797b5c2089d85a18aac0420bcc3e7992
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - T is the shortcut Collatz map on nonnegative integers. J_t counts odd inputs
+        through time t−1. Use binary entropy and logs in bits, λ=log₂3, α=1/λ, θ=H₂(α).
+        Consider n=n₀+d i for 0≤i<2^k, n₀≥0, odd d≤2^(Ck) supported on a fixed finite
+        set of primes, fixed C. The prefix test requires J_t≥αt−βk through ceil(1.53k),
+        β either .00002 or .000002. All limiting thresholds are ineffective.
+      - Groups with common r=J_k, l, r₁=J_l, minimizing date and odd count there and
+        with .49<p/k<.530, λr₁/k>.48 and .63<J_k/k<.640, and k large.
+    observed: {}
+  outcome:
+    name: Recovering both signed numerator differences
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the split and precision bounds of stride/proof.md, at p=ceil(λr₁+(.000001+λβ)k),
+        transported differences modulo 2^p recover the signed Y numerator difference
+        exactly and the signed X numerator difference modulo d3^r₁ with at most 1+O(k2^(λβk))
+        alternatives.
+  provenance:
+    evidence_ids:
+    - E-797b5c2089d85a18aac0420bcc3e7992
+    source_ids:
+    - S-0fc69a678d6f5a80989f1c64d91f75f7
+    - S-60cccc9ec24b541296780ccd9a0af8b5
+    - S-cef4ace5e9ad590b9c1efbf166809df9
+    derivation:
+      kind: calculated
+      method: Recovering both signed numerator differences
+      inputs:
+      - Groups with common r=J_k, l, r₁=J_l, minimizing date and odd count there and
+        with .49<p/k<.530, λr₁/k>.48 and .63<J_k/k<.640, and k large.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

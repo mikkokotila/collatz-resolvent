@@ -1,0 +1,44 @@
+id: C-de0f378941655f0e90d72d1f48beb9eb
+statement: Among cycles with minimum ≥M, the states in [M,CM] in any one residue class
+  modulo 3^r number O((M/3^r)^η) for r≤(1−δ)log₃ M. Any fixed r preceding odd division
+  letters therefore have at most this many arrivals.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-10b1f794713d578a9ccb310a4a2a5641
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive integer periodic
+        points, all cycles together, states counted once. Shortcut T(n)=n/2 for even
+        n and (3n+1)/2 for odd n. Δ=P ln 2−Q ln 3, η=.94336, μ=4.116201. Ineffective
+        constants.
+      - Fixed C>1 and 0<δ<1, M growing. No bound on the height before arrival.
+    observed: {}
+  outcome:
+    name: History classes in a band
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among cycles with minimum ≥M, the states in [M,CM] in any one residue
+        class modulo 3^r number O((M/3^r)^η) for r≤(1−δ)log₃ M. Any fixed r preceding
+        odd division letters therefore have at most this many arrivals.
+  provenance:
+    evidence_ids:
+    - E-10b1f794713d578a9ccb310a4a2a5641
+    source_ids:
+    - S-0fc69a678d6f5a80989f1c64d91f75f7
+    - S-789b963d09a75acb860e8869d1cc6224
+    derivation:
+      kind: calculated
+      method: History classes in a band
+      inputs:
+      - Fixed C>1 and 0<δ<1, M growing. No bound on the height before arrival.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

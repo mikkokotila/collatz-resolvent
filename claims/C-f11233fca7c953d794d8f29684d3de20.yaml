@@ -1,0 +1,43 @@
+id: C-f11233fca7c953d794d8f29684d3de20
+statement: Within the first 13 ceil(log Q) odd departures beginning at M there is
+  a nonzero balanced signed relation on every sufficiently long integer cycle.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-138ecb497af55a429eeec63aa705ea95
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures
+        x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
+        denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
+        from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).
+      - q=1. The finite size test by itself works on open integer paths too.
+    observed: {}
+  outcome:
+    name: A short relation on every long integer cycle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Within the first 13 ceil(log Q) odd departures beginning at M there is
+        a nonzero balanced signed relation on every sufficiently long integer cycle.
+  provenance:
+    evidence_ids:
+    - E-138ecb497af55a429eeec63aa705ea95
+    source_ids:
+    - S-e3ba38fa399456109ed17997321c3ab2
+    - S-b029a82e2f0b5a93b96ee157be1d1dea
+    derivation:
+      kind: calculated
+      method: A short relation on every long integer cycle
+      inputs:
+      - q=1. The finite size test by itself works on open integer paths too.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

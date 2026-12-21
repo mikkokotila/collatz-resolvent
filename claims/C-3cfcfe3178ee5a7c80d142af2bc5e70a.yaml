@@ -1,0 +1,52 @@
+id: C-3cfcfe3178ee5a7c80d142af2bc5e70a
+statement: On a closed primitive positive integer cycle with q=1, log Q=o(m), m≤Q,
+  parse the first m letters from M at .96log m−6log log m. At least (2−λ−o(1))m independent
+  signed relations balance cumulative histograms separately by regular label and position
+  through floor(m^.015) steps, with global zero normalized state sums. Allowing coefficients
+  up to ceil(log m) raises dimension to m−o(m).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d58ba92a45ba55c0b4a6b869b108a24c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures
+        x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
+        denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
+        from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the
+        unrestricted width result the target trajectories are primitive positive integer
+        cycles, q=1.
+      - No per-label cancellation of ordinary sums is asserted. For a threshold coefficient
+        1−θ the same argument works at exponent ν<θ/2 with 0<θ<1.
+    observed: {}
+  outcome:
+    name: Many simultaneous relations at arbitrary width
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a closed primitive positive integer cycle with q=1, log Q=o(m), m≤Q,
+        parse the first m letters from M at .96log m−6log log m. At least (2−λ−o(1))m
+        independent signed relations balance cumulative histograms separately by regular
+        label and position through floor(m^.015) steps, with global zero normalized
+        state sums. Allowing coefficients up to ceil(log m) raises dimension to m−o(m).
+  provenance:
+    evidence_ids:
+    - E-d58ba92a45ba55c0b4a6b869b108a24c
+    source_ids:
+    - S-e3ba38fa399456109ed17997321c3ab2
+    derivation:
+      kind: calculated
+      method: Many simultaneous relations at arbitrary width
+      inputs:
+      - No per-label cancellation of ordinary sums is asserted. For a threshold coefficient
+        1−θ the same argument works at exponent ν<θ/2 with 0<θ<1.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

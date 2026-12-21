@@ -1,0 +1,44 @@
+id: C-2f0dae8615e45ad29951e798ba264119
+statement: On a closed primitive positive rational cycle a nonzero signed relation
+  supported from p to p+L, L<Q, c_p≠0, requires q to divide Σ_{j=0}^L c_{p+j}3^j2^(A_p(L)−A_p(j)).
+  This coefficient is a unit at three. Hence log q≤λL+log(B/M)+D+log Σ|c_i|.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-edc16fa6ecd15decbf6eef4412975f64
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures
+        x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
+        denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
+        from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).
+      - Signed relation means Σ c_i x_i=0. The arc may wrap.
+    observed: {}
+  outcome:
+    name: Denominator of a short relation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a closed primitive positive rational cycle a nonzero signed relation
+        supported from p to p+L, L<Q, c_p≠0, requires q to divide Σ_{j=0}^L c_{p+j}3^j2^(A_p(L)−A_p(j)).
+        This coefficient is a unit at three. Hence log q≤λL+log(B/M)+D+log Σ|c_i|.
+  provenance:
+    evidence_ids:
+    - E-edc16fa6ecd15decbf6eef4412975f64
+    source_ids:
+    - S-e3ba38fa399456109ed17997321c3ab2
+    derivation:
+      kind: calculated
+      method: Denominator of a short relation
+      inputs:
+      - Signed relation means Σ c_i x_i=0. The arc may wrap.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

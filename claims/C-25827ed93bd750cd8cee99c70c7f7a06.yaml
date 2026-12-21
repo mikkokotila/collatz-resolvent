@@ -1,0 +1,50 @@
+id: C-25827ed93bd750cd8cee99c70c7f7a06
+statement: In a primitive positive integer cycle with q=1, on any subset of at least
+  Q^ε starts with x_i≤Q^C there are independent bounded-support signed zero-sum relations
+  spanning all but O(Q^(2ε/3)) dimensions and balancing total histograms from the
+  initial anchor through a fixed multiple of log Q steps.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-20d211e3df0a54e3849b6ce42cf44c27
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures
+        x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
+        denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
+        from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1). From here through the
+        unrestricted width result the target trajectories are primitive positive integer
+        cycles, q=1.
+      - Fixed positive ε,C and fixed multiple of log Q. No assertion that this many
+        low starts are available.
+    observed: {}
+  outcome:
+    name: Restricting to low starting states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In a primitive positive integer cycle with q=1, on any subset of at least
+        Q^ε starts with x_i≤Q^C there are independent bounded-support signed zero-sum
+        relations spanning all but O(Q^(2ε/3)) dimensions and balancing total histograms
+        from the initial anchor through a fixed multiple of log Q steps.
+  provenance:
+    evidence_ids:
+    - E-20d211e3df0a54e3849b6ce42cf44c27
+    source_ids:
+    - S-e3ba38fa399456109ed17997321c3ab2
+    derivation:
+      kind: calculated
+      method: Restricting to low starting states
+      inputs:
+      - Fixed positive ε,C and fixed multiple of log Q. No assertion that this many
+        low starts are available.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

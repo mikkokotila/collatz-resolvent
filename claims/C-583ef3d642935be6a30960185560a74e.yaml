@@ -1,0 +1,49 @@
+id: C-583ef3d642935be6a30960185560a74e
+statement: There are primitive positive rational cycles with w comparable to log K,
+  Q=Kw, bounded height ratio, polynomial heights, growing minimum valuation-letter
+  rotation distance and log q≥(λ−1/2)Q−o(Q).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ffb083a946745ec0950f206a6b5c0320
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive rational cycle
+        with common reduced denominator q prime to six, D=2^P−3^Q>0. At block i, p_i
+        and A_i are prior odd and division totals. Block w_i,V_i,C_i has 2^V_i X_next=3^w_i
+        X_i+C_i. Pick integers L,z_i cyclically and nonzero residuals r_i=L C_i+3^w_i
+        z_i−2^V_i z_next=G 2^f_i 3^b_i c_i with positive integer G, integer exponents
+        and signed integer c_i. Drop zero terms. Pick K≥1 and phases 0≤t_i<K. Write
+        a_i=A_i+f_i−Pt_i/K, d_i=−p_i−w_i+b_i+Qt_i/K and b′_j=Σ_{t_i=j} c_i 2^(a_i−min
+        a)3^(d_i−min d). Assume b′ is not zero. Let T=Z^K−3^Q/2^P, F=Σ_i c_i 2^(A_i+f_i)3^(−p_i−w_i+b_i)Z^t_i,
+        H=T/gcd(T,F) monic, t=deg H, g=gcd(K,P,Q), e=K/g and u=2^((P−λQ)/K).
+      - Identical first w−1 letters in each block. This is a sequence of controls.
+    observed: {}
+  outcome:
+    name: Repeated prefix family
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: There are primitive positive rational cycles with w comparable to log
+        K, Q=Kw, bounded height ratio, polynomial heights, growing minimum valuation-letter
+        rotation distance and log q≥(λ−1/2)Q−o(Q).
+  provenance:
+    evidence_ids:
+    - E-ffb083a946745ec0950f206a6b5c0320
+    source_ids:
+    - S-63e31cf71bc9578b978e9c86c2a991ca
+    - S-b029a82e2f0b5a93b96ee157be1d1dea
+    derivation:
+      kind: calculated
+      method: Repeated prefix family
+      inputs:
+      - Identical first w−1 letters in each block. This is a sequence of controls.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

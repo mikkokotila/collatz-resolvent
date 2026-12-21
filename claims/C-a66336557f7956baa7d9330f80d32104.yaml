@@ -1,0 +1,45 @@
+id: C-a66336557f7956baa7d9330f80d32104
+statement: In any N consecutive positive integers the number of distinct least periods
+  realized by positive integer cycles is O(N^.66646) separately on each clock Q,P
+  and P+Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b445a8fc51295c8ab1d65146b16eada6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive integer periodic
+        points, all cycles together, states counted once. Shortcut T(n)=n/2 for even
+        n and (3n+1)/2 for odd n. Δ=P ln 2−Q ln 3, η=.94336, μ=4.116201. Ineffective
+        constants.
+      - Number of lengths only. No explicit threshold or new individual period exclusion.
+    observed: {}
+  outcome:
+    name: Distinct lengths in translated intervals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In any N consecutive positive integers the number of distinct least periods
+        realized by positive integer cycles is O(N^.66646) separately on each clock
+        Q,P and P+Q.
+  provenance:
+    evidence_ids:
+    - E-b445a8fc51295c8ab1d65146b16eada6
+    source_ids:
+    - S-0fc69a678d6f5a80989f1c64d91f75f7
+    - S-789b963d09a75acb860e8869d1cc6224
+    - S-b029a82e2f0b5a93b96ee157be1d1dea
+    derivation:
+      kind: calculated
+      method: Distinct lengths in translated intervals
+      inputs:
+      - Number of lengths only. No explicit threshold or new individual period exclusion.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1
