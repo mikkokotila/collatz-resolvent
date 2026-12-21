@@ -1,6 +1,7 @@
 id: C-040258cda193533aa91427f65dd6d23e
-statement: For boundedly many adjusted coordinates Z_i=2^A_i 3^(L−i)(x_i−a_i) of stabilized
-  rank r, the sum of maximum basis weights over the two primary primes jointly and
+statement: For k fixed distinct dates and integer offsets with log₂(1+|a_i|)≤δN+o(N),
+  δ≥0, consider nonzero adjusted coordinates Z_i=2^A_i 3^(L−i)(x_i−a_i) of stabilized
+  rank r. The sum of maximum basis weights over the two primary primes jointly and
   remaining primes separately is ≤ W+rδN+o(N). A_i counts preceding divisions. Weights
   are the corresponding contributions to s_S(x_i−a_i).
 class: derived_inference
@@ -19,8 +20,8 @@ envelope:
         upward log variation, S a fixed finite set of primes containing 2 and 3, m
         the number of odd primes in S, s_S(y) the log of the part of |y| supported
         on S.
-      - Adjusted terms nonzero. Use the same chronological basis for infinity, two
-        and three.
+      - Fix k distinct dates and δ≥0 with log₂(1+|a_i|)≤δN+o(N). Adjusted terms nonzero.
+        Optimize one common chronological basis for infinity, two and three.
     observed: {}
   outcome:
     name: Chronological differences at infinity
@@ -28,10 +29,11 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: For boundedly many adjusted coordinates Z_i=2^A_i 3^(L−i)(x_i−a_i) of
-        stabilized rank r, the sum of maximum basis weights over the two primary primes
-        jointly and remaining primes separately is ≤ W+rδN+o(N). A_i counts preceding
-        divisions. Weights are the corresponding contributions to s_S(x_i−a_i).
+      text: For k fixed distinct dates and integer offsets with log₂(1+|a_i|)≤δN+o(N),
+        δ≥0, consider nonzero adjusted coordinates Z_i=2^A_i 3^(L−i)(x_i−a_i) of stabilized
+        rank r. The sum of maximum basis weights over the two primary primes jointly
+        and remaining primes separately is ≤ W+rδN+o(N). A_i counts preceding divisions.
+        Weights are the corresponding contributions to s_S(x_i−a_i).
   provenance:
     evidence_ids:
     - E-cc39ae2358715e99a4c329b5e92e6f17
@@ -42,8 +44,8 @@ envelope:
       kind: calculated
       method: Chronological differences at infinity
       inputs:
-      - Adjusted terms nonzero. Use the same chronological basis for infinity, two
-        and three.
+      - Fix k distinct dates and δ≥0 with log₂(1+|a_i|)≤δN+o(N). Adjusted terms nonzero.
+        Optimize one common chronological basis for infinity, two and three.
 edition:
   submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
   number: 1

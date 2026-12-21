@@ -14,12 +14,12 @@ envelope:
       conditions:
       - Ordinary positive odd Collatz cycles and path intervals, without a verification
         floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
-        and β=λ−1. All logarithms binary unless ln is shown. Path of L steps on distinct
-        positive odd integers. Scale N→∞ with L+log x₀=O(N). Write W=log x₀ plus total
-        upward log variation, S a fixed finite set of primes containing 2 and 3, m
-        the number of odd primes in S, s_S(y) the log of the part of |y| supported
-        on S.
-      - Retain the actual W. This extension concerns (1) and (2) of the smoothness
+        and β=λ−1. All logarithms binary unless ln is shown. Path of L steps on positive
+        odd numerators with repetitions allowed. Scale N→∞ and L+log x₀=O(N). Write
+        W=log x₀ plus actual upward log variation and S a fixed prime set containing
+        2 and 3.
+      - Fix k distinct dates, fixed δ≥0, even offsets with log₂(1+|a_i|)≤δN+o(N).
+        Retain the actual W. This extension concerns (1) and (2) of the smoothness
         proof only.
     observed: {}
   outcome:
@@ -41,7 +41,8 @@ envelope:
       kind: calculated
       method: Varying drift in the even-offset estimate
       inputs:
-      - Retain the actual W. This extension concerns (1) and (2) of the smoothness
+      - Fix k distinct dates, fixed δ≥0, even offsets with log₂(1+|a_i|)≤δN+o(N).
+        Retain the actual W. This extension concerns (1) and (2) of the smoothness
         proof only.
 edition:
   submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f

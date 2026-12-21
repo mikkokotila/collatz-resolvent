@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-7bf6ce40cb6448163e876d4d3e94724f
 submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
 input_method: source_material
-submission_sha256: 299d0bedd8a4023a3d4559f1b4fde69ddd67d725cf19ae7e9593bce2f71ef10c
-completed_at: '2026-12-21T16:08:10.957113Z'
+submission_sha256: aabc95c1305bae0c3a31d6759290cd114203c182fed73685dd895c5d7be6e8a9
+completed_at: '2026-12-21T16:11:30.028571Z'
 claim_dispositions:
 - candidate_id: c-69b0cceab8343fe177ec832f5e6c429a
   disposition: created
@@ -318,6 +318,12 @@ claim_dispositions:
     margin. Independent translated copies of a chronological basis alone repeat both
     sides of the same product estimate. Additional information is needed even if a
     dimension bound is improved.
+- candidate_id: c-radiuslimit
+  disposition: created
+  claim_id: C-6cac2060587757bf82e2e392f87865f0
+  reason: The adjusted integer equals 3^N. The endpoint is smaller than the start.
+    The offset violates the required log₂(1+|a₀|)=o(N). This corrects the missing
+    scope qualification in the first proposed envelopes.
 created:
   claims:
   - claims/C-040258cda193533aa91427f65dd6d23e.yaml
@@ -348,6 +354,7 @@ created:
   - claims/C-6c444666e2e55244b10891833288fe2a.yaml
   - claims/C-6c7e87e30b96596484af1e6a0ca6efcc.yaml
   - claims/C-6c9920b5fa3b53dd92d700e524731d18.yaml
+  - claims/C-6cac2060587757bf82e2e392f87865f0.yaml
   - claims/C-794e8dad79bb5b0682f0d4f9575cc4d7.yaml
   - claims/C-7f7ad04179f553868b6eb6ddc4ac26d1.yaml
   - claims/C-848e0c13ef2251498f7a7136ac927983.yaml
@@ -379,6 +386,7 @@ created:
   - evidence/E-194733f7b1185377beb8348b13518d0b.yaml
   - evidence/E-1effc0ed9d845b12bedf8b33bdfc4f3c.yaml
   - evidence/E-24d88a619d0157b5bdd0e766f011b9df.yaml
+  - evidence/E-26167ffd41cc53df8d9c81bfe77405bf.yaml
   - evidence/E-308c300074a15444a4ebc2f8b45aed71.yaml
   - evidence/E-34935cebe7bf532d9a86f9ea071e12eb.yaml
   - evidence/E-3b54d66b0feb54248a44e10fc1243e15.yaml
@@ -467,6 +475,7 @@ created:
   - graph/R-362d1bef65cb555f9badc2b53390331b.yaml
   - graph/R-4219193a7e1058098b54e8b7a84c2cd7.yaml
   - graph/R-4295ed87c38151d6beb4765b150fb525.yaml
+  - graph/R-442738719f5451d89a09c936d099a4ef.yaml
   - graph/R-4818cb0c4e2054af9a6aa4b4e6b855e6.yaml
   - graph/R-4aa86aa32a505319b0dacf6996d43eaf.yaml
   - graph/R-4ab49ec8b5025ef7aadc00603863c765.yaml
@@ -522,6 +531,7 @@ created:
   - graph/R-c143b16042c657eca695813e0ed4bd9e.yaml
   - graph/R-c21ec3fd954f570588de9bd79583a03e.yaml
   - graph/R-c36b73e0ae2955bda83c26bb82f011ac.yaml
+  - graph/R-c38fc5dc8ef7569b9f2eabb2edd36e33.yaml
   - graph/R-c3ad61a04d2150d48eb703eac34e7269.yaml
   - graph/R-c55e9075b5db5625ac3c608eacf1966a.yaml
   - graph/R-d395aa084741527bbd943ac6aab04070.yaml
@@ -587,6 +597,7 @@ touched_files:
 - claims/C-6c444666e2e55244b10891833288fe2a.yaml
 - claims/C-6c7e87e30b96596484af1e6a0ca6efcc.yaml
 - claims/C-6c9920b5fa3b53dd92d700e524731d18.yaml
+- claims/C-6cac2060587757bf82e2e392f87865f0.yaml
 - claims/C-794e8dad79bb5b0682f0d4f9575cc4d7.yaml
 - claims/C-7f7ad04179f553868b6eb6ddc4ac26d1.yaml
 - claims/C-848e0c13ef2251498f7a7136ac927983.yaml
@@ -617,6 +628,7 @@ touched_files:
 - evidence/E-194733f7b1185377beb8348b13518d0b.yaml
 - evidence/E-1effc0ed9d845b12bedf8b33bdfc4f3c.yaml
 - evidence/E-24d88a619d0157b5bdd0e766f011b9df.yaml
+- evidence/E-26167ffd41cc53df8d9c81bfe77405bf.yaml
 - evidence/E-308c300074a15444a4ebc2f8b45aed71.yaml
 - evidence/E-34935cebe7bf532d9a86f9ea071e12eb.yaml
 - evidence/E-3b54d66b0feb54248a44e10fc1243e15.yaml
@@ -681,6 +693,7 @@ touched_files:
 - graph/R-362d1bef65cb555f9badc2b53390331b.yaml
 - graph/R-4219193a7e1058098b54e8b7a84c2cd7.yaml
 - graph/R-4295ed87c38151d6beb4765b150fb525.yaml
+- graph/R-442738719f5451d89a09c936d099a4ef.yaml
 - graph/R-4818cb0c4e2054af9a6aa4b4e6b855e6.yaml
 - graph/R-4aa86aa32a505319b0dacf6996d43eaf.yaml
 - graph/R-4ab49ec8b5025ef7aadc00603863c765.yaml
@@ -736,6 +749,7 @@ touched_files:
 - graph/R-c143b16042c657eca695813e0ed4bd9e.yaml
 - graph/R-c21ec3fd954f570588de9bd79583a03e.yaml
 - graph/R-c36b73e0ae2955bda83c26bb82f011ac.yaml
+- graph/R-c38fc5dc8ef7569b9f2eabb2edd36e33.yaml
 - graph/R-c3ad61a04d2150d48eb703eac34e7269.yaml
 - graph/R-c55e9075b5db5625ac3c608eacf1966a.yaml
 - graph/R-d395aa084741527bbd943ac6aab04070.yaml
@@ -998,6 +1012,12 @@ connection_review:
     target family.
   candidate_id: c-prime
 - considered_claim_ids:
+  - C-dc2d12efbe4257e68262887c2d5a613a
+  - C-040258cda193533aa91427f65dd6d23e
+  outcome: linked
+  reason: The offset condition cannot be omitted. Requires the stated size bound.
+  candidate_id: c-radiuslimit
+- considered_claim_ids:
   - C-0f56c92ce7755a979b01710bffbdfe4d
   - C-c8fab2c499575c58a50eaabc207cc825
   outcome: linked
@@ -1128,17 +1148,17 @@ connection_review:
   candidate_id: c-union
 follow_up_gaps: []
 counts:
-  created_claims: 51
+  created_claims: 52
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 99
+  created_connectors: 101
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: 820042b7f7fd1af4d4ff114ba6c522bc8253f84a754b19dda68497db63eae7a9
-model_decisions_sha256: 7a985a93b751e5df6a0a39c0237e46a88d26a496b365701ed26737e23d47cd22
+model_decisions_sha256: 67e859dba414e542a0c697fbf1a215ab942fbda4d4c0879602131492acf6189e
 admission_decisions:
   claims:
     c-69b0cceab8343fe177ec832f5e6c429a:
@@ -1406,6 +1426,11 @@ admission_decisions:
         margin. Independent translated copies of a chronological basis alone repeat
         both sides of the same product estimate. Additional information is needed
         even if a dimension bound is improved.
+    c-radiuslimit:
+      action: accept
+      reason: The adjusted integer equals 3^N. The endpoint is smaller than the start.
+        The offset violates the required log₂(1+|a₀|)=o(N). This corrects the missing
+        scope qualification in the first proposed envelopes.
   connection_review:
     c-69b0cceab8343fe177ec832f5e6c429a:
       considered_claim_ids: []
@@ -1751,5 +1776,11 @@ admission_decisions:
         and possible overlap. A necessary restriction, without a forced violation.
         High-entropy controls survive the size tests. Counterexample to relying only
         on scalar slack.
+    c-radiuslimit:
+      considered_claim_ids:
+      - c-rank
+      - c-height
+      outcome: linked
+      reason: The offset condition cannot be omitted. Requires the stated size bound.
   follow_up_gaps: []
 edition: 1

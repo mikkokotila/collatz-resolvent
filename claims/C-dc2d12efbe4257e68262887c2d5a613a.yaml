@@ -1,7 +1,8 @@
 id: C-dc2d12efbe4257e68262887c2d5a613a
-statement: For even offsets the untrimmed total Σ_i s_S(x_i−a_i) is at most W+[r+m(k−r)]δN+o(N)
-  on a stabilized subsequence of rank r. With every date qualifying at threshold ε>δ,
-  remove one δN and for k≥2 use r≥2.
+statement: For fixed k distinct dates with even offsets satisfying log₂(1+|a_i|)≤δN+o(N),
+  δ≥0, the untrimmed total Σ_i s_S(x_i−a_i) is at most W+[r+m(k−r)]δN+o(N) on a stabilized
+  subsequence of rank r. If every selected date satisfies s_S(x_i−a_i)≥εN for fixed
+  ε>δ, subtract δN from the bound and for k≥2 use r≥2.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -18,7 +19,9 @@ envelope:
         upward log variation, S a fixed finite set of primes containing 2 and 3, m
         the number of odd primes in S, s_S(y) the log of the part of |y| supported
         on S.
-      - Ordinary integer paths. Fixed k, even shifts.
+      - Ordinary integer paths. Fixed k distinct dates, fixed δ≥0, even offsets with
+        log₂(1+|a_i|)≤δN+o(N). Qualification requires s_S(x_i−a_i)≥εN at each selected
+        date for fixed ε>δ.
     observed: {}
   outcome:
     name: Charge only omitted weights
@@ -26,9 +29,10 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: For even offsets the untrimmed total Σ_i s_S(x_i−a_i) is at most W+[r+m(k−r)]δN+o(N)
-        on a stabilized subsequence of rank r. With every date qualifying at threshold
-        ε>δ, remove one δN and for k≥2 use r≥2.
+      text: For fixed k distinct dates with even offsets satisfying log₂(1+|a_i|)≤δN+o(N),
+        δ≥0, the untrimmed total Σ_i s_S(x_i−a_i) is at most W+[r+m(k−r)]δN+o(N) on
+        a stabilized subsequence of rank r. If every selected date satisfies s_S(x_i−a_i)≥εN
+        for fixed ε>δ, subtract δN from the bound and for k≥2 use r≥2.
   provenance:
     evidence_ids:
     - E-98fef31367605dcb821b7f5f973f76c4
@@ -38,7 +42,9 @@ envelope:
       kind: calculated
       method: Charge only omitted weights
       inputs:
-      - Ordinary integer paths. Fixed k, even shifts.
+      - Ordinary integer paths. Fixed k distinct dates, fixed δ≥0, even offsets with
+        log₂(1+|a_i|)≤δN+o(N). Qualification requires s_S(x_i−a_i)≥εN at each selected
+        date for fixed ε>δ.
 edition:
   submission_id: RUN-7bf6ce40cb6448163e876d4d3e94724f
   number: 1
