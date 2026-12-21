@@ -1,0 +1,14 @@
+id: R-42a4386a25475447a002182e464cdceb
+from: C-4194f187eca056e2a5152bfaaecc5690
+to: C-6178fe256c6e584296367ee716fe6697
+type: dependency
+spec: structural:strong:inward
+reason: The source explicitly gives the no-return property for positive multiples
+  of 3. A finite positive cycle cannot consist solely of halvings. Under ordinary
+  iteration the odd step 3n+1 also leaves multiples of 3 permanently; expanding shortcut
+  steps is sufficient and predecessor-set equality is not used.
+uncertainty: medium
+evidence_ids:
+- E-8a2a08954efe58908d219662e5467461
+- E-8f3363ac44d45bfab6dc84dafaddb54b
+state: active
