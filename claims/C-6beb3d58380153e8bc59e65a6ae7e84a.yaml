@@ -1,0 +1,45 @@
+id: C-6beb3d58380153e8bc59e65a6ae7e84a
+statement: For a simple positive integer odd cycle of period Q with P total halvings,
+  the Width report counts N_s pairs (x_i,x_{i+s}) with x_{i+s}=2^b x_i+r and 0<3r<2^b−1
+  for integers b≥1 and r. It reports N_s=N_{Q−s} for every 0<s<Q and N_s≥1 if Q/gcd(P,Q)
+  divides s.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-051e41655a6f53599442de5caccb2e49
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical cycle report. The assertion records the specific proposal under
+        its reported assumptions. Its analytic proof was not independently audited
+        in this recovery. The finite controls explicitly identified below were replayed
+        separately.
+      - Evidence is the archived report at the cited location. No universal exclusion
+        follows.
+    observed: {}
+  outcome:
+    name: Pairs at a specified gap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a simple positive integer odd cycle of period Q with P total halvings,
+        the Width report counts N_s pairs (x_i,x_{i+s}) with x_{i+s}=2^b x_i+r and
+        0<3r<2^b−1 for integers b≥1 and r. It reports N_s=N_{Q−s} for every 0<s<Q
+        and N_s≥1 if Q/gcd(P,Q) divides s.
+  provenance:
+    evidence_ids:
+    - E-051e41655a6f53599442de5caccb2e49
+    source_ids:
+    - S-0b080e2f83d056caac9b247be49a5862
+    derivation:
+      kind: calculated
+      method: Pairs at a specified gap
+      inputs:
+      - Evidence is the archived report at the cited location. No universal exclusion
+        follows.
+edition:
+  submission_id: RUN-d02aca8e4ff75b9333fea232f8710d0a
+  number: 1
