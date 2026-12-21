@@ -9,9 +9,8 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
-        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
-        over all arrivals, including the empty path.
+      - Positive integers. The 5n+1 control halves even x and sends odd x to (5x+1)/2.
+        A full partition here is a valid Report five 2 1 s t in Problema.
       - Supplied VerifiedDependencies.zip with Problema dependency library at merge
         7493d56. Positive starts, shortcut clock. Numerical list identity is checked
         separately from kernel proofs.

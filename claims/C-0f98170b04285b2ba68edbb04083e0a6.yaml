@@ -14,8 +14,9 @@ envelope:
       - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
         A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
         over all arrivals, including the empty path.
-      - Binary depth 23 and trit precision 9. The numerical intersection is checked
-        by exact arithmetic.
+      - Least source a for a nontrivial integer cycle basin. Use its pair of residues
+        modulo 2^23 and 3^9. Guarantees cover the path from a before its first repetition
+        and only if a has those residues.
     observed: {}
   outcome:
     name: Long protected prefixes
@@ -37,8 +38,9 @@ envelope:
       kind: calculated
       method: Long protected prefixes
       inputs:
-      - Binary depth 23 and trit precision 9. The numerical intersection is checked
-        by exact arithmetic.
+      - Least source a for a nontrivial integer cycle basin. Use its pair of residues
+        modulo 2^23 and 3^9. Guarantees cover the path from a before its first repetition
+        and only if a has those residues.
 edition:
   submission_id: RUN-44233c46ff939300bcd551ce4990543e
   number: 1

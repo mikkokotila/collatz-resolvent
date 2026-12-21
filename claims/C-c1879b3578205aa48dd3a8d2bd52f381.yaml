@@ -11,12 +11,14 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
-        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
-        over all arrivals, including the empty path.
+      - Positive integer numerators x on a fixed common denominator D with gcd(D,6)=1.
+        The map halves even x and sends odd x to (3x+D)/2. A path with h odd inputs
+        in i steps has gain 3^h/2^i. G is its maximum at an endpoint over all positive
+        visitors. A cut is an incoming edge where the propagated gain is strictly
+        below G.
       - Rational control only. Positive numerator x, fixed positive D prime to six,
-        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
-        that denominator.
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
     observed: {}
   outcome:
     name: Same gap and distinct widths
@@ -37,8 +39,8 @@ envelope:
       method: Same gap and distinct widths
       inputs:
       - Rational control only. Positive numerator x, fixed positive D prime to six,
-        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
-        that denominator.
+        odd step (3x+D)/2. Least shortcut period P, Q odd inputs. Compare all positive
+        arrivals on that denominator.
 edition:
   submission_id: RUN-44233c46ff939300bcd551ce4990543e
   number: 1
