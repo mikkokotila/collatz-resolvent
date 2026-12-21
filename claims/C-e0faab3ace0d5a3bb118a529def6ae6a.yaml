@@ -1,0 +1,43 @@
+id: C-e0faab3ace0d5a3bb118a529def6ae6a
+statement: Truncating actual starts below 81 times 2^752 leaves omitted gap at most
+  4ρ^759/(1−ρ) with ρ=483/500. At every tested depth the weaker tail 128(31/32)^753
+  suffices. Cycle applications assume convergence below F=2^71 or F=2075 times 2^60.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c71d0d3fb9a9599aac8bd6cf45d71b13
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+    observed: {}
+  outcome:
+    name: Smaller omitted sum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Truncating actual starts below 81 times 2^752 leaves omitted gap at most
+        4ρ^759/(1−ρ) with ρ=483/500. At every tested depth the weaker tail 128(31/32)^753
+        suffices. Cycle applications assume convergence below F=2^71 or F=2075 times
+        2^60.
+  provenance:
+    evidence_ids:
+    - E-c71d0d3fb9a9599aac8bd6cf45d71b13
+    source_ids:
+    - S-f7b4e84b080e50a190f9d1de83d40805
+    derivation:
+      kind: calculated
+      method: Smaller omitted sum
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

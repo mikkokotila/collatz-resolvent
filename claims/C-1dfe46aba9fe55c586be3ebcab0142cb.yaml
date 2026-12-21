@@ -1,0 +1,43 @@
+id: C-1dfe46aba9fe55c586be3ebcab0142cb
+statement: Two sets of logarithm enclosures and two floor-sum recurrences give identical
+  counts in all 36 rows of table/result.csv. The old counts match both frozen comparator
+  files. Assume convergence below F=2075 times 2^60. All cycle widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5cb50a625d045219839d74ea28c3d0cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+    observed: {}
+  outcome:
+    name: Matched table
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Two sets of logarithm enclosures and two floor-sum recurrences give identical
+        counts in all 36 rows of table/result.csv. The old counts match both frozen
+        comparator files. Assume convergence below F=2075 times 2^60. All cycle widths
+        are allowed.
+  provenance:
+    evidence_ids:
+    - E-5cb50a625d045219839d74ea28c3d0cb
+    source_ids:
+    - S-97c009f1130c5765afc6565791150555
+    derivation:
+      kind: calculated
+      method: Matched table
+      inputs:
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

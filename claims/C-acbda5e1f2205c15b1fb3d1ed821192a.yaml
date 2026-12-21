@@ -1,0 +1,44 @@
+id: C-acbda5e1f2205c15b1fb3d1ed821192a
+statement: Across l consecutive odd departures the sum of F/x is at most 0.541l+16.403998,
+  or 0.505l+31621581300.692+13.591124 for l≤Q. Both terminal constants can be removed
+  at an odd endpoint ≥8192F. Assume convergence below F=2075 times 2^60. All cycle
+  widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3e355c87d17e57d4ba4ec7a475476a50
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Forward charges on distinct least cycle starts
+        at the stated clocks.
+    observed: {}
+  outcome:
+    name: Shorter terminal charges
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Across l consecutive odd departures the sum of F/x is at most 0.541l+16.403998,
+        or 0.505l+31621581300.692+13.591124 for l≤Q. Both terminal constants can be
+        removed at an odd endpoint ≥8192F. Assume convergence below F=2075 times 2^60.
+        All cycle widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-3e355c87d17e57d4ba4ec7a475476a50
+    source_ids:
+    - S-6eff79fc9754547a8b48f1145048809c
+    derivation:
+      kind: calculated
+      method: Shorter terminal charges
+      inputs:
+      - Table floor F=2075 times 2^60. Forward charges on distinct least cycle starts
+        at the stated clocks.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

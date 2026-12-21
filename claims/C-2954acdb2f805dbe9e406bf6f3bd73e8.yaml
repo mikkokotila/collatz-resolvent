@@ -1,0 +1,52 @@
+id: C-2954acdb2f805dbe9e406bf6f3bd73e8
+statement: Individual surviving odd counts through 10^25 inclusive, current 208922113388189844240745,
+  previous 215114062832485712093664, draft 323094104014421600017866, reference 343855244339752827005988.
+  Increment over previous from finite lines 10703370844963555580, then from the new
+  total cap 6181246073450904297339. Band (1000000000000000000000000, 10000000000000000000000000],
+  current 188054357191065604242066, previous 193619489141662056885761, draft 290828627613979209171195,
+  reference 309474543052666778557241. Increment over previous from finite lines 0,
+  then from the new total cap 5565131950596452643695. Assume convergence below F=2075
+  times 2^60. All cycle widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-be4e424768b75aafbdf4a0ddf15823bb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+    observed: {}
+  outcome:
+    name: Counts to 10^25
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Individual surviving odd counts through 10^25 inclusive, current 208922113388189844240745,
+        previous 215114062832485712093664, draft 323094104014421600017866, reference
+        343855244339752827005988. Increment over previous from finite lines 10703370844963555580,
+        then from the new total cap 6181246073450904297339. Band (1000000000000000000000000,
+        10000000000000000000000000], current 188054357191065604242066, previous 193619489141662056885761,
+        draft 290828627613979209171195, reference 309474543052666778557241. Increment
+        over previous from finite lines 0, then from the new total cap 5565131950596452643695.
+        Assume convergence below F=2075 times 2^60. All cycle widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-be4e424768b75aafbdf4a0ddf15823bb
+    source_ids:
+    - S-97c009f1130c5765afc6565791150555
+    derivation:
+      kind: calculated
+      method: Counts to 10^25
+      inputs:
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

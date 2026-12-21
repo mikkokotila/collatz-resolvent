@@ -1,0 +1,44 @@
+id: C-cbcb271cb53e51229f67003285036ffc
+statement: A key of 64 parity bits and one ternary unit digit represents at most one
+  start in each bin of width 48 times 2^60. At date 64 a single least feasible deficit
+  through date 96 suffices to upper-bound its charge. Assume convergence below F=2075
+  times 2^60. All cycle widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6450cc7b91a6599787b932d108b82759
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+    observed: {}
+  outcome:
+    name: Minimum suffix deficit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A key of 64 parity bits and one ternary unit digit represents at most
+        one start in each bin of width 48 times 2^60. At date 64 a single least feasible
+        deficit through date 96 suffices to upper-bound its charge. Assume convergence
+        below F=2075 times 2^60. All cycle widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-6450cc7b91a6599787b932d108b82759
+    source_ids:
+    - S-854522488c08516281df124f26ee41c4
+    derivation:
+      kind: calculated
+      method: Minimum suffix deficit
+      inputs:
+      - Table floor F=2075 times 2^60. Individual cycles with least periods, or distinct
+        such cycles for the shared inequalities.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

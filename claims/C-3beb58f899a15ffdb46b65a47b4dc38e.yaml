@@ -1,0 +1,43 @@
+id: C-3beb58f899a15ffdb46b65a47b4dc38e
+statement: The sum of Δ over all distinct nontrivial cycles is less than 0.014497258798.
+  The forward and backward upper roundings in units of 10^(−18) are 14497258797996874
+  and 14497255422506248.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-36e3be322ed25be9ac9d13e00339d7a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Assume convergence below F=2^71. All distinct nontrivial cycles and all widths.
+    observed: {}
+  outcome:
+    name: Total at 2^71
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The sum of Δ over all distinct nontrivial cycles is less than 0.014497258798.
+        The forward and backward upper roundings in units of 10^(−18) are 14497258797996874
+        and 14497255422506248.
+  provenance:
+    evidence_ids:
+    - E-36e3be322ed25be9ac9d13e00339d7a7
+    source_ids:
+    - S-8410a340c89e5adeaa70de2da5c25beb
+    - S-540de892f2bb589b99faf686a8a1ef5f
+    - S-b75a586b7b225bc094a7e0dffc75eefd
+    - S-a60940f219955339974d16609659e53b
+    derivation:
+      kind: calculated
+      method: Total at 2^71
+      inputs:
+      - Assume convergence below F=2^71. All distinct nontrivial cycles and all widths.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

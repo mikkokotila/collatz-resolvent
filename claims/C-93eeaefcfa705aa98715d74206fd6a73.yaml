@@ -1,0 +1,44 @@
+id: C-93eeaefcfa705aa98715d74206fd6a73
+statement: With the archived method at 2^71 the upper roundings at grids 8192, 16384,
+  32768 are 0.014911867, 0.014905536 and 0.014901771. Cycle applications assume convergence
+  below F=2^71 or F=2075 times 2^60.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-54f30c9795995123ba96bd39e8ffd0fc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+    observed: {}
+  outcome:
+    name: Resolution control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With the archived method at 2^71 the upper roundings at grids 8192, 16384,
+        32768 are 0.014911867, 0.014905536 and 0.014901771. Cycle applications assume
+        convergence below F=2^71 or F=2075 times 2^60.
+  provenance:
+    evidence_ids:
+    - E-54f30c9795995123ba96bd39e8ffd0fc
+    source_ids:
+    - S-b75a586b7b225bc094a7e0dffc75eefd
+    - S-a60940f219955339974d16609659e53b
+    - S-f7b4e84b080e50a190f9d1de83d40805
+    derivation:
+      kind: calculated
+      method: Resolution control
+      inputs:
+      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
+        cycles.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

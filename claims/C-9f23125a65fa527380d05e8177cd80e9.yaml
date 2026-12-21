@@ -1,0 +1,42 @@
+id: C-9f23125a65fa527380d05e8177cd80e9
+statement: Disjoint runs of n odd inputs ≥4F each cost at least (0.291n−16.403998)_+
+  in reverse charges at c=0.541. Assume convergence below F=2075 times 2^60. All cycle
+  widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ed3cd0bdd3ae5544943ebad5f740dd7d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Forward charges on distinct least cycle starts
+        at the stated clocks.
+    observed: {}
+  outcome:
+    name: Moderate runs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Disjoint runs of n odd inputs ≥4F each cost at least (0.291n−16.403998)_+
+        in reverse charges at c=0.541. Assume convergence below F=2075 times 2^60.
+        All cycle widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-ed3cd0bdd3ae5544943ebad5f740dd7d
+    source_ids:
+    - S-6eff79fc9754547a8b48f1145048809c
+    derivation:
+      kind: calculated
+      method: Moderate runs
+      inputs:
+      - Table floor F=2075 times 2^60. Forward charges on distinct least cycle starts
+        at the stated clocks.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1

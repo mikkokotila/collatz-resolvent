@@ -1,0 +1,42 @@
+id: C-2c16b44b45bf567cbd09ab36c3214153
+statement: At 0.541 and 87 odd departures, and at 0.505 and 96 shortcut departures,
+  B vanishes at odd x≥8192F. Assume convergence below F=2075 times 2^60. All cycle
+  widths are allowed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8febdf871640592b8c6572d4f0a61860
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Table floor F=2075 times 2^60. Forward charges on distinct least cycle starts
+        at the stated clocks.
+    observed: {}
+  outcome:
+    name: Integer cutoffs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At 0.541 and 87 odd departures, and at 0.505 and 96 shortcut departures,
+        B vanishes at odd x≥8192F. Assume convergence below F=2075 times 2^60. All
+        cycle widths are allowed.
+  provenance:
+    evidence_ids:
+    - E-8febdf871640592b8c6572d4f0a61860
+    source_ids:
+    - S-6eff79fc9754547a8b48f1145048809c
+    derivation:
+      kind: calculated
+      method: Integer cutoffs
+      inputs:
+      - Table floor F=2075 times 2^60. Forward charges on distinct least cycle starts
+        at the stated clocks.
+edition:
+  submission_id: RUN-5d08f666548ee9b472095c50d094c67c
+  number: 1
