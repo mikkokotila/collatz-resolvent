@@ -1551,7 +1551,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Positive integer shortcut T, halving evens and applying (3x+1)/2 to odds. P counts steps on a return, Q its odd departures. No least period required. All arrivals allowed, including empty paths.",
               "λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the target of an edge where the preceding optimum extended through the edge loses strictly."
             ]
           },
@@ -1597,7 +1597,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Positive integer shortcut T, halving evens and applying (3x+1)/2 to odds. P counts steps on a return, Q its odd departures. No least period required. All arrivals allowed, including empty paths.",
               "λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the target of an edge where the preceding optimum extended through the edge loses strictly."
             ]
           },
@@ -1643,7 +1643,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Positive integer shortcut T, halving evens and applying (3x+1)/2 to odds. P counts steps on a return, Q its odd departures. No least period required. All arrivals allowed, including empty paths.",
               "λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the target of an edge where the preceding optimum extended through the edge loses strictly."
             ]
           },
@@ -1690,7 +1690,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For true log gain λr−h, λ=log₂3, take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
             ]
           },
           "observed": {}
@@ -1717,7 +1717,7 @@
             "kind": "calculated",
             "method": "Selected cuts",
             "inputs": [
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For true log gain λr−h, λ=log₂3, take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
             ]
           }
         }
@@ -1736,7 +1736,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For true log gain λr−h, λ=log₂3, take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
             ]
           },
           "observed": {}
@@ -1763,7 +1763,7 @@
             "kind": "calculated",
             "method": "Lower side",
             "inputs": [
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For true log gain λr−h, λ=log₂3, take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
             ]
           }
         }
@@ -1782,7 +1782,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For true log gain λr−h, λ=log₂3, take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
             ]
           },
           "observed": {}
@@ -1809,7 +1809,7 @@
             "kind": "calculated",
             "method": "Upper side",
             "inputs": [
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For true log gain λr−h, λ=log₂3, take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
             ]
           }
         }
@@ -1828,7 +1828,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on the total span of their winning counts. Apply the estimates separately to each span R≥0."
             ]
           },
           "observed": {}
@@ -1855,7 +1855,7 @@
             "kind": "calculated",
             "method": "Separated arrivals",
             "inputs": [
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on the total span of their winning counts. Apply the estimates separately to each span R≥0."
             ]
           }
         }
@@ -1874,7 +1874,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on the total span of their winning counts. Apply the estimates separately to each span R≥0."
             ]
           },
           "observed": {}
@@ -1901,7 +1901,7 @@
             "kind": "calculated",
             "method": "Denominator optimization",
             "inputs": [
-              "For true log gain λr−h take any nonempty subset of strict arrival dates on a least cycle. Their winning odd counts lie in an interval of span R. No small-gap or width premise."
+              "For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on the total span of their winning counts. Apply the estimates separately to each span R≥0."
             ]
           }
         }
@@ -1920,7 +1920,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
+              "Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
             ]
           },
           "observed": {}
@@ -1947,7 +1947,7 @@
             "kind": "calculated",
             "method": "Two thresholds",
             "inputs": [
-              "Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
+              "Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
             ]
           }
         }
@@ -1966,7 +1966,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
+              "Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
             ]
           },
           "observed": {}
@@ -1993,7 +1993,7 @@
             "kind": "calculated",
             "method": "Transfer of a cut",
             "inputs": [
-              "Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
+              "Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
             ]
           }
         }
@@ -2012,7 +2012,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
+              "Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
             ]
           },
           "observed": {}
@@ -2039,7 +2039,7 @@
             "kind": "calculated",
             "method": "Many cuts",
             "inputs": [
-              "Let vP−uQ=1 at the largest lower fraction satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
+              "Let λ=log₂3 and vP−uQ=1 at the largest positive u/v<λ satisfying this equation, w=vλ−u, δ=P−λQ, A=floor(δ/w) and H=(A+1)v+Q."
             ]
           }
         }
@@ -2058,7 +2058,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           },
           "observed": {}
@@ -2084,7 +2084,7 @@
             "kind": "calculated",
             "method": "Bounded lookback",
             "inputs": [
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           }
         }
@@ -2103,7 +2103,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           },
           "observed": {}
@@ -2129,7 +2129,7 @@
             "kind": "calculated",
             "method": "Entry decision",
             "inputs": [
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           }
         }
@@ -2148,7 +2148,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           },
           "observed": {}
@@ -2174,7 +2174,7 @@
             "kind": "calculated",
             "method": "Displaced entry",
             "inputs": [
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           }
         }
@@ -2193,7 +2193,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           },
           "observed": {}
@@ -2219,7 +2219,7 @@
             "kind": "calculated",
             "method": "Early strict loss",
             "inputs": [
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           }
         }
@@ -2238,7 +2238,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           },
           "observed": {}
@@ -2265,7 +2265,7 @@
             "kind": "calculated",
             "method": "Small denominator protection",
             "inputs": [
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           }
         }
@@ -2273,7 +2273,7 @@
     },
     {
       "id": "c-transfer",
-      "statement": "In the previous protected horizons 21, 41, 57 and 515 odd inputs, with their respective gap hypotheses, the first entry from a is uniquely best for the tilt and remains tilted optimal through the remaining simple lap.",
+      "statement": "If R≤21, or R is at most 41, 57 or 515 with the respective gap at least 8, 12 or 124, the first entry from a is uniquely best for the tilt and remains tilted optimal through the remaining simple lap.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2284,7 +2284,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           },
           "observed": {}
@@ -2296,7 +2296,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "In the previous protected horizons 21, 41, 57 and 515 odd inputs, with their respective gap hypotheses, the first entry from a is uniquely best for the tilt and remains tilted optimal through the remaining simple lap."
+            "text": "If R≤21, or R is at most 41, 57 or 515 with the respective gap at least 8, 12 or 124, the first entry from a is uniquely best for the tilt and remains tilted optimal through the remaining simple lap."
           }
         },
         "provenance": {
@@ -2311,7 +2311,7 @@
             "kind": "calculated",
             "method": "Protected first entries",
             "inputs": [
-              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
+              "Positive nontrivial cycle with vP−uQ=1 and 0<u/v<λ=log₂3. Here w=vλ−u, δ=P−λQ. Let a be the least basin source, first entry e after H steps with R odd departures. Here H is the entry time. Let d be a lower bound for the distance to every other basin source and F the additive offset in price A=a+F."
             ]
           }
         }
@@ -2329,7 +2329,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Positive integer shortcut T. Here P,Q,u,v are formal parameters and impose no return or cycle assumption.",
               "Local integer controls using (P,Q,u,v)=(8,5,3,2) only. No cycle claim."
             ]
           },
@@ -2375,8 +2375,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Local integer controls using (P,Q,u,v)=(8,5,3,2) only. No cycle claim."
+              "Positive integer shortcut T. Here P,Q,u,v are formal parameters and impose no return or cycle assumption.",
+              "Signature controls with (P,Q,u,v) in {(8,5,3,2),(27,17,19,12),(65,41,19,12)}. No assertion of realizability."
             ]
           },
           "observed": {}
@@ -2403,7 +2403,7 @@
             "kind": "calculated",
             "method": "Signature checks",
             "inputs": [
-              "Local integer controls using (P,Q,u,v)=(8,5,3,2) only. No cycle claim."
+              "Signature controls with (P,Q,u,v) in {(8,5,3,2),(27,17,19,12),(65,41,19,12)}. No assertion of realizability."
             ]
           }
         }
@@ -2421,7 +2421,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Fixed denominator rational controls, positive numerator dynamics. P counts steps in a least cycle and Q counts odd departures. All positive numerator arrivals and the empty path compete.",
               "Control only. Positive numerators with even halving and odd update (3x+D)/2. Reduced cycle denominator D coprime to six. Compare full incoming winners with the closest admissible lower determinant-one tilt."
             ]
           },
@@ -2466,7 +2466,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Fixed denominator rational controls, positive numerator dynamics. P counts steps in a least cycle and Q counts odd departures. All positive numerator arrivals and the empty path compete.",
               "Control only. Positive numerators with even halving and odd update (3x+D)/2. Reduced cycle denominator D coprime to six. Compare full incoming winners with the closest admissible lower determinant-one tilt."
             ]
           },
@@ -2511,7 +2511,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Fixed denominator rational controls, positive numerator dynamics. P counts steps in a least cycle and Q counts odd departures. All positive numerator arrivals and the empty path compete.",
               "Control only. Positive numerators with even halving and odd update (3x+D)/2. Reduced cycle denominator D coprime to six. Compare full incoming winners with the closest admissible lower determinant-one tilt."
             ]
           },
@@ -2556,7 +2556,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Fixed denominator rational controls, positive numerator dynamics. P counts steps in a least cycle and Q counts odd departures. All positive numerator arrivals and the empty path compete.",
               "Control only. Positive numerators with even halving and odd update (3x+D)/2. Reduced cycle denominator D coprime to six. Compare full incoming winners with the closest admissible lower determinant-one tilt."
             ]
           },
@@ -2601,7 +2601,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Fixed denominator rational controls, positive numerator dynamics. P counts steps in a least cycle and Q counts odd departures. All positive numerator arrivals and the empty path compete.",
               "Control only. Positive numerators with even halving and odd update (3x+D)/2. Reduced cycle denominator D coprime to six. Compare full incoming winners with the closest admissible lower determinant-one tilt."
             ]
           },
@@ -2646,7 +2646,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Fixed denominator rational controls, positive numerator dynamics. P counts steps in a least cycle and Q counts odd departures. All positive numerator arrivals and the empty path compete.",
               "Control only. Positive numerators with even halving and odd update (3x+D)/2. Reduced cycle denominator D coprime to six. Compare full incoming winners with the closest admissible lower determinant-one tilt."
             ]
           },
@@ -2691,7 +2691,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Fixed denominator rational controls, positive numerator dynamics. P counts steps in a least cycle and Q counts odd departures. All positive numerator arrivals and the empty path compete.",
               "Control only. Positive numerators with even halving and odd update (3x+D)/2. Reduced cycle denominator D coprime to six. Compare full incoming winners with the closest admissible lower determinant-one tilt."
             ]
           },
@@ -2967,7 +2967,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Same floor F and least odd period clock. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
+              "Assume convergence below F=2075 times 2^60 and the preceding computer-assisted conditions. Least odd period clock with unrestricted width. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
             ]
           },
           "observed": {}
@@ -2995,7 +2995,7 @@
             "kind": "calculated",
             "method": "Interval bounds on survivors",
             "inputs": [
-              "Same floor F and least odd period clock. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
+              "Assume convergence below F=2075 times 2^60 and the preceding computer-assisted conditions. Least odd period clock with unrestricted width. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
             ]
           }
         }
@@ -3014,7 +3014,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Same floor F and least odd period clock. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
+              "Assume convergence below F=2075 times 2^60 and the preceding computer-assisted conditions. Least odd period clock with unrestricted width. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
             ]
           },
           "observed": {}
@@ -3042,7 +3042,7 @@
             "kind": "calculated",
             "method": "Two unit pairs",
             "inputs": [
-              "Same floor F and least odd period clock. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
+              "Assume convergence below F=2075 times 2^60 and the preceding computer-assisted conditions. Least odd period clock with unrestricted width. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
             ]
           }
         }
@@ -3061,7 +3061,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Same floor F and least odd period clock. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
+              "Assume convergence below F=2075 times 2^60 and the preceding computer-assisted conditions. Least odd period clock with unrestricted width. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
             ]
           },
           "observed": {}
@@ -3089,7 +3089,7 @@
             "kind": "calculated",
             "method": "Displacement cost",
             "inputs": [
-              "Same floor F and least odd period clock. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
+              "Assume convergence below F=2075 times 2^60 and the preceding computer-assisted conditions. Least odd period clock with unrestricted width. Apply both rational denominator criteria to all 49 supplied pairs through one trillion. Use 110-term rational bounds on ln 2 and ln 3. No existence inference."
             ]
           }
         }
@@ -3143,7 +3143,7 @@
     },
     {
       "id": "c-small",
-      "statement": "The supplied proof uses 1184 binary representatives below 100000 including 647 passing the second filter. The latter descend by 135 steps with 35655 attaining that bound.",
+      "statement": "The supplied proof uses 1184 binary representatives below 100000 including 647 passing the second filter. The latter descend by 135 steps with the start n=35655 attaining that bound.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3166,7 +3166,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The supplied proof uses 1184 binary representatives below 100000 including 647 passing the second filter. The latter descend by 135 steps with 35655 attaining that bound."
+            "text": "The supplied proof uses 1184 binary representatives below 100000 including 647 passing the second filter. The latter descend by 135 steps with the start n=35655 attaining that bound."
           }
         },
         "provenance": {
@@ -3835,7 +3835,7 @@
     },
     {
       "id": "c-winners",
-      "statement": "Along any infinite family of distinct cycles eventually every winning source at every cycle vertex lies in that relative interval and passes the five-trit tests at L=100000. No effective threshold is given.",
+      "statement": "Along any infinite family of distinct cycles eventually every true gain maximizing source at every cycle vertex lies in [a,a(1+1/25000)] and passes the five-trit tests at L=100000. No effective threshold is given.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3858,7 +3858,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Along any infinite family of distinct cycles eventually every winning source at every cycle vertex lies in that relative interval and passes the five-trit tests at L=100000. No effective threshold is given."
+            "text": "Along any infinite family of distinct cycles eventually every true gain maximizing source at every cycle vertex lies in [a,a(1+1/25000)] and passes the five-trit tests at L=100000. No effective threshold is given."
           }
         },
         "provenance": {
@@ -3892,7 +3892,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Shortcut parity words. P is the length of a symbolic word, Q its number of odd departures. A nonprimitive word is allowed. No integer cycle or least period is assumed.",
               "L=100000 or 1000000. Only the stated symbolic prefix and residue tests. Each finite prefix can have a different integer witness."
             ]
           },
@@ -3939,7 +3939,7 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
+              "Shortcut parity words. P is the length of a symbolic word, Q its number of odd departures. A nonprimitive word is allowed. No integer cycle or least period is assumed.",
               "L=100000 or 1000000. Only the stated symbolic prefix and residue tests. Each finite prefix can have a different integer witness."
             ]
           },
@@ -3987,7 +3987,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "4,096-step arithmetic and continuation of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
+              "The floors are 100000 and 1000000. Test the supplied 4096-step instance and arbitrary finite continuations of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
             ]
           },
           "observed": {}
@@ -4015,7 +4015,7 @@
             "kind": "calculated",
             "method": "Five trits catch the example",
             "inputs": [
-              "4,096-step arithmetic and continuation of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
+              "The floors are 100000 and 1000000. Test the supplied 4096-step instance and arbitrary finite continuations of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
             ]
           }
         }
@@ -4034,7 +4034,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "4,096-step arithmetic and continuation of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
+              "The floors are 100000 and 1000000. Test the supplied 4096-step instance and arbitrary finite continuations of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
             ]
           },
           "observed": {}
@@ -4062,7 +4062,7 @@
             "kind": "calculated",
             "method": "Moving one even step",
             "inputs": [
-              "4,096-step arithmetic and continuation of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
+              "The floors are 100000 and 1000000. Test the supplied 4096-step instance and arbitrary finite continuations of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
             ]
           }
         }
@@ -4081,7 +4081,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "4,096-step arithmetic and continuation of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
+              "The floors are 100000 and 1000000. Test the supplied 4096-step instance and arbitrary finite continuations of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
             ]
           },
           "observed": {}
@@ -4109,7 +4109,7 @@
             "kind": "calculated",
             "method": "Endpoint alone",
             "inputs": [
-              "4,096-step arithmetic and continuation of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
+              "The floors are 100000 and 1000000. Test the supplied 4096-step instance and arbitrary finite continuations of control words. Distinguish the Lean-checked example from the family checked mathematically and computationally."
             ]
           }
         }
@@ -4117,7 +4117,7 @@
     },
     {
       "id": "c-open",
-      "statement": "These bounds leave a sole true cut and do not resolve unbounded incoming paths. The repeating symbolic constructions demonstrate the need for an extra condition on a single integer. The draft comparison draws on earlier period exclusions. No new period has been ruled out in this round.",
+      "statement": "These bounds allow the possibility of a single true cut without excluding multiple true cuts. They do not resolve unbounded incoming paths. The repeating symbolic constructions demonstrate the need for an extra condition on a single integer. The draft comparison draws on earlier period exclusions. No new period has been ruled out in this round.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4140,7 +4140,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "These bounds leave a sole true cut and do not resolve unbounded incoming paths. The repeating symbolic constructions demonstrate the need for an extra condition on a single integer. The draft comparison draws on earlier period exclusions. No new period has been ruled out in this round."
+            "text": "These bounds allow the possibility of a single true cut without excluding multiple true cuts. They do not resolve unbounded incoming paths. The repeating symbolic constructions demonstrate the need for an extra condition on a single integer. The draft comparison draws on earlier period exclusions. No new period has been ruled out in this round."
           }
         },
         "provenance": {

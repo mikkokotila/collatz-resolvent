@@ -11,9 +11,9 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
-        shortcut period P, odd count Q. An arrival with r odd departures in h steps
-        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
+      - Positive integer shortcut T, halving evens and applying (3x+1)/2 to odds.
+        P counts steps on a return, Q its odd departures. No least period required.
+        All arrivals allowed, including empty paths.
       - λ=log₂3. Use integer score ur−vh with 0<u/v<λ and v positive. A cut is the
         target of an edge where the preceding optimum extended through the edge loses
         strictly.

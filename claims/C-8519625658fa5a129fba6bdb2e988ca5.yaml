@@ -15,9 +15,9 @@ envelope:
       - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
         shortcut period P, odd count Q. An arrival with r odd departures in h steps
         has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
-      - For true log gain λr−h take any nonempty subset of strict arrival dates on
-        a least cycle. Their winning odd counts lie in an interval of span R. No small-gap
-        or width premise.
+      - For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on
+        the total span of their winning counts. Apply the estimates separately to
+        each span R≥0.
     observed: {}
   outcome:
     name: Denominator optimization
@@ -39,9 +39,9 @@ envelope:
       kind: calculated
       method: Denominator optimization
       inputs:
-      - For true log gain λr−h take any nonempty subset of strict arrival dates on
-        a least cycle. Their winning odd counts lie in an interval of span R. No small-gap
-        or width premise.
+      - For λ=log₂3 use true gain cuts on a least cycle. There is no restriction on
+        the total span of their winning counts. Apply the estimates separately to
+        each span R≥0.
 edition:
   submission_id: RUN-1b71c1bf0735ac3732c8e26b2aeeb309
   number: 1
