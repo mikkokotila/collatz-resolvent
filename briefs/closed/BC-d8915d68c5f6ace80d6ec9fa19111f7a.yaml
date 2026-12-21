@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-d8915d68c5f6ace80d6ec9fa19111f7a
 submission_id: RUN-d8915d68c5f6ace80d6ec9fa19111f7a
 input_method: source_material
-submission_sha256: e3fb7487b1ae45c8dd352985a0cae505b90b23dd706e2c4c1f48796beb1913b6
-completed_at: '2026-12-21T17:21:16.335916Z'
+submission_sha256: 69b48e32e033c0859b709022b5c5678cf8c30e989b495b7081e5ab2887fb9425
+completed_at: '2026-12-21T17:24:06.461292Z'
 claim_dispositions:
 - candidate_id: c-d54d20985cd67dc1654513a87c591301
   disposition: created
@@ -191,6 +191,11 @@ claim_dispositions:
   reason: Pigeonhole multiples of the generator vector in floor(G^(1/(r+1))) bins
     per coordinate. Apply the representations and the exact affine equation. Repeated
     classes have distinct states. Coprimality with q preserves the denominator reduction.
+- candidate_id: c-ordinary
+  disposition: created
+  claim_id: C-04fd47700945524bb191686f3e4c59e9
+  reason: All samples occupy the same residue modulo two. Compute the three weighted
+    differences and ordinary first difference exactly.
 - candidate_id: c-residue
   disposition: created
   claim_id: C-4f882eca18b85e11acf8758db8cd4a28
@@ -419,6 +424,7 @@ claim_dispositions:
     The new family only controls selected words.
 created:
   claims:
+  - claims/C-04fd47700945524bb191686f3e4c59e9.yaml
   - claims/C-1acde7f8d26e5e9cbe61cc602cb4a43d.yaml
   - claims/C-2a91f6f674505de5802bd83e78f2a0c6.yaml
   - claims/C-2d2e6a96c2865ce2ad20fa1dc91fa253.yaml
@@ -505,6 +511,7 @@ created:
   - evidence/E-20b266009d0f5ef6b67324685b0d71be.yaml
   - evidence/E-23ace4d3b0655a9590f4192dd0cbaaec.yaml
   - evidence/E-25dce9004d165d288e2daa7a330d76ec.yaml
+  - evidence/E-27bacb7702115d258d0fdc5b61d1fc8a.yaml
   - evidence/E-2bd99293258f5bd591f9f6017d0ead38.yaml
   - evidence/E-2e75f53958d15bbba2d418928524cd36.yaml
   - evidence/E-37814f0e25d35e23a86307e6edfc39ef.yaml
@@ -675,6 +682,7 @@ created:
   - graph/R-807289a2b50558d688f1d287e6d36318.yaml
   - graph/R-8338746bf7f25e9a9e5c987848507d70.yaml
   - graph/R-86f121a4fce457109cf9646252ab0e30.yaml
+  - graph/R-873155a06a6450d696308c8f7d17d8dd.yaml
   - graph/R-8bad9cd4ca4a5da98554640477efa905.yaml
   - graph/R-8c1fba81f06c55628f0142d8f8a4fa7a.yaml
   - graph/R-8e7d56d90ee8596a8123fcde366d8e32.yaml
@@ -754,6 +762,7 @@ updated:
   studies: []
   briefs: []
 touched_files:
+- claims/C-04fd47700945524bb191686f3e4c59e9.yaml
 - claims/C-1acde7f8d26e5e9cbe61cc602cb4a43d.yaml
 - claims/C-2a91f6f674505de5802bd83e78f2a0c6.yaml
 - claims/C-2d2e6a96c2865ce2ad20fa1dc91fa253.yaml
@@ -839,6 +848,7 @@ touched_files:
 - evidence/E-20b266009d0f5ef6b67324685b0d71be.yaml
 - evidence/E-23ace4d3b0655a9590f4192dd0cbaaec.yaml
 - evidence/E-25dce9004d165d288e2daa7a330d76ec.yaml
+- evidence/E-27bacb7702115d258d0fdc5b61d1fc8a.yaml
 - evidence/E-2bd99293258f5bd591f9f6017d0ead38.yaml
 - evidence/E-2e75f53958d15bbba2d418928524cd36.yaml
 - evidence/E-37814f0e25d35e23a86307e6edfc39ef.yaml
@@ -974,6 +984,7 @@ touched_files:
 - graph/R-807289a2b50558d688f1d287e6d36318.yaml
 - graph/R-8338746bf7f25e9a9e5c987848507d70.yaml
 - graph/R-86f121a4fce457109cf9646252ab0e30.yaml
+- graph/R-873155a06a6450d696308c8f7d17d8dd.yaml
 - graph/R-8bad9cd4ca4a5da98554640477efa905.yaml
 - graph/R-8c1fba81f06c55628f0142d8f8a4fa7a.yaml
 - graph/R-8e7d56d90ee8596a8123fcde366d8e32.yaml
@@ -1327,6 +1338,11 @@ connection_review:
     outputs. Possibility of high dimension. Selected rational controls.
   candidate_id: c-open
 - considered_claim_ids:
+  - C-c9f3d12ed6c9586bb22ff9e3ff335342
+  outcome: linked
+  reason: Clarifies which differences are integral.
+  candidate_id: c-ordinary
+- considered_claim_ids:
   - C-f3e3a0efd37b59fea6a570394d060377
   - C-2290ee6147ba56c792f994eddfe3858e
   - C-a0e9bd0acd8557bc9fdb09862ffd28a7
@@ -1548,17 +1564,17 @@ connection_review:
   candidate_id: c-zero
 follow_up_gaps: []
 counts:
-  created_claims: 74
+  created_claims: 75
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 138
+  created_connectors: 139
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: 82032a328d4cf33680ff21e148f9463a8938c1ee760218b2e8f44f97fe84932b
-model_decisions_sha256: 88612f8e893e40bd5d16ff59a60b5cdec886a4f51920f77a1b5057d0d05a796a
+model_decisions_sha256: d0117ea53073fc167f0ec6461792e1a33b0f98cb7cae3805d9c80ac5d2424d83
 admission_decisions:
   claims:
     c-d54d20985cd67dc1654513a87c591301:
@@ -1714,6 +1730,10 @@ admission_decisions:
         per coordinate. Apply the representations and the exact affine equation. Repeated
         classes have distinct states. Coprimality with q preserves the denominator
         reduction.
+    c-ordinary:
+      action: accept
+      reason: All samples occupy the same residue modulo two. Compute the three weighted
+        differences and ordinary first difference exactly.
     c-residue:
       action: accept
       reason: Use the proof of the continuous inequality with errors bounded by 2C₀
@@ -2108,6 +2128,11 @@ admission_decisions:
       outcome: linked
       reason: Earlier box method on a list of residues. Affine passage and distinct
         boundary states.
+    c-ordinary:
+      considered_claim_ids:
+      - c-box
+      outcome: linked
+      reason: Clarifies which differences are integral.
     c-residue:
       considered_claim_ids:
       - c-box

@@ -867,6 +867,20 @@
       ]
     },
     {
+      "id": "e-ordinary",
+      "kind": "derivation",
+      "summary": "All samples occupy the same residue modulo two. Compute the three weighted differences and ordinary first difference exactly.",
+      "source_ids": [
+        "s-scale",
+        "s-liftcheck"
+      ],
+      "independent": false,
+      "limitations": [
+        "Proposed mathematical arguments with internal checks. No external certification, effective threshold or universal cycle exclusion. Finite tests verify identities only. Rational controls do not establish an integer cycle."
+      ],
+      "premise_claim_ids": []
+    },
+    {
       "id": "e-residue",
       "kind": "derivation",
       "summary": "Use the proof of the continuous inequality with errors bounded by 2C₀ G^(−1/(r+1)) and T*≤2^δ w √K/(3M). The denominators of the divided states supply the multiplier.",
@@ -2990,7 +3004,7 @@
     },
     {
       "id": "c-box",
-      "statement": "There are 1≤L≤G^(r/(r+1)) and z_i≡L X_i modulo G, equal on identical residues and |z_i|≤2 C₀ G^(r/(r+1)). The differences of y_i=(L X_i−z_i)/G are integers. The y_i have denominators dividing q/gcd(q,L) and are not all zero.",
+      "statement": "There are 1≤L≤G^(r/(r+1)) and z_i≡L X_i modulo G, equal on identical residues and |z_i|≤2 C₀ G^(r/(r+1)). For y_i=(L X_i−z_i)/G the cyclic affine differences 2^(A_{i+1}−A_i)y_{i+1}−3^(p_{i+1}−p_i)y_i are integers. The y_i have denominators dividing q/gcd(q,L) and are not all zero.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3013,7 +3027,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "There are 1≤L≤G^(r/(r+1)) and z_i≡L X_i modulo G, equal on identical residues and |z_i|≤2 C₀ G^(r/(r+1)). The differences of y_i=(L X_i−z_i)/G are integers. The y_i have denominators dividing q/gcd(q,L) and are not all zero."
+            "text": "There are 1≤L≤G^(r/(r+1)) and z_i≡L X_i modulo G, equal on identical residues and |z_i|≤2 C₀ G^(r/(r+1)). For y_i=(L X_i−z_i)/G the cyclic affine differences 2^(A_{i+1}−A_i)y_{i+1}−3^(p_{i+1}−p_i)y_i are integers. The y_i have denominators dividing q/gcd(q,L) and are not all zero."
           }
         },
         "provenance": {
@@ -3028,6 +3042,52 @@
             "method": "Simultaneous compression of generators",
             "inputs": [
               "G≥2 coprime to q, some sampled residue repeats. Each sampled residue modulo G has a representation by integral combinations of r generators of absolute coefficient sum ≤C₀, C₀≥1. Choose the same representation for equal residues."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-ordinary",
+      "statement": "For the rational cycle with letters (2,2,1) and states (37,29,23)/5, K=3, G=2, L=1 and z_i=1 give y=(16,12,9)/5. Then y₁−y₀=−4/5 although the cyclic affine differences are (0,0,1).",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-ordinary"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary positive odd Collatz cycles and path intervals, without a verification floor or width cap. Q counts odd departures and P total divisions. λ=log₂3 and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational odd cycle with common denominator q prime to six, minimum M, δ=P−λQ>0. Use K dates p_i=floor(iQ/K) in odd time with any origin, 2≤K≤Q, X_i=x_{p_i}, preceding division totals A_i, B*=max sampled X, W=B*/M, w=ceil(Q/K). E_i=Σ_{j<p_i} log(1+1/(3x_j)), g=gcd(K,P,Q), Ψ=(2g/K)log(1/(1−2^(−δ/(2g)))).",
+              "Control found during scope review. It rejects the stronger interpretation using ordinary consecutive differences."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Ordinary subtraction can fail"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the rational cycle with letters (2,2,1) and states (37,29,23)/5, K=3, G=2, L=1 and z_i=1 give y=(16,12,9)/5. Then y₁−y₀=−4/5 although the cyclic affine differences are (0,0,1)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-ordinary"
+          ],
+          "source_ids": [
+            "s-scale",
+            "s-liftcheck"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Ordinary subtraction can fail",
+            "inputs": [
+              "Control found during scope review. It rejects the stronger interpretation using ordinary consecutive differences."
             ]
           }
         }
@@ -3535,7 +3595,7 @@
     },
     {
       "id": "c-trace",
-      "statement": "If gcd(P,Q)=1, no nonzero coefficient vector cancels at every date. When Q=kw with regular cuts every nonzero all-cut cancellation uses starts from at least two residue classes modulo w.",
+      "statement": "If gcd(P,Q)=1, no nonzero coefficient vector cancels at every date. When gcd(P,Q)=1 and Q=kw with regular cuts every nonzero all-cut cancellation uses starts from at least two residue classes modulo w.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3558,7 +3618,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "If gcd(P,Q)=1, no nonzero coefficient vector cancels at every date. When Q=kw with regular cuts every nonzero all-cut cancellation uses starts from at least two residue classes modulo w."
+            "text": "If gcd(P,Q)=1, no nonzero coefficient vector cancels at every date. When gcd(P,Q)=1 and Q=kw with regular cuts every nonzero all-cut cancellation uses starts from at least two residue classes modulo w."
           }
         },
         "provenance": {
@@ -4354,7 +4414,7 @@
     },
     {
       "id": "c-pair",
-      "statement": "If an odd peak B is followed by a fall to ≤B^(1/4), four distinct dates from the last floor(log B/(4β)) steps to the peak including both ends cannot have equal pair sums of their leading floor(log B/2) bits modulo the corresponding power of two, eventually.",
+      "statement": "If an odd peak B is followed immediately on the next odd step by a fall to ≤B^(1/4), four distinct dates from the last floor(log B/(4β)) steps to the peak including both ends cannot have equal pair sums of their leading floor(log B/2) bits modulo the corresponding power of two, eventually.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4377,7 +4437,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "If an odd peak B is followed by a fall to ≤B^(1/4), four distinct dates from the last floor(log B/(4β)) steps to the peak including both ends cannot have equal pair sums of their leading floor(log B/2) bits modulo the corresponding power of two, eventually."
+            "text": "If an odd peak B is followed immediately on the next odd step by a fall to ≤B^(1/4), four distinct dates from the last floor(log B/(4β)) steps to the peak including both ends cannot have equal pair sums of their leading floor(log B/2) bits modulo the corresponding power of two, eventually."
           }
         },
         "provenance": {
@@ -4446,7 +4506,7 @@
     },
     {
       "id": "c-climbs",
-      "statement": "Let Y tend to infinity as the largest state in a relation Σ c_i x_i+z=0 involving boundedly many distinct dates on an integer cycle with 3∤c_i and log(1+|z|)+max log|c_i|=o(log Y). Then two disjoint cyclic gaps each need ≥(1−o(1))log Y/β rises ending at selected dates of height Y^(1−o(1)). In particular log Y≤(β/2+o(1)) R₁ with R₁ the number of rises in the lap.",
+      "statement": "Let Y tend to infinity as the largest state in a relation Σ c_i x_i+z=0 involving boundedly many distinct odd states on one primitive positive integer cycle with 3∤c_i and log(1+|z|)+max log|c_i|=o(log Y). Then two disjoint cyclic intervals each need ≥(1−o(1))log Y/β rises ending at selected dates of height Y^(1−o(1)). In particular log Y≤(β/2+o(1)) R₁ with R₁ the number of rises in the lap.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4469,7 +4529,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Let Y tend to infinity as the largest state in a relation Σ c_i x_i+z=0 involving boundedly many distinct dates on an integer cycle with 3∤c_i and log(1+|z|)+max log|c_i|=o(log Y). Then two disjoint cyclic gaps each need ≥(1−o(1))log Y/β rises ending at selected dates of height Y^(1−o(1)). In particular log Y≤(β/2+o(1)) R₁ with R₁ the number of rises in the lap."
+            "text": "Let Y tend to infinity as the largest state in a relation Σ c_i x_i+z=0 involving boundedly many distinct odd states on one primitive positive integer cycle with 3∤c_i and log(1+|z|)+max log|c_i|=o(log Y). Then two disjoint cyclic intervals each need ≥(1−o(1))log Y/β rises ending at selected dates of height Y^(1−o(1)). In particular log Y≤(β/2+o(1)) R₁ with R₁ the number of rises in the lap."
           }
         },
         "provenance": {
@@ -5411,6 +5471,18 @@
     },
     {
       "id": "r-46",
+      "from": "c-ordinary",
+      "to": "c-box",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Clarifies which differences are integral.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-ordinary"
+      ]
+    },
+    {
+      "id": "r-47",
       "from": "c-residue",
       "to": "c-box",
       "type": "dependency",
@@ -5422,7 +5494,7 @@
       ]
     },
     {
-      "id": "r-47",
+      "id": "r-48",
       "from": "c-residue",
       "to": "c-continuous",
       "type": "dependency",
@@ -5434,7 +5506,7 @@
       ]
     },
     {
-      "id": "r-48",
+      "id": "r-49",
       "from": "c-residue",
       "to": "c-energy",
       "type": "dependency",
@@ -5446,7 +5518,7 @@
       ]
     },
     {
-      "id": "r-49",
+      "id": "r-50",
       "from": "c-residue",
       "to": "C-6e51405f4c645b2ea0049504aaa3511a",
       "type": "coupling",
@@ -5458,7 +5530,7 @@
       ]
     },
     {
-      "id": "r-50",
+      "id": "r-51",
       "from": "c-uncapped",
       "to": "c-residue",
       "type": "dependency",
@@ -5470,7 +5542,7 @@
       ]
     },
     {
-      "id": "r-51",
+      "id": "r-52",
       "from": "c-uncapped",
       "to": "C-78688926cc095bc7b978545ddac394da",
       "type": "dependency",
@@ -5482,7 +5554,7 @@
       ]
     },
     {
-      "id": "r-52",
+      "id": "r-53",
       "from": "c-uncapped",
       "to": "C-3da13aeffcbd5d6fb0e1406b1ffef6da",
       "type": "dependency",
@@ -5494,7 +5566,7 @@
       ]
     },
     {
-      "id": "r-53",
+      "id": "r-54",
       "from": "c-uncapped",
       "to": "C-e01929dfa64a55c499d16691a5f03949",
       "type": "coupling",
@@ -5506,7 +5578,7 @@
       ]
     },
     {
-      "id": "r-54",
+      "id": "r-55",
       "from": "c-recover",
       "to": "c-transfer",
       "type": "dependency",
@@ -5518,7 +5590,7 @@
       ]
     },
     {
-      "id": "r-55",
+      "id": "r-56",
       "from": "c-recover",
       "to": "c-box",
       "type": "dependency",
@@ -5530,7 +5602,7 @@
       ]
     },
     {
-      "id": "r-56",
+      "id": "r-57",
       "from": "c-recover",
       "to": "C-3da13aeffcbd5d6fb0e1406b1ffef6da",
       "type": "dependency",
@@ -5542,7 +5614,7 @@
       ]
     },
     {
-      "id": "r-57",
+      "id": "r-58",
       "from": "c-recover",
       "to": "c-uncapped",
       "type": "coupling",
@@ -5554,7 +5626,7 @@
       ]
     },
     {
-      "id": "r-58",
+      "id": "r-59",
       "from": "c-graph",
       "to": "C-0f56c92ce7755a979b01710bffbdfe4d",
       "type": "dependency",
@@ -5566,7 +5638,7 @@
       ]
     },
     {
-      "id": "r-59",
+      "id": "r-60",
       "from": "c-types",
       "to": "c-graph",
       "type": "dependency",
@@ -5578,7 +5650,7 @@
       ]
     },
     {
-      "id": "r-60",
+      "id": "r-61",
       "from": "c-types",
       "to": "c-residue",
       "type": "dependency",
@@ -5590,7 +5662,7 @@
       ]
     },
     {
-      "id": "r-61",
+      "id": "r-62",
       "from": "c-types",
       "to": "C-78688926cc095bc7b978545ddac394da",
       "type": "dependency",
@@ -5602,7 +5674,7 @@
       ]
     },
     {
-      "id": "r-62",
+      "id": "r-63",
       "from": "c-types",
       "to": "c-5ce9db32a5bd4b598244145e02930d68",
       "type": "dependency",
@@ -5614,7 +5686,7 @@
       ]
     },
     {
-      "id": "r-63",
+      "id": "r-64",
       "from": "c-types",
       "to": "C-0027080f017755e69252fdedaa39ff59",
       "type": "coupling",
@@ -5626,7 +5698,7 @@
       ]
     },
     {
-      "id": "r-64",
+      "id": "r-65",
       "from": "c-types",
       "to": "c-09bb1d75123d4e756a5ce66b26ef7430",
       "type": "coupling",
@@ -5638,7 +5710,7 @@
       ]
     },
     {
-      "id": "r-65",
+      "id": "r-66",
       "from": "c-simple",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -5650,7 +5722,7 @@
       ]
     },
     {
-      "id": "r-66",
+      "id": "r-67",
       "from": "c-simple",
       "to": "C-0f56c92ce7755a979b01710bffbdfe4d",
       "type": "dependency",
@@ -5662,7 +5734,7 @@
       ]
     },
     {
-      "id": "r-67",
+      "id": "r-68",
       "from": "c-simple",
       "to": "c-types",
       "type": "coupling",
@@ -5674,7 +5746,7 @@
       ]
     },
     {
-      "id": "r-68",
+      "id": "r-69",
       "from": "c-nine",
       "to": "c-graph",
       "type": "dependency",
@@ -5686,7 +5758,7 @@
       ]
     },
     {
-      "id": "r-69",
+      "id": "r-70",
       "from": "c-nine",
       "to": "c-residue",
       "type": "dependency",
@@ -5698,7 +5770,7 @@
       ]
     },
     {
-      "id": "r-70",
+      "id": "r-71",
       "from": "c-nine",
       "to": "C-2fb1254e8bae5011a1a5bb8f2ef94ea7",
       "type": "coupling",
@@ -5710,7 +5782,7 @@
       ]
     },
     {
-      "id": "r-71",
+      "id": "r-72",
       "from": "c-norm",
       "to": "C-43fe2cb842755b7193fc439fb88bcb8c",
       "type": "coupling",
@@ -5722,7 +5794,7 @@
       ]
     },
     {
-      "id": "r-72",
+      "id": "r-73",
       "from": "c-entropy",
       "to": "c-norm",
       "type": "dependency",
@@ -5734,7 +5806,7 @@
       ]
     },
     {
-      "id": "r-73",
+      "id": "r-74",
       "from": "c-fiber",
       "to": "c-entropy",
       "type": "dependency",
@@ -5746,7 +5818,7 @@
       ]
     },
     {
-      "id": "r-74",
+      "id": "r-75",
       "from": "c-fiber",
       "to": "C-0ab722dcca3858eda7f266f35274b1b6",
       "type": "dependency",
@@ -5758,7 +5830,7 @@
       ]
     },
     {
-      "id": "r-75",
+      "id": "r-76",
       "from": "c-signs",
       "to": "c-fiber",
       "type": "dependency",
@@ -5770,7 +5842,7 @@
       ]
     },
     {
-      "id": "r-76",
+      "id": "r-77",
       "from": "c-signs",
       "to": "C-3da13aeffcbd5d6fb0e1406b1ffef6da",
       "type": "dependency",
@@ -5782,7 +5854,7 @@
       ]
     },
     {
-      "id": "r-77",
+      "id": "r-78",
       "from": "c-signs",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -5794,7 +5866,7 @@
       ]
     },
     {
-      "id": "r-78",
+      "id": "r-79",
       "from": "c-signs",
       "to": "c-c964aa155b7a724d2b12a48374f52b2e",
       "type": "dependency",
@@ -5806,7 +5878,7 @@
       ]
     },
     {
-      "id": "r-79",
+      "id": "r-80",
       "from": "c-signs",
       "to": "c-lowtest",
       "type": "dependency",
@@ -5818,7 +5890,7 @@
       ]
     },
     {
-      "id": "r-80",
+      "id": "r-81",
       "from": "c-signs",
       "to": "C-3bcad5437b415f4295be4a43bfd73d8e",
       "type": "coupling",
@@ -5830,7 +5902,7 @@
       ]
     },
     {
-      "id": "r-81",
+      "id": "r-82",
       "from": "c-signs",
       "to": "C-43fe2cb842755b7193fc439fb88bcb8c",
       "type": "coupling",
@@ -5842,7 +5914,7 @@
       ]
     },
     {
-      "id": "r-82",
+      "id": "r-83",
       "from": "c-trace",
       "to": "c-norm",
       "type": "dependency",
@@ -5854,7 +5926,7 @@
       ]
     },
     {
-      "id": "r-83",
+      "id": "r-84",
       "from": "c-trace",
       "to": "c-signs",
       "type": "coupling",
@@ -5866,7 +5938,7 @@
       ]
     },
     {
-      "id": "r-84",
+      "id": "r-85",
       "from": "c-window",
       "to": "C-7f7ad04179f553868b6eb6ddc4ac26d1",
       "type": "dependency",
@@ -5878,7 +5950,7 @@
       ]
     },
     {
-      "id": "r-85",
+      "id": "r-86",
       "from": "c-average",
       "to": "c-window",
       "type": "dependency",
@@ -5890,7 +5962,7 @@
       ]
     },
     {
-      "id": "r-86",
+      "id": "r-87",
       "from": "c-factor",
       "to": "c-average",
       "type": "dependency",
@@ -5902,7 +5974,7 @@
       ]
     },
     {
-      "id": "r-87",
+      "id": "r-88",
       "from": "c-factor",
       "to": "C-b00ca7bd583e55f2a5e890d0eaf9470b",
       "type": "dependency",
@@ -5914,7 +5986,7 @@
       ]
     },
     {
-      "id": "r-88",
+      "id": "r-89",
       "from": "c-factor",
       "to": "c-a1d3b5f394a963dedf3fa564bb985f01",
       "type": "dependency",
@@ -5926,7 +5998,7 @@
       ]
     },
     {
-      "id": "r-89",
+      "id": "r-90",
       "from": "c-factor",
       "to": "c-lowtest",
       "type": "dependency",
@@ -5938,7 +6010,7 @@
       ]
     },
     {
-      "id": "r-90",
+      "id": "r-91",
       "from": "c-adjust",
       "to": "c-factor",
       "type": "dependency",
@@ -5950,7 +6022,7 @@
       ]
     },
     {
-      "id": "r-91",
+      "id": "r-92",
       "from": "c-zero",
       "to": "c-signs",
       "type": "dependency",
@@ -5962,7 +6034,7 @@
       ]
     },
     {
-      "id": "r-92",
+      "id": "r-93",
       "from": "c-zero",
       "to": "c-trace",
       "type": "dependency",
@@ -5974,7 +6046,7 @@
       ]
     },
     {
-      "id": "r-93",
+      "id": "r-94",
       "from": "c-zero",
       "to": "c-free",
       "type": "coupling",
@@ -5986,7 +6058,7 @@
       ]
     },
     {
-      "id": "r-94",
+      "id": "r-95",
       "from": "c-periods",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -5998,7 +6070,7 @@
       ]
     },
     {
-      "id": "r-95",
+      "id": "r-96",
       "from": "c-steer",
       "to": "c-periods",
       "type": "dependency",
@@ -6010,7 +6082,7 @@
       ]
     },
     {
-      "id": "r-96",
+      "id": "r-97",
       "from": "c-jump",
       "to": "c-steer",
       "type": "coupling",
@@ -6022,7 +6094,7 @@
       ]
     },
     {
-      "id": "r-97",
+      "id": "r-98",
       "from": "c-projected",
       "to": "c-steer",
       "type": "dependency",
@@ -6034,7 +6106,7 @@
       ]
     },
     {
-      "id": "r-98",
+      "id": "r-99",
       "from": "c-projected",
       "to": "c-project",
       "type": "dependency",
@@ -6046,7 +6118,7 @@
       ]
     },
     {
-      "id": "r-99",
+      "id": "r-100",
       "from": "c-projected",
       "to": "C-0f56c92ce7755a979b01710bffbdfe4d",
       "type": "dependency",
@@ -6058,7 +6130,7 @@
       ]
     },
     {
-      "id": "r-100",
+      "id": "r-101",
       "from": "c-projected",
       "to": "C-f67c96f8fae851ecb106f5dedc0c1aec",
       "type": "coupling",
@@ -6070,7 +6142,7 @@
       ]
     },
     {
-      "id": "r-101",
+      "id": "r-102",
       "from": "c-heights",
       "to": "c-steer",
       "type": "dependency",
@@ -6082,7 +6154,7 @@
       ]
     },
     {
-      "id": "r-102",
+      "id": "r-103",
       "from": "c-heights",
       "to": "c-periods",
       "type": "dependency",
@@ -6094,7 +6166,7 @@
       ]
     },
     {
-      "id": "r-103",
+      "id": "r-104",
       "from": "c-shifts",
       "to": "c-heights",
       "type": "dependency",
@@ -6106,7 +6178,7 @@
       ]
     },
     {
-      "id": "r-104",
+      "id": "r-105",
       "from": "c-shifts",
       "to": "c-projected",
       "type": "dependency",
@@ -6118,7 +6190,7 @@
       ]
     },
     {
-      "id": "r-105",
+      "id": "r-106",
       "from": "c-shifts",
       "to": "C-920324081efd50908830ee3d78bd1132",
       "type": "coupling",
@@ -6130,7 +6202,7 @@
       ]
     },
     {
-      "id": "r-106",
+      "id": "r-107",
       "from": "c-signal",
       "to": "c-project",
       "type": "dependency",
@@ -6142,7 +6214,7 @@
       ]
     },
     {
-      "id": "r-107",
+      "id": "r-108",
       "from": "c-signal",
       "to": "c-jump",
       "type": "coupling",
@@ -6154,7 +6226,7 @@
       ]
     },
     {
-      "id": "r-108",
+      "id": "r-109",
       "from": "c-sparse",
       "to": "c-future",
       "type": "dependency",
@@ -6166,7 +6238,7 @@
       ]
     },
     {
-      "id": "r-109",
+      "id": "r-110",
       "from": "c-shared",
       "to": "c-sparse",
       "type": "dependency",
@@ -6178,7 +6250,7 @@
       ]
     },
     {
-      "id": "r-110",
+      "id": "r-111",
       "from": "c-shared",
       "to": "C-7f7ad04179f553868b6eb6ddc4ac26d1",
       "type": "coupling",
@@ -6190,7 +6262,7 @@
       ]
     },
     {
-      "id": "r-111",
+      "id": "r-112",
       "from": "c-reset",
       "to": "c-sparse",
       "type": "dependency",
@@ -6202,7 +6274,7 @@
       ]
     },
     {
-      "id": "r-112",
+      "id": "r-113",
       "from": "c-pair",
       "to": "c-shared",
       "type": "dependency",
@@ -6214,7 +6286,7 @@
       ]
     },
     {
-      "id": "r-113",
+      "id": "r-114",
       "from": "c-pair",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -6226,7 +6298,7 @@
       ]
     },
     {
-      "id": "r-114",
+      "id": "r-115",
       "from": "c-pair",
       "to": "C-a0e9bd0acd8557bc9fdb09862ffd28a7",
       "type": "coupling",
@@ -6238,7 +6310,7 @@
       ]
     },
     {
-      "id": "r-115",
+      "id": "r-116",
       "from": "c-realgap",
       "to": "c-future",
       "type": "dependency",
@@ -6250,7 +6322,7 @@
       ]
     },
     {
-      "id": "r-116",
+      "id": "r-117",
       "from": "c-realgap",
       "to": "c-sparse",
       "type": "dependency",
@@ -6262,7 +6334,7 @@
       ]
     },
     {
-      "id": "r-117",
+      "id": "r-118",
       "from": "c-climbs",
       "to": "c-realgap",
       "type": "dependency",
@@ -6274,7 +6346,7 @@
       ]
     },
     {
-      "id": "r-118",
+      "id": "r-119",
       "from": "c-climbs",
       "to": "c-708554926bdff3c4b90f2b514d658279",
       "type": "coupling",
@@ -6286,7 +6358,7 @@
       ]
     },
     {
-      "id": "r-119",
+      "id": "r-120",
       "from": "c-climbs",
       "to": "C-f11233fca7c953d794d8f29684d3de20",
       "type": "coupling",
@@ -6298,7 +6370,7 @@
       ]
     },
     {
-      "id": "r-120",
+      "id": "r-121",
       "from": "c-control",
       "to": "c-sparse",
       "type": "coupling",
@@ -6310,7 +6382,7 @@
       ]
     },
     {
-      "id": "r-121",
+      "id": "r-122",
       "from": "c-highcheck",
       "to": "c-future",
       "type": "coupling",
@@ -6322,7 +6394,7 @@
       ]
     },
     {
-      "id": "r-122",
+      "id": "r-123",
       "from": "c-highcheck",
       "to": "c-control",
       "type": "coupling",
@@ -6334,7 +6406,7 @@
       ]
     },
     {
-      "id": "r-123",
+      "id": "r-124",
       "from": "c-digitwindow",
       "to": "c-window",
       "type": "dependency",
@@ -6346,7 +6418,7 @@
       ]
     },
     {
-      "id": "r-124",
+      "id": "r-125",
       "from": "c-digitwindow",
       "to": "c-212d302040b987b9c41b7ce8b9fc9d79",
       "type": "dependency",
@@ -6358,7 +6430,7 @@
       ]
     },
     {
-      "id": "r-125",
+      "id": "r-126",
       "from": "c-digitwindow",
       "to": "c-b3f9e5c6cca3da6c641c93eb966365c3",
       "type": "dependency",
@@ -6370,7 +6442,7 @@
       ]
     },
     {
-      "id": "r-126",
+      "id": "r-127",
       "from": "c-rational",
       "to": "c-digitwindow",
       "type": "dependency",
@@ -6382,7 +6454,7 @@
       ]
     },
     {
-      "id": "r-127",
+      "id": "r-128",
       "from": "c-digits",
       "to": "c-rational",
       "type": "dependency",
@@ -6394,7 +6466,7 @@
       ]
     },
     {
-      "id": "r-128",
+      "id": "r-129",
       "from": "c-all",
       "to": "c-digits",
       "type": "dependency",
@@ -6406,7 +6478,7 @@
       ]
     },
     {
-      "id": "r-129",
+      "id": "r-130",
       "from": "c-all",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -6418,7 +6490,7 @@
       ]
     },
     {
-      "id": "r-130",
+      "id": "r-131",
       "from": "c-bits",
       "to": "c-digits",
       "type": "coupling",
@@ -6430,7 +6502,7 @@
       ]
     },
     {
-      "id": "r-131",
+      "id": "r-132",
       "from": "c-bits",
       "to": "c-digitwindow",
       "type": "coupling",
@@ -6442,7 +6514,7 @@
       ]
     },
     {
-      "id": "r-132",
+      "id": "r-133",
       "from": "c-open",
       "to": "c-all",
       "type": "coupling",
@@ -6454,7 +6526,7 @@
       ]
     },
     {
-      "id": "r-133",
+      "id": "r-134",
       "from": "c-open",
       "to": "c-price",
       "type": "coupling",
@@ -6466,7 +6538,7 @@
       ]
     },
     {
-      "id": "r-134",
+      "id": "r-135",
       "from": "c-open",
       "to": "c-climbs",
       "type": "coupling",
@@ -6478,7 +6550,7 @@
       ]
     },
     {
-      "id": "r-135",
+      "id": "r-136",
       "from": "c-open",
       "to": "c-zero",
       "type": "coupling",
@@ -6490,7 +6562,7 @@
       ]
     },
     {
-      "id": "r-136",
+      "id": "r-137",
       "from": "c-open",
       "to": "c-fourier",
       "type": "coupling",
@@ -6502,7 +6574,7 @@
       ]
     },
     {
-      "id": "r-137",
+      "id": "r-138",
       "from": "c-open",
       "to": "c-shifts",
       "type": "coupling",
@@ -9425,8 +9497,8 @@
       "high/check.json": "{\"cases\": 21460, \"nonunit_control\": [121, 91, 4], \"ordinary_zero\": 555, \"paths\": 127, \"subsets\": 321900}\n",
       "high/check.py": "\"\"\"Exact finite controls for proof.md. No effective Subspace Theorem cutoff.\"\"\"\nfrom fractions import Fraction as F\nfrom itertools import combinations\nimport json\n\ndef orbit(x):\n    p=[0]\n    v=[x]\n    while len(v)<=9 and x!=1:\n        t=3*x+1\n        a=(t&-t).bit_length()-1\n        x=t>>a\n        p.append(p[-1]+a)\n        v.append(x)\n    return p,v\n\ndef replay():\n    paths=cases=subsets=zeros=0\n    for start in range(3,256,2):\n        A,x=orbit(start)\n        L=len(A)-1\n        assert len(set(x))==len(x) and x[L]%3!=0\n        paths+=1\n        for i in range(L):\n            v=F((1<<(A[L]-A[i]))*x[L],3**(L-i))\n            w=F(x[i])\n            for j in range(i,L):\n                w*=F(3*x[j]+1,3*x[j])\n            assert w==v>=x[i]\n        for dates in combinations(range(L),4):\n            for top in [True,False]:\n                g=min(x[i].bit_length() for i in dates)\n                digits={i:x[i].bit_length()-g if top else 0 for i in dates}\n                weights=dict(zip(dates, (1,1,-1,-1)))\n                y={i:F(weights[i]*(1<<(A[L]-A[i]))*x[L],3**(L-i)<<digits[i]) for i in dates}\n                z=sum(weights[i]*(x[i]>>digits[i]) for i in dates)\n                cases+=1\n                zeros+=int(z==0)\n                for k in range(1,5):\n                    for J in combinations(dates,k):\n                        r=sum(y[j] for j in J)\n                        assert r.denominator%3**(L-min(J))==0\n                        assert r!=z\n                        subsets+=1\n                # One common factor translates every term and the same error.\n                beta=y[dates[0]]/y[dates[1]]\n                assert beta*(z-sum(y.values()))==beta*z-sum(beta*u for u in y.values())\n    A,x=orbit(27)\n    i,j,L=len(x)-3,len(x)-2,len(x)-1\n    v=1<<(A[j]-A[i])\n    assert 3*x[i]-v*x[j]+1==0\n    assert 3*F(1<<(A[L]-A[i]),3**(L-i))==v*F(1<<(A[L]-A[j]),3**(L-j))\n    return dict(paths=paths,cases=cases,subsets=subsets,ordinary_zero= zeros,nonunit_control=[x[i],x[j],v])\n\nif __name__==\"__main__\":\n    print(json.dumps(replay(),sort_keys=True))\n",
       "high/proof.md": "# Binary blocks and sparse sums before an irregular return\n\nThis argument addresses the high excursion test in the joint carry investigation at c969fcb. All logarithms are binary. No floor or fixed width is assumed. The estimates are ineffective. The point of the translation argument below is that an arbitrarily large **fixed** number of leading binary blocks pays for a common endpoint only once.\n\n## 1. Statement\n\nConsider at most one lap of a primitive positive integer cycle on the odd clock, or any path of positive odd integers with distinct departures (the arrival may repeat)\n$$\n 2^{a_j}x_{j+1}=3x_j+1,\\qquad A_j=\\sum_{h<j}a_h,\\qquad 0\\le j<L.\n$$\nAssume $L+\\log x_0=O(N)$ as $N\\to\\infty$ and all $a_j\\ge1$. Write $H_i=\\log x_i$, and put\n$$\n d_i=H_i-\\min_{i\\le j<L}H_j,\\qquad\n U_i=2^{A_L-A_i}3^{i-L}.\n$$\nCrucially the last minimum **omits** the arrival $x_L$. Take any fixed finite set $S$ of primes including 2 and 3. For nonzero integral $u$ let $s(u)$ be the binary log of its part supported on $S$, and $R(u)=\\log|u|-s(u)$. Put $h=R(x_L)$. At the endpoint $3\\nmid x_L$, by the last step.\n\nSelect at most a fixed number $k$ of distinct dates $i<L$ (at least one). Choose bounded nonzero integer weights $c_i$ prime to 3. At each date take a possibly different binary starting position $b_i\\ge0$, with $b_i\\le H_i$. Define\n$$\n Z=\\sum_i c_i \\lfloor x_i/2^{b_i}\\rfloor +z,\\quad\n e=\\max\\big(\\log(1+|z|),\\max_i(d_i-b_i)\\big),\\quad G=\\max_i (H_i-b_i)\n$$\nwith any integer $z$ of $O(N)$ bits. Write $F=G$ if $Z=0$ and $F=s(Z)$ otherwise. Uniformly,\n$$\n             F\\le e+kh+o(N).                                    \\tag{1}\n$$\nWith the single extra assumption $G-\\min_i(H_i-b_i)=o(N)$ one has\n$$\n             F\\le e+h+o(N).                                     \\tag{2}\n$$\nThus the second bound applies to the top $g$ bits of each integer (take $b_i=\\lfloor H_i\\rfloor+1-g$ when all bit lengths are at least $g$). For any $g$-bit blocks taken entirely inside the expansions, an equality of their weighted sum to $-z$ modulo $2^g$ requires $g\\le F+1$, even when the ordinary sum vanishes. The weights may encode pair equality or equality of two pair sums on four different dates. Repeated terms at one date and one binary position may be combined if the resulting coefficient meets the stated restrictions or vanishes. The theorem does not combine different positions at the same date.\n\n## 2. Approximation and basic bound\n\nThe step equation gives\n$$\n U_i x_L=x_i\\prod_{j=i}^{L-1}\\left(1+\\frac{1}{3x_j}\\right),\n \\qquad 0\\le U_i x_L-x_i\\le 2^{d_i+O(\\log(2N))}.\n$$\nIndeed distinctness bounds $\\sum 1/x_j$ by $O(\\log(2N))$, while the same sum on the suffix is at most $L2^{d_i-H_i}$. Use $\\exp(v)-1\\le v\\exp(v)$ for $v\\ge0$. This also gives $A_L=O(N)$ by taking logs from zero since $x_L\\ge1$. Put $V_i=2^{-b_i}U_i$ and $Y_i=x_L V_i$. Then\n$$\n H_i-b_i\\le \\log Y_i\\le H_i-b_i+O(\\log(2N)),\\qquad\n E= Z-\\sum_i c_iY_i,\\qquad \\log|E|\\le e+O(\\log(2N)).\n$$\nThe sum over **any nonempty subset** of the $c_iY_i$ has strictly negative 3-adic valuation, determined uniquely by the earliest included date. Thus none equals $Z$.\n\nWe use [Schlickewei's integral Subspace Theorem, Bilu, Theorem 2.3, p. 4](https://arxiv.org/pdf/0907.2098#page=4). In fixed dimension, pass on a proposed countersequence to a smallest rational linear subspace containing infinitely many tuples, restricting to those tuples. Any coordinate basis on it avoids each fixed proper rational subspace eventually. For this basis of rational numbers of $O(N)$ bits with denominators supported on 2 and 3, independent fixed rational linear forms at each of infinity and the primes of $S$ have log product of local absolute values at least $-o(N)$. Clear denominators simultaneously by powers of 2 and 3, which leave the product unchanged. An exponentially small product would force a recurring proper subspace. In dimension one the product formula suffices.\n\nSuppose (1) fails by a positive multiple of $N$. Stabilize the selection size, the coefficients and the normalized logarithms in the preceding estimates, treating $Z=0$ separately. Keep just the terms with $\\lim \\log Y_i/N>\\lim e/N$. At least one remains, since $G$ exceeds $e$ by a positive multiple of $N$ (for $Z\\ne0$, $\\log|Z|\\le\\max(G,e)+O(1)$). The error $E'$ after discarding the other terms is still nonzero and has $\\log|E'|\\le e+o(N)$.\n\nTake a basis among the retained $Y_i$ and extend with $Z$ if independent. Use coordinate forms at all places. The log product costs at most $kh$ plus $R(Z)$ only when $Z$ was added. If added, replace $Z$ at infinity by $E'$, making the total at most $kh+e-s(Z)+o(N)$, impossible. Otherwise $E'/x_L$ is a fixed nonzero linear form in a basis of retained $V_i$. They avoid all fixed proper subspaces eventually, by scaling their $Y_i$ basis by $1/x_L$. Their log product with coordinate forms is zero since they are $S$-units. Replacing a coordinate with nonzero coefficient at infinity by this linear form changes the log product to $\\log|E'|-\\log Y_i$, negative by a linear margin. This proves (1).\n\n## 3. Sharing the cost\n\nUnder the extra assumption in (2), we may suppose $G-e$ is positive by a linear margin. Otherwise (2) follows immediately. In particular $\\log Y_i=G+o(N)$ for every selected term. Take a countersequence and form ratios $V_i/V_1$ with any one term designated by subscript 1. They are powers of 2 times powers of 3 with real log $o(N)$. Pass to a subsequence so that for every fixed product of integral powers of these ratios its exponent pair stabilizes or escapes all bounded sets. The group generated by these sequences modulo eventually constant sequences is finitely generated torsion free, hence free abelian. Choose representative generators of a basis. For any fixed large integer $m$ let $B$ be the set of monomials in this basis with exponents between $-m$ and $m$. Let $I$ be an inner box obtained by deleting a fixed thickness, large enough that for each $w\\in I$, $wV_i/V_1$ lies in $B$ up to an eventually constant rational factor. Then $|B|/|I|\\to1$ as $m\\to\\infty$, also for rank zero where the two boxes are singletons. Each monomial has real log $o(N)$ and exponents $O_m(N)$.\n\nDistinct box monomials eventually avoid every fixed nontrivial rational linear relation. To see this, choose a shortest relation recurring infinitely often. Two terms would have fixed ratio. With more, retain all but the last term as coordinates. At each place including infinity replace one coordinate of largest local absolute value by the form giving the last term, stabilizing these choices. The product becomes the reciprocal of the projective height of the retained tuple, since each monomial has product one. Clearing denominators and common factors at 2 and 3 gives a primitive integral tuple of precisely that height, unbounded and tending to infinity because even one pair of retained terms has escaping exponent difference. The theorem with exponent $1/2$ contradicts minimality. This is the monomial argument also used in the earlier translated cut estimate.\n\nUse the coordinates $wY_1$ for $w\\in B$, extended by $wZ$ for $w\\in I$ when $Z\\ne0$. After the same rational subspace selection, take all the first family as part of a basis and extend by a subset of $r\\le |I|$ terms of the second. At infinity replace $|I|$ basis elements by the forms $wE$, $w\\in I$. These are fixed rational forms by construction and independent because $E\\ne0$ and the box monomials avoid fixed relations. The remaining forms can be chosen from the basis by linear algebra. At finite places keep the original basis.\n\nThe first family costs $|B|h$. Each replacement contributes at most $e-G+o(N)$ against a coordinate of the first family. For $Z\\ne0$, even if the second family's coordinates are cheaper to replace in real size, their total additional cost including their original finite and real contributions is at most\n$$\n r R(Z)+r\\max(0,G-\\log|Z|)\\le |I|(G-s(Z))+o(N),\n$$\nsince $\\log|Z|\\le G+o(N)$. For $Z=0$ the additional cost is zero. Consequently\n$$\n              -o(N)\\le |B|h+|I|(e-F)+o(N).\n$$\nTaking $m$ fixed sufficiently large contradicts any positive linear violation of (2). The bound on $k$ is fixed independently of $N$. The argument uses no independence assumption about the states.\n\n## 4. Implications and boundary cases\n\n* Let $L+\\log x_0=O(N)$ with terminal $x_L=2^{o(N)}$ and $\\max_{i<L} d_i=o(N)$. On this climb followed by a final drop, every nonzero bounded sparse sum as in (1), with $b_i=0$ and any $|z|\\le 2^{o(N)}$, has $s(Z)=o(N)$. It cannot vanish if any selected state has log at least $\\epsilon N$ for fixed $\\epsilon>0$. This includes every integer neighbor of every departure in that radius, of either parity. For arbitrary block positions, no zero sum modulo $2^g$ as above can occur at $g\\ge\\epsilon N$. In particular two distinct dates cannot have an equal binary block of that length anywhere in their expansions. This need not hold for two blocks within the same date.\n* The same assumption covers the earlier fixed-type and changing-type climbs with $\\log(x_i/x_0)=\\mu i+O(K)$, $K=o(Q)$, $\\log x_0=o(Q)$ and $x_Q=x_0$, **if integral**, at $N=Q$. It does not impose a new restriction on their large-denominator rational realizations. A return through many unmarked falls may have large $d_i$ and receives no such conclusion.\n* More generally suppose $B$ is a peak, $N=\\log B$, and there are $O(N)$ steps from the earliest selected point to an endpoint $x_L\\le B^\\rho$. If the top $g$ bits give a signed relation modulo $2^g$ with $z=0$, and each starting bit $b_i\\ge d_i-o(N)$, then (2) gives $g\\le\\rho N+o(N)$ independent of the number of terms for each fixed count. For example, on a cycle with a drop from the peak to at most $B^{1/4}$, take the last $\\lfloor N/(4\\log(3/2))\\rfloor$ odd steps up to the peak, endpoints included, provided this is shorter than one lap. Every departure there has $H_j\\ge3N/4-O(1)$ by the rise bound. For the leading $\\lfloor N/2\\rfloor$ bits one has $b_i\\ge d_i$ eventually. Even four distinct starts cannot have equal pair sums of those blocks modulo $2^g$. A separate fourfold endpoint charge in (1) would allow this. This window length fits on every sufficiently long integer cycle since $\\log M=o(Q)$ at its minimum and $N\\le\\log M+Q\\log(3/2)+O(1)$.\n* The coprimality qualification matters. Taking the two final departures with weights $3,-2^{a_{L-2}}$ gives identically $-1$ before adding $z=1$. The argument fails there because the corresponding two $Y$ terms cancel exactly. Nor can linear-size binary matches be forced by a pigeonhole count using only polynomially many starts and fixed support. No general upper bound on the width or exclusion of all cycles follows.\n\nThe comparison uses the previous bounded-list smooth-part argument (Blocks, analytic), the digit test on a single ternary endpoint residue (Summit, lead), and the previous row and signed-relation arguments (Multiplicity, control and local). Here the low-cost approximation at infinity comes from the future endpoint, and the digit blocks are drawn from different integer states. The arithmetic replay tests the exact identities and the loss of the 3-adic obstruction, independently of any asymptotic threshold.\n\n## 5. Two separate climbs required by any sparse relation\n\nHere is a consequence without a terminal drop hypothesis. Let a fixed bounded number of distinct odd states in a primitive positive integer cycle satisfy\n$$\n          \\sum_i c_i x_i+z=0,\\qquad Y=\\max_i x_i\\longrightarrow\\infty,\n$$\nwhere $c_i,z$ are integers with $3\\nmid c_i$ and $\\log(1+|z|)+\\max_i\\log|c_i|=o(\\log Y)$. There must be **at least two disjoint cyclic intervals** each containing at least\n$$\n            (1-o(1))\\log Y/\\beta,\\qquad \\beta=\\log(3/2),\n$$\nrises (division letters equal to one), ending at selected dates of height $Y^{1-o(1)}$. In particular, with $R_1$ the cycle's total rise count, $\\log Y\\le(\\beta/2+o(1))R_1$. This applies also to an approximate relation by absorbing a subpower discrepancy in $z$. The claim only concerns a relation that actually occurs. The previous forced relations near the minimum have growing support or may avoid the peak.\n\nTo see the basic real separation, consider terms from an interval of $O(N)$ steps as above with $N=\\log Y$, some selected log $N$, all intervening departure logs at least $\\epsilon N$ for fixed $\\epsilon>0$, and $b_i=0$. A sum of these terms cannot be cancelled by an integer discrepancy whose log is at most $(1-\\epsilon')N$ for fixed $\\epsilon'>0$. Indeed in the proof of (1) with $Z=0$ we are in the dependent case and can divide by $x_L$, so $h$ plays no role. For growing coefficients of sublinear log, absorb them into $V_i$ and $Y_i$ before basis selection. This adds only $o(N)$ to the total local cost for the scaled $V_i$ basis and the error bound in log units. The earliest-date valuation test at three is unchanged. For example, on any such high interval the largest absolute term dominates the magnitude of the signed sum up to a factor $2^{o(N)}$ in either direction.\n\nOn a supposed violating subsequence stabilize the normalized logs of selected states and keep only those tending to one. The discarded terms and $z$ have total size at most $2^{(1-\\epsilon')N}$ for some fixed $\\epsilon'>0$. A single kept state cannot be cancelled. Consider the gaps in cyclic time between consecutive kept states, with rise counts taken on the half-open gaps. If all but at most one gap have fewer than $(1-\\epsilon)N/\\beta$ rises for some fixed $\\epsilon>0$, cut at the one exception, or at any gap if there is none. On every remaining gap, each state has log at least $\\epsilon N-o(N)$ by $x_{j+1}+1\\le(3/2)(x_j+1)$ on rises and strict decrease on falls in a nontrivial cycle, working back from the right endpoint. Each fall therefore loses at least $(2-\\log 3)/2>0$ log units eventually. The total number of falls per remaining gap is $O(N)$ by endpoint comparison. There are boundedly many gaps, giving one interval to which the real separation applies, with the final selected state included as a departure. This is impossible. Applying the same argument to each putative fixed positive loss proves the stated uniform conclusion.\n\n## Replay\n\nRun `python3 check.py | diff -u check.json -` here with assertions enabled. On 127 short paths, 21,460 four-term cases and 321,900 subset checks, the endpoint products, translated errors and strict 3-adic obstruction pass. The 555 exact zeros are finite controls. For the nonunit boundary $3\\cdot121-4\\cdot91+1=0$ the two projected endpoint terms cancel exactly. No finite control gives an onset for the asymptotic statements.\n",
-      "lift.json": "{\n  \"example\": {\n    \"G_bits\": 203,\n    \"K\": 101,\n    \"P\": 10246,\n    \"Q\": 6464,\n    \"W_ceil\": 4,\n    \"classes\": 9,\n    \"generators\": 5,\n    \"labels\": \"00210221021220122011022102212012201200210221021220122011022102212012201200210221021220122011022102212\",\n    \"log2_q_lower\": 1995,\n    \"q_bits\": 10245,\n    \"types\": 3,\n    \"w\": 64\n  },\n  \"lift\": {\n    \"all_signed_shifts\": 500,\n    \"lift_edges\": 21972,\n    \"lists\": 3514,\n    \"lost_divisor\": 193,\n    \"one_shift_plus_original\": 2514\n  }\n}\n",
-      "lift.py": "\"\"\"Integral representative, shifted columns, and compressed generators. Python 3.11+.\"\"\"\nfrom math import gcd\nfrom fractions import Fraction as R\nfrom random import Random\nfrom itertools import product\nfrom collections import Counter\nimport json\nrng=Random(170214)\ndef val(n,p):\n    assert n\n    a=0\n    while n%p==0:n//=p;a+=1\n    return a\ndef v(n,p):return val(n.numerator,p)-val(n.denominator,p)\ndef check():\n    stats=Counter()\n    for _ in range(500):\n        K=rng.randint(2,9)\n        Q=rng.randint(K,5*K)\n        P=(3**Q).bit_length()+rng.randrange(6)\n        D=2**P-3**Q\n        L=[P*i//K for i in range(K+1)]\n        s=[Q*i//K for i in range(K+1)]\n        W=Q//K\n        def weight(i):return R(2**L[i],3**s[i+1])\n        F=[R(rng.randint(-6,6))*R(2)**rng.randint(-5,5)*R(3)**rng.randint(-4,4) for _ in range(K-1)]\n        if rng.randrange(2):F.append(R(rng.randint(-5,5)))\n        else:F.append(D*R(2)**rng.randint(-5,5)-sum(F))\n        if not any(F):continue\n        C=D//gcd(D,sum(F).numerator)\n        a=min(K*v(x,2)-j*P for j,x in enumerate(F) if x)\n        d=min(K*v(x,3)+j*Q for j,x in enumerate(F) if x)\n        for t in range(K+2):\n            B=list(F)\n            if t==K:B=[R(0)]*K\n            for j in (range(K) if t==K else [t] if t<K else []):\n                c=rng.choice([-1,1])*R(2**L[j],3**s[j])\n                for i,y in enumerate(F):\n                    B[(i+j)%K]+=y*c*(R(3**Q,2**P) if i+j>=K else 1)\n            if not any(B):continue\n            if t<K:stats['one_shift_plus_original']+=1\n            if t==K:stats['all_signed_shifts']+=1\n            A=a-K\n            assert all(K*v(y,2)-i*P>=A and K*v(y,3)+i*Q>=d for i,y in enumerate(B) if y)\n            C0=D//gcd(D,sum(B).numerator)\n            assert C%C0==0\n            stats['lost_divisor']+=int(C0!=C)\n            rows=[y*R(2)**(-(A//K)-L[i])*R(3)**(-(d//K)+s[i+1]-W) for i,y in enumerate(B)]\n            assert all(y.denominator==1 for y in rows)\n            for i,y in enumerate(B):\n                if not y:continue\n                bk=abs(y)**K * R(2)**(-A-P*i)*R(3)**(-d+Q*i)\n                assert bk<=abs(3*rows[i])**K and abs(rows[i])**K<=36**K*bk\n            first=R(3**Q,D)*sum(weight(i)*r for i,r in enumerate(rows))\n            assert first.denominator==C0\n            z=first*C0\n            for i,r in enumerate(rows):\n                z=(z*3**(s[i+1]-s[i])+C0*r)/2**(L[i+1]-L[i])\n                assert z.denominator==1\n                assert abs(z)*D<=6*K*C0*max(map(abs,rows))*2**P\n                stats['lift_edges']+=1\n            assert z==first*C0\n            stats['lists']+=1\n    return stats\n\ndef intercept(w):\n    a=c=0\n    for v in w:\n        c=3*c+2**a\n        a+=v\n    return c\ndef example():\n    k=101;w=64;Q=k*w;P=(3**Q).bit_length()\n    D=2**P-3**Q;v,s=divmod(P,k)\n    assert 0<D<3**Q and gcd(P,k)==1\n    A=[(3**(j+1)).bit_length()-(3**j).bit_length() for j in range(w)]\n    B=A.copy();B[0],B[1]=B[1],B[0]\n    E=A.copy();E[2],E[3]=E[3],E[2];E[-1]+=1\n    assert len(set(map(intercept,[A,B,E])))==3\n    labels=[2 if (i+1)*s//k-i*s//k else (i//2)%2 for i in range(k)]\n    for j in range(0,k-1,4):labels[j],labels[j+1]=labels[j+1],labels[j]\n    word=sum([[A,B,E][j] for j in labels],[])\n    G=2**v*3**w\n    start=intercept(word);q=D//gcd(D,start)\n    x=low=start;high=0;classes={}\n    for i,a in enumerate(word):\n        if i%w==0:\n            j=i//w\n            high=max(high,x)\n            pair=labels[j-1],labels[j]\n            residue=x*pow(D,-1,G)%G\n            assert classes.setdefault(pair,residue)==residue\n        low=min(low,x)\n        assert x%2==1 and (3*x+D)%2**a==0\n        x=(3*x+D)>>a\n    assert x==start and len(classes)==len(set(classes.values()))==9\n    for i,j in product(range(3),repeat=2):\n        assert (classes[i,0]+classes[0,j]-classes[0,0]-classes[i,j])%G==0\n    W=(high+low-1)//low\n    # In (5) use D directly and replace 2^(2δ) by 4, then raise to power six.\n    price=4*(w+36)*W\n    lower6=D**6*G**k//((1<<(6*P))*price**(6*k)*k**(3*k))\n    assert 1<lower6<=q**6\n    return dict(K=k,P=P,Q=Q,w=w,G_bits=G.bit_length(),W_ceil=W,types=3,classes=9,\n       generators=5,log2_q_lower=(lower6.bit_length()-1)//6,q_bits=q.bit_length(),labels=''.join(map(str,labels)))\nif __name__=='__main__':\n    assert __debug__\n    print(json.dumps(dict(lift=check(),example=example()),sort_keys=True,indent=2))\n\n",
+      "lift.json": "{\n  \"control\": {\n    \"affine\": [\n      0,\n      0,\n      1\n    ],\n    \"ordinary\": \"-4/5\"\n  },\n  \"example\": {\n    \"G_bits\": 203,\n    \"K\": 101,\n    \"P\": 10246,\n    \"Q\": 6464,\n    \"W_ceil\": 4,\n    \"classes\": 9,\n    \"generators\": 5,\n    \"labels\": \"00210221021220122011022102212012201200210221021220122011022102212012201200210221021220122011022102212\",\n    \"log2_q_lower\": 1995,\n    \"q_bits\": 10245,\n    \"types\": 3,\n    \"w\": 64\n  },\n  \"lift\": {\n    \"all_signed_shifts\": 500,\n    \"lift_edges\": 21972,\n    \"lists\": 3514,\n    \"lost_divisor\": 193,\n    \"one_shift_plus_original\": 2514\n  }\n}\n",
+      "lift.py": "\"\"\"Integral representative, shifted columns, and compressed generators. Python 3.11+.\"\"\"\nfrom math import gcd\nfrom fractions import Fraction as R\nfrom random import Random\nfrom itertools import product\nfrom collections import Counter\nimport json\nrng=Random(170214)\ndef val(n,p):\n    assert n\n    a=0\n    while n%p==0:n//=p;a+=1\n    return a\ndef v(n,p):return val(n.numerator,p)-val(n.denominator,p)\ndef check():\n    stats=Counter()\n    for _ in range(500):\n        K=rng.randint(2,9)\n        Q=rng.randint(K,5*K)\n        P=(3**Q).bit_length()+rng.randrange(6)\n        D=2**P-3**Q\n        L=[P*i//K for i in range(K+1)]\n        s=[Q*i//K for i in range(K+1)]\n        W=Q//K\n        def weight(i):return R(2**L[i],3**s[i+1])\n        F=[R(rng.randint(-6,6))*R(2)**rng.randint(-5,5)*R(3)**rng.randint(-4,4) for _ in range(K-1)]\n        if rng.randrange(2):F.append(R(rng.randint(-5,5)))\n        else:F.append(D*R(2)**rng.randint(-5,5)-sum(F))\n        if not any(F):continue\n        C=D//gcd(D,sum(F).numerator)\n        a=min(K*v(x,2)-j*P for j,x in enumerate(F) if x)\n        d=min(K*v(x,3)+j*Q for j,x in enumerate(F) if x)\n        for t in range(K+2):\n            B=list(F)\n            if t==K:B=[R(0)]*K\n            for j in (range(K) if t==K else [t] if t<K else []):\n                c=rng.choice([-1,1])*R(2**L[j],3**s[j])\n                for i,y in enumerate(F):\n                    B[(i+j)%K]+=y*c*(R(3**Q,2**P) if i+j>=K else 1)\n            if not any(B):continue\n            if t<K:stats['one_shift_plus_original']+=1\n            if t==K:stats['all_signed_shifts']+=1\n            A=a-K\n            assert all(K*v(y,2)-i*P>=A and K*v(y,3)+i*Q>=d for i,y in enumerate(B) if y)\n            C0=D//gcd(D,sum(B).numerator)\n            assert C%C0==0\n            stats['lost_divisor']+=int(C0!=C)\n            rows=[y*R(2)**(-(A//K)-L[i])*R(3)**(-(d//K)+s[i+1]-W) for i,y in enumerate(B)]\n            assert all(y.denominator==1 for y in rows)\n            for i,y in enumerate(B):\n                if not y:continue\n                bk=abs(y)**K * R(2)**(-A-P*i)*R(3)**(-d+Q*i)\n                assert bk<=abs(3*rows[i])**K and abs(rows[i])**K<=36**K*bk\n            first=R(3**Q,D)*sum(weight(i)*r for i,r in enumerate(rows))\n            assert first.denominator==C0\n            z=first*C0\n            for i,r in enumerate(rows):\n                z=(z*3**(s[i+1]-s[i])+C0*r)/2**(L[i+1]-L[i])\n                assert z.denominator==1\n                assert abs(z)*D<=6*K*C0*max(map(abs,rows))*2**P\n                stats['lift_edges']+=1\n            assert z==first*C0\n            stats['lists']+=1\n    return stats\n\ndef intercept(w):\n    a=c=0\n    for v in w:\n        c=3*c+2**a\n        a+=v\n    return c\ndef example():\n    k=101;w=64;Q=k*w;P=(3**Q).bit_length()\n    D=2**P-3**Q;v,s=divmod(P,k)\n    assert 0<D<3**Q and gcd(P,k)==1\n    A=[(3**(j+1)).bit_length()-(3**j).bit_length() for j in range(w)]\n    B=A.copy();B[0],B[1]=B[1],B[0]\n    E=A.copy();E[2],E[3]=E[3],E[2];E[-1]+=1\n    assert len(set(map(intercept,[A,B,E])))==3\n    labels=[2 if (i+1)*s//k-i*s//k else (i//2)%2 for i in range(k)]\n    for j in range(0,k-1,4):labels[j],labels[j+1]=labels[j+1],labels[j]\n    word=sum([[A,B,E][j] for j in labels],[])\n    G=2**v*3**w\n    start=intercept(word);q=D//gcd(D,start)\n    x=low=start;high=0;classes={}\n    for i,a in enumerate(word):\n        if i%w==0:\n            j=i//w\n            high=max(high,x)\n            pair=labels[j-1],labels[j]\n            residue=x*pow(D,-1,G)%G\n            assert classes.setdefault(pair,residue)==residue\n        low=min(low,x)\n        assert x%2==1 and (3*x+D)%2**a==0\n        x=(3*x+D)>>a\n    assert x==start and len(classes)==len(set(classes.values()))==9\n    for i,j in product(range(3),repeat=2):\n        assert (classes[i,0]+classes[0,j]-classes[0,0]-classes[i,j])%G==0\n    W=(high+low-1)//low\n    # In (5) use D directly and replace 2^(2δ) by 4, then raise to power six.\n    price=4*(w+36)*W\n    lower6=D**6*G**k//((1<<(6*P))*price**(6*k)*k**(3*k))\n    assert 1<lower6<=q**6\n    return dict(K=k,P=P,Q=Q,w=w,G_bits=G.bit_length(),W_ceil=W,types=3,classes=9,\n       generators=5,log2_q_lower=(lower6.bit_length()-1)//6,q_bits=q.bit_length(),labels=''.join(map(str,labels)))\ndef ordinary():\n    x=[R(a,5) for a in [37,29,23]]\n    letters=[2,2,1]\n    y=[(a-1)/2 for a in x]\n    def delta(v):return [(1<<a)*v[(i+1)%3]-3*v[i] for i,a in enumerate(letters)]\n    assert delta(x)==[1,1,1] and delta(y)==[0,0,1] and y[1]-y[0]==R(-4,5)\n    return dict(affine=list(map(int,delta(y))),ordinary=str(y[1]-y[0]))\nif __name__=='__main__':\n    assert __debug__\n    print(json.dumps(dict(lift=check(),example=example(),control=ordinary()),sort_keys=True,indent=2))\n\n",
       "low/check.json": "{\n  \"coprime\": 483,\n  \"edges\": 323664,\n  \"grid_minors\": 4436,\n  \"normalized_steps\": 30275,\n  \"shared\": 160,\n  \"words\": 970,\n  \"zero_edges\": 31968\n}\n",
       "low/check.py": "\"\"\"Exact controls for common carries. Python 3.11+, no packages.\"\"\"\nfrom fractions import Fraction as F\nfrom itertools import product\nfrom math import gcd\nfrom pathlib import Path\nimport json\n\ndef ln(x):\n    v=(x-1)/(x+1)\n    assert 0<v<1\n    a=2*sum(v**(2*i+1)/(2*i+1) for i in range(32))\n    return a,a+2*v**65/(65*(1-v*v))\n\ndef log2(x):\n    a,b=ln(x)\n    c,d=ln(F(2))\n    return a/d,b/c\n\ndef entropy(lam):\n    # H increases for lam > 1\n    a,b=log2(lam)\n    c,d=log2(1/(lam-1))\n    assert 1<lam<2\n    return lam*a+(lam-1)*c,lam*b+(lam-1)*d\n\nlo,hi=log2(F(3))\nl,h=F(15849625,10**7),F(158496251,10**8)\nassert l<F(15849625007,10**10)<lo<hi<F(15849625008,10**10)<h\nH=entropy(h)[1]\nassert H<F(1505644,10**6)\nassert 1-H/2>F(247,1000)\nassert l/H-F(55,100)>F(502,1000)\n\ndef full(rows):\n    a=[list(map(F,row)) for row in rows]\n    for i in range(len(a)):\n        j=next((k for k in range(i,len(a)) if a[k][i]),None)\n        if j is None:return False\n        a[i],a[j]=a[j],a[i]\n        for k in range(i+1,len(a)):\n            r=a[k][i]/a[i][i]\n            a[k]=[u-r*v for u,v in zip(a[k],a[i])]\n    return True\n\nans=dict(words=0,coprime=0,grid_minors=0,edges=0,zero_edges=0,shared=0,normalized_steps=0)\nfor Q in range(1,7):\n    for w in product((1,2,3),repeat=Q):\n        P=sum(w)\n        D=2**P-3**Q\n        if D<=0:continue\n        ans[\"words\"]+=1\n        H0=F(2**P,3**Q)\n        d=[P*j//Q for j in range(Q+1)]\n        x=[F(sum(3**(Q-1-j)*2**sum((w+w)[i:i+j])for j in range(Q)),D) for i in range(Q)]\n        Y=max(x)\n        rows=[]\n        for i in range(Q):\n            n=0\n            while 2**n*x[i]<Y*H0:n+=1\n            r=[]\n            for t in range(Q+1):\n                b=F(2)**(n+sum((w+w)[i:i+t])-d[t])\n                z=b*x[(i+t)%Q]\n                assert Y<=z<=4*H0**2*Y\n                if t:\n                    assert 2**(d[t]-d[t-1])*z==3*r[-1]+prev\n                    ans[\"normalized_steps\"]+=1\n                r.append(z)\n                prev=b\n            assert r[0]==r[-1]\n            rows.append(r[:-1])\n        if gcd(P,Q)==1:\n            ans[\"coprime\"]+=1\n            assert full(rows)\n            for s in range(1,Q+1):\n                if Q%s:continue\n                for a in range(s):\n                    assert full([r[::s] for r in rows[a::s]])\n                    ans[\"grid_minors\"]+=1\n\nfor w in [(1,2,2),(2,3,1,1),(3,2,3,2,1)]:\n    Q,P=len(w),sum(w)\n    D=2**P-3**Q\n    for z in product(range(-4,5),repeat=Q):\n        r=[2**v*z[(i+1)%Q]-3*z[i] for i,v in enumerate(w)]\n        A=gcd(*r)\n        if not A: continue\n        C=gcd(A,D)\n        if C>1:ans['shared']+=1\n        assert all(C*u%A==0 for u in z)\n        ans['edges']+=Q\n        if 0 in z:\n            assert all(u%A==0 for u in z)\n            for i,v in enumerate(w):\n                if z[i]==0 and r[i]:\n                    assert abs(r[i])>=A*2**v\n                    ans['zero_edges']+=1\nout=json.dumps(ans,indent=2,sort_keys=True)\nassert Path(__file__).with_name('check.json').read_text().strip()==out\nprint(out)\n",
       "low/proof.md": "# Small integer carries at every cut\n\nUse question Q-f9edbd6592705335affe7fe89f99c86f at c969fcb. This is the low-anchor test of carry/plan.json. Logs are binary, $\\lambda=\\log 3$, $T=\\log Q$, $H=\\lambda\\log\\lambda-(\\lambda-1)\\log(\\lambda-1)$. No verification floor is needed.\n\n## 1. One common signed family at a growing number of cuts\n\nLet $2^{a_i}x_{i+1}=3x_i+1$ be a primitive positive integer cycle of odd period $Q$, total $P$, minimum $M$ and maximum $B$. Write $A_i(t)=\\sum_{j<t}a_{i+j}$ starting at $j=0$, $D_t=\\lfloor tP/Q\\rfloor$, $\\delta=P-\\lambda Q$. Fix **any** cuts $0=t_0<\\cdots<t_k=Q$. Use $m$ distinct starts $i$ with $x_{i+t_j}\\le Y$ at all cuts, including zero. We allow larger states inside the gaps. Set\n$$\n u_i=\\lceil\\log(Y/x_i)+\\delta\\rceil,\\quad b_i(t)=2^{u_i+A_i(t)-D_t},\n \\quad U_i(t)=b_i(t)x_{i+t}.\n$$\nIndeed $u_i-\\log(Y/x_i)\\in[\\delta,\\delta+1)$, while $0\\le A_i(t)-\\lambda t-\\log(x_i/x_{i+t})\\le\\delta$ by the exact correction identity of multi/local/proof.md L1. Since $-\\delta\\le\\lambda t-D_t<1$ for $0\\le t\\le Q$, we get\n$$\n 0\\le \\log b_i(t)-\\log(Y/x_{i+t})\\le2+2\\delta.\n$$\nHence $U_i$ is integral at every cut and $U_i(Q)=U_i(0)$. At all dates $b_i(t)\\le F=4\\cdot 2^{2\\delta}Y/M$ and $U_i(t)\\le FM$. The common schedule gives\n$$\n 2^{D_{t+1}-D_t} U_i(t+1)=3U_i(t)+b_i(t).\n$$\n\nTake coefficients $c_i$ independently uniform in $\\{0,\\ldots,d-1\\}$, $d\\ge2$. The joint entropy of all the sampled sums $\\sum c_i U_i(t_j)$ is at most\n$$\n L=\\log(1+dmFM)+k\\big[\\log(dF\\sqrt m)+\\log(Q/k)+O(1)\\big].             \\tag{1}\n$$\nIndeed, condition on the preceding sampled sum across a gap $[s,t]$. Subtract that sum times $3^{t-s}2^{D_s-D_t}$. Each column in this difference is at most $2F(t-s)$ in absolute value by expanding the increments, since $3^{t-r}2^{D_r-D_t}\\le2$. Thus the **unconditional** difference variance is at most $4d^2mF^2(t-s)^2$. Given the preceding sum the difference lies in a fixed translate of the integers. Add independent uniform noise on $[-1/2,1/2]$. Conditional differential entropy equals the original conditional discrete entropy because the unit intervals are disjoint up to endpoints. Removing the conditioning and comparing to a Gaussian of the same variance gives an upper bound $\\frac12\\log(2\\pi e(4d^2mF^2(t-s)^2+1/12))$ by nonnegative relative entropy. Sum by the chain rule, then use concavity of log.\n\nA largest fiber has at least $d^m 2^{-L}$ elements. Differences from a fixed element span dimension at least $m-L/\\log d$ since a dimension-$r$ affine space injects into $r$ coordinates. Every difference $c$ has $|c_i|<d$ and\n$$\n z(t)=\\sum c_i U_i(t)=0\\quad\\text{at every cut},\\qquad\n \\sum_i c_i b_i(s)W_{i+s}(t-s)=0\n$$\nfor **every** pair of cuts $s<t$, where $W_{i+s}(t-s)$ denotes the intercept starting at $i+s$. This last assertion follows by iterating the common schedule. One may simultaneously ensure $|\\sum_i c_i b_i(t)|\\le 4d F\\sqrt{m\\ln(4Q)}$ at all dates for the difference vectors, at a loss of $o(1)$ bits in the entropy bound as $Q\\to\\infty$ for polynomial $Y,d$. In fact a random input deviates from its mean by at most half that amount at every date outside probability $2Q(4Q)^{-8}$ by the bounded-variable exponential bound and a union bound. Conditioning on success increases the entropy upper bound to at most $L/(1-2Q(4Q)^{-8})$. Here $M\\le Y$ and $\\delta=O(\\log Q)$ suffice for the loss estimate.\n\nTake all starts, $Y=B$, and $k\\le(H+o(1))Q/T$, including the actual greedy cuts of C-3bcad5437b415f4295be4a43bfd73d8e. For growing integer cycles $\\delta=o(1)$ by C-3da13a and determinism. With $B/M\\le Q^{\\rho+o(1)}$, the minimum estimate of L1 ensures polynomial $B$. For fixed $d$ the dimension is at least\n$$\n Q\\left(1-\\frac{H(1/2+\\rho)}{\\log d}-o(1)\\right).\n$$\nFor subpower width $d=2$ gives more than $.247Q$ independent signed vectors, with intermediate digit sums at most $Q^{1/2+o(1)}$. At any fixed polynomial width one may take $d=\\lceil T\\rceil$ for $Q-o(Q)$ independent vectors. Adding selected counts in $O(Q/T^3)$ label classes to the records costs $o(Q)$ bits. Compared with L5 these statements cover all cuts simultaneously but permit weights varying with the start, and they do not imply level-by-level cancellation.\n\nFor $\\gcd(P,Q)=1$ no nonzero vector has $z(t)=0$ for every $0\\le t<Q$. Extend $y_i=2^{A_0(i)}x_i$ by $y_{i+Q}=2^P y_i$. Then $2^{D_t}U_i(t)=2^{u_i-A_0(i)}y_{i+t}$. The first $Q$ successive windows of $y$ are independent since the shift on them has annihilating polynomial $X^Q-2^P$, irreducible by taking the norm of a root and using coprimality. Thus for every nonzero difference some gap has nonzero intermediate carries, even though its whole signed intercept vanishes. For a regular grid $Q=kw$ no nonzero difference can even be supported on a single residue class of starts modulo $w$. Use the same argument on that subsequence with $X^k-2^P$. No such injectivity is asserted for general gcd.\n\n## 2. A converse for polynomial integer carries\n\nHere no underlying path is required. Consider $h$ consecutive gaps with $h$ fixed. Let $w_j,V_j=O(T)$ be nonnegative integers. Write $s_j,L_j$ for their respective cumulative sums before gap $j$, starting from $s_0=L_0=0$. Let $z_0,\\ldots,z_h$ be **nonzero** signed integers bounded in magnitude by a fixed power of $Q$. Define\n$$\n r_j=2^{V_j}z_{j+1}-3^{w_j}z_j .\n$$\nThen, uniformly for these size hypotheses,\n$$\n \\lambda s_h\\le\n \\log|z_0z_h|+\\sum_{j:r_j\\ne0}\\big(\\log|r_j|-v_2(r_j)\\big)+o(T).       \\tag{2}\n$$\nThis includes normalized signed sums at adjacent anchors when the sums are nonzero integers of polynomial height and both the gap lengths and division totals are O($T$). Section 1 allows more general cuts.\n\nUse the fixed-list rank inequality (2) in blocks/theorem.md, derived there from [Schlickewei's integral Subspace Theorem as stated in Bilu, Theorem 2.3](https://arxiv.org/pdf/0907.2098#page=4). To recall the argument, for finitely many nonzero rationals of $O(T)$ bits with denominators supported on two and three, give each weight $v_3$ and cost $\\log|x|-v_2(x)-\\lambda v_3(x)$. On a contradicting subsequence stabilize order and all fixed rational linear relations by diagonal extraction. At a cut in weight let $r$ be the intersection dimension of the spans on either side, with spans taken over fixed rational coefficients modulo eventual equality. Then $\\lambda\\int r$ is at most total cost plus $o(T)$. Indeed take greedy bases in increasing and decreasing order of weight. The difference of their weight sums in descending minus ascending order is $\\int r$. Use the increasing basis at infinity and two, the decreasing one at three, clearing denominators by a common product of powers of two and three. These are fixed independent forms at each place. The vector avoids each fixed proper rational subspace eventually. Thus the log product of local absolute values is at least $-o(T)$, proving the bound since costs are nonnegative. Dimension one follows by the product formula.\n\nUse that argument on the telescoping list\n$$\n z_0,\\quad 2^{L_j}3^{-s_{j+1}}r_j\\quad(0\\le j<h,\\ r_j\\ne0),\n \\quad -2^{L_h}3^{-s_h}z_h.\n$$\nFor $0<u<s_h$ cut at weight $-u$. Outside intervals of total length at most $\\sum_{r_j\\ne0}v_3(r_j)+v_3(z_h)$, the list terms are on the same sides as if the residuals and last carry had ternary valuation zero. Indeed each weight has shifted right by exactly the corresponding valuation. For $s_j<u<s_{j+1}$ the terms above the ideal cut sum to $2^{L_j}3^{-s_j}z_j\\ne0$, and those below to its negative. Thus $r\\ge1$ on the retained cuts. The cost deductions at three pay for precisely the discarded interval lengths. Dropping additional nonpositive endpoint terms proves (2). The proof uses fixed dimension even when some residuals vanish, by passing to a fixed zero pattern. The uniform error is ineffective.\n\nFor any **fixed** finite set $S$ of primes including two and three one may also deduct $\\sum_{p\\in S\\setminus\\{2,3\\}}v_p(r_j)\\log p$ from each nonzero term on the right of (2). In the rank argument take the increasing basis at all additional places. The product bound is unchanged, with the costs reduced by these valuations, still nonnegative by the product formula. As before one can discard any endpoint savings.\n\nFor a cyclic sequence of $k\\to\\infty$ gaps with every $z_i\\ne0$ and the same bounds, average (2) over all cyclic windows of fixed size $h$ and **then** let $h\\to\\infty$. The two endpoint charges are $O(T/h)$ per gap. Consequently\n$$\n \\lambda\\sum w_j\\le\\sum_{r_j\\ne0}(\\log|r_j|-v_2(r_j))+o(kT).           \\tag{3}\n$$\nThis avoids any growth in the number of forms used in a single application. The same extra fixed-prime deductions hold in (3). An analogous estimate with $V_j$ on the left and $\\lambda v_3(r_j)$ deducted follows by reversing the sequence and interchanging two and three, measuring costs in binary units.\n\n## 3. What common modulus would be needed\n\nSuppose now that $k\\asymp Q/T$, $s_k=Q$, $L_k=P$, $D=2^P-3^Q>0$, and\n$$\n s_j=Qj/k+o(T),\\qquad L_j=Pj/k+o(T)\n$$\nuniformly, with $P=\\lambda Q+o(Q)$. These hold on the regular cuts and common schedule of §1, even if the original division counts are irregular. They also hold on the actual schedule at regular cuts under subpower width and $\\delta=o(1)$.\n\nTake any cyclic polynomial-size integer $z_j$, now permitting zeroes, with some $r_j\\ne0$. Factor the nonzero residuals $r_j=G\\,2^{f_j}3^{b_j}c_j$ as in multi/global/proof.md with nonnegative integral valuations, $c_j$ nonzero integral, $G$ a positive integer. Use phases $j$ and that proof's adjustment $h_j$ computed from $L_j,s_j,w_j,P,Q,k$. Put\n$$\n A=G2^{\\min f}3^{\\min b},\\qquad C=\\gcd(G,D),\\quad z'_j=Cz_j/A.\n$$\nEvery $z'_j$ is an integer because telescoping from each origin gives $A\\mid Dz_j$ and $D$ is prime to six. Also $|z'_j|\\le |z_j|$. The corresponding $r'_j$ satisfies\n$$\n \\log|r'_j|=\\log C+\\log|c_j h_j|+o(T)\n$$\nwhenever nonzero, by the two uniform schedule bounds. Indeed the minima in the adjustment differ from $\\min f$ and $\\min b-Q/k$ respectively by $o(T)$.\n\nLet $C_{S'}$ be the largest divisor of $C$ supported **outside** the fixed set $S$. For the case of all $z'_j\\ne0$, apply (3) with the extra fixed-prime deductions. Every $r'_j\\ne0$ is a multiple of $C$, so the average use of $\\log C$ can be reduced to at most $\\log C_{S'}$. If a carry is zero then $A$ itself divides every $z_i$. Indeed propagate divisibility by its odd part forward, by its power of two backward, starting at that zero. Hence the transition from zero to a nonzero carry requires $|r_j|/A\\ge 2^{V_j}$ and the same bound follows even with $C_{S'}$ replaced by one. Either way,\n$$\n \\boxed{\\quad \\log C_{S'}+\\max_{r_j\\ne0}\\log |c_j h_j|\\ge\\lambda Q/k-o(T).\\quad}       \\tag{4}\n$$\nFor $k=(H+o(1))Q/T$ the bound $\\max\\log |c_jh_j|\\le.55T$ would therefore require $C_{S'}\\ge Q^{\\lambda/H-.55-o(1)}>Q^{.502}$ eventually. Even an enormous common divisor composed of factors prime to $D$ cannot supply this saving. Nor can factors from finitely many fixed primes. This is only a necessary condition and gives no construction when $C$ is large. It does not cover arbitrary phases or superpolynomial carries. In particular, if a proposed proof derives contradictions by constructing small residuals *without* a common factor, (4) pinpoints the contradiction directly. For integer paths the §1 cancellation realizes the other possibility, zero at every cut. It alone cannot give a nonzero mode or rule out arbitrary integer cycles.\n\n**Larger discrepancies.** In (4) the two schedule errors can even be $O(T)$. Use $s_j^*=\\lfloor Qj/k\\rfloor$, $L_j^*=\\lfloor Pj/k\\rfloor$ and replace $z_j$ by\n$$\n z_j^*=2^{L_j-L_j^*+u}3^{s_j^*-s_j+v}z_j\n$$\nwith fixed-across-dates $u,v=O(T)$ large enough to keep both exponents nonnegative. This is still a cyclic polynomial-size integer vector. Its residuals for the starred schedule are\n$$\n r_j^*=2^{L_j-L_j^*+u}3^{s_{j+1}^*-s_{j+1}+v}r_j .\n$$\nAbsorb these powers into $f_j,b_j$. Both exponent lists defining $h_j$ have merely shifted by constants $u,v$, and $G,D$ are unchanged. Apply the previous result. This includes the actual division schedule of polynomial-width cycles sampled at $s_j=Qj/k+O(T)$ by the log correction identity.\n\n## 4. Replay and scope\n\nRun python3 check.py from this folder, with assertions enabled. Using the positive series for $\\ln x$ at $(x-1)/(x+1)$ with a geometric remainder gives $H<1.505644$ (the entropy function increases, by derivative $\\log(\\lambda/(\\lambda-1))$). An initial upper input 1.5849626 for $\\lambda$ lost the last digit of this auxiliary bound and triggered an assertion before enumeration. The replay uses 1.58496251 instead. It tests (i) common normalization, recurrence and wrap on 970 rational words of length through six over 1,2,3 with $2^P>3^Q$, including repetitions, covering 30,275 steps, (ii) exact rank for the 483 coprime words and 4,436 regular-grid minors, and (iii) divisibility on 323,664 edges using arbitrary small signed carries, including 31,968 transitions from zero to nonzero and 160 vectors with $\\gcd(A,D)>1$. The rational tests do not assert integrality of $U_i$ on those controls. No numerical test proves the limiting statements.\n",
@@ -9435,7 +9507,7 @@
       "proof.md": "# Maximal minors when Fourier coefficients vanish\n\nAll logs are binary. Use positive integers $K,P,Q$, $D=2^P-3^Q>0$, $\\lambda=\\log 3$, $\\delta=P-\\lambda Q$, $u=2^{\\delta/K}$ and $R=\\mathbb Z[1/6]$. The following lemma does not require the existence of a cycle.\n\n## 1. The nonzero minors\n\nLet $F=\\sum_{j=0}^{K-1}f_j Z^j\\ne0$ in $R[Z]$, $T=Z^K-u^{-K}$ and assume $D\\mid m F(1)$ in $R$, with $m$ a positive integer. Put\n$$\n A=\\gcd(T,F),\\quad H=T/A,\\quad J=F/A,\\quad t=\\deg H,\\quad\n D_H=2^{Pt/K}|H(1)|,\\quad h=\\gcd(m,D_H).\n$$\nUse monic factors. As in the previous round (C-b00ca7b), $A,H,J$ are over $R$ by Gauss's lemma. Each monic factor of degree $l$ has constant term of modulus $u^{-l}$ rational, so $Pl/K,Ql/K$ are integers. Its value at one scaled by $2^{Pl/K}$ is an integer because up to sign it is a rational product of algebraic integers $2^{P/K}-\\zeta 3^{Q/K}$ with $\\zeta^K=1$. Thus $D=D_A D_H$, both prime to six.\n\nUse any rational $a,d$ with $v_2(f_j)-Pj/K\\ge a$ and $v_3(f_j)+Qj/K\\ge d$ for all nonzero coefficients. Define\n$$\n b_j=2^{-a}3^{-d}u^{-j}f_j,\\qquad\n \\widehat b_\\zeta=\\sum_j b_j\\zeta^j,\\qquad\n E=\\sum_j|b_j|^2,\\quad S=\\{\\zeta:\\zeta^K=1,\\ \\widehat b_\\zeta\\ne0\\}.\n$$\nThe circulant $B=(b_{i-j\\bmod K})_{i,j=0}^{K-1}$ has rank $t=|S|$. Every nonzero minor of order $t$ has absolute value at least $D_H/h$. In fact it is an integer multiple of $D_H/h$ times $2^\\alpha 3^\\beta$ with $0\\le\\alpha,\\beta<1$.\n\n**Arithmetic proof.** In coefficient bases, multiplication by $F$ modulo $T$ factors into projection modulo $H$, multiplication by $J$ modulo $H$, then injection via multiplication by $A$ into the quotient by $T$. All three matrices are over $R$. Write $M$ for the composite. Every minor of order $t$ is a multiple of the middle determinant, because that matrix is exactly $t$ by $t$. Crucially,\n$$\n D_A D_H\\mid m A(1)J(1)\\quad\\Longrightarrow\\quad D_H/h\\mid J(1)\n$$\nin $R$, even for repeated primes in the two factors. Modulo $D_H/h$ evaluation at one is well defined since $H(1)$ vanishes. The row of ones annihilates the middle matrix modulo this integer. Adding the other rows to the first gives the determinant divisibility. This step uses no Fourier inversion in a finite ring.\n\nSet $U=\\mathrm{diag}(u^{-i})_{i=0}^{K-1}$. Then $B=2^{-a}3^{-d} U M U^{-1}$ by the wrap rule $Z^K=u^{-K}$. A minor on row and column sets $I,L$ of equal size $t$ is the corresponding minor of $M$ multiplied by\n$$\n 2^{-ta}3^{-td}u^{\\sum L-\\sum I}.\n$$\nAfter factoring off $D_H/h$, every nonzero scaled minor has the form $z 2^\\alpha 3^\\beta$ for integer $z$ and **nonnegative** rational exponents. Indeed, expand the determinant. All monomials have identical fractional parts of the two exponents by diagonal scaling. Each has nonnegative exponents by the coefficient hypotheses. Factoring these two common fractional parts leaves an integer, which is still divisible by $D_H/h$ since that number is prime to six. This proves the claimed size.\n\n## 2. A reversal of the rank loss\n\nA unitary Fourier matrix diagonalizes $B$. Each row restricted to $S$ has Euclidean norm $\\sqrt{t/K}$. By factoring through these $t$ columns and applying Hadamard twice, every maximal minor is bounded above by $(t/K)^t\\prod_{\\zeta\\in S}|\\widehat b_\\zeta|$. At least one is nonzero. Therefore\n$$\n \\boxed{\\quad (K/t)^t D_H/h\\ \\le\\ \\prod_{\\zeta\\in S}|\\widehat b_\\zeta|\\ \\le\\ (KE/t)^{t/2},\\qquad\n E\\ \\ge\\ (K/t)(D_H/h)^{2/t}. \\quad} \\tag{1}\n$$\nThe upper bound uses Parseval and the geometric mean inequality. The previous lower coefficient on $(D_H/m)^{2/t}$ was $t/K$. The improvement in the energy bound for the same divisor is $(K/t)^2$. Equality is possible including deficient rank. Take $K\\ge2,P=2K,Q=K$, $F=\\sum_{i=0}^{K-1}(4Z/3)^i$, $m=1,a=d=0$. Then $D\\mid F(1)$ in $R$, $b_j=1$, $t=1$, $D_H=1$, and $E=K$. These are algebraic tests. They do not represent a nontrivial primitive integer cycle.\n\nFor the Collatz substitution of C-b00ca7b take $m=qG$, where $q$ is the reduced common denominator and $G$ the extracted common factor. For any cyclic integer potentials and multiplier $L$ one can sharpen $m$ to $Gq/\\gcd(q,L)$ because one telescopes the states $L X_i-z_i$. Use the minima in that claim for $a,d$, or compute the two valuations after combining coefficients of the same phase. Formula (1) holds without any assumption on the phase assignment, the number of blocks, or the number of dead frequencies, provided $F\\ne0$.\n\n## 3. Consequences with and without a numerical floor\n\nWrite $g=\\gcd(K,P,Q),e=K/g$. The finite estimate C-8a842dc gives $\\log D_H\\ge tP/K-t\\Psi$, with $\\Psi=(2/e)\\log(1/(1-2^{-\\delta/(2g)}))$. For $s$ nonzero entries of $b$, (1) yields\n$$\n \\log\\max|b_j|\\ge P/K-\\tfrac12\\log s+\\tfrac12\\log(K/t)-\\Psi-(\\log h)/t. \\tag{2}\n$$\nOnly $h$, the common divisor with the **surviving** factor, enters the error. When $K\\asymp Q/\\log Q$ and $\\delta=O(\\log Q)$, C-7868892 gives $t\\ge e\\ge Q^{1/(1+4.116201)-o(1)}$ and $\\Psi=o(1)$ using the large-height logarithm estimate in C-2290ee6. Thus $\\log h=o(e)$ suffices for a vanishing final loss. In particular this covers $m$ polynomial or an arbitrary $m$ coprime to $D_H$. With $h\\le 2^{o(e)}$ and $K\\le(H_0+o(1))Q/\\log Q$, $H_0=\\lambda\\log\\lambda-(\\lambda-1)\\log(\\lambda-1)$, **some** grouped coefficient must have size at least\n$$\n Q^{\\lambda/H_0-1/2-o(1)}\\sqrt{K/t}.\n$$\nThe exponent exceeds $.5526$. This removes the nonsingularity requirement in the small-coefficient route for this class of extracted factors. The former allowance $\\log G=o(Q)$ alone does not control $(\\log h)/t$ for sublinear $t$. Formula (2) is the implication in this general case. A proof that the coefficients can all be made smaller on actual integer cycles is still missing, as is a treatment of finite exceptions.\n",
       "replan.py": "from pathlib import Path\nimport json\nfrom milfoil import agent\nm=json.loads(Path(__file__).with_name('plan.json').read_text())\nfor name,item in m['models'].items():\n    assert agent.run(item['request'])==item['response']\n    print(name,item['response']['result']['ranking'][0]['test'])\n",
       "replay": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\nfor f in check lift bitcheck high/check low/check spectral/check;do\n python3 -B \"$f.py\" | python3 -c 'import json,sys; v=json.load(sys.stdin); assert v==json.load(open(sys.argv[1])),sys.argv[1]' \"$f.json\"\n echo \"$f passed\"\ndone\nif test \"${1:-}\" = milfoil;then\n \"${PY:-python3}\" -B replan.py\n \"${PY:-python3}\" -B native.py\nfi\n",
-      "scale.md": "# Arbitrary real scales and simultaneous residue tests\n\nUse binary logs, the notation of proof.md and a primitive positive odd rational cycle whose common denominator is $q$ coprime to six. Start anywhere on it. Let $M$ be the global minimum. At odd times $p_i=\\lfloor iQ/K\\rfloor$, $2\\le K\\le Q$, sample $X_i=x_{p_i}$, with preceding division totals $A_i$. Write $B_*=\\max_i X_i$, $W=B_*/M$, $w=\\lceil Q/K\\rceil$ and\n$$\n E_i=\\sum_{j<p_i}\\log(1+1/(3x_j)),\\qquad A_i=\\lambda p_i+\\log(X_0/X_i)+E_i .\n$$\nThus $E_0=0,E_K=\\delta$. None of these definitions bound the heights between samples.\n\n## 1. Cyclic integer differences\n\nFor any nonzero list of integers $y_i$ with cyclic indices, put $r_i=2^{A_{i+1}-A_i} y_{i+1}-3^{p_{i+1}-p_i} y_i$. Use the coefficients $f_i=2^{A_i}3^{-p_{i+1}}r_i$ with phase $i$. They cannot all vanish as the homogeneous multiplier around one lap is $3^Q/2^P\\ne1$, and $F(1)=(2^P/3^Q-1)y_0$. With\n$$\n a=\\min_{i<K}(A_i-P i/K),\\qquad d=\\min_{i<K}(-p_{i+1}+Q i/K),\n \\qquad v_i=2^{A_i-P i/K}3^{-p_i+Qi/K} y_i\n$$\nwe have $v_K=v_0$ and $b_i=2^{-a}3^{-d}(u v_{i+1}-v_i)$. Here $a\\ge-\\lambda+\\log(X_0/B_*)-\\delta$ and $d\\ge-Q/K$. Applying (1) with $m=1$ gives\n$$\n \\sqrt{K/t}\\, 2^{-\\Psi}\\le 2^{-P/K}\\|b\\|_2\n \\le 3\\,2^\\delta (B_*/X_0)\\, \\|(u v_{i+1}-v_i)_i\\|_2. \\tag{3}\n$$\nThis formulation exposes a limitation of optimizing arbitrary integer potentials. For an integer cycle $q=1$ take a fixed $L$ and vary $z_i$ over all integers in $y_i=L X_i-z_i$. This gives the entire lattice of integer lists. Even without a cycle the first inequality for the difference matrix holds for every list of positive block lengths and division totals with $D>0$, using their prefixes to define $a,d$. A uniform improvement by a free choice of a nonzero integer list alone is impossible. A contradiction via the small coefficient route has to use additional consequences of the particular intercepts or of the integer orbit. A common factor prime to $D$ does not evade this limitation. If it divides every $r_i$, the determinant of the difference matrix has modulus $D$, so it also divides every $y_i$ by the adjugate formula.\n\n## 2. A continuous restriction\n\nFor any $s>0$ with $sB_*>1/2$, let $y_i$ be nearest integers to $sX_i$ (ties arbitrary). Define $\\|z\\|_{\\mathbb R/\\mathbb Z}$ as distance to an integer, and write\n$$\n R_s^2=\\sum_{i<K}(B_*/X_i)^2\\|sX_i\\|_{\\mathbb R/\\mathbb Z}^2,\\qquad\n T_*^2=\\sum_{i<K}(2^{E_{i+1}}-2^{E_i})^2.\n$$\nSince $v_i=X_0 2^{E_i-\\delta i/K} y_i/X_i$, subtract the main term $sX_i$ from every $y_i$ in (3) and apply the triangle inequality. This gives\n$$\n \\boxed{\\quad sB_* T_*+2^{1+\\delta}R_s\\ \\ge\\\n \\frac{\\sqrt{K/t}}{3\\cdot 2^{\\delta+\\Psi}}.\\quad} \\tag{4}\n$$\nIn particular $T_*\\le2^\\delta-1$ and $T_*\\le 2^\\delta w\\sqrt K/(3M)$ by integrating $2^v\\ln 2$ and using $\\ln(1+x)\\le x$. For an integer cycle, $K\\asymp Q/\\log Q$ gives $\\delta=o(1)$ by C-3da13ae and $\\Psi=o(1)$ by C-7868892. If $sB_*T_*=o(1)$, then $R_s\\ge1/6-o(1)$. No coprimality is needed. This is a joint lower bound on squared errors, with no assertion that a positive fraction of them are large. It is also valid under the stated scale and error hypotheses on rational controls. In particular it cannot by itself separate them from integer cycles.\n\n## 3. Arithmetic of the residue list\n\nTake an integer $G\\ge2$ prime to $q$. Suppose the sampled residues modulo $G$ are represented as integer linear combinations of $r$ generators, coefficient absolute sum at most $C\\ge1$ per sample, with identical presentations for equal residues. Assume some residue repeats. Let $V=\\lfloor G^{1/(r+1)}\\rfloor$. Apply the box argument of C-6defdb5 to the $r$ generators, using $V^r+1$ multiples and $V$ bins per coordinate. There are an integer $1\\le L\\le G^{r/(r+1)}$ and integer representatives $z_i\\equiv L X_i\\bmod G$ constant on equal residues such that $|z_i|\\le2C G^{r/(r+1)}$. This includes $V=1$.\n\nTake $y_i=(L X_i-z_i)/G$. A repeated residue and distinct states force at least one $y_i\\ne0$. All differences $r_i$ in section 1 are integers by the affine block equation with integral intercept. Also $F(1)=(2^P/3^Q-1)y_0$, so one can use $m=q/\\gcd(q,L)$ in (1). Indeed $q y_i$ is integral by definition of congruence and the remaining denominator divides $q/\\gcd(q,L)$ since $G$ is prime to $q$. In particular **no factor of $G$ is paid**. Use $h=\\gcd(m,D_H)$. The estimate in (4) applies with $s=L/G$, errors bounded by $2C G^{-1/(r+1)}$ instead of nearest-integer errors, and with an additional factor $h^{-1/t}$ on the right. No lower bound on $sB_*$ is needed now as the $y_i$ are not all zero. Hence\n$$\n \\boxed{\\quad\\frac{\\log G}{r+1}\\le\\log((w+12C) W)+2\\delta+\\tfrac12\\log t+\\Psi+\\frac{\\log h}{t}.\\quad} \\tag{5}\n$$\nIn deriving this expression use the second bound on $T_*$ and $\\sum (B_*/X_i)^2\\le K W^2$. With $J<K$ occupied classes take $r=J,C=1$. On integer cycles with $K\\asymp Q/\\log Q$ this gives\n$$\n \\frac{\\log G}{J+1}\\le\\log W+\\tfrac12\\log K+O(\\log\\log Q).\n$$\nThere is **no size cap on $G$** and no loss from $\\gcd(K,P,Q)$. In contrast C-e01929d allowed polynomial $G$ and a term $\\frac12\\log(Kg)$. When $G$ is so large that no residue repeats, the hypothesis fails. A single generator with enormous coefficients does not improve the bound.\n\n## 4. Two-sided compression\n\nLet $Q=Kw$, with $R$ different types of length-$w$ blocks including their last letters. Put $G=2^{\\min V_i}3^w$ using block division totals $V_i$. Each sampled residue has an incoming type $a$ and outgoing type $b$. It is a function of $a$ alone modulo $3^w$ and of $b$ alone modulo $2^{\\min V_i}$ by invertibility of the other prime. The Chinese remainder theorem assigns a value $c_{ab}$ even to unused pairs, and\n$$\n c_{ab}=c_{a1}+c_{1b}-c_{11}\\pmod G .\n$$\nUse a fixed pair for each occupied residue. This costs $r\\le 2R-1$, $C=3$. More generally a spanning forest on the bipartite graph of occupied pairs gives $r$ equal to the vertex count minus the component count by alternating sums along paths, with $C$ at most the longest path length (or one). The representations need only apply to one pair for each residue.\n\nTake $w\\asymp\\log K$, $w\\ge(1-o(1))\\log K$, $V_i=\\lambda w+o(w)$ uniformly, $W=K^{o(1)}$, $\\delta=O(1)$. With at most **three** types there are at most nine pairs and eventually a repeated residue. Then (5) gives\n$$\n \\log q\\ \\ge\\ (\\lambda/3-1/2-o(1))\\,t w\n \\ \\ge\\ (.0283-o(1))\\, Q/g .\n$$\nFor $g=1$ this gives the previous five-pair leading coefficient for up to nine pairs coming from three types. For $g>1$ it still gives a growing lower bound at least on the scale $Q^{1/(1+4.116201)-o(1)}$ using C-7868892. For two types the coefficient improves to $\\lambda/2-1/2>.29248$. The assumptions do not force a bounded type count. For **integer exclusion alone** with this small sampled width, any fixed type count is already impossible by a simpler argument. The minimum satisfies $M\\ll Q^{5.117}$ by C-f11233f's logarithm input. A fixed sufficiently large number of consecutive types specifies a sample modulo a power of two greater than $B_*$ by the forward equation. Only constantly many such strings exist, contrary to distinctness at $K$ samples. This last argument does not give the quantitative large denominator of (5).\n",
+      "scale.md": "# Arbitrary real scales and simultaneous residue tests\n\nUse binary logs, the notation of proof.md and a primitive positive odd rational cycle whose common denominator is $q$ coprime to six. Start anywhere on it. Let $M$ be the global minimum. At odd times $p_i=\\lfloor iQ/K\\rfloor$, $2\\le K\\le Q$, sample $X_i=x_{p_i}$, with preceding division totals $A_i$. Write $B_*=\\max_i X_i$, $W=B_*/M$, $w=\\lceil Q/K\\rceil$ and\n$$\n E_i=\\sum_{j<p_i}\\log(1+1/(3x_j)),\\qquad A_i=\\lambda p_i+\\log(X_0/X_i)+E_i .\n$$\nThus $E_0=0,E_K=\\delta$. None of these definitions bound the heights between samples.\n\n## 1. Cyclic integer differences\n\nFor any nonzero list of integers $y_i$ with cyclic indices, put $r_i=2^{A_{i+1}-A_i} y_{i+1}-3^{p_{i+1}-p_i} y_i$. Use the coefficients $f_i=2^{A_i}3^{-p_{i+1}}r_i$ with phase $i$. They cannot all vanish as the homogeneous multiplier around one lap is $3^Q/2^P\\ne1$, and $F(1)=(2^P/3^Q-1)y_0$. With\n$$\n a=\\min_{i<K}(A_i-P i/K),\\qquad d=\\min_{i<K}(-p_{i+1}+Q i/K),\n \\qquad v_i=2^{A_i-P i/K}3^{-p_i+Qi/K} y_i\n$$\nwe have $v_K=v_0$ and $b_i=2^{-a}3^{-d}(u v_{i+1}-v_i)$. Here $a\\ge-\\lambda+\\log(X_0/B_*)-\\delta$ and $d\\ge-Q/K$. Applying (1) with $m=1$ gives\n$$\n \\sqrt{K/t}\\, 2^{-\\Psi}\\le 2^{-P/K}\\|b\\|_2\n \\le 3\\,2^\\delta (B_*/X_0)\\, \\|(u v_{i+1}-v_i)_i\\|_2. \\tag{3}\n$$\nThis formulation exposes a limitation of optimizing arbitrary integer potentials. For an integer cycle $q=1$ take a fixed $L$ and vary $z_i$ over all integers in $y_i=L X_i-z_i$. This gives the entire lattice of integer lists. Even without a cycle the first inequality for the difference matrix holds for every list of positive block lengths and division totals with $D>0$, using their prefixes to define $a,d$. A uniform improvement by a free choice of a nonzero integer list alone is impossible. A contradiction via the small coefficient route has to use additional consequences of the particular intercepts or of the integer orbit. A common factor prime to $D$ does not evade this limitation. If it divides every $r_i$, the determinant of the difference matrix has modulus $D$, so it also divides every $y_i$ by the adjugate formula.\n\n## 2. A continuous restriction\n\nFor any $s>0$ with $sB_*>1/2$, let $y_i$ be nearest integers to $sX_i$ (ties arbitrary). Define $\\|z\\|_{\\mathbb R/\\mathbb Z}$ as distance to an integer, and write\n$$\n R_s^2=\\sum_{i<K}(B_*/X_i)^2\\|sX_i\\|_{\\mathbb R/\\mathbb Z}^2,\\qquad\n T_*^2=\\sum_{i<K}(2^{E_{i+1}}-2^{E_i})^2.\n$$\nSince $v_i=X_0 2^{E_i-\\delta i/K} y_i/X_i$, subtract the main term $sX_i$ from every $y_i$ in (3) and apply the triangle inequality. This gives\n$$\n \\boxed{\\quad sB_* T_*+2^{1+\\delta}R_s\\ \\ge\\\n \\frac{\\sqrt{K/t}}{3\\cdot 2^{\\delta+\\Psi}}.\\quad} \\tag{4}\n$$\nIn particular $T_*\\le2^\\delta-1$ and $T_*\\le 2^\\delta w\\sqrt K/(3M)$ by integrating $2^v\\ln 2$ and using $\\ln(1+x)\\le x$. For an integer cycle, $K\\asymp Q/\\log Q$ gives $\\delta=o(1)$ by C-3da13ae and $\\Psi=o(1)$ by C-7868892. If $sB_*T_*=o(1)$, then $R_s\\ge1/6-o(1)$. No coprimality is needed. This is a joint lower bound on squared errors, with no assertion that a positive fraction of them are large. It is also valid under the stated scale and error hypotheses on rational controls. In particular it cannot by itself separate them from integer cycles.\n\n## 3. Arithmetic of the residue list\n\nTake an integer $G\\ge2$ prime to $q$. Suppose the sampled residues modulo $G$ are represented as integer linear combinations of $r$ generators, coefficient absolute sum at most $C\\ge1$ per sample, with identical presentations for equal residues. Assume some residue repeats. Let $V=\\lfloor G^{1/(r+1)}\\rfloor$. Apply the box argument of C-6defdb5 to the $r$ generators, using $V^r+1$ multiples and $V$ bins per coordinate. There are an integer $1\\le L\\le G^{r/(r+1)}$ and integer representatives $z_i\\equiv L X_i\\bmod G$ constant on equal residues such that $|z_i|\\le2C G^{r/(r+1)}$. This includes $V=1$.\n\nTake $y_i=(L X_i-z_i)/G$. A repeated residue and distinct states force at least one $y_i\\ne0$. The cyclic affine differences $r_i$ defined in section 1 are integers by the block equation with integral intercept. Ordinary subtraction can fail. The rational cycle with letters $(2,2,1)$ and states $(37,29,23)/5$ has one class modulo two. With $K=3,G=2,L=1,z_i=1$ the list $y=(16,12,9)/5$ gives $y_1-y_0=-4/5$ while the affine differences are $(0,0,1)$. Also $F(1)=(2^P/3^Q-1)y_0$, so one can use $m=q/\\gcd(q,L)$ in (1). Indeed $q y_i$ is integral by definition of congruence and the remaining denominator divides $q/\\gcd(q,L)$ since $G$ is prime to $q$. In particular **no factor of $G$ is paid**. Use $h=\\gcd(m,D_H)$. The estimate in (4) applies with $s=L/G$, errors bounded by $2C G^{-1/(r+1)}$ instead of nearest-integer errors, and with an additional factor $h^{-1/t}$ on the right. No lower bound on $sB_*$ is needed now as the $y_i$ are not all zero. Hence\n$$\n \\boxed{\\quad\\frac{\\log G}{r+1}\\le\\log((w+12C) W)+2\\delta+\\tfrac12\\log t+\\Psi+\\frac{\\log h}{t}.\\quad} \\tag{5}\n$$\nIn deriving this expression use the second bound on $T_*$ and $\\sum (B_*/X_i)^2\\le K W^2$. With $J<K$ occupied classes take $r=J,C=1$. On integer cycles with $K\\asymp Q/\\log Q$ this gives\n$$\n \\frac{\\log G}{J+1}\\le\\log W+\\tfrac12\\log K+O(\\log\\log Q).\n$$\nThere is **no size cap on $G$** and no loss from $\\gcd(K,P,Q)$. In contrast C-e01929d allowed polynomial $G$ and a term $\\frac12\\log(Kg)$. When $G$ is so large that no residue repeats, the hypothesis fails. A single generator with enormous coefficients does not improve the bound.\n\n## 4. Two-sided compression\n\nLet $Q=Kw$, with $R$ different types of length-$w$ blocks including their last letters. Put $G=2^{\\min V_i}3^w$ using block division totals $V_i$. Each sampled residue has an incoming type $a$ and outgoing type $b$. It is a function of $a$ alone modulo $3^w$ and of $b$ alone modulo $2^{\\min V_i}$ by invertibility of the other prime. The Chinese remainder theorem assigns a value $c_{ab}$ even to unused pairs, and\n$$\n c_{ab}=c_{a1}+c_{1b}-c_{11}\\pmod G .\n$$\nUse a fixed pair for each occupied residue. This costs $r\\le 2R-1$, $C=3$. More generally a spanning forest on the bipartite graph of occupied pairs gives $r$ equal to the vertex count minus the component count by alternating sums along paths, with $C$ at most the longest path length (or one). The representations need only apply to one pair for each residue.\n\nTake $w\\asymp\\log K$, $w\\ge(1-o(1))\\log K$, $V_i=\\lambda w+o(w)$ uniformly, $W=K^{o(1)}$, $\\delta=O(1)$. With at most **three** types there are at most nine pairs and eventually a repeated residue. Then (5) gives\n$$\n \\log q\\ \\ge\\ (\\lambda/3-1/2-o(1))\\,t w\n \\ \\ge\\ (.0283-o(1))\\, Q/g .\n$$\nFor $g=1$ this gives the previous five-pair leading coefficient for up to nine pairs coming from three types. For $g>1$ it still gives a growing lower bound at least on the scale $Q^{1/(1+4.116201)-o(1)}$ using C-7868892. For two types the coefficient improves to $\\lambda/2-1/2>.29248$. The assumptions do not force a bounded type count. For **integer exclusion alone** with this small sampled width, any fixed type count is already impossible by a simpler argument. The minimum satisfies $M\\ll Q^{5.117}$ by C-f11233f's logarithm input. A fixed sufficiently large number of consecutive types specifies a sample modulo a power of two greater than $B_*$ by the forward equation. Only constantly many such strings exist, contrary to distinctness at $K$ samples. This last argument does not give the quantitative large denominator of (5).\n",
       "spectral/check.json": "{\n  \"K\": 101,\n  \"P\": 22412,\n  \"Q\": 14140,\n  \"bits_accuracy\": 28,\n  \"denominator_bits\": 22408,\n  \"floor_log2_lower_bound\": 2350,\n  \"gcd_intercepts\": 1,\n  \"intercepts\": 101,\n  \"last_letter_range\": [\n    31,\n    39\n  ],\n  \"w\": 140\n}\n",
       "spectral/check.py": "\"\"\"Spectral control. Run from an extraction with Python 3 and assertions enabled.\"\"\"\nfrom math import gcd\nfrom fractions import Fraction as R\nfrom pathlib import Path\nimport json\n\ndef C(word):\n    s=t=0\n    for a in word:\n        s=3*s+(1<<t)\n        t+=a\n    return s\n\ndef nthfloor(n,k):\n    lo,hi=0,1<<((n.bit_length()+k-1)//k)\n    while hi>lo+1:\n        m=(lo+hi)//2\n        if m**k<=n:lo=m\n        else:hi=m\n    assert lo**k<=n<(lo+1)**k\n    return lo\n\ndef test():\n    k=101\n    w=140\n    Q=w*k\n    P=(3**Q).bit_length()\n    D=(1<<P)-3**Q\n    assert 0<D<3**Q and gcd(P,k)==1\n    m=48\n    b=28\n    failed_30=False\n    prec=64\n    F=100\n    W=[]\n    Y=[]\n    H=[]\n    for i in range(k):\n        t=[(3**j).bit_length()-1 for j in range(m+1)]\n        a=[t[j+1]-t[j] for j in range(m)]\n        for j in range(0,m,2):\n            if (i*37+93*j+i*j)%107 < 52:a[j],a[j+1]=a[j+1],a[j]\n        r=i*P%k\n        c=R(F*nthfloor(1<<(prec*k+r),k),1<<prec)\n        u=(c*3**m-C(a))/(1<<sum(a))\n        while len(a)<w-1:\n            v=3*u-1\n            g=(v.numerator//v.denominator).bit_length()-1\n            assert g>=1\n            u=v/(1<<g)\n            assert 1<=u<2\n            a.append(g)\n        a.append((i+1)*P//k-i*P//k-sum(a))\n        assert min(a)>0\n        e=c-R(C(a),3**w)\n        if e>=R(1,1<<30):failed_30=True\n        assert 0<e and e+R(F,1<<prec)<R(1,1<<b)\n        Y.append(C(a))\n        H.append(a[-1])\n        W.extend(a)\n    assert failed_30\n    assert len(set(Y))==k and gcd(*Y)==1 and len(W)==Q and sum(W)==P\n    assert gcd(Q,P)==4 and W[:Q//2]!=W[Q//2:]\n    q=D//gcd(C(W),D)\n    # Product upper bound for raw intercepts projected off the constant mode.\n    rhs=R(2*F*k)*R(k*k,(k-1)*(1<<(2*b-2)))**((k-1)//2)\n    lb=R(D,1<<P)/rhs\n    assert 1<lb<=q\n    floor=(lb.numerator//lb.denominator).bit_length()-1\n    # Raw Parseval lower estimate already too expensive.\n    assert (k*3**(2*w-2))**k>D*D\n    # Upper bounds for saving the rotations.\n    assert 3**1586 < 2**(1586+929)\n    assert 10**1000*9**100 < 9**1000*2**470\n    assert 9**1000 < 8**1000*2**170\n    assert 940*1586 < 1500*1000\n    return dict(K=k,w=w,P=P,Q=Q,bits_accuracy=b,intercepts=len(set(Y)),\n        gcd_intercepts=gcd(*Y),last_letter_range=[min(H),max(H)],\n        floor_log2_lower_bound=floor,denominator_bits=q.bit_length())\n\nif __name__==\"__main__\":\n    result=test()\n    print(json.dumps(result,indent=2,sort_keys=True))\n    assert result==json.loads(Path(__file__).with_name('check.json').read_text())\n\n",
       "spectral/proof.md": "# Spectral dispersion and a large family detected by separating the mean\n\nAll logarithms are binary unless marked. This is the spectral part of the cyclic carry test selected by the skeptical Milfoil schedule at c969fcb. We use the notation and the minor inequality (1) of carry/proof.md. The family below needs only the earlier full-rank determinant C-3066408. No verification floor is used.\n\n## 1. Removing arbitrary frequencies\n\nPut $v_i=2^{-P/K} b_i$, $R=\\sum |v_i|$, and $S$ the $t$ nonzero discrete Fourier modes. Let $U$ be any vector supported in frequency on at most $r<t$ of those modes and any number outside them. Then\n$$\n \\boxed{\\quad \\|v-U\\|_2^2\\ \\ge\n \\frac{t-r}{K}\\left[\n \\frac{(K/t)^t\\,2^{-Pt/K}D_H}{h R^r}\n \\right]^{2/(t-r)} . \\quad} \\tag{S}\n$$\nIndeed, discard exactly $r$ retained modes including every retained mode used by $U$. Each costs at most $R$ in the product. The sum of squares over the remaining modes is at most $K\\|v-U\\|_2^2$ by Parseval. Apply the geometric mean inequality there. The estimate applies simultaneously to every choice of frequencies, even if selected after observing the word.\n\nHere is an exact observable on a hypothetical primitive positive integer cycle. Use $K\\asymp Q/\\log Q$ and odd dates $p_i=\\lfloor iQ/K\\rfloor$ from any origin. Write $X_i=x_{p_i}$, $A_i$ the preceding division count, $W=\\max_i X_i/M$ for minimum $M$ on the whole cycle and\n$$\n E_i=\\sum_{0\\le j<p_i}\\log(1+1/(3x_j)),\\qquad a=\\min_i(A_i-Pi/K).\n$$\nTake the raw block intercepts with phases $i$, no potentials, $G=1$ and $d=\\min_i(-p_{i+1}+Qi/K)=-Q/K$. Then\n$$\n v_i=2^{-a-\\delta(i+1)/K}X_0(2^{E_{i+1}}-2^{E_i}).\n$$\nThis follows by subtracting consecutive instances of $2^{A_i}3^{-p_i}X_i=X_0 2^{E_i}$. It is exact, with no omission of the weight corrections. We have $2^{-a}X_0\\le3 M W 2^\\delta$ by the floor error, and $2^{E_{i+1}}-2^{E_i}\\le 2^\\delta\\lceil Q/K\\rceil/(3M)$ by integrating the derivative. Thus $R\\le K W2^{2\\delta}\\lceil Q/K\\rceil$.\n\nIf the sampled width $W$ is polynomial in $Q$ then for **every** $r=o(t/\\log Q)$,\n$$\n \\|v-U\\|_2^2\\ge (1-o(1)) K/t.\n$$\nIndeed $h=1$, $\\delta=O(\\log Q)$ by distinctness, $\\log R=O(\\log Q)$ by the preceding estimate and (S) with $r=0$ for the lower side. Here we use C-7868892, which gives $t\\ge Q^{1/5.116201-o(1)}$ and $\\log D_H\\ge Pt/K-o(t)$ via the recorded logarithm premise C-2290ee6. Thus one may always remove $\\lfloor Q^{.19}\\rfloor$ modes at polynomial sampled width. For full rank the bound permits $o(K/\\log Q)$ modes. With arbitrary widths (S) itself still applies. These estimates give a lower bound on variation, with no argument so far forcing a smaller upper bound in general.\n\n## 2. A high-entropy family where projecting out just the mean suffices\n\nLet $\\lambda=\\log 3$ and $H=\\lambda\\log\\lambda-(\\lambda-1)\\log(\\lambda-1)$. For every sufficiently small fixed $\\epsilon>0$ there is a fixed $B>0$ and there are infinitely many pairs $P,Q$ with $Q=Kw$, $w\\sim B\\log K$, $0<\\delta=P-\\lambda Q=o(1)$ and $\\gcd(P,K)=1$, admitting at least\n$$\n 2^{(H-\\epsilon)Q}\n$$\nprimitive positive rational odd cycles up to rotation with the following simultaneous properties.\n\n* The $K$ consecutive blocks of length $w$ have **all distinct** intercepts with gcd one. Their common reduced state denominator satisfies $\\log q\\ge(1/B-o(1))Q$ by removing only the mean from (S).\n* The states have polynomial real heights. At least $(1-\\epsilon)Q$ odd departures lie within a fixed factor of the minimum. The factor may depend on $\\epsilon$.\n* Every nonzero odd-word shift changes more than 10 percent of the division letters. Every nonzero shortcut shift changes more than 9 percent of the parity bits.\n\nUnmodified Parseval on these blocks cannot detect the obstruction because each intercept is at least $3^{w-1}$, as in C-f67c96f. The gcd and distinctness conditions remove a possible common intercept explanation. The claim makes no assertion about every other filter or about a full-density sample of words.\n\n### Periods\n\nTake $w$ tending to infinity and $N=\\lfloor 2^{w/B}\\rfloor$. By pigeonholing the fractional parts of multiples of $\\lambda w$ and reducing the fraction, take coprime $a_0,b_0$ with $1\\le b_0\\le\\lfloor N/2\\rfloor$ and $|a_0-b_0\\lambda w|\\le 2/N$ (use the shortest circular gap among $\\lfloor N/2\\rfloor+1$ points). The recorded C-2290ee6 gives $b_0\\gg N^{1/4.116201}/w$. Solve $P b_0-K a_0=5$ with $K\\in[N,2N]$. There are at least two consecutive solutions in this interval, differing by $(a_0,b_0)$ in $(P,K)$. At most one has both entries divisible by five, and the gcd divides five. Use a coprime one. Then $1/b_0\\le\\delta\\le9/b_0$.\n\n### Steering the intercept after a free prefix\n\nPrescribe $A_i=\\lfloor iP/K\\rfloor$ at the cuts and put $r_i=iP\\bmod K$, $V_i=A_{i+1}-A_i$. These ranks are distinct. For a positive letter list $a_1,\\dots,a_n$ define\n$$\n f(a_1,\\ldots,a_n)=C(a_1,\\ldots,a_n)/3^n\n =\\sum_{j=0}^{n-1}2^{a_1+\\cdots+a_j}3^{-j-1}.\n$$\nThus $f(uv)=f(u)+(2^{\\sum u}/3^{|u|}) f(v)$ and $f(a\\,v)=(1+2^a f(v))/3$ for a single letter $a$.\n\nSet $L=\\lceil 8\\log K\\rceil+6$, and choose a large fixed integer $m$ and a free prefix of length $n=m\\lfloor(w-L)/m\\rfloor$ independently in each block. Chunk $j$ of this prefix has $m$ letters of total $\\lfloor j\\lambda m\\rfloor-\\lfloor(j-1)\\lambda m\\rfloor$, with any positive composition allowed. At each position the cumulative discrepancy from $\\lambda$ times length is bounded by $2m+2$ in absolute value. The prefix multiplier $d_0=2^{\\lfloor n\\lambda\\rfloor}/3^n$ lies in $[1/2,1]$ and $f(\\mathrm{prefix})\\le w2^{2m+2}$.\n\nFix $F=2^{2m+4}$ and target $T_i=Fw\\,2^{r_i/K}$. For the suffix start with\n$$\n y=(T_i-f(\\mathrm{prefix}))/d_0,\\quad 1<y\\le4Fw .\n$$\nFirst spend a short segment to reduce $y$ to bounded size while keeping every partial multiplier bounded. Choose a fixed positive integer $g$ with $D_0=2^g/3>48FB$ and start this segment with letter $g$. Follow it by letters with cumulative totals $\\lfloor j\\lambda\\rfloor$ at dates $j$ after $g$. A prefix $V$ of the segment beginning with $g$ has multiplier $d_V$ in $[D_0/2,D_0]$. Stop as soon as $y-f(V)\\le 3D_0$. This takes at most $1+\\lceil\\log K\\rceil$ letters for large $K$, since each additional letter adds at least $D_0/6$ to $f(V)$ and $w\\le 2B\\log K$. The last decrement is at most $D_0/3$ and the initial target grows with $w$. Thus the remaining target $(y-f(V))/d_V$ lies in $[1,6]$.\n\nThe intermediate segment matters for the height assertion. Jumping straight to the final target iteration with $y$ of order $w$ would put $2^a$ of order $w$ at that step. The new state would then be comparable to $X_0/w$, so the prefix states comparable to $X_0$ would cease to lie within a fixed factor of the minimum. The spectral calculation alone would still go through.\n\nWith $y$ now denoting this remaining target, for each further position except the last two take $a=\\lfloor\\log(3y-1)\\rfloor$ and replace $y$ with $(3y-1)2^{-a}$. Each new target is in $[1,2)$, with positive letter. There are at least $6\\log K$ such steps after the first. Their joint multiplier including the first is at most $6(5/6)^{6\\log K}\\le6 K^{-3/2}$. Indeed each step multiplies by $(y/y_{\\rm next})(1-1/(3y))$, telescoping, and after the first step each parenthesis is at most $5/6$. The inequality uses $6\\log(6/5)>3/2$. Implicit constants below may depend on $m,B$.\n\nChoose the penultimate letter to be 1 or 2 and the last to make the total $V_i$. This last letter is positive for large $K$, since the cumulative multiplier up to the last position tends to zero while the prescribed final multiplier is bounded below by $1/2$. Either choice gives\n$$\n |C_i/3^w-T_i|=O_m(w K^{-3/2}),\n$$\nby the prefix formula and bounded two-letter normalized value. Distinct targets differ by at least $Fw(\\ln2)/K$, ensuring distinct intercepts. Fix the zeroth block's choice. Its odd intercept has $O_m(w)$ distinct prime divisors. For each such divisor assign a different remaining block. The two penultimate choices in that block change the intercept by a power of two, so choose one avoiding the assigned odd prime. This ensures gcd one for the full list and works for every selection of prefixes.\n\n### Denominator and heights\n\nThe positive rational orbit is given by the full intercept divided by $D$ and its rotations. Every numerator and $D$ are odd, and $D$ is prime to three, so the exact exponents are realized and the denominator is common. Here $t=K$ by coprimality and the earlier full-rank result. The unmodified normalized vector from §1 is\n$$\n v_i=C_i 2^{1-1/K-r_i/K-P/K}.\n$$\nIt is within $O_m(w K^{-3/2})$ of the constant $Fw\\,3^w 2^{1-1/K-P/K}$. Thus $\\|v-U\\|_2=O_m(w/K)$ for that constant vector and $R=O_m(Kw)$. Bounding the mean separately, the full product is at most\n$$\n O_m(Kw)\\,(O_m(w/K))^{K-1}.\n$$\nIts lower bound from (S) before projection is $(1-2^{-\\delta})/q$. Since $\\delta\\gg1/K$, this gives $\\log q\\ge K\\log K-O_m(K\\log w)=(1/B-o(1))Q$.\n\nThe $X_i$ at cuts are all comparable by $2^{A_i}3^{-iw}X_i=X_0 2^{E_i}$ and $\\delta=o(1)$. At $i=0$ the full normalized intercept is $\\sum_i 2^{A_i}3^{-iw} C_i/3^w\\asymp_m Kw$. Hence $X_0\\asymp_m Q/\\delta$. All points in the free prefixes remain comparable to this by their bounded discrepancy. Inside each suffix the partial multipliers are bounded above by a fixed constant from the segment and telescoping estimates, and below by $2^{-O(w)}$ since the letters are positive. Thus all heights are polynomial and the minimum is comparable with $X_0$.\n\n### Number, primitivity and shifts\n\nFor large fixed $m$ the two possible chunk totals $s=\\lambda m+O(1)$ both give $\\binom{s-1}{m-1}\\ge 2^{(H-\\epsilon/4)m}$ by the factorial formula and Stirling's estimate. Choose fixed $B$ so large that $n/w\\ge1-\\epsilon/(4H)$ eventually. Distinct prefix arrays yield distinct full words. This gives at least $2^{(H-\\epsilon/2)Q}$ words before filtering, and at least $(1-\\epsilon)Q$ dates comparable to the minimum.\n\nFor an odd shift with at most $.1Q$ differences, specifying the exceptional edges costs at most $(10/9)^Q9^{.1Q}<2^{.470Q}$ choices by the binomial theorem. Remove those edges from the permutation cycles of the shift. Each remaining component of length $l$ has one common positive letter and contributes $l$ times its letter to $P$. There are at most $.1Q$ singleton components since each has lost its outgoing edge. Evaluating the resulting generating functions at $x=2/3$ costs $x^l/(1-x^l)\\le1$ for $l\\ge2$ and 2 for a singleton. The number of assignments is at most $(3/2)^P 2^{.1Q}<2^{1.029Q}$ since $P\\le1.586Q$. Summing over shifts still gives fewer than $2^{1.5Q}$ words for large $Q$.\n\nThe shortcut parity encoding is injective starting at an odd step. For each nontrivial shift at most $P/2$ initial bits determine the entire word given all locations of the flips. The sets of at most $.09P$ flips number at most $(9/8)^P8^{.09P}<2^{.44P}$. Again $P2^{.94P}<2^{1.5Q}$ eventually. Discard these two collections. Every remaining cycle is primitive, since a shorter period would give a shift with no differences. Division by at most $Q$ rotations and taking $\\epsilon$ sufficiently small prove the count.\n\n## 3. Exact control\n\nRun Python 3.11 or newer with assertions on check.py. For $K=101,w=140,Q=14140,P=22412$ all 101 intercepts are distinct with gcd one. This single finite example uses a different suffix choice from the existence proof, applying the final target iteration directly after 48 free letters. It tests the spectral bound only. The targets are $100\\cdot 2^{r_i/K}$ computed with a directed integer root. The first proposed absolute precision $2^{-30}$ failed and the script verifies that failure as well as uniform precision $2^{-28}$.\n\nThe constant coefficient in the time vector is approximated by $100\\cdot 3^w 2^{1-1/K-P/K}$. Hence the entrywise error is below $2^{-27}$ and the sum of absolute values below $200K$ since the intercepts undershoot the targets. The Fourier product is at most\n$$\n 200K\\bigg(\\frac{K^2 2^{-54}}{K-1}\\bigg)^{(K-1)/2}.\n$$\nDirect integer comparison with $(1-2^{-\\delta})/q$ gives $\\log q\\ge2350$. The actual denominator has 22408 bits. No bound here forces the required concentration for arbitrary cycles.\n",
@@ -9452,8 +9524,8 @@
       "high/check.json": "9f58be52a108c6bfc4a0b255890a6854959564fead10c6c71a53923ccd9dfe8b",
       "high/check.py": "2538e1903e9da234d308507bf0e1998889bd9af8a82e8b1994a6d347654bf36d",
       "high/proof.md": "0701cc2a423aed71f06093e094c255800ea597f17735bfa1ed6d15d763524dba",
-      "lift.json": "193e413fbd6087a68d14847d9fff4da462f6ef154b0ce451f49cc584088af3ab",
-      "lift.py": "cf57cae9cb8534a538eccb8319b5f4a76c5377ef56662ff96ee3acdf45931dc7",
+      "lift.json": "7c974e99bbad5149845fc01551f71d6056651a63d201eb17d3cb8e8d82debfb0",
+      "lift.py": "d9878cf78046fc9092d2d234ae4494cd91e81f13f651e24073d81587191c7cd8",
       "low/check.json": "3050d0192c9e1f6b591df97948a398a4c274479d2c4975cc70e0510ca4c175b4",
       "low/check.py": "f16f8501f933d2a09ae5ab683fc19f068566d80dcf615ad84c12183f19e285d1",
       "low/proof.md": "0a78c8201878a9f7470bf2a3cfbd2e7eb869f709ccfbb0fc56e40c3fea85f8cf",
@@ -9462,7 +9534,7 @@
       "proof.md": "07147ace1674163b859b47c2d40b286234caf34086ddeba560f71e2e0431f34e",
       "replan.py": "5f10bd87ab864fa3e2b4146d3e3fdbdbbf081463202a4c0869f701d3df60b81b",
       "replay": "65e4b783fedb3a677858390000e6f2e4204849da4ecb9aaa2f34f51ef4005823",
-      "scale.md": "1d005bd47f51690805cd1667dd82dcb4c4b34821b02c5bb1c6d7330d3550426a",
+      "scale.md": "f27f9c7664cb753d6a789742d001aff409c6a86ec8daf748c6e257fb7f473b97",
       "spectral/check.json": "17e89f765f6764cbd91a8ee61921e7959897cad12bff7f4284163ef410022ffa",
       "spectral/check.py": "cfa080118b4c3b319edccc8a9c51f4e90525269445d51ea8a68018cb10c0e601",
       "spectral/proof.md": "e337bce35ae28b07909471985b2411930ded0a2e0a47b9b146722ee3c76f4edc",
