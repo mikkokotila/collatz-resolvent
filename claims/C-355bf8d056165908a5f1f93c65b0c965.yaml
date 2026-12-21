@@ -1,0 +1,45 @@
+id: C-355bf8d056165908a5f1f93c65b0c965
+statement: For g=1 or g prime each lane has rank K. For a prime power g>1 the rank
+  is at least K(1−1/p+1/g), p the prime base, except when g=4 and n is even where
+  this count gives K/2.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4aa5a52286f45e59945f245721c4f2c2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive odd
+        integer or rational cycles, common reduced denominator q coprime to six. Use
+        Q=Kw and all regular cuts iw. A lane consists of starts r+jw for fixed 0≤r<w.
+        Set y_j=2^L_j x_{r+jw} with L_j the cumulative total from r through jw steps.
+        Let H be its monic minimal shift annihilator, t=deg H, g=gcd(P,K), n=K/g and
+        b=P/g.
+      - No hypothesis on gcd(P,Q) beyond the given gcd(P,K).
+    observed: {}
+  outcome:
+    name: Prime gcd and prime powers
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For g=1 or g prime each lane has rank K. For a prime power g>1 the rank
+        is at least K(1−1/p+1/g), p the prime base, except when g=4 and n is even
+        where this count gives K/2.
+  provenance:
+    evidence_ids:
+    - E-4aa5a52286f45e59945f245721c4f2c2
+    source_ids:
+    - S-8ef76156a91a5b1ab55aa220f80b4c2e
+    derivation:
+      kind: calculated
+      method: Prime gcd and prime powers
+      inputs:
+      - No hypothesis on gcd(P,Q) beyond the given gcd(P,K).
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

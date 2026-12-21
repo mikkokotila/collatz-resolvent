@@ -1,0 +1,49 @@
+id: C-4bd7b8ba5d245b4fa09b7380f00eada6
+statement: For a gap of length w=O(T), pairing two intercepts with identical powers
+  up to fixed factors at two, the cost using ideal cut positions is at most 2λw+G_X+G_Y−V+o(T)
+  where G_X,G_Y are the starting log heights above the two gap minima and V is the
+  common initial match division total.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9bbbad6d70a156aabc09372d72e7ae25
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. T≥log Q, T=o(Q), h nonzero modulo Q,
+        M and B the least and greatest odd states. Set f_i=log(x_i/M), A_i(l) the
+        total divisions on l steps from i. A match at i means identical letters starting
+        at i and i+h for l steps.
+      - Fixed-list intersection inequality with O(T)-bit coordinates. The two gap
+        floors include the end. Prefix matches are on the odd clock.
+    observed: {}
+  outcome:
+    name: Cost of a common prefix
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a gap of length w=O(T), pairing two intercepts with identical powers
+        up to fixed factors at two, the cost using ideal cut positions is at most
+        2λw+G_X+G_Y−V+o(T) where G_X,G_Y are the starting log heights above the two
+        gap minima and V is the common initial match division total.
+  provenance:
+    evidence_ids:
+    - E-9bbbad6d70a156aabc09372d72e7ae25
+    source_ids:
+    - S-e1f9aaa7725b5d5f8c3ea3afa9e920ce
+    - S-fe0de31c94365290a3c8bd354d7603cb
+    derivation:
+      kind: calculated
+      method: Cost of a common prefix
+      inputs:
+      - Fixed-list intersection inequality with O(T)-bit coordinates. The two gap
+        floors include the end. Prefix matches are on the odd clock.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

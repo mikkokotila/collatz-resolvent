@@ -1,0 +1,48 @@
+id: C-95162aba13a559cc9773d7025e6474ef
+statement: For every fixed C,L,ε>0 there is K such that for any fixed D>L, in any
+  interval of ≤DT dates, at most KT starts with max(x_i,x_{i+h})≤2^(CT) admit a match
+  of some l≤LT with A_i(l)>g_i+g_{i+h}+εT. Here g_j=log(x_j/min_{0≤v≤DT}x_{j+v}).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-05f6e590bff15d51866cd43463fda78b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles of growing least odd period Q. T≥log Q, T=o(Q), h nonzero modulo Q,
+        M and B the least and greatest odd states. Set f_i=log(x_i/M), A_i(l) the
+        total divisions on l steps from i. A match at i means identical letters starting
+        at i and i+h for l steps.
+      - K independent of D, with onset allowed to depend on D. No density statement
+        for one fixed D. Integer states are distinct within one lap.
+    observed: {}
+  outcome:
+    name: Forward minima
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every fixed C,L,ε>0 there is K such that for any fixed D>L, in any
+        interval of ≤DT dates, at most KT starts with max(x_i,x_{i+h})≤2^(CT) admit
+        a match of some l≤LT with A_i(l)>g_i+g_{i+h}+εT. Here g_j=log(x_j/min_{0≤v≤DT}x_{j+v}).
+  provenance:
+    evidence_ids:
+    - E-05f6e590bff15d51866cd43463fda78b
+    source_ids:
+    - S-c9d7aeeff23f54a78b51e35903acc7c6
+    - S-e1f9aaa7725b5d5f8c3ea3afa9e920ce
+    - S-fe0de31c94365290a3c8bd354d7603cb
+    derivation:
+      kind: calculated
+      method: Forward minima
+      inputs:
+      - K independent of D, with onset allowed to depend on D. No density statement
+        for one fixed D. Integer states are distinct within one lap.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1

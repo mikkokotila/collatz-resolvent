@@ -1,0 +1,43 @@
+id: C-36e533e69571593ebd2cd2cf6824aa93
+statement: For fixed positive integer l, at most O_l(H^(1+1/l)) edges are possible
+  in an exactly solvable projected graph.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-af5824d337315cd4b9b375772f949260
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive integer
+        cycles. R counts rises a_i=1, r(S) counts unordered pairs of different dates
+        with x_i+x_j=S. In a projected graph a vertex is a window of dates, and s_t=3^t
+        2^(−A_t) from the window origin with cumulative A_t. An edge imposes s_t X_c+s_u
+        X_d=1 with distinct incidence dates, or s_t X_c=1 for a single. Variables
+        are positive rationals.
+      - No effective modulus given.
+    observed: {}
+  outcome:
+    name: Counting from a vertex
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For fixed positive integer l, at most O_l(H^(1+1/l)) edges are possible
+        in an exactly solvable projected graph.
+  provenance:
+    evidence_ids:
+    - E-af5824d337315cd4b9b375772f949260
+    source_ids:
+    - S-9074fbfe1ef45d9493d7dc9c6988f0f2
+    derivation:
+      kind: calculated
+      method: Counting from a vertex
+      inputs:
+      - No effective modulus given.
+edition:
+  submission_id: RUN-2de450c7e3b808a9cb73cf98d61ed92f
+  number: 1
