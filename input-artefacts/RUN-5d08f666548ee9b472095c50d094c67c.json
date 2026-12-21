@@ -2319,7 +2319,7 @@
     },
     {
       "id": "c-conflict",
-      "statement": "The otherwise eligible examples 809 and T^3(809)=911 would both map to 683. The collision persists on the stated progression.",
+      "statement": "As arithmetic assignments only, 809 and T^3(809)=911 would both map to 683. The collision persists for 809+9·2^9 k and its third iterate for every k≥0.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2329,8 +2329,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2 to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No width restriction. Assume convergence below the named even floor F.",
-              "Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct cycles."
+              "Positive integer arithmetic progressions for the shortcut map T. No cycle or nonconvergent start is assumed.",
+              "Check the two proposed affine assignments, independently of any verification floor."
             ]
           },
           "observed": {}
@@ -2342,7 +2342,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The otherwise eligible examples 809 and T^3(809)=911 would both map to 683. The collision persists on the stated progression."
+            "text": "As arithmetic assignments only, 809 and T^3(809)=911 would both map to 683. The collision persists for 809+9·2^9 k and its third iterate for every k≥0."
           }
         },
         "provenance": {
@@ -2357,7 +2357,7 @@
             "kind": "calculated",
             "method": "Conflicting assignments",
             "inputs": [
-              "Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct cycles."
+              "Check the two proposed affine assignments, independently of any verification floor."
             ]
           }
         }
@@ -5191,7 +5191,7 @@
     },
     {
       "id": "c-local",
-      "statement": "For disjoint intervals [a,b), the total reverse charge is at least the sum of (−Σ_interval w−B_a)_+. If B vanishes above RF with R≥1/c, then Σ_{odd x<RF} F/x ≤ c N_R+t, where t bounds the total forward charge. Cycle applications assume convergence below F=2^71 or F=2075 times 2^60.",
+      "statement": "For disjoint intervals [a,b) in one least lap, the total reverse charge is at least the sum of (−Σ_interval w−B_a)_+. If c>0 and B vanishes at every odd x≥RF with R≥1/c, then Σ_{odd x<RF} F/x ≤ c N_R+t, where t bounds the total forward charge. Cycle applications assume convergence below F=2^71 or F=2075 times 2^60.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5214,7 +5214,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For disjoint intervals [a,b), the total reverse charge is at least the sum of (−Σ_interval w−B_a)_+. If B vanishes above RF with R≥1/c, then Σ_{odd x<RF} F/x ≤ c N_R+t, where t bounds the total forward charge. Cycle applications assume convergence below F=2^71 or F=2075 times 2^60."
+            "text": "For disjoint intervals [a,b) in one least lap, the total reverse charge is at least the sum of (−Σ_interval w−B_a)_+. If c>0 and B vanishes at every odd x≥RF with R≥1/c, then Σ_{odd x<RF} F/x ≤ c N_R+t, where t bounds the total forward charge. Cycle applications assume convergence below F=2^71 or F=2075 times 2^60."
           }
         },
         "provenance": {
@@ -5416,7 +5416,7 @@
     },
     {
       "id": "c-moderate",
-      "statement": "Disjoint runs of n odd inputs ≥4F each cost at least (0.291n−16.403998)_+ in reverse charges at c=0.541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed.",
+      "statement": "Disjoint runs of n odd inputs ≥4F in one least lap each cost at least (0.291n−16.403998)_+ in reverse charges at c=0.541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5439,7 +5439,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Disjoint runs of n odd inputs ≥4F each cost at least (0.291n−16.403998)_+ in reverse charges at c=0.541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed."
+            "text": "Disjoint runs of n odd inputs ≥4F in one least lap each cost at least (0.291n−16.403998)_+ in reverse charges at c=0.541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed."
           }
         },
         "provenance": {
@@ -5461,7 +5461,7 @@
     },
     {
       "id": "c-climb",
-      "statement": "For J≥1 disjoint arcs with T=max(0,log_(3/2)((b+1)/(a+1))), Σ T+3FΔ/0.541<Q+24J. The earlier coefficient was 61834/541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed.",
+      "statement": "For J≥1 departure-disjoint arcs in one least lap with T=max(0,log_(3/2)((b+1)/(a+1))), Σ T+3FΔ/0.541<Q+24J. The earlier coefficient was 61834/541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5484,7 +5484,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For J≥1 disjoint arcs with T=max(0,log_(3/2)((b+1)/(a+1))), Σ T+3FΔ/0.541<Q+24J. The earlier coefficient was 61834/541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed."
+            "text": "For J≥1 departure-disjoint arcs in one least lap with T=max(0,log_(3/2)((b+1)/(a+1))), Σ T+3FΔ/0.541<Q+24J. The earlier coefficient was 61834/541. Assume convergence below F=2075 times 2^60. All cycle widths are allowed."
           }
         },
         "provenance": {

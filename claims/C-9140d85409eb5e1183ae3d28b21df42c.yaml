@@ -1,6 +1,6 @@
 id: C-9140d85409eb5e1183ae3d28b21df42c
-statement: The otherwise eligible examples 809 and T^3(809)=911 would both map to
-  683. The collision persists on the stated progression.
+statement: As arithmetic assignments only, 809 and T^3(809)=911 would both map to
+  683. The collision persists for 809+9·2^9 k and its third iterate for every k≥0.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -10,11 +10,10 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
-        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
-        width restriction. Assume convergence below the named even floor F.
-      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
-        cycles.
+      - Positive integer arithmetic progressions for the shortcut map T. No cycle
+        or nonconvergent start is assumed.
+      - Check the two proposed affine assignments, independently of any verification
+        floor.
     observed: {}
   outcome:
     name: Conflicting assignments
@@ -22,8 +21,9 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: The otherwise eligible examples 809 and T^3(809)=911 would both map to
-        683. The collision persists on the stated progression.
+      text: As arithmetic assignments only, 809 and T^3(809)=911 would both map to
+        683. The collision persists for 809+9·2^9 k and its third iterate for every
+        k≥0.
   provenance:
     evidence_ids:
     - E-edf19987d68b5ea09663195a7be33cd1
@@ -34,8 +34,8 @@ envelope:
       kind: calculated
       method: Conflicting assignments
       inputs:
-      - Either F=2^71 or F=2075 times 2^60. The selected union consists only of distinct
-        cycles.
+      - Check the two proposed affine assignments, independently of any verification
+        floor.
 edition:
   submission_id: RUN-5d08f666548ee9b472095c50d094c67c
   number: 1
