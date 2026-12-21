@@ -1,0 +1,2163 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-73af6053aaef4b499a297c2dc71e13fd",
+  "input_method": "simulation",
+  "created_at": "2026-12-20T22:55:29.165571+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | phase ordering and integer packing for 930159797213 odd steps",
+  "scope": "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+      "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+      "The two numerical implementations are checks of one derivation, not independent mathematical research."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Strict mechanical phase ordering forces a highly irregular sequence of octave labels. Integer packing gives at least 279633116569 odd states at or above twice the minimum and bounds the minimum by 1.35 F. The fixed-ratio rational witness passes the local tests but fails integer packing.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+      "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+      "The two numerical implementations are checks of one derivation, not independent mathematical research."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "title": "Milfoil investigate, nested ratio screens",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.parameters.design and preregistration",
+      "excerpt": "Primitive, height and denominator screens under two cost assumptions.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Fixed-ratio phase and integer proof",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.parameters.proof",
+      "excerpt": "Exact neighboring phase comparison and resulting carry restrictions.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-screen",
+      "kind": "simulation",
+      "title": "Integer window deficits and rational control",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.parameters.results, proof and replay files",
+      "excerpt": "Two counts of level lists and an exact inverse path and denominator check.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-height",
+      "kind": "publication",
+      "title": "Odd heights of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/210/v1",
+      "date": null,
+      "locator": "Sections 2, 3 and 5",
+      "excerpt": "Paraphrase: A valuation word selects a starting cylinder. Trimming to low endpoints and counting positive runs bounds occupation.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-prefix",
+      "kind": "simulation",
+      "title": "Project floor-specific 128-step certificate",
+      "uri": null,
+      "date": null,
+      "locator": "512-part replay in C-40f1c8df60d15078905c1561e2af6650 and derivation of C-64659683fd0f5291a4d4e801950f0920",
+      "excerpt": "The zero-exit finite cover precludes a positive surplus in all 128 initial prefixes of any start on a hypothetical cycle.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-a21af7016d1737ccecd15a11e68138aa",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:a21af7016d1737ccecd15a11e68138aacf7ff7f91942c1bbfbde4fa720c1fcbe",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The window deficits and upper bound on the minimum are supplied inputs.\"],\"domain\":{},\"id\":\"cap153\",\"question\":\"mathematical_possibility\",\"statement\":\"For Q=930159797213 and the supplied 153/100 minimum multiplier pass, 44 H \\u2265 14 Q \\u2212 747256925222 implies integer H \\u2265 278976823540.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"cap153\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-c3702df0e8d7db80ae0df42308759bf8",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:c3702df0e8d7db80ae0df42308759bf88793e1b495ed4bb0d3bbba54c6a30927",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The window deficits and upper bound on the minimum are supplied inputs.\"],\"domain\":{},\"id\":\"cap138\",\"question\":\"mathematical_possibility\",\"statement\":\"For Q=930159797213 and the supplied 138/100 minimum multiplier pass, 44 H \\u2265 14 Q \\u2212 718380031962 implies integer H \\u2265 279633116569.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"cap138\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "Four stipulated first-obstruction bins give 1 and 0.811278 bits respectively at equal cost.",
+      "source_ids": [
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+        "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+        "The two numerical implementations are checks of one derivation, not independent mathematical research."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-order",
+      "kind": "derivation",
+      "summary": "The earlier phase is 72057431991 odd steps away. Restart the finite prefix test wherever at least 128 terms remain. Fewer than 128 uncovered terms cost at most 128 units of surplus. The rational bounds in verify.py establish strict positivity.",
+      "source_ids": [
+        "s-proof",
+        "s-prefix"
+      ],
+      "independent": false,
+      "limitations": [
+        "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+        "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+        "The two numerical implementations are checks of one derivation, not independent mathematical research."
+      ],
+      "premise_claim_ids": [
+        "C-a0326bf37e315ec4a4de457a76da91cd",
+        "C-64659683fd0f5291a4d4e801950f0920",
+        "C-40f1c8df60d15078905c1561e2af6650"
+      ]
+    },
+    {
+      "id": "e-jumps",
+      "kind": "derivation",
+      "summary": "After j identical valuations the adjacent endpoint difference is divisible by 2 times 3^j. Use the ordered log gaps, the largest folded sum at the 22 resets, and a geometric tail.",
+      "source_ids": [
+        "s-proof",
+        "s-screen"
+      ],
+      "independent": false,
+      "limitations": [
+        "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+        "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+        "The two numerical implementations are checks of one derivation, not independent mathematical research."
+      ],
+      "premise_claim_ids": [
+        "c-order",
+        "C-a0326bf37e315ec4a4de457a76da91cd"
+      ]
+    },
+    {
+      "id": "e-high",
+      "kind": "derivation",
+      "summary": "For each 44-date window count its deficit from 14 highs. Two independent implementations count the compatible level lists and integer representatives. The loss bounds are 747256925222 at 1.53 F and 718380031962 at 1.38 F.",
+      "source_ids": [
+        "s-proof",
+        "s-screen",
+        "s-height"
+      ],
+      "independent": false,
+      "limitations": [
+        "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+        "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+        "The two numerical implementations are checks of one derivation, not independent mathematical research."
+      ],
+      "premise_claim_ids": [
+        "c-order",
+        "C-a0326bf37e315ec4a4de457a76da91cd"
+      ]
+    },
+    {
+      "id": "e-minimum",
+      "kind": "derivation",
+      "summary": "The normalized reciprocal loss of the cheapest 30.062 percent of phases is bounded below by the integral of the decreasing folded weights on the last cells.",
+      "source_ids": [
+        "s-proof",
+        "s-screen",
+        "s-height"
+      ],
+      "independent": false,
+      "limitations": [
+        "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+        "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+        "The two numerical implementations are checks of one derivation, not independent mathematical research."
+      ],
+      "premise_claim_ids": [
+        "c-order",
+        "c-high",
+        "C-a0326bf37e315ec4a4de457a76da91cd"
+      ]
+    },
+    {
+      "id": "e-rational",
+      "kind": "derivation",
+      "summary": "The compressed phase construction checks 152 suffix cells and the denominator divisors 29,311,8831,105907, each of valuation one in the raw denominator. Their numerator cancellations persist around the orbit. Two distinct phases share 60 initial valuations with a residue modulus larger than all states, excluding integrality.",
+      "source_ids": [
+        "s-proof",
+        "s-screen"
+      ],
+      "independent": false,
+      "limitations": [
+        "The integer results assume all positive starts below F reach one and use the fully closed 128-step prefix enumeration at that floor.",
+        "The arithmetic control is provably nonintegral. No integer period has been eliminated by this round.",
+        "The two numerical implementations are checks of one derivation, not independent mathematical research."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-a21af7016d1737ccecd15a11e68138aa",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For Q=930159797213 and the supplied 153/100 minimum multiplier pass, 44 H ≥ 14 Q − 747256925222 implies integer H ≥ 278976823540. reported cap153 z3=supported.",
+      "source_ids": [
+        "s-a21af7016d1737ccecd15a11e68138aa"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-c3702df0e8d7db80ae0df42308759bf8",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For Q=930159797213 and the supplied 138/100 minimum multiplier pass, 44 H ≥ 14 Q − 718380031962 implies integer H ≥ 279633116569. reported cap138 z3=supported.",
+      "source_ids": [
+        "s-c3702df0e8d7db80ae0df42308759bf8"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-design",
+      "class": "derived_inference",
+      "statement": "Milfoil ranked the joint primitive and height screen first under equal cost. When the cumulative cost is charged, the primitive test ranks first.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil design sensitivity"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Milfoil ranked the joint primitive and height screen first under equal cost. When the cumulative cost is charged, the primitive test ranks first."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil design sensitivity",
+            "inputs": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-order",
+      "class": "derived_inference",
+      "statement": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, a positive integer cycle of least odd period 930159797213 and shortcut period 1474268398261 must have strictly ordered folded heights by phase t=iP mod Q. Each adjacent normalized log gap is between 7.9 times 10^-14 and 5.511 times 10^-12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-order"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Adjacent mechanical phases"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, a positive integer cycle of least odd period 930159797213 and shortcut period 1474268398261 must have strictly ordered folded heights by phase t=iP mod Q. Each adjacent normalized log gap is between 7.9 times 10^-14 and 5.511 times 10^-12."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-order"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-prefix"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Adjacent mechanical phases",
+            "inputs": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-jumps",
+      "class": "derived_inference",
+      "statement": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, the candidate with Q=930159797213 requires more than 25687000000 changes in the phase-ordered octave labels, counting the wrap.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-jumps"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Jump accounting"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, the candidate with Q=930159797213 requires more than 25687000000 changes in the phase-ordered octave labels, counting the wrap."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-jumps"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-screen"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Jump accounting",
+            "inputs": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-high",
+      "class": "derived_inference",
+      "statement": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, at least 279633116569 of the 930159797213 odd states must be at least twice the minimum.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-high"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Integer window packing"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, at least 279633116569 of the 930159797213 odd states must be at least twice the minimum."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-high"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-screen",
+            "s-height"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Integer window packing",
+            "inputs": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-minimum",
+      "class": "derived_inference",
+      "statement": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, the candidate with Q=930159797213 has minimum less than 1.35 F.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-minimum"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Folded weight constraint"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At F=2075 times 2^60, assuming verification below F and the complete 128-step prefix cover, the candidate with Q=930159797213 has minimum less than 1.35 F."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-minimum"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-screen",
+            "s-height"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Folded weight constraint",
+            "inputs": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-rational",
+      "class": "derived_inference",
+      "statement": "At Q=930159797213, P=1474268398261 and F=2075 times 2^60, a closed positive odd rational orbit of width above 10 exists with every 3-integral inverse path through fifteen odd steps above F, and reduced denominators coprime to all primes through one million. It is not an integer cycle.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rational"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Rational orbit with prescribed ratio"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At Q=930159797213, P=1474268398261 and F=2075 times 2^60, a closed positive odd rational orbit of width above 10 exists with every 3-integral inverse path through fifteen odd steps above F, and reduced denominators coprime to all primes through one million. It is not an integer cycle."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-rational"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-screen"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Rational orbit with prescribed ratio",
+            "inputs": [
+              "A hypothetical positive ordinary integer cycle at Q=930159797213 odd steps, P=1474268398261 shortcut steps and F=2075 times 2^60. Compare a rational trajectory with integer-only height restrictions.",
+              "For integer conclusions only, assume every start below F reaches one and the 128-step prefix test closes with surplus threshold 0.541."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-a21af7016d1737ccecd15a11e68138aa",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For Q=930159797213 and the supplied 153/100 minimum multiplier pass, 44 H ≥ 14 Q − 747256925222 implies integer H ≥ 278976823540. reported cap153 z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-a21af7016d1737ccecd15a11e68138aa"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For Q=930159797213 and the supplied 153/100 minimum multiplier pass, 44 H ≥ 14 Q − 747256925222 implies integer H ≥ 278976823540."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "cap153 z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-a21af7016d1737ccecd15a11e68138aa"
+          ],
+          "source_ids": [
+            "s-a21af7016d1737ccecd15a11e68138aa"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "cap153 = For Q=930159797213 and the supplied 153/100 minimum multiplier pass, 44 H ≥ 14 Q − 747256925222 implies integer H ≥ 278976823540."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-c3702df0e8d7db80ae0df42308759bf8",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For Q=930159797213 and the supplied 138/100 minimum multiplier pass, 44 H ≥ 14 Q − 718380031962 implies integer H ≥ 279633116569. reported cap138 z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-c3702df0e8d7db80ae0df42308759bf8"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For Q=930159797213 and the supplied 138/100 minimum multiplier pass, 44 H ≥ 14 Q − 718380031962 implies integer H ≥ 279633116569."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "cap138 z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-c3702df0e8d7db80ae0df42308759bf8"
+          ],
+          "source_ids": [
+            "s-c3702df0e8d7db80ae0df42308759bf8"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "cap138 = For Q=930159797213 and the supplied 138/100 minimum multiplier pass, 44 H ≥ 14 Q − 718380031962 implies integer H ≥ 279633116569."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-order-0",
+      "from": "c-order",
+      "to": "C-a0326bf37e315ec4a4de457a76da91cd",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The exact arithmetic candidate and exhaustive local cover jointly control the interval. The whole-cycle mean alone is insufficient.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-order"
+      ]
+    },
+    {
+      "id": "d-order-1",
+      "from": "c-order",
+      "to": "C-64659683fd0f5291a4d4e801950f0920",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The exact arithmetic candidate and exhaustive local cover jointly control the interval. The whole-cycle mean alone is insufficient.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-order"
+      ]
+    },
+    {
+      "id": "d-order-2",
+      "from": "c-order",
+      "to": "C-40f1c8df60d15078905c1561e2af6650",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The exact arithmetic candidate and exhaustive local cover jointly control the interval. The whole-cycle mean alone is insufficient.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-order"
+      ]
+    },
+    {
+      "id": "d-jumps-0",
+      "from": "c-jumps",
+      "to": "c-order",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Adjacent order controls the upper charge after the shared valuations. The exact candidate gives the lower total charge.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-jumps"
+      ]
+    },
+    {
+      "id": "d-jumps-1",
+      "from": "c-jumps",
+      "to": "C-a0326bf37e315ec4a4de457a76da91cd",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Adjacent order controls the upper charge after the shared valuations. The exact candidate gives the lower total charge.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-jumps"
+      ]
+    },
+    {
+      "id": "d-high-0",
+      "from": "c-high",
+      "to": "c-order",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Strict phase order fixes each carry. The candidate gap bounds the minimum before the two passes.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-high"
+      ]
+    },
+    {
+      "id": "d-high-1",
+      "from": "c-high",
+      "to": "C-a0326bf37e315ec4a4de457a76da91cd",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Strict phase order fixes each carry. The candidate gap bounds the minimum before the two passes.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-high"
+      ]
+    },
+    {
+      "id": "d-minimum-0",
+      "from": "c-minimum",
+      "to": "c-order",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The high count, exact phase coordinates and candidate gap jointly yield the sharper ceiling.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-minimum"
+      ]
+    },
+    {
+      "id": "d-minimum-1",
+      "from": "c-minimum",
+      "to": "c-high",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The high count, exact phase coordinates and candidate gap jointly yield the sharper ceiling.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-minimum"
+      ]
+    },
+    {
+      "id": "d-minimum-2",
+      "from": "c-minimum",
+      "to": "C-a0326bf37e315ec4a4de457a76da91cd",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The high count, exact phase coordinates and candidate gap jointly yield the sharper ceiling.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-minimum"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-ratio",
+      "question": "Can the obligatory high visits and phase jumps be combined with the inverse-ancestor restrictions to exclude this exact ratio?",
+      "claim_ids": [
+        "c-high",
+        "c-jumps"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Strict mechanical phase ordering forces a highly irregular sequence of octave labels. Integer packing gives at least 279633116569 odd states at or above twice the minimum and bounds the minimum by 1.35 F. The fixed-ratio rational witness passes the local tests but fails integer packing.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can the obligatory high visits and phase jumps be combined with the inverse-ancestor restrictions to exclude this exact ratio?"
+    ]
+  },
+  "method_metadata": {
+    "spec_id": "collatz/phase-capacity",
+    "spec_version": "1",
+    "run_id": "8da54f62fc88293550e8ce5f19c3915ac0755ab987447588aafe3aa830ca032b",
+    "parameters": {
+      "research_base": "c48f732",
+      "tool": "Milfoil 0.1.0.dev98",
+      "preregistration": "# Fixed-period investigation\n\nRead the Collatz model at c48f732, including C-a0326bf37e315ec4a4de457a76da91cd, C-2df01118c3e15412bd5982c58df7787b, C-f8683ac973c35e3286a581496e56031e and C-9d23c605ae1f50b9a7aa6b5453f6d3d5. The open question Q-dba9c6a513ed5db283b5bcdeb5f9ee07 asks whether conditioning on P/Q can remove the survivor Q=930159797213 at F=2075 times 2^60. A uniform mean below 0.474664646943 would suffice but the integer prefix comparison has not reached it.\n\nOne comparative round tests the exact ratio. Use an equal-weight design over the first available obstruction to a balanced rational witness: a nonprimitive period, too small a height margin for the depth-15 inverse screen, failure at a small prime dividing the denominator, or no such obstruction. These alternatives serve only to order checks and carry no empirical interpretation. Rank nested survival tests with Milfoil investigate and compare equal costs with cumulative cost. Verify P and its gcd exactly. Compute rigorous rational estimates and consider what integer constraints survive under a rational model. If the balanced witness is excluded by a separate width condition, investigate whether a controlled local modification can force width while preserving the other constraints. Any negative result is an obstruction to a specified relaxation only. Check auxiliary integer or finite congruence tests with independent arithmetic and record negative results. No claim that a hypothetical cycle exists.\n",
+      "design": [
+        {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "cost_unit": "relative arithmetic screen",
+            "prior": {
+              "case0": 0.25,
+              "case1": 0.25,
+              "case2": 0.25,
+              "case3": 0.25
+            },
+            "tests": {
+              "primitive": {
+                "cost": 1,
+                "likelihoods": {
+                  "case0": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case1": {
+                    "out": 0,
+                    "survive": 1
+                  },
+                  "case2": {
+                    "out": 0,
+                    "survive": 1
+                  },
+                  "case3": {
+                    "out": 0,
+                    "survive": 1
+                  }
+                }
+              },
+              "height": {
+                "cost": 1,
+                "likelihoods": {
+                  "case0": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case1": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case2": {
+                    "out": 0,
+                    "survive": 1
+                  },
+                  "case3": {
+                    "out": 0,
+                    "survive": 1
+                  }
+                }
+              },
+              "prime": {
+                "cost": 1,
+                "likelihoods": {
+                  "case0": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case1": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case2": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case3": {
+                    "out": 0,
+                    "survive": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "case0": 0.25,
+                "case1": 0.25,
+                "case2": 0.25,
+                "case3": 0.25
+              },
+              "posterior": {
+                "case0": 0.25,
+                "case1": 0.25,
+                "case2": 0.25,
+                "case3": 0.25
+              },
+              "conflict": null,
+              "entropy_bits": 2.0,
+              "cost_unit": "relative arithmetic screen",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "height",
+                  "cost": 1.0,
+                  "forecast": {
+                    "out": 0.5,
+                    "survive": 0.5
+                  },
+                  "expected_bits": 1.0,
+                  "bits_per_cost": 1.0
+                },
+                {
+                  "test": "primitive",
+                  "cost": 1.0,
+                  "forecast": {
+                    "out": 0.25,
+                    "survive": 0.75
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.8112781244591327
+                },
+                {
+                  "test": "prime",
+                  "cost": 1.0,
+                  "forecast": {
+                    "out": 0.75,
+                    "survive": 0.25
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.8112781244591327
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        },
+        {
+          "request": {
+            "version": "milfoil/v1",
+            "operation": "investigate",
+            "cost_unit": "relative arithmetic screen",
+            "prior": {
+              "case0": 0.25,
+              "case1": 0.25,
+              "case2": 0.25,
+              "case3": 0.25
+            },
+            "tests": {
+              "primitive": {
+                "cost": 1,
+                "likelihoods": {
+                  "case0": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case1": {
+                    "out": 0,
+                    "survive": 1
+                  },
+                  "case2": {
+                    "out": 0,
+                    "survive": 1
+                  },
+                  "case3": {
+                    "out": 0,
+                    "survive": 1
+                  }
+                }
+              },
+              "height": {
+                "cost": 1.4,
+                "likelihoods": {
+                  "case0": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case1": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case2": {
+                    "out": 0,
+                    "survive": 1
+                  },
+                  "case3": {
+                    "out": 0,
+                    "survive": 1
+                  }
+                }
+              },
+              "prime": {
+                "cost": 2,
+                "likelihoods": {
+                  "case0": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case1": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case2": {
+                    "out": 1,
+                    "survive": 0
+                  },
+                  "case3": {
+                    "out": 0,
+                    "survive": 1
+                  }
+                }
+              }
+            }
+          },
+          "response": {
+            "version": "milfoil/v1",
+            "ok": true,
+            "result": {
+              "prior": {
+                "case0": 0.25,
+                "case1": 0.25,
+                "case2": 0.25,
+                "case3": 0.25
+              },
+              "posterior": {
+                "case0": 0.25,
+                "case1": 0.25,
+                "case2": 0.25,
+                "case3": 0.25
+              },
+              "conflict": null,
+              "entropy_bits": 2.0,
+              "cost_unit": "relative arithmetic screen",
+              "history": [],
+              "ranking": [
+                {
+                  "test": "primitive",
+                  "cost": 1.0,
+                  "forecast": {
+                    "out": 0.25,
+                    "survive": 0.75
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.8112781244591327
+                },
+                {
+                  "test": "height",
+                  "cost": 1.4,
+                  "forecast": {
+                    "out": 0.5,
+                    "survive": 0.5
+                  },
+                  "expected_bits": 1.0,
+                  "bits_per_cost": 0.7142857142857143
+                },
+                {
+                  "test": "prime",
+                  "cost": 2.0,
+                  "forecast": {
+                    "out": 0.75,
+                    "survive": 0.25
+                  },
+                  "expected_bits": 0.8112781244591327,
+                  "bits_per_cost": 0.40563906222956636
+                }
+              ],
+              "assumption": "Test outcomes are independent conditional on the hypothesis."
+            }
+          }
+        }
+      ],
+      "proof": "# The largest first-trillion coefficient\n\nFor a hypothetical ordinary positive integer cycle with\n\\[\n  Q=930159797213,\\qquad P=1474268398261,\\qquad F=2075\\cdot2^{60},\n\\]\nassume every positive start below \\(F\\) reaches 1. The following candidate-specific deductions use the project's complete prefix enumeration at this floor. Write \\(M\\) for the least odd value. At least **279,633,116,569 odd states exceed or equal \\(2M\\)**, which is more than 30.062 percent. Also \\(M<1.35F\\). These necessary conditions leave the candidate unresolved.\n\n## Ordering the exact phases\n\nPut \\(\\delta=P\\ln2-Q\\ln3\\). Direct rational bounds yield \\(0<\\delta<6.2\\cdot10^{-11}\\) and \\(0.474664646943<\\rho=3F\\delta/Q<0.474664646944\\). The fraction is primitive. Index the odd states by time i, starting at M. Let \\(V_i\\) be the cumulative number of halvings before i. Label this state by \\(t=iP\\bmod Q\\) and put\n\\[\n e_t=\\lfloor iP/Q\\rfloor-V_i,\\qquad X_t=2^{-e_t}x_i.\n\\]\nExtend the coordinates by \\(e_{t+Q}=e_t-1,\\ X_{t+Q}=2X_t\\). The exact affine law gives\n\\[\n \\ln(X_t/M)=t\\ln2/Q+R_i-i\\delta/Q,\\quad R_i=\\sum_{k<i}\\ln(1+1/(3x_k)),\n\\]\nusing \\(0\\le i<Q\\) in the displayed sum. The perturbation is periodic in i and its absolute value is at most \\(\\delta\\). Adjacent phase \\(t+1\\) is exactly \\(d=72057431991\\) earlier odd steps because \\(dP\\equiv-1\\bmod Q\\). Thus\n\\[\n \\ln(X_{t+1}/X_t)=(\\ln2+d\\delta)/Q-\\sum_{k=i-d}^{i-1}\\ln(1+1/(3x_k)).\n\\]\n\nThe floor-specific prefix computation excluded every possible cycle start with all first 128 nonempty prefixes having strictly positive surplus \\(F/x-0.541\\). The horizon was 128 and all 512 parts finished without unresolved leaves, verified by a second implementation. This uses the finite cover itself, which is stronger than its published whole-cycle consequence. Starting at the left of any d-block, when at least 128 terms remain take one prefix of length at most 128 with nonpositive surplus, then restart immediately after it. The procedure consumes at least one term each time. Fewer than 128 terms are left uncovered, each contributing at most 1 to the surplus. Thus the sum subtracted above lies in \\([0,(0.541d+128)/(3F)]\\). The resulting logarithmic increment is strictly between \\(7.9\\cdot10^{-14}\\) and \\(5.511\\cdot10^{-12}\\), even through the wrap. Therefore \\(M=X_0\\le X_t<2M\\) for \\(0\\le t<Q\\). The \\(e_t\\) are the actual nonnegative octave labels there.\n\n## An integer jump condition\n\nCall a phase a jump when \\(e_{t+1}\\ne e_t\\), with the extension just defined. The wrap is always a jump. Group phases in chronological order by each jump followed by the subsequent consecutive nonjumps. At the \\((j+1)\\)-st nonjump after a jump, the adjacent odd states have undergone j identical valuations since the first nonjump. Indeed the consecutive equality of labels on both sides fixes the same change in valuation. Equivalently, on the extended line \\(X_{t+P}=3X_t+2^{-e_t}\\), with the corresponding extended scaling on shifted copies. The exact equality needed here can be seen directly from \\(v(t)=\\lfloor(t+P)/Q\\rfloor+e_t-e_{(t+P)\\bmod Q}\\) for representatives. Neither member of a nonjump pair straddles the wrap. Since the two odd integers are distinct, their positive difference is divisible by \\(2\\cdot3^j\\). Their average normalized reciprocal is at most \\(6592000000/3^j\\), using the upper bound on the logarithmic increment.\n\nAveraging the normalized reciprocals over neighboring pairs preserves the total. The first 22 terms of each group contribute at most\n\\[\n e^\\delta\\max_{0\\le t<Q}\\left(\\tfrac34 2^{-t/Q}+\\sum_{j=1}^{21}2^{-((t+jP)\\bmod Q)/Q}\\right)<16.242\n\\]\napart from one additive unit per lap for the wrap. At an ordinary jump one label is positive and the other is nonnegative, giving the factor 3/4. The maximum occurs at one of the 22 resets since the expression decreases between them. The tail per group is at most \\(\\sum_{j\\ge21}6592000000/3^j<0.946\\). The cycle product implies \\(F\\sum1/x_i>Q\\rho\\). Hence there must be **more than 25,687,000,000 jumps**.\n\n## Integer packing at length 44\n\nUse the level-list counting idea of [Odd heights of positive Collatz cycles, §§2–3](https://rstation.ai/problems/collatz/papers/210/v1). The exact ordering above fixes all carries independent of the chosen labels. Write H for the number of positive labels. A window of 44 odd dates with \\(r<14\\) highs has deficit \\(14-r\\). Trim s highs at its two ends, leaving \\(L=43-s\\) transitions with both endpoint labels zero. There are \\(s+1\\) possible trims. The low starting phase lies in a cell \\([t,v)\\) between consecutive resets \\((-jP)\\bmod Q\\), \\(0\\le j\\le L\\), with the final endpoint Q appended.\n\nWithin this cell the carry \\(a_j=\\lfloor(t+(j+1)P)/Q\\rfloor-\\lfloor(t+jP)/Q\\rfloor\\) is fixed. Starting at zero, update the label by \\(0\\le e'\\le e+a_j-1\\), counting positive entries and requiring a final zero. Every retained list fixes the valuation word since its exponents are \\(a_j+e-e'\\). The total is \\(S=\\lfloor(t+LP)/Q\\rfloor\\). For any such integer start x, the terminal odd parity in \\(2^S y=3^L x+B\\) fixes one residue of x modulo \\(2^{S+1}\\).\n\nIf \\(M\\le m\\), the initial low states range over an interval of length at most\n\\[\n W=m\\left[0.694(1+v/Q)(v-t)/Q+10^{-9}\\right].\n\\]\nIndeed \\(2^z\\le1+z\\) for \\(0\\le z\\le1\\), so the first term bounds the variation of \\(2^z\\) by its derivative. The perturbations at both ends cost less than the second term. Set \\(n=1+\\lfloor W/2^{S+1}\\rfloor\\). Since every cycle point is a unit modulo 3, at most \\(n-\\lfloor n/3\\rfloor\\) representatives remain. A fixed trim and initial low point determine the whole window in a least cycle. Counting valid lists with \\(r-s\\) interior highs, weighted by \\((s+1)(14-r)\\) and this representative capacity, therefore bounds the total positive deficit D. Double counting gives \\(44H\\ge14Q-D\\).\n\nThe product and the exact phases give\n\\[\n \\rho M/F <\\operatorname{avg} M/x_i\\le e^\\delta(1/(2\\ln2)+1/Q)-H/(4Q)<0.72135-H/(4Q).\n\\]\nHere each high removes at least one quarter of the upper folded sum. First ignore H to get \\(M<1.53F\\). The two passes give\n\n| m | D at most | H at least |\n|---|---:|---:|\n| \\(1.53F\\) | 747,256,925,222 | 278,976,823,540 |\n| \\(1.38F\\) | 718,380,031,962 | 279,633,116,569 |\n\nThe first result in the displayed bound permits the second m. Finally the H cheapest phases remove at least \\((2^{H/Q}-1)/(4\\ln2)\\) in the average, by integrating the decreasing folded weights on the last H cells. Even allowing a factor \\(1/(1+2\\delta)\\) on that saving gives \\(M<1.35F\\).\n\n## A closed rational control at exactly the same P and Q\n\nThe following example isolates what the arithmetic of the period alone cannot settle. Let \\(t_i=iP\\bmod Q\\). Assign label 1 to the phase interval \\([241841547275,252073305044)\\), label 1 to each of 11409130880 and 12486104523, and labels \\(1,1,2,2,3\\) to \\(55809587832+jP\\bmod Q\\) for \\(j=0,\\dots,4\\). All others have label zero. Write \\(V_i=\\lfloor iP/Q\\rfloor-e_{t_i}\\). The increments \\(v_i\\) are positive. Define\n\\[\n x_i=\\sum_{j=1}^\\infty \\frac{3^{j-1}}{2^{V_i-V_{i-j}}}\n =\\frac{2^{e_{t_i}+t_i/Q}}{3(1-e^{-\\delta})}\n    \\sum_{j=1}^Q e^{-j\\delta/Q}2^{-e_{t_{i-j}}-t_{i-j}/Q}.\n\\]\nIt is a closed positive rational orbit of the exact affine law. The numerators over \\(2^P-3^Q\\) are odd and units modulo 3 by their last and first terms. Coprimality of P,Q forces the full period. After removing the leading power of two, the remaining factors differ by at most \\(e^\\delta\\) in ratio. They exceed \\(1.5F\\) by the left endpoint sum for \\(2^{-z}\\), deducting half the phase-band size and 7 extra units before dividing by Q. Comparison to phase zero gives width above 10 and more than 1 percent at or above twice the minimum.\n\nEach length-15 preceding word uniquely fixes the terminal residue modulo \\(3^{15}\\). Split at the 152 distinct shifts of the label boundaries and phase wraps under the preceding 15 steps. Within each cell the word, residue and terminal label are constant. The same inverse maximum \\(G_h(r)\\) as in the survivor calculation is 1 at depth zero and otherwise the maximum of 1 and \\(3G_{h-1}((2^v r-1)/3)/2^v\\) over integral reverse steps. At each left endpoint the lower height \\(1.5\\,2^{e_t+t/Q}\\) exceeds \\(G_{15}\\) by more than 0.01. In an exact affine inverse path the subtraction from the starting height before multiplying by \\(2^{\\sum v}/3^k\\) is below \\((3/2)^{15}\\), far below \\(0.01F\\). Thus every 3-integral inverse path through fifteen odd steps stays above F.\n\nAmong primes through one million the raw denominator has precisely 29, 311, 8831 and 105907 as divisors, each to the first power. For each such prime take \\(z=3^a2^b\\) where \\(aP+bQ=1\\). Then \\(z^Q=2\\) and \\(z^P=3\\). The phase-zero numerator divided by \\(3^{Q-1}\\) equals \\(\\sum_t z^{-t}2^{-e_t}\\) modulo the prime. Summing the interval geometrically and adjusting the seven exceptional phases gives zero for each prime. Since every raw valuation is exact, cancellation extends around the orbit. Its reduced denominators are therefore coprime to every modulus through one million and every power of those primes.\n\nThe rational control is provably nonintegral. Phases 0 and 1 have the same first 60 valuations and total exponent above 90, whereas every value is below \\(100F<2^{90}\\). Two distinct odd integer starts could not occupy this one dyadic class. Thus the control illustrates the need to identify the real state with its integer residue. It fails the integer packing test, as it should.\n\n## Reproduction\n\nRun verify.py and second.py with Python 3. The second version counts level words by successive returns to zero, checks the inverse paths directly and scans all moduli through one million. The Milfoil design is in rank.json. Milfoil's two Z3 receipts in arithmetic.json verify the final integer roundings given D. The underlying counts use external integer and fraction arithmetic.\n",
+      "results": {
+        "cap153": {
+          "percent": 153,
+          "terms": [
+            273129956444,
+            143922830792,
+            96983529558,
+            60384937228,
+            49534327560,
+            40162684296,
+            30677219874,
+            22565333504,
+            14588488791,
+            8587454510,
+            4332193008,
+            1767988044,
+            532284857,
+            87696756
+          ],
+          "high": 278976823540
+        },
+        "cap138": {
+          "percent": 138,
+          "terms": [
+            273129956444,
+            143922830792,
+            90194062290,
+            54929422784,
+            44820611540,
+            36345890034,
+            27711774776,
+            20359905240,
+            13158310410,
+            7745971250,
+            3907431451,
+            1594665672,
+            480100231,
+            79099048
+          ],
+          "high": 279633116569
+        },
+        "control": {
+          "primes": [
+            [
+              29,
+              3,
+              16,
+              0
+            ],
+            [
+              311,
+              109,
+              221,
+              0
+            ],
+            [
+              8831,
+              7198,
+              1838,
+              0
+            ],
+            [
+              105907,
+              2048,
+              96976,
+              0
+            ]
+          ],
+          "edges": [
+            [
+              0,
+              6622597,
+              "1",
+              0
+            ],
+            [
+              4057833518,
+              12468448,
+              "1",
+              0
+            ],
+            [
+              4057833519,
+              6622597,
+              "1",
+              0
+            ],
+            [
+              11409130880,
+              13245194,
+              "243/128",
+              1
+            ],
+            [
+              11409130881,
+              6622597,
+              "1",
+              0
+            ],
+            [
+              12486104523,
+              13245194,
+              "243/128",
+              1
+            ],
+            [
+              12486104524,
+              6622597,
+              "1",
+              0
+            ],
+            [
+              13847755993,
+              12676042,
+              "1",
+              0
+            ],
+            [
+              18184632085,
+              4350133,
+              "531441/524288",
+              0
+            ],
+            [
+              24079513762,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              29593762965,
+              6622597,
+              "1",
+              0
+            ],
+            [
+              29593762966,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              30670736608,
+              6622597,
+              "1",
+              0
+            ],
+            [
+              30670736609,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              32032388078,
+              3079657,
+              "531441/524288",
+              0
+            ],
+            [
+              42264145847,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              55809587832,
+              10942283,
+              "531441/262144",
+              1
+            ],
+            [
+              55809587833,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              73994219917,
+              1266634,
+              "1594323/1048576",
+              0
+            ],
+            [
+              73994219918,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              88121018484,
+              4760002,
+              "2187/2048",
+              0
+            ],
+            [
+              99530149364,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              99530149365,
+              4760002,
+              "2187/2048",
+              0
+            ],
+            [
+              100607123007,
+              12645595,
+              "531441/524288",
+              0
+            ],
+            [
+              100607123008,
+              4760002,
+              "2187/2048",
+              0
+            ],
+            [
+              101968774477,
+              7377841,
+              "2187/2048",
+              0
+            ],
+            [
+              112200532246,
+              4760002,
+              "2187/2048",
+              0
+            ],
+            [
+              143930606316,
+              980101,
+              "6561/4096",
+              0
+            ],
+            [
+              143930606317,
+              4760002,
+              "2187/2048",
+              0
+            ],
+            [
+              158057404883,
+              11037649,
+              "9/8",
+              0
+            ],
+            [
+              162115238401,
+              1471711,
+              "9/8",
+              0
+            ],
+            [
+              162115238402,
+              11037649,
+              "9/8",
+              0
+            ],
+            [
+              169466535763,
+              4760002,
+              "2187/2048",
+              0
+            ],
+            [
+              169466535764,
+              11037649,
+              "9/8",
+              0
+            ],
+            [
+              170543509406,
+              4760002,
+              "2187/2048",
+              0
+            ],
+            [
+              170543509407,
+              11037649,
+              "9/8",
+              0
+            ],
+            [
+              171905160876,
+              5292481,
+              "9/8",
+              0
+            ],
+            [
+              176242036968,
+              8481127,
+              "4782969/4194304",
+              0
+            ],
+            [
+              182136918645,
+              14226295,
+              "4782969/4194304",
+              0
+            ],
+            [
+              187651167848,
+              11037649,
+              "9/8",
+              0
+            ],
+            [
+              187651167849,
+              14226295,
+              "4782969/4194304",
+              0
+            ],
+            [
+              188728141491,
+              11037649,
+              "9/8",
+              0
+            ],
+            [
+              188728141492,
+              14226295,
+              "4782969/4194304",
+              0
+            ],
+            [
+              213866992715,
+              10271231,
+              "4782969/1048576",
+              2
+            ],
+            [
+              213866992716,
+              14226295,
+              "4782969/4194304",
+              0
+            ],
+            [
+              232051624800,
+              6805804,
+              "14348907/8388608",
+              0
+            ],
+            [
+              232051624801,
+              14226295,
+              "4782969/4194304",
+              0
+            ],
+            [
+              241841547275,
+              14103683,
+              "4782969/2097152",
+              1
+            ],
+            [
+              246178423367,
+              7122779,
+              "19683/8192",
+              1
+            ],
+            [
+              252073305044,
+              10735843,
+              "19683/16384",
+              0
+            ],
+            [
+              257587554247,
+              14226295,
+              "4782969/4194304",
+              0
+            ],
+            [
+              257587554248,
+              10735843,
+              "19683/16384",
+              0
+            ],
+            [
+              258664527890,
+              14226295,
+              "4782969/4194304",
+              0
+            ],
+            [
+              258664527891,
+              10735843,
+              "19683/16384",
+              0
+            ],
+            [
+              260026179360,
+              4712845,
+              "19683/16384",
+              0
+            ],
+            [
+              270257937129,
+              10735843,
+              "19683/16384",
+              0
+            ],
+            [
+              301988011199,
+              4689841,
+              "59049/32768",
+              0
+            ],
+            [
+              301988011200,
+              10735843,
+              "19683/16384",
+              0
+            ],
+            [
+              316114809766,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              327523940646,
+              10735843,
+              "19683/16384",
+              0
+            ],
+            [
+              327523940647,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              328600914289,
+              10735843,
+              "19683/16384",
+              0
+            ],
+            [
+              328600914290,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              329962565759,
+              2366815,
+              "81/64",
+              0
+            ],
+            [
+              340194323528,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              371924397598,
+              8761364,
+              "19683/2048",
+              3
+            ],
+            [
+              371924397599,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              390109029683,
+              2275690,
+              "81/64",
+              0
+            ],
+            [
+              390109029684,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              399898952158,
+              2552482,
+              "81/64",
+              0
+            ],
+            [
+              404235828250,
+              5800177,
+              "177147/131072",
+              0
+            ],
+            [
+              410130709927,
+              12077824,
+              "177147/131072",
+              0
+            ],
+            [
+              415644959130,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              415644959131,
+              12077824,
+              "177147/131072",
+              0
+            ],
+            [
+              416721932773,
+              8830129,
+              "81/64",
+              0
+            ],
+            [
+              416721932774,
+              12077824,
+              "177147/131072",
+              0
+            ],
+            [
+              418083584243,
+              8889178,
+              "177147/131072",
+              0
+            ],
+            [
+              428315342012,
+              12077824,
+              "177147/131072",
+              0
+            ],
+            [
+              460045416082,
+              1688845,
+              "531441/262144",
+              0
+            ],
+            [
+              460045416083,
+              12077824,
+              "177147/131072",
+              0
+            ],
+            [
+              474172214649,
+              6346669,
+              "729/512",
+              0
+            ],
+            [
+              485581345529,
+              12077824,
+              "177147/131072",
+              0
+            ],
+            [
+              485581345530,
+              6346669,
+              "729/512",
+              0
+            ],
+            [
+              486658319172,
+              12077824,
+              "177147/131072",
+              0
+            ],
+            [
+              486658319173,
+              6346669,
+              "729/512",
+              0
+            ],
+            [
+              488019970642,
+              9837121,
+              "729/512",
+              0
+            ],
+            [
+              498251728411,
+              6346669,
+              "729/512",
+              0
+            ],
+            [
+              529981802481,
+              10872739,
+              "2187/1024",
+              0
+            ],
+            [
+              529981802482,
+              6346669,
+              "729/512",
+              0
+            ],
+            [
+              544108601048,
+              9933896,
+              "3/2",
+              0
+            ],
+            [
+              548166434566,
+              11528219,
+              "3/2",
+              0
+            ],
+            [
+              548166434567,
+              9933896,
+              "3/2",
+              0
+            ],
+            [
+              555517731928,
+              6346669,
+              "729/512",
+              0
+            ],
+            [
+              555517731929,
+              9933896,
+              "3/2",
+              0
+            ],
+            [
+              556594705571,
+              6346669,
+              "729/512",
+              0
+            ],
+            [
+              556594705572,
+              9933896,
+              "3/2",
+              0
+            ],
+            [
+              557956357041,
+              11839610,
+              "3/2",
+              0
+            ],
+            [
+              562293233133,
+              6525200,
+              "1594323/1048576",
+              0
+            ],
+            [
+              568188114810,
+              4619486,
+              "1594323/1048576",
+              0
+            ],
+            [
+              573702364013,
+              9933896,
+              "3/2",
+              0
+            ],
+            [
+              573702364014,
+              4619486,
+              "1594323/1048576",
+              0
+            ],
+            [
+              574779337656,
+              9933896,
+              "3/2",
+              0
+            ],
+            [
+              574779337657,
+              4619486,
+              "1594323/1048576",
+              0
+            ],
+            [
+              599918188880,
+              2064518,
+              "1594323/524288",
+              1
+            ],
+            [
+              599918188881,
+              4619486,
+              "1594323/1048576",
+              0
+            ],
+            [
+              618102820965,
+              9074405,
+              "4782969/2097152",
+              0
+            ],
+            [
+              618102820966,
+              4619486,
+              "1594323/1048576",
+              0
+            ],
+            [
+              632229619532,
+              14314457,
+              "6561/4096",
+              0
+            ],
+            [
+              643638750412,
+              4619486,
+              "1594323/1048576",
+              0
+            ],
+            [
+              643638750413,
+              14314457,
+              "6561/4096",
+              0
+            ],
+            [
+              644715724055,
+              4619486,
+              "1594323/1048576",
+              0
+            ],
+            [
+              644715724056,
+              14314457,
+              "6561/4096",
+              0
+            ],
+            [
+              646077375525,
+              11066762,
+              "6561/4096",
+              0
+            ],
+            [
+              656309133294,
+              14314457,
+              "6561/4096",
+              0
+            ],
+            [
+              688039207364,
+              1470152,
+              "19683/8192",
+              0
+            ],
+            [
+              688039207365,
+              14314457,
+              "6561/4096",
+              0
+            ],
+            [
+              702166005931,
+              2207567,
+              "27/16",
+              0
+            ],
+            [
+              713575136811,
+              14314457,
+              "6561/4096",
+              0
+            ],
+            [
+              713575136812,
+              2207567,
+              "27/16",
+              0
+            ],
+            [
+              714652110454,
+              14314457,
+              "6561/4096",
+              0
+            ],
+            [
+              714652110455,
+              2207567,
+              "27/16",
+              0
+            ],
+            [
+              716013761924,
+              7938722,
+              "27/16",
+              0
+            ],
+            [
+              720350638016,
+              12721691,
+              "14348907/8388608",
+              0
+            ],
+            [
+              726245519693,
+              6990536,
+              "14348907/8388608",
+              0
+            ],
+            [
+              731759768896,
+              2207567,
+              "27/16",
+              0
+            ],
+            [
+              731759768897,
+              6990536,
+              "14348907/8388608",
+              0
+            ],
+            [
+              732836742539,
+              2207567,
+              "27/16",
+              0
+            ],
+            [
+              732836742540,
+              6990536,
+              "14348907/8388608",
+              0
+            ],
+            [
+              757975593763,
+              1057940,
+              "14348907/2097152",
+              2
+            ],
+            [
+              757975593764,
+              6990536,
+              "14348907/8388608",
+              0
+            ],
+            [
+              776160225848,
+              3034253,
+              "14348907/8388608",
+              0
+            ],
+            [
+              776160225849,
+              6990536,
+              "14348907/8388608",
+              0
+            ],
+            [
+              785950148323,
+              3403309,
+              "14348907/8388608",
+              0
+            ],
+            [
+              790287024415,
+              12516538,
+              "59049/32768",
+              0
+            ],
+            [
+              796181906092,
+              1754858,
+              "59049/32768",
+              0
+            ],
+            [
+              801696155295,
+              6990536,
+              "14348907/8388608",
+              0
+            ],
+            [
+              801696155296,
+              1754858,
+              "59049/32768",
+              0
+            ],
+            [
+              802773128938,
+              6990536,
+              "14348907/8388608",
+              0
+            ],
+            [
+              802773128939,
+              1754858,
+              "59049/32768",
+              0
+            ],
+            [
+              804134780408,
+              7069268,
+              "59049/32768",
+              0
+            ],
+            [
+              814366538177,
+              1754858,
+              "59049/32768",
+              0
+            ],
+            [
+              846096612247,
+              7034762,
+              "177147/65536",
+              0
+            ],
+            [
+              846096612248,
+              1754858,
+              "59049/32768",
+              0
+            ],
+            [
+              860223410814,
+              13245194,
+              "243/128",
+              0
+            ],
+            [
+              871632541694,
+              1754858,
+              "59049/32768",
+              0
+            ],
+            [
+              871632541695,
+              13245194,
+              "243/128",
+              0
+            ],
+            [
+              872709515337,
+              1754858,
+              "59049/32768",
+              0
+            ],
+            [
+              872709515338,
+              13245194,
+              "243/128",
+              0
+            ],
+            [
+              874071166807,
+              3550223,
+              "243/128",
+              0
+            ],
+            [
+              884302924576,
+              13245194,
+              "243/128",
+              0
+            ],
+            [
+              916032998646,
+              9714016,
+              "729/256",
+              0
+            ],
+            [
+              916032998647,
+              13245194,
+              "243/128",
+              0
+            ]
+          ],
+          "phase_band": [
+            241841547275,
+            252073305044
+          ],
+          "extra": [
+            [
+              55809587832,
+              1
+            ],
+            [
+              599918188880,
+              1
+            ],
+            [
+              213866992715,
+              2
+            ],
+            [
+              757975593763,
+              2
+            ],
+            [
+              371924397598,
+              3
+            ],
+            [
+              11409130880,
+              1
+            ],
+            [
+              12486104523,
+              1
+            ]
+          ],
+          "p": 1474268398261,
+          "q": 930159797213
+        }
+      },
+      "second": "153 278976823540\n138 279633116569\ndirect inverse traversal 14098\ndivisor screen passed\n",
+      "exploratory": [
+        "Generic trimmed count lower fraction 0.1932286",
+        "Phase-specific coarse bound 0.2869290",
+        "Tighter upper bounds 1.53 F and 1.38 F paired with the simple interval derivative gave 0.2933553 and 0.2944672. Removing multiples of three improved these to 0.2973183 and 0.2979561 before the final derivative refinement.",
+        "Isolated height pattern trial comparisons and interval search appear in motif.py. Only the exact witness in verify.py supports a claim."
+      ],
+      "arithmetic": {
+        "sha256:a21af7016d1737ccecd15a11e68138aacf7ff7f91942c1bbfbde4fa720c1fcbe": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "cap153",
+              "statement": "For Q=930159797213 and the supplied 153/100 minimum multiplier pass, 44 H ≥ 14 Q − 747256925222 implies integer H ≥ 278976823540.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The window deficits and upper bound on the minimum are supplied inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "H": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "H": 44
+                      },
+                      "op": ">=",
+                      "rhs": "12274980235760"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "H": 1
+                    },
+                    "op": ">=",
+                    "rhs": "278976823540"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "sha256:c3702df0e8d7db80ae0df42308759bf88793e1b495ed4bb0d3bbba54c6a30927": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "cap138",
+              "statement": "For Q=930159797213 and the supplied 138/100 minimum multiplier pass, 44 H ≥ 14 Q − 718380031962 implies integer H ≥ 279633116569.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The window deficits and upper bound on the minimum are supplied inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "H": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "H": 44
+                      },
+                      "op": ">=",
+                      "rhs": "12303857129020"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "H": 1
+                    },
+                    "op": ">=",
+                    "rhs": "279633116569"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "files": {
+        "basic.py": "from fractions import Fraction as R\nimport math,json\nfrom pathlib import Path\nF=2075*2**60\nQ=930159797213\ndef logbounds(k):\n t=R(k-1,k+1)\n l=sum(2*t**j/j for j in range(1,151,2))\n return l,l+2*t**151/151/(1-t*t)\na,A=logbounds(2);b,B=logbounds(3)\nP=1+int(Q*b/A)\nassert (P-1)*A<Q*b<Q*B<P*a\nlo=P*a-Q*B;hi=P*A-Q*b\nL=3*F*lo/Q;U=3*F*hi/Q\nassert R(474664646943,10**12)<L<U<R(474664646944,10**12)\ndef scan(limit):\n small=[]\n for t in range(2,limit+1):\n  if pow(2,P,t)==pow(3,Q,t):small.append(t)\n return small\nif __name__=='__main__':\n print(P,Q,math.gcd(P,Q),float(lo),float(L),float(U))\n x,y=P,Q\n while y:\n  print(x//y,end=' '); x,y=y,x%y\n print()\n print(scan(2000)[:20])\n",
+        "primes.py": "from basic import *\ndef prime_factors(n=1000000):\n a=bytearray(n+1);p=[]\n for i in range(2,n+1):\n  if a[i]:continue\n  if pow(2,P,i)==pow(3,Q,i):\n   assert pow(2,P,i*i)!=pow(3,Q,i*i)\n   p.append(i)\n  if i*i<=n:a[i*i:n+1:i]=bytes([1])*((n-i*i)//i+1)\n return p\nif __name__=='__main__':print(prime_factors())\n",
+        "repair.py": "from basic import *\nfrom primes import prime_factors\nfrom itertools import product\nT=6*Q//100\nA=26*Q//100\nB=271*Q//1000\nmajor=[1,1,2,2,3]\nspecial=[((T+i*P)%Q,e)for i,e in enumerate(major)]\ndef root(m):\n a=pow(P,-1,Q)\n b=(1-a*P)//Q\n z=pow(3,a,m)*pow(2,b,m)%m\n assert pow(z,P,m)==3%m and pow(z,Q,m)==2%m\n return z\ndef initial(m):\n z=root(m);q=pow(z,-1,m)\n geom=lambda l,r:(pow(q,l,m)-pow(q,r,m))*pow(1-q,-1,m)%m\n return (geom(0,Q)-pow(2,-1,m)*geom(A,B)+sum((pow(2,-e,m)-1)*pow(q,t,m) for t,e in special))%m\ndef pairterms(m):\n h=pow(root(m),-1,m)\n arr=[1]\n while (arr[-1]*h)%m!=1:arr.append(arr[-1]*h%m)\n r=len(arr)\n want=2*initial(m)%m\n j={v:i for i,v in enumerate(arr)}\n return r,[(i,j[k])for i,v in enumerate(arr) if (k:=(want-v)%m) in j]\ndef crt(a,u,b,v):\n g=math.gcd(u,v)\n if (a-b)%g:return None\n return a+u*(((b-a)//g*pow(u//g,-1,v//g))%(v//g))\ndef valid(t):\n return 0<t<2*Q-P and not any(A<=(t+i*P)%Q<B for i in range(-15,16)) and not any((t+i*P)%Q==T for i in range(-19,16))\ndef solve():\n m=1;a=b=0\n for p in prime_factors():\n  r,s=pairterms(p)\n  for v,w in s:\n   x=crt(a,m,v,r);y=crt(b,m,w,r)\n   if x!=None and y!=None:break\n  assert x!=None and y!=None\n  a=x;b=y;m=math.lcm(m,r)\n  print(p,r,len(s),m,a,b)\n for j in range(a,Q,m):\n  if not valid(j):continue\n  for k in range(b,Q,m):\n   if valid(k) and not any(k==(j+i*P)%Q for i in range(-15,16)):\n    return j,k\nif __name__=='__main__':print(solve())\n",
+        "motif.py": "from basic import *\nfrom functools import lru_cache\nfrom itertools import product\nW=3**15\n@lru_cache(None)\ndef G(r,k=15):\n if k<1:return R(1)\n g=R(1)\n v=1\n while 2**(v+k-1)<3**k:\n  k0=((1<<v)*r-1)\n  if k0%3==0:\n   g=max(g,R(3,1<<v)*G((k0//3)%(3**(k-1)),k-1))\n  v+=1\n return g\n\ndef test(t,e,L=1.5):\n ext=len(e)\n def v(i):return (t+i*P)//Q-(e[i] if 0<=i<ext else 0)\n s=0;worst=10;best=1\n for j in range(-14,ext+15):\n  a=v(j)-v(j-1)\n  if a<=0:return None\n  s=((3*s+1)*pow(2**a,-1,W))%W\n  if j>=0:\n   y=2**(((t+j*P)%Q)/Q+(e[j] if j<ext else 0))\n   worst=min(worst,y/float(G(s))*L);best=max(best,y)\n return worst,best\ndef windows(e):\n ext=len(e)\n points=sorted({(-j*P)%Q for j in range(-15,ext+15)}|{0,Q})\n return [(a/Q,b/Q,q)for a,b in zip(points,points[1:]) if (q:=test(a,e)) and q[0]>1]\nif __name__=='__main__':\n for e in [[1],[1,1,2],[1,1,2,3],[1,2,2,3],[1,2,2,3,4],[1,1,2,2,3]]:\n  w=windows(e);print(e,len(w),[(round(a,4),round(b,4),round(x[0],3),round(x[1],3))for a,b,x in w][:24])\n",
+        "capacity.py": "from basic import *\nfrom functools import lru_cache\nM=int(F/L)+1\ndef cat(n):return math.comb(2*n,n)//(n+1)\ndef crude(w,h):\n removed=0\n for r in range(h+1):\n  for s in range(r+1):\n   zero=w-r\n   n=zero-1; k=r-s\n   cap=n*math.comb(n+2*k,k)//(n+2*k) if n else int(k==0)\n   removed+=(s+1)*cap*(M//3**(w-s-1)+w-s)\n return (h+1)*(Q-removed)/(w*Q)\nif __name__=='__main__':\n print('crude',max((crude(w,h),w,h)for w in range(24,62) for h in range(1,14)))\nfrom collections import defaultdict\n@lru_cache(None)\ndef counter(l,h):\n # exact upper bound by fixed rotation\n tot=[0]*(h+1)\n capacity=0\n pts=sorted({(-j*P)%Q for j in range(l+1)}|{Q})\n for t,v in zip(pts,pts[1:]):\n  den=1<<(1+(t+l*P)//Q)\n  # M(1.4(v-t)/Q+1e-9)\n  ct=1+(M*(14*(v-t)*10**8+Q))//(Q*10**9*den)\n  capacity+=ct\n  dp={(0,0):1}\n  for j in range(l):\n   a=(t+(j+1)*P)//Q-(t+j*P)//Q\n   q=defaultdict(int)\n   for (k,r),count in dp.items():\n    q[0,r]+=count\n    if r<h:\n     for nxt in range(1,k+a):q[nxt,r+1]+=count\n   dp=q\n  for r in range(h+1):tot[r]+=ct*dp.get((0,r),0)\n return tot\ndef precise(w,h,table,flag=False):\n ratios=[];uncovered=[]\n for k in range(1,h+1):\n  lost=sum((s+1)*(k-r)*table[w-s-1][r-s] for r in range(k) for s in range(r+1))\n  uncovered.append(lost)\n  ratios.append((k*Q-lost)/(w*Q))\n return max(ratios),ratios.index(max(ratios))+1,w\nif __name__=='__main__':\n t={i:counter(i,13)for i in range(26,48)}\n print('phase',max(precise(w,13,t) for w in range(40,49)))\n",
+        "screen.py": "from basic import *\nfrom functools import lru_cache\nM=int(F/L)+1\ndef cat(n):return math.comb(2*n,n)//(n+1)\ndef crude(w,h):\n removed=0\n for r in range(h+1):\n  for s in range(r+1):\n   zero=w-r\n   n=zero-1; k=r-s\n   cap=n*math.comb(n+2*k,k)//(n+2*k) if n else int(k==0)\n   removed+=(s+1)*cap*(M//3**(w-s-1)+w-s)\n return (h+1)*(Q-removed)/(w*Q)\nif __name__=='__main__':\n print('crude',max((crude(w,h),w,h)for w in range(24,62) for h in range(1,14)))\nfrom collections import defaultdict\n@lru_cache(None)\ndef counter(l,h):\n # exact upper bound by fixed rotation\n tot=[0]*(h+1)\n capacity=0\n pts=sorted({(-j*P)%Q for j in range(l+1)}|{Q})\n for t,v in zip(pts,pts[1:]):\n  den=1<<(1+(t+l*P)//Q)\n  # M(1.4(v-t)/Q+1e-9)\n  lim=(M*(14*(v-t)*10**8+Q))//(Q*10**9*den)\n  ct=lim+1-(lim+1)//3\n  capacity+=ct\n  dp={(0,0):1}\n  for j in range(l):\n   a=(t+(j+1)*P)//Q-(t+j*P)//Q\n   q=defaultdict(int)\n   for (k,r),count in dp.items():\n    q[0,r]+=count\n    if r<h:\n     for nxt in range(1,k+a):q[nxt,r+1]+=count\n   dp=q\n  for r in range(h+1):tot[r]+=ct*dp.get((0,r),0)\n return tot\ndef precise(w,h,table,flag=False):\n ratios=[];uncovered=[]\n for k in range(1,h+1):\n  lost=sum((s+1)*(k-r)*table[w-s-1][r-s] for r in range(k) for s in range(r+1))\n  uncovered.append(lost)\n  ratios.append((k*Q-lost)/(w*Q))\n return max(ratios),ratios.index(max(ratios))+1,w\nif __name__=='__main__':\n t={i:counter(i,13)for i in range(26,48)}\n print('phase',max(precise(w,13,t) for w in range(40,49)))\n",
+        "finalcap.py": "from basic import *\nfrom functools import lru_cache\nM=int(F/L)+1\ndef cat(n):return math.comb(2*n,n)//(n+1)\ndef crude(w,h):\n removed=0\n for r in range(h+1):\n  for s in range(r+1):\n   zero=w-r\n   n=zero-1; k=r-s\n   cap=n*math.comb(n+2*k,k)//(n+2*k) if n else int(k==0)\n   removed+=(s+1)*cap*(M//3**(w-s-1)+w-s)\n return (h+1)*(Q-removed)/(w*Q)\nif __name__=='__main__':\n print('crude',max((crude(w,h),w,h)for w in range(24,62) for h in range(1,14)))\nfrom collections import defaultdict\n@lru_cache(None)\ndef counter(l,h):\n # exact upper bound by fixed rotation\n tot=[0]*(h+1)\n capacity=0\n pts=sorted({(-j*P)%Q for j in range(l+1)}|{Q})\n for t,v in zip(pts,pts[1:]):\n  den=1<<(1+(t+l*P)//Q)\n  # M(1.4(v-t)/Q+1e-9)\n  lim=(M*(694*(Q+v)*(v-t)*10**6+Q*Q))//(Q*Q*10**9*den)\n  ct=lim+1-(lim+1)//3\n  capacity+=ct\n  dp={(0,0):1}\n  for j in range(l):\n   a=(t+(j+1)*P)//Q-(t+j*P)//Q\n   q=defaultdict(int)\n   for (k,r),count in dp.items():\n    q[0,r]+=count\n    if r<h:\n     for nxt in range(1,k+a):q[nxt,r+1]+=count\n   dp=q\n  for r in range(h+1):tot[r]+=ct*dp.get((0,r),0)\n return tot\ndef precise(w,h,table,flag=False):\n ratios=[];uncovered=[]\n for k in range(1,h+1):\n  lost=sum((s+1)*(k-r)*table[w-s-1][r-s] for r in range(k) for s in range(r+1))\n  uncovered.append(lost)\n  ratios.append((k*Q-lost)/(w*Q))\n return max(ratios),ratios.index(max(ratios))+1,w\nif __name__=='__main__':\n t={i:counter(i,13)for i in range(26,48)}\n print('phase',max(precise(w,13,t) for w in range(40,49)))\n",
+        "rank.py": "from pathlib import Path\nimport json,subprocess\nrecords=[]\nfor costs in [[1,1,1],[1,1.4,2]]:\n tests={}\n for d,name in enumerate(('primitive','height','prime')):\n  tests[name]=dict(cost=costs[d],likelihoods={f'case{s}':dict(out=int(s<=d),survive=int(s>d))for s in range(4)})\n q=dict(version='milfoil/v1',operation='investigate',cost_unit='relative arithmetic screen',prior={k:0.25 for k in tests['primitive']['likelihoods']},tests=tests)\n r=json.loads(subprocess.run(['milfoil','agent'],input=json.dumps(q),text=True,capture_output=True).stdout)\n assert r['ok']\n print([(a['test'],a['bits_per_cost']) for a in r['result']['ranking']])\n records.append(dict(request=q,response=r))\nPath('rank.json').write_text(json.dumps(records,indent=2)+'\\n')\n",
+        "verify.py": "from basic import *\nfrom primes import prime_factors\nfrom repair import A as band0,B as band1,T,major,special,initial,root,solve\nfrom motif import G\nfrom fractions import Fraction as R\nfrom collections import defaultdict\ns=pow(P,-1,Q)\nd=Q-s\nassert d==72057431991 and math.gcd(P,Q)==1\ngg=(a+d*lo)/Q-(541*d+128000)*R(1,3000*F)\nHH=(A+d*hi)/Q\nassert gg>R(79,10**15) and HH<R(5511,10**15)\nassert hi<R(62,10**12)\nassert F*HH/(2*(1-HH))<6592000000\nassert R(693,1000)<a<A<R(694,1000)\nIupper=R(1,2)/a\nassert (Iupper+R(1,Q))/(1-hi)< R(72135,10**5)\nassert R(72135,10**5)/L<R(153,100)\ndef expdown(z):\n return sum(z**i/math.factorial(i) for i in range(7))\ndef jumpcount():\n # Jump + 21 low steps, plus a geometric tail for 21 and above.\n score=[]\n for j in range(22):\n  t=(-j*P)%Q\n  vals=[1/expdown(a*R((t+i*P)%Q,Q))for i in range(22)]\n  score.append((3*vals[0]/4+sum(vals[1:]))/(1-hi))\n assert max(score)<R(16242,1000)\n assert R(3*6592000000,2*3**21)<R(946,1000)\n assert (Q*L-1)/(R(17188,1000))>25687000000\ndef cap(percent):\n M=F*R(percent,100)\n terms=[]\n for trim in range(14):\n  l=43-trim\n  pts=sorted({(-j*P)%Q for j in range(l+1)}|{Q})\n  weighted=0\n  for t,v in zip(pts,pts[1:]):\n   n=1+(M*(694*(Q+v)*(v-t)*10**6+Q*Q))//(Q*Q*10**9*(1<<(1+(t+l*P)//Q)))\n   n-=n//3\n   dp={(0,0):1}\n   for j in range(l):\n    step=(t+(j+1)*P)//Q-(t+j*P)//Q\n    nxt=defaultdict(int)\n    for (e,h),value in dp.items():\n     for ee in range(e+step):\n      hh=h+(ee>0)\n      if hh+trim<14:nxt[ee,hh]+=value\n    dp=nxt\n   weighted+=n*sum((14-trim-r)*dp.get((0,r),0)for r in range(14-trim))\n  terms.append(weighted*(trim+1))\n high=(14*Q-sum(terms)+43)//44\n return dict(percent=percent,terms=terms,high=high)\ndef rational():\n repairs=[11409130880,12486104523]\n assert tuple(repairs)==solve()\n points=dict(special+[(t,1) for t in repairs])\n assert len(points)==7 and all(not band0<=t<band1 for t in points)\n assert R(1,100)<R(band1-band0,Q)<R(11,1000)\n beta=(1/(2*A)-R(band1-band0,2*Q)-R(7,Q))*(1-hi)/U\n assert beta>R(3,2)\n peaks=(T+4*P)%Q\n assert peaks*100>39*Q and points[peaks]==3\n assert (1-hi)*8*expdown(a*R(39,100))>10\n assert (1-hi)*expdown(a*R(band0,Q))>1\n def E(t):\n  return points.get(t%Q,int(band0<=t%Q<band1))\n assert E(0)==0\n def V(t,i):\n  return (t+i*P)//Q-E(t+i*P)\n edges=sorted({(h+i*P)%Q for h in [0,band0,band1]+list(points)+[k+1 for k in points] for i in range(16)})\n out=[]\n for t in edges:\n  z=0\n  for i in range(-15,0):\n   v=V(t,i+1)-V(t,i)\n   assert v>=1\n   z=(3*z+1)*pow(2**v,-1,3**15)%3**15\n  g=G(z)\n  low=R(3,2)*expdown(R(693*t,1000*Q))*2**E(t)\n  assert low>g+R(1,100)\n  out.append([t,z,str(g),E(t)])\n for j in range(61):assert V(0,j)==V(1,j)\n assert V(0,60)>90 and 2**90>100*F\n assert 16*Q*(1+hi)/(3*lo)<100*F\n tests=[]\n for p in prime_factors():\n  z=root(p)\n  assert pow(2,P,p*p)!=pow(3,Q,p*p)\n  r=(initial(p)-sum(pow(z,-v,p) for v in repairs)*pow(2,-1,p))%p\n  assert r==0\n  tests.append([p,z,initial(p),r])\n assert [r[0]for r in tests]==[29,311,8831,105907]\n return dict(primes=tests,edges=out,phase_band=[band0,band1],extra=list(points.items()),p=P,q=Q)\nif __name__=='__main__':\n jumpcount()\n low=cap(153); print(low)\n assert R(low['high'],Q)>R(2999,10000)\n assert (R(72135,10**5)-R(2999,40000))/L<R(138,100)\n high=cap(138);print(high)\n assert R(high['high'],Q)>R(30062,100000)\n h=R(30062,100000)\n assert (R(72135,10**5)-(expdown(a*h)-1)/(4*A)/(1+2*hi))/L<R(135,100)\n q=rational()\n print(q['primes'],len(q['edges']))\n obj=dict(cap153=low,cap138=high,control=q)\n file=Path('proof.json')\n if file.exists(): assert json.loads(file.read_text())==json.loads(json.dumps(obj))\n else:file.write_text(json.dumps(obj,indent=2)+'\\n')\n",
+        "second.py": "from functools import lru_cache\nimport json\nfrom pathlib import Path\nasserts=json.load(open('proof.json'))\nq=930159797213;p=1474268398261;f=2075*2**60\nfor percent in [153,138]:\n m=percent*f\n losses=[]\n for n in range(44,30,-1):\n  lim=14-(44-n)\n  loss=0\n  breaks=sorted({(-i*p)%q for i in range(n)}|{q})\n  for lo,hi in zip(breaks,breaks[1:]):\n   v=[(lo+j*p)//q for j in range(n)]\n   steps=tuple(b-a for a,b in zip(v,v[1:]))\n   # Enumerate by the next return to level zero, never exceeding lim positives\n   @lru_cache(None)\n   def excursion(i,k,e):\n    if k==0:return 1\n    return sum(excursion(i+1,k-1,j)for j in range(1,e+steps[i]))\n   @lru_cache(None)\n   def count(i,k):\n    if i==n-1:return int(k==0)\n    return sum(excursion(i,h,0)*count(i+h+1,k-h) for h in range(min(k,n-i-2)+1))\n   span=(694*(q+hi)*(hi-lo)*10**6+q*q)*m\n   den=(1<<(v[-1]+1))*100*q*q*10**9\n   reps=(2*(1+span//den)+2)//3\n   loss+=reps*sum((lim-k)*count(0,k) for k in range(lim))\n  losses.append(loss*(45-n))\n assert losses==asserts['cap'+str(percent)]['terms']\n print(percent,(14*q-sum(losses)+43)//44)\n# Direct nesting check for all integral local inverse paths.\ndef visit(z,s,j,total):\n global nodes\n nodes+=1\n assert s*2**total>3**j\n if j==15:return\n for v in range(1,24-total-(14-j)):\n  t=z*2**v-1\n  if t%3==0:visit(t//3,s,j+1,total+v)\nfrom fractions import Fraction\nfrom math import factorial\nnodes=0\nfor t,z,g,e in asserts['control']['edges']:\n h=Fraction(693*t,1000*q)\n y=Fraction(3,2)*2**e*sum(h**k/factorial(k)for k in range(7))\n visit(z,y,0,0)\nprint('direct inverse traversal',nodes)\n# All divisors, including composites and prime powers, up to 10^6\nfor j in range(2,1000001):\n if pow(2,p,j)!=pow(3,q,j):continue\n m=j\n for r in [29,311,8831,105907]:\n  if m%r==0:m//=r\n assert m==1\nprint('divisor screen passed')\n",
+        "milfoil_check.py": "from pathlib import Path\nimport json\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.resolvent import record_for\nfrom milfoil.findings import evidence_rows\ndocs=json.load(open('proof.json'))\nout=[]\nfor k in (153,138):\n d=docs[f'cap{k}'];total=sum(d['terms'])\n rhs=14*930159797213-total\n msg=f'For Q=930159797213 and the supplied {k}/100 minimum multiplier pass, 44 H ≥ 14 Q − {total} implies integer H ≥ {d[\"high\"]}.'\n model=dict(variables=dict(H='int'),assumptions=[dict(coefficients=dict(H=44),op='>=',rhs=str(rhs))],target=dict(coefficients=dict(H=1),op='>=',rhs=str(d['high'])))\n spec=dict(id='cap'+str(k),statement=msg,question='mathematical_possibility',assumptions=['The window deficits and upper bound on the minimum are supplied inputs.'],parameters=dict(z3=model),stages=[dict(solvers=['z3'])])\n req=dict(version='milfoil/v1',operation='evaluate',claims=[spec])\n resp=agent.run(req); rows=list(evidence_rows(resp['result']))\n assert resp['ok'] and rows[0]['status']=='supported' and agent.run(req)==resp\n chk=dict(request=req,response=resp,receipt_id=digest([req,resp]),purpose=msg)\n out.append(dict(check=chk,native=record_for(chk,True)))\n print(k,total,d['high'],rows[0]['status'])\np=Path('arithmetic.json')\nif p.exists():assert out==json.loads(p.read_text())\nelse:p.write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\\n')\n",
+        "replay.sh": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\nexport PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\npython3 verify.py\npython3 second.py\nif command -v milfoil >/dev/null; then\n python3 rank.py\n \"${MILFOIL_PYTHON:-python3}\" milfoil_check.py\nfi\n"
+      }
+    }
+  }
+}

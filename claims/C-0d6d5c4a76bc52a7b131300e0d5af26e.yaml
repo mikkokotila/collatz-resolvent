@@ -1,0 +1,46 @@
+id: C-0d6d5c4a76bc52a7b131300e0d5af26e
+class: derived_inference
+statement: At either fixed floor the limiting fraction of Q excluded by these two
+  specified period tests rises from 1−G0/ln(2) to 1−G1/ln(2), where G0=10580237664102933069824/443902449389746650087423
+  and G1=14796553482899141197/660602880000000000000.
+uncertainty: medium
+evidence_ids:
+- E-ff4f9ae78f885e2fa05daf940dfb8631
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer Collatz cycles other than the one through 1. Count each possible
+        least odd period Q once, all widths, with P total shortcut steps. Compare
+        fixed tests over inclusive intervals. Freeze the December comparison before
+        changing inputs.
+      - All cycle exclusions are conditional on the specified verification floor and
+        the linked computer-assisted bounds. Survivors need not be realizable. This
+        comparison tests the specified literature filters only. The higher floor is
+        provisional.
+    observed: {}
+  outcome:
+    name: Coverage of candidate odd periods
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At either fixed floor the limiting fraction of Q excluded by these two
+        specified period tests rises from 1−G0/ln(2) to 1−G1/ln(2), where G0=10580237664102933069824/443902449389746650087423
+        and G1=14796553482899141197/660602880000000000000.
+  provenance:
+    evidence_ids:
+    - E-ff4f9ae78f885e2fa05daf940dfb8631
+    source_ids:
+    - S-f7509e8f5595595ab32a5d3ff2501739
+    derivation:
+      kind: calculated
+      method: Integer interval count and irrational rotation
+      inputs:
+      - G0 = 10580237664102933069824/443902449389746650087423
+      - G1 = 14796553482899141197/660602880000000000000
+      - Q > 137500000000
+edition:
+  submission_id: RUN-07a8fe6829304d7584e5541e0185fa76
+  number: 1

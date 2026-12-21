@@ -1,0 +1,49 @@
+id: C-2b69dbdbb5b05a84b269a939d703390f
+class: derived_inference
+statement: Under the common-threshold first-entry comparison (T), the upper-half count
+  summed over B<y≤√H satisfies ΣN_H(y)/H=O((log B)^(−γ)) for all sufficiently large
+  B and every H≥B².
+uncertainty: medium
+evidence_ids:
+- E-e085630d81715035961ea97eb023cf69
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+    observed: {}
+  outcome:
+    name: Uniform moving-minimum estimate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the common-threshold first-entry comparison (T), the upper-half
+        count summed over B<y≤√H satisfies ΣN_H(y)/H=O((log B)^(−γ)) for all sufficiently
+        large B and every H≥B².
+  provenance:
+    evidence_ids:
+    - E-e085630d81715035961ea97eb023cf69
+    source_ids:
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    derivation:
+      kind: calculated
+      method: Report §6. Every minimum in the given range requires reaching the first
+        threshold followed by failure to enter the odd integers up to B under the
+        ceiling.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1

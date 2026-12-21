@@ -1,0 +1,3276 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-d174add073754455add12cda27d13e47",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T23:29:50.755927+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | positive fixed-target counts under a ceiling",
+  "scope": "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+      "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+      "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Lau’s counted blocks would yield an explicit number of predecessors under a ceiling and an asymptotic lower fraction 2c_t/3. A separate first-entry comparison bounds all moving minima. Under the specified premises, the vanishing capped maximum is equivalent to Collatz.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+      "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+      "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-tao",
+      "kind": "publication",
+      "title": "T. Tao, Almost all orbits of the Collatz map attain almost bounded values",
+      "uri": "https://arxiv.org/pdf/1909.03562",
+      "date": null,
+      "locator": "Theorem 1.3, Proposition 1.11, (1.18)–(1.20), pp. 3, 8–9",
+      "excerpt": "Proposition 1.11 compares first-entry laws for neighboring blocks sampled by logarithmic weight.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-kl",
+      "kind": "publication",
+      "title": "I. Krasikov and J. Lagarias, Bounds for the 3x+1 problem using difference inequalities",
+      "uri": "https://arxiv.org/abs/math/0205002",
+      "date": null,
+      "locator": "Theorem 6.1 and §1",
+      "excerpt": "The fixed-target lower bound uses the shortcut map and a sublinear power.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-lau",
+      "kind": "publication",
+      "title": "K. Lau, Explicit Positive Lower Density for the Collatz Conjecture, v2",
+      "uri": "https://hexagonmath.org/pdf/2610.00249v2",
+      "date": null,
+      "locator": "Corollary 1.2, Theorem 1.3, §§5.1–5.3, (6.1), Propositions 7.1, 7.3 and 7.4 and §8. Counted-source definition on p. 24.",
+      "excerpt": "The proof counts distinct odd sources from inverse blocks followed by a terminal first crossing. It reaches the target via one nonperiodic seed.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-mazur",
+      "kind": "publication",
+      "title": "L. Mazur, Natural-density almost-bounded Collatz orbits in logarithmic time, v2",
+      "uri": "https://www.proofatlas.ai/papers/natural-density-log-time-collatz/Mazur_Natural_Density_Collatz_Orbits_in_Logarithmic_Time_v2.pdf",
+      "date": null,
+      "locator": "§2 and Theorem 3.1, (12)–(13), pp. 5–6",
+      "excerpt": "The uniform and logarithmic first-entry laws on the same odd block are compared for both designated blocks.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-allikvere",
+      "kind": "publication",
+      "title": "J. Allikvere, Almost all Collatz orbits attain almost bounded values in natural density",
+      "uri": "https://zenodo.org/records/21499244",
+      "date": null,
+      "locator": "Preserved PDF, §6, Theorem 6.1, (D.1)–(D.2)",
+      "excerpt": "The uniform version compares two neighboring blocks directly. This is a separate route to the same input.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Positive Collatz predecessors under an upper ceiling",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.proof, §§1–7",
+      "excerpt": "Proof separates the first block peaks, long forward tail, repeated paths and unrestricted first-entry assumptions.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-tests",
+      "kind": "simulation",
+      "title": "Ceiling conventions, parity residues and rounded lines",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.controls and replay, verify.py and extension.py",
+      "excerpt": "The endpoint-only test fails already at 5. The finite comparisons check individual conventions and algebra.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-0048de0157816156dfdb7a633be3a3fb",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:0048de0157816156dfdb7a633be3a3fb44a43b429cdcbc8557728e358933ef25",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The external block geometry and elementary power comparisons are supplied inputs.\"],\"domain\":{},\"id\":\"clock\",\"question\":\"mathematical_possibility\",\"statement\":\"If d\\u226516544 and L\\u226510d\\u2212100, then L\\u221239d/4\\u22654036.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"clock\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-9824a83bef620e2014185f6e6720c20c",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:9824a83bef620e2014185f6e6720c20c9feea23acaa414d9faa5a81cd04ab434",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The external block geometry and elementary power comparisons are supplied inputs.\"],\"domain\":{},\"id\":\"margin\",\"question\":\"mathematical_possibility\",\"statement\":\"If d\\u226516544, G\\u2265d\\u22126 and P\\u226424d/25+1, then 100(G\\u2212P)\\u226565476.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"margin\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-6cc5e085c87285107600f87189a28f78",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:6cc5e085c87285107600f87189a28f785f5e101539e842cf9c96c9d5b7fa0971",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The external block geometry and elementary power comparisons are supplied inputs.\"],\"domain\":{},\"id\":\"short\",\"question\":\"mathematical_possibility\",\"statement\":\"For d\\u226516544, 100m\\u226441d and 100A\\u2265158m+18d\\u2212200, one has 1000(A\\u22122m)\\u22656d.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"short\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-374960102e1ffbf16de92282d7d06ca0",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:374960102e1ffbf16de92282d7d06ca068e90abd8e81925a25c377a0b4320de1",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The external block geometry and elementary power comparisons are supplied inputs.\"],\"domain\":{},\"id\":\"late\",\"question\":\"mathematical_possibility\",\"statement\":\"For m\\u2265165 and 8S\\u22655m\\u22125, one has 5S\\u22653m.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"late\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-03f6556926f23412e6bca401e33f7355",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:03f6556926f23412e6bca401e33f7355cd98f0ed3b935d2d2bf2a3722bab8aab",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The external block geometry and elementary power comparisons are supplied inputs.\"],\"domain\":{},\"id\":\"loss\",\"question\":\"mathematical_possibility\",\"statement\":\"For s\\u22650 and L\\u22645+B+329s, one has 329s\\u2265L\\u2212B\\u22125.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"loss\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-contrast",
+      "kind": "derivation",
+      "summary": "One threshold tends to infinity and the other count divided by X tends to zero as a lower bound. Neither conclusion controls a first exit.",
+      "source_ids": [
+        "s-tao",
+        "s-kl",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "C-ed34618d3c4456219c8ca6039b58ed1f",
+        "C-77fdfb34d54f5afd9db5486e35c1e979"
+      ]
+    },
+    {
+      "id": "e-family",
+      "kind": "external",
+      "summary": "Sections 5 and 8 identify the counted words. Propositions 7.1 and 7.3 supply the count and seed used in Proposition 7.4.",
+      "source_ids": [
+        "s-lau"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-window",
+      "kind": "derivation",
+      "summary": "Report §2. The last fifty nonterminal scales bound log₂ X below by 10δ−100. The first three forward blocks cost less than 39δ/4. Later peaks have exponent at most .96δ_i+1 against at least δ_i−6 of inverse growth.",
+      "source_ids": [
+        "s-lau",
+        "s-proof",
+        "s-tests"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-family"
+      ]
+    },
+    {
+      "id": "e-explicit",
+      "kind": "derivation",
+      "summary": "Report §3. Choose dyadic X≤H/(1+2/c_t) within a factor two. A maximal inequality over all parity words loses at most c_t X/2. Later peaks are already below the source.",
+      "source_ids": [
+        "s-lau",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-family",
+        "c-window"
+      ]
+    },
+    {
+      "id": "e-peak",
+      "kind": "derivation",
+      "summary": "Report §4. The rounded-line crossing controls the properly constrained inverse prefixes. A short terminal block forces a parity deficit. Earlier uncontrolled inverse prefixes occur late in forward time. Two binomial tails are power-small since the terminal scale grows at least proportionally to log X.",
+      "source_ids": [
+        "s-lau",
+        "s-proof",
+        "s-tests"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-family",
+        "c-window"
+      ]
+    },
+    {
+      "id": "e-proportional",
+      "kind": "derivation",
+      "summary": "Report §4. Put X=⌊(2H−1)/3⌋. Every first shortcut peak from the retained family is at most H.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-peak"
+      ]
+    },
+    {
+      "id": "e-bijection",
+      "kind": "derivation",
+      "summary": "Report §1. The unique representative is obtained by maximal doubling. If an initial even value recurs the path cycles to its odd part. At 5 the shortcut hits 8 whereas the next odd state is 1.",
+      "source_ids": [
+        "s-proof",
+        "s-tests"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-missed",
+      "kind": "derivation",
+      "summary": "Report §5. Strip powers of two then take an odd step to obtain a missed unit. Selected starts exceed a. After that step every value is a unit, so by minimality none can fall below a, including after arrival.",
+      "source_ids": [
+        "s-lau",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-explicit",
+        "c-proportional",
+        "c-bijection"
+      ]
+    },
+    {
+      "id": "e-initial",
+      "kind": "derivation",
+      "summary": "Report §§3, 6. The parity law to half the base-two logarithm of X has power-small error. Truncate the slope martingale and use the .55 binomial tail with the affine additive error bounded by (3/2)^m−1.",
+      "source_ids": [
+        "s-proof",
+        "s-tests"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-transfer",
+      "kind": "derivation",
+      "summary": "Report §6. Compare logarithmic and uniform laws on adjacent odd blocks. The missing lower portion has power-small mass. The initial-segment estimate allows the failure symbol to be separated from hits at 1.",
+      "source_ids": [
+        "s-tao",
+        "s-mazur",
+        "s-allikvere",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-initial"
+      ]
+    },
+    {
+      "id": "e-postentry",
+      "kind": "derivation",
+      "summary": "Report §6. The bad-entry set depends on X and B. Transfer its probability to Y under (T), then control early exits down to Y^r with D=X/Y. Sum the remaining geometric sequence of errors to the first X_j^r≤B.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-initial"
+      ]
+    },
+    {
+      "id": "e-moving",
+      "kind": "derivation",
+      "summary": "Report §6. Every minimum in the given range requires reaching the first threshold followed by failure to enter the odd integers up to B under the ceiling.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-postentry",
+        "c-bijection"
+      ]
+    },
+    {
+      "id": "e-densitycap",
+      "kind": "derivation",
+      "summary": "Report §6. Choose B then D after the lower density constant. Intersect the uncontrolled target set with the paths reaching B below DX. Finite terminal paths fit below DX eventually. Exclude finitely many starts below the least missed unit.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-initial",
+        "c-bijection",
+        "c-postentry"
+      ]
+    },
+    {
+      "id": "e-equivalence",
+      "kind": "derivation",
+      "summary": "Report §7. Under convergence the finite paths from 2 through B eventually fit below the ceiling. First let H and then B tend to infinity. In the converse direction a single missed unit supplies persistent linear mass.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-moving",
+        "c-densitycap",
+        "C-16aa8b8048385b42908117ccc0f37066"
+      ]
+    },
+    {
+      "id": "e-corollary",
+      "kind": "derivation",
+      "summary": "Lau’s counted families give the lower density premise, and the common-threshold comparison follows from either source route. Report §§5–7 also give a direct lower bound from those families in the nonconvergent case.",
+      "source_ids": [
+        "s-lau",
+        "s-tao",
+        "s-mazur",
+        "s-allikvere",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "External manuscripts supply stated inputs. No proof assistant builds or external computation certificates have been independently reproduced here.",
+        "The ceiling deductions are proposed mathematical implications. Finite tests and Milfoil verify only their indicated auxiliary models.",
+        "Allikvere was inspected through the preserved source, as live access to the repository record failed. No conclusion that all positive starts converge is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-family",
+        "c-transfer",
+        "c-equivalence"
+      ]
+    },
+    {
+      "id": "e-0048de0157816156dfdb7a633be3a3fb",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under If d≥16544 and L≥10d−100, then L−39d/4≥4036. reported clock z3=supported.",
+      "source_ids": [
+        "s-0048de0157816156dfdb7a633be3a3fb"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-9824a83bef620e2014185f6e6720c20c",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476. reported margin z3=supported.",
+      "source_ids": [
+        "s-9824a83bef620e2014185f6e6720c20c"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-6cc5e085c87285107600f87189a28f78",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d. reported short z3=supported.",
+      "source_ids": [
+        "s-6cc5e085c87285107600f87189a28f78"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-374960102e1ffbf16de92282d7d06ca0",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For m≥165 and 8S≥5m−5, one has 5S≥3m. reported late z3=supported.",
+      "source_ids": [
+        "s-374960102e1ffbf16de92282d7d06ca0"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-03f6556926f23412e6bca401e33f7355",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under For s≥0 and L≤5+B+329s, one has 329s≥L−B−5. reported loss z3=supported.",
+      "source_ids": [
+        "s-03f6556926f23412e6bca401e33f7355"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-contrast",
+      "class": "derived_inference",
+      "statement": "The logarithmic-density theorem of Tao (Theorem 1.3) and the X^0.84 fixed-target bound of Krasikov–Lagarias (Theorem 6.1), as stated, do not supply a positive lower density of starts hitting a fixed odd target under a shortcut ceiling.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-contrast"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Prior density comparison"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The logarithmic-density theorem of Tao (Theorem 1.3) and the X^0.84 fixed-target bound of Krasikov–Lagarias (Theorem 6.1), as stated, do not supply a positive lower density of starts hitting a fixed odd target under a shortcut ceiling."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-contrast"
+          ],
+          "source_ids": [
+            "s-tao",
+            "s-kl",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "One threshold tends to infinity and the other count divided by X tends to zero as a lower bound. Neither conclusion controls a first exit.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-family",
+      "class": "observed_fact",
+      "statement": "Lau v2, proof of Proposition 7.4, selects for every odd t prime to three and X≥D_A t a generation j≥23000 with at least c_t X distinct odd sources n in [X/32,X) reaching t. The sources are terminal extensions of inverse blocks based at a seed t₁ with S(t₁)=t.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-family"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Reported counted-source construction"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Lau v2, proof of Proposition 7.4, selects for every odd t prime to three and X≥D_A t a generation j≥23000 with at least c_t X distinct odd sources n in [X/32,X) reaching t. The sources are terminal extensions of inverse blocks based at a seed t₁ with S(t₁)=t."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-family"
+          ],
+          "source_ids": [
+            "s-lau"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-window",
+      "class": "derived_inference",
+      "statement": "For the sources counted in Lau v2, Proposition 7.4, the last three inverse blocks occur within the first ⌊log₂ X⌋ shortcut steps from n. All following shortcut values to the target t lie below n.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-window"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Shortcut clock and later peaks"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the sources counted in Lau v2, Proposition 7.4, the last three inverse blocks occur within the first ⌊log₂ X⌋ shortcut steps from n. All following shortcut values to the target t lie below n."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-window"
+          ],
+          "source_ids": [
+            "s-lau",
+            "s-proof",
+            "s-tests"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §2. The last fifty nonterminal scales bound log₂ X below by 10δ−100. The first three forward blocks cost less than 39δ/4. Later peaks have exponent at most .96δ_i+1 against at least δ_i−6 of inverse growth.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-explicit",
+      "class": "derived_inference",
+      "statement": "Assuming Lau’s counted-source construction, for each fixed odd t prime to three and every integer H≥6/c_t², more than c_t²H/12 odd starts up to H hit t without exceeding H under T.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-explicit"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Explicit ceiling bound"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assuming Lau’s counted-source construction, for each fixed odd t prime to three and every integer H≥6/c_t², more than c_t²H/12 odd starts up to H hit t without exceeding H under T."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-explicit"
+          ],
+          "source_ids": [
+            "s-lau",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §3. Choose dyadic X≤H/(1+2/c_t) within a factor two. A maximal inequality over all parity words loses at most c_t X/2. Later peaks are already below the source.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-peak",
+      "class": "derived_inference",
+      "statement": "Assuming Lau’s counted-source construction, for each fixed t coprime to six, at least c_t X−O_t(X^(1−η)) odd starts n in [X/32,X) reach t with shortcut maximum exactly (3n+1)/2 up to that visit, for some absolute η>0.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-peak"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "First shortcut step as trajectory peak"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assuming Lau’s counted-source construction, for each fixed t coprime to six, at least c_t X−O_t(X^(1−η)) odd starts n in [X/32,X) reach t with shortcut maximum exactly (3n+1)/2 up to that visit, for some absolute η>0."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-peak"
+          ],
+          "source_ids": [
+            "s-lau",
+            "s-proof",
+            "s-tests"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §4. The rounded-line crossing controls the properly constrained inverse prefixes. A short terminal block forces a parity deficit. Earlier uncontrolled inverse prefixes occur late in forward time. Two binomial tails are power-small since the terminal scale grows at least proportionally to log X.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-proportional",
+      "class": "derived_inference",
+      "statement": "Under Lau’s counted-source construction, for each fixed t coprime to six the proportion divided by H of odd starts up to H reaching t under the shortcut ceiling H has lower limit at least 2c_t/3.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-proportional"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Asymptotic ceiling count"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under Lau’s counted-source construction, for each fixed t coprime to six the proportion divided by H of odd starts up to H reaching t under the shortcut ceiling H has lower limit at least 2c_t/3."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-proportional"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §4. Put X=⌊(2H−1)/3⌋. Every first shortcut peak from the retained family is at most H.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-bijection",
+      "class": "derived_inference",
+      "statement": "For T the odd-part map bijects starts in (H/2,H] to positive odd starts ≤H preserving m_H, through first exit or repetition. A ceiling on Syracuse endpoints alone is insufficient even at H=5.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bijection"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Upper-half conversion and negative control"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For T the odd-part map bijects starts in (H/2,H] to positive odd starts ≤H preserving m_H, through first exit or repetition. A ceiling on Syracuse endpoints alone is insufficient even at H=5."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-bijection"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-tests"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §1. The unique representative is obtained by maximal doubling. If an initial even value recurs the path cycles to its odd part. At 5 the shortcut hits 8 whereas the next odd state is 1.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-missed",
+      "class": "derived_inference",
+      "statement": "If a positive start misses 1 and Lau’s counted-source construction holds, there exists a least missed unit a prime to three. It is odd. Then N_H(a)>c_a²H/12 for H≥6/c_a² and liminf N_H(a)/H≥2c_a/3.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-missed"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X.",
+              "There exists a positive start missing 1."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Least missed unit under the ceiling"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "If a positive start misses 1 and Lau’s counted-source construction holds, there exists a least missed unit a prime to three. It is odd. Then N_H(a)>c_a²H/12 for H≥6/c_a² and liminf N_H(a)/H≥2c_a/3."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-missed"
+          ],
+          "source_ids": [
+            "s-lau",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §5. Strip powers of two then take an odd step to obtain a missed unit. Selected starts exceed a. After that step every value is a unit, so by minimality none can fall below a, including after arrival.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary 1.2.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X.",
+              "There exists a positive start missing 1."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-initial",
+      "class": "derived_inference",
+      "statement": "For U_X uniform on odd positive integers up to X, r=1.001^(−3) and D≥2, the chance of failing to enter the odd integers up to X^r before exceeding DX under T is O(D^(−1)+X^(−ε)) for some ε>0, uniformly for large X.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-initial"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Initial maximum and entry"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For U_X uniform on odd positive integers up to X, r=1.001^(−3) and D≥2, the chance of failing to enter the odd integers up to X^r before exceeding DX under T is O(D^(−1)+X^(−ε)) for some ε>0, uniformly for large X."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-initial"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-tests"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §§3, 6. The parity law to half the base-two logarithm of X has power-small error. Truncate the slope martingale and use the .55 binomial tail with the affine additive error bounded by (3/2)^m−1.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-transfer",
+      "class": "derived_inference",
+      "statement": "For α=1.001 and z=X^(α^(−3)), the adjacent first-entry estimate (T) in report §6 follows from Tao Proposition 1.11 with Mazur Theorem 3.1, or alternatively from Allikvere Theorem 6.1, assuming the cited comparison estimates.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-transfer"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use either the cited logarithmic and same-block comparisons together or the direct uniform-block comparison."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Two sufficient first-entry inputs"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For α=1.001 and z=X^(α^(−3)), the adjacent first-entry estimate (T) in report §6 follows from Tao Proposition 1.11 with Mazur Theorem 3.1, or alternatively from Allikvere Theorem 6.1, assuming the cited comparison estimates."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-transfer"
+          ],
+          "source_ids": [
+            "s-tao",
+            "s-mazur",
+            "s-allikvere",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §6. Compare logarithmic and uniform laws on adjacent odd blocks. The missing lower portion has power-small mass. The initial-segment estimate allows the failure symbol to be separated from hits at 1.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use either the cited logarithmic and same-block comparisons together or the direct uniform-block comparison."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-postentry",
+      "class": "derived_inference",
+      "statement": "Assume comparison (T). Uniformly for large B and X≥B², the chance that unrestricted first odd entry at X^r is absent or that the shortcut path from that entry fails to reach an odd value ≤B under ceiling X is O((log B)^(−γ)). The initial path before that entry is excluded.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-postentry"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Post-entry failure under a fixed ceiling"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assume comparison (T). Uniformly for large B and X≥B², the chance that unrestricted first odd entry at X^r is absent or that the shortcut path from that entry fails to reach an odd value ≤B under ceiling X is O((log B)^(−γ)). The initial path before that entry is excluded."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-postentry"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §6. The bad-entry set depends on X and B. Transfer its probability to Y under (T), then control early exits down to Y^r with D=X/Y. Sum the remaining geometric sequence of errors to the first X_j^r≤B.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-moving",
+      "class": "derived_inference",
+      "statement": "Under the common-threshold first-entry comparison (T), the upper-half count summed over B<y≤√H satisfies ΣN_H(y)/H=O((log B)^(−γ)) for all sufficiently large B and every H≥B².",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-moving"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Uniform moving-minimum estimate"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under the common-threshold first-entry comparison (T), the upper-half count summed over B<y≤√H satisfies ΣN_H(y)/H=O((log B)^(−γ)) for all sufficiently large B and every H≥B²."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-moving"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §6. Every minimum in the given range requires reaching the first threshold followed by failure to enter the odd integers up to B under the ceiling.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-densitycap",
+      "class": "derived_inference",
+      "statement": "Under (T) and positive lower natural density of predecessors for every fixed odd unit, any positive start missing 1 implies that a fixed a≥2 has N_H(a)≥cH for every sufficiently large H and some c>0.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-densitycap"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0.",
+              "Each fixed positive odd a prime to three is reached by at least λ_a X positive odd starts up to X, for some λ_a>0 and all sufficiently large X."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Pointwise lower density with peak control"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under (T) and positive lower natural density of predecessors for every fixed odd unit, any positive start missing 1 implies that a fixed a≥2 has N_H(a)≥cH for every sufficiently large H and some c>0."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-densitycap"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §6. Choose B then D after the lower density constant. Intersect the uncontrolled target set with the paths reaching B below DX. Finite terminal paths fit below DX eventually. Exclude finitely many starts below the least missed unit.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0.",
+              "Each fixed positive odd a prime to three is reached by at least λ_a X positive odd starts up to X, for some λ_a>0 and all sufficiently large X."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-equivalence",
+      "class": "derived_inference",
+      "statement": "Assume comparison (T) and positive lower natural density for each fixed odd unit target. Then liminf over integer H of max_{2≤y≤⌊√H⌋} N_H(y)/H=0 is equivalent to convergence of all positive starts to 1. Under convergence even Σ_{2≤y≤√H} N_H(y)=o(H).",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-equivalence"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0.",
+              "Each fixed positive odd a prime to three is reached by at least λ_a X positive odd starts up to X, for some λ_a>0 and all sufficiently large X."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Conditional equivalence of the capped test"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Assume comparison (T) and positive lower natural density for each fixed odd unit target. Then liminf over integer H of max_{2≤y≤⌊√H⌋} N_H(y)/H=0 is equivalent to convergence of all positive starts to 1. Under convergence even Σ_{2≤y≤√H} N_H(y)=o(H)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-equivalence"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Report §7. Under convergence the finite paths from 2 through B eventually fit below the ceiling. First let H and then B tend to infinity. In the converse direction a single missed unit supplies persistent linear mass.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Use P_z for unrestricted first odd entry at most z, with separate failure. At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds up to X and Y differ by O((log X)^(−γ)) in total variation for all large X, with a fixed γ>0.",
+              "Each fixed positive odd a prime to three is reached by at least λ_a X positive odd starts up to X, for some λ_a>0 and all sufficiently large X."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-corollary",
+      "class": "derived_inference",
+      "statement": "Conditional on Lau’s Proposition 7.4 counted families and either the Tao–Mazur or Allikvere first-passage comparisons specified in §6, the vanishing lower limit of the maximal capped minimum count divided by H on 2≤y≤⌊√H⌋ is equivalent to positive Collatz convergence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-corollary"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X.",
+              "Assume either cited comparison route in §6."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Application to the stated manuscript premises"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Conditional on Lau’s Proposition 7.4 counted families and either the Tao–Mazur or Allikvere first-passage comparisons specified in §6, the vanishing lower limit of the maximal capped minimum count divided by H on 2≤y≤⌊√H⌋ is equivalent to positive Collatz convergence."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-corollary"
+          ],
+          "source_ids": [
+            "s-lau",
+            "s-tao",
+            "s-mazur",
+            "s-allikvere",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Lau’s counted families give the lower density premise, and the common-threshold comparison follows from either source route. Report §§5–7 also give a direct lower bound from those families in the nonconvergent case.",
+            "inputs": [
+              "Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y) counts starts H/2<n≤H with minimum y through first exit above H or repetition.",
+              "Assume the counted seed and block family in the proof of Lau v2, Proposition 7.4, including §§5–8, exists as stated for each required X.",
+              "Assume either cited comparison route in §6."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-0048de0157816156dfdb7a633be3a3fb",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under If d≥16544 and L≥10d−100, then L−39d/4≥4036. reported clock z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-0048de0157816156dfdb7a633be3a3fb"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "If d≥16544 and L≥10d−100, then L−39d/4≥4036."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "clock z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-0048de0157816156dfdb7a633be3a3fb"
+          ],
+          "source_ids": [
+            "s-0048de0157816156dfdb7a633be3a3fb"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "clock = If d≥16544 and L≥10d−100, then L−39d/4≥4036."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-9824a83bef620e2014185f6e6720c20c",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476. reported margin z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-9824a83bef620e2014185f6e6720c20c"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "margin z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-9824a83bef620e2014185f6e6720c20c"
+          ],
+          "source_ids": [
+            "s-9824a83bef620e2014185f6e6720c20c"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "margin = If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-6cc5e085c87285107600f87189a28f78",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d. reported short z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-6cc5e085c87285107600f87189a28f78"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "short z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-6cc5e085c87285107600f87189a28f78"
+          ],
+          "source_ids": [
+            "s-6cc5e085c87285107600f87189a28f78"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "short = For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-374960102e1ffbf16de92282d7d06ca0",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For m≥165 and 8S≥5m−5, one has 5S≥3m. reported late z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-374960102e1ffbf16de92282d7d06ca0"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For m≥165 and 8S≥5m−5, one has 5S≥3m."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "late z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-374960102e1ffbf16de92282d7d06ca0"
+          ],
+          "source_ids": [
+            "s-374960102e1ffbf16de92282d7d06ca0"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "late = For m≥165 and 8S≥5m−5, one has 5S≥3m."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-03f6556926f23412e6bca401e33f7355",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under For s≥0 and L≤5+B+329s, one has 329s≥L−B−5. reported loss z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-03f6556926f23412e6bca401e33f7355"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For s≥0 and L≤5+B+329s, one has 329s≥L−B−5."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "loss z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-03f6556926f23412e6bca401e33f7355"
+          ],
+          "source_ids": [
+            "s-03f6556926f23412e6bca401e33f7355"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "loss = For s≥0 and L≤5+B+329s, one has 329s≥L−B−5."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-contrast-0",
+      "from": "c-contrast",
+      "to": "C-ed34618d3c4456219c8ca6039b58ed1f",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The two earlier claims identify the results being compared. This concerns their stated conclusions only.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-contrast"
+      ]
+    },
+    {
+      "id": "d-contrast-1",
+      "from": "c-contrast",
+      "to": "C-77fdfb34d54f5afd9db5486e35c1e979",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The two earlier claims identify the results being compared. This concerns their stated conclusions only.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-contrast"
+      ]
+    },
+    {
+      "id": "d-window-0",
+      "from": "c-window",
+      "to": "c-family",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The counted family supplies exactly the blocks, growth and terminal shift needed by the inequality.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-window"
+      ]
+    },
+    {
+      "id": "d-explicit-0",
+      "from": "c-explicit",
+      "to": "c-family",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The window bounds and the count together allow the dyadic loss estimate without first-passage transport.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-explicit"
+      ]
+    },
+    {
+      "id": "d-explicit-1",
+      "from": "c-explicit",
+      "to": "c-window",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The window bounds and the count together allow the dyadic loss estimate without first-passage transport.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-explicit"
+      ]
+    },
+    {
+      "id": "d-peak-0",
+      "from": "c-peak",
+      "to": "c-family",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The counted sources and the bound outside the initial clock reduce this to the stated crossing and parity calculations.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-peak"
+      ]
+    },
+    {
+      "id": "d-peak-1",
+      "from": "c-peak",
+      "to": "c-window",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The counted sources and the bound outside the initial clock reduce this to the stated crossing and parity calculations.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-peak"
+      ]
+    },
+    {
+      "id": "d-proportional-0",
+      "from": "c-proportional",
+      "to": "c-peak",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The earlier peak statement applies at every sufficiently large integer X, including this floor.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-proportional"
+      ]
+    },
+    {
+      "id": "d-missed-0",
+      "from": "c-missed",
+      "to": "c-explicit",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The bounds use the selected families from both ceiling estimates, and the bijection transfers counts back to the upper half.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-missed"
+      ]
+    },
+    {
+      "id": "d-missed-1",
+      "from": "c-missed",
+      "to": "c-proportional",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The bounds use the selected families from both ceiling estimates, and the bijection transfers counts back to the upper half.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-missed"
+      ]
+    },
+    {
+      "id": "d-missed-2",
+      "from": "c-missed",
+      "to": "c-bijection",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The bounds use the selected families from both ceiling estimates, and the bijection transfers counts back to the upper half.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-missed"
+      ]
+    },
+    {
+      "id": "d-transfer-0",
+      "from": "c-transfer",
+      "to": "c-initial",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The initial estimate controls genuine missed passage under the final uniform laws. The external analytic estimates are assumptions.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-transfer"
+      ]
+    },
+    {
+      "id": "d-postentry-0",
+      "from": "c-postentry",
+      "to": "c-initial",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The initial maximum bound controls both cross-threshold failures and misses at the terminal scale.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-postentry"
+      ]
+    },
+    {
+      "id": "d-moving-0",
+      "from": "c-moving",
+      "to": "c-postentry",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The post-entry estimate controls these failures and the odd-part bijection preserves the minimum.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-moving"
+      ]
+    },
+    {
+      "id": "d-moving-1",
+      "from": "c-moving",
+      "to": "c-bijection",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The post-entry estimate controls these failures and the odd-part bijection preserves the minimum.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-moving"
+      ]
+    },
+    {
+      "id": "d-densitycap-0",
+      "from": "c-densitycap",
+      "to": "c-initial",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The initial and post-entry estimates and the odd-part conversion preserve a positive linear count.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-densitycap"
+      ]
+    },
+    {
+      "id": "d-densitycap-1",
+      "from": "c-densitycap",
+      "to": "c-bijection",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The initial and post-entry estimates and the odd-part conversion preserve a positive linear count.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-densitycap"
+      ]
+    },
+    {
+      "id": "d-densitycap-2",
+      "from": "c-densitycap",
+      "to": "c-postentry",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The initial and post-entry estimates and the odd-part conversion preserve a positive linear count.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-densitycap"
+      ]
+    },
+    {
+      "id": "d-equivalence-0",
+      "from": "c-equivalence",
+      "to": "c-moving",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The two directions require the moving-minimum estimate and the fixed-target lower bound respectively. The shortcut and ordinary maps reach 1 on the same starts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-equivalence"
+      ]
+    },
+    {
+      "id": "d-equivalence-1",
+      "from": "c-equivalence",
+      "to": "c-densitycap",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The two directions require the moving-minimum estimate and the fixed-target lower bound respectively. The shortcut and ordinary maps reach 1 on the same starts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-equivalence"
+      ]
+    },
+    {
+      "id": "d-equivalence-2",
+      "from": "c-equivalence",
+      "to": "C-16aa8b8048385b42908117ccc0f37066",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The two directions require the moving-minimum estimate and the fixed-target lower bound respectively. The shortcut and ordinary maps reach 1 on the same starts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-equivalence"
+      ]
+    },
+    {
+      "id": "d-corollary-0",
+      "from": "c-corollary",
+      "to": "c-family",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "This identifies which published or manuscript premises supply each abstract condition. No external proof is re-certified.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-corollary"
+      ]
+    },
+    {
+      "id": "d-corollary-1",
+      "from": "c-corollary",
+      "to": "c-transfer",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "This identifies which published or manuscript premises supply each abstract condition. No external proof is re-certified.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-corollary"
+      ]
+    },
+    {
+      "id": "d-corollary-2",
+      "from": "c-corollary",
+      "to": "c-equivalence",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "This identifies which published or manuscript premises supply each abstract condition. No external proof is re-certified.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-corollary"
+      ]
+    },
+    {
+      "id": "cross-25",
+      "from": "c-family",
+      "to": "C-60a54c3789575362ae8c9efaeaca4fb7",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The counted inverse words in Proposition 7.4 are the construction behind this global statement of Lau. The ceiling argument uses extra structure in that proof.",
+      "evidence_ids": [
+        "e-family"
+      ],
+      "uncertainty": "medium"
+    },
+    {
+      "id": "cross-26",
+      "from": "c-transfer",
+      "to": "C-e6ea2650b56c50d880577895636ba1bb",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The uniform and reciprocal-weighted passage comparison is used together with the adjacent-block statement in one route to the transport premise. This comparison alone does not control earlier peaks.",
+      "evidence_ids": [
+        "e-transfer"
+      ],
+      "uncertainty": "medium"
+    },
+    {
+      "id": "cross-27",
+      "from": "c-corollary",
+      "to": "C-1810f3f11680501a87dd75c4d24dc90c",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Both implications exploit the consequence of a least missed target prime to three. Imposing the ceiling requires a separate control of peaks.",
+      "evidence_ids": [
+        "e-corollary"
+      ],
+      "uncertainty": "medium"
+    },
+    {
+      "id": "cross-28",
+      "from": "c-densitycap",
+      "to": "C-60a54c3789575362ae8c9efaeaca4fb7",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The global odd-predecessor lower bound supplies one possible target hypothesis for the transport route even without the more specific choice of words.",
+      "evidence_ids": [
+        "e-densitycap"
+      ],
+      "uncertainty": "medium"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-tree",
+      "question": "Can the capped lower bound for each fixed target prime to six be obtained from a weaker hypothesis on its inverse tree, without using the full counted families of Lau or an adjacent first-entry estimate?",
+      "claim_ids": [
+        "c-explicit",
+        "c-proportional",
+        "c-densitycap"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Lau’s counted blocks would yield an explicit number of predecessors under a ceiling and an asymptotic lower fraction 2c_t/3. A separate first-entry comparison bounds all moving minima. Under the specified premises, the vanishing capped maximum is equivalent to Collatz.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can the capped lower bound for each fixed target prime to six be obtained from a weaker hypothesis on its inverse tree, without using the full counted families of Lau or an adjacent first-entry estimate?"
+    ]
+  },
+  "method_metadata": {
+    "revision": "491c72ee7dc46555331f330e8546b6ad53775992",
+    "question": "Q-8d02833ad0335d6cac52bd7e3c4630ab",
+    "reference_run": "RUN-57bc19ac7361c09e13fe0724d4b14f09",
+    "model_screen": "The selected question had no scoped claims or adjacent links. The density submission and its neighboring results supplied the comparison claims. Archived score-threshold counterexamples did not address the new claim. The endpoint-only negative control is retained.",
+    "source_sha256": {
+      "s-tao": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
+      "s-kl": "e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2",
+      "s-lau": "25ff7f66d5b7feea4b795dc6dd7ce79b153752b4d738b5a66557a2753d0a12b2",
+      "s-mazur": "08a46dd1cdd9183beb2e09af517361f24d3b7945a6ee00db563a944a4a2373cf",
+      "s-allikvere": "f4b9915d9e8d71410d6242f646ee7d3158a863d98d1daafc8e5ec74216ed8769"
+    },
+    "design": "# Preregistered comparisons\n\nModel 491c72ee7dc46555331f330e8546b6ad53775992, Q-8d02833ad0335d6cac52bd7e3c4630ab. No scoped claims, neighbors or links from read_round.py. Inspect sibling RUN-57bc19ac7361c09e13fe0724d4b14f09 and preserve the distinction between ordinary minima and hitting a target before a ceiling. C-0b47d20a514354a5861495099d4c9e4a warns that archived counterexamples can concern relaxations.\n\nMilfoil investigate evaluates illustrative equal design weights for the first gap in a cumulative proof audit. In order, require a pointwise 3-free fixed-target lower density, a usable adjacent first-entry law, summable control of high excursions, a finite terminal argument, and upper-half conversion in both directions. The sixth case is success. Compare equal costs with linearly rising cost. Start at the most informative cumulative audit, then complete every check, including failure modes. Weights do not represent empirical frequencies or belief in the conjecture. Verify auxiliary finite inequalities where relevant. Explicitly distinguish conditional implications from verification of external manuscripts.\n\n## Extension within the same audit\n\nThe block proof suggested comparing its explicit dyadic lower bound with a sharper asymptotic constant. Before additional arithmetic checks, rerun investigate on three cumulative gates. The line must bound controlled prefixes. A short terminal block must force an atypical valuation count. Late uncontrolled peaks must then be negligible. Include the all-pass case and both cost conventions. These are exploratory refinements after the initial screen.\n",
+    "priority": [
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "relative desk audit",
+          "prior": {
+            "target": 0.16666666666666666,
+            "transit": 0.16666666666666666,
+            "peak_recursion": 0.16666666666666666,
+            "finite_entry": 0.16666666666666666,
+            "upper_half": 0.16666666666666666,
+            "complete": 0.16666666666666666
+          },
+          "tests": {
+            "target": {
+              "cost": 1,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "peak_recursion": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "finite_entry": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "transit": {
+              "cost": 1,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "finite_entry": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "peak_recursion": {
+              "cost": 1,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "finite_entry": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "finite_entry": {
+              "cost": 1,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "finite_entry": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "upper_half": {
+              "cost": 1,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "finite_entry": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "upper_half": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "target": 0.16666666666666666,
+              "transit": 0.16666666666666666,
+              "peak_recursion": 0.16666666666666666,
+              "finite_entry": 0.16666666666666666,
+              "upper_half": 0.16666666666666666,
+              "complete": 0.16666666666666666
+            },
+            "posterior": {
+              "target": 0.16666666666666666,
+              "transit": 0.16666666666666666,
+              "peak_recursion": 0.16666666666666666,
+              "finite_entry": 0.16666666666666666,
+              "upper_half": 0.16666666666666666,
+              "complete": 0.16666666666666666
+            },
+            "conflict": null,
+            "entropy_bits": 2.584962500721156,
+            "cost_unit": "relative desk audit",
+            "history": [],
+            "ranking": [
+              {
+                "test": "peak_recursion",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.5,
+                  "certified": 0.5
+                },
+                "expected_bits": 0.9999999999999998,
+                "bits_per_cost": 0.9999999999999998
+              },
+              {
+                "test": "transit",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.3333333333333333,
+                  "certified": 0.6666666666666666
+                },
+                "expected_bits": 0.9182958340544893,
+                "bits_per_cost": 0.9182958340544893
+              },
+              {
+                "test": "finite_entry",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.6666666666666666,
+                  "certified": 0.3333333333333333
+                },
+                "expected_bits": 0.9182958340544893,
+                "bits_per_cost": 0.9182958340544893
+              },
+              {
+                "test": "target",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.16666666666666666,
+                  "certified": 0.8333333333333333
+                },
+                "expected_bits": 0.6500224216483542,
+                "bits_per_cost": 0.6500224216483542
+              },
+              {
+                "test": "upper_half",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.8333333333333333,
+                  "certified": 0.16666666666666666
+                },
+                "expected_bits": 0.6500224216483542,
+                "bits_per_cost": 0.6500224216483542
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "relative desk audit",
+          "prior": {
+            "target": 0.16666666666666666,
+            "transit": 0.16666666666666666,
+            "peak_recursion": 0.16666666666666666,
+            "finite_entry": 0.16666666666666666,
+            "upper_half": 0.16666666666666666,
+            "complete": 0.16666666666666666
+          },
+          "tests": {
+            "target": {
+              "cost": 1,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "peak_recursion": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "finite_entry": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "transit": {
+              "cost": 1.25,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "finite_entry": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "peak_recursion": {
+              "cost": 1.5,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "finite_entry": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "finite_entry": {
+              "cost": 1.75,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "finite_entry": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "upper_half": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "upper_half": {
+              "cost": 2,
+              "likelihoods": {
+                "target": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "transit": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "peak_recursion": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "finite_entry": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "upper_half": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "target": 0.16666666666666666,
+              "transit": 0.16666666666666666,
+              "peak_recursion": 0.16666666666666666,
+              "finite_entry": 0.16666666666666666,
+              "upper_half": 0.16666666666666666,
+              "complete": 0.16666666666666666
+            },
+            "posterior": {
+              "target": 0.16666666666666666,
+              "transit": 0.16666666666666666,
+              "peak_recursion": 0.16666666666666666,
+              "finite_entry": 0.16666666666666666,
+              "upper_half": 0.16666666666666666,
+              "complete": 0.16666666666666666
+            },
+            "conflict": null,
+            "entropy_bits": 2.584962500721156,
+            "cost_unit": "relative desk audit",
+            "history": [],
+            "ranking": [
+              {
+                "test": "transit",
+                "cost": 1.25,
+                "forecast": {
+                  "gap": 0.3333333333333333,
+                  "certified": 0.6666666666666666
+                },
+                "expected_bits": 0.9182958340544893,
+                "bits_per_cost": 0.7346366672435914
+              },
+              {
+                "test": "peak_recursion",
+                "cost": 1.5,
+                "forecast": {
+                  "gap": 0.5,
+                  "certified": 0.5
+                },
+                "expected_bits": 0.9999999999999998,
+                "bits_per_cost": 0.6666666666666665
+              },
+              {
+                "test": "target",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.16666666666666666,
+                  "certified": 0.8333333333333333
+                },
+                "expected_bits": 0.6500224216483542,
+                "bits_per_cost": 0.6500224216483542
+              },
+              {
+                "test": "finite_entry",
+                "cost": 1.75,
+                "forecast": {
+                  "gap": 0.6666666666666666,
+                  "certified": 0.3333333333333333
+                },
+                "expected_bits": 0.9182958340544893,
+                "bits_per_cost": 0.5247404766025653
+              },
+              {
+                "test": "upper_half",
+                "cost": 2.0,
+                "forecast": {
+                  "gap": 0.8333333333333333,
+                  "certified": 0.16666666666666666
+                },
+                "expected_bits": 0.6500224216483542,
+                "bits_per_cost": 0.3250112108241771
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      }
+    ],
+    "extension_priority": [
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "relative desk audit",
+          "prior": {
+            "line": 0.25,
+            "early": 0.25,
+            "late": 0.25,
+            "complete": 0.25
+          },
+          "tests": {
+            "line": {
+              "cost": 1,
+              "likelihoods": {
+                "line": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "early": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "late": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "early": {
+              "cost": 1,
+              "likelihoods": {
+                "line": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "early": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "late": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "late": {
+              "cost": 1,
+              "likelihoods": {
+                "line": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "early": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "late": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "line": 0.25,
+              "early": 0.25,
+              "late": 0.25,
+              "complete": 0.25
+            },
+            "posterior": {
+              "line": 0.25,
+              "early": 0.25,
+              "late": 0.25,
+              "complete": 0.25
+            },
+            "conflict": null,
+            "entropy_bits": 2.0,
+            "cost_unit": "relative desk audit",
+            "history": [],
+            "ranking": [
+              {
+                "test": "early",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.5,
+                  "certified": 0.5
+                },
+                "expected_bits": 1.0,
+                "bits_per_cost": 1.0
+              },
+              {
+                "test": "line",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.25,
+                  "certified": 0.75
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.8112781244591327
+              },
+              {
+                "test": "late",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.75,
+                  "certified": 0.25
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.8112781244591327
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "relative desk audit",
+          "prior": {
+            "line": 0.25,
+            "early": 0.25,
+            "late": 0.25,
+            "complete": 0.25
+          },
+          "tests": {
+            "line": {
+              "cost": 1,
+              "likelihoods": {
+                "line": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "early": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "late": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "early": {
+              "cost": 1.25,
+              "likelihoods": {
+                "line": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "early": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "late": {
+                  "gap": 0,
+                  "certified": 1
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            },
+            "late": {
+              "cost": 1.5,
+              "likelihoods": {
+                "line": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "early": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "late": {
+                  "gap": 1,
+                  "certified": 0
+                },
+                "complete": {
+                  "gap": 0,
+                  "certified": 1
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "line": 0.25,
+              "early": 0.25,
+              "late": 0.25,
+              "complete": 0.25
+            },
+            "posterior": {
+              "line": 0.25,
+              "early": 0.25,
+              "late": 0.25,
+              "complete": 0.25
+            },
+            "conflict": null,
+            "entropy_bits": 2.0,
+            "cost_unit": "relative desk audit",
+            "history": [],
+            "ranking": [
+              {
+                "test": "line",
+                "cost": 1.0,
+                "forecast": {
+                  "gap": 0.25,
+                  "certified": 0.75
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.8112781244591327
+              },
+              {
+                "test": "early",
+                "cost": 1.25,
+                "forecast": {
+                  "gap": 0.5,
+                  "certified": 0.5
+                },
+                "expected_bits": 1.0,
+                "bits_per_cost": 0.8
+              },
+              {
+                "test": "late",
+                "cost": 1.5,
+                "forecast": {
+                  "gap": 0.75,
+                  "certified": 0.25
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.5408520829727551
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      }
+    ],
+    "proof": "# Positive Collatz predecessors under an upper ceiling\n\n**Conditional result.** The proof of [Lau, v2, Proposition 7.4](https://hexagonmath.org/pdf/2610.00249v2#page=23) appears to provide more control than its density statement. Assuming its specific counted family exists as stated, for each fixed odd $t$ prime to three, let $c=c_t=t^{-25/11}/D_A$ with $D_A$ as in Corollary 1.2. For all sufficiently large $X$, at least $cX-O_t(X^{1-\\eta})$ odd starts in $[X/32,X)$ reach $t$ with their **first shortcut step as their highest value** before arrival, for some absolute $\\eta>0$. This particular deduction uses no first-passage transport theorem. Sections 3 and 4 give separate bounds. The constants are impractically small.\n\nThe preceding assertion is a proposed mathematical consequence of the cited construction. The external analytic proofs, computer certificates and Lean builds have not been independently validated here. The finite checks apply to stated inequalities and conventions. No calculation settles universal convergence.\n\n## 1. Conventions and stakes\n\nUse $T(n)=n/2$ for even $n$ and $(3n+1)/2$ for odd $n$. An odd-to-odd Syracuse move $S(n)=(3n+1)/2^a$ has $a=\\nu_2(3n+1)$ shortcut steps. Its largest output before the next odd state is $(3n+1)/2$. The full ordinary Collatz map first produces $3n+1$ and has a different peak. All three visit the same odd states. At $H=5$, $S(5)=1$ but $T(5)=8$, so an endpoint-only ceiling check would fail.\n\nFor $n\\le H$, $m_H(n)$ is the least value through first exit above $H$ or repetition. Continuing a repeated path adds no smaller value. The exit itself cannot lower the minimum. Every minimum is odd because the next step from an even number is smaller. Let $N_H(y)$ count starts $H/2<n\\le H$ with minimum $y$. Each odd $u\\le H$ has exactly one such representative, obtained by doubling it as far as the ceiling permits. Initial halvings cannot reduce the minimum below $u$. If the path later repeats an initial even value, it cycles back to $u$. Consequently $N_H(y)$ also counts **all odd** starts $u\\le H$ with that minimum.\n\nThe older [Krasikov–Lagarias bound](https://arxiv.org/abs/math/0205002) of $X^{0.84}$ for a fixed target is sublinear. [Tao's Theorem 1.3](https://arxiv.org/pdf/1909.03562#page=3) gives a logarithmic-density conclusion for thresholds tending to infinity. Neither statement gives the specific positive lower density under a ceiling used here. Nor does an uncapped density estimate directly bound the number of earlier exits.\n\n## 2. External input from Lau and the last three blocks\n\nTake an odd $t$ coprime to three and $X\\ge D_A t$. In the proof of [Proposition 7.4](https://hexagonmath.org/pdf/2610.00249v2#page=23), the seed $s_0=t_1<D_A t$ from Proposition 7.3 has $S(t_1)=t$. At a single $j\\ge23000$ the sources in $\\mathrm{Src}_{j,X/32}(t_1)$ are distinct odd $n\\in[X/32,X)$, at least $cX$ of them. This is the external counting premise. The seed can be taken fixed for fixed $t$. We use the word structure in [§5, pp. 14–16](https://hexagonmath.org/pdf/2610.00249v2#page=14), (6.1), and the identification in §8. The brief summary follows so that the required premise is explicit.\n\nStarting at the seed, write $s_{i+1}$ for the source after the $i$th inverse block of the counted word, $0\\le i\\le j$, and $s_{j+1}=n$. The last is the terminal block. Forward traversal goes in reverse block order. Each block contains $d_i$ odd moves and $A_i$ shortcut steps, its degree. Put $\\delta_0=16544$, $\\delta_{i+1}=\\delta_i+\\lceil\\delta_i/100\\rceil$ and $\\delta=\\delta_j$. We use the following bounds.\n\n* Each $d_i\\le1.6\\delta_i$. The degree is at most the rounded line in (5.2) with overshoot $R_i=29+\\lfloor i/56\\rfloor$ for $i<j$ and overshoot 1 at $j$. The line's shift relative to its center is zero for $i<j$, and has magnitude at most $.23\\delta$ at $j$ by Lemma 5.1. As $\\delta_i\\ge16544+166i$, we have $R_i+1\\le.01\\delta_i$. Thus $A_i\\le(2+.6\\cdot1.6+.23+.01)\\delta_i<13\\delta_i/4$.\n* By Lemmas 5.2–5.3, $s_i\\ge16^{\\delta_i}$ for $i\\le j$. The base-two log growth $\\log_2(s_{i+1}/s_i)$ exceeds $.41\\delta_i-2$ for $i<j$ and $.18\\delta-2$ for $i=j$. Here $\\log_2(4/3)>.41$ and $\\log_2(3/2)<.6$. Growth is positive at every block.\n* An inverse prefix of $p$ letters with degree $A_p$ in the last block ends at $(s_j-b_p)2^{A_p}/3^p$. Its offset $b_p$ is nonnegative, and $b_{d_j}<2^\\delta$ by Lemma 5.2. For this calculation and §4, $A_p$ on a proper prefix denotes its degree within that single block.\n\nTwo consequences of these inequalities separate late-time peaks from the short random initial segment.\n\n**Clock.** The last fifty nonterminal scales all exceed $\\delta/2$, since $\\delta_{i+1}/\\delta_i\\le81/80$ and $(81/80)^{50}<2$. Therefore\n$$\n \\log_2 X>50(.205\\delta-2)\\ge10\\delta-100\n \\ge 39\\delta/4+4036 .\n$$\nThe final three inverse blocks $j,j-1,j-2$ use fewer than $39\\delta/4$ shortcut steps in total. They occur first from $n$, hence fit inside $k=\\lfloor\\log_2 X\\rfloor$ steps.\n\n**Remainder.** In block $i\\le j-3$, traversed forward from $s_{i+1}$, the quantity $x+1$ grows by at most $3/2$ per odd move, and drops on each halving. Even the intermediate shortcut peak is below $2^{.96\\delta_i+1}s_{i+1}$. The three immediately subsequent *inverse* blocks give\n$$\n \\log_2(n/s_{i+1})>(.41+.41+.18)\\delta_i-6\n =\\delta_i-6>.96\\delta_i+1 .\n$$\nAll these later forward peaks are below $n$. The final seed-to-target move is safe as well since $n>2s_0$.\n\n## 3. Explicit fixed-target bound without a transport theorem\n\nWrite $S_m$ for the odd-input count in the first $m$ shortcut steps and $M_m=3^{S_m}/2^m$. For all $m$, $T^m(n)\\le nM_m+(3/2)^m-1$. The additive error starts at zero and the next step multiplies it by at most $3/2$ and adds at most $1/2$. Parity words of length $k$ biject with residues modulo $2^k$. Indeed the first bit specifies parity and the affine map on that parity acts bijectively onto residues modulo $2^{k-1}$. Under fair bits $M_m$ is a mean-one nonnegative martingale. The first crossing bound $\\Pr(\\max_{m\\le k}M_m>b)\\le 1/b$ follows by stopping it on crossing, or at $k$.\n\nPut $D=1+2/c$. For $H\\ge 6/c^2$, take the largest power of two $X\\le H/D$. Then $X>H/(2D)\\ge1/c\\ge D_A t$. Among all $1\\le n\\le X$ the parity law through $k=\\log_2 X$ is exact. Exceeding $DX$ by then requires $\\max M_m>D-1$ since $(3/2)^k\\le X$. At most $cX/2$ such starts can be lost, including any from Lau's family. The rest of the path to $t$ is safe by §2. We have at least $cX/2>c^2H/[4(c+2)]\\ge c^2H/12$ odd starts reaching $t$ before crossing $H$. This bound uses no assumption of random behavior within the selected sources.\n## 4. Retaining the source density up to a factor of two thirds\n\nHere $X$ may be any sufficiently large integer. Let $d=d_j$ and $A=A_j$. For $k=\\lfloor\\log_2 X\\rfloor$ each residue modulo $2^k$ has at most two representatives among $1,\\ldots,X$. A parity event of fair-bit probability $p$ therefore costs at most $2Xp$ starts. We count the full exceptional set first and then intersect it with the counted family.\n\n**Controlled prefixes.** Write $b=\\log_2 3$. The terminal line from Lau §5.1 is\n$$\n L(p)=2\\delta+\\lceil (p-\\delta)_+ b\\rceil-\\lceil(\\delta-p)_+ b\\rceil+u-r_\\delta .\n$$\nFor $p<d$, its rounding error relative to the unrounded line satisfies $e(p)-e(d)<1$. Both errors are in $(-1,0]$ to the left of $\\delta$, or in $[0,1)$ to its right. If they straddle $\\delta$, the earlier error is nonpositive and the later nonnegative. Lau's crossing condition **only starts** at $d_{\\rm lo}=\\delta-\\lfloor3\\delta/5\\rfloor$. For $d_{\\rm lo}\\le p<d$, $A_p\\le L(p)-1$ and $A\\ge L(d)$, so\n$$\n A_p-pb<A-db,\\qquad\n \\frac{3^{d-p}}{2^{A-A_p}}\\le 1-\\frac1{3^{d-p}+1}<1-2^{-3\\delta}.\n$$\nThe first ratio bound uses the integer denominator strictly exceeding the numerator. In particular the ratio $3^{d-p}/2^{A-A_p}$ compares the prefix scale to the terminal scale. The second uses $d\\le1.6\\delta$, $b<1.6$ and $\\delta\\ge16544$. Also $b_d/s_j<2^{-3\\delta}$ in the offset notation of §2. Thus each proper controlled prefix has odd value strictly below $n=(s_j-b_d)2^A/3^d$. Bounding only this portion does not control the entire word.\n\n**Short terminal blocks.** If $d\\le.41\\delta$, then\n$$\n A-2d >.18\\delta-2-(2-b)d\\ge.18\\delta-2-.42d>.006\\delta,\n$$\nby $n\\le s_j 2^A/3^d$, §2 and $b>1.58$. At shortcut time $A$, exactly $d$ inputs were odd. For each possible $A\\le13\\delta/4$, Hoeffding's fair-coin bound gives\n$\\Pr(S_A\\le A/2-.003\\delta)\\le\\exp(-2(.003\\delta)^2/A)\\le\\exp(-\\delta/200000)$.\nThe union over those times has probability $O(\\delta e^{-\\delta/200000})$.\n\n**Uncontrolled prefixes.** Otherwise $d>.41\\delta$. Every prefix $p<d_{\\rm lo}$ now occurs after at least $d-p>.01\\delta$ forward shortcut steps because $p<.4\\delta$. For $m\\ge .01\\delta$ through $k$, the event $M_m>1/2$ implies $S_m>(m-1)/1.6\\ge.6m$ since $m\\ge165$. Its fair-bit probability is at most $e^{-m/50}$. Sum over $m$ to get $O(e^{-\\delta/5000})$. Off this exceptional set $T^m(n)\\le n/2+X^{.6}<n$ for $n\\ge X/32$ and sufficiently large $X$. This covers both the uncontrolled terminal portion and the two following forward blocks. Section 2 already handles all remaining blocks.\n\nFinally $X/32\\le n\\le t_1\\,2^{\\sum A_i}$ and $\\sum\\delta_i\\le101\\delta$ by geometric growth, hence $\\log_2 X\\le5+\\log_2 t_1+329\\delta$. The scale $\\delta$ is common to the counted family at that $X$ and tends to infinity for fixed $t$. The two error counts together are $O_t(X^{1-\\eta})$ for some absolute $\\eta>0$. For fixed $t$, at least $cX-O_t(X^{1-\\eta})$ odd starts have all subsequent odd values through $t$ strictly below $n$. Every shortcut peak is the first step from an odd value, so the overall peak through arrival is $(3n+1)/2$.\n\nLet $C_H(t)$ count odd starts at most $H$ hitting $t$ without exceeding $H$ on the shortcut path to first arrival. Take $X=\\lfloor(2H-1)/3\\rfloor$. The selected starts have $(3n+1)/2\\le H$. Consequently\n$$\n C_H(t)\\ge (2c_t/3)H-O_t(H^{1-\\eta}).\n$$\nThis is pointwise in $t$. No uniformity as $t$ grows with $H$ is needed.\n\n## 5. From a missed value to one capped minimum\n\nIf any start misses 1, strip its initial powers of two to get a missed odd input $v$. The next shortcut output $(3v+1)/2$ is prime to three, as is every subsequent halving and odd output. In particular $S(v)$ is a missed odd unit even if $3\\mid v$. Let $a$ be the least missed positive integer prime to three. It is odd since otherwise $a/2$ is smaller and missed. It exceeds 1.\n\nApply §§3 or 4 with $t=a$. The selected starts are $\\ge X/32>a$ because $X\\ge D_A a$ and $D_A>32$. This includes every selected start divisible by three. No such path ever reaches 1. Before $a$ this follows since the shortcut orbit of 1 is confined to $\\{1,2\\}$, and after $a$ by its choice. After the first odd input all states are prime to three, so none can be smaller than $a$. Thus the minimum is exactly $a$, even if the trajectory eventually diverges. A repetition before the first arrival would preclude that arrival. Section 1 transfers the count without loss. Under Lau's counted-source premise the result is\n$$\n N_H(a)>c_a^2H/12\\quad(H\\ge6/c_a^2),\\qquad\n \\liminf_{H\\to\\infty}N_H(a)/H\\ge 2c_a/3.\n$$\nBoth estimates are conditional on a missed value. No cycle hypothesis enters.\n## 6. The separate first-passage route\n\nLet $U_X$ be uniform on positive odds at most the real number $X$. Set $\\alpha=1001/1000$, $r=\\alpha^{-3}$, $Y=X^{1/\\alpha}$ and $z=X^r$. Let $P_z$ return the first odd value at most $z$ in the unrestricted orbit, and a distinct failure symbol if absent. The sufficient transport assumption is, for all large real $X$ and some fixed $\\gamma>0$,\n$$\n d_{\\rm TV}\\big(P_z(U_X),P_z(U_Y)\\big)\\le C(\\log X)^{-\\gamma}. \\tag{T}\n$$\nThis compares laws at a **common threshold**. It must control a set of bad entry values depending on both $B$ and $X$. Convergence only against a fixed test function would not supply this uniformity. A one-sided bound on the same bad sets with errors summable down the scale sequence and vanishing tail would suffice.\n\n* [Tao, Proposition 1.11, (1.20), pp. 8–9](https://arxiv.org/pdf/1909.03562#page=8) compares first passage under logarithmic sampling on the adjacent odd blocks with endpoints $z^\\alpha,z^{\\alpha^2}=Y,z^{\\alpha^3}=X$. [Mazur, Theorem 3.1, (13), pp. 5–6](https://www.proofatlas.ai/papers/natural-density-log-time-collatz/Mazur_Natural_Density_Collatz_Orbits_in_Logarithmic_Time_v2.pdf#page=5) states a uniform-to-log comparison on each such block, in full $\\ell^1$, with any fixed exponent in $(0,5/143)$. The triangle inequality uses the smaller exponent. This step assumes that manuscript result.\n* Alternatively, [Allikvere, Theorem 6.1, (D.2)](https://zenodo.org/records/21499244) directly states the adjacent comparison for uniform sampling of both odd blocks. This reading uses the locally preserved PDF. This alternative shares Tao's framework and is not an independent verification of the preceding manuscript.\n* In either route, replacing a block law by all odds up to its upper endpoint costs at most the omitted lower mass, $O(X^{-\\epsilon})$ for some $\\epsilon>0$. These papers totalize missed passages as 1. To separate misses from genuine hits at 1 costs at most the two miss probabilities. Each is power-small already by the elementary argument below, since $Y^r<z$. There is no need to identify the failure event from the totalized value.\n\n**Initial segment.** Uniformly for $D\\ge2$,\n$$\n \\Pr(U_X\\text{ fails to enter the odd integers up to }X^r\n             \\text{ before crossing }DX)\\ll D^{-1}+X^{-\\epsilon}. \\tag{I}\n$$\nFor $k=\\lfloor\\frac12\\log_2 X\\rfloor$ shortcut steps, residue counts give fair parity bits conditioned on the first being odd, within $O(2^k/X)$ in total variation. Conditioning costs at most a factor two. Outside a power-small binomial tail $S_k\\le.55k$. By $3^{11}<2^{18}$, $3^{.55}/2<2^{-.1}$. The bound in §3 gives $T^k(U_X)<X^{.95}<X^r$ for sufficiently large $X$, with the strict exponent slack absorbing the floor and the additive term. Any following halvings down to an odd state only help. An earlier peak above $DX$ requires $\\max M_m>D/2$. Apply the same martingale bound as in §3. Sending $D$ to infinity controls the unrestricted miss probability.\n\n**After first entry.** Let $p_B(X)$ be the chance of no $P_z$ hit or, from that hit onward, failure to enter the odd integers at most $B$ before exceeding $X$. The path **prior** to that hit is deliberately ignored. This is a function of $P_z$ alone. Replace $U_X$ by $U_Y$ using (T), while retaining the ceiling $X$ and the threshold $z$. By (I) at $Y$ with $D=X/Y$ the path usually reaches $Y^r$ under ceiling $X$, passing $z$ first or at the same time. Thereafter success under the smaller ceiling $Y$ suffices. For $X^r>B$ and $B$ sufficiently large,\n$$\n p_B(X)\\le p_B(Y)+O((\\log X)^{-\\gamma}).\n$$\nHere $X/Y$ eventually exceeds two and its reciprocal is power-small. For $H\\ge B^2$, start at $X_0=H$, put $X_{i+1}=X_i^{1/\\alpha}$, and stop at the first $X_J^r\\le B$. The terminal scale exceeds $B^{1/(r\\alpha)}$, so the remaining miss probability is power-small in $B$. Summing backwards gives a geometric ratio $\\alpha^{-\\gamma}$, hence $p_B(H)\\ll(\\log B)^{-\\gamma}$ uniformly. Every path with $B<m_H\\le\\sqrt H$ had to visit an odd value below $H^r$ under the ceiling and then fail the smaller test. By §1,\n$$\n H^{-1}\\sum_{B<y\\le\\sqrt H}N_H(y)\\ll(\\log B)^{-\\gamma}\\qquad(H\\ge B^2,\\ B\\text{ large}). \\tag{M}\n$$\n\n**Using only an ordinary predecessor lower density plus (T).** Suppose every fixed odd unit $a$ has at least $\\lambda_a X$ odd predecessors up to $X$ at all sufficiently large $X$. A positive lower density among all integers suffices too. Discard multiples of $2^m$ for fixed $m$ large enough and pass to odd parts, losing multiplicity at most $m$. For a least missed unit choose fixed $B\\ge a$ so large that $p_B(X)$ costs fewer than $\\lambda_a X/4$ starts. Next choose fixed $D$ so that (I) costs fewer than another $\\lambda_a X/4$ starts for large $X$. The survivors reach an odd $b\\le B$ under $DX$ no later than their first visit to $a$. Of the finitely many $b$, those reaching $a$ have finite peaks to first arrival. For sufficiently large $X$ those peaks fit under $DX$. Put $X=\\lfloor H/D\\rfloor$, discard the finitely many odd starts below $a$, and apply §5. This gives $N_H(a)\\gg_a H$ for every sufficiently large $H$. This argument works even if the specific block estimates of §§2–4 are unavailable.\n\n## 7. Conclusion and boundaries\n\nAssume (T). If Collatz holds, all $2,\\ldots,B$ have fixed finite paths to 1. For sufficiently large $H$ none can be the capped minimum. Take $H$ to infinity first in (M), then $B$ to infinity. Thus $\\sum_{2\\le y\\le\\sqrt H}N_H(y)=o(H)$. If a nonconvergent start exists, a single $a$ contributes linearly for all large $H$ under the target hypothesis in §6, or directly from §5 under Lau's counted-source hypothesis. Since $H\\ge a^2$ eventually, these premises give\n$$\n \\liminf_{H\\to\\infty}\\ \\max_{2\\le y\\le\\lfloor\\sqrt H\\rfloor}N_H(y)/H=0\n \\quad\\Longleftrightarrow\\quad\n \\text{all positive starts reach 1}.\n$$\nThe old moving-minimum issue is therefore covered **conditionally**. What remains is excluding a fixed missed unit, including a divergent orbit. A bound on cycles alone would not dispose of that case.\n\n## Checks and limitations\n\nThe Milfoil planning receipts report an equal-cost preference for the peak recursion and a rising-cost preference for transport. The extension prioritizes the short terminal obstruction under equal costs and the crossing line under rising costs. These illustrated design scores say nothing about the probability of Collatz. The two initial linear controls and three extension controls are replayed twice via Milfoil and Z3. The controls assume the numerical inputs. The finite scripts test every ceiling through 256, 65,534 parity words and 1,037,077 proper-prefix comparisons at six scales. The test at 5 falsifies the endpoint-only shortcut. These checks are separate from the analytic implications.\n",
+    "controls": {
+      "parity": {
+        "block_clock_margin": 4036,
+        "block_peak_margin_hundredths": 65476,
+        "odd_bijection_to": 256,
+        "negative_control": {
+          "H": 5,
+          "source": 5,
+          "syracuse": 1,
+          "shortcut": 8,
+          "capped_minimum": 5
+        },
+        "dyadic": [
+          {
+            "depth": 1,
+            "words": 2,
+            "escaped": {
+              "2": 0,
+              "3": 0,
+              "5": 0,
+              "11": 0,
+              "19": 0
+            }
+          },
+          {
+            "depth": 2,
+            "words": 4,
+            "escaped": {
+              "2": 0,
+              "3": 0,
+              "5": 0,
+              "11": 0,
+              "19": 0
+            }
+          },
+          {
+            "depth": 3,
+            "words": 8,
+            "escaped": {
+              "2": 1,
+              "3": 1,
+              "5": 0,
+              "11": 0,
+              "19": 0
+            }
+          },
+          {
+            "depth": 4,
+            "words": 16,
+            "escaped": {
+              "2": 1,
+              "3": 1,
+              "5": 0,
+              "11": 0,
+              "19": 0
+            }
+          },
+          {
+            "depth": 5,
+            "words": 32,
+            "escaped": {
+              "2": 5,
+              "3": 1,
+              "5": 1,
+              "11": 0,
+              "19": 0
+            }
+          },
+          {
+            "depth": 6,
+            "words": 64,
+            "escaped": {
+              "2": 8,
+              "3": 4,
+              "5": 1,
+              "11": 1,
+              "19": 0
+            }
+          },
+          {
+            "depth": 7,
+            "words": 128,
+            "escaped": {
+              "2": 13,
+              "3": 9,
+              "5": 4,
+              "11": 1,
+              "19": 0
+            }
+          },
+          {
+            "depth": 8,
+            "words": 256,
+            "escaped": {
+              "2": 34,
+              "3": 16,
+              "5": 9,
+              "11": 1,
+              "19": 1
+            }
+          },
+          {
+            "depth": 9,
+            "words": 512,
+            "escaped": {
+              "2": 71,
+              "3": 43,
+              "5": 15,
+              "11": 5,
+              "19": 1
+            }
+          },
+          {
+            "depth": 10,
+            "words": 1024,
+            "escaped": {
+              "2": 164,
+              "3": 87,
+              "5": 34,
+              "11": 10,
+              "19": 4
+            }
+          },
+          {
+            "depth": 11,
+            "words": 2048,
+            "escaped": {
+              "2": 310,
+              "3": 179,
+              "5": 77,
+              "11": 17,
+              "19": 9
+            }
+          },
+          {
+            "depth": 12,
+            "words": 4096,
+            "escaped": {
+              "2": 632,
+              "3": 390,
+              "5": 161,
+              "11": 50,
+              "19": 16
+            }
+          },
+          {
+            "depth": 13,
+            "words": 8192,
+            "escaped": {
+              "2": 1335,
+              "3": 765,
+              "5": 375,
+              "11": 109,
+              "19": 43
+            }
+          },
+          {
+            "depth": 14,
+            "words": 16384,
+            "escaped": {
+              "2": 2761,
+              "3": 1593,
+              "5": 788,
+              "11": 211,
+              "19": 91
+            }
+          },
+          {
+            "depth": 15,
+            "words": 32768,
+            "escaped": {
+              "2": 5533,
+              "3": 3337,
+              "5": 1646,
+              "11": 519,
+              "19": 197
+            }
+          }
+        ]
+      },
+      "prefix": {
+        "7": 36,
+        "20": 300,
+        "256": 46971,
+        "257": 47586,
+        "511": 187578,
+        "1024": 754606
+      }
+    },
+    "checks": [
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "clock",
+              "statement": "If d≥16544 and L≥10d−100, then L−39d/4≥4036.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The external block geometry and elementary power comparisons are supplied inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "d": "real",
+                    "L": "real"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "d": 1
+                      },
+                      "op": ">=",
+                      "rhs": "16544"
+                    },
+                    {
+                      "coefficients": {
+                        "L": 1,
+                        "d": -10
+                      },
+                      "op": ">=",
+                      "rhs": "-100"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "L": 4,
+                      "d": -39
+                    },
+                    "op": ">=",
+                    "rhs": "16144"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "clock",
+                    "statement": "If d≥16544 and L≥10d−100, then L−39d/4≥4036.",
+                    "assumptions": [
+                      "The external block geometry and elementary power comparisons are supplied inputs."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "clock",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:0048de0157816156dfdb7a633be3a3fb44a43b429cdcbc8557728e358933ef25",
+        "purpose": "If d≥16544 and L≥10d−100, then L−39d/4≥4036."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "margin",
+              "statement": "If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The external block geometry and elementary power comparisons are supplied inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "d": "real",
+                    "G": "real",
+                    "P": "real"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "d": 1
+                      },
+                      "op": ">=",
+                      "rhs": "16544"
+                    },
+                    {
+                      "coefficients": {
+                        "G": 1,
+                        "d": -1
+                      },
+                      "op": ">=",
+                      "rhs": "-6"
+                    },
+                    {
+                      "coefficients": {
+                        "P": 25,
+                        "d": -24
+                      },
+                      "op": "<=",
+                      "rhs": "25"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "G": 100,
+                      "P": -100
+                    },
+                    "op": ">=",
+                    "rhs": "65476"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "margin",
+                    "statement": "If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476.",
+                    "assumptions": [
+                      "The external block geometry and elementary power comparisons are supplied inputs."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "margin",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:9824a83bef620e2014185f6e6720c20c9feea23acaa414d9faa5a81cd04ab434",
+        "purpose": "If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "short",
+              "statement": "For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The external block geometry and elementary power comparisons are supplied inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "d": "real",
+                    "m": "real",
+                    "A": "real"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "d": 1
+                      },
+                      "op": ">=",
+                      "rhs": "16544"
+                    },
+                    {
+                      "coefficients": {
+                        "m": 100,
+                        "d": -41
+                      },
+                      "op": "<=",
+                      "rhs": "0"
+                    },
+                    {
+                      "coefficients": {
+                        "A": 100,
+                        "m": -158,
+                        "d": -18
+                      },
+                      "op": ">=",
+                      "rhs": "-200"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "A": 1000,
+                      "m": -2000,
+                      "d": -6
+                    },
+                    "op": ">=",
+                    "rhs": "0"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "short",
+                    "statement": "For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d.",
+                    "assumptions": [
+                      "The external block geometry and elementary power comparisons are supplied inputs."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "short",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:6cc5e085c87285107600f87189a28f785f5e101539e842cf9c96c9d5b7fa0971",
+        "purpose": "For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "late",
+              "statement": "For m≥165 and 8S≥5m−5, one has 5S≥3m.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The external block geometry and elementary power comparisons are supplied inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "m": "real",
+                    "S": "real"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "m": 1
+                      },
+                      "op": ">=",
+                      "rhs": "165"
+                    },
+                    {
+                      "coefficients": {
+                        "S": 8,
+                        "m": -5
+                      },
+                      "op": ">=",
+                      "rhs": "-5"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "S": 5,
+                      "m": -3
+                    },
+                    "op": ">=",
+                    "rhs": "0"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "late",
+                    "statement": "For m≥165 and 8S≥5m−5, one has 5S≥3m.",
+                    "assumptions": [
+                      "The external block geometry and elementary power comparisons are supplied inputs."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "late",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:374960102e1ffbf16de92282d7d06ca068e90abd8e81925a25c377a0b4320de1",
+        "purpose": "For m≥165 and 8S≥5m−5, one has 5S≥3m."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "loss",
+              "statement": "For s≥0 and L≤5+B+329s, one has 329s≥L−B−5.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The external block geometry and elementary power comparisons are supplied inputs."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "s": "real",
+                    "L": "real",
+                    "B": "real"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "s": 1
+                      },
+                      "op": ">=",
+                      "rhs": "0"
+                    },
+                    {
+                      "coefficients": {
+                        "L": 1,
+                        "B": -1,
+                        "s": -329
+                      },
+                      "op": "<=",
+                      "rhs": "5"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "s": 329,
+                      "L": -1,
+                      "B": 1
+                    },
+                    "op": ">=",
+                    "rhs": "-5"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "loss",
+                    "statement": "For s≥0 and L≤5+B+329s, one has 329s≥L−B−5.",
+                    "assumptions": [
+                      "The external block geometry and elementary power comparisons are supplied inputs."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "loss",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:03f6556926f23412e6bca401e33f7355cd98f0ed3b935d2d2bf2a3722bab8aab",
+        "purpose": "For s≥0 and L≤5+B+329s, one has 329s≥L−B−5."
+      }
+    ],
+    "replay": {
+      "rank.py": "\"\"\"Milfoil information audit. Cases identify the first missing premise, not statistical odds.\"\"\"\nfrom pathlib import Path\nimport json,subprocess\nrecords=[]\nscreens=('target','transit','peak_recursion','finite_entry','upper_half')\ncases=(*screens,'complete')\nfor costs in [[1]*5,[1,1.25,1.5,1.75,2]]:\n tests={name:dict(cost=costs[d],likelihoods={case:dict(gap=int(s<=d),certified=int(s>d)) for s,case in enumerate(cases)})for d,name in enumerate(screens)}\n q=dict(version='milfoil/v1',operation='investigate',cost_unit='relative desk audit',prior={case:1/len(cases) for case in cases},tests=tests)\n r=json.loads(subprocess.run(['milfoil','agent'],input=json.dumps(q),text=True,capture_output=True,check=True).stdout)\n assert r['ok']\n print([(a['test'],round(a['bits_per_cost'],5)) for a in r['result']['ranking']])\n records.append(dict(request=q,response=r))\nPath('rank.json').write_text(json.dumps(records,indent=2)+'\\n')\n",
+      "rank_extension.py": "\"\"\"Milfoil information audit. Cases identify the first missing premise, not statistical odds.\"\"\"\nfrom pathlib import Path\nimport json,subprocess\nrecords=[]\nscreens=('line','early','late')\ncases=(*screens,'complete')\nfor costs in [[1]*3,[1,1.25,1.5]]:\n tests={name:dict(cost=costs[d],likelihoods={case:dict(gap=int(s<=d),certified=int(s>d)) for s,case in enumerate(cases)})for d,name in enumerate(screens)}\n q=dict(version='milfoil/v1',operation='investigate',cost_unit='relative desk audit',prior={case:1/len(cases) for case in cases},tests=tests)\n r=json.loads(subprocess.run(['milfoil','agent'],input=json.dumps(q),text=True,capture_output=True,check=True).stdout)\n assert r['ok']\n print([(a['test'],round(a['bits_per_cost'],5)) for a in r['result']['ranking']])\n records.append(dict(request=q,response=r))\nPath('rank-extension.json').write_text(json.dumps(records,indent=2)+'\\n')\n",
+      "verify.py": "\"\"\"Replay finite controls. No Manuscript theorem is certified by this file.\"\"\"\nfrom fractions import Fraction as Q\nfrom pathlib import Path\nimport json\n\n# Slope bounds and all affine margins used in the block argument.\nassert 4**100>3**100 * 2**41\nassert 3**5 < 8 * 2**5\nassert 81**50<2*80**50\n# δ_i ≥ 16544+166 i, R_i ≤ 29+i/56 and δ_(i+1) ≤ 81δ_i/80.\nd=16544\nassert (81-80)*d >= 80*(Q(d,100)+1)\nassert Q(29+1,1) <= Q(d,100) and Q(1,56)<=Q(166,100)\nassert Q(2)+Q(3,5)*Q(8,5)+Q(23,100)+Q(1,100)<Q(13,4)\nassert 50*(Q(d,5)-2)-Q(39*d,4)==4036\nassert Q(d)-6-Q(24*d,25)-1==Q(65476,100)\nassert 3**11 < 2**18 # .55 log2(3) < .9\nassert 1000**3*20>1001**3*19 # r>.95\nassert Q(18,20)<1\ndef T(x):return (3*x+1)//2 if x%2 else x//2\ndef capped(x,H):\n    seen=set()\n    while x<=H and x not in seen:\n        seen.add(x)\n        x=T(x)\n    return min(seen)\ndef oddpart(x):return x//(x&-x)\nassert T(5)==8 and oddpart(T(5))==1 and capped(5,5)==5\nfor h in range(1,257):\n    reps={oddpart(n):n for n in range(h//2+1,h+1)}\n    assert sorted(reps)==list(range(1,h+1,2))\n    for u,n in reps.items():\n        assert capped(n,h)==capped(u,h) and capped(n,h)%2\n# Check the dyadic parity bijection and maximal bound for all residues up to 2^15.\nrows=[]\nfor k in range(1,16):\n    x=2**k\n    words=set()\n    testD=(2,3,5,11,19)\n    extra={str(D):0 for D in testD}\n    for n in range(1,x+1):\n        m=n;word=0;s=0;peak=n\n        for j in range(1,k+1):\n            s+=m%2;word=word*2+m%2;m=T(m);peak=max(peak,m)\n            assert m*2**j<=3**s*n+3**j\n        words.add(word)\n        for D in testD:extra[str(D)]+=int(peak>D*x)\n    assert len(words)==x\n    for D in testD:assert extra[str(D)]*(D-1)<=x\n    rows.append(dict(depth=k,words=len(words),escaped=extra))\nproof=dict(block_clock_margin=4036,block_peak_margin_hundredths=65476,odd_bijection_to=256,\n           negative_control=dict(H=5,source=5,syracuse=1,shortcut=8,capped_minimum=5),dyadic=rows)\ndst=Path('finite.json')\nif dst.exists():assert proof==json.loads(dst.read_text())\nelse:dst.write_text(json.dumps(proof,indent=2)+'\\n')\nprint(rows[-1],sum(row['words'] for row in rows),'parity words checked.')\n",
+      "extension.py": "from fractions import Fraction as Q\nimport json\nfrom pathlib import Path\nassert 3**50>2**79 and 3**5<2**8\nassert Q(18,100)-Q(42,100)*Q(41,100)-Q(2,16544)>Q(6,1000)\nassert Q(8,5)**2+Q(1,16544)<3 and Q(13,4)*101<329\nassert 2*Q(3,1000)**2/Q(13,4)>Q(1,200000)\n# For several sample scales verify the largest admissible proper-prefix scale\n# against the smallest terminal scale. Positive shifts cancel.\ndef line(d,p):\n    return 2*d + ((3**(p-d)).bit_length() if p>d else -(3**(d-p)).bit_length() if p<d else 0)\ncounts={}\nfor delta in (7,20,256,257,511,1024):\n    num=0\n    for m in range(delta-3*delta//5+1,delta+3*delta//5+1):\n        for p in range(delta-3*delta//5,m):\n            assert 3**(m-p)<2**(line(delta,m)-line(delta,p)+1)\n            num+=1\n    counts[str(delta)]=num\n# Incomplete blocks indexed by 1 through X, no averaging over the selected subset.\nfor X in [3,5,23,61,97,128,255,257,2999,10000]:\n    k=X.bit_length()-1\n    assert (X+2**k-1)//(2**k)<=2\ndst=Path('rounding.json')\nif dst.exists():assert counts==json.loads(dst.read_text())\nelse:dst.write_text(json.dumps(counts,indent=2)+'\\n')\nprint(sum(counts.values()),'proper-prefix comparisons')\n",
+      "milfoil_check.py": "\"\"\"Two linear relaxations only. Each is conditional on the supplied scale inequalities.\"\"\"\nfrom pathlib import Path\nimport json\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.resolvent import record_for\nfrom milfoil.findings import evidence_rows\ndef lin(c,op,r):return dict(coefficients=c,op=op,rhs=str(r))\nout=[]\ndef check(key,statement,variables,conditions,target):\n    m=dict(variables={x:'real' for x in variables},assumptions=conditions,target=target)\n    spec=dict(id=key,statement=statement,question='mathematical_possibility',assumptions=['The external block geometry and elementary power comparisons are supplied inputs.'],parameters=dict(z3=m),stages=[dict(solvers=['z3'])])\n    req=dict(version='milfoil/v1',operation='evaluate',claims=[spec])\n    resp=agent.run(req);assert resp['ok'] and agent.run(req)==resp\n    verdict=list(evidence_rows(resp['result']))[0]['status']\n    assert verdict=='supported'\n    chk=dict(request=req,response=resp,receipt_id=digest([req,resp]),purpose=statement)\n    print(key,verdict,chk['receipt_id'])\n    out.append(dict(check=chk,native=record_for(chk,True)))\ncheck('clock','If d≥16544 and L≥10d−100, then L−39d/4≥4036.',\n      ['d','L'],[lin(dict(d=1),'>=',16544),lin(dict(L=1,d=-10),'>=',-100)],\n      lin(dict(L=4,d=-39),'>=',16144))\ncheck('margin','If d≥16544, G≥d−6 and P≤24d/25+1, then 100(G−P)≥65476.',\n      ['d','G','P'],[lin(dict(d=1),'>=',16544), lin(dict(G=1,d=-1),'>=',-6), lin(dict(P=25,d=-24),'<=',25)],\n      lin(dict(G=100,P=-100),'>=',65476))\np=Path('arithmetic.json')\nif p.exists():assert out==json.loads(p.read_text())\nelse:p.write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\\n')\n",
+      "extension_check.py": "\"\"\"Three linear relaxations only. Each is conditional on the supplied scale inequalities.\"\"\"\nfrom pathlib import Path\nimport json\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.resolvent import record_for\nfrom milfoil.findings import evidence_rows\ndef lin(c,op,r):return dict(coefficients=c,op=op,rhs=str(r))\nout=[]\ndef check(key,statement,variables,conditions,target):\n    m=dict(variables={x:'real' for x in variables},assumptions=conditions,target=target)\n    spec=dict(id=key,statement=statement,question='mathematical_possibility',assumptions=['The external block geometry and elementary power comparisons are supplied inputs.'],parameters=dict(z3=m),stages=[dict(solvers=['z3'])])\n    req=dict(version='milfoil/v1',operation='evaluate',claims=[spec])\n    resp=agent.run(req);assert resp['ok'] and agent.run(req)==resp\n    verdict=list(evidence_rows(resp['result']))[0]['status']\n    assert verdict=='supported'\n    chk=dict(request=req,response=resp,receipt_id=digest([req,resp]),purpose=statement)\n    print(key,verdict,chk['receipt_id'])\n    out.append(dict(check=chk,native=record_for(chk,True)))\ncheck('short','For d≥16544, 100m≤41d and 100A≥158m+18d−200, one has 1000(A−2m)≥6d.',\n      ['d','m','A'],[lin(dict(d=1),'>=',16544),lin(dict(m=100,d=-41),'<=',0),lin(dict(A=100,m=-158,d=-18),'>=',-200)],\n      lin(dict(A=1000,m=-2000,d=-6),'>=',0))\ncheck('late','For m≥165 and 8S≥5m−5, one has 5S≥3m.',\n      ['m','S'],[lin(dict(m=1),'>=',165),lin(dict(S=8,m=-5),'>=',-5)],\n      lin(dict(S=5,m=-3),'>=',0))\ncheck('loss','For s≥0 and L≤5+B+329s, one has 329s≥L−B−5.',\n      ['s','L','B'],[lin(dict(s=1),'>=',0),lin(dict(L=1,B=-1,s=-329),'<=',5)],\n      lin(dict(s=329,L=-1,B=1),'>=',-5))\np=Path('extension.json')\nif p.exists():assert out==json.loads(p.read_text())\nelse:p.write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\\n')\n",
+      "replay.sh": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\nexport PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\npython3 verify.py\npython3 extension.py\nif command -v milfoil >/dev/null; then\n python3 rank.py\n python3 rank_extension.py\n \"${MILFOIL_PYTHON:-python3}\" milfoil_check.py\n \"${MILFOIL_PYTHON:-python3}\" extension_check.py\nfi\n"
+    }
+  }
+}

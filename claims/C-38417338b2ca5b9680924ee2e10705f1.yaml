@@ -1,0 +1,52 @@
+id: C-38417338b2ca5b9680924ee2e10705f1
+class: derived_inference
+statement: Consider a nontrivial ordinary positive cycle of least odd period Q=930159797213
+  and total divisions P=1474268398261. Assume all positive starts below F=2075 times
+  2^60 reach one. Write M for the minimum and H for the number of odd states x at
+  least 2M. Its mean M/x is below 0.567563 and M≤2860518386168207884289, so M/F<1.195713.
+uncertainty: medium
+evidence_ids:
+- E-98bbd2f6861750278df0bce9a1d36b43
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Consider a nontrivial ordinary positive cycle of least odd period Q=930159797213
+        and total divisions P=1474268398261. Assume all positive starts below F=2075
+        times 2^60 reach one. Write M for the minimum and H for the number of odd
+        states x at least 2M.
+      - Use the same distinct odd states in every window. The low interval is [M,2M).
+    observed: {}
+  outcome:
+    name: Minimum cap and normalized reciprocal mean
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Consider a nontrivial ordinary positive cycle of least odd period Q=930159797213
+        and total divisions P=1474268398261. Assume all positive starts below F=2075
+        times 2^60 reach one. Write M for the minimum and H for the number of odd
+        states x at least 2M. Its mean M/x is below 0.567563 and M≤2860518386168207884289,
+        so M/F<1.195713.
+  provenance:
+    evidence_ids:
+    - E-98bbd2f6861750278df0bce9a1d36b43
+    source_ids:
+    - S-684c4894cf2951e3a2d9fc99e098e995
+    - S-dfdd77e11db15717b305ac7f2b2aeecd
+    - S-92673ba867e5519cb822b004f10ea713
+    derivation:
+      kind: calculated
+      method: At each odd date use the difference between the reciprocal of its folded
+        coordinate and M/x. A sliding 44-date score, charging the first low anchor
+        to a dyadic class with simultaneous ternary restrictions, forces mean loss
+        at least 3021100399626638/(480·44·Q). A closed cycle has cM/F below mean M/x.
+        Five successive integer caps and their marginal counts are replayable.
+      inputs:
+      - The candidate pair and independently bracketed 3Fδ/Q.
+      - Earlier H≥343774145568.
+      - All subfloor starts reach one.
+edition:
+  submission_id: RUN-4b478bec14294183a79762b7085e6126
+  number: 1

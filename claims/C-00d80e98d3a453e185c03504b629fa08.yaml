@@ -1,0 +1,43 @@
+id: C-00d80e98d3a453e185c03504b629fa08
+class: derived_inference
+statement: Once the previous cap G0 is active, every 100000 consecutive Q yield at
+  least 203 additional exclusions under G1. This minimum is attained arbitrarily late
+  when both filters use their caps.
+uncertainty: medium
+evidence_ids:
+- E-c8cba26fcafe5da1ad46c1b3aa544d51
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - The previous threshold is G0 throughout the block.
+    observed: {}
+  outcome:
+    name: Uniform gain in 100000-term intervals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Once the previous cap G0 is active, every 100000 consecutive Q yield at
+        least 203 additional exclusions under G1. This minimum is attained arbitrarily
+        late when both filters use their caps.
+  provenance:
+    evidence_ids:
+    - E-c8cba26fcafe5da1ad46c1b3aa544d51
+    source_ids:
+    - S-624a5d848a0c5fbdaadca90358265eaf
+    - S-21ca902293c6593d8cb5ae589b34018a
+    - S-2691f9ecebf057d1b2cb74b7956b5c5f
+    derivation:
+      kind: calculated
+      method: a rational spacing calculation checked by an independent event sweep
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - The previous threshold is G0 throughout the block.
+edition:
+  submission_id: RUN-1ab1e0777a82a167ba3d03f3d4f9188a
+  number: 1

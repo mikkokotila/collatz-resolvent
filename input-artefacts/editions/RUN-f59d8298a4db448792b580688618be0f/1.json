@@ -1,0 +1,946 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-f59d8298a4db448792b580688618be0f",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:24:04.071476+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | fifteen inverse steps and a rational countermodel for the reciprocal bound",
+  "scope": "Odd-to-odd Collatz recurrence, mean reciprocal of height normalized by a verified floor F, 15 inverse odd steps, and the gap between real height and modular information. Compare local potentials, a bounded integer screen, and a rational obstruction.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "The theorem concerns a relaxation only. It gives no nontrivial integer orbit and eliminates no integer period.",
+      "Integer lifting, deeper inverse paths and integer-only counting restrictions remain separate. Only the exact proof checks support the obstruction. The exploratory failures are not impossibility proofs.",
+      "Design weights are hypothetical and the checks share one derivation. No independent replication is claimed."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The relaxed constraints admit rational cycles above the floor with mean F/x greater than 0.7002. Finite potential and truncated integer screens did not certify the target. An integer-specific restriction is needed to distinguish these examples.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "The theorem concerns a relaxation only. It gives no nontrivial integer orbit and eliminates no integer period.",
+      "Integer lifting, deeper inverse paths and integer-only counting restrictions remain separate. Only the exact proof checks support the obstruction. The exploratory failures are not impossibility proofs.",
+      "Design weights are hypothetical and the checks share one derivation. No independent replication is claimed."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "title": "Milfoil investigate, residue-depth order",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.design and preregistration",
+      "excerpt": "Uniform first-crossing design under two explicit cost schedules.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-screen",
+      "kind": "simulation",
+      "title": "Finite searches of reciprocal bounds",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.screens and replay files",
+      "excerpt": "The residue iteration, binned heights and bounded integer search have separate diagnostics and stopping rules.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Balanced rational trajectory construction",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.proof, sections 1–4",
+      "excerpt": "The exact affine law, congruences, inverse floor and a lower bound for the mean are proved for rational trajectories.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-exact",
+      "kind": "simulation",
+      "title": "Two exact traversals of balanced suffixes",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.exact and verifier code",
+      "excerpt": "The 16 phase endpoints suffice for the inverse-ancestor checks.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-height",
+      "kind": "publication",
+      "title": "Odd heights of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/210/v1",
+      "date": null,
+      "locator": "Sections 1 and 5",
+      "excerpt": "Paraphrase: The balanced rational comparison uses evenly spaced valuation increments. The integer theorem requires additional structure.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-gap",
+      "kind": "publication",
+      "title": "A bound on the total logarithmic gap of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/217/v1",
+      "date": null,
+      "locator": "Residue weights and the reciprocal sum",
+      "excerpt": "Paraphrase: The proof uses telescoping reciprocal weights and lower bounds on ancestors for positive integer cycles.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-integer",
+      "kind": "publication",
+      "title": "Hercher, cycle-length computation",
+      "uri": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html",
+      "date": null,
+      "locator": "Corollary 29, accompanying discussion and C++ source",
+      "excerpt": "Paraphrase: The computational method restricts initial values by congruence and bounds mean reciprocals over finite segments.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "The conditional screen outcomes split four stipulated first-crossing bins. Expected information per equal-cost screen is 1 bit at depth 6 versus about 0.8113 at 4 and 8. Charging twice the cost at 6 reverses the ranking.",
+      "source_ids": [
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "Design weights are not empirical estimates."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-potential",
+      "kind": "simulation",
+      "summary": "All six residue-only trials at each target crossed the stopping threshold. The 10 height-resolved trials still had changed entries at the iteration limits.",
+      "source_ids": [
+        "s-screen",
+        "s-gap"
+      ],
+      "independent": false,
+      "limitations": [
+        "Failed search is not a proof of infeasibility."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-search",
+      "kind": "simulation",
+      "summary": "The run logs hit the node limit and contain unresolved depth-limit leaves for both thresholds. No surviving word is interpreted as a cycle.",
+      "source_ids": [
+        "s-screen",
+        "s-integer"
+      ],
+      "independent": false,
+      "limitations": [
+        "The logs describe one implementation under a cap and no period exclusion follows."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-suffix",
+      "kind": "derivation",
+      "summary": "The two integer and fraction traversals visit 1345 and 1469 nodes including roots. Each retains all branches that could dip below one. The proof gives the pruning inequalities.",
+      "source_ids": [
+        "s-exact",
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "The bound is certified only through 15 reverse odd steps."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-cycle",
+      "kind": "derivation",
+      "summary": "Use balanced exponents of slope p/q with 0.2334 < F(p ln 2 − q ln 3)/q < 0.2335. The 53-point estimate gives minimum M > 1.003 F. The 16 suffixes then control every inverse branch with ample margin for the additive terms. See the included proof and exact checks.",
+      "source_ids": [
+        "s-proof",
+        "s-exact",
+        "s-height"
+      ],
+      "independent": false,
+      "limitations": [
+        "This cannot be used to claim an integer cycle or to disprove an integer-only bound."
+      ],
+      "premise_claim_ids": [
+        "c-suffix"
+      ]
+    },
+    {
+      "id": "e-cap",
+      "kind": "derivation",
+      "summary": "Take q in [aF,1.0001aF] for fixed small positive a. The required absolute gap contains a fixed open interval for all such q. An irrational rotation along the admissible progression hits it. Reducing the fraction decreases or preserves the gap and its denominator diverges.",
+      "source_ids": [
+        "s-proof",
+        "s-exact"
+      ],
+      "independent": false,
+      "limitations": [
+        "No effective starting floor for a given list is asserted."
+      ],
+      "premise_claim_ids": [
+        "c-cycle"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-design",
+      "class": "derived_inference",
+      "statement": "Among the three nested depth tests for the 0.546 threshold, Milfoil ranked depth 6 first at equal cost and depth 4 first with costs 1, 2 and 4.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "First crossing by 4, by 6, by 8 or later, equal weights.",
+              "One screen per depth, repeated with costs 1, 2, 4."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil investigate design sensitivity"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Among the three nested depth tests for the 0.546 threshold, Milfoil ranked depth 6 first at equal cost and depth 4 first with costs 1, 2 and 4."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil investigate design sensitivity",
+            "inputs": [
+              "First crossing by 4, by 6, by 8 or later, equal weights.",
+              "One screen per depth, repeated with costs 1, 2, 4."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-potential",
+      "class": "derived_inference",
+      "statement": "The specified nonnegative reciprocal-potential iteration returned no certificate at 0.546 or 0.405 on the tested depths. Refining states by reciprocal-height bins at 0.546 did not reach a fixed point in the stated runs.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-potential"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Residue depths 6, 4, 8, 9, 10, 11, stopping at maximum coefficient above 100000 or 3000 iterations.",
+              "Height grids of 96 bins at 4,6,8,9 and 192,512,2048 at 6 for 250 iterations. Grid of 512 at 9,10,11 for 180 iterations."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Finite potential-search diagnostics"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The specified nonnegative reciprocal-potential iteration returned no certificate at 0.546 or 0.405 on the tested depths. Refining states by reciprocal-height bins at 0.546 did not reach a fixed point in the stated runs."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-potential"
+          ],
+          "source_ids": [
+            "s-screen",
+            "s-gap"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Finite potential-search diagnostics",
+            "inputs": [
+              "Residue depths 6, 4, 8, 9, 10, 11, stopping at maximum coefficient above 100000 or 3000 iterations.",
+              "Height grids of 96 bins at 4,6,8,9 and 192,512,2048 at 6 for 250 iterations. Grid of 512 at 9,10,11 for 180 iterations."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-search",
+      "class": "derived_inference",
+      "statement": "At F = 2075 times 2^60 and inverse depth 12, the truncated integer-prefix search did not certify 0.546 or 0.405 within its 50-million-node budget.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-search"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Shortcut word lifting modulo 2^k, depth limit 94 or 79 odd steps.",
+              "The corrected search uses 128-bit products. The earlier product-width error disqualifies the preliminary run."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Truncated integer search"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At F = 2075 times 2^60 and inverse depth 12, the truncated integer-prefix search did not certify 0.546 or 0.405 within its 50-million-node budget."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-search"
+          ],
+          "source_ids": [
+            "s-screen",
+            "s-integer"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Truncated integer search",
+            "inputs": [
+              "Shortcut word lifting modulo 2^k, depth limit 94 or 79 odd steps.",
+              "The corrected search uses 128-bit products. The earlier product-width error disqualifies the preliminary run."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-suffix",
+      "class": "derived_inference",
+      "statement": "At all 16 homogeneous endpoints 3^j/2^floor(j log₂ 3) for j from 0 to 15, every inverse branch through at most 15 odd steps compatible with the balanced suffix residue has homogeneous height at least one.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-suffix"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Endpoints in [1,2), with reverse exponents 2 below 3/2 and 1 otherwise.",
+              "Recover the terminal residue modulo 3^15 from the forward affine law. Each competing reverse division must remain integral at 3."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Exhaustive suffix check"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At all 16 homogeneous endpoints 3^j/2^floor(j log₂ 3) for j from 0 to 15, every inverse branch through at most 15 odd steps compatible with the balanced suffix residue has homogeneous height at least one."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-suffix"
+          ],
+          "source_ids": [
+            "s-exact",
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Exhaustive suffix check",
+            "inputs": [
+              "Endpoints in [1,2), with reverse exponents 2 below 3/2 and 1 otherwise.",
+              "Recover the terminal residue modulo 3^15 from the forward affine law. Each competing reverse division must remain integral at 3."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-cycle",
+      "class": "derived_inference",
+      "statement": "For every real F ≥ 2^60 and fixed finite collection of moduli there is a positive odd rational cycle of 2^v x_next = 3x+1 with denominators coprime to all listed moduli, 2 and 3. Its mean F/x exceeds 0.7002, yet every state and every inverse branch integral at 3 through fifteen odd steps stays above F.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cycle"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Real heights coupled to rational numerators and denominators, with positive odd valuations 1 and 2.",
+              "Congruences apply through denominator inversion. No equality to an integer representative is required."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Closed rational countermodel"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For every real F ≥ 2^60 and fixed finite collection of moduli there is a positive odd rational cycle of 2^v x_next = 3x+1 with denominators coprime to all listed moduli, 2 and 3. Its mean F/x exceeds 0.7002, yet every state and every inverse branch integral at 3 through fifteen odd steps stays above F."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-cycle"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-exact",
+            "s-height"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Closed rational countermodel",
+            "inputs": [
+              "Real heights coupled to rational numerators and denominators, with positive odd valuations 1 and 2.",
+              "Congruences apply through denominator inversion. No equality to an integer representative is required."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-cap",
+      "class": "derived_inference",
+      "statement": "For fixed moduli, any fixed positive cap on P ln 2 − Q ln 3 and any fixed lower bound on least odd period Q can also be met by those depth-15 rational countermodels for every sufficiently large F.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The gap cap, period cutoff and list of congruence moduli are fixed before F tends to infinity.",
+              "The cycle is rational with the same mean and inverse restrictions as in the main construction."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Irrational rotation and period reduction"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For fixed moduli, any fixed positive cap on P ln 2 − Q ln 3 and any fixed lower bound on least odd period Q can also be met by those depth-15 rational countermodels for every sufficiently large F."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-cap"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-exact"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Irrational rotation and period reduction",
+            "inputs": [
+              "The gap cap, period cutoff and list of congruence moduli are fixed before F tends to infinity.",
+              "The cycle is rational with the same mean and inverse restrictions as in the main construction."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-cycle-suffix",
+      "from": "c-cycle",
+      "to": "c-suffix",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The rational trajectories use the full depth-15 inverse check at each of the sixteen phase endpoints.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cycle"
+      ]
+    },
+    {
+      "id": "d-cap-cycle",
+      "from": "c-cap",
+      "to": "c-cycle",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The period restriction further specializes the rational construction with the same admissible inverse paths.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-lift",
+      "question": "Can exact integer lifting or a distinctly integer width theorem reduce the mean F/x below 0.546 with a replayable certificate?",
+      "claim_ids": [
+        "c-cycle",
+        "c-search"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The relaxed constraints admit rational cycles above the floor with mean F/x greater than 0.7002. Finite potential and truncated integer screens did not certify the target. An integer-specific restriction is needed to distinguish these examples.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can exact integer lifting or a distinctly integer width theorem reduce the mean F/x below 0.546 with a replayable certificate?"
+    ]
+  },
+  "method_metadata": {
+    "research_base": "b3964aa",
+    "tool": "Milfoil 0.1.0.dev98",
+    "preregistration": "# Reciprocal potential preregistration\n\nThe local Resolvent model at b3964aa points to the gap inequality and the reciprocal-weight screen. Test one comparative family of upper bounds on the cycle mean of F/x over the odd states, conditional on all positive integers below F, F at least 2^60, reaching one. Testing a low reciprocal mean targets the slope in the individual odd-period exclusion.\n\nThe first family uses nonnegative potentials A_r F/x at unit residues modulo 3^d for the shortcut map. An edge contributes an odd-state charge or zero for an even state. At even inputs, y=x/2. At odd inputs, y=(3x+1)/2. Integral inverse ancestors give bounds x≥G_r F by the positivity of all their offsets as forward itineraries. The second family, if necessary, refines the state by height or by partial paths. The declared thresholds for the mean are 0.546 and 0.405, with the latter a stronger target. Include failed parameter choices. A point satisfying the real-valued linear program counts only as a candidate. The final bound requires exact integer or rational verification. Where appropriate search the strongest attainable near the two targets.\n\nThe information test uses an explicit design distribution to order nested residue depths. Indicator of success at the first threshold distinguishes the depth needed. Four equal-weight scenarios mean the first crossing is by depth 4, by depth 6 only, by depth 8 only, or absent through depth 8. This describes balanced design alternatives, without empirical calibration. Whole depth screens cost one check each as a deliberate idealization. A sensitivity case charges 1, 2, 4 units. A path or height refinement is the fallback if the plain approach misses the stronger target. Use of external exact programming is necessary since Milfoil investigate ranks finite alternative tests, and native simulation lenses and fixed scalar solver bindings do not supply a generated sparse graph of millions of rational inequalities with full integer replay. Record these together as one comparative design in a Resolvent payload with separate evidence for each finding.\n",
+    "design": [
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "residue depth screen",
+          "prior": {
+            "first_4": 0.25,
+            "first_6": 0.25,
+            "first_8": 0.25,
+            "first_9": 0.25
+          },
+          "tests": {
+            "d4": {
+              "cost": 1,
+              "likelihoods": {
+                "first_4": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_6": {
+                  "cross": 0,
+                  "miss": 1
+                },
+                "first_8": {
+                  "cross": 0,
+                  "miss": 1
+                },
+                "first_9": {
+                  "cross": 0,
+                  "miss": 1
+                }
+              }
+            },
+            "d6": {
+              "cost": 1,
+              "likelihoods": {
+                "first_4": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_6": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_8": {
+                  "cross": 0,
+                  "miss": 1
+                },
+                "first_9": {
+                  "cross": 0,
+                  "miss": 1
+                }
+              }
+            },
+            "d8": {
+              "cost": 1,
+              "likelihoods": {
+                "first_4": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_6": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_8": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_9": {
+                  "cross": 0,
+                  "miss": 1
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "first_4": 0.25,
+              "first_6": 0.25,
+              "first_8": 0.25,
+              "first_9": 0.25
+            },
+            "posterior": {
+              "first_4": 0.25,
+              "first_6": 0.25,
+              "first_8": 0.25,
+              "first_9": 0.25
+            },
+            "conflict": null,
+            "entropy_bits": 2.0,
+            "cost_unit": "residue depth screen",
+            "history": [],
+            "ranking": [
+              {
+                "test": "d6",
+                "cost": 1.0,
+                "forecast": {
+                  "cross": 0.5,
+                  "miss": 0.5
+                },
+                "expected_bits": 1.0,
+                "bits_per_cost": 1.0
+              },
+              {
+                "test": "d4",
+                "cost": 1.0,
+                "forecast": {
+                  "cross": 0.25,
+                  "miss": 0.75
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.8112781244591327
+              },
+              {
+                "test": "d8",
+                "cost": 1.0,
+                "forecast": {
+                  "cross": 0.75,
+                  "miss": 0.25
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.8112781244591327
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "cost_unit": "residue depth screen",
+          "prior": {
+            "first_4": 0.25,
+            "first_6": 0.25,
+            "first_8": 0.25,
+            "first_9": 0.25
+          },
+          "tests": {
+            "d4": {
+              "cost": 1,
+              "likelihoods": {
+                "first_4": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_6": {
+                  "cross": 0,
+                  "miss": 1
+                },
+                "first_8": {
+                  "cross": 0,
+                  "miss": 1
+                },
+                "first_9": {
+                  "cross": 0,
+                  "miss": 1
+                }
+              }
+            },
+            "d6": {
+              "cost": 2,
+              "likelihoods": {
+                "first_4": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_6": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_8": {
+                  "cross": 0,
+                  "miss": 1
+                },
+                "first_9": {
+                  "cross": 0,
+                  "miss": 1
+                }
+              }
+            },
+            "d8": {
+              "cost": 4,
+              "likelihoods": {
+                "first_4": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_6": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_8": {
+                  "cross": 1,
+                  "miss": 0
+                },
+                "first_9": {
+                  "cross": 0,
+                  "miss": 1
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "first_4": 0.25,
+              "first_6": 0.25,
+              "first_8": 0.25,
+              "first_9": 0.25
+            },
+            "posterior": {
+              "first_4": 0.25,
+              "first_6": 0.25,
+              "first_8": 0.25,
+              "first_9": 0.25
+            },
+            "conflict": null,
+            "entropy_bits": 2.0,
+            "cost_unit": "residue depth screen",
+            "history": [],
+            "ranking": [
+              {
+                "test": "d4",
+                "cost": 1.0,
+                "forecast": {
+                  "cross": 0.25,
+                  "miss": 0.75
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.8112781244591327
+              },
+              {
+                "test": "d6",
+                "cost": 2.0,
+                "forecast": {
+                  "cross": 0.5,
+                  "miss": 0.5
+                },
+                "expected_bits": 1.0,
+                "bits_per_cost": 0.5
+              },
+              {
+                "test": "d8",
+                "cost": 4.0,
+                "forecast": {
+                  "cross": 0.75,
+                  "miss": 0.25
+                },
+                "expected_bits": 0.8112781244591327,
+                "bits_per_cost": 0.20281953111478318
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      }
+    ],
+    "proof": "# Why fifteen inverse steps do not suffice\n\nA local test loses the distinction between an integer and a rational number with a large denominator. The following construction quantifies the loss for the mean reciprocal criterion. It is an obstruction to a method. All results about integer Collatz cycles remain intact.\n\n## Claim\n\nFix any real verification floor \\(F\\ge 2^{60}\\) and any finite collection of positive moduli. There is a periodic list of positive odd rationals \\(x_i\\) with denominators coprime to every listed modulus, to 2 and to 3, with\n\\[\n  2^{v_i}x_{i+1}=3x_i+1,\\qquad v_i\\in\\{1,2\\},\\qquad\n  \\frac1q\\sum_{i=0}^{q-1}\\frac F{x_i}>0.7002.\n\\]\nEvery list member is at least \\(F\\). Every inverse path of at most fifteen odd steps whose predecessors remain integral at 3 also stays at least \\(F\\). Here each reverse step is \\(X\\mapsto (2^vX-1)/3\\) with arbitrary positive integer \\(v\\). Integral at 3 means the reduced denominator is prime to 3.\n\nFor any fixed positive gap cap and fixed lower bound on least odd period, both restrictions can be imposed as well for all sufficiently large \\(F\\), with the moduli fixed.\n\nThe claim precludes a mean upper bound of \\(0.546\\) or \\(0.405\\) from conditions shared by this family, including bounded telescoping potentials checked on that relaxation. It does not cover tests comparing the actual real size of a representative with its integer residue, integer-only valuation word counts, or congruence moduli chosen after the word is known. A reduced denominator invertible modulo \\(m\\) makes a residue meaningful. It does not force the real representative to be an integer. In particular these narrow cycles would fail the integer-only width theorems.\n\n## 1. Construct the exact rational cycles\n\nPut \\(\\alpha=\\log_2 3\\). Take positive \\(p,q\\) with\n\\[\n  r=(p\\ln 2-q\\ln 3)/q,\\qquad 0.2334/F < r <0.2335/F .\n\\]\nRequire both \\(p,q\\) congruent to 1 modulo the least common multiple \\(L\\) of \\(\\ell-1\\) for the primes \\(\\ell\\ge5\\) dividing the prescribed moduli. Use 1 for the empty list. Such quotients are dense, since for large admissible \\(q\\) the mesh of numerator choices is \\(L/q\\). Put \\(t=p/q\\), \\(v_i=\\lfloor(i+1)t\\rfloor-\\lfloor it\\rfloor\\) and\n\\[\n x_i=\\sum_{j\\ge1}\\frac{3^{j-1}}{2^{\\lfloor it\\rfloor-\\lfloor(i-j)t\\rfloor}}.\n\\]\nThe ratio between terms \\(q\\) apart is \\(3^q/2^p<1\\). These sums are periodic and the recurrence follows by shifting the index. The integer numerator over \\(2^p-3^q\\) is odd by its last term and a unit modulo 3 by its first term. The denominator is a unit modulo 2 and 3 and equals \\(-1\\) modulo each \\(\\ell\\) by Fermat's theorem. Thus the valuations are exact. The exponents in the series are either \\(\\lceil jt\\rceil\\) or one less and always the former when \\(q\\mid j\\). Consequently \\(M=x_0\\le x_i<2M\\), and\n\\[\n M\\ge \\frac1{6(e^r-1)}\\ge\\frac{1-r}{6r}>F/2.\n\\]\nMultiplication around the cycle gives the stated mean since\n\\(r=\\operatorname{avg}\\ln(1+1/(3x_i))<\\operatorname{avg}(1/(3x_i))\\).\n\n## 2. A margin over the floor\n\nFor any 53 consecutive dates put \\(z_j=x_{i+j}/M\\in[1,2)\\) and \\(\\theta=\\log_2 z_0\\). The cumulative factor from the additive ones is at most \\((1+1/(3M))^{53}<1+\\epsilon\\), where \\(\\epsilon=10^{-14}\\). Here and below the small rational checks are replayed in verify.py. With \\(V_j\\) the sum of the first \\(j\\) valuations, \\(z_j\\ge z_0 3^j/2^{V_j}\\) forces \\(V_j\\ge\\lfloor\\theta+j\\alpha\\rfloor\\). Thus\n\\[\n z_j\\le(1+\\epsilon)2^{\\{\\theta+j\\alpha\\}}\n \\le(1+\\epsilon)(401/400)2^{\\{\\theta+84j/53\\}},\n \\quad 0\\le j<53,\n\\]\nbecause \\(1<3^{53}/2^{84}<401/400\\). The last 53 fractions have one point in every cell of length \\(1/53\\). The right endpoint sum for the decreasing function \\(2^{-s}\\) differs from its integral by at most \\(1/106\\). Using \\(\\ln 2<7/10\\), the average of \\(1/z_j\\) is at least\n\\[\n \\frac{400}{401(1+\\epsilon)}\\left(\\frac57-\\frac1{106}\\right)>0.703 .\n\\]\nAveraging these windows cyclically and applying \\(\\ln(1+u)\\ge u/(1+u)\\) gives \\(r>0.703/(3M+1)\\), whence \\(M>1.003F\\).\n\n## 3. Check all inverse paths\n\nTake any length \\(d=15\\) window and put \\(a_j=2^{V_j}/3^j\\), including \\(a_0=1\\). With \\(A=\\max a_j\\) and \\(B=2\\min a_j\\), the same distortion estimate gives \\(A/(1+\\epsilon)\\le z_0<B\\). We have \\(A<B\\). Indeed equality would equate powers of 2 and 3 at different indices, and a positive difference would be at least \\(3^{-15}>2\\epsilon\\) whereas \\(A-B<\\epsilon B\\le 2\\epsilon\\).\n\nThe homogeneous path started at \\(A\\) therefore uses exactly this valuation list to remain in \\([1,2)\\). Its endpoint \\(y=A/a_d\\) is one of the sixteen numbers \\(3^j/2^{\\lfloor j\\alpha\\rfloor}\\) with \\(0\\le j\\le15\\), by taking the index of the maximum in \\(A\\). At each such endpoint the reverse homogeneous word is unique. Use \\(v=2\\) below \\(3/2\\) and \\(v=1\\) otherwise. Applying the actual forward maps \\(s\\mapsto(3s+1)2^{-v}\\) modulo \\(3^{15}\\) starting at zero then gives the endpoint residue independently of the starting residue.\n\nFor each endpoint the attached verifier traverses the competing inverse branches \\(s\\mapsto(2^v s-1)/3\\) only when integral at 3. It proves \\(y\\,2^w/3^k\\ge1\\) at every depth \\(k\\le15\\) and total exponent \\(w\\). A branch can be cut when even choosing every remaining exponent equal to one could not lower the homogeneous height below 1. One traversal checks 1,345 nodes including roots. A second traversal using only \\(2^w<3^{15}\\) for potentially violating full paths checks 1,469. Both use integers and fractions.\n\nFor the actual endpoint \\(X\\ge My/(1+\\epsilon)\\) and any such inverse path with partial totals \\(w_j\\), the reverse value is\n\\[\n \\frac{2^w}{3^k}\\left(X-\\sum_{j=1}^k\\frac{3^{j-1}}{2^{w_j}}\\right).\n\\]\nThe subtracted amount is less than \\((3/2)^{15}\\). Since \\(y\\ge1\\) and \\(F\\ge2^{60}\\), the parenthesis exceeds \\(Fy\\). Hence the reverse value exceeds \\(F\\), as required.\n\n## 4. Optional gap and period restrictions\n\nFix \\(a>0\\) small enough that \\(0.2335a\\) lies below the desired cap. Use \\(q\\in[aF,1.0001aF]\\) and require the absolute gap to lie in \\((0.2334\\cdot1.0001a,0.2335a)\\). Along \\(q\\equiv1\\bmod L\\), the values of \\(q\\ln3\\) modulo \\(L\\ln2\\) form an irrational rotation. The interval condition with \\(p\\equiv1\\bmod L\\) is a fixed open arc, taking \\(a\\) smaller if needed. Every sufficiently long block hits that arc by compactness and density. This gives the required ratio for all sufficiently large \\(F\\). Reducing the fraction decreases or preserves the gap. The least odd period is the reduced denominator, because the valuation word repeats at that denominator, and any smaller period would have to represent the same reduced average valuation. Those denominators tend to infinity as \\(p/q\\) approaches the irrational \\(\\alpha\\).\n\n## Scope and reproducibility\n\nRun `python3 verify.py` with balanced.py in the same folder and compare with proof.json. Both files need only the standard library. The preceding proof is independent of the exploratory potential and integer search programs. The mechanical-word construction and inverse-ancestor estimates are established techniques. The contribution here is the explicit finite-depth obstruction and the proof of its scope. See [Odd heights of positive Collatz cycles](https://rstation.ai/problems/collatz/papers/210/v1), [A bound on the total logarithmic gap of positive Collatz cycles](https://rstation.ai/problems/collatz/papers/217/v1) and [Hercher’s Corollary 29](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html).\n",
+    "exact": {
+      "depth": 15,
+      "cutpoints": 16,
+      "checked_nodes": 1345,
+      "loose_nodes": 1469,
+      "mean_lower": "10460000000000000000/14877100000000148771",
+      "parts": [
+        {
+          "j": 0,
+          "height": "1",
+          "residue": 6622597,
+          "word": "121221212212122",
+          "nodes": 74,
+          "loose_nodes": 74
+        },
+        {
+          "j": 12,
+          "height": "531441/524288",
+          "residue": 12645595,
+          "word": "122121212212122",
+          "nodes": 75,
+          "loose_nodes": 75
+        },
+        {
+          "j": 7,
+          "height": "2187/2048",
+          "residue": 4760002,
+          "word": "122121221212122",
+          "nodes": 75,
+          "loose_nodes": 75
+        },
+        {
+          "j": 2,
+          "height": "9/8",
+          "residue": 11037649,
+          "word": "122121221212212",
+          "nodes": 77,
+          "loose_nodes": 77
+        },
+        {
+          "j": 14,
+          "height": "4782969/4194304",
+          "residue": 14226295,
+          "word": "212121221212212",
+          "nodes": 78,
+          "loose_nodes": 78
+        },
+        {
+          "j": 9,
+          "height": "19683/16384",
+          "residue": 10735843,
+          "word": "212122121212212",
+          "nodes": 78,
+          "loose_nodes": 78
+        },
+        {
+          "j": 4,
+          "height": "81/64",
+          "residue": 8830129,
+          "word": "212122121221212",
+          "nodes": 84,
+          "loose_nodes": 84
+        },
+        {
+          "j": 11,
+          "height": "177147/131072",
+          "residue": 12077824,
+          "word": "212212121221212",
+          "nodes": 85,
+          "loose_nodes": 85
+        },
+        {
+          "j": 6,
+          "height": "729/512",
+          "residue": 6346669,
+          "word": "212212122121212",
+          "nodes": 84,
+          "loose_nodes": 84
+        },
+        {
+          "j": 1,
+          "height": "3/2",
+          "residue": 9933896,
+          "word": "212212122121221",
+          "nodes": 99,
+          "loose_nodes": 99
+        },
+        {
+          "j": 13,
+          "height": "1594323/1048576",
+          "residue": 4619486,
+          "word": "221212122121221",
+          "nodes": 100,
+          "loose_nodes": 100
+        },
+        {
+          "j": 8,
+          "height": "6561/4096",
+          "residue": 14314457,
+          "word": "221212212121221",
+          "nodes": 100,
+          "loose_nodes": 100
+        },
+        {
+          "j": 3,
+          "height": "27/16",
+          "residue": 2207567,
+          "word": "221212212122121",
+          "nodes": 113,
+          "loose_nodes": 113
+        },
+        {
+          "j": 15,
+          "height": "14348907/8388608",
+          "residue": 6990536,
+          "word": "121212212122121",
+          "nodes": 74,
+          "loose_nodes": 114
+        },
+        {
+          "j": 10,
+          "height": "59049/32768",
+          "residue": 1754858,
+          "word": "121221212122121",
+          "nodes": 75,
+          "loose_nodes": 115
+        },
+        {
+          "j": 5,
+          "height": "243/128",
+          "residue": 13245194,
+          "word": "121221212212121",
+          "nodes": 74,
+          "loose_nodes": 118
+        }
+      ]
+    },
+    "screens": {
+      "linear": "6 0.546 False 45 121271.281311927 0.0\n6 0.405 False 34 110597.271754761 0.0\n6 0.6 False 53 111308.29698409 0.0\n6 0.7 False 94 123169.644402898 0.0\n6 0.72 False 119 147748.982983447 0.0\n6 0.75 False 241 145989.419667793 0.06\n6 0.8 True 559 2.040000028 0.09\n4 0.546 False 37 105020.457974647 0.0\n4 0.405 False 31 124881.02881708 0.0\n4 0.6 False 42 108287.413389486 0.0\n4 0.7 False 62 123054.10029675 0.01\n4 0.72 False 71 110070.550266591 0.01\n4 0.75 False 101 129486.245956576 0.01\n4 0.8 True 555 2.040000028 0.01\n8 0.546 False 53 121570.508295334 0.0\n8 0.405 False 38 122803.123633944 0.0\n8 0.6 False 65 134126.313212829 0.01\n8 0.7 False 132 100005.124977909 0.01\n8 0.72 False 179 110028.566875561 0.02\n8 0.75 False 602 116875.828670064 0.05\n8 0.8 True 563 2.040000028 0.07\n9 0.546 False 57 117605.315921314 0.01\n9 0.405 False 40 145560.574684096 0.01\n9 0.6 False 71 108915.262247425 0.02\n9 0.7 False 154 146732.810848435 0.04\n9 0.72 False 215 144064.493647785 0.06\n9 0.75 True 2895 20.739596569 1.5\n10 0.546 False 61 106745.034346252 0.05\n10 0.405 False 42 146332.83972759 0.16\n10 0.6 False 78 145733.883668155 0.29\n10 0.7 False 176 117427.979754517 0.61\n10 0.72 False 255 138406.872590478 0.83\n10 0.75 True 2897 20.739596569 4.07\n11 0.546 False 66 130881.269567446 0.35\n11 0.405 False 43 115288.084116174 0.39\n11 0.6 False 84 141193.028613943 0.46\n11 0.7 False 200 100016.314405816 1.33\n11 0.72 False 300 113749.076422779 2.02\n11 0.75 True 2900 20.739596569 9.06\n",
+      "grid": "4 96 546 100 2598 14.9145 0.000890042\n4 96 546 200 2455 29.1979 0.00177337\n4 96 546 250 2516 36.7155 0.00221417\n6 96 546 100 22967 14.9145 0.00761821\n6 96 546 200 21750 29.1979 0.0152672\n6 96 546 250 22335 36.7155 0.0190784\n8 96 546 100 204588 14.9145 0.0825038\n8 96 546 200 194473 29.1979 0.199795\n8 96 546 250 199378 36.7155 0.233421\n9 96 546 100 611199 14.9145 0.398419\n9 96 546 200 581939 29.1979 0.929773\n9 96 546 250 596453 36.7155 1.15725\n6 192 546 100 47953 12.9562 0.0227635\n6 192 546 200 50402 25.6155 0.0375086\n6 192 546 250 48267 31.9195 0.0448638\n6 512 546 100 119354 12.5169 0.0545437\n6 512 546 200 151676 24.783 0.0934119\n6 512 546 250 156597 31.0113 0.120631\n6 2048 546 100 401400 12.0991 0.284192\n6 2048 546 200 405212 23.846 0.762851\n6 2048 546 250 458555 29.67 1.07662\n9 512 546 100 3184001 12.4633 2.64824\n9 512 546 180 3510703 22.3322 4.86308\n10 512 546 100 9528823 12.4633 9.27217\n10 512 546 180 10506457 22.3322 16.163\n11 512 546 100 28057379 12.4633 16.3527\n11 512 546 180 31010186 22.3322 27.8293\n",
+      "integer_summary": "12 650 2075 12554411 94 1 0.282007\n12 620 2075 50000017 94 37 1.18726\n12 600 2075 50000022 94 91 1.39018\n12 580 2075 50000025 94 199 1.39342\n12 560 2075 50000021 94 193 1.47268\n12 546 2075 50000025 94 1045 1.77595\n12 500 2075 50000023 94 4326 1.85852\n12 450 2075 50000022 94 11117 1.82041\n12 405 2075 50000027 94 75581 1.88814",
+      "integer_fields": "depth, 1000 times threshold, floor in units of 2^60, calls including budget guard returns, greatest depth, unresolved leaves, elapsed seconds",
+      "exclusions": "Initial linear setup indexed an unreduced preimage, fixed before results. Early integer trial used a 64-bit product in the height intersection and is discarded. Uncorrected results are not used."
+    },
+    "replay_files": {
+      "balanced.py": "from fractions import Fraction as F\ndef ratio(k):return F(3**k,1<<((3**k).bit_length()-1))\ndef suffix(d,y):\n hs=[y]\n rev=[]\n for i in range(d):\n  v=2 if hs[-1]<F(3,2) else 1\n  rev.append(v)\n  hs.append(hs[-1]*(1<<v)/3)\n s=0\n for v in reversed(rev):s=(3*s+1)*pow(2**v,-1,3**d)%(3**d)\n return s,rev,hs\ndef check(d,y):\n s,rev,hs=suffix(d,y)\n count=0;worst=F(1);w=None\n def visit(j,h,r,word):\n  nonlocal count,worst,w\n  count+=1\n  if h<worst:worst=h;w=word\n  if j==d:return\n  v=1\n  while h*(1<<v)*2**(d-j-1)<3**(d-j):\n   z=(1<<v)*r-1\n   if z%3==0:visit(j+1,h*(1<<v)/3,z//3,word+[v])\n   v+=1\n visit(0,y,s,[])\n return s,count,worst,w,rev\nif __name__=='__main__':\n for j in sorted(range(16),key=ratio):\n  y=ratio(j);s,count,worst,w,rev=check(15,y)\n  print(j,str(y),s,count,str(worst),w,''.join(str(k)for k in reversed(rev)))\n",
+      "verify.py": "\"\"\"Replay the 16 mechanical suffix intervals and all finite inequalities in report.md.\"\"\"\nfrom fractions import Fraction as R\nfrom balanced import ratio, suffix, check\nfrom math import factorial\nfrom pathlib import Path\nimport json\n\nD=15\nF=2**60\neps=R(1,10**14)\nalpha_floor=R(84,53)\nassert 400*2**84<400*3**53<401*2**84\nassert sum(R(7,10)**i/factorial(i) for i in range(5))>2\nassert (1+R(1,3*(F//2)))**53<=1+eps\nmean=(R(5,7)-R(1,106))*R(400,401)/(1+eps)\nassert mean>R(703,1000)\nassert R(1,6*(R(2335,10000)/(1-R(2335,10000)/F)))>R(1,2)\nassert (R(703,1000)/R(2335,10000)-R(1,F))/3>R(1003,1000)\nassert 2*eps<R(1,3**D)\nassert R(1003,1000)/(1+eps)-R(3,2)**D/F > 1\nassert R(2334,10000)*(1+R(1,10000))<R(2335,10000)\nparts=[]\nfor j in sorted(range(D+1),key=ratio):\n y=ratio(j)\n s,visits,minheight,bad,word=check(D,y)\n assert minheight==1 and bad is None\n # Independent verification using all primitive inverse branches with total\n # exponent low enough to violate at this depth or a later depth.\n def walk(r, depth=0, total=0):\n  assert y*2**total>=3**depth\n  if depth==D:return 1\n  bound=(3**D).bit_length()-1\n  n=1\n  for v in range(1,bound-total-(D-depth-1)+1):\n   t=(2**v*r-1)%3**(D-depth)\n   if t%3==0:n+=walk(t//3,depth+1,total+v)\n  return n\n visits2=walk(s)\n parts.append(dict(j=j,height=str(y),residue=s,word=''.join(map(str,reversed(word))),nodes=visits,loose_nodes=visits2))\nassert len({r[\"word\"] for r in parts})==D+1\nassert len({r[\"residue\"] for r in parts})==D+1\nassert all(r[\"residue\"]%3 for r in parts)\nprint(json.dumps(dict(depth=D,cutpoints=len(parts),checked_nodes=sum(i['nodes'] for i in parts),\n loose_nodes=sum(i['loose_nodes'] for i in parts),mean_lower=str(mean),parts=parts),indent=2))\n",
+      "linear.py": "from functools import lru_cache\nimport numpy as np\nimport time,sys\nD=10**9\n@lru_cache(None)\ndef prep(d):\n g=np.ones(1)\n for k in range(1,d+1):\n  m=3**k; n=np.arange(m); h=np.ones(m)\n  for v in range(1,2*k+1):\n   if 2**(v+k-1)>=3**k: break\n   z=(n<<v)-1\n   t=np.where(z%3==0,3*g[(z//3)%(m//3)]/(1<<v),0.)\n   np.maximum(h,t,out=h)\n  g=h\n r=np.arange(3**d); pred=(2*r)%(3**d)\n a=((r[r%3==2]*2-1)//3)%(3**(d-1))\n b=np.arange(3**(d-1))\n return g, pred, np.stack((a,a+len(b),a+2*len(b)))\ndef run(d,c,maxiter=3000):\n g,even,odd=prep(d)\n # floor treatment, downward for positive cost c*G\n ci=int(round(c*D)); cg=np.floor(ci*g).astype('int64')\n u=np.zeros(len(g),dtype=np.int64)\n for i in range(maxiter):\n  # Relax all even edges backward into target then all incoming odd edges\n  v=(u[even]+1)//2\n  w=(u-cg+D)[odd]\n  w=(3*np.max(w,axis=0)+1)//2+1\n  np.maximum(v[2::3],w,out=v[2::3])\n  if np.array_equal(u,v): break\n  if np.max(v)>D*10**5: break\n  u=v\n else:\n  return False, i,None,None\n return np.array_equal(u,v),i,np.max(v)/D,v\nif __name__=='__main__':\n for d in map(int,sys.argv[1:]):\n  t=time.monotonic()\n  for c in [.546,.405,.600,.700,.720,.750,.800]:\n   r,i,m,u=run(d,c)\n   print(d,c,r,i,m,round(time.monotonic()-t,2),flush=True)\n   if r and c!=.546:break\n",
+      "grid.cc": "#include <algorithm>\n#include <cassert>\n#include <iostream>\n#include <vector>\n#include <string>\n#include <cmath>\n#include <fstream>\n#include <chrono>\nusing namespace std;\nusing i64=long long;\nconstexpr int BAD=-1000000000;\nint main(int argc,char**argv){\n int d=stoi(argv[1]),N=stoi(argv[2]),C=stoi(argv[3]),iters=argc>4?stoi(argv[4]):300;\n int M=1; vector<double>G(1,1);\n for(int j=1;j<=d;j++){\n   M*=3; vector<double>H(M,1.0);\n   for(int r=1;r<M;r++) if(r%3)for(i64 v=2;v<2*M;v*=2){\n     i64 a=r*v-1;\n     if(a%3==0) H[r]=max(H[r],3.0*G[a/3%(M/3)]/v);\n   }\n   swap(G,H);\n }\n vector<int>off(M),hi(M);\n int cap=0;\n for(int r=0;r<M;r++){\n   off[r]=cap;\n   hi[r]=r%3?int(ceil(N/G[r])):0;\n   cap+=hi[r]+2;\n }\n vector<int>a(cap,BAD),b(a);\n for(int r=1;r<M;r++)fill(&a[off[r]+1],&a[off[r]+hi[r]+1],0);\n auto t0=chrono::steady_clock::now();\n for(int it=1;it<=iters;it++){\n   int changed=0,large=0;\n   for(int r=1;r<M;r++)if(r%3){\n    int e=(r+(r%2)*M)/2,o=(3*r+1+((r+1)%2)*M)/2%M;\n    int *p=&a[off[e]],*q=&a[off[o]],*w=&b[off[r]],*z=&a[off[r]];\n    for(int k=1;k<=hi[r];k++){\n      int j=2*k;\n      int f=j<=hi[e]+1?max(p[j],p[j-1]):BAD;\n      // true u' = 2*u/(3+1/x), so for k=ceil(Nu),  k' >= max(1,ceil(2(k-1)/3)).\n      int l=max(1,(2*(k-1)+2)/3),h=(2*k+2)/3;\n      int g=h<=hi[o]+1?max(q[l],q[h])+1000*k-C*N:BAD;\n      w[k]=max({0,f,g});\n      changed+=(w[k]!=z[k]); large=max(large,w[k]);\n    }\n   }\n   swap(a,b);\n   if(it==iters||!changed||it%100==0){\n     cout<<d<<' '<<N<<' '<<C<<' '<<it<<' '<<changed<<' '<<double(large)/(N*1000)<<' '<<chrono::duration<double>(chrono::steady_clock::now()-t0).count()<<endl;\n     if(!changed)break;\n   }\n }\n}\n",
+      "paths.cc": "// Integer-only certificate search for a uniform reciprocal sum bound.\n#include <cstdint>\n#include <cassert>\n#include <array>\n#include <chrono>\n#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\nusing Long=__uint128_t;\nusing I=uint64_t;\nconstexpr I U=I(1)<<34, V=I(1)<<19;\nLong F; Long B;\nint C,D;\nint m3[20];\nLong p3[82];\nvector<unsigned>G[20];\nI seen[256]={}, leaves=0;\nI maxseen=20000000, inv[122][81];\nvoid prep(){\n m3[0]=1; p3[0]=1;\n G[0]={V};\n for(int j=1;j<=80;j++)p3[j]=p3[j-1]*3;\n for(int k=0;k<=120;k++) for(int w=0;w<=80;w++){\n   // upper bounds U*(2^k/3^w), clamped above 4U\n   if(k==0)inv[k][w]=1+(U-1)/p3[w];\n   else inv[k][w]=min(4*U,2*inv[k-1][w]);\n   if(k<=93)inv[k][w]=min<Long>(4*U,1+((Long(U)<<k)-1)/p3[w]);\n }\n for(int d=1;d<=D;d++){\n   int m=m3[d]=m3[d-1]*3;\n   G[d].resize(m,V);\n   for(I j=1;j<m;j++)if(j%3)for(I t=2;t<2*m;t*=2){\n     I a=t*j-1;\n     if(a%3==0) G[d][j]=max<I>(G[d][j],3*I(G[d-1][a/3%m3[d-1]])/t);\n   }\n }\n}\nI visited=0;\nint longest=0;\nvoid scan(int k,int w,Long r,Long s,I sum,I lo,I hi){\n if(++visited>maxseen)return;\n seen[k]++;longest=max(longest,k);\n // At k shortcut steps x=r+2^k t, y=s+3^w t.\n // Reciprocal bound u := 2^k / 3^w. y=(x+sum_prev_u/3)/u.\n // Every y is at least G(y)*F.\n if(k>=94||w>=79){leaves++;return;}\n I u=inv[k][w];if(u>=4*U)return;\n int d=min(D,w);\n I g=G[d][(I)(s%m3[d])];\n lo=max(lo, max<I>(1,(g*(u-1))/V)-1);\n if(lo>=hi)return;\n if(k>=55){\n   Long low=B*lo,high=B*hi;\n   Long z=r+((((low-r)-1)>>k)+1)*(Long(1)<<k);\n   // Unsigned arithmetic permits low<=r since k<128\n   if(z>=high)return;\n }\n for(int parity=(k==0);parity<2;parity++){\n   int t=(int(s&1)^parity);\n   Long x=r+(Long(t)<<k), y=s+t*p3[w];\n   if(parity){\n     I S=sum+u,H=min(hi,1+(1000*S-1)/(C*(w+1)));\n     if(H>lo)scan(k+1,w+1,x,(3*y+1)/2,S,lo,H);\n   }else{\n     scan(k+1,w,x,y/2,sum,lo,hi);\n   }\n }\n}\nint main(int argc,char**argv){\n D=stoi(argv[1]); C=stoi(argv[2]); int f=stoi(argv[3]);if(argc>=5)maxseen=stoull(argv[4]);\n assert(D<=15 && C>=300 && f>0 && f<=8192);\n F=Long(f)<<60; B=F/U;\n prep();\n auto start=chrono::steady_clock::now();\n scan(0,0,0,0,0,U,4*U);\n cout<<D<<' '<<C<<' '<<f<<' '<<visited<<' '<<longest<<' '<<leaves<<' '<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;\n for(int k=0;k<=longest;k++)cout<<k<<':'<<seen[k]<<' ';\n cout<<endl;\n}\n",
+      "design.py": "import json,subprocess\nfrom pathlib import Path\nout=[]\nfor costs in [[1,1,1],[1,2,4]]:\n tests={}\n for d,cost in zip([4,6,8],costs):\n  tests[f'd{d}']=dict(cost=cost,likelihoods={f'first_{s}':dict(cross=int(s<=d),miss=int(s>d)) for s in [4,6,8,9]})\n q=dict(version='milfoil/v1',operation='investigate',cost_unit='residue depth screen',prior={k:0.25 for k in tests['d4']['likelihoods']},tests=tests)\n r=json.loads(subprocess.run(['milfoil','agent'],input=json.dumps(q),text=True,capture_output=True).stdout)\n assert r['ok'],r\n print([(j['test'],j['bits_per_cost']) for j in r['result']['ranking']])\n out.append(dict(request=q,response=r))\nPath('design.json').write_text(json.dumps(out,indent=2)+'\\n')\n",
+      "replay.sh": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\nexport PYTHONDONTWRITEBYTECODE=1\npython3 verify.py | cmp - proof.json\necho \"Exact proof checks passed\"\nif [[ \"${1-}\" != \"--screen\" ]]; then exit 0; fi\n# Optional research replay. Commands save results in a separate folder.\nmkdir -p repeated\ncp design.py repeated/\n(cd repeated && ../../tools/bin/python design.py)\n../tools/bin/python linear.py 6 4 8 9 10 11 > repeated/linear.log\nfor f in paths grid; do c++ -std=c++20 -O3 \"$f.cc\" -o \"repeated/$f\"; done\n{\nfor d in 4 6 8 9;do repeated/grid \"$d\" 96 546 250; done\nfor n in 192 512 2048;do repeated/grid 6 \"$n\" 546 250;done\nfor d in 9 10 11;do repeated/grid \"$d\" 512 546 180; done\n} > repeated/grid.log\nfor c in 650 620 600 580 560 546 500 450 405;do repeated/paths 12 \"$c\" 2075 50000000;done > repeated/paths2.log\nfor f in linear grid; do\n diff -u <(sed 's/ [^ ]*$//' \"$f.log\") <(sed 's/ [^ ]*$//' \"repeated/$f.log\")\ndone\ndiff -u <(awk 'NR%2{NF--;print}' paths2.log) <(awk 'NR%2{NF--;print}' repeated/paths2.log)\necho 'Exploratory outputs agree, excluding wall times.'\n"
+    }
+  }
+}

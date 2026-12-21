@@ -1,0 +1,43 @@
+id: C-aaa6a81fbd1253f29a24e589587430dc
+class: derived_inference
+statement: For a positive Collatz cycle with Q odd values, P divisions by two and
+  odd minimum M, a positive lower bound L on P ln 2 − Q ln 3 implies M < Q/(3L).
+uncertainty: medium
+evidence_ids:
+- E-97a654935a1a52a39c06e206ba9c999a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For a primitive positive cycle of odd values, M is its minimum, Q its number
+        of odd values and P its total divisions by two. Assess which Russian-language
+        results transfer to that specific map.
+      - Selected papers only. Soviet sources cover general tools. No Soviet-era treatment
+        of the ordinary conjecture is inferred. OCR of displayed constants is unreliable,
+        so no numerical constants are taken from the scans.
+    observed: {}
+  outcome:
+    name: Upper limit on the minimum odd state
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a positive Collatz cycle with Q odd values, P divisions by two and
+        odd minimum M, a positive lower bound L on P ln 2 − Q ln 3 implies M < Q/(3L).
+  provenance:
+    evidence_ids:
+    - E-97a654935a1a52a39c06e206ba9c999a
+    source_ids:
+    - S-29f67a43a3c153e8b1bbcd1a49ae2341
+    derivation:
+      kind: calculated
+      method: Cycle product
+      inputs:
+      - Multiply the odd-to-odd identities 2^a x_next = 3x+1 around the cycle. The
+        difference of logarithms is the sum of ln(1+1/(3x)), strictly below Q/(3M).
+        Unique factorization makes ln 2 and ln 3 rationally independent, allowing
+        a fixed-logarithm bound.
+edition:
+  submission_id: RUN-9422a43ad7ce49d7bcb01e21a9d05b62
+  number: 1

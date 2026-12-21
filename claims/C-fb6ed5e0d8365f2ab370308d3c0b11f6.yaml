@@ -1,0 +1,54 @@
+id: C-fb6ed5e0d8365f2ab370308d3c0b11f6
+class: derived_inference
+statement: If a positive start misses 1 and Lau’s counted-source construction holds,
+  there exists a least missed unit a prime to three. It is odd. Then N_H(a)>c_a²H/12
+  for H≥6/c_a² and liminf N_H(a)/H≥2c_a/3.
+uncertainty: medium
+evidence_ids:
+- E-f860198f4dfe549fb4edae0d1e02f884
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+      - There exists a positive start missing 1.
+    observed: {}
+  outcome:
+    name: Least missed unit under the ceiling
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If a positive start misses 1 and Lau’s counted-source construction holds,
+        there exists a least missed unit a prime to three. It is odd. Then N_H(a)>c_a²H/12
+        for H≥6/c_a² and liminf N_H(a)/H≥2c_a/3.
+  provenance:
+    evidence_ids:
+    - E-f860198f4dfe549fb4edae0d1e02f884
+    source_ids:
+    - S-aa5e2e88fd3a5b0b9f84c53af2bc2042
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    derivation:
+      kind: calculated
+      method: Report §5. Strip powers of two then take an odd step to obtain a missed
+        unit. Selected starts exceed a. After that step every value is a unit, so
+        by minimality none can fall below a, including after arrival.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+      - There exists a positive start missing 1.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1

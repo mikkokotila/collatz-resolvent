@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-9422a43ad7ce49d7bcb01e21a9d05b62",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:05:22.290353+00:00",
+  "researcher": "Codex",
+  "title": "Ordinary positive Collatz cycles | Soviet mathematical tools and their limits",
+  "scope": "For a primitive positive cycle of odd values, M is its minimum, Q its number of odd values and P its total divisions by two. Assess which Russian-language results transfer to that specific map.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Selected papers only. Soviet sources cover general tools. No Soviet-era treatment of the ordinary conjecture is inferred. OCR of displayed constants is unreliable, so no numerical constants are taken from the scans."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "For a primitive positive cycle of odd values, M is its minimum, Q its number of odd values and P its total divisions by two. Assess which Russian-language results transfer to that specific map.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Selected papers only. Soviet sources cover general tools. No Soviet-era treatment of the ordinary conjecture is inferred. OCR of displayed constants is unreliable, so no numerical constants are taken from the scans."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-feldman",
+      "kind": "publication",
+      "title": "Н. И. Фельдман (1968), Улучшение оценки линейной формы от логарифмов алгебраических чисел",
+      "uri": "https://www.mathnet.ru/rus/sm4063",
+      "date": null,
+      "locator": "Матем. сб. 77, 423–424, theorem 1 and following remark",
+      "excerpt": "Paraphrase: For fixed independent logarithms the logarithmic height of the coefficients enters linearly in the exponent.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-maslov",
+      "kind": "publication",
+      "title": "С. Ю. Маслов (1964), О «Tag»-проблеме Э. Л. Поста",
+      "uri": "https://www.mathnet.ru/rus/tm1609",
+      "date": null,
+      "locator": "Труды МИАН СССР 72, pp. 57–58, section 1",
+      "excerpt": "Paraphrase: A general construction for tag problems permits undecidable instances for each allowed parameter greater than one.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-demol",
+      "kind": "publication",
+      "title": "L. De Mol, Tag systems and Collatz-like functions",
+      "uri": "https://backoffice.biblio.ugent.be/download/436211/6812232",
+      "date": null,
+      "locator": "Definition of C and theorem 2.1, section 2.1",
+      "excerpt": "Paraphrase: A particular tag system with three symbols and deletion number two simulates the ordinary map from unary strings.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-minimum",
+      "kind": "derivation",
+      "summary": "Multiply the odd-to-odd identities 2^a x_next = 3x+1 around the cycle. The difference of logarithms is the sum of ln(1+1/(3x)), strictly below Q/(3M). Unique factorization makes ln 2 and ln 3 rationally independent, allowing a fixed-logarithm bound.",
+      "source_ids": [
+        "s-feldman"
+      ],
+      "independent": false,
+      "limitations": [
+        "Selected papers only. Soviet sources cover general tools. No Soviet-era treatment of the ordinary conjecture is inferred. OCR of displayed constants is unreliable, so no numerical constants are taken from the scans."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-tag",
+      "kind": "derivation",
+      "summary": "An existential assertion over tag systems gives no identification of the example with the specified three-symbol rules or its input family.",
+      "source_ids": [
+        "s-maslov",
+        "s-demol"
+      ],
+      "independent": false,
+      "limitations": [
+        "Selected papers only. Soviet sources cover general tools. No Soviet-era treatment of the ordinary conjecture is inferred. OCR of displayed constants is unreliable, so no numerical constants are taken from the scans."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-minimum",
+      "class": "derived_inference",
+      "statement": "For a positive Collatz cycle with Q odd values, P divisions by two and odd minimum M, a positive lower bound L on P ln 2 − Q ln 3 implies M < Q/(3L).",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-minimum"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For a primitive positive cycle of odd values, M is its minimum, Q its number of odd values and P its total divisions by two. Assess which Russian-language results transfer to that specific map.",
+              "Selected papers only. Soviet sources cover general tools. No Soviet-era treatment of the ordinary conjecture is inferred. OCR of displayed constants is unreliable, so no numerical constants are taken from the scans."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Upper limit on the minimum odd state"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a positive Collatz cycle with Q odd values, P divisions by two and odd minimum M, a positive lower bound L on P ln 2 − Q ln 3 implies M < Q/(3L)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-minimum"
+          ],
+          "source_ids": [
+            "s-feldman"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Cycle product",
+            "inputs": [
+              "Multiply the odd-to-odd identities 2^a x_next = 3x+1 around the cycle. The difference of logarithms is the sum of ln(1+1/(3x)), strictly below Q/(3M). Unique factorization makes ln 2 and ln 3 rationally independent, allowing a fixed-logarithm bound."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-tag",
+      "class": "derived_inference",
+      "statement": "Undecidability for some deletion-two tag systems does not by itself imply undecidability for De Mol’s particular simulation of ordinary positive Collatz orbits on unary inputs.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-tag"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For a primitive positive cycle of odd values, M is its minimum, Q its number of odd values and P its total divisions by two. Assess which Russian-language results transfer to that specific map.",
+              "Selected papers only. Soviet sources cover general tools. No Soviet-era treatment of the ordinary conjecture is inferred. OCR of displayed constants is unreliable, so no numerical constants are taken from the scans."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Transfer of undecidability from tag systems"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Undecidability for some deletion-two tag systems does not by itself imply undecidability for De Mol’s particular simulation of ordinary positive Collatz orbits on unary inputs."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-tag"
+          ],
+          "source_ids": [
+            "s-maslov",
+            "s-demol"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Logical scope of the simulation theorem",
+            "inputs": [
+              "An existential assertion over tag systems gives no identification of the example with the specified three-symbol rules or its input family."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "q-russian",
+      "question": "Can a necessary lower bound on M from integrality exceed the fixed-period logarithmic upper bound uniformly?",
+      "claim_ids": [
+        "c-minimum"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "For a primitive positive cycle of odd values, M is its minimum, Q its number of odd values and P its total divisions by two. Assess which Russian-language results transfer to that specific map.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can a necessary lower bound on M from integrality exceed the fixed-period logarithmic upper bound uniformly?"
+    ]
+  },
+  "method_metadata": {}
+}

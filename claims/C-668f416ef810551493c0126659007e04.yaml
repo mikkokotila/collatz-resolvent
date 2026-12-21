@@ -1,0 +1,45 @@
+id: C-668f416ef810551493c0126659007e04
+class: derived_inference
+statement: Under the frozen total gap caps G0 and G1 at revision 491c72e, 665 is the
+  shortest integer L for which every sufficiently late L-term block of consecutive
+  odd periods Q contains a value newly excluded by the revised filter. Arbitrarily
+  late blocks of 664 can tie.
+uncertainty: medium
+evidence_ids:
+- E-7a7be2f125bb5687b927b357f3a4be70
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - All other frozen bounds eventually exceed their constant caps.
+    observed: {}
+  outcome:
+    name: Shortest uniform block
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the frozen total gap caps G0 and G1 at revision 491c72e, 665 is
+        the shortest integer L for which every sufficiently late L-term block of consecutive
+        odd periods Q contains a value newly excluded by the revised filter. Arbitrarily
+        late blocks of 664 can tie.
+  provenance:
+    evidence_ids:
+    - E-7a7be2f125bb5687b927b357f3a4be70
+    source_ids:
+    - S-624a5d848a0c5fbdaadca90358265eaf
+    - S-21ca902293c6593d8cb5ae589b34018a
+    - S-2691f9ecebf057d1b2cb74b7956b5c5f
+    derivation:
+      kind: calculated
+      method: an explicit rotation ordering with strict two-sided logarithm enclosures
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - All other frozen bounds eventually exceed their constant caps.
+edition:
+  submission_id: RUN-1ab1e0777a82a167ba3d03f3d4f9188a
+  number: 1

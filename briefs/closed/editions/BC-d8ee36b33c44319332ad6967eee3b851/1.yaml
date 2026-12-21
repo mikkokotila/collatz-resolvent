@@ -1,0 +1,124 @@
+schema_version: '1.3'
+id: BC-d8ee36b33c44319332ad6967eee3b851
+submission_id: RUN-d8ee36b33c44319332ad6967eee3b851
+input_method: simulation
+submission_sha256: cfd24e0bcf1c3b7bdddc15b8bea7c5138f0809d8cf8c65530d56f31fd592687a
+completed_at: '2026-12-20T23:01:56.873431Z'
+claim_dispositions:
+- candidate_id: c-2871bac5a7316793ee60cb50d754179f
+  disposition: created
+  claim_id: C-5d227b8c0b405e119e4bed81f86d6408
+  reason: The finite enumeration checks inversion in this stated range only.
+- candidate_id: c-062c272e2b26b5ffc097b651bc88bdef
+  disposition: created
+  claim_id: C-4f1300936dee501ab954aace3c3bc1af
+  reason: The solver confirms the one-unit safety margin given the explicitly stipulated
+    scale limits.
+- candidate_id: c-873149a154bd3ab26baf9c99bef2f816
+  disposition: created
+  claim_id: C-ce3c35442879599b9275b2eadc34f1fd
+  reason: The linear integer constraints force the remainder of an equal rank to agree
+    in both representations.
+created:
+  claims:
+  - claims/C-4f1300936dee501ab954aace3c3bc1af.yaml
+  - claims/C-5d227b8c0b405e119e4bed81f86d6408.yaml
+  - claims/C-ce3c35442879599b9275b2eadc34f1fd.yaml
+  evidence:
+  - evidence/E-8467800e594b5206a299875a9da7b737.yaml
+  - evidence/E-9705f92efd5d5b518fe8327e865ecc3e.yaml
+  - evidence/E-ca6818d0a34b5935adc8ad0b2ffa519a.yaml
+  sources:
+  - sources/S-1131f8cfdb145de3b2c968992949a392.yaml
+  - sources/S-df872608ca7c54e9bbd7b7450b69a940.yaml
+  - sources/S-e16d7e37fe5f578a810cbca226409307.yaml
+  graph: []
+  questions:
+  - questions/Q-8f94e880aef8559e90c8adca4c6733f5.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-4f1300936dee501ab954aace3c3bc1af.yaml
+- claims/C-5d227b8c0b405e119e4bed81f86d6408.yaml
+- claims/C-ce3c35442879599b9275b2eadc34f1fd.yaml
+- evidence/E-8467800e594b5206a299875a9da7b737.yaml
+- evidence/E-9705f92efd5d5b518fe8327e865ecc3e.yaml
+- evidence/E-ca6818d0a34b5935adc8ad0b2ffa519a.yaml
+- questions/Q-8f94e880aef8559e90c8adca4c6733f5.yaml
+- sources/S-1131f8cfdb145de3b2c968992949a392.yaml
+- sources/S-df872608ca7c54e9bbd7b7450b69a940.yaml
+- sources/S-e16d7e37fe5f578a810cbca226409307.yaml
+connection_review:
+- considered_claim_ids:
+  - C-cc64be8b855a5bf0bfc81c8c92c23e36
+  outcome: no_justified_connection
+  reason: This local control cannot by itself support the earlier exhaustive prefix
+    result. Its scope is the given calculation.
+  candidate_id: c-062c272e2b26b5ffc097b651bc88bdef
+- considered_claim_ids:
+  - C-cc64be8b855a5bf0bfc81c8c92c23e36
+  outcome: no_justified_connection
+  reason: This local control cannot by itself support the earlier exhaustive prefix
+    result. Its scope is the given calculation.
+  candidate_id: c-2871bac5a7316793ee60cb50d754179f
+- considered_claim_ids:
+  - C-cc64be8b855a5bf0bfc81c8c92c23e36
+  outcome: no_justified_connection
+  reason: This local control cannot by itself support the earlier exhaustive prefix
+    result. Its scope is the given calculation.
+  candidate_id: c-873149a154bd3ab26baf9c99bef2f816
+follow_up_gaps: []
+counts:
+  created_claims: 3
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 0
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 5aa3e8d2a9cedc162faba4b742edbfa05205fbc88f28ead86de154eeb2e7462e
+model_decisions_sha256: 5072a0fd6b91f891eceeab5ea14008ab07bf6290cbea925208c83743a00d6d24
+admission_decisions:
+  claims:
+    c-2871bac5a7316793ee60cb50d754179f:
+      action: accept
+      reason: The finite enumeration checks inversion in this stated range only.
+    c-062c272e2b26b5ffc097b651bc88bdef:
+      action: accept
+      reason: The solver confirms the one-unit safety margin given the explicitly
+        stipulated scale limits.
+    c-873149a154bd3ab26baf9c99bef2f816:
+      action: accept
+      reason: The linear integer constraints force the remainder of an equal rank
+        to agree in both representations.
+  connection_review:
+    c-2871bac5a7316793ee60cb50d754179f:
+      considered_claim_ids:
+      - C-cc64be8b855a5bf0bfc81c8c92c23e36
+      outcome: no_justified_connection
+      reason: This local control cannot by itself support the earlier exhaustive prefix
+        result. Its scope is the given calculation.
+    c-062c272e2b26b5ffc097b651bc88bdef:
+      considered_claim_ids:
+      - C-cc64be8b855a5bf0bfc81c8c92c23e36
+      outcome: no_justified_connection
+      reason: This local control cannot by itself support the earlier exhaustive prefix
+        result. Its scope is the given calculation.
+    c-873149a154bd3ab26baf9c99bef2f816:
+      considered_claim_ids:
+      - C-cc64be8b855a5bf0bfc81c8c92c23e36
+      outcome: no_justified_connection
+      reason: This local control cannot by itself support the earlier exhaustive prefix
+        result. Its scope is the given calculation.
+  follow_up_gaps: []
+edition: 1

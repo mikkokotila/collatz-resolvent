@@ -1,0 +1,50 @@
+id: C-64659683fd0f5291a4d4e801950f0920
+class: derived_inference
+statement: For F=2075×2^60, assuming every positive integer below F reaches 1, the
+  computer-assisted partitioned prefix proof bounds the mean of F/x across the odd
+  members x of any nontrivial ordinary positive Collatz cycle by 0.541.
+uncertainty: medium
+evidence_ids:
+- E-12e58319f09e5e11a6aa25785f67e9e8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Conditional on ordinary positive Collatz convergence for every n below 2075
+        times 2^60.
+      - Average the normalized reciprocal over all odd members of one nontrivial positive
+        cycle.
+      - Use D=9, H=128, c=0.541 and 512 disjoint parts indexed by the level-17 DFS
+        rank modulo 512. Every part must close before both the depth limit and the
+        resource limit.
+    observed: {}
+  outcome:
+    name: Upper bound on the normalized mean reciprocal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For F=2075×2^60, assuming every positive integer below F reaches 1, the
+        computer-assisted partitioned prefix proof bounds the mean of F/x across the
+        odd members x of any nontrivial ordinary positive Collatz cycle by 0.541.
+  provenance:
+    evidence_ids:
+    - E-12e58319f09e5e11a6aa25785f67e9e8
+    source_ids:
+    - S-a0495b7085f55ef18ce858beb8f9e284
+    derivation:
+      kind: calculated
+      method: Integer prefix check with dyadic progression intersection and independent
+        validation of three shards
+      inputs:
+      - Conditional on ordinary positive Collatz convergence for every n below 2075
+        times 2^60.
+      - Average the normalized reciprocal over all odd members of one nontrivial positive
+        cycle.
+      - Use D=9, H=128, c=0.541 and 512 disjoint parts indexed by the level-17 DFS
+        rank modulo 512. Every part must close before both the depth limit and the
+        resource limit.
+edition:
+  submission_id: RUN-738c4785ab2b4fb8964deb48e9a56ac3
+  number: 1

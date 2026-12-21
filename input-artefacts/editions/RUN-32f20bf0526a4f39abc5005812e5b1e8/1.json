@@ -1,0 +1,550 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-32f20bf0526a4f39abc5005812e5b1e8",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T23:09:04.107449+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | direct Soviet Russian print evidence and a sign-sensitive control",
+  "scope": "Evidence of circulation in Soviet Russian print. Distinguish the English author, the translation, the historical attribution and the mathematical rule.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "The translation documents transmission. It cannot itself establish a prewar date, Soviet origin or priority. The arithmetic controls do not establish the reported historical verification ranges."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Evidence of circulation in Soviet Russian print. Distinguish the English author, the translation, the historical attribution and the mathematical rule.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "The translation documents transmission. It cannot itself establish a prewar date, Soviet origin or priority. The arithmetic controls do not establish the reported historical verification ranges."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-book",
+      "kind": "publication",
+      "title": "Мартин Гарднер, Крестики-нолики, перевод И. Е. Зино, Москва, Мир (1988)",
+      "uri": "https://djvu.online/file/oQnOJcN90S0N0",
+      "date": null,
+      "locator": "Title and imprint, chapter 18, pp. 262–263, 273–274",
+      "excerpt": "Paraphrase: The Soviet edition translates the 1983 English book. The two parity branches and the signed comparison appear in the chapter itself.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-catalogue",
+      "kind": "publication",
+      "title": "Крестики-нолики, edition record",
+      "uri": "https://fantlab.ru/edition273455",
+      "date": null,
+      "locator": "Chapter 18 at pp. 259–275",
+      "excerpt": "Paraphrase: Lists the chapter and translator in the Moscow edition.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-mit",
+      "kind": "publication",
+      "title": "Beeler, Gosper and Schroeppel, HAKMEM",
+      "uri": "https://plover.com/~mjd/misc/hbaker-archive/hakmem/flows.html",
+      "date": null,
+      "locator": "Item 133",
+      "excerpt": "Paraphrase: The positive iteration and negative cycles are documented together.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-62a20ca1d1931eee4ace78248ecb2889",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:62a20ca1d1931eee4ace78248ecb2889afc25d59d135c9a124ff6a2e71f6c4de",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Five is odd. The one-step test compares the four specified conventions.\"],\"domain\":{},\"id\":\"maps\",\"question\":\"mathematical_possibility\",\"statement\":\"With n=5 and y=3n\\u22121, y=14. This identifies the unhalved negative-sign transition at this input.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"maps\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-translation",
+      "kind": "external",
+      "summary": "The sentence begins with an arbitrary positive integer at the bottom of page 262. The next page specifies division by two for even inputs and multiplication by three followed by addition of one for odd inputs. The target is the cycle through one. The imprint names the translator, Moscow, Mir and 1988.",
+      "source_ids": [
+        "s-book",
+        "s-catalogue"
+      ],
+      "independent": false,
+      "limitations": [
+        "The translation documents transmission. It cannot itself establish a prewar date, Soviet origin or priority. The arithmetic controls do not establish the reported historical verification ranges."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-dates",
+      "kind": "external",
+      "summary": "The historical addendum attributes the date to Guy and places Coxeter’s lecture in 1970. Its date is later than either event.",
+      "source_ids": [
+        "s-book"
+      ],
+      "independent": false,
+      "limitations": [
+        "The translation documents transmission. It cannot itself establish a prewar date, Soviet origin or priority. The arithmetic controls do not establish the reported historical verification ranges."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-sign",
+      "kind": "derivation",
+      "summary": "Negating n preserves parity. On the odd branch 3(−n)+1=−(3n−1). On even inputs division by two commutes with negation. Direct iteration from 5 gives 14, 7, 20, 10 and 5, while the shortcut skips 14 and 20. Both positive 3n+1 conventions from 5 reach 1.",
+      "source_ids": [
+        "s-book",
+        "s-mit"
+      ],
+      "independent": false,
+      "limitations": [
+        "The translation documents transmission. It cannot itself establish a prewar date, Soviet origin or priority. The arithmetic controls do not establish the reported historical verification ranges."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-62a20ca1d1931eee4ace78248ecb2889",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under With n=5 and y=3n−1, y=14. This identifies the unhalved negative-sign transition at this input. reported maps z3=supported.",
+      "source_ids": [
+        "s-62a20ca1d1931eee4ace78248ecb2889"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-translation",
+      "class": "observed_fact",
+      "statement": "The 1988 Moscow Mir edition of Gardner’s Крестики-нолики, translated by И. Е. Зино, states the ordinary positive 3n+1 problem in Russian across pages 262–263 of chapter 18. Its odd step is unhalved.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-translation"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The 1988 Moscow Mir edition of Gardner’s Крестики-нолики, translated by И. Е. Зино, states the ordinary positive 3n+1 problem in Russian across pages 262–263 of chapter 18. Its odd step is unhalved."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-translation"
+          ],
+          "source_ids": [
+            "s-book",
+            "s-catalogue"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-dates",
+      "class": "observed_fact",
+      "statement": "On page 273 of the 1988 Russian edition Gardner attributes a prewar formulation by Collatz to a report from Richard Guy. This is retrospective testimony.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-dates"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "On page 273 of the 1988 Russian edition Gardner attributes a prewar formulation by Collatz to a report from Richard Guy. This is retrospective testimony."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-dates"
+          ],
+          "source_ids": [
+            "s-book"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-sign",
+      "class": "derived_inference",
+      "statement": "For positive n, negation conjugates ordinary 3n−1 to ordinary 3n+1 restricted to negative integers. The cycle from 5 for 3n−1 has five ordinary steps, three shortcut steps and two odd states.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sign"
+      ],
+      "envelope": {
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For positive n, negation conjugates ordinary 3n−1 to ordinary 3n+1 restricted to negative integers. The cycle from 5 for 3n−1 has five ordinary steps, three shortcut steps and two odd states."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-sign"
+          ],
+          "source_ids": [
+            "s-book",
+            "s-mit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-62a20ca1d1931eee4ace78248ecb2889",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under With n=5 and y=3n−1, y=14. This identifies the unhalved negative-sign transition at this input. reported maps z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-62a20ca1d1931eee4ace78248ecb2889"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "With n=5 and y=3n−1, y=14. This identifies the unhalved negative-sign transition at this input."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "maps z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-62a20ca1d1931eee4ace78248ecb2889"
+          ],
+          "source_ids": [
+            "s-62a20ca1d1931eee4ace78248ecb2889"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "maps = With n=5 and y=3n−1, y=14. This identifies the unhalved negative-sign transition at this input."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "cross-0",
+      "from": "c-dates",
+      "to": "C-254088fb2b775a38a1c8aa5d36122512",
+      "type": "coupling",
+      "spec": "temporal:moderate:balanced",
+      "reason": "The prewar attribution concerns the ordinary map, while the notebook account concerns related iteration problems. Neither is used as contemporaneous verification of the other.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-dates"
+      ]
+    },
+    {
+      "id": "cross-1",
+      "from": "c-dates",
+      "to": "C-6fd64f277b70547689c5e907c07dfa1f",
+      "type": "coupling",
+      "spec": "temporal:moderate:balanced",
+      "reason": "The attributed prewar formulation and the later reported communication to Hasse are different dated events, both transmitted retrospectively.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-dates"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-gardner",
+      "question": "Is there a still earlier dated Russian publication of the ordinary problem independent of this translated account?",
+      "claim_ids": [
+        "c-translation"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Evidence of circulation in Soviet Russian print. Distinguish the English author, the translation, the historical attribution and the mathematical rule.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Is there a still earlier dated Russian publication of the ordinary problem independent of this translated account?"
+    ]
+  },
+  "method_metadata": {
+    "revision": "141e4f6",
+    "design": {
+      "version": "milfoil/v1",
+      "operation": "investigate",
+      "cost_unit": "a single transition",
+      "prior": {
+        "plus": 0.25,
+        "plus_short": 0.25,
+        "minus": 0.25,
+        "minus_short": 0.25
+      },
+      "tests": {
+        "at2": {
+          "cost": 1,
+          "likelihoods": {
+            "plus": {
+              "1": 1
+            },
+            "plus_short": {
+              "1": 1
+            },
+            "minus": {
+              "1": 1
+            },
+            "minus_short": {
+              "1": 1
+            }
+          }
+        },
+        "at3": {
+          "cost": 1,
+          "likelihoods": {
+            "plus": {
+              "10": 1,
+              "4": 0,
+              "5": 0,
+              "8": 0
+            },
+            "plus_short": {
+              "10": 0,
+              "4": 0,
+              "5": 1,
+              "8": 0
+            },
+            "minus": {
+              "10": 0,
+              "4": 0,
+              "5": 0,
+              "8": 1
+            },
+            "minus_short": {
+              "10": 0,
+              "4": 1,
+              "5": 0,
+              "8": 0
+            }
+          }
+        },
+        "at5": {
+          "cost": 1,
+          "likelihoods": {
+            "plus": {
+              "14": 0,
+              "16": 1,
+              "7": 0,
+              "8": 0
+            },
+            "plus_short": {
+              "14": 0,
+              "16": 0,
+              "7": 0,
+              "8": 1
+            },
+            "minus": {
+              "14": 1,
+              "16": 0,
+              "7": 0,
+              "8": 0
+            },
+            "minus_short": {
+              "14": 0,
+              "16": 0,
+              "7": 1,
+              "8": 0
+            }
+          }
+        },
+        "at14": {
+          "cost": 1,
+          "likelihoods": {
+            "plus": {
+              "7": 1
+            },
+            "plus_short": {
+              "7": 1
+            },
+            "minus": {
+              "7": 1
+            },
+            "minus_short": {
+              "7": 1
+            }
+          }
+        }
+      }
+    },
+    "ranking": [
+      {
+        "test": "at3",
+        "cost": 1.0,
+        "forecast": {
+          "10": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "8": 0.25
+        },
+        "expected_bits": 2.0,
+        "bits_per_cost": 2.0
+      },
+      {
+        "test": "at5",
+        "cost": 1.0,
+        "forecast": {
+          "14": 0.25,
+          "16": 0.25,
+          "7": 0.25,
+          "8": 0.25
+        },
+        "expected_bits": 2.0,
+        "bits_per_cost": 2.0
+      },
+      {
+        "test": "at2",
+        "cost": 1.0,
+        "forecast": {
+          "1": 1.0
+        },
+        "expected_bits": 0.0,
+        "bits_per_cost": 0.0
+      },
+      {
+        "test": "at14",
+        "cost": 1.0,
+        "forecast": {
+          "7": 1.0
+        },
+        "expected_bits": 0.0,
+        "bits_per_cost": 0.0
+      }
+    ],
+    "check": {
+      "request": {
+        "version": "milfoil/v1",
+        "operation": "evaluate",
+        "claims": [
+          {
+            "id": "maps",
+            "statement": "With n=5 and y=3n−1, y=14. This identifies the unhalved negative-sign transition at this input.",
+            "question": "mathematical_possibility",
+            "assumptions": [
+              "Five is odd. The one-step test compares the four specified conventions."
+            ],
+            "parameters": {
+              "z3": {
+                "variables": {
+                  "n": "int",
+                  "y": "int"
+                },
+                "assumptions": [
+                  {
+                    "coefficients": {
+                      "n": 1
+                    },
+                    "op": "==",
+                    "rhs": "5"
+                  },
+                  {
+                    "coefficients": {
+                      "y": 1,
+                      "n": -3
+                    },
+                    "op": "==",
+                    "rhs": "-1"
+                  }
+                ],
+                "target": {
+                  "coefficients": {
+                    "y": 1
+                  },
+                  "op": "==",
+                  "rhs": "14"
+                }
+              }
+            },
+            "stages": [
+              {
+                "solvers": [
+                  "z3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "response": {
+        "version": "milfoil/v1",
+        "ok": true,
+        "result": {
+          "profiles": {
+            "logical_possibility": [],
+            "mathematical_possibility": [
+              {
+                "claim": {
+                  "id": "maps",
+                  "statement": "With n=5 and y=3n−1, y=14. This identifies the unhalved negative-sign transition at this input.",
+                  "assumptions": [
+                    "Five is odd. The one-step test compares the four specified conventions."
+                  ],
+                  "domain": {},
+                  "units": {},
+                  "question": "mathematical_possibility"
+                },
+                "evidence": [
+                  {
+                    "solver": "z3",
+                    "claim_id": "maps",
+                    "kind": "constraint",
+                    "status": "supported",
+                    "details": {
+                      "assumptions": "sat",
+                      "negated_target": "unsat"
+                    },
+                    "limitations": [
+                      "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                    ],
+                    "counterexample": null
+                  }
+                ]
+              }
+            ],
+            "physical_feasibility": [],
+            "practical_feasibility": [],
+            "empirical_validity": []
+          }
+        }
+      },
+      "receipt_id": "sha256:62a20ca1d1931eee4ace78248ecb2889afc25d59d135c9a124ff6a2e71f6c4de",
+      "purpose": "With n=5 and y=3n−1, y=14. This identifies the unhalved negative-sign transition at this input."
+    },
+    "observations": {
+      "plus": 16,
+      "plus_short": 8,
+      "minus": 14,
+      "minus_short": 7
+    },
+    "replay": "from seed import *\nfrom pathlib import Path\nfrom milfoil import agent\nfrom milfoil.manifest import digest\nfrom milfoil.resolvent import record_for\nfrom milfoil.findings import evidence_rows\nrefs=['C-254088fb2b775a38a1c8aa5d36122512','C-6fd64f277b70547689c5e907c07dfa1f','C-081b0bd42dff5b8991aa09e621b42cfa']\nfor n in refs:print(Path('model/claims',n+'.yaml').read_text()[:129])\n# A finite design identifies which of four map conventions is in an excerpt.\nmaps={'plus':(1,1),'plus_short':(1,2),'minus':(-1,1),'minus_short':(-1,2)}\ndef step(m,n):\n a,b=maps[m]\n return (3*n+a)//b if n%2 else n//2\ntests={}\nfor n in [2,3,5,14]:\n y={k:str(step(k,n)) for k in maps}\n tests['at'+str(n)]=dict(cost=1,likelihoods={k:{j:int(j==v)for j in sorted(set(y.values()))} for k,v in y.items()})\nreq=dict(version='milfoil/v1',operation='investigate',cost_unit='a single transition',prior={k:.25 for k in maps},tests=tests)\nres=agent.run(req);assert res['ok']\nprint(res['result']['ranking'])\nfor n in range(1,1001):assert step('plus',-n)==-step('minus',n)\nassert [step(k,5)for k in maps]==[16,8,14,7]\ndef orbit(m,x):\n v=[]\n while x not in v:\n  v.append(x);x=step(m,x)\n return v,x\nassert orbit('minus',5)==([5,14,7,20,10],5)\nassert orbit('minus_short',5)==([5,7,10],5)\nassert orbit('plus',5)==([5,16,8,4,2,1],4)\n"
+  }
+}

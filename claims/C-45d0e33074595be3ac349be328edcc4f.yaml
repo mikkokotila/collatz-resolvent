@@ -1,0 +1,45 @@
+id: C-45d0e33074595be3ac349be328edcc4f
+class: derived_inference
+statement: For a trillion consecutive Q on the plateau the exact minimum improves
+  the earlier guarantee by 44 and falls 11 below the floor of mean occupancy.
+uncertainty: medium
+evidence_ids:
+- E-542c9d40b1e4530391d9a304954ef1ff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - Both filters are at their constant caps. Q counts odd departures and the N
+        integer candidates run from q through q+N−1.
+      - N=10^12.
+    observed: {}
+  outcome:
+    name: Change in the guaranteed gain
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a trillion consecutive Q on the plateau the exact minimum improves
+        the earlier guarantee by 44 and falls 11 below the floor of mean occupancy.
+  provenance:
+    evidence_ids:
+    - E-542c9d40b1e4530391d9a304954ef1ff
+    source_ids:
+    - S-76877f7880b45820a0a4231a6c23e6a5
+    - S-fa056ee927835d75a7428199348489e5
+    - S-3a90829857c7511382ae61965169a68b
+    derivation:
+      kind: calculated
+      method: exact subtraction and outward rounding of the occupancy mean
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - Both filters are at their constant caps. Q counts odd departures and the N
+        integer candidates run from q through q+N−1.
+      - N=10^12.
+edition:
+  submission_id: RUN-4cce5f31cc649fd176041e72accede21
+  number: 1

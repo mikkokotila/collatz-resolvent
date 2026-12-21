@@ -1,0 +1,117 @@
+schema_version: '1.3'
+id: BC-6ccba89eeabb49378412a86ca509aa01
+submission_id: RUN-6ccba89eeabb49378412a86ca509aa01
+input_method: source_material
+submission_sha256: 7b044236600c4d881f9848ae9ca0fe44aab04d0c130c5751ca1de876f29bfa94
+completed_at: '2026-12-20T23:01:47.593912Z'
+claim_dispositions:
+- candidate_id: c-bound
+  disposition: created
+  claim_id: C-d1e273a8188158c7ad1c4be55e7565b5
+  reason: The finite, endpoint and tail inputs use the same map, horizon and normalization.
+    Uncertainty reflects numerical and external premises.
+- candidate_id: c-4b22ad2a699487be3150bfe0bec78202
+  disposition: created
+  claim_id: C-b18ebba102015f2ebf80d84f65d968e6
+  reason: Supported on two solver calls, conditional linear inequality only.
+created:
+  claims:
+  - claims/C-b18ebba102015f2ebf80d84f65d968e6.yaml
+  - claims/C-d1e273a8188158c7ad1c4be55e7565b5.yaml
+  evidence:
+  - evidence/E-5b2fbe54d015505b94cab494cd9846ee.yaml
+  - evidence/E-6a0cd2996e7c519eb1024d08418182a1.yaml
+  sources:
+  - sources/S-43f3dcbcb76a5982b5accf4e9db0f4dc.yaml
+  - sources/S-554ecbab9eab5b42b992d4bc986dd898.yaml
+  graph:
+  - graph/R-24320112bf3d5a438785c2420f085a3c.yaml
+  - graph/R-56c805036a51512abbfeeaf7e4b8766f.yaml
+  - graph/R-e0c838e921ef5267bce13ae9b4ce7a8d.yaml
+  - graph/R-eaa5165c57e65064be49fb95acde1b6f.yaml
+  questions:
+  - questions/Q-2ef2a12179e4573ca0ccf8d332b4e024.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-b18ebba102015f2ebf80d84f65d968e6.yaml
+- claims/C-d1e273a8188158c7ad1c4be55e7565b5.yaml
+- evidence/E-5b2fbe54d015505b94cab494cd9846ee.yaml
+- evidence/E-6a0cd2996e7c519eb1024d08418182a1.yaml
+- graph/R-24320112bf3d5a438785c2420f085a3c.yaml
+- graph/R-56c805036a51512abbfeeaf7e4b8766f.yaml
+- graph/R-e0c838e921ef5267bce13ae9b4ce7a8d.yaml
+- graph/R-eaa5165c57e65064be49fb95acde1b6f.yaml
+- questions/Q-2ef2a12179e4573ca0ccf8d332b4e024.yaml
+- sources/S-43f3dcbcb76a5982b5accf4e9db0f4dc.yaml
+- sources/S-554ecbab9eab5b42b992d4bc986dd898.yaml
+connection_review:
+- considered_claim_ids:
+  - C-f1fadf53f11c502abb2ab6bd1ff60c86
+  - C-6ecb80588ac4574892c23a5766bd70bd
+  - C-0417c8e4662a5728aaa6a9e970bbabd1
+  - C-bb93af027bb251bab4792a627e744ee1
+  outcome: no_justified_connection
+  reason: The solver checks a conditional using supplied numbers. It does not certify
+    the inputs or the mathematical proof.
+  candidate_id: c-4b22ad2a699487be3150bfe0bec78202
+- considered_claim_ids:
+  - C-f1fadf53f11c502abb2ab6bd1ff60c86
+  - C-6ecb80588ac4574892c23a5766bd70bd
+  - C-0417c8e4662a5728aaa6a9e970bbabd1
+  - C-bb93af027bb251bab4792a627e744ee1
+  outcome: linked
+  reason: Four required inputs are linked individually and retained as a joint premise
+    set.
+  candidate_id: c-bound
+follow_up_gaps: []
+counts:
+  created_claims: 2
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 4
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 9675b7aed2fd2c42872f0e09e674b4931d917cb4aba50d2ecd8320eeefd918af
+model_decisions_sha256: 1edde49b77dad11ef530ed16d44990ae496b4d630b01280c6ed7bfd549c8fcee
+admission_decisions:
+  claims:
+    c-bound:
+      action: accept
+      reason: The finite, endpoint and tail inputs use the same map, horizon and normalization.
+        Uncertainty reflects numerical and external premises.
+    c-4b22ad2a699487be3150bfe0bec78202:
+      action: accept
+      reason: Supported on two solver calls, conditional linear inequality only.
+  connection_review:
+    c-bound:
+      considered_claim_ids:
+      - C-f1fadf53f11c502abb2ab6bd1ff60c86
+      - C-6ecb80588ac4574892c23a5766bd70bd
+      - C-0417c8e4662a5728aaa6a9e970bbabd1
+      - C-bb93af027bb251bab4792a627e744ee1
+      outcome: linked
+      reason: Four required inputs are linked individually and retained as a joint
+        premise set.
+    c-4b22ad2a699487be3150bfe0bec78202:
+      considered_claim_ids:
+      - C-f1fadf53f11c502abb2ab6bd1ff60c86
+      - C-6ecb80588ac4574892c23a5766bd70bd
+      - C-0417c8e4662a5728aaa6a9e970bbabd1
+      - C-bb93af027bb251bab4792a627e744ee1
+      outcome: no_justified_connection
+      reason: The solver checks a conditional using supplied numbers. It does not
+        certify the inputs or the mathematical proof.
+  follow_up_gaps: []
+edition: 1

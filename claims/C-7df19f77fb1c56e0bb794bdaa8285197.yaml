@@ -1,0 +1,37 @@
+id: C-7df19f77fb1c56e0bb794bdaa8285197
+class: derived_inference
+statement: For the 53 selected rows the forward and reverse integer dynamic programs
+  returned identical scaled residual totals T.
+uncertainty: medium
+evidence_ids:
+- E-32d3c91e5eef5c68b6c5495fef0d2919
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - K,C,U,d,J,B,n,T as in selected.txt.
+      - 25 rows use K=2075 and 28 rows use K=8192.
+    observed: {}
+  outcome:
+    name: Exact integer replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the 53 selected rows the forward and reverse integer dynamic programs
+        returned identical scaled residual totals T.
+  provenance:
+    evidence_ids:
+    - E-32d3c91e5eef5c68b6c5495fef0d2919
+    source_ids:
+    - S-0fdba0a586595ee28ae91fe96327ca1f
+    derivation:
+      kind: calculated
+      method: Exact integer replay
+      inputs:
+      - K,C,U,d,J,B,n,T as in selected.txt.
+      - 25 rows use K=2075 and 28 rows use K=8192.
+edition:
+  submission_id: RUN-1fcdeb7fc9c241fd822d4bd923c6626b
+  number: 1

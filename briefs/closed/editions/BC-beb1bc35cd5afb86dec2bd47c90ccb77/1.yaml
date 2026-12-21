@@ -1,0 +1,99 @@
+schema_version: '1.3'
+id: BC-beb1bc35cd5afb86dec2bd47c90ccb77
+submission_id: RUN-beb1bc35cd5afb86dec2bd47c90ccb77
+input_method: simulation
+submission_sha256: 143e247c93c331d7c8aa5858bc2637a7384f1a045a0103ab7bb5248c175c2980
+completed_at: '2026-12-20T23:02:04.819974Z'
+claim_dispositions:
+- candidate_id: c-edb3314f00b73daabc14e794d7cd38c9
+  disposition: created
+  claim_id: C-f0c8efe987bf5f9a809143221cff6d96
+  reason: Direct enumeration and invertibility of three modulo 128 confirm this finite
+    arithmetic fact.
+- candidate_id: c-392b6abe682902c41f147db2c59bc085
+  disposition: created
+  claim_id: C-6ddb3bacd6055871bbcbbf70aca30752
+  reason: The linear integer constraints exclude any nonzero high limb under the stipulated
+    scales.
+created:
+  claims:
+  - claims/C-6ddb3bacd6055871bbcbbf70aca30752.yaml
+  - claims/C-f0c8efe987bf5f9a809143221cff6d96.yaml
+  evidence:
+  - evidence/E-02631057b0565e40803d023c140f1e90.yaml
+  - evidence/E-4ad117396a625bb0b6c34ff8ee029c99.yaml
+  sources:
+  - sources/S-277fa6e7286c5f6984f729fc7206ba09.yaml
+  - sources/S-3315487569e5557a910b31432c4fc4c1.yaml
+  graph: []
+  questions:
+  - questions/Q-111cec09c89855bdb75313f5dc3b8084.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-6ddb3bacd6055871bbcbbf70aca30752.yaml
+- claims/C-f0c8efe987bf5f9a809143221cff6d96.yaml
+- evidence/E-02631057b0565e40803d023c140f1e90.yaml
+- evidence/E-4ad117396a625bb0b6c34ff8ee029c99.yaml
+- questions/Q-111cec09c89855bdb75313f5dc3b8084.yaml
+- sources/S-277fa6e7286c5f6984f729fc7206ba09.yaml
+- sources/S-3315487569e5557a910b31432c4fc4c1.yaml
+connection_review:
+- considered_claim_ids:
+  - C-64659683fd0f5291a4d4e801950f0920
+  outcome: no_justified_connection
+  reason: This local arithmetic control alone does not establish or contradict the
+    period-uniform mean bound at the specified floor.
+  candidate_id: c-392b6abe682902c41f147db2c59bc085
+- considered_claim_ids:
+  - C-64659683fd0f5291a4d4e801950f0920
+  outcome: no_justified_connection
+  reason: This local arithmetic control alone does not establish or contradict the
+    period-uniform mean bound at the specified floor.
+  candidate_id: c-edb3314f00b73daabc14e794d7cd38c9
+follow_up_gaps: []
+counts:
+  created_claims: 2
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 0
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 19738486b5f2e9045e67e88f787e4162166b43a6eb5417620491c27b2e717f6d
+model_decisions_sha256: a3e70642a9b3aeaa5d71d13aeb8d90d6025d381e98fd7d5f6993b91bb8bd4a7a
+admission_decisions:
+  claims:
+    c-edb3314f00b73daabc14e794d7cd38c9:
+      action: accept
+      reason: Direct enumeration and invertibility of three modulo 128 confirm this
+        finite arithmetic fact.
+    c-392b6abe682902c41f147db2c59bc085:
+      action: accept
+      reason: The linear integer constraints exclude any nonzero high limb under the
+        stipulated scales.
+  connection_review:
+    c-edb3314f00b73daabc14e794d7cd38c9:
+      considered_claim_ids:
+      - C-64659683fd0f5291a4d4e801950f0920
+      outcome: no_justified_connection
+      reason: This local arithmetic control alone does not establish or contradict
+        the period-uniform mean bound at the specified floor.
+    c-392b6abe682902c41f147db2c59bc085:
+      considered_claim_ids:
+      - C-64659683fd0f5291a4d4e801950f0920
+      outcome: no_justified_connection
+      reason: This local arithmetic control alone does not establish or contradict
+        the period-uniform mean bound at the specified floor.
+  follow_up_gaps: []
+edition: 1

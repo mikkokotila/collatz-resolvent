@@ -1,0 +1,58 @@
+id: C-2dae6c37d0fe59d197526c199cc258b4
+class: derived_inference
+statement: With equal design weight on the 22 specified benchmark cells, Milfoil ranked
+  a reciprocal slope of 0.135/F first by information about the cell from the binned
+  change in its survivor count. With the higher floor alone, the proposed 0.017 total
+  gap cap ranked first.
+uncertainty: medium
+evidence_ids:
+- E-cf797b2dfd0256068cb69b4a58c7e078
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Q ranges from 1 to 10^j for j=12,...,22, omitting Q <= 137500000000.
+      - F = 2075 times 2^60 or provisionally 2^73. Baseline tests 0 < P ln 2 − Q ln
+        3 < min(Q/(3 times 3781 times 2^60),0.239405721417628923673537068706798201151902188639525251817511
+        Q/F,10580237664102933069824/443902449389746650087423).
+      - Apply separately a slope of 0.135/F, an absolute cap of 0.017, and a cutoff
+        of 10^12.
+      - Fraction of baseline survivors removed in categories zero, (0,1%), [1%,10%),
+        [10%,30%), [30%,100%].
+      - One equal-cost screen per intervention. Equal design weights on cells.
+    observed: {}
+  outcome:
+    name: Expected information of a deterministic filter test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With equal design weight on the 22 specified benchmark cells, Milfoil
+        ranked a reciprocal slope of 0.135/F first by information about the cell from
+        the binned change in its survivor count. With the higher floor alone, the
+        proposed 0.017 total gap cap ranked first.
+  provenance:
+    evidence_ids:
+    - E-cf797b2dfd0256068cb69b4a58c7e078
+    source_ids:
+    - S-661df2f8cc1157219f90be89454dc694
+    - S-ab58efcb49ef516086868ea4afebc860
+    - S-5dccd1839dfb5d319076d373e9a7f9aa
+    - S-58f1ff3e6697589294024fe93c744a00
+    derivation:
+      kind: calculated
+      method: Milfoil investigate with exact rational floor sums
+      inputs:
+      - Q ranges from 1 to 10^j for j=12,...,22, omitting Q <= 137500000000.
+      - F = 2075 times 2^60 or provisionally 2^73. Baseline tests 0 < P ln 2 − Q ln
+        3 < min(Q/(3 times 3781 times 2^60),0.239405721417628923673537068706798201151902188639525251817511
+        Q/F,10580237664102933069824/443902449389746650087423).
+      - Apply separately a slope of 0.135/F, an absolute cap of 0.017, and a cutoff
+        of 10^12.
+      - Fraction of baseline survivors removed in categories zero, (0,1%), [1%,10%),
+        [10%,30%), [30%,100%].
+      - One equal-cost screen per intervention. Equal design weights on cells.
+edition:
+  submission_id: RUN-f61d1e247eab49ef9c9a88808151d84d
+  number: 1

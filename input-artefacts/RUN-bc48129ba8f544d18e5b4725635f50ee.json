@@ -1,0 +1,1292 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-bc48129ba8f544d18e5b4725635f50ee",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T23:13:07.512740+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | independent short-return audit and depth-eight extension",
+  "scope": "Reproduce the 49 short-return calculations and the focused six-depth audit, then extend the target calculation to depth eight.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Same mathematics, separate code. Pair selection and below-floor verification are external premises. No cycle excluded, no claim of optimality."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Reproduce the 49 short-return calculations and the focused six-depth audit, then extend the target calculation to depth eight.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Same mathematics, separate code. Pair selection and below-floor verification are external premises. No cycle excluded, no claim of optimality."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-prior",
+      "kind": "model",
+      "title": "Collatz | counting short returns to the bottom octave",
+      "uri": "https://github.com/mikkokotila/collatz-resolvent/blob/123029372676d389e18a236a74fcb24a35fb47ee/input-artefacts/RUN-3264429921b643cb8cb3e801215f18a1.json",
+      "date": null,
+      "locator": "method_metadata, candidate_csv and tables",
+      "excerpt": "Paraphrase: Pinned period list and short-return results for direct field comparisons.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-replay",
+      "kind": "simulation",
+      "uri": null,
+      "title": "Independent short-return replay",
+      "date": null,
+      "locator": "method_metadata.replay, files replay.py, compare.py, reference.json and candidates.csv",
+      "excerpt": "Every field of four archived tables agrees, including every refined and inverse-screened partial sum.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-new",
+      "kind": "simulation",
+      "uri": null,
+      "title": "Depth-six through depth-eight calculations",
+      "date": null,
+      "locator": "method_metadata.extension, proof and replay, files extension.py and replay.py",
+      "excerpt": "Depth eight gives H≥343774145568 with the stronger below-floor assumption.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-b737cc2e87ae6af831bc9c315a23d425",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:b737cc2e87ae6af831bc9c315a23d4258fbc271fc582a8d31e9d975bb808dcda",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The external enumeration supplies the initial linear inequality, with Q=930159797213.\"],\"domain\":{},\"id\":\"depthfive\",\"question\":\"mathematical_possibility\",\"statement\":\"Given 44H\\u226517Q\\u2212789643312718 at Q=930159797213, the high fraction exceeds 36.70697%.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"depthfive\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-8a2833b4bb6b1d52c8e4b62e5947dcd9",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:8a2833b4bb6b1d52c8e4b62e5947dcd99067c5762f75098506ae555bfe859317",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"The external enumeration supplies the initial linear inequality, with Q=930159797213.\"],\"domain\":{},\"id\":\"deptheight\",\"question\":\"mathematical_possibility\",\"statement\":\"Given 44H\\u226517Q\\u2212686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"deptheight\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-uniform",
+      "kind": "derivation",
+      "summary": "An integer carry grid, last-excursion counts and increasing-depth greedy occupancy match every table entry after independently enclosing the logarithms.",
+      "source_ids": [
+        "s-prior",
+        "s-replay"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same mathematics, separate code. Pair selection and below-floor verification are external premises. No cycle excluded, no claim of optimality."
+      ],
+      "premise_claim_ids": [
+        "C-6c40d978f404520fae21d5f5a165ee13"
+      ]
+    },
+    {
+      "id": "e-target",
+      "kind": "derivation",
+      "summary": "A normalized ternary recurrence and exponent compositions yield the recorded prefix counts. The replay compares entire tables, including all six depth rows.",
+      "source_ids": [
+        "s-prior",
+        "s-replay"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same mathematics, separate code. Pair selection and below-floor verification are external premises. No cycle excluded, no claim of optimality."
+      ],
+      "premise_claim_ids": [
+        "C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9"
+      ]
+    },
+    {
+      "id": "e-rectangle",
+      "kind": "derivation",
+      "summary": "Last-return decomposition gives loss 85684254473 at k=36 and t=12 with the stated M cap. The lower bound on Q gives the weakest ratio.",
+      "source_ids": [
+        "s-prior",
+        "s-replay"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same mathematics, separate code. Pair selection and below-floor verification are external premises. No cycle excluded, no claim of optimality."
+      ],
+      "premise_claim_ids": [
+        "C-47b766b1db255209bbe3d55ecc997dad"
+      ]
+    },
+    {
+      "id": "e-extend",
+      "kind": "derivation",
+      "summary": "After the depth-five estimate, three inverse screens at increasing depths update the upper bound on M. The final cap M≤3105143027349844060823 yields k=27, t=17, loss 686654147645 and 44H≥17Q−686654147645.",
+      "source_ids": [
+        "s-new"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same mathematics, separate code. Pair selection and below-floor verification are external premises. No cycle excluded, no claim of optimality."
+      ],
+      "premise_claim_ids": [
+        "C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9"
+      ]
+    },
+    {
+      "id": "e-b737cc2e87ae6af831bc9c315a23d425",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under Given 44H≥17Q−789643312718 at Q=930159797213, the high fraction exceeds 36.70697%. reported depthfive z3=supported.",
+      "source_ids": [
+        "s-b737cc2e87ae6af831bc9c315a23d425"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-8a2833b4bb6b1d52c8e4b62e5947dcd9",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under Given 44H≥17Q−686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%. reported deptheight z3=supported.",
+      "source_ids": [
+        "s-8a2833b4bb6b1d52c8e4b62e5947dcd9"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-uniform",
+      "class": "derived_inference",
+      "statement": "An independently implemented short-return calculation reproduced every archived field for all 49 refined rows, including 694 noninitial partial occupancy counts. For listed pairs under M≥F the weakest certified H/Q is 35104129791/137528045312 and 28 pairs clear 30%.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-uniform"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For a hypothetical nontrivial ordinary positive Collatz cycle, Q is the least odd period, P the total divisions by two, M the minimum, H the number of odd states at least 2M, and F=2075 times 2^60.",
+              "M≥F and (P,Q) one of the supplied 49 pairs."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "49 refined short-return calculations"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "An independently implemented short-return calculation reproduced every archived field for all 49 refined rows, including 694 noninitial partial occupancy counts. For listed pairs under M≥F the weakest certified H/Q is 35104129791/137528045312 and 28 pairs clear 30%."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-uniform"
+          ],
+          "source_ids": [
+            "s-prior",
+            "s-replay"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "An integer carry grid, last-excursion counts and increasing-depth greedy occupancy match every table entry after independently enclosing the logarithms.",
+            "inputs": [
+              "M≥F and (P,Q) one of the supplied 49 pairs.",
+              "Carry grid scaled by 3^64 and excursion counts"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-target",
+      "class": "derived_inference",
+      "statement": "For the fixed target under the below-floor convergence assumption, independent composition-based inverse filtering reproduced all six short-return target rows, including 97 noninitial partial counts. At depth five 44H≥17Q−789643312718 gives H≥341433482726 and H/Q>36.70697%.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-target"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For a hypothetical nontrivial ordinary positive Collatz cycle, Q is the least odd period, P the total divisions by two, M the minimum, H the number of odd states at least 2M, and F=2075 times 2^60.",
+              "All positive starts below F reach one and (P,Q)=(1474268398261,930159797213)."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Target short-return calculation through depth five"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the fixed target under the below-floor convergence assumption, independent composition-based inverse filtering reproduced all six short-return target rows, including 97 noninitial partial counts. At depth five 44H≥17Q−789643312718 gives H≥341433482726 and H/Q>36.70697%."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-target"
+          ],
+          "source_ids": [
+            "s-prior",
+            "s-replay"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "A normalized ternary recurrence and exponent compositions yield the recorded prefix counts. The replay compares entire tables, including all six depth rows.",
+            "inputs": [
+              "All positive starts below F reach one and (P,Q)=(1474268398261,930159797213).",
+              "Ternary inverse residue calculation with normalized heights"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-rectangle",
+      "class": "derived_inference",
+      "statement": "The independent excursion calculation reproduced the rectangular bound 48H≥12Q−85684254473 for Q≥137528045312 and F≤M≤380764284831658724601025.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rectangle"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For a hypothetical nontrivial ordinary positive Collatz cycle, Q is the least odd period, P the total divisions by two, M the minimum, H the number of odd states at least 2M, and F=2075 times 2^60.",
+              "F≤M≤380764284831658724601025 and Q≥137528045312."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Rectangular short-return bound"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The independent excursion calculation reproduced the rectangular bound 48H≥12Q−85684254473 for Q≥137528045312 and F≤M≤380764284831658724601025."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-rectangle"
+          ],
+          "source_ids": [
+            "s-prior",
+            "s-replay"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Last-return decomposition gives loss 85684254473 at k=36 and t=12 with the stated M cap. The lower bound on Q gives the weakest ratio.",
+            "inputs": [
+              "F≤M≤380764284831658724601025 and Q≥137528045312.",
+              "Carry grid scaled by 3^64 and excursion counts"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-extend",
+      "class": "derived_inference",
+      "statement": "For a hypothetical nontrivial ordinary positive Collatz cycle, Q is the least odd period, P the total divisions by two, M the minimum, H the number of odd states at least 2M, and F=2075 times 2^60. If all positive starts below F reach one and (P,Q)=(1474268398261,930159797213), depth-eight inverse filtering gives H≥343774145568 and H/Q>36.95861147%.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-extend"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "For a hypothetical nontrivial ordinary positive Collatz cycle, Q is the least odd period, P the total divisions by two, M the minimum, H the number of odd states at least 2M, and F=2075 times 2^60.",
+              "All positive starts below F reach one and (P,Q)=(1474268398261,930159797213)."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Depth-eight target lower bound"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a hypothetical nontrivial ordinary positive Collatz cycle, Q is the least odd period, P the total divisions by two, M the minimum, H the number of odd states at least 2M, and F=2075 times 2^60. If all positive starts below F reach one and (P,Q)=(1474268398261,930159797213), depth-eight inverse filtering gives H≥343774145568 and H/Q>36.95861147%."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-extend"
+          ],
+          "source_ids": [
+            "s-new"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "After the depth-five estimate, three inverse screens at increasing depths update the upper bound on M. The final cap M≤3105143027349844060823 yields k=27, t=17, loss 686654147645 and 44H≥17Q−686654147645.",
+            "inputs": [
+              "All positive starts below F reach one and (P,Q)=(1474268398261,930159797213).",
+              "Ternary inverse residue calculation with normalized heights"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-b737cc2e87ae6af831bc9c315a23d425",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under Given 44H≥17Q−789643312718 at Q=930159797213, the high fraction exceeds 36.70697%. reported depthfive z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-b737cc2e87ae6af831bc9c315a23d425"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Given 44H≥17Q−789643312718 at Q=930159797213, the high fraction exceeds 36.70697%."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "depthfive z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-b737cc2e87ae6af831bc9c315a23d425"
+          ],
+          "source_ids": [
+            "s-b737cc2e87ae6af831bc9c315a23d425"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "depthfive = Given 44H≥17Q−789643312718 at Q=930159797213, the high fraction exceeds 36.70697%."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-8a2833b4bb6b1d52c8e4b62e5947dcd9",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under Given 44H≥17Q−686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%. reported deptheight z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-8a2833b4bb6b1d52c8e4b62e5947dcd9"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Given 44H≥17Q−686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "deptheight z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-8a2833b4bb6b1d52c8e4b62e5947dcd9"
+          ],
+          "source_ids": [
+            "s-8a2833b4bb6b1d52c8e4b62e5947dcd9"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "deptheight = Given 44H≥17Q−686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "r-0",
+      "from": "c-uniform",
+      "to": "C-6c40d978f404520fae21d5f5a165ee13",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The earlier claim defines the specific recorded result against which the new independent calculation is compared.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-uniform"
+      ]
+    },
+    {
+      "id": "r-1",
+      "from": "c-target",
+      "to": "C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The earlier claim defines the specific recorded result against which the new independent calculation is compared.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-target"
+      ]
+    },
+    {
+      "id": "r-2",
+      "from": "c-rectangle",
+      "to": "C-47b766b1db255209bbe3d55ecc997dad",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The earlier claim defines the specific recorded result against which the new independent calculation is compared.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rectangle"
+      ]
+    },
+    {
+      "id": "r-3",
+      "from": "c-extend",
+      "to": "C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The earlier depth-five result H≥341433482726 supplies the first reciprocal loss used in the higher-depth calculation.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-extend"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-shortaudit",
+      "question": "Can the local assignment of high dates to phase intervals sharpen the global loss beyond counting those dates?",
+      "claim_ids": [
+        "c-extend"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Reproduce the 49 short-return calculations and the focused six-depth audit, then extend the target calculation to depth eight.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can the local assignment of high dates to phase intervals sharpen the global loss beyond counting those dates?"
+    ]
+  },
+  "method_metadata": {
+    "revision": "123029372676d389e18a236a74fcb24a35fb47ee",
+    "question": "Q-7c5aaf0561e55b07b9db73047c43fae9",
+    "reference_run": "RUN-3264429921b643cb8cb3e801215f18a1",
+    "planning": {
+      "scope": "Equal design weights on three agreement flags for baseline, occupancy and ancestry. Joint exact replay reuses one interval representation, at assumed cost two versus one per isolated check. No frequencies of cycles or evidence of correctness are inferred from the plan.",
+      "request": {
+        "version": "milfoil/v1",
+        "operation": "investigate",
+        "cost_unit": "one replay setup",
+        "prior": {
+          "000": 0.125,
+          "001": 0.125,
+          "010": 0.125,
+          "011": 0.125,
+          "100": 0.125,
+          "101": 0.125,
+          "110": 0.125,
+          "111": 0.125
+        },
+        "tests": {
+          "baseline": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 1,
+                "1": 0
+              },
+              "010": {
+                "0": 1,
+                "1": 0
+              },
+              "011": {
+                "0": 1,
+                "1": 0
+              },
+              "100": {
+                "0": 0,
+                "1": 1
+              },
+              "101": {
+                "0": 0,
+                "1": 1
+              },
+              "110": {
+                "0": 0,
+                "1": 1
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          },
+          "occupancy": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 1,
+                "1": 0
+              },
+              "010": {
+                "0": 0,
+                "1": 1
+              },
+              "011": {
+                "0": 0,
+                "1": 1
+              },
+              "100": {
+                "0": 1,
+                "1": 0
+              },
+              "101": {
+                "0": 1,
+                "1": 0
+              },
+              "110": {
+                "0": 0,
+                "1": 1
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          },
+          "ancestors": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 0,
+                "1": 1
+              },
+              "010": {
+                "0": 1,
+                "1": 0
+              },
+              "011": {
+                "0": 0,
+                "1": 1
+              },
+              "100": {
+                "0": 1,
+                "1": 0
+              },
+              "101": {
+                "0": 0,
+                "1": 1
+              },
+              "110": {
+                "0": 1,
+                "1": 0
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          },
+          "full_witnesses": {
+            "cost": 2,
+            "likelihoods": {
+              "000": {
+                "000": 1,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "001": {
+                "000": 0,
+                "001": 1,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "010": {
+                "000": 0,
+                "001": 0,
+                "010": 1,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "011": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 1,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "100": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 1,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "101": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 1,
+                "110": 0,
+                "111": 0
+              },
+              "110": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 1,
+                "111": 0
+              },
+              "111": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 1
+              }
+            }
+          },
+          "all_agree": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 1,
+                "1": 0
+              },
+              "010": {
+                "0": 1,
+                "1": 0
+              },
+              "011": {
+                "0": 1,
+                "1": 0
+              },
+              "100": {
+                "0": 1,
+                "1": 0
+              },
+              "101": {
+                "0": 1,
+                "1": 0
+              },
+              "110": {
+                "0": 1,
+                "1": 0
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          }
+        }
+      },
+      "response": {
+        "version": "milfoil/v1",
+        "ok": true,
+        "result": {
+          "prior": {
+            "000": 0.125,
+            "001": 0.125,
+            "010": 0.125,
+            "011": 0.125,
+            "100": 0.125,
+            "101": 0.125,
+            "110": 0.125,
+            "111": 0.125
+          },
+          "posterior": {
+            "000": 0.125,
+            "001": 0.125,
+            "010": 0.125,
+            "011": 0.125,
+            "100": 0.125,
+            "101": 0.125,
+            "110": 0.125,
+            "111": 0.125
+          },
+          "conflict": null,
+          "entropy_bits": 3.0,
+          "cost_unit": "one replay setup",
+          "history": [],
+          "ranking": [
+            {
+              "test": "full_witnesses",
+              "cost": 2.0,
+              "forecast": {
+                "000": 0.125,
+                "001": 0.125,
+                "010": 0.125,
+                "011": 0.125,
+                "100": 0.125,
+                "101": 0.125,
+                "110": 0.125,
+                "111": 0.125
+              },
+              "expected_bits": 3.0,
+              "bits_per_cost": 1.5
+            },
+            {
+              "test": "baseline",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.5,
+                "1": 0.5
+              },
+              "expected_bits": 1.0,
+              "bits_per_cost": 1.0
+            },
+            {
+              "test": "occupancy",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.5,
+                "1": 0.5
+              },
+              "expected_bits": 1.0,
+              "bits_per_cost": 1.0
+            },
+            {
+              "test": "ancestors",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.5,
+                "1": 0.5
+              },
+              "expected_bits": 1.0,
+              "bits_per_cost": 1.0
+            },
+            {
+              "test": "all_agree",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.875,
+                "1": 0.125
+              },
+              "expected_bits": 0.5435644431995963,
+              "bits_per_cost": 0.5435644431995963
+            }
+          ],
+          "assumption": "Test outcomes are independent conditional on the hypothesis."
+        }
+      }
+    },
+    "planning_extension": {
+      "scope": "First depth beyond five giving >36.8% with monotone retention, up to 8. Equal design weights on possible first passing depths and miss, with costs scaling as cumulative ternary states. These weights are for design, not beliefs about existence of cycles. Start with the highest-ranked test, then refine within budget.",
+      "request": {
+        "version": "milfoil/v1",
+        "operation": "investigate",
+        "cost_unit": "relative upper bound on ternary residues at the last depth",
+        "prior": {
+          "pass6": 0.25,
+          "pass7": 0.25,
+          "pass8": 0.25,
+          "miss": 0.25
+        },
+        "tests": {
+          "through_6": {
+            "cost": 1,
+            "likelihoods": {
+              "pass6": {
+                "pass6": 1,
+                "pending": 0
+              },
+              "pass7": {
+                "pass6": 0,
+                "pending": 1
+              },
+              "pass8": {
+                "pass6": 0,
+                "pending": 1
+              },
+              "miss": {
+                "pass6": 0,
+                "pending": 1
+              }
+            }
+          },
+          "through_7": {
+            "cost": 4,
+            "likelihoods": {
+              "pass6": {
+                "pass6": 1,
+                "pass7": 0,
+                "pending": 0
+              },
+              "pass7": {
+                "pass6": 0,
+                "pass7": 1,
+                "pending": 0
+              },
+              "pass8": {
+                "pass6": 0,
+                "pass7": 0,
+                "pending": 1
+              },
+              "miss": {
+                "pass6": 0,
+                "pass7": 0,
+                "pending": 1
+              }
+            }
+          },
+          "through_8": {
+            "cost": 13,
+            "likelihoods": {
+              "pass6": {
+                "pass6": 1,
+                "pass7": 0,
+                "pass8": 0,
+                "pending": 0
+              },
+              "pass7": {
+                "pass6": 0,
+                "pass7": 1,
+                "pass8": 0,
+                "pending": 0
+              },
+              "pass8": {
+                "pass6": 0,
+                "pass7": 0,
+                "pass8": 1,
+                "pending": 0
+              },
+              "miss": {
+                "pass6": 0,
+                "pass7": 0,
+                "pass8": 0,
+                "pending": 1
+              }
+            }
+          }
+        }
+      },
+      "response": {
+        "version": "milfoil/v1",
+        "ok": true,
+        "result": {
+          "prior": {
+            "pass6": 0.25,
+            "pass7": 0.25,
+            "pass8": 0.25,
+            "miss": 0.25
+          },
+          "posterior": {
+            "pass6": 0.25,
+            "pass7": 0.25,
+            "pass8": 0.25,
+            "miss": 0.25
+          },
+          "conflict": null,
+          "entropy_bits": 2.0,
+          "cost_unit": "relative upper bound on ternary residues at the last depth",
+          "history": [],
+          "ranking": [
+            {
+              "test": "through_6",
+              "cost": 1.0,
+              "forecast": {
+                "pass6": 0.25,
+                "pending": 0.75
+              },
+              "expected_bits": 0.8112781244591327,
+              "bits_per_cost": 0.8112781244591327
+            },
+            {
+              "test": "through_7",
+              "cost": 4.0,
+              "forecast": {
+                "pass6": 0.25,
+                "pass7": 0.25,
+                "pending": 0.5
+              },
+              "expected_bits": 1.5,
+              "bits_per_cost": 0.375
+            },
+            {
+              "test": "through_8",
+              "cost": 13.0,
+              "forecast": {
+                "pass6": 0.25,
+                "pass7": 0.25,
+                "pass8": 0.25,
+                "pending": 0.25
+              },
+              "expected_bits": 2.0,
+              "bits_per_cost": 0.15384615384615385
+            }
+          ],
+          "assumption": "Test outcomes are independent conditional on the hypothesis."
+        }
+      }
+    },
+    "checks": [
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "depthfive",
+              "statement": "Given 44H≥17Q−789643312718 at Q=930159797213, the high fraction exceeds 36.70697%.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The external enumeration supplies the initial linear inequality, with Q=930159797213."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "H": "real"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "H": 44
+                      },
+                      "op": ">=",
+                      "rhs": "15023073239903"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "H": 10000000000
+                    },
+                    "op": ">=",
+                    "rhs": "3414334777150367461001"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "depthfive",
+                    "statement": "Given 44H≥17Q−789643312718 at Q=930159797213, the high fraction exceeds 36.70697%.",
+                    "assumptions": [
+                      "The external enumeration supplies the initial linear inequality, with Q=930159797213."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "depthfive",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:b737cc2e87ae6af831bc9c315a23d4258fbc271fc582a8d31e9d975bb808dcda",
+        "purpose": "Given 44H≥17Q−789643312718 at Q=930159797213, the high fraction exceeds 36.70697%."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "deptheight",
+              "statement": "Given 44H≥17Q−686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%.",
+              "question": "mathematical_possibility",
+              "assumptions": [
+                "The external enumeration supplies the initial linear inequality, with Q=930159797213."
+              ],
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "H": "real"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "H": 44
+                      },
+                      "op": ">=",
+                      "rhs": "15126062404976"
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "H": 10000000000
+                    },
+                    "op": ">=",
+                    "rhs": "3437741455020925583312"
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "deptheight",
+                    "statement": "Given 44H≥17Q−686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%.",
+                    "assumptions": [
+                      "The external enumeration supplies the initial linear inequality, with Q=930159797213."
+                    ],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "deptheight",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:8a2833b4bb6b1d52c8e4b62e5947dcd99067c5762f75098506ae555bfe859317",
+        "purpose": "Given 44H≥17Q−686654147645 at Q=930159797213, the high fraction exceeds 36.95861147%."
+      }
+    ],
+    "proof": "# Independent replay of short returns\n\n## Agreement\n\nFor a nontrivial ordinary positive Collatz cycle, let Q count distinct odd states in one least period, P sum the valuations of 3x+1, M be the minimum, and H count odd states at least 2M. Set F=2075·2^60. I checked the argument in RUN-3264429921b643cb8cb3e801215f18a1 at revision 123029372676d389e18a236a74fcb24a35fb47ee and found no gap affecting these bounds. Two code paths share the mathematical argument. No package or producer routine is imported by the counting program.\n\nAll fields agree in the four original tables, including the 245 baseline and trim passes, 49 refined rows with 694 partial counts after their leading zero, all six target rows with 97 partial counts after their leading zero, and the rectangle. The supplied 49 pairs are inputs. Their coverage of possible cycles is outside this audit.\n\n* If M≥F for a listed pair, the weakest refined bound is H/Q≥35104129791/137528045312>25.52506996%. The occupancy screen certifies over 30% for 28 pairs.\n* For P=1474268398261 and Q=930159797213, assuming all positive starts below F reach one, the depth-five calculation gives H≥341433482726, or >36.70697%.\n* With Q≥137528045312 and F≤M≤380764284831658724601025, including outside that list, the local bound is 48H≥12Q−85684254473. This uses only the fixed upper and lower bounds on M and distinctness on the cycle.\n\n## Logic checked\n\nTake a state x₀ in [M,2M) and end a walk at its kth subsequent visit to that interval. If r high dates intervene, there are k+r steps. Each high lies in k such walks with multiplicity. For N_j counting starts with r<j, the positive deficit of each walk from t high dates sums to Σ_{j=1}^t N_j. Therefore (k+t)H≥tQ−ΣN_j. In particular an upper bound L on this sum suffices.\n\nThe logarithmic gap δ=P ln 2−Q ln 3 is the sum of ln(1+1/(3x)), so 3Mδ/Q is below the mean of M/x. I enclose ln 2 and ln 3 as linear combinations of ln(9/8) and ln(4/3), truncating the odd power series for each at 64 terms with geometric remainder and outward rounding. Both endpoints force identical gap floors and identical rounded M bounds. Starting at M, the log phases differ from the P/Q lattice by at most δ/ln 2 on the circle. The grid multiplicity g=gcd(P,Q) enters both the upper Riemann sum and the wrap allowance. I checked\n\n    (1/(2 ln 2)+g/Q)/(1−δ) + δ/ln 2 + g/Q < 0.721348.\n\nThis bounds the folded mean of 2^{-phase}. Each high date loses at least 2^{-phase}/2. The crude loss is 1/4. Among h high dates the jth smallest distance to phase one is ≥(j−8040)/Q by lattice discrepancy. Summing the resulting lower bound by a right endpoint integral gives the stronger mean loss (2^{max(h−8040,0)/Q}−1)/(4 ln 2). The replay uses the positive degree-eight lower polynomial as in the original bounds.\n\nFor x₀/M=y, the unrounded product after j steps is 3^j y A_j with 1≤A_j<1+64/M for j≤64, before removing powers of two. Thus floor(log₂(3^j y A_j)) is constant according to which side of a single break the product lies on. I use the integer grid of denominator 3^64 where every ideal breakpoint is exact. The spacing and the gap to the second break above the interval exceed 128/F. Since yA_j−y<128/M, at most one coordinate can shift over all prefixes. All carries therefore agree with one ideal cell [u,v), and uM−128<x₀<vM. Overlaps in the enlarged intervals pose no conflict. The actual carry list selects one cell and each prefix selects its ancestor.\n\nWrite a_j for this carry, S_j for cumulative divisions, and e_j=a_j−S_j. Then e_j≥0, with value zero exactly at low dates. The allowable next heights are 0 through e_j+a_{j+1}−a_j−1. For the unfiltered counts I decompose a walk ending low at its last earlier low date and count excursions strictly above zero in between. A path ending low fixes one start residue modulo 2^{a_j+1} by the odd endpoint. With M≤B, divide B(v−u)+128 by three such periods. Each complete triple permits two starts because every cycle state is a unit modulo 3. The remainder permits at most one or two according to its length. This is the multiplier in replay.py.\n\nFor the refined count the phase capacity of each cell is at most Q log₂(v/u)+8040. This allows for the enlarged endpoint and both directions of circular phase error. Explicit checks give 2Qδ/ln 2+g<3000 and 128Q/((F−128)ln 2)<1. The truncated series with a geometric tail gives an upper bound on the log term. At depth r in the nesting tree, the walks ending after exactly k+r steps with exactly r highs account for a disjoint termination outcome. I insert these upper counts in order of increasing r, limited by all enclosing cell capacities. This achieves the maximum relaxed total at each prefix depth. Inductively, if a node fills it achieves its cap, and otherwise no child was restricted there, so it achieves the sum of its local count and child maxima. If an ancestor filled earlier, its value already equals its cap. Thus this greedy calculation is equivalent to backward capping for every N_j simultaneously.\n\n## Independent inverse filtering\n\nThis step requires the stronger premise that all positive starts below F reach one. Consider any j-step inverse chain ending at x, with its exponents listed in forward order. If these sum to s, its start is (2^s x−C)/3^j with C=Σ_{i=0}^{j−1}3^{j−i−1}2^{S_i}. The condition x≡C·2^{-s} mod 3^j enforces integrality of each intermediate inverse step by successive division by three. Each step stays positive and odd because 2^v x−1 is positive and odd. A start below F would reach one, so x/F≥3^j/2^s. Only 2^s<3^j improves on x≥F. I enumerate compositions of each such s and lift the congruence to every deeper ternary modulus. This covers all useful ancestors up to the selected depth.\n\nFor the transfer store z_j=x_j·2^{-e_j} modulo 3^{min(j,d)}. With b=a_{j+1}−a_j the next residue is\n\n    z_{j+1}=(3z_j+2^{-e_j})·2^{-b}.\n\nIt is independent of the chosen next height. The factor three permits increasing the modulus by three at each step. Aggregating prior heights by a descending partial sum therefore counts exactly the allowed transitions. Reject only if the corresponding inverse gain exceeds (B+64)v3^j·2^{e_j}/(F·2^{a_j}). The code computes the height cutoff from the maximum gain at each depth. All high-count coefficients use base 2^128. For a fixed carry prefix of at most 50 steps, S_j≤a_j≤80, so fewer than 2^80 positive exponent lists occur. Every list fixes the full height and residue history, and no coefficient can overflow.\n\n## Additional depths\n\nFor the same fixed P,Q and the same stronger below-floor assumption, the new runs use the preceding H to recompute B before each depth. They retain k in 26 through 30 and thresholds t from 1 through 19. Each selected pair is k=27,t=17.\n\n| Depth | B | L | H at least | H/Q exceeds |\n| --- | ---: | ---: | ---: | ---: |\n| 6 | 3108925936806415698530 | 715858946839 | 343110400132 | 36.88725326% |\n| 7 | 3105994399396812856858 | 694447883961 | 343597015197 | 36.93956847% |\n| 8 | 3105143027349844060823 | 686654147645 | 343774145568 | 36.95861147% |\n\nIn particular 44H≥17Q−686654147645. These higher-depth counts extend the original work. A second implementation checks the selected witnesses while sharing the phase and start bounds. The improvement leaves the reciprocal-mean obstruction unresolved and excludes no period.\n\n## Replay\n\nFrom the directory containing the embedded replay files run Python 3.10+ without optimization.\n\n    python3 replay.py\n    python3 compare.py\n    python3 extension.py 8\n\nThe replay reads candidates.csv. The comparison reads reference.json, an exact extraction of the archived candidate_csv and tables. The extension independently starts with the archived depth-five H and produces extension.json. The two plans require Milfoil. The first ranks testing all agreement flags jointly highest at 1.5 bits per assumed cost. The extension ranks testing depth six first at 0.8113 bits per cost when asking which depth first clears 36.8%. It cleared that mark immediately. Additional resources allowed depths seven and eight. The priors only describe test design. The two separate Z3 checks in receipt.json validate the final percentage implications under the stated linear inequalities. Neither tests the external enumeration.\n\n\n## Cross-check of the selected higher-depth witnesses\n\nFor the optional second check use a C++17 compiler supporting 128-bit unsigned integers.\n\n    c++ -O3 -std=c++17 witness.cpp -o witness\n    python3 witness.py\n\nFor each depth the second transfer visits all 989 cells through step 43. It uses ordinary residues of x modulo increasing powers of three and explicitly tries the possible valuations, tracking high counts in separate array entries. For the inverse gain it uses the one-step recursion of the original proof. Gains greater than one at depth at most eight have total exponent s with 2^s<3^8, so they are exact multiples of 2^{-16}. The recurrence rounds down only values no greater than one, which never improve the maximum. In fact s≤12, so every scaled gain is divisible by 16. For e≤4 flooring the base limit times 2^16 before multiplying by 2^e leaves the comparison unchanged. For e≥5 the base limit is at least one, and 2^5 exceeds the maximum gain (3/2)^8. With j≤43 all counts are below 2^70. The resulting explicit low-end counts feed a backward cap at every prefix. The test compares all 17 cumulative counts and the total loss at each selected depth. It reuses the cell endpoints, discrepancy bounds, multiplicities and M caps from the Python proof.\n",
+    "extension": [
+      {
+        "H": 343110400132,
+        "k": 27,
+        "t": 17,
+        "loss": 715858946839,
+        "partial": [
+          0,
+          135898698,
+          646250134,
+          1671566050,
+          3216016404,
+          5414342414,
+          8243479576,
+          11829917646,
+          16195756840,
+          21139340311,
+          27058193222,
+          33387934970,
+          40710457057,
+          49073002482,
+          59207557086,
+          77445409313,
+          116713243124,
+          243770581512
+        ],
+        "M": 3108925936806415698530,
+        "q": 930159797213,
+        "d": 6
+      },
+      {
+        "H": 343597015197,
+        "k": 27,
+        "t": 17,
+        "loss": 694447883961,
+        "partial": [
+          0,
+          135770555,
+          645640725,
+          1669989701,
+          3212983209,
+          5409240237,
+          8230971768,
+          11793646634,
+          16109099005,
+          20968939518,
+          26760414789,
+          32920003355,
+          40017892407,
+          48083961213,
+          57807822628,
+          75241731938,
+          112568286286,
+          232871489993
+        ],
+        "M": 3105994399396812856858,
+        "q": 930159797213,
+        "d": 7
+      },
+      {
+        "H": 343774145568,
+        "k": 27,
+        "t": 17,
+        "loss": 686654147645,
+        "partial": [
+          0,
+          135733337,
+          645463716,
+          1669531797,
+          3212101860,
+          5407756460,
+          8228736315,
+          11788620116,
+          16094896049,
+          20934546816,
+          26691534699,
+          32800070447,
+          39823084417,
+          47784396769,
+          57355914685,
+          74480569507,
+          111034287575,
+          228566903080
+        ],
+        "M": 3105143027349844060823,
+        "q": 930159797213,
+        "d": 8
+      }
+    ],
+    "second_check": "Direct witness 989 cells 715858946839 [0, 135898698, 646250134, 1671566050, 3216016404, 5414342414, 8243479576, 11829917646, 16195756840, 21139340311, 27058193222, 33387934970, 40710457057, 49073002482, 59207557086, 77445409313, 116713243124, 243770581512]\nDirect witness 989 cells 694447883961 [0, 135770555, 645640725, 1669989701, 3212983209, 5409240237, 8230971768, 11793646634, 16109099005, 20968939518, 26760414789, 32920003355, 40017892407, 48083961213, 57807822628, 75241731938, 112568286286, 232871489993]\nDirect witness 989 cells 686654147645 [0, 135733337, 645463716, 1669531797, 3212101860, 5407756460, 8228736315, 11788620116, 16094896049, 20934546816, 26691534699, 32800070447, 39823084417, 47784396769, 57355914685, 74480569507, 111034287575, 228566903080]\n",
+    "replay": {
+      "plan.py": "\"\"\"Preflight distinguishes hypothetical disagreements, without a prior on cycles.\"\"\"\nimport json\nfrom pathlib import Path\nfrom milfoil import agent\nfrom itertools import product\nr=dict(version='milfoil/v1',operation='investigate',cost_unit='one replay setup',prior={},tests={})\nstates=[''.join(map(str,x))for x in product(range(2),repeat=3)]\nr['prior']={i:1/8 for i in states}\nfor name,fn,cost in [('baseline',lambda s:s[0],1),('occupancy',lambda s:s[1],1),('ancestors',lambda s:s[2],1),('full_witnesses',lambda s:s,2),('all_agree',lambda s:str(int(s=='111')),1)]:\n obs={s:fn(s)for s in states}\n r['tests'][name]=dict(cost=cost,likelihoods={s:{y:int(y==x)for y in sorted(set(obs.values()))} for s,x in obs.items()})\nans=agent.run(r)\nassert ans['ok']\nprint([(t['test'],t['bits_per_cost']) for t in ans['result']['ranking']])\nPath('plan.json').write_text(json.dumps(dict(scope='Equal design weights on three agreement flags for baseline, occupancy and ancestry. Joint exact replay reuses one interval representation, at assumed cost two versus one per isolated check. No frequencies of cycles or evidence of correctness are inferred from the plan.',request=r,response=ans),indent=2))\n\n",
+      "plan_extension.py": "from milfoil import agent\nfrom pathlib import Path\nimport json\n# Rank depth schedules using levels of precision for a monotone test.\nkeys=['pass6','pass7','pass8','miss']\ncost_unit='relative upper bound on ternary residues at the last depth'\nr=dict(version='milfoil/v1',operation='investigate',cost_unit=cost_unit,prior={k:0.25 for k in keys},tests={})\nfor j,cost in enumerate([1,4,13],1):\n    obs={s:keys[i] if i<j else 'pending'for i,s in enumerate(keys)}\n    r['tests']['through_'+str(5+j)]=dict(cost=cost,likelihoods={s:{y:int(y==x)for y in sorted(set(obs.values()))} for s,x in obs.items()})\nans=agent.run(r)\nassert ans['ok']\nprint([(t['test'],t['bits_per_cost']) for t in ans['result']['ranking']])\nPath('plan_extension.json').write_text(json.dumps(dict(scope='First depth beyond five giving >36.8% with monotone retention, up to 8. Equal design weights on possible first passing depths and miss, with costs scaling as cumulative ternary states. These weights are for design, not beliefs about existence of cycles. Start with the highest-ranked test, then refine within budget.',request=r,response=ans),indent=2))\n\n",
+      "replay.py": "\"\"\"Independent integer replay for the pinned 49 short-phase candidates.\n\nOnly original CSV and endpoint comparison JSON are inputs. Python 3.10+.\n\"\"\"\nfrom pathlib import Path\nimport math,csv,json,sys\nfrom fractions import Fraction as R\nfrom functools import lru_cache\nfrom collections import defaultdict\nfrom itertools import combinations\nF=2075<<60\nD=3**64\nTARGET=930159797213\nCEIL=R(721348,10**6)\nPAD=8040\ndef logs(x,y):\n    # log(x/y), z=(x-y)/(x+y): rounded sum of 64 terms with geometric remainder.\n    z=R(x-y,x+y)\n    T=10**100\n    s=sum((2*T*z**(2*i+1))//(2*i+1) for i in range(64))\n    assert 2*T*z**129/(129*(1-z*z))<1\n    return R(s,T),R(s+65,T)\nl,u=logs(9,8)\nm,v=logs(4,3)\na,A=l+2*m,u+2*v\nb,B=2*l+3*m,2*u+3*v\nassert R(693147,10**6)<a<A<R(693148,10**6)\n@lru_cache(None)\ndef loggap(p,q):\n    g=math.gcd(p,q)\n    d,h=p*a-q*B,p*A-q*b\n    assert 0<d<h<R(1,10**9) and g<=20 and q<=10**12\n    assert (1/(2*a)+R(g,q))/(1-h)+h/a+R(g,q)<CEIL\n    assert 2*q*h/a+g<3000 and 128*q/((F-128)*a)<1\n    return d,h\ndef critical(j):\n    return (1<<(3**j).bit_length())*3**(64-j)\nbreaks=sorted([D,2*D]+[critical(i) for i in range(1,65)])\nassert min(y-x for x,y in zip(breaks,breaks[1:]))*F>128*D\nassert (2*critical(1)-2*D)*F>128*D\nassert all((2*critical(i)-2*D)*F>128*D for i in range(1,65))\ndef exponent(t,j):\n    return (t//3**(64-j)).bit_length()-1\n@lru_cache(None)\ndef partition(n):\n    s=sorted([D,2*D]+[critical(i) for i in range(1,n+1)])\n    ans=list(zip(s,s[1:]))\n    assert len(ans)==n+1 and all(exponent(x,n)==exponent(y-1,n)for x,y in ans)\n    return ans\n@lru_cache(None)\ndef price(x,y,n):\n    # n is the segment length here. Return the period modulus on the common cell scale.\n    return D<<(1+exponent(x,n))\ndef mult(m,x,y,n):\n    den=price(x,y,n)\n    block,rem=divmod(m*(y-x)+128*D,den*3)\n    return 2*block+(rem>0)+(rem>den)\n@lru_cache(None)\ndef capacity(x,y):\n    # 2 z + 2 z^3/(3(1-z^2)), with z=(y-x)/(y+x).\n    e,f=y-x,y+x\n    return (2*e*(3*f*f-2*e*e)*10**6,3*f*(f*f-e*e)*693147)\ndef supply(q,x,y):\n    p,d=capacity(x,y)\n    return q*p//d+PAD\n\ndef baseline():\n    # Build words by their last excursion from a previous low date.\n    # Excursions on the same carry sequence can be reused between terminal cells.\n    @lru_cache(None)\n    def excursion(seq):\n        if len(seq)==1:return 1\n        counts={0:1}\n        for step in seq[:-1]:\n            new=defaultdict(int)\n            for low,c in counts.items():\n                for h in range(1,low+step):new[h]+=c\n            counts=new\n        return sum(counts.values())\n    start=[1]+[0]*20\n    counts={(0,D):start}\n    import bisect\n    pts=[[x for x,y in partition(j)]for j in range(64)]\n    for j in range(1,64):\n        for x,y in partition(j):\n            seq=[exponent(x,i+1)-exponent(x,i)for i in range(j)]\n            assert set(seq)<={1,2}\n            w=[0]*21\n            for skip in range(min(j,21)):\n                t=j-skip-1\n                e=excursion(tuple(seq[t:]))\n                if e:\n                    parent=pts[t][bisect.bisect_right(pts[t],x)-1]\n                    for r,a0 in enumerate(counts[t,parent][:21-skip]):\n                        w[skip+r]+=a0*e\n            counts[j,x]=w\n    return counts\n\ndef ancestor_filters(d):\n    # A full inverse path is equivalently a forward list of exponents.\n    # Only paths with a gain above one matter.\n    t=[None]+[[R(1)]*3**j for j in range(1,d+1)]\n    for j in range(1,d+1):\n        for s in range(j,(3**j).bit_length()):\n            for cuts in combinations(range(1,s),j-1):\n                offsets=(0,*cuts,s)\n                w=sum(3**(j-i-1)<<offsets[i] for i in range(j))\n                m=3**j\n                z=w*pow(2,-s,m)%m\n                for a0 in range(j,d+1):\n                    for y in range(z,3**a0,m):\n                        t[a0][y]=max(t[a0][y],R(m,1<<s))\n    return t\n\ndef ancestral(m,d,n,t):\n    # Pack the high-count polynomial in base 2^128.\n    # Each state is (height,2^-height times the odd state modulo 3^min(d,j)).\n    assert n<=50 and t<=19 and d<=8\n    R0=128\n    mask=(1<<(R0*t))-1\n    gain=ancestor_filters(d)\n    old={D:(0,[{0:1}])}\n    result={}\n    for j in range(1,n+1):\n        dep=min(d,j)\n        mod=3**dep\n        inv=[pow(2,-i,mod) for i in range(t+3)]\n        new={}\n        parent=D\n        for x,y in partition(j):\n            if x in old:parent=x\n            a0,states=old[parent]\n            a1=exponent(x,j)\n            step=a1-a0\n            assert step in (1,2)\n            limit=R((m+64)*y*3**j,F*D*(1<<a1))\n            assert limit>=1\n            cut=1\n            while max(gain[dep])>limit*(1<<cut):cut+=1\n            ok=[{z*inv[e]%mod for z,val in enumerate(gain[dep])if val<=limit*(1<<e)}for e in range(cut)]\n            byprev=[]\n            for e,hist in enumerate(states):\n                acc=defaultdict(int)\n                for z,poly in hist.items():\n                    acc[(3*z*inv[step]+inv[step+e])%mod]+=poly\n                byprev.append(acc)\n            merged=defaultdict(int)\n            nxt=[{} for _ in range(min(t,len(states)+step-1))]\n            for e in reversed(range(len(nxt))):\n                p=e-step+1\n                # Add all previous heights a with e <= a + step - 1.\n                stop=len(states) if e==len(nxt)-1 else p+1\n                for h in range(max(0,p),stop):\n                    for z,poly in byprev[h].items():\n                        merged[z]+=poly\n                if e:\n                    nxt[e]={z:s for z,p0 in merged.items() if (e>=cut or z in ok[e])and(s:=((p0<<R0)&mask))}\n                else:\n                    nxt[e]={z:p0 for z,p0 in merged.items()if z in ok[e]}\n            new[x]=(a1,nxt)\n            total=sum(nxt[0].values())\n            result[j,x]=[(total>>(R0*r))%2**R0 for r in range(t)]\n        old=new\n    return result\n\ndef packing(q,m,k,t,arr):\n    # Process exact high counts in increasing order and fit them through\n    # every enclosing node with spare phase capacity. Never backtrack.\n    frontier={D:()}\n    slack=[]\n    used=0\n    bounds=[0]\n    for r in range(t):\n        j=k+r\n        updated={}\n        parent=()\n        for x,y in partition(j):\n            if x in frontier:parent=frontier[x]\n            ids=parent+(len(slack),)\n            assert len(ids)==r+1\n            updated[x]=ids\n            slack.append(supply(q,x,y))\n            limit=mult(m,x,y,j)*arr[j,x][r]\n            put=min(limit,min(slack[i]for i in ids))\n            used+=put\n            for i in ids:slack[i]-=put\n        bounds.append(used)\n        frontier=updated\n    return bounds\n\ndef occupancy(q,m,ks,t,arr):\n    options=[]\n    for k in ks:\n        row=packing(q,m,k,t,arr)\n        for u in range(1,t+1):\n            loss=sum(row[1:u+1])\n            options.append((-((loss-u*q)//(u+k)),k,u,loss,row[:u+1]))\n    h,k,t,loss,partial=max(options)\n    return dict(H=h,k=k,t=t,loss=loss,partial=partial,M=m,q=q)\n\ndef meanlimit(q,p,h,improved=False):\n    if improved:\n        z=R(max(0,h-PAD),q)*a\n        f=CEIL-sum(z**i/math.factorial(i) for i in range(1,9))/(4*A)\n    elif h is None:f=R(1)\n    else:f=CEIL-R(h,4*q)\n    d0,d1=loggap(p,q)\n    # Verify a unique rounded integer even with both log endpoint errors.\n    lower=1+int(q*f/(3*d1))\n    upper=1+int(q*f/(3*d0))\n    assert lower==upper\n    return upper\ndef preliminary(q,m,arr,trim=False):\n    price_tab={}\n    for j in range(5,64):\n        row=[0]*21\n        for x,y in partition(j):\n            v=mult(m,x,y,j)\n            for r,n in enumerate(arr[j,x]):row[r]+=n*v\n        price_tab[j]=row\n    best=(-10**60,)\n    for k in range(5,64):\n        for t in range(1,min(20,64-k)+1):\n            loss=sum((t-r)*price_tab[k+r][r]for r in range(t))\n            if trim: loss=sum((s+1)*(t-r)*price_tab[k+t-s-1][r-s] for r in range(t) for s in range(r+1))\n            best=max(best,(-((loss-t*q)//(k+t)),k,t,loss))\n    h,k,t,loss=best\n    return dict(H=h,k=k,t=t,loss=loss,M=m)\ndef compute(rows):\n    basics=[]\n    refined=[]\n    root=baseline()\n    for row in rows:\n        p,q=map(int,(row['P'],row['Q']))\n        d0,d1=loggap(p,q)\n        assert int(3*F*d0*10**12/q)==int(row['required_coefficient_floor_1e-12'])==int(3*F*d1*10**12/q)\n        line=dict(q=q,p=p,gcd=math.gcd(p,q),c=int(row['required_coefficient_floor_1e-12']))\n        h=None\n        for step in ['gap','rotation','feedback','again']:\n            m=meanlimit(q,p,h)\n            w=preliminary(q,m,root)\n            line[step]=w\n            if step==\"feedback\":line[\"trim\"]=preliminary(q,m,root,True)\n            h=w['H']\n        basics.append(line)\n        k=w['k']\n        y=occupancy(q,meanlimit(q,p,h,True),range(k-2,k+3),18,root)\n        y['p']=p\n        refined.append(y)\n    q=min(x['q']for x in basics)\n    m=max(x['gap']['M'] for x in basics)\n    glob=preliminary(q,m,root)\n    glob.update(Q=q,ratio_floor=(10**12*(glob['t']*q-glob['loss']))//((glob['k']+glob['t'])*q))\n    cases=[]\n    q=TARGET\n    row=next(x for x in refined if x['q']==q)\n    m=row['M']\n    for dep in range(6):\n        if dep>=4:m=meanlimit(q,row['p'],cases[-1]['H'],True)\n        ks,t=(range(26,31),19) if dep>=4 else (range(25,34),17)\n        count=ancestral(m,dep,max(ks)+t-1,t)if dep else root\n        r=occupancy(q,m,ks,t,count)\n        r.update(d=dep)\n        cases.append(r)\n        print('depth',dep,'H',r['H'],'k,t',r['k'],r['t'],'loss',r['loss'],flush=True)\n    return dict(basic=basics,refine=refined,extra=dict(universal=glob,target=cases[:4]),deep=cases[4:])\nif __name__=='__main__':\n    data=Path('candidates.csv').read_text()\n    rows=list(csv.DictReader(data.splitlines()))\n    assert len(rows)==len(set(row['Q']for row in rows))==49\n    result=compute(rows)\n    Path('independent.json').write_text(json.dumps(result,indent=2)+'\\n')\n\n",
+      "compare.py": "from replay import *\nact=json.load(open('independent.json'))\nref=json.load(open('reference.json'))\nassert Path('candidates.csv').read_text()==ref['candidate_csv']\nfor key,table in act.items():assert table==ref['tables'][key],key\nassert act==ref['tables']\nrefined=act['refine']\nleast=min(refined,key=lambda x:R(x['H'],x['q']))\nover30=sum(x['H']*10>x['q']*3 for x in refined)\ncases=act['extra']['target']+act['deep']\nassert all(x['H']==-((x['loss']-x['t']*x['q'])//(x['k']+x['t'])) for x in cases+refined)\nassert all(x['loss']==sum(x['partial'])for x in cases+refined)\nassert over30==28 and 10**10*least['H']>2552506996*least['q']\nassert cases[-1]['H']==341433482726 and cases[-1]['H']*10**7>3670697*TARGET\nfor name,x in [('49 refined',refined),('6 depths',cases)]:\n    print(name,len(x),'rows',sum(len(r['partial'])-1 for r in x),'partial entries')\nprint('least',least,'over 30',over30,'rectangle',act['extra']['universal'])\n\n",
+      "extension.py": "from replay import *\nimport time\nq,p=TARGET,1474268398261\nh=341433482726\nrows=[]\nfor d in range(6,int(sys.argv[1])+1):\n    start=time.monotonic()\n    m=meanlimit(q,p,h,True)\n    arr=ancestral(m,d,48,19)\n    row=occupancy(q,m,range(26,31),19,arr)\n    row.update(d=d)\n    h=max(row['H'],h)\n    rows.append(row)\n    Path('extension.json').write_text(json.dumps(rows,indent=2)+'\\n')\n    print(row,100*h/q,time.monotonic()-start,flush=True)\n\n",
+      "witness.cpp": "// Check the selected k=27,t=17 depth-six through depth-eight witness with ordinary residues.\n#include <iostream>\n#include <array>\n#include <unordered_map>\n#include <vector>\n#include <cassert>\n#include <algorithm>\nusing namespace std;\nusing U=__uint128_t;\nusing Hist=array<U,17>;\nusing Table=unordered_map<int,Hist>;\nconstexpr int M=6561;\nint depth;\nU p3[9],gain[9][M];\nvoid emit(U n){if(n>=10)emit(n/10);cout<<int(n%10);}\nvoid run(const Table& states,int parent,int j){\n    int id,step,n,am;\n    cin>>id>>step>>n>>am;\n    int dep=min(j,depth),m=p3[dep]; // gate input = floor(limit*2^16)\n    int inv[20]={1};\n    for(int v=1;v<20;v++)inv[v]=inv[v-1]*(m+1)/2%m;\n    Table next;\n    Hist result{};\n    for(auto const& [key,arr]:states){\n        int e=key/M, x=key%M;\n        for(int v=1;v<=e+step;v++){\n            int h=e+step-v;\n            int y=(3*x+1)*inv[v]%m;\n            if(h>=17||gain[dep][y]>(U(am)<<h))continue;\n            Hist& out=next[h*M+y];\n            for(int r=e;r<17-(h>0);r++){\n                out[r+(h>0)]+=arr[r];\n                if(!h)result[r]+=arr[r];\n            }\n        }\n    }\n    cout<<id;\n    for(auto t:result){cout<<' ';emit(t);}cout<<'\\n';\n    for(int i=0;i<n;i++)run(next,id,j+1);\n}\nint main(){\n    cin>>depth;assert(depth>=6 && depth<=8);\n    p3[0]=1;gain[0][0]=65536;\n    for(int d=1;d<=8;d++){\n        p3[d]=3*p3[d-1];\n        for(int x=0;x<p3[d];x++){\n            U best=65536;\n            for(int v=1;v<=2*d;v++){\n                int y=(x<<v)-1;\n                if(y%3==0)best=max(best,(3*gain[d-1][(y/3)%p3[d-1]])>>v);\n            }\n            gain[d][x]=best;\n        }\n    }\n    Table states;states[0][0]=1;\n    run(states,0,1);run(states,0,1);\n}\n\n",
+      "witness.py": "from replay import *\nimport subprocess\nfor ref in json.load(open('extension.json')):\n    m=ref['M']\n    assert ref['k']==27 and ref['t']==17\n    n=43\n    cells=[];lines=[];children=defaultdict(list)\n    for j in range(1,n+1):\n        for x,y in partition(j):\n            a,b=next((a,b)for a,b in partition(j-1)if a<=x<b)\n            children[j-1,a].append((j,x,y))\n    def visit(j,x,y):\n        idx=len(cells)\n        cells.append((j,x))\n        a=exponent(x,j)\n        limit=(m+64)*y*3**j*65536//(F*D*(1<<a))\n        lines.append(f'{idx} {a-exponent(x,j-1)} {len(children[j,x])} {limit}')\n        for p in children[j,x]:visit(*p)\n    for p in children[0,D]:visit(*p)\n    out=subprocess.check_output(['./witness'],input=str(ref['d'])+'\\n'+'\\n'.join(lines)+'\\n',text=True)\n    counts={}\n    for line in out.splitlines():\n        i,*w=map(int,line.split())\n        counts[cells[i]]=w\n    assert len(counts)==len(cells)\n    # Recursive capacities for N_1,...,N_17\n    def total(j,x,y,i):\n        a=mult(m,x,y,j)*counts[j,x][j-27]\n        if j<26+i:a+=sum(total(*p,i)for p in children[j,x])\n        return min(a,supply(TARGET,x,y))\n    partial=[0]+[sum(total(27,x,y,i) for x,y in partition(27)) for i in range(1,18)]\n    assert partial==ref['partial'] and sum(partial)==ref['loss']\n    print('Direct witness',len(cells),'cells',sum(partial),partial)\n    \n",
+      "candidates.csv": "Q,P,also_passes_project,required_coefficient_floor_1e-12\n137528045312,217976794617,1,46896535239\n209585477303,332185122221,1,219485133004\n275056090624,435953589234,1,46896535239\n281642909294,446393449825,1,303761256104\n347113522615,550161916838,1,151104701395\n353700341285,560601777429,1,353699153876\n412584135936,653930383851,1,46896535239\n419170954606,664370244442,1,219485133004\n425757773276,674810105033,1,386733559107\n484641567927,768138711455,1,121533268927\n491228386597,778578572046,1,267804353028\n497815205267,789018432637,1,410204679074\n550112181248,871907178468,1,46896535239\n556698999918,882347039059,1,176848497233\n563285818588,892786899650,1,303761256104\n569872637258,903226760241,1,427740196873\n622169613239,986115506072,1,105035124572\n628756431909,996555366663,1,219485133004\n635343250579,1006995227254,1,331562057433\n641930069249,1017435087845,1,441338948217\n687640226560,1089883973085,1,46896535239\n694227045230,1100323833676,1,151104701395\n700813863900,1110763694267,1,253354001353\n707400682570,1121203554858,1,353699153876\n713987501240,1131643415449,1,452192858515\n759697658551,1204092300689,1,94510297414\n766284477221,1214532161280,1,188509988395\n772871295891,1224972021871,1,280907449035\n779458114561,1235411882462,1,371743298327\n786044933231,1245851743053,1,461056793762\n825168271872,1307860767702,1,46896535239\n831755090542,1318300628293,1,133874214248\n838341909212,1328740488884,1,219485133004\n844928727882,1339180349475,1,303761256104\n851515546552,1349620210066,1,386733559107\n858102365222,1360060070657,1,468432066496\n890638885193,1411629234715,1,6282921527\n897225703863,1422069095306,1,87211991521\n903812522533,1432508955897,1,166961469297\n910399341203,1442948816488,1,245556958213\n916986159873,1453388677079,1,323023325978\n923572978543,1463828537670,1,399384730888\n930159797213,1474268398261,1,474664646943\n962696317184,1525837562319,1,46896535239\n969283135854,1536277422910,1,121533268927\n975869954524,1546717283501,1,195162453139\n982456773194,1557157144092,1,267804353028\n989043591864,1567597004683,1,339478693900\n995630410534,1578036865274,1,410204679074\n",
+      "reference.json": "{\"candidate_csv\": \"Q,P,also_passes_project,required_coefficient_floor_1e-12\\n137528045312,217976794617,1,46896535239\\n209585477303,332185122221,1,219485133004\\n275056090624,435953589234,1,46896535239\\n281642909294,446393449825,1,303761256104\\n347113522615,550161916838,1,151104701395\\n353700341285,560601777429,1,353699153876\\n412584135936,653930383851,1,46896535239\\n419170954606,664370244442,1,219485133004\\n425757773276,674810105033,1,386733559107\\n484641567927,768138711455,1,121533268927\\n491228386597,778578572046,1,267804353028\\n497815205267,789018432637,1,410204679074\\n550112181248,871907178468,1,46896535239\\n556698999918,882347039059,1,176848497233\\n563285818588,892786899650,1,303761256104\\n569872637258,903226760241,1,427740196873\\n622169613239,986115506072,1,105035124572\\n628756431909,996555366663,1,219485133004\\n635343250579,1006995227254,1,331562057433\\n641930069249,1017435087845,1,441338948217\\n687640226560,1089883973085,1,46896535239\\n694227045230,1100323833676,1,151104701395\\n700813863900,1110763694267,1,253354001353\\n707400682570,1121203554858,1,353699153876\\n713987501240,1131643415449,1,452192858515\\n759697658551,1204092300689,1,94510297414\\n766284477221,1214532161280,1,188509988395\\n772871295891,1224972021871,1,280907449035\\n779458114561,1235411882462,1,371743298327\\n786044933231,1245851743053,1,461056793762\\n825168271872,1307860767702,1,46896535239\\n831755090542,1318300628293,1,133874214248\\n838341909212,1328740488884,1,219485133004\\n844928727882,1339180349475,1,303761256104\\n851515546552,1349620210066,1,386733559107\\n858102365222,1360060070657,1,468432066496\\n890638885193,1411629234715,1,6282921527\\n897225703863,1422069095306,1,87211991521\\n903812522533,1432508955897,1,166961469297\\n910399341203,1442948816488,1,245556958213\\n916986159873,1453388677079,1,323023325978\\n923572978543,1463828537670,1,399384730888\\n930159797213,1474268398261,1,474664646943\\n962696317184,1525837562319,1,46896535239\\n969283135854,1536277422910,1,121533268927\\n975869954524,1546717283501,1,195162453139\\n982456773194,1557157144092,1,267804353028\\n989043591864,1567597004683,1,339478693900\\n995630410534,1578036865274,1,410204679074\\n\", \"tables\": {\"basic\": [{\"q\": 137528045312, \"p\": 217976794617, \"gcd\": 1, \"c\": 46896535239, \"gap\": {\"H\": 34548834764, \"k\": 33, \"t\": 12, \"loss\": 95638979367, \"M\": 51012555828807148352153}, \"rotation\": {\"H\": 35088610801, \"k\": 33, \"t\": 12, \"loss\": 71349057718, \"M\": 33594050647373771091691}, \"feedback\": {\"H\": 35088872066, \"k\": 33, \"t\": 12, \"loss\": 71337300788, \"M\": 33543996574475317379945}, \"trim\": {\"H\": 33736735106, \"k\": 33, \"t\": 12, \"loss\": 132183463975, \"M\": 33543996574475317379945}, \"again\": {\"H\": 35088872066, \"k\": 33, \"t\": 12, \"loss\": 71337300776, \"M\": 33543972347061613546870}}, {\"q\": 209585477303, \"p\": 332185122221, \"gcd\": 1, \"c\": 219485133004, \"gap\": {\"H\": 57474325921, \"k\": 31, \"t\": 13, \"loss\": 195740864456, \"M\": 10899654520152874905268}, \"rotation\": {\"H\": 58517867306, \"k\": 31, \"t\": 13, \"loss\": 149825043505, \"M\": 7115194818227474691040}, \"feedback\": {\"H\": 58518784733, \"k\": 31, \"t\": 13, \"loss\": 149784676724, \"M\": 7101627274425837640584}, \"trim\": {\"H\": 55229138687, \"k\": 32, \"t\": 12, \"loss\": 84943625411, \"M\": 7101627274425837640584}, \"again\": {\"H\": 58518796567, \"k\": 31, \"t\": 13, \"loss\": 149784155997, \"M\": 7101615346551020002687}}, {\"q\": 275056090624, \"p\": 435953589234, \"gcd\": 2, \"c\": 46896535239, \"gap\": {\"H\": 73203322984, \"k\": 33, \"t\": 13, \"loss\": 208376320860, \"M\": 51012555828807148352153}, \"rotation\": {\"H\": 73986010263, \"k\": 32, \"t\": 13, \"loss\": 246358716294, \"M\": 33403689587141661882029}, \"feedback\": {\"H\": 73990166282, \"k\": 32, \"t\": 13, \"loss\": 246171695437, \"M\": 33367399826727790101580}, \"trim\": {\"H\": 70415788475, \"k\": 33, \"t\": 12, \"loss\": 131962606137, \"M\": 33367399826727790101580}, \"again\": {\"H\": 73990167273, \"k\": 32, \"t\": 13, \"loss\": 246171650843, \"M\": 33367207130439205732007}}, {\"q\": 281642909294, \"p\": 446393449825, \"gcd\": 1, \"c\": 303761256104, \"gap\": {\"H\": 79622129493, \"k\": 31, \"t\": 13, \"loss\": 157984123160, \"M\": 7875632833300109620127}, \"rotation\": {\"H\": 80466869803, \"k\": 30, \"t\": 14, \"loss\": 402458458791, \"M\": 5124449904746117988063}, \"feedback\": {\"H\": 80473376455, \"k\": 30, \"t\": 14, \"loss\": 402172166108, \"M\": 5118544497312175319742}, \"trim\": {\"H\": 77373170157, \"k\": 31, \"t\": 13, \"loss\": 256938333943, \"M\": 5118544497312175319742}, \"again\": {\"H\": 80473385137, \"k\": 30, \"t\": 14, \"loss\": 402171784105, \"M\": 5118499010633445760913}}, {\"q\": 347113522615, \"p\": 550161916838, \"gcd\": 1, \"c\": 151104701395, \"gap\": {\"H\": 96647627984, \"k\": 32, \"t\": 13, \"loss\": 163332534719, \"M\": 15832148834345782660704}, \"rotation\": {\"H\": 98576571474, \"k\": 31, \"t\": 14, \"loss\": 423643600280, \"M\": 10318443362512336281458}, \"feedback\": {\"H\": 98579458065, \"k\": 31, \"t\": 14, \"loss\": 423513703704, \"M\": 10296448166101769623454}, \"trim\": {\"H\": 94230176759, \"k\": 31, \"t\": 13, \"loss\": 366348016620, \"M\": 10296448166101769623454}, \"again\": {\"H\": 98579458109, \"k\": 31, \"t\": 14, \"loss\": 423513701745, \"M\": 10296415251121973105921}}, {\"q\": 353700341285, \"p\": 560601777429, \"gcd\": 1, \"c\": 353699153876, \"gap\": {\"H\": 101951177510, \"k\": 30, \"t\": 14, \"loss\": 465952967577, \"M\": 6763691956397465909812}, \"rotation\": {\"H\": 104078547353, \"k\": 30, \"t\": 14, \"loss\": 372348694488, \"M\": 4391581196952349889079}, \"feedback\": {\"H\": 104109807183, \"k\": 30, \"t\": 14, \"loss\": 370973261959, \"M\": 4381410953517535415446}, \"trim\": {\"H\": 99038753820, \"k\": 31, \"t\": 13, \"loss\": 240399268658, \"M\": 4381410953517535415446}, \"again\": {\"H\": 104109847898, \"k\": 30, \"t\": 14, \"loss\": 370971470502, \"M\": 4381261510729354029852}}, {\"q\": 412584135936, \"p\": 653930383851, \"gcd\": 3, \"c\": 46896535239, \"gap\": {\"H\": 112069944485, \"k\": 33, \"t\": 13, \"loss\": 208376320860, \"M\": 51012555828807148352153}, \"rotation\": {\"H\": 113752079949, \"k\": 32, \"t\": 13, \"loss\": 244750169495, \"M\": 33333678776712046376490}, \"feedback\": {\"H\": 113754450288, \"k\": 32, \"t\": 13, \"loss\": 244643504223, \"M\": 33281683303670986905072}, \"trim\": {\"H\": 108985335809, \"k\": 33, \"t\": 13, \"loss\": 350268319995, \"M\": 33281683303670986905072}, \"again\": {\"H\": 113754450803, \"k\": 32, \"t\": 13, \"loss\": 244643481041, \"M\": 33281610035554232741053}}, {\"q\": 419170954606, \"p\": 664370244442, \"gcd\": 2, \"c\": 219485133004, \"gap\": {\"H\": 120768950805, \"k\": 31, \"t\": 14, \"loss\": 433790578271, \"M\": 10899654520152874905268}, \"rotation\": {\"H\": 122494660956, \"k\": 30, \"t\": 14, \"loss\": 478628282421, \"M\": 7077358675715922452759}, \"feedback\": {\"H\": 122500404416, \"k\": 30, \"t\": 14, \"loss\": 478375570200, \"M\": 7066140314662315466013}, \"trim\": {\"H\": 117115765178, \"k\": 31, \"t\": 13, \"loss\": 296128742050, \"M\": 7066140314662315466013}, \"again\": {\"H\": 122500405301, \"k\": 30, \"t\": 14, \"loss\": 478375531260, \"M\": 7066102978028501489228}}, {\"q\": 425757773276, \"p\": 674810105033, \"gcd\": 1, \"c\": 386733559107, \"gap\": {\"H\": 125426659285, \"k\": 30, \"t\": 14, \"loss\": 441835817336, \"M\": 6185943954749249135276}, \"rotation\": {\"H\": 127336566188, \"k\": 30, \"t\": 14, \"loss\": 357799913617, \"M\": 4006629269282481213940}, \"feedback\": {\"H\": 127340131455, \"k\": 30, \"t\": 14, \"loss\": 357643041870, \"M\": 3999691887394043066181}, \"trim\": {\"H\": 120920176538, \"k\": 30, \"t\": 13, \"loss\": 335283461457, \"M\": 3999691887394043066181}, \"again\": {\"H\": 127340131493, \"k\": 30, \"t\": 14, \"loss\": 357643040212, \"M\": 3999678937224234058370}}, {\"q\": 484641567927, \"p\": 768138711455, \"gcd\": 1, \"c\": 121533268927, \"gap\": {\"H\": 137969492989, \"k\": 31, \"t\": 14, \"loss\": 576354766512, \"M\": 19684421748631377519614}, \"rotation\": {\"H\": 140442286710, \"k\": 31, \"t\": 14, \"loss\": 465079049056, \"M\": 12798360382529440506958}, \"feedback\": {\"H\": 140445658031, \"k\": 31, \"t\": 14, \"loss\": 464927339596, \"M\": 12773251354681429259393}, \"trim\": {\"H\": 133481810826, \"k\": 31, \"t\": 13, \"loss\": 427140706722, \"M\": 12773251354681429259393}, \"again\": {\"H\": 140445658547, \"k\": 31, \"t\": 14, \"loss\": 464927316390, \"M\": 12773217121905700860846}}, {\"q\": 491228386597, \"p\": 778578572046, \"gcd\": 1, \"c\": 267804353028, \"gap\": {\"H\": 143869401587, \"k\": 31, \"t\": 14, \"loss\": 403074340968, \"M\": 8933059134433646660140}, \"rotation\": {\"H\": 146550625708, \"k\": 30, \"t\": 14, \"loss\": 428969881217, \"M\": 5789772880529628434113}, \"feedback\": {\"H\": 146561179429, \"k\": 30, \"t\": 14, \"loss\": 428505517517, \"M\": 5777583268589911415303}, \"trim\": {\"H\": 138984836922, \"k\": 31, \"t\": 13, \"loss\": 270636201202, \"M\": 5777583268589911415303}, \"again\": {\"H\": 146561204669, \"k\": 30, \"t\": 14, \"loss\": 428504406926, \"M\": 5777535288354875314702}}, {\"q\": 497815205267, \"p\": 789018432637, \"gcd\": 1, \"c\": 410204679074, \"gap\": {\"H\": 148631616359, \"k\": 30, \"t\": 14, \"loss\": 429621753954, \"M\": 5831996181652627704695}, \"rotation\": {\"H\": 150447798222, \"k\": 30, \"t\": 14, \"loss\": 349709751992, \"M\": 3771587138935083956120}, \"feedback\": {\"H\": 150449874460, \"k\": 30, \"t\": 14, \"loss\": 349618397500, \"M\": 3766267913257494506648}, \"trim\": {\"H\": 142983222696, \"k\": 30, \"t\": 13, \"loss\": 323319092554, \"M\": 3766267913257494506648}, \"again\": {\"H\": 150449878921, \"k\": 30, \"t\": 14, \"loss\": 349618201221, \"M\": 3766261832380514409329}}, {\"q\": 550112181248, \"p\": 871907178468, \"gcd\": 4, \"c\": 46896535239, \"gap\": {\"H\": 152799053382, \"k\": 32, \"t\": 14, \"loss\": 672814081920, \"M\": 51012555828807148352153}, \"rotation\": {\"H\": 155370515097, \"k\": 32, \"t\": 14, \"loss\": 554526843011, \"M\": 33255495704510590221424}, \"feedback\": {\"H\": 155376128733, \"k\": 32, \"t\": 14, \"loss\": 554268615769, \"M\": 33195882029895856998997}, \"trim\": {\"H\": 148438396924, \"k\": 32, \"t\": 13, \"loss\": 471730494683, \"M\": 33195882029895856998997}, \"again\": {\"H\": 155376128941, \"k\": 32, \"t\": 14, \"loss\": 554268606193, \"M\": 33195751890112729972139}}, {\"q\": 556698999918, \"p\": 882347039059, \"gcd\": 1, \"c\": 176848497233, \"gap\": {\"H\": 162613345937, \"k\": 31, \"t\": 14, \"loss\": 476185431703, \"M\": 13527466500922633944646}, \"rotation\": {\"H\": 164752254595, \"k\": 30, \"t\": 14, \"loss\": 544686796684, \"M\": 8770158138532151785140}, \"feedback\": {\"H\": 164763916580, \"k\": 30, \"t\": 14, \"loss\": 544173669349, \"M\": 8757164575033793482197}, \"trim\": {\"H\": 156972913336, \"k\": 31, \"t\": 13, \"loss\": 330278812191, \"M\": 8757164575033793482197}, \"again\": {\"H\": 164763923347, \"k\": 30, \"t\": 14, \"loss\": 544173371594, \"M\": 8757093730146590074536}}, {\"q\": 563285818588, \"p\": 892786899650, \"gcd\": 2, \"c\": 303761256104, \"gap\": {\"H\": 167667864171, \"k\": 30, \"t\": 14, \"loss\": 508615436749, \"M\": 7875632833300109620127}, \"rotation\": {\"H\": 170100809565, \"k\": 30, \"t\": 14, \"loss\": 401565839398, \"M\": 5095006050764474205806}, \"feedback\": {\"H\": 170103813973, \"k\": 30, \"t\": 14, \"loss\": 401433645441, \"M\": 5086501937934754872208}, \"trim\": {\"H\": 161005603282, \"k\": 30, \"t\": 13, \"loss\": 399474700518, \"M\": 5086501937934754872208}, \"again\": {\"H\": 170103814005, \"k\": 30, \"t\": 14, \"loss\": 401433644046, \"M\": 5086491436332589233384}}, {\"q\": 569872637258, \"p\": 903226760241, \"gcd\": 1, \"c\": 427740196873, \"gap\": {\"H\": 171699126941, \"k\": 30, \"t\": 14, \"loss\": 423455336221, \"M\": 5592909292948068984703}, \"rotation\": {\"H\": 173570070105, \"k\": 29, \"t\": 14, \"loss\": 514703907109, \"M\": 3613156624407455684203}, \"feedback\": {\"H\": 173580572213, \"k\": 29, \"t\": 14, \"loss\": 514252316471, \"M\": 3608566118246788831235}, \"trim\": {\"H\": 164999660262, \"k\": 30, \"t\": 13, \"loss\": 313358893101, \"M\": 3608566118246788831235}, \"again\": {\"H\": 173580578113, \"k\": 29, \"t\": 14, \"loss\": 514252062795, \"M\": 3608540350499055160026}}, {\"q\": 622169613239, \"p\": 986115506072, \"gcd\": 1, \"c\": 105035124572, \"gap\": {\"H\": 179752652179, \"k\": 31, \"t\": 14, \"loss\": 621505237314, \"M\": 22776305848168288694521}, \"rotation\": {\"H\": 182445238421, \"k\": 31, \"t\": 14, \"loss\": 500338856405, \"M\": 14784552129763633514188}, \"feedback\": {\"H\": 182454049128, \"k\": 31, \"t\": 14, \"loss\": 499942374611, \"M\": 14759909666331879623630}, \"trim\": {\"H\": 172983338832, \"k\": 31, \"t\": 13, \"loss\": 476938063525, \"M\": 14759909666331879623630}, \"again\": {\"H\": 182454064732, \"k\": 31, \"t\": 14, \"loss\": 499941672422, \"M\": 14759829031022351291714}}, {\"q\": 628756431909, \"p\": 996555366663, \"gcd\": 3, \"c\": 219485133004, \"gap\": {\"H\": 185973321522, \"k\": 31, \"t\": 14, \"loss\": 433790578271, \"M\": 10899654520152874905268}, \"rotation\": {\"H\": 189189850275, \"k\": 30, \"t\": 14, \"loss\": 478236634640, \"M\": 7056470144368478116400}, \"feedback\": {\"H\": 189199137833, \"k\": 30, \"t\": 14, \"loss\": 477827982084, \"M\": 7042530305989650907338}, \"trim\": {\"H\": 179044052827, \"k\": 31, \"t\": 13, \"loss\": 295895290468, \"M\": 7042530305989650907338}, \"again\": {\"H\": 189199242165, \"k\": 30, \"t\": 14, \"loss\": 477823391490, \"M\": 7042490055437768468227}}, {\"q\": 635343250579, \"p\": 1006995227254, \"gcd\": 1, \"c\": 331562057433, \"gap\": {\"H\": 191181949483, \"k\": 30, \"t\": 14, \"loss\": 482799730897, \"M\": 7215277105524480058752}, \"rotation\": {\"H\": 193495748422, \"k\": 30, \"t\": 14, \"loss\": 380992577570, \"M\": 4661936145828398595969}, \"feedback\": {\"H\": 193497815837, \"k\": 30, \"t\": 14, \"loss\": 380901611315, \"M\": 4655366980067945744263}, \"trim\": {\"H\": 183975370217, \"k\": 30, \"t\": 14, \"loss\": 799889218574, \"M\": 4655366980067945744263}, \"again\": {\"H\": 193497815871, \"k\": 30, \"t\": 14, \"loss\": 380901609783, \"M\": 4655361110417129620939}}, {\"q\": 641930069249, \"p\": 1017435087845, \"gcd\": 1, \"c\": 441338948217, \"gap\": {\"H\": 194815587891, \"k\": 30, \"t\": 14, \"loss\": 415135102283, \"M\": 5420577838688710818653}, \"rotation\": {\"H\": 197356613454, \"k\": 29, \"t\": 14, \"loss\": 500686590979, \"M\": 3498858146883512733441}, \"feedback\": {\"H\": 197363127435, \"k\": 29, \"t\": 14, \"loss\": 500406489814, \"M\": 3493493922837093847959}, \"trim\": {\"H\": 187916044037, \"k\": 30, \"t\": 14, \"loss\": 718715031887, \"M\": 3493493922837093847959}, \"again\": {\"H\": 197363128280, \"k\": 29, \"t\": 14, \"loss\": 500406453465, \"M\": 3493480171517930863318}}, {\"q\": 687640226560, \"p\": 1089883973085, \"gcd\": 5, \"c\": 46896535239, \"gap\": {\"H\": 194655414999, \"k\": 32, \"t\": 14, \"loss\": 672814081920, \"M\": 51012555828807148352153}, \"rotation\": {\"H\": 197232647453, \"k\": 32, \"t\": 14, \"loss\": 554261389014, \"M\": 33187679564520655530272}, \"feedback\": {\"H\": 197259665642, \"k\": 32, \"t\": 14, \"loss\": 553018552351, \"M\": 33139881599332817170442}, \"trim\": {\"H\": 188210567958, \"k\": 32, \"t\": 13, \"loss\": 469847387177, \"M\": 33139881599332817170442}, \"again\": {\"H\": 197259667840, \"k\": 32, \"t\": 14, \"loss\": 553018451215, \"M\": 33139380513582769248181}}, {\"q\": 694227045230, \"p\": 1100323833676, \"gcd\": 2, \"c\": 151104701395, \"gap\": {\"H\": 204434638714, \"k\": 31, \"t\": 14, \"loss\": 519619891121, \"M\": 15832148834345782660704}, \"rotation\": {\"H\": 207023147280, \"k\": 30, \"t\": 14, \"loss\": 610160152932, \"M\": 10254933748917915388845}, \"feedback\": {\"H\": 207039348436, \"k\": 30, \"t\": 14, \"loss\": 609447302037, \"M\": 10240175733814112569002}, \"trim\": {\"H\": 196805587484, \"k\": 31, \"t\": 13, \"loss\": 365505738737, \"M\": 10240175733814112569002}, \"again\": {\"H\": 207039369617, \"k\": 30, \"t\": 14, \"loss\": 609446370084, \"M\": 10240083365216964544081}}, {\"q\": 700813863900, \"p\": 1110763694267, \"gcd\": 1, \"c\": 253354001353, \"gap\": {\"H\": 209889276554, \"k\": 30, \"t\": 14, \"loss\": 576265926266, \"M\": 9442566958781387471541}, \"rotation\": {\"H\": 213014840436, \"k\": 30, \"t\": 14, \"loss\": 438741115423, \"M\": 6104379665568209170246}, \"feedback\": {\"H\": 213022094781, \"k\": 30, \"t\": 14, \"loss\": 438421924264, \"M\": 6093851425560408402973}, \"trim\": {\"H\": 202314484584, \"k\": 30, \"t\": 14, \"loss\": 909556772922, \"M\": 6093851425560408402973}, \"again\": {\"H\": 213022094932, \"k\": 30, \"t\": 14, \"loss\": 438421917612, \"M\": 6093826989814366150282}}, {\"q\": 707400682570, \"p\": 1121203554858, \"gcd\": 2, \"c\": 353699153876, \"gap\": {\"H\": 214492195191, \"k\": 30, \"t\": 14, \"loss\": 465952967577, \"M\": 6763691956397465909812}, \"rotation\": {\"H\": 216670049059, \"k\": 30, \"t\": 14, \"loss\": 370127397384, \"M\": 4366267955620751457464}, \"feedback\": {\"H\": 216671315610, \"k\": 30, \"t\": 14, \"loss\": 370071669179, \"M\": 4361062160287163026206}, \"trim\": {\"H\": 207364496220, \"k\": 30, \"t\": 14, \"loss\": 779571722315, \"M\": 4361062160287163026206}, \"again\": {\"H\": 216671315610, \"k\": 30, \"t\": 14, \"loss\": 370071669165, \"M\": 4361059132808881571667}}, {\"q\": 713987501240, \"p\": 1131643415449, \"gcd\": 1, \"c\": 452192858515, \"gap\": {\"H\": 217822286558, \"k\": 30, \"t\": 14, \"loss\": 411644408822, \"M\": 5290468606499298026864}, \"rotation\": {\"H\": 221040728571, \"k\": 29, \"t\": 14, \"loss\": 491073688826, \"M\": 3412766797822838097984}, \"feedback\": {\"H\": 221046678254, \"k\": 29, \"t\": 14, \"loss\": 490817852480, \"M\": 3406804835462837547443}, \"trim\": {\"H\": 210995382170, \"k\": 30, \"t\": 14, \"loss\": 712028201883, \"M\": 3406804835462837547443}, \"again\": {\"H\": 221046678826, \"k\": 29, \"t\": 14, \"loss\": 490817827873, \"M\": 3406793814047520242748}}, {\"q\": 759697658551, \"p\": 1204092300689, \"gcd\": 1, \"c\": 94510297414, \"gap\": {\"H\": 221629884019, \"k\": 31, \"t\": 14, \"loss\": 662422438885, \"M\": 25312713931681260908408}, \"rotation\": {\"H\": 224649872231, \"k\": 31, \"t\": 14, \"loss\": 526522969321, \"M\": 16413128687684648245364}, \"feedback\": {\"H\": 224656741739, \"k\": 31, \"t\": 14, \"loss\": 526213841479, \"M\": 16387972595380372129691}, \"trim\": {\"H\": 212756209877, \"k\": 31, \"t\": 13, \"loss\": 514796326583, \"M\": 16387972595380372129691}, \"again\": {\"H\": 224656742745, \"k\": 31, \"t\": 14, \"loss\": 526213796195, \"M\": 16387915373310217584594}}, {\"q\": 766284477221, \"p\": 1214532161280, \"gcd\": 1, \"c\": 188509988395, \"gap\": {\"H\": 228079659509, \"k\": 31, \"t\": 14, \"loss\": 464398003230, \"M\": 12690638530220453379569}, \"rotation\": {\"H\": 232052876909, \"k\": 30, \"t\": 14, \"loss\": 517656097123, \"M\": 8210044933081358561881}, \"feedback\": {\"H\": 232067258212, \"k\": 30, \"t\": 14, \"loss\": 517023319803, \"M\": 8193594558799915235599}, \"trim\": {\"H\": 220015903886, \"k\": 31, \"t\": 14, \"loss\": 827267006261, \"M\": 8193594558799915235599}, \"again\": {\"H\": 232067259769, \"k\": 30, \"t\": 14, \"loss\": 517023251281, \"M\": 8193535015665677264188}}, {\"q\": 772871295891, \"p\": 1224972021871, \"gcd\": 1, \"c\": 280907449035, \"gap\": {\"H\": 233718636406, \"k\": 30, \"t\": 14, \"loss\": 536578140645, \"M\": 8516371247082745076315}, \"rotation\": {\"H\": 236415809870, \"k\": 30, \"t\": 14, \"loss\": 417902508234, \"M\": 5499423208336048836436}, \"feedback\": {\"H\": 236418108953, \"k\": 30, \"t\": 14, \"loss\": 417801348551, \"M\": 5491993080364119437978}, \"trim\": {\"H\": 226114631609, \"k\": 30, \"t\": 14, \"loss\": 871154351688, \"M\": 5491993080364119437978}, \"again\": {\"H\": 236418109018, \"k\": 30, \"t\": 14, \"loss\": 417801345712, \"M\": 5491986746889044107280}}, {\"q\": 779458114561, \"p\": 1235411882462, \"gcd\": 1, \"c\": 371743298327, \"gap\": {\"H\": 237725036755, \"k\": 30, \"t\": 14, \"loss\": 452511986676, \"M\": 6435387356873883984992}, \"rotation\": {\"H\": 241070756257, \"k\": 29, \"t\": 15, \"loss\": 1084758443124, \"M\": 4151475510123685945064}, \"feedback\": {\"H\": 241114277997, \"k\": 29, \"t\": 15, \"loss\": 1082843486558, \"M\": 4144569750667020431675}, \"trim\": {\"H\": 230625475437, \"k\": 30, \"t\": 14, \"loss\": 764892684664, \"M\": 4144569750667020431675}, \"again\": {\"H\": 241114315860, \"k\": 29, \"t\": 15, \"loss\": 1082841820603, \"M\": 4144479919266810140603}}, {\"q\": 786044933231, \"p\": 1245851743053, \"gcd\": 1, \"c\": 461056793762, \"gap\": {\"H\": 240921540949, \"k\": 30, \"t\": 14, \"loss\": 404081263496, \"M\": 5188757989095069061428}, \"rotation\": {\"H\": 245614512915, \"k\": 29, \"t\": 15, \"loss\": 983635430213, \"M\": 3345313648633025779751}, \"feedback\": {\"H\": 245710215067, \"k\": 29, \"t\": 15, \"loss\": 979424535539, \"M\": 3337568959127462361880}, \"trim\": {\"H\": 234030582134, \"k\": 30, \"t\": 14, \"loss\": 707283451374, \"M\": 3337568959127462361880}, \"again\": {\"H\": 245710249725, \"k\": 29, \"t\": 15, \"loss\": 979423010568, \"M\": 3337411024356570053707}}, {\"q\": 825168271872, \"p\": 1307860767702, \"gcd\": 6, \"c\": 46896535239, \"gap\": {\"H\": 236511776615, \"k\": 32, \"t\": 14, \"loss\": 672814081920, \"M\": 51012555828807148352153}, \"rotation\": {\"H\": 239116016356, \"k\": 32, \"t\": 14, \"loss\": 553019053851, \"M\": 33142468804542820934089}, \"feedback\": {\"H\": 239117437170, \"k\": 32, \"t\": 14, \"loss\": 552953696425, \"M\": 33102219763920483397958}, \"trim\": {\"H\": 227942877536, \"k\": 32, \"t\": 13, \"loss\": 469758045225, \"M\": 33102219763920483397958}, \"again\": {\"H\": 239117437171, \"k\": 32, \"t\": 14, \"loss\": 552953696369, \"M\": 33102197804958909135627}}, {\"q\": 831755090542, \"p\": 1318300628293, \"gcd\": 1, \"c\": 133874214248, \"gap\": {\"H\": 246581797670, \"k\": 31, \"t\": 14, \"loss\": 548390372444, \"M\": 17869849959472235718417}, \"rotation\": {\"H\": 249431240178, \"k\": 30, \"t\": 14, \"loss\": 669596699797, \"M\": 11565958298630935348975}, \"feedback\": {\"H\": 249444231933, \"k\": 30, \"t\": 14, \"loss\": 669025062543, \"M\": 11550653580131129824493}, \"trim\": {\"H\": 238027019194, \"k\": 31, \"t\": 14, \"loss\": 933355403886, \"M\": 11550653580131129824493}, \"again\": {\"H\": 249444294155, \"k\": 30, \"t\": 14, \"loss\": 669022324797, \"M\": 11550583799760922249516}}, {\"q\": 838341909212, \"p\": 1328740488884, \"gcd\": 4, \"c\": 219485133004, \"gap\": {\"H\": 252220343876, \"k\": 30, \"t\": 14, \"loss\": 639091598458, \"M\": 10899654520152874905268}, \"rotation\": {\"H\": 255885409069, \"k\": 30, \"t\": 14, \"loss\": 477828729975, \"M\": 7042636884746316118511}, \"feedback\": {\"H\": 255910831221, \"k\": 30, \"t\": 14, \"loss\": 476710155285, \"M\": 7030724100726283494207}, \"trim\": {\"H\": 244411488738, \"k\": 30, \"t\": 14, \"loss\": 982681224536, \"M\": 7030724100726283494207}, \"again\": {\"H\": 255910832943, \"k\": 30, \"t\": 14, \"loss\": 476710079516, \"M\": 7030641469561446683508}}, {\"q\": 844928727882, \"p\": 1339180349475, \"gcd\": 3, \"c\": 303761256104, \"gap\": {\"H\": 257281517128, \"k\": 30, \"t\": 14, \"loss\": 508615436749, \"M\": 7875632833300109620127}, \"rotation\": {\"H\": 260482190312, \"k\": 29, \"t\": 15, \"loss\": 1212714544510, \"M\": 5081537767002541224836}, \"feedback\": {\"H\": 260501799702, \"k\": 29, \"t\": 15, \"loss\": 1211851731374, \"M\": 5074079348918047482655}, \"trim\": {\"H\": 249768110795, \"k\": 30, \"t\": 14, \"loss\": 839205315377, \"M\": 5074079348918047482655}, \"again\": {\"H\": 260501803450, \"k\": 29, \"t\": 15, \"loss\": 1211851566467, \"M\": 5074033653834359147312}}, {\"q\": 851515546552, \"p\": 1349620210066, \"gcd\": 2, \"c\": 386733559107, \"gap\": {\"H\": 260895041691, \"k\": 30, \"t\": 14, \"loss\": 441835817336, \"M\": 6185943954749249135276}, \"rotation\": {\"H\": 266064749427, \"k\": 29, \"t\": 15, \"loss\": 1065884223533, \"M\": 3988391922739853426252}, \"feedback\": {\"H\": 266078010219, \"k\": 29, \"t\": 15, \"loss\": 1065300748666, \"M\": 3979002921433059107223}, \"trim\": {\"H\": 253762273275, \"k\": 30, \"t\": 14, \"loss\": 755677627645, \"M\": 3979002921433059107223}, \"again\": {\"H\": 266078011800, \"k\": 29, \"t\": 15, \"loss\": 1065300679101, \"M\": 3978978837751780547678}}, {\"q\": 858102365222, \"p\": 1360060070657, \"gcd\": 1, \"c\": 468432066496, \"gap\": {\"H\": 264918363379, \"k\": 29, \"t\": 15, \"loss\": 1215127489671, \"M\": 5107063100847218455341}, \"rotation\": {\"H\": 270435198146, \"k\": 29, \"t\": 15, \"loss\": 972386759942, \"M\": 3289799182307016199735}, \"feedback\": {\"H\": 270459755127, \"k\": 29, \"t\": 15, \"loss\": 971306252766, \"M\": 3281590714292618045054}, \"trim\": {\"H\": 257064372665, \"k\": 30, \"t\": 14, \"loss\": 702600715886, \"M\": 3281590714292618045054}, \"again\": {\"H\": 270459762682, \"k\": 29, \"t\": 15, \"loss\": 971305920329, \"M\": 3281554176096064752631}}, {\"q\": 890638885193, \"p\": 1411629234715, \"gcd\": 1, \"c\": 6282921527, \"gap\": {\"H\": 239736772523, \"k\": 34, \"t\": 14, \"loss\": 961579311598, \"M\": 380764284831658724601025}, \"rotation\": {\"H\": 242754889028, \"k\": 34, \"t\": 14, \"loss\": 816709719369, \"M\": 249040600213663343456288}, \"feedback\": {\"H\": 242767386762, \"k\": 34, \"t\": 14, \"loss\": 816109828139, \"M\": 248718025320608925973212}, \"trim\": {\"H\": 233363687867, \"k\": 34, \"t\": 13, \"loss\": 610212177781, \"M\": 248718025320608925973212}, \"again\": {\"H\": 242767387393, \"k\": 34, \"t\": 14, \"loss\": 816109797871, \"M\": 248716689568592132122761}}, {\"q\": 897225703863, \"p\": 1422069095306, \"gcd\": 1, \"c\": 87211991521, \"gap\": {\"H\": 263647546257, \"k\": 31, \"t\": 14, \"loss\": 697020272560, \"M\": 27430999800811692905641}, \"rotation\": {\"H\": 266995362598, \"k\": 31, \"t\": 14, \"loss\": 546368537172, \"M\": 17772164041688205631852}, \"feedback\": {\"H\": 266998636662, \"k\": 31, \"t\": 14, \"loss\": 546221204329, \"M\": 17746575734033917920103}, \"trim\": {\"H\": 254145809241, \"k\": 31, \"t\": 14, \"loss\": 1124598438256, \"M\": 17746575734033917920103}, \"again\": {\"H\": 266998636736, \"k\": 31, \"t\": 14, \"loss\": 546221200972, \"M\": 17746550709436276221740}}, {\"q\": 903812522533, \"p\": 1432508955897, \"gcd\": 1, \"c\": 166961469297, \"gap\": {\"H\": 270250383943, \"k\": 31, \"t\": 14, \"loss\": 492108038067, \"M\": 14328528205482536416879}, \"rotation\": {\"H\": 274700338811, \"k\": 30, \"t\": 14, \"loss\": 566560407795, \"M\": 9264756304323999876318}, \"feedback\": {\"H\": 274783614925, \"k\": 30, \"t\": 14, \"loss\": 562896258780, \"M\": 9247119542758513195232}, \"trim\": {\"H\": 262093538033, \"k\": 31, \"t\": 14, \"loss\": 859166104009, \"M\": 9247119542758513195232}, \"again\": {\"H\": 274784888931, \"k\": 30, \"t\": 14, \"loss\": 562840202512, \"M\": 9246789489755665911676}}, {\"q\": 910399341203, \"p\": 1442948816488, \"gcd\": 1, \"c\": 245556958213, \"gap\": {\"H\": 276290440893, \"k\": 30, \"t\": 14, \"loss\": 588811377560, \"M\": 9742391905601137701203}, \"rotation\": {\"H\": 279812287341, \"k\": 30, \"t\": 15, \"loss\": 1064437187700, \"M\": 6288493091085051274116}, \"feedback\": {\"H\": 279818413134, \"k\": 30, \"t\": 15, \"loss\": 1064161527028, \"M\": 6279071069677822839860}, \"trim\": {\"H\": 268576693537, \"k\": 30, \"t\": 14, \"loss\": 928216261238, \"M\": 6279071069677822839860}, \"again\": {\"H\": 279818413344, \"k\": 30, \"t\": 15, \"loss\": 1064161517577, \"M\": 6279054681299273563003}}, {\"q\": 916986159873, \"p\": 1453388677079, \"gcd\": 1, \"c\": 323023325978, \"gap\": {\"H\": 280828460474, \"k\": 30, \"t\": 15, \"loss\": 1117511676787, \"M\": 7406004240755920764089}, \"rotation\": {\"H\": 285983624746, \"k\": 29, \"t\": 15, \"loss\": 1171512909303, \"M\": 4775281221653388683711}, \"feedback\": {\"H\": 285997410076, \"k\": 29, \"t\": 15, \"loss\": 1170906354755, \"M\": 4764872349052325349157}, \"trim\": {\"H\": 273231217918, \"k\": 30, \"t\": 14, \"loss\": 815632649850, \"M\": 4764872349052325349157}, \"again\": {\"H\": 285997411909, \"k\": 29, \"t\": 15, \"loss\": 1170906274109, \"M\": 4764844514877474127962}}, {\"q\": 923572978543, \"p\": 1463828537670, \"gcd\": 1, \"c\": 399384730888, \"gap\": {\"H\": 284622793205, \"k\": 29, \"t\": 15, \"loss\": 1330191777153, \"M\": 5989993950781414517825}, \"rotation\": {\"H\": 291036412683, \"k\": 29, \"t\": 15, \"loss\": 1047992520112, \"M\": 3859377440304223627385}, \"feedback\": {\"H\": 291059165799, \"k\": 29, \"t\": 15, \"loss\": 1046991382999, \"M\": 3848978277821027071434}, \"trim\": {\"H\": 276928152346, \"k\": 30, \"t\": 14, \"loss\": 745182996386, \"M\": 3848978277821027071434}, \"again\": {\"H\": 291059173141, \"k\": 29, \"t\": 15, \"loss\": 1046991059958, \"M\": 3848941385493520793505}}, {\"q\": 930159797213, \"p\": 1474268398261, \"gcd\": 1, \"c\": 474664646943, \"gap\": {\"H\": 289619882695, \"k\": 29, \"t\": 15, \"loss\": 1209122119657, \"M\": 5040004848611723570000}, \"rotation\": {\"H\": 295139291372, \"k\": 29, \"t\": 15, \"loss\": 966268137860, \"M\": 3243276222454955795002}, \"feedback\": {\"H\": 295155852917, \"k\": 29, \"t\": 15, \"loss\": 965539429860, \"M\": 3235799591402716410585}, \"trim\": {\"H\": 280271112828, \"k\": 29, \"t\": 14, \"loss\": 970579309384, \"M\": 3235799591402716410585}, \"again\": {\"H\": 295155853819, \"k\": 29, \"t\": 15, \"loss\": 965539390189, \"M\": 3235777157013660196852}}, {\"q\": 962696317184, \"p\": 1525837562319, \"gcd\": 7, \"c\": 46896535239, \"gap\": {\"H\": 278368138232, \"k\": 32, \"t\": 14, \"loss\": 672814081920, \"M\": 51012555828807148352153}, \"rotation\": {\"H\": 281667499850, \"k\": 31, \"t\": 14, \"loss\": 802710947360, \"M\": 33110175404545406052886}, \"feedback\": {\"H\": 281672876498, \"k\": 31, \"t\": 14, \"loss\": 802468998180, \"M\": 33066467730138285713910}, \"trim\": {\"H\": 267978902979, \"k\": 32, \"t\": 14, \"loss\": 1150718903579, \"M\": 33066467730138285713910}, \"again\": {\"H\": 281672876547, \"k\": 31, \"t\": 14, \"loss\": 802468995996, \"M\": 33066396504002022376086}}, {\"q\": 969283135854, \"p\": 1536277422910, \"gcd\": 2, \"c\": 121533268927, \"gap\": {\"H\": 288746869677, \"k\": 31, \"t\": 14, \"loss\": 576354766512, \"M\": 19684421748631377519614}, \"rotation\": {\"H\": 291978552817, \"k\": 30, \"t\": 14, \"loss\": 722907578032, \"M\": 12733334030808070961460}, \"feedback\": {\"H\": 291989426772, \"k\": 30, \"t\": 14, \"loss\": 722429124007, \"M\": 12716926592276280781602}, \"trim\": {\"H\": 279993866749, \"k\": 31, \"t\": 14, \"loss\": 970239898265, \"M\": 12716926592276280781602}, \"again\": {\"H\": 291989450993, \"k\": 30, \"t\": 14, \"loss\": 722428058283, \"M\": 12716871384590214148075}}, {\"q\": 975869954524, \"p\": 1546717283501, \"gcd\": 1, \"c\": 195162453139, \"gap\": {\"H\": 294775244167, \"k\": 30, \"t\": 15, \"loss\": 1373163330359, \"M\": 12258055192356393688614}, \"rotation\": {\"H\": 299974316567, \"k\": 30, \"t\": 15, \"loss\": 1139205072367, \"M\": 7916644105589624374627}, \"feedback\": {\"H\": 299993296811, \"k\": 30, \"t\": 15, \"loss\": 1138350961376, \"M\": 7900317515111863778529}, \"trim\": {\"H\": 286790848365, \"k\": 30, \"t\": 14, \"loss\": 1043382035286, \"M\": 7900317515111863778529}, \"again\": {\"H\": 299993297961, \"k\": 30, \"t\": 15, \"loss\": 1138350909646, \"M\": 7900257911658186931735}}, {\"q\": 982456773194, \"p\": 1557157144092, \"gcd\": 2, \"c\": 267804353028, \"gap\": {\"H\": 300913893048, \"k\": 30, \"t\": 15, \"loss\": 1195726410788, \"M\": 8933059134433646660140}, \"rotation\": {\"H\": 305329601504, \"k\": 29, \"t\": 15, \"loss\": 1302349131772, \"M\": 5759824016580303402483}, \"feedback\": {\"H\": 305343205578, \"k\": 29, \"t\": 15, \"loss\": 1301750552508, \"M\": 5749786479603071538656}, \"trim\": {\"H\": 292362094094, \"k\": 30, \"t\": 14, \"loss\": 890462684597, \"M\": 5749786479603071538656}, \"again\": {\"H\": 305343407501, \"k\": 29, \"t\": 15, \"loss\": 1301741667888, \"M\": 5749755555596838641972}}, {\"q\": 989043591864, \"p\": 1567597004683, \"gcd\": 1, \"c\": 339478693900, \"gap\": {\"H\": 305218069575, \"k\": 30, \"t\": 15, \"loss\": 1100840747093, \"M\": 7047016985284296326755}, \"rotation\": {\"H\": 311429726334, \"k\": 29, \"t\": 15, \"loss\": 1132745919293, \"M\": 4539675642397002666170}, \"feedback\": {\"H\": 311445629045, \"k\": 29, \"t\": 15, \"loss\": 1132046199998, \"M\": 4528611000998100562031}, \"trim\": {\"H\": 296691802139, \"k\": 30, \"t\": 14, \"loss\": 792170992015, \"M\": 4528611000998100562031}, \"again\": {\"H\": 311445655659, \"k\": 29, \"t\": 15, \"loss\": 1132045028964, \"M\": 4528582673966953769736}}, {\"q\": 995630410534, \"p\": 1578036865274, \"gcd\": 2, \"c\": 410204679074, \"gap\": {\"H\": 309690242294, \"k\": 29, \"t\": 15, \"loss\": 1308085497104, \"M\": 5831996181652627704695}, \"rotation\": {\"H\": 315895549963, \"k\": 29, \"t\": 15, \"loss\": 1035051959680, \"M\": 3753389052669890045528}, \"feedback\": {\"H\": 315906163564, \"k\": 29, \"t\": 15, \"loss\": 1034584961217, \"M\": 3744302013380838535976}, \"trim\": {\"H\": 300009500959, \"k\": 30, \"t\": 14, \"loss\": 738407705291, \"M\": 3744302013380838535976}, \"again\": {\"H\": 315906165033, \"k\": 29, \"t\": 15, \"loss\": 1034584896592, \"M\": 3744286470846216580812}}], \"refine\": [{\"H\": 35104129791, \"k\": 33, \"t\": 12, \"loss\": 70650703178, \"partial\": [0, 1993076, 14849754, 60727065, 182661875, 443469475, 938141973, 1783216724, 3123321003, 5267913978, 8587022172, 15940441956, 34306944127], \"M\": 33238515844949886439063, \"q\": 137528045312, \"p\": 217976794617}, {\"H\": 58536697782, \"k\": 31, \"t\": 13, \"loss\": 148996502551, \"partial\": [0, 3790050, 26714853, 104342295, 299611073, 699212342, 1433096872, 2613009746, 4428763456, 7096964849, 11047380440, 17729173674, 30685463088, 72828979813], \"M\": 7023003224154295211688, \"q\": 209585477303, \"p\": 332185122221}, {\"H\": 74058402785, \"k\": 32, \"t\": 13, \"loss\": 243101052817, \"partial\": [0, 5941050, 43041883, 172696987, 503531029, 1211910514, 2499299511, 4664669641, 8022867724, 12930078043, 20270607712, 30887491742, 53698296838, 108190620143], \"M\": 33026538019251367042444, \"q\": 275056090624, \"p\": 435953589234}, {\"H\": 80506470787, \"k\": 30, \"t\": 14, \"loss\": 400716015515, \"partial\": [0, 8190307, 56232709, 213803361, 598129782, 1378378991, 2740145012, 4968059956, 8219567432, 12889034833, 19357592595, 28639336681, 46140024035, 79483379787, 196024140034], \"M\": 5058922368263694898225, \"q\": 281642909294, \"p\": 446393449825}, {\"H\": 98600974096, \"k\": 31, \"t\": 14, \"loss\": 422545482317, \"partial\": [0, 5492753, 38716538, 151216801, 434191227, 1013270337, 2076466126, 3784679860, 6409672872, 10222584569, 15643455262, 23951725343, 40458043047, 82601559772, 235754407810], \"M\": 10178145545911047555863, \"q\": 347113522615, \"p\": 550161916838}, {\"H\": 104146340767, \"k\": 30, \"t\": 14, \"loss\": 369365784248, \"partial\": [0, 7005105, 48095466, 182865468, 511585075, 1178943462, 2343835792, 4250215237, 7034344927, 11034340413, 16638914065, 24645123917, 40381641502, 72284056786, 188824817033], \"M\": 4326851936150724036238, \"q\": 353700341285, \"p\": 560601777429}, {\"H\": 113797532576, \"k\": 32, \"t\": 13, \"loss\": 242704801253, \"partial\": [0, 5922454, 42907226, 172156580, 501959237, 1208138083, 2491423204, 4649086844, 7995579171, 12882338275, 20197676148, 30814560178, 53625365274, 108117688579], \"M\": 32923155460752328067514, \"q\": 412584135936, \"p\": 653930383851}, {\"H\": 122638717319, \"k\": 30, \"t\": 14, \"loss\": 472289802460, \"partial\": [0, 11300025, 77583236, 294981029, 825231746, 1901678277, 3780319491, 6852842113, 11328618326, 17718106838, 26515845287, 38773553592, 58338373177, 94665304538, 211206064785], \"M\": 6979712712379231816991, \"q\": 419170954606, \"p\": 664370244442}, {\"H\": 127393456648, \"k\": 30, \"t\": 14, \"loss\": 355296733359, \"partial\": [0, 6392139, 43887004, 166864946, 466824690, 1075833724, 2139038494, 3878127140, 6419033196, 10073508692, 15229054595, 22619019027, 37611186299, 69513601583, 186054361830], \"M\": 3948241240584544072535, \"q\": 425757773276, \"p\": 674810105033}, {\"H\": 140508661117, \"k\": 31, \"t\": 14, \"loss\": 462092200754, \"partial\": [0, 6810469, 48004602, 187493220, 538354766, 1256324201, 2574184372, 4690425947, 7935134882, 12644302366, 19317681580, 29481999852, 48657201003, 90800717728, 243953565766], \"M\": 12619895641488476072561, \"q\": 484641567927, \"p\": 768138711455}, {\"H\": 146606334746, \"k\": 30, \"t\": 14, \"loss\": 426518683539, \"partial\": [0, 9234080, 63399044, 241051970, 674368476, 1554083049, 3089659826, 5601283455, 9263323169, 14507421716, 21767096274, 32060275820, 50561169593, 85292778410, 201833538657], \"M\": 5703631628110374062248, \"q\": 491228386597, \"p\": 778578572046}, {\"H\": 150494696621, \"k\": 30, \"t\": 14, \"loss\": 347646222457, \"partial\": [0, 6017295, 41313405, 157080011, 439458898, 1012769817, 2013669670, 3652230345, 6048416536, 9513192238, 14441316237, 21529167126, 36148666688, 68051081972, 184591842219], \"M\": 3716709969340463757825, \"q\": 497815205267, \"p\": 789018432637}, {\"H\": 155462669997, \"k\": 32, \"t\": 14, \"loss\": 550287717649, \"partial\": [0, 5903710, 42771413, 171611242, 500364605, 1204283844, 2483409910, 4633524343, 7968739235, 12838667597, 20108605998, 30551469294, 53085449140, 107577772445, 309115144873], \"M\": 32818973365894422009415, \"q\": 550112181248, \"p\": 871907178468}, {\"H\": 164853979499, \"k\": 30, \"t\": 14, \"loss\": 540210900927, \"partial\": [0, 13999376, 96116238, 365444679, 1022356761, 2355970564, 4683352398, 8488611420, 14030455990, 21939605550, 32733844027, 47296748197, 69193833630, 110724900925, 227265661172], \"M\": 8647029622449502290339, \"q\": 556698999918, \"p\": 882347039059}, {\"H\": 170135461504, \"k\": 30, \"t\": 14, \"loss\": 400041154084, \"partial\": [0, 8126784, 55796601, 212146426, 593501828, 1367719474, 2719038656, 4930352189, 8159591913, 12799263541, 19267821303, 28549565389, 46050252743, 79393608495, 195934368742], \"M\": 5019683697821743426193, \"q\": 563285818588, \"p\": 892786899650}, {\"H\": 173707662109, \"k\": 29, \"t\": 14, \"loss\": 508787450963, \"partial\": [0, 17291894, 115065984, 428484597, 1168580582, 2626409667, 5166955041, 9096583676, 14973685775, 22900045544, 33634598087, 48105157156, 67927820902, 107995661604, 194631110454], \"M\": 3560242627712424156604, \"q\": 569872637258, \"p\": 903226760241}, {\"H\": 182578685913, \"k\": 31, \"t\": 14, \"loss\": 494333719263, \"partial\": [0, 7867182, 55452961, 216583525, 621875950, 1451192905, 2973268583, 5416958419, 9163360608, 14565917789, 22095755398, 33594224392, 54849029075, 98084692219, 251237540257], \"M\": 14578010806963161138562, \"q\": 622169613239, \"p\": 986115506072}, {\"H\": 189339522929, \"k\": 30, \"t\": 14, \"loss\": 471651037882, \"partial\": [0, 11253070, 77260866, 293755182, 821804253, 1893793103, 3764562655, 6823362800, 11283978884, 17658692155, 26420531994, 38678240299, 58243059884, 94569991245, 211110751492], \"M\": 6950710067518610112784, \"q\": 628756431909, \"p\": 996555366663}, {\"H\": 193564034461, \"k\": 30, \"t\": 14, \"loss\": 377987991853, \"partial\": [0, 7436106, 51054605, 194116562, 543069980, 1251518309, 2488041107, 4511894124, 7463332418, 11689129548, 17551974806, 25894931629, 41998633948, 73901049232, 190441809479], \"M\": 4593069957373155971049, \"q\": 635343250579, \"p\": 1006995227254}, {\"H\": 197511240296, \"k\": 29, \"t\": 14, \"loss\": 494037636773, \"partial\": [0, 16735835, 111365775, 414705870, 1131003301, 2541938055, 5000627332, 8803178911, 14492645386, 22165610686, 32522868496, 46338822658, 65500766478, 104180959570, 190816408420], \"M\": 3445755679327358885394, \"q\": 641930069249, \"p\": 1017435087845}, {\"H\": 197325934624, \"k\": 32, \"t\": 14, \"loss\": 549970179140, \"partial\": [0, 5891361, 42681952, 171252906, 499323858, 1201802322, 2478407041, 4625410209, 7953097685, 12807637401, 20057852529, 30500715825, 53034695671, 107527018976, 309064391404], \"M\": 32750306231189518869819, \"q\": 687640226560, \"p\": 1089883973085}, {\"H\": 207112841953, \"k\": 30, \"t\": 14, \"loss\": 606213587311, \"partial\": [0, 16366628, 112369219, 427239554, 1195226250, 2754271889, 5474752258, 9921472703, 16392711189, 25614072993, 38191624164, 55110364656, 79988405975, 127236974793, 243777735040], \"M\": 10109218233729819909719, \"q\": 694227045230, \"p\": 1100323833676}, {\"H\": 213061253697, \"k\": 30, \"t\": 14, \"loss\": 436698931940, \"partial\": [0, 9734344, 66833676, 254110039, 710893460, 1638234128, 3256780643, 5903928120, 9763365377, 15292843491, 22946129761, 33697420367, 52384893551, 87116502368, 203657262615], \"M\": 6012635498386489469321, \"q\": 700813863900, \"p\": 1110763694267}, {\"H\": 216698681043, \"k\": 30, \"t\": 14, \"loss\": 368867590111, \"partial\": [0, 6964823, 47818818, 181814173, 508649523, 1172187372, 2330437598, 4226608961, 6998123343, 10976147707, 16567770963, 24573980815, 40310498400, 72212913684, 188753673931], \"M\": 4301974545277523771907, \"q\": 707400682570, \"p\": 1121203554858}, {\"H\": 221116994970, \"k\": 29, \"t\": 14, \"loss\": 487794233655, \"partial\": [0, 16317087, 108579221, 404328953, 1102697742, 2478323894, 4875553495, 8582925748, 14129045623, 21620574547, 31793837705, 45427857544, 64419452354, 103099645446, 189735094296], \"M\": 3359539360036518592960, \"q\": 713987501240, \"p\": 1131643415449}, {\"H\": 224712294395, \"k\": 31, \"t\": 14, \"loss\": 523713971940, \"partial\": [0, 8732964, 61555479, 240417806, 690309033, 1610898609, 3300570315, 6011977626, 10169704116, 16173135191, 24516099765, 36985622174, 60008781472, 105391659676, 258544507714], \"M\": 16182318654611834837987, \"q\": 759697658551, \"p\": 1204092300689}, {\"H\": 232144403831, \"k\": 30, \"t\": 14, \"loss\": 513628912530, \"partial\": [0, 13089858, 89871722, 341702970, 955937115, 2202910375, 4379310697, 7937620910, 13119551430, 20511502894, 30608348371, 44335501443, 65113777852, 103739513323, 220280273570], \"M\": 8085244180051562427882, \"q\": 766284477221, \"p\": 1214532161280}, {\"H\": 236479784421, \"k\": 30, \"t\": 14, \"loss\": 415087627986, \"partial\": [0, 8771308, 60221709, 228970826, 640568653, 1476199156, 2934762215, 5320329399, 8799603820, 13792048762, 20683425383, 30439321774, 48695691570, 82733476582, 199274236829], \"M\": 5417790998448390637748, \"q\": 772871295891, \"p\": 1224972021871}, {\"H\": 241295711659, \"k\": 29, \"t\": 15, \"loss\": 1074860405427, \"partial\": [0, 19850794, 132093682, 491892072, 1341501533, 3015028040, 5931218667, 10441497180, 17186507577, 26274697377, 38548797604, 54841336875, 76960409564, 119811944659, 206447393509, 513416236294], \"M\": 4087098584449906182141, \"q\": 779458114561, \"p\": 1235411882462}, {\"H\": 245869732322, \"k\": 29, \"t\": 15, \"loss\": 972405776320, \"partial\": [0, 15979969, 106335943, 395975369, 1079920681, 2427134970, 4774986401, 8406306337, 13837183332, 21161137153, 31104040485, 44464849363, 63129545529, 100420880101, 187056328951, 494025171736], \"M\": 3290129750126744360411, \"q\": 786044933231, \"p\": 1245851743053}, {\"H\": 239184738505, \"k\": 32, \"t\": 14, \"loss\": 549857834996, \"partial\": [0, 5883193, 42622752, 171014745, 498626956, 1200169895, 2475141108, 4619472757, 7943400866, 12792502554, 20042717682, 30485580978, 53019560824, 107511884129, 309049256557], \"M\": 32704897997646536454958, \"q\": 825168271872, \"p\": 1307860767702}, {\"H\": 249560033601, \"k\": 30, \"t\": 14, \"loss\": 663929789144, \"partial\": [0, 18458246, 126729750, 481839600, 1347969733, 3106264347, 6174418611, 11190150356, 18487441126, 28871485355, 42985973485, 61911750974, 89741555526, 141472495894, 258013256141], \"M\": 11401155607712478717743, \"q\": 831755090542, \"p\": 1318300628293}, {\"H\": 256051784249, \"k\": 30, \"t\": 14, \"loss\": 470508222033, \"partial\": [0, 11229405, 77098360, 293137124, 820073811, 1889818035, 3756757841, 6809503056, 11257644591, 17602314491, 26305285603, 38449069498, 58013889083, 94340820444, 210881580691], \"M\": 6936092063105762523405, \"q\": 838341909212, \"p\": 1328740488884}, {\"H\": 260703230221, \"k\": 29, \"t\": 15, \"loss\": 1202988788519, \"partial\": [0, 24305544, 161736929, 602277309, 1642546799, 3691579976, 7262079130, 12782916073, 21033616584, 32141690845, 47112160932, 66830050059, 93747954921, 142641706567, 233172662033, 540141504818], \"M\": 5004291502084049626036, \"q\": 844928727882, \"p\": 1339180349475}, {\"H\": 266271976447, \"k\": 29, \"t\": 15, \"loss\": 1056766234636, \"partial\": [0, 19052099, 126778942, 472100796, 1287524329, 2893732933, 5692555380, 10020670747, 16494074892, 25227857940, 37044423397, 52820203672, 74359323809, 116689398405, 203324847255, 510293690040], \"M\": 3922653952379288954905, \"q\": 851515546552, \"p\": 1349620210066}, {\"H\": 270593037952, \"k\": 29, \"t\": 15, \"loss\": 965441808482, \"partial\": [0, 15708380, 104528749, 389245541, 1061558933, 2385837358, 4693518908, 8262966696, 13603000061, 20823039036, 30610244301, 43626109426, 61938076723, 99229411295, 185864860145, 492833702930], \"M\": 3234212715127253691956, \"q\": 858102365222, \"p\": 1360060070657}, {\"H\": 242787846264, \"k\": 34, \"t\": 14, \"loss\": 815127772054, \"partial\": [0, 4918986, 37529955, 158184550, 481211772, 1198767570, 2578675234, 4954934985, 8859027908, 14664866491, 23524058186, 37465917900, 67074548055, 157676459528, 496448670934], \"M\": 246103599604829778037480, \"q\": 890638885193, \"p\": 1411629234715}, {\"H\": 267071664284, \"k\": 31, \"t\": 14, \"loss\": 542934961302, \"partial\": [0, 9455304, 66646985, 260303829, 747405962, 1744056848, 3573195787, 6509686258, 11009554693, 17490574365, 26469650456, 39805982161, 63073665436, 109510967590, 262663815628], \"M\": 17520830746034773951985, \"q\": 897225703863, \"p\": 1422069095306}, {\"H\": 274863618067, \"k\": 30, \"t\": 14, \"loss\": 559376120543, \"partial\": [0, 14770813, 101412707, 385582132, 1078689714, 2485733830, 4941069690, 8956132578, 14803164626, 23140653634, 34481077517, 49684459845, 72272811948, 115244900631, 231785660878], \"M\": 9123526800720081705311, \"q\": 903812522533, \"p\": 1432508955897}, {\"H\": 279991212707, \"k\": 30, \"t\": 15, \"loss\": 1056385546237, \"partial\": [0, 10026899, 68842259, 261746021, 732252260, 1687451480, 3354663708, 6081813189, 10057513598, 15735517029, 23596613582, 34581482275, 53268955459, 88000564276, 204541324523, 614406779679], \"M\": 6193334393322252728155, \"q\": 910399341203, \"p\": 1442948816488}, {\"H\": 286199731852, \"k\": 29, \"t\": 15, \"loss\": 1162004196641, \"partial\": [0, 22816314, 151827191, 565375660, 1541900974, 3465366359, 6816905897, 11999191900, 19746141539, 30190853904, 44300707055, 62996970914, 88626989062, 135814456233, 224397925427, 531366768212], \"M\": 4697673324308933374517, \"q\": 916986159873, \"p\": 1453388677079}, {\"H\": 291181839945, \"k\": 29, \"t\": 15, \"loss\": 1041593720581, \"partial\": [0, 18424467, 122602425, 456548322, 1245110988, 2798388577, 5505039697, 9690825151, 15951438194, 24396121894, 35836737746, 51119532624, 72196841930, 114005456027, 200640904877, 507609747662], \"M\": 3793429523330925595834, \"q\": 923572978543, \"p\": 1463828537670}, {\"H\": 295260538381, \"k\": 29, \"t\": 15, \"loss\": 960933269460, \"partial\": [0, 15485869, 103048130, 383732632, 1046528514, 2352069967, 4627210751, 8146160856, 13412527467, 20531370168, 30215136876, 43231002001, 61542969298, 98362095482, 184997544332, 491966387117], \"M\": 3188398374215686217909, \"q\": 930159797213, \"p\": 1474268398261}, {\"H\": 281887984126, \"k\": 31, \"t\": 14, \"loss\": 792789154927, \"partial\": [0, 17625887, 124238088, 485235489, 1393223191, 3250980028, 6660063914, 12128083233, 20492538012, 32470450723, 48804396674, 71928636871, 103401837411, 169239498684, 322392346722], \"M\": 32661089922927979549852, \"q\": 962696317184, \"p\": 1525837562319}, {\"H\": 292161143388, \"k\": 30, \"t\": 14, \"loss\": 714873592902, \"partial\": [0, 20319403, 139507880, 530423525, 1483888426, 3419435272, 6796819804, 12317451659, 20350241053, 31786850046, 47335448589, 68236532841, 98690914415, 153612499871, 270153260118], \"M\": 12550740713210507432248, \"q\": 969283135854, \"p\": 1536277422910}, {\"H\": 300165987680, \"k\": 30, \"t\": 15, \"loss\": 1130579872283, \"partial\": [0, 12615690, 86616262, 329325120, 921311010, 2123113001, 4220577661, 7650598022, 12645552587, 19770089625, 29560276240, 42986753197, 63407887495, 101306060241, 217846820488, 627712275644], \"M\": 7792364318489098894001, \"q\": 975869954524, \"p\": 1546717283501}, {\"H\": 305521837229, \"k\": 29, \"t\": 15, \"loss\": 1293890759834, \"partial\": [0, 27535545, 183230372, 682314116, 1860815252, 4182103887, 8226808886, 14480383817, 23825064540, 36407917752, 53338316226, 75586402359, 105768794347, 157940609056, 252205810447, 559174653232], \"M\": 5669321555922595417332, \"q\": 982456773194, \"p\": 1557157144092}, {\"H\": 311559841216, \"k\": 29, \"t\": 15, \"loss\": 1127020864465, \"partial\": [0, 21678380, 144254958, 537177118, 1464993549, 3292518561, 6476869756, 11400884305, 18764125035, 28694882367, 42115921684, 59940952254, 84400511902, 129842118037, 216477566887, 523446409672], \"M\": 4463381922882990683163, \"q\": 989043591864, \"p\": 1567597004683}, {\"H\": 316083861386, \"k\": 29, \"t\": 15, \"loss\": 1026766257052, \"partial\": [0, 17919547, 119242573, 444037143, 1210990442, 2721707804, 5354220274, 9425841338, 15514533255, 23723063631, 34855782283, 49779721220, 70268615884, 111030280391, 197665729241, 504634572026], \"M\": 3689471418021006263175, \"q\": 995630410534, \"p\": 1578036865274}], \"extra\": {\"universal\": {\"Q\": 137528045312, \"M\": 380764284831658724601025, \"k\": 36, \"t\": 12, \"loss\": 85684254473, \"H\": 32596922694, \"ratio_floor\": 237020184640}, \"target\": [{\"H\": 295260538381, \"k\": 29, \"t\": 15, \"loss\": 960933269460, \"partial\": [0, 15485869, 103048130, 383732632, 1046528514, 2352069967, 4627210751, 8146160856, 13412527467, 20531370168, 30215136876, 43231002001, 61542969298, 98362095482, 184997544332, 491966387117], \"M\": 3188398374215686217909, \"d\": 0, \"q\": 930159797213}, {\"H\": 316786148879, \"k\": 28, \"t\": 16, \"loss\": 943966204766, \"partial\": [0, 46457561, 227636108, 680441123, 1599469885, 3176181668, 5663961193, 9289848917, 14175727593, 20730387383, 28774896863, 38988101905, 51797851202, 68847687904, 101386515252, 174810152298, 423770887911], \"M\": 3188398374215686217909, \"d\": 1, \"q\": 930159797213}, {\"H\": 316837694390, \"k\": 28, \"t\": 16, \"loss\": 941698202291, \"partial\": [0, 46457561, 227636108, 680441123, 1599469885, 3176181668, 5663961193, 9289848917, 14175425352, 20728766462, 28769588372, 38974345462, 51767016572, 68783139376, 101233777813, 174388433236, 422193713191], \"M\": 3188398374215686217909, \"d\": 2, \"q\": 930159797213}, {\"H\": 321736275457, \"k\": 28, \"t\": 16, \"loss\": 726160635325, \"partial\": [0, 46457561, 227636108, 656690693, 1489551751, 2865246041, 4974369431, 7968958422, 11919768028, 17129841026, 23418039572, 31326259406, 41115136256, 54013934648, 78362972938, 132996371069, 317649402375], \"M\": 3188398374215686217909, \"d\": 3, \"q\": 930159797213}]}, \"deep\": [{\"H\": 336409828014, \"k\": 27, \"t\": 17, \"loss\": 1010684120024, \"partial\": [0, 137391973, 653351221, 1690995420, 3310526856, 5760200681, 9096426325, 13514212127, 19072958348, 25652618733, 33718775502, 42651555886, 53320883910, 65865265817, 81596944400, 109925231496, 171351296960, 373365484369], \"M\": 3143087175666902585854, \"q\": 930159797213, \"d\": 4}, {\"H\": 341433482726, \"k\": 27, \"t\": 17, \"loss\": 789643312718, \"partial\": [0, 136281639, 648071130, 1677329241, 3230647766, 5462307450, 8376475834, 12136784872, 16761669895, 22090833029, 28510262045, 35460093913, 43621699969, 53092816454, 64812876925, 85501859103, 130569556711, 277553746742], \"M\": 3117686247584614529020, \"q\": 930159797213, \"d\": 5}]}}\n"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+id: C-cc64be8b855a5bf0bfc81c8c92c23e36
+class: derived_inference
+statement: For F=2075×2^60 or F=2^73, conditional on every positive start below that
+  F reaching 1, the computer-assisted prefix check bounds the mean of F/x over odd
+  states x of any nontrivial ordinary positive Collatz cycle by 0.650.
+uncertainty: medium
+evidence_ids:
+- E-c9067fc9962851498d99f3247c057db5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Verification below the selected F is assumed. The two coverage tests are separate.
+      - Take a nontrivial positive cycle of the ordinary Collatz map, using only the
+        odd dates.
+      - Use D=9, H=96, c=0.650 and one part. Closure requires exhausting the prefix
+        tree without any depth-limit or resource-limit exit.
+    observed: {}
+  outcome:
+    name: Upper bound on the normalized mean reciprocal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For F=2075×2^60 or F=2^73, conditional on every positive start below that
+        F reaching 1, the computer-assisted prefix check bounds the mean of F/x over
+        odd states x of any nontrivial ordinary positive Collatz cycle by 0.650.
+  provenance:
+    evidence_ids:
+    - E-c9067fc9962851498d99f3247c057db5
+    source_ids:
+    - S-8ee893dd9b615e37b0076bc9ae5a686c
+    derivation:
+      kind: calculated
+      method: Integer branch search with outward-rounded prefix averages and dyadic
+        progression intersection
+      inputs:
+      - Verification below the selected F is assumed. The two coverage tests are separate.
+      - Take a nontrivial positive cycle of the ordinary Collatz map, using only the
+        odd dates.
+      - Use D=9, H=96, c=0.650 and one part. Closure requires exhausting the prefix
+        tree without any depth-limit or resource-limit exit.
+edition:
+  submission_id: RUN-90ed99675cca4927b076337d349ac620
+  number: 1

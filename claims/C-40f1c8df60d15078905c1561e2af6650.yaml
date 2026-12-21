@@ -1,0 +1,43 @@
+id: C-40f1c8df60d15078905c1561e2af6650
+class: derived_inference
+statement: The 256-bit second implementation matched all 512 part assignments and
+  every recorded depth count of the 0.541 reciprocal prefix search at F=2075×2^60,
+  with zero horizon or resource exits.
+uncertainty: medium
+evidence_ids:
+- E-6da7373cd1f65457bbb0addd15b700cd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - F=2075 times 2^60, D=9, H=128, c=0.541. Prefix rank modulo 512 at depth 17.
+        Maximum 1500000000 visits per part.
+      - Every part was recomputed using 256-bit dyadic lifts. No pilot match was substituted.
+    observed: {}
+  outcome:
+    name: Replay outcomes for 256-bit implementation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The 256-bit second implementation matched all 512 part assignments and
+        every recorded depth count of the 0.541 reciprocal prefix search at F=2075×2^60,
+        with zero horizon or resource exits.
+  provenance:
+    evidence_ids:
+    - E-6da7373cd1f65457bbb0addd15b700cd
+    source_ids:
+    - S-018c6ef83ad75874b61fbe99a8dba11b
+    - S-eafcdd5e7f935e709368526d0e80bcee
+    derivation:
+      kind: calculated
+      method: Direct comparison of partition assignments and exact depth profiles
+        with the recorded profiles from the first implementation.
+      inputs:
+      - F=2075 times 2^60, D=9, H=128, c=0.541. Prefix rank modulo 512 at depth 17.
+        Maximum 1500000000 visits per part.
+      - Every part was recomputed using 256-bit dyadic lifts. No pilot match was substituted.
+edition:
+  submission_id: RUN-6ca14cb4c1064162b202b128e831bbcd
+  number: 1

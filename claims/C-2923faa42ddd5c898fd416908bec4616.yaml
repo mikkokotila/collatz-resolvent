@@ -1,0 +1,55 @@
+id: C-2923faa42ddd5c898fd416908bec4616
+class: derived_inference
+statement: Assuming Lau’s counted-source construction, for each fixed t coprime to
+  six, at least c_t X−O_t(X^(1−η)) odd starts n in [X/32,X) reach t with shortcut
+  maximum exactly (3n+1)/2 up to that visit, for some absolute η>0.
+uncertainty: medium
+evidence_ids:
+- E-bb93256035d75601ae37016af4c74db5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+    observed: {}
+  outcome:
+    name: First shortcut step as trajectory peak
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assuming Lau’s counted-source construction, for each fixed t coprime to
+        six, at least c_t X−O_t(X^(1−η)) odd starts n in [X/32,X) reach t with shortcut
+        maximum exactly (3n+1)/2 up to that visit, for some absolute η>0.
+  provenance:
+    evidence_ids:
+    - E-bb93256035d75601ae37016af4c74db5
+    source_ids:
+    - S-aa5e2e88fd3a5b0b9f84c53af2bc2042
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    - S-eb64b1b244ec5b929ab5cd82aee15827
+    derivation:
+      kind: calculated
+      method: Report §4. The rounded-line crossing controls the properly constrained
+        inverse prefixes. A short terminal block forces a parity deficit. Earlier
+        uncontrolled inverse prefixes occur late in forward time. Two binomial tails
+        are power-small since the terminal scale grows at least proportionally to
+        log X.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1

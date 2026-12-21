@@ -1,0 +1,665 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-6ccba89eeabb49378412a86ca509aa01",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:27:12.463734+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | combine the three refinements of the logarithmic gap",
+  "scope": "The ordinary positive Collatz problem, with shortcut odd branch (3x+1)/2. Sum the positive logarithmic gaps over distinct least cycles other than the one through 1.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Assume all positive integers below 2^71 reach 1, and the specified finite recurrence and tail calculations. This is a computer-assisted bound. The solver checks only the last linear implication. Equal-weight ablations quantify sensitivity of the arithmetic, not confidence in the proof."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The ordinary positive Collatz problem, with shortcut odd branch (3x+1)/2. Sum the positive logarithmic gaps over distinct least cycles other than the one through 1.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Assume all positive integers below 2^71 reach 1, and the specified finite recurrence and tail calculations. This is a computer-assisted bound. The solver checks only the last linear implication. Equal-weight ablations quantify sensitivity of the arithmetic, not confidence in the proof."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-source",
+      "kind": "publication",
+      "title": "Faulconer, A bound on the total logarithmic gap of positive Collatz cycles",
+      "uri": "https://rstation.ai/problems/collatz/papers/217/v1",
+      "date": null,
+      "locator": "Canonical endpoints, residue weights and finite certificate",
+      "excerpt": "Paraphrase: The charge decomposition and base conventions are reused. The new constants are research results in this world model.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-4b22ad2a699487be3150bfe0bec78202",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:4b22ad2a699487be3150bfe0bec78202044b8d958e5947d051d1a2b508d8e8c2",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"R denotes the odd reciprocal sum over a finite union. Only the linear implication is checked.\"],\"domain\":{},\"id\":\"jointcap\",\"question\":\"mathematical_possibility\",\"statement\":\"Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R \\u2264 64 times their sum and 3g \\u2264 R, then g \\u2264 14796553482899141197/660602880000000000000.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"jointcap\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-bound",
+      "kind": "derivation",
+      "summary": "On a finite union of cycles put R equal to the sum of odd reciprocals. The finite charge and tail use the same leading block 27, breakpoint 525, charge ceiling 321/64 and endpoint coefficient 1/64. Every selected endpoint lies in the lower ternary band and the endpoints are distinct. Its total reciprocal mass is at most R. Hence (63/64) R ≤ 36363944331/549755813888 + 595797/5000000000000. The gap sum is bounded by R/3. Take the supremum over finite unions.",
+      "source_ids": [
+        "s-source"
+      ],
+      "independent": false,
+      "limitations": [
+        "Assume all positive integers below 2^71 reach 1, and the specified finite recurrence and tail calculations. This is a computer-assisted bound. The solver checks only the last linear implication. Equal-weight ablations quantify sensitivity of the arithmetic, not confidence in the proof."
+      ],
+      "premise_claim_ids": [
+        "C-f1fadf53f11c502abb2ab6bd1ff60c86",
+        "C-6ecb80588ac4574892c23a5766bd70bd",
+        "C-0417c8e4662a5728aaa6a9e970bbabd1",
+        "C-bb93af027bb251bab4792a627e744ee1"
+      ]
+    },
+    {
+      "id": "e-4b22ad2a699487be3150bfe0bec78202",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R ≤ 64 times their sum and 3g ≤ R, then g ≤ 14796553482899141197/660602880000000000000. reported jointcap z3=supported.",
+      "source_ids": [
+        "s-4b22ad2a699487be3150bfe0bec78202"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-bound",
+      "class": "derived_inference",
+      "statement": "Under verification below 2^71, the 96-layer computation at precision 512 and the stated tail certificate imply that the sum of P ln 2 − Q ln 3 over distinct nontrivial positive shortcut cycles is at most 14796553482899141197/660602880000000000000. P counts shortcut steps and Q counts odd departures.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The ordinary positive Collatz problem, with shortcut odd branch (3x+1)/2. Sum the positive logarithmic gaps over distinct least cycles other than the one through 1.",
+              "Assume all positive integers below 2^71 reach 1, and the specified finite recurrence and tail calculations. This is a computer-assisted bound. The solver checks only the last linear implication. Equal-weight ablations quantify sensitivity of the arithmetic, not confidence in the proof."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Upper bound on the sum of logarithmic gaps"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under verification below 2^71, the 96-layer computation at precision 512 and the stated tail certificate imply that the sum of P ln 2 − Q ln 3 over distinct nontrivial positive shortcut cycles is at most 14796553482899141197/660602880000000000000. P counts shortcut steps and Q counts odd departures."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-bound"
+          ],
+          "source_ids": [
+            "s-source"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Nonnegative charge and endpoint decomposition",
+            "inputs": [
+              "finite = 36363944331/549755813888",
+              "tail = 595797/5000000000000",
+              "divisor = 189/64"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-4b22ad2a699487be3150bfe0bec78202",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R ≤ 64 times their sum and 3g ≤ R, then g ≤ 14796553482899141197/660602880000000000000. reported jointcap z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-4b22ad2a699487be3150bfe0bec78202"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R ≤ 64 times their sum and 3g ≤ R, then g ≤ 14796553482899141197/660602880000000000000."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "jointcap z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-4b22ad2a699487be3150bfe0bec78202"
+          ],
+          "source_ids": [
+            "s-4b22ad2a699487be3150bfe0bec78202"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "jointcap = Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R ≤ 64 times their sum and 3g ≤ R, then g ≤ 14796553482899141197/660602880000000000000."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d0",
+      "from": "c-bound",
+      "to": "C-f1fadf53f11c502abb2ab6bd1ff60c86",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the finite numerator at the 96-layer setting.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "d1",
+      "from": "c-bound",
+      "to": "C-6ecb80588ac4574892c23a5766bd70bd",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Uses the same charge recurrence and proof of finite validity, replacing the final two allowances.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "d2",
+      "from": "c-bound",
+      "to": "C-0417c8e4662a5728aaa6a9e970bbabd1",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Bounds endpoint reciprocal mass by the odd reciprocal sum.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    },
+    {
+      "id": "d3",
+      "from": "c-bound",
+      "to": "C-bb93af027bb251bab4792a627e744ee1",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies the complementary charge above depth 525.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-bound"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-jointcap",
+      "question": "Can an argument using the actual distribution of canonical endpoints reduce the loss from rounding each layer separately?",
+      "claim_ids": [
+        "c-bound"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The ordinary positive Collatz problem, with shortcut odd branch (3x+1)/2. Sum the positive logarithmic gaps over distinct least cycles other than the one through 1.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can an argument using the actual distribution of canonical endpoints reduce the loss from rounding each layer separately?"
+    ]
+  },
+  "method_metadata": {
+    "revision": "de5a986",
+    "investigate": {
+      "version": "milfoil/v1",
+      "operation": "investigate",
+      "cost_unit": "one comparison",
+      "prior": {
+        "000": 0.125,
+        "001": 0.125,
+        "010": 0.125,
+        "011": 0.125,
+        "100": 0.125,
+        "101": 0.125,
+        "110": 0.125,
+        "111": 0.125
+      },
+      "tests": {
+        "newfinite": {
+          "cost": 1,
+          "likelihoods": {
+            "000": {
+              "0": 1,
+              "1": 0
+            },
+            "001": {
+              "0": 1,
+              "1": 0
+            },
+            "010": {
+              "0": 1,
+              "1": 0
+            },
+            "011": {
+              "0": 1,
+              "1": 0
+            },
+            "100": {
+              "0": 0,
+              "1": 1
+            },
+            "101": {
+              "0": 0,
+              "1": 1
+            },
+            "110": {
+              "0": 0,
+              "1": 1
+            },
+            "111": {
+              "0": 0,
+              "1": 1
+            }
+          }
+        },
+        "newtail": {
+          "cost": 1,
+          "likelihoods": {
+            "000": {
+              "0": 1,
+              "1": 0
+            },
+            "001": {
+              "0": 1,
+              "1": 0
+            },
+            "010": {
+              "0": 0,
+              "1": 1
+            },
+            "011": {
+              "0": 0,
+              "1": 1
+            },
+            "100": {
+              "0": 1,
+              "1": 0
+            },
+            "101": {
+              "0": 1,
+              "1": 0
+            },
+            "110": {
+              "0": 0,
+              "1": 1
+            },
+            "111": {
+              "0": 0,
+              "1": 1
+            }
+          }
+        },
+        "newdebit": {
+          "cost": 1,
+          "likelihoods": {
+            "000": {
+              "0": 1,
+              "1": 0
+            },
+            "001": {
+              "0": 0,
+              "1": 1
+            },
+            "010": {
+              "0": 1,
+              "1": 0
+            },
+            "011": {
+              "0": 0,
+              "1": 1
+            },
+            "100": {
+              "0": 1,
+              "1": 0
+            },
+            "101": {
+              "0": 0,
+              "1": 1
+            },
+            "110": {
+              "0": 1,
+              "1": 0
+            },
+            "111": {
+              "0": 0,
+              "1": 1
+            }
+          }
+        },
+        "below_0023": {
+          "cost": 1,
+          "likelihoods": {
+            "000": {
+              "0": 1,
+              "1": 0
+            },
+            "001": {
+              "0": 1,
+              "1": 0
+            },
+            "010": {
+              "0": 1,
+              "1": 0
+            },
+            "011": {
+              "0": 1,
+              "1": 0
+            },
+            "100": {
+              "0": 0,
+              "1": 1
+            },
+            "101": {
+              "0": 0,
+              "1": 1
+            },
+            "110": {
+              "0": 0,
+              "1": 1
+            },
+            "111": {
+              "0": 0,
+              "1": 1
+            }
+          }
+        },
+        "separate_terms": {
+          "cost": 3,
+          "likelihoods": {
+            "000": {
+              "000": 1,
+              "001": 0,
+              "010": 0,
+              "011": 0,
+              "100": 0,
+              "101": 0,
+              "110": 0,
+              "111": 0
+            },
+            "001": {
+              "000": 0,
+              "001": 1,
+              "010": 0,
+              "011": 0,
+              "100": 0,
+              "101": 0,
+              "110": 0,
+              "111": 0
+            },
+            "010": {
+              "000": 0,
+              "001": 0,
+              "010": 1,
+              "011": 0,
+              "100": 0,
+              "101": 0,
+              "110": 0,
+              "111": 0
+            },
+            "011": {
+              "000": 0,
+              "001": 0,
+              "010": 0,
+              "011": 1,
+              "100": 0,
+              "101": 0,
+              "110": 0,
+              "111": 0
+            },
+            "100": {
+              "000": 0,
+              "001": 0,
+              "010": 0,
+              "011": 0,
+              "100": 1,
+              "101": 0,
+              "110": 0,
+              "111": 0
+            },
+            "101": {
+              "000": 0,
+              "001": 0,
+              "010": 0,
+              "011": 0,
+              "100": 0,
+              "101": 1,
+              "110": 0,
+              "111": 0
+            },
+            "110": {
+              "000": 0,
+              "001": 0,
+              "010": 0,
+              "011": 0,
+              "100": 0,
+              "101": 0,
+              "110": 1,
+              "111": 0
+            },
+            "111": {
+              "000": 0,
+              "001": 0,
+              "010": 0,
+              "011": 0,
+              "100": 0,
+              "101": 0,
+              "110": 0,
+              "111": 1
+            }
+          }
+        }
+      }
+    },
+    "ranking": [
+      {
+        "test": "newfinite",
+        "cost": 1.0,
+        "forecast": {
+          "0": 0.5,
+          "1": 0.5
+        },
+        "expected_bits": 1.0,
+        "bits_per_cost": 1.0
+      },
+      {
+        "test": "newtail",
+        "cost": 1.0,
+        "forecast": {
+          "0": 0.5,
+          "1": 0.5
+        },
+        "expected_bits": 1.0,
+        "bits_per_cost": 1.0
+      },
+      {
+        "test": "newdebit",
+        "cost": 1.0,
+        "forecast": {
+          "0": 0.5,
+          "1": 0.5
+        },
+        "expected_bits": 1.0,
+        "bits_per_cost": 1.0
+      },
+      {
+        "test": "below_0023",
+        "cost": 1.0,
+        "forecast": {
+          "0": 0.5,
+          "1": 0.5
+        },
+        "expected_bits": 1.0,
+        "bits_per_cost": 1.0
+      },
+      {
+        "test": "separate_terms",
+        "cost": 3.0,
+        "forecast": {
+          "000": 0.125,
+          "001": 0.125,
+          "010": 0.125,
+          "011": 0.125,
+          "100": 0.125,
+          "101": 0.125,
+          "110": 0.125,
+          "111": 0.125
+        },
+        "expected_bits": 3.0,
+        "bits_per_cost": 1.0
+      }
+    ],
+    "intervention_order": [
+      "newfinite",
+      "newtail",
+      "newdebit"
+    ],
+    "comparison": {
+      "000": "10580237664102933069824/443902449389746650087423",
+      "001": "1374667157/57982058496",
+      "010": "12887115702241420807859448315904/541873107165218078719998779296875",
+      "011": "11720763452323281679/495452160000000000000",
+      "100": "3339591797873196400640/147967483129915550029141",
+      "101": "1735623455/77309411328",
+      "110": "4067245651364269229286482771968/180624369055072692906666259765625",
+      "111": "14796553482899141197/660602880000000000000"
+    },
+    "check": {
+      "request": {
+        "version": "milfoil/v1",
+        "operation": "evaluate",
+        "claims": [
+          {
+            "id": "jointcap",
+            "statement": "Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R ≤ 64 times their sum and 3g ≤ R, then g ≤ 14796553482899141197/660602880000000000000.",
+            "question": "mathematical_possibility",
+            "assumptions": [
+              "R denotes the odd reciprocal sum over a finite union. Only the linear implication is checked."
+            ],
+            "parameters": {
+              "z3": {
+                "variables": {
+                  "R": "real",
+                  "g": "real"
+                },
+                "assumptions": [
+                  {
+                    "coefficients": {
+                      "R": 63
+                    },
+                    "op": "<=",
+                    "rhs": "44389660448697423591/10485760000000000000"
+                  },
+                  {
+                    "coefficients": {
+                      "g": 3,
+                      "R": -1
+                    },
+                    "op": "<=",
+                    "rhs": "0"
+                  }
+                ],
+                "target": {
+                  "coefficients": {
+                    "g": 1
+                  },
+                  "op": "<=",
+                  "rhs": "14796553482899141197/660602880000000000000"
+                }
+              }
+            },
+            "stages": [
+              {
+                "solvers": [
+                  "z3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "response": {
+        "version": "milfoil/v1",
+        "ok": true,
+        "result": {
+          "profiles": {
+            "logical_possibility": [],
+            "mathematical_possibility": [
+              {
+                "claim": {
+                  "id": "jointcap",
+                  "statement": "Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R ≤ 64 times their sum and 3g ≤ R, then g ≤ 14796553482899141197/660602880000000000000.",
+                  "assumptions": [
+                    "R denotes the odd reciprocal sum over a finite union. Only the linear implication is checked."
+                  ],
+                  "domain": {},
+                  "units": {},
+                  "question": "mathematical_possibility"
+                },
+                "evidence": [
+                  {
+                    "solver": "z3",
+                    "claim_id": "jointcap",
+                    "kind": "constraint",
+                    "status": "supported",
+                    "details": {
+                      "assumptions": "sat",
+                      "negated_target": "unsat"
+                    },
+                    "limitations": [
+                      "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                    ],
+                    "counterexample": null
+                  }
+                ]
+              }
+            ],
+            "physical_feasibility": [],
+            "practical_feasibility": [],
+            "empirical_validity": []
+          }
+        }
+      },
+      "receipt_id": "sha256:4b22ad2a699487be3150bfe0bec78202044b8d958e5947d051d1a2b508d8e8c2",
+      "purpose": "Using upper bounds 36363944331/549755813888 on the finite residual and 595797/5000000000000 on the tail, if 63R ≤ 64 times their sum and 3g ≤ R, then g ≤ 14796553482899141197/660602880000000000000."
+    }
+  }
+}

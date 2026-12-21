@@ -1,0 +1,45 @@
+id: C-4512ff83564d501e8d2aa2509ef335b8
+class: derived_inference
+statement: For F=2075×2^60 both frozen comparator variants reach the common constant-cap
+  regime by Q=3459592666730348013372. For F=2^73 they reach it by Q=13893303686292192580085.
+  The sharp lower bounds already apply once G0 alone is active.
+uncertainty: medium
+evidence_ids:
+- E-005d36b153f75dadb9f38089c6fa8c4d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - For each floor separately assume convergence of all starts below that floor.
+      - The exact slope menu and affine rows are those of RUN-1ab1e0777a82a167ba3d03f3d4f9188a.
+    observed: {}
+  outcome:
+    name: Applicable starts for full-filter comparisons
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For F=2075×2^60 both frozen comparator variants reach the common constant-cap
+        regime by Q=3459592666730348013372. For F=2^73 they reach it by Q=13893303686292192580085.
+        The sharp lower bounds already apply once G0 alone is active.
+  provenance:
+    evidence_ids:
+    - E-005d36b153f75dadb9f38089c6fa8c4d
+    source_ids:
+    - S-76877f7880b45820a0a4231a6c23e6a5
+    - S-fa056ee927835d75a7428199348489e5
+    - S-3a90829857c7511382ae61965169a68b
+    derivation:
+      kind: calculated
+      method: rational activation thresholds for the prior frozen comparison
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - For each floor separately assume convergence of all starts below that floor.
+      - The exact slope menu and affine rows are those of RUN-1ab1e0777a82a167ba3d03f3d4f9188a.
+edition:
+  submission_id: RUN-4cce5f31cc649fd176041e72accede21
+  number: 1

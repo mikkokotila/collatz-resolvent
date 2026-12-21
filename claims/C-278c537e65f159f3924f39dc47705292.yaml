@@ -1,0 +1,47 @@
+id: C-278c537e65f159f3924f39dc47705292
+statement: Assuming verification below 1536 × 2^60 and Hercher’s published Theorem
+  27 and Corollary 29, every nontrivial positive integer Collatz cycle has least odd
+  period at least 137528045312, shortcut period at least 217976794617 and ordinary
+  period at least 355504839929.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-29ee094bde8e5501a12d275b188c7fe6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical clocks for a hypothetical nontrivial positive Collatz cycle of
+        least period. Q counts odd departures and P counts divisions by two, equivalently
+        shortcut steps. All widths allowed.
+      - Every positive integer less than 1536 × 2^60 reaches 1.
+      - The original case analysis for Corollary 29 is assumed.
+    observed: {}
+  outcome:
+    name: Minimum periods under historical verification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Assuming verification below 1536 × 2^60 and Hercher’s published Theorem
+        27 and Corollary 29, every nontrivial positive integer Collatz cycle has least
+        odd period at least 137528045312, shortcut period at least 217976794617 and
+        ordinary period at least 355504839929.
+  provenance:
+    evidence_ids:
+    - E-29ee094bde8e5501a12d275b188c7fe6
+    source_ids:
+    - S-d23a7c97d76558e589a81ad5fdd63d42
+    - S-9d1a605a4ca056b68b37369bf65963d2
+    - S-9ee780d5f9ec56208750bc194a2608ca
+    - S-2ff40a572a4f530da878f3a0e6eee8f5
+    derivation:
+      kind: calculated
+      method: Minimum periods under historical verification
+      inputs:
+      - Every positive integer less than 1536 × 2^60 reaches 1.
+      - The original case analysis for Corollary 29 is assumed.
+edition:
+  submission_id: RUN-fe3cb39e5f5e5b02e4697d844ab85411
+  number: 1

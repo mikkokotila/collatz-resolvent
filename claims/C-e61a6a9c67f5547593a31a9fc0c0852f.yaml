@@ -1,0 +1,50 @@
+id: C-e61a6a9c67f5547593a31a9fc0c0852f
+class: derived_inference
+statement: For length 10^12 the integer starts 13893398639521744543778 and 13893374669334187826233
+  attain the respective minimum and maximum under either full frozen comparison. Each
+  of the 27 listed lengths has two checked extremizing starts.
+uncertainty: medium
+evidence_ids:
+- E-c61d0fa307605133ade8a9a72ade5fd6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - Both filters are at their constant caps. Q counts odd departures and the N
+        integer candidates run from q through q+N−1.
+      - Every listed start is at least 13893303686292192580085.
+      - Assume the corresponding floor and affine inputs when applying to full filters.
+    observed: {}
+  outcome:
+    name: Attainment at integer starting periods
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For length 10^12 the integer starts 13893398639521744543778 and 13893374669334187826233
+        attain the respective minimum and maximum under either full frozen comparison.
+        Each of the 27 listed lengths has two checked extremizing starts.
+  provenance:
+    evidence_ids:
+    - E-c61d0fa307605133ade8a9a72ade5fd6
+    source_ids:
+    - S-76877f7880b45820a0a4231a6c23e6a5
+    - S-fa056ee927835d75a7428199348489e5
+    - S-3a90829857c7511382ae61965169a68b
+    derivation:
+      kind: calculated
+      method: continued-fraction proposals checked by exact outward floor sums for
+        each integer block
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - Both filters are at their constant caps. Q counts odd departures and the N
+        integer candidates run from q through q+N−1.
+      - Every listed start is at least 13893303686292192580085.
+      - Assume the corresponding floor and affine inputs when applying to full filters.
+edition:
+  submission_id: RUN-4cce5f31cc649fd176041e72accede21
+  number: 1

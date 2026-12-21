@@ -1,0 +1,17 @@
+id: E-80e628d0d2795aaeabbd7883fdeb4018
+kind: derivation
+summary: 24 and 48 layers used the tagged NumPy recurrence, with a separate guard-column
+  implementation using the tagged grid for 96 layers. All 168 numerators agree with
+  a separate implementation enumerating inverse edges and computing exact payments
+  independently. Each subtotal is the sum divided by 2^39.
+source_ids:
+- S-d06d890e04be54ecbcb999965a9e432d
+- S-ab4dba0780ea515790fa420a95985526
+independent: false
+limitations:
+- Conditional computer-assisted result. The 2^71 verification and the published analytic
+  reduction remain external. No new Lean certification. Z3 checks only the arithmetic
+  after layer numerators are supplied.
+premise_claim_ids: []
+claim_ids:
+- C-f1fadf53f11c502abb2ab6bd1ff60c86

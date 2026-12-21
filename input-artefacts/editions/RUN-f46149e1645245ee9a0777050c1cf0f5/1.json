@@ -1,0 +1,1099 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-f46149e1645245ee9a0777050c1cf0f5",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:25:00.582138+00:00",
+  "researcher": "Codex",
+  "title": "Ordinary Collatz | ternary endpoint occupation and ten-bit tail refinement",
+  "scope": "Total logarithmic gap of all nontrivial positive shortcut cycles under verification below 2^71 and the published finite recurrence bound through depth 525. All widths allowed.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Conditional mathematics using published verification and finite recurrence inputs. The refinement is not a Lean theorem. No independent recomputation of the published finite subtotal in this package."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The ternary-band occupation inequality tightens the denominator. A separate exact binomial charge calculation tightens the tail. Together they give a gap cap below 0.023656701.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Conditional mathematics using published verification and finite recurrence inputs. The refinement is not a Lean theorem. No independent recomputation of the published finite subtotal in this package."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-faul",
+      "kind": "publication",
+      "title": "Matthew Faulconer, A bound on the total logarithmic gap of positive Collatz cycles (v1)",
+      "uri": "https://rstation.ai/problems/collatz/papers/217/v1",
+      "date": null,
+      "locator": "Proof, finite certificate, tail bound and verification sections",
+      "excerpt": "Paraphrase: the endpoint deduction at 1/64 and the depth-525 recurrence yield a conditional sum bound.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-bar",
+      "kind": "publication",
+      "title": "David Bařina, Improved verification limit for the convergence of the Collatz conjecture",
+      "uri": "https://link.springer.com/article/10.1007/s11227-025-07337-0",
+      "date": null,
+      "locator": "Section 6",
+      "excerpt": "Paraphrase: the project reports convergence of positive starts below 2^71.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Endpoint crossing proof and clipped parity-word tail",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.report, sections 1–3",
+      "excerpt": "The proof bounds the mass of all canonical endpoints by the odd reciprocal mass and bounds tail charges by exact sums.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-code",
+      "kind": "reasoning",
+      "title": "Exact positive-part arithmetic and second evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.exact, crosscheck, certificate",
+      "excerpt": "Two binomial evaluations agree on the outward rounding. Both implement the same argument.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "title": "Milfoil comparison of six candidate depths",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.design, the two retained investigate responses and inputs",
+      "excerpt": "Equal-cost and length-weighted rankings were used to set a depth. The design prior covers requested decimal precision.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "The two top equal-cost information gains were 0.9544340029 bits. Length-weighted scores place 864 first.",
+      "source_ids": [
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "Assumed precision weights and costs. The screen does not measure plausibility of any cycle."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-band",
+      "kind": "derivation",
+      "summary": "The scale 3^(-k) triples at even lower-band states and falls by a factor of three at odd upper-band states. Other states preserve it. Balancing these changes proves that odd upper-band reciprocal mass covers even lower-band reciprocal mass.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "The permutation argument requires closed cycles."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-tail",
+      "kind": "derivation",
+      "summary": "For cumulative starts below 2^L the mean odd count is at least 0.6309L. Upper-bound xD_x from ten initial bits. Add a nonnegative multiple of the centered total odd count, clip individual terms at zero, and sum over all binary words. Partial summation and a geometric remainder give a total below 1.191594·10^(-7).",
+      "source_ids": [
+        "s-proof",
+        "s-code",
+        "s-faul",
+        "s-bar"
+      ],
+      "independent": false,
+      "limitations": [
+        "The two arithmetic implementations share the same mathematical assumptions. This is a union estimate, not a bound for unclosed trajectories."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-cap",
+      "kind": "derivation",
+      "summary": "For each finite union, endpoint injectivity into the lower ternary bands costs at most R/64 for odd reciprocal mass R. The residual after this deduction is bounded by the original finite subtotal plus the new tail. Divide by 3(1−1/64) and take the supremum of finite sums of positive gaps.",
+      "source_ids": [
+        "s-faul",
+        "s-bar",
+        "s-proof",
+        "s-code"
+      ],
+      "independent": false,
+      "limitations": [
+        "Conditional mathematics using published verification and finite recurrence inputs. The refinement is not a Lean theorem. No independent recomputation of the published finite subtotal in this package."
+      ],
+      "premise_claim_ids": [
+        "c-band",
+        "c-tail"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-design",
+      "class": "derived_inference",
+      "statement": "Among depths 608, 736, 864, 992, 1120 and 1248 with a uniform design prior on 7–14 decimal places, Milfoil tied 864 with 992 at equal costs for the omitted-tail precision test. Cost proportional to the number of included dyadic indices selected 864.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Uniform weight on target decimal places 7 through 14.",
+              "Threshold test 6(31/32)^(N+1)/(1−31/32) ≤ 10^(−p).",
+              "Costs 1 or (N−530)/462."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Information per unit of screening work"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Among depths 608, 736, 864, 992, 1120 and 1248 with a uniform design prior on 7–14 decimal places, Milfoil tied 864 with 992 at equal costs for the omitted-tail precision test. Cost proportional to the number of included dyadic indices selected 864."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil investigate on deterministic readings",
+            "inputs": [
+              "Uniform weight on target decimal places 7 through 14.",
+              "Threshold test 6(31/32)^(N+1)/(1−31/32) ≤ 10^(−p).",
+              "Costs 1 or (N−530)/462."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-band",
+      "class": "derived_inference",
+      "statement": "For any finite union A of positive shortcut Collatz cycles, the reciprocal sum over members x in [3^k,2·3^k) with k=floor(log_3 x) is bounded by the sum of reciprocals over odd members of A.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-band"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A is a finite union of positive integer cycles of T(x)=x/2 or (3x+1)/2 according to parity."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Reciprocal mass of canonical endpoint bands"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For any finite union A of positive shortcut Collatz cycles, the reciprocal sum over members x in [3^k,2·3^k) with k=floor(log_3 x) is bounded by the sum of reciprocals over odd members of A."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-band"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Telescoping the inverse ternary scale under permutation",
+            "inputs": [
+              "A is a finite union of positive integer cycles of T(x)=x/2 or (3x+1)/2 according to parity."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-tail",
+      "class": "derived_inference",
+      "statement": "Under verification below 2^71, the nonnegative Faulconer charges D_x of starts with m>525 sum to at most 595797/5000000000000 over any finite union of nontrivial positive shortcut cycles.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-tail"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "All positive starts below 2^71 converge to 1.",
+              "Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64 and K=321/64.",
+              "H=27·2^526, dyadic cutoff 864, ten-bit prefix and upward rounding in units of 2^(-20)."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Total charge above the depth cutoff"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under verification below 2^71, the nonnegative Faulconer charges D_x of starts with m>525 sum to at most 595797/5000000000000 over any finite union of nontrivial positive shortcut cycles."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-tail"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-code",
+            "s-faul",
+            "s-bar"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Exact clipped binomial bound followed by geometric summation",
+            "inputs": [
+              "All positive starts below 2^71 converge to 1.",
+              "Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64 and K=321/64.",
+              "H=27·2^526, dyadic cutoff 864, ten-bit prefix and upward rounding in units of 2^(-20)."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-cap",
+      "class": "derived_inference",
+      "statement": "Under verification below 2^71 and the depth-525 finite charge bound 9601633043/137438953472, the sum of P ln 2 − Q ln 3 over all nontrivial positive shortcut Collatz cycles is at most 11720763452323281679/495452160000000000000. P counts shortcut steps and Q counts odd inputs per least period.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "All positive starts below 2^71 converge to 1.",
+              "Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64 and K=321/64.",
+              "The original finite charge is at most 9601633043/137438953472."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Sum of logarithmic gaps"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Under verification below 2^71 and the depth-525 finite charge bound 9601633043/137438953472, the sum of P ln 2 − Q ln 3 over all nontrivial positive shortcut Collatz cycles is at most 11720763452323281679/495452160000000000000. P counts shortcut steps and Q counts odd inputs per least period."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-cap"
+          ],
+          "source_ids": [
+            "s-faul",
+            "s-bar",
+            "s-proof",
+            "s-code"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Ternary occupation, clipped parity sums and exact rational arithmetic",
+            "inputs": [
+              "All positive starts below 2^71 converge to 1.",
+              "Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64 and K=321/64.",
+              "The original finite charge is at most 9601633043/137438953472."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-cap-band",
+      "from": "c-cap",
+      "to": "c-band",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The improved denominator uses the ternary band inequality for distinct endpoints.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ]
+    },
+    {
+      "id": "d-cap-tail",
+      "from": "c-cap",
+      "to": "c-tail",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "All charges beyond depth 525 are bounded by the certified tail.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-cap"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-grid",
+      "question": "Can the same denominator be applied to a tighter finite subtotal with the original charge weights?",
+      "claim_ids": [
+        "c-cap"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The ternary-band occupation inequality tightens the denominator. A separate exact binomial charge calculation tightens the tail. Together they give a gap cap below 0.023656701.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can the same denominator be applied to a tighter finite subtotal with the original charge weights?"
+    ]
+  },
+  "method_metadata": {
+    "report": "# A smaller total gap for positive Collatz cycles\n\nUnder the original two computational inputs, the sum of the gaps of all nontrivial positive cycles satisfies\n\\[\n  \\sum_C (P_C\\log 2-Q_C\\log 3)\n  \\ \\le\\ \\frac{11720763452323281679}{495452160000000000000}\n  \\ <\\ 0.023656701 .\n\\]\nHere \\(P_C\\) is the least period under the shortcut map \\(T(x)=x/2\\) for even \\(x\\), \\(T(x)=(3x+1)/2\\) for odd \\(x\\), and \\(Q_C\\) counts odd inputs per turn. Each cycle is counted once. The result allows every width. It says nothing about escaping orbits.\n\n## Inputs and comparison\n\nI use [Faulconer’s total-gap proof, version 1](https://rstation.ai/problems/collatz/papers/217/v1) and its [tagged source](https://github.com/mathMatthew/collatz-total-gap/tree/v0.1.0). I assume the [verified starting range reported by Bařina](https://link.springer.com/article/10.1007/s11227-025-07337-0), namely convergence below \\(F=2^{71}\\), and Faulconer’s finite recurrence upper bound \\(s=9601633043/137438953472\\) for depths through 525. The latter is a computational input in the tagged Lean theorem. I leave the finite computation unchanged.\n\n| Estimate | Upper bound on the gap sum, rounded upward |\n|---|---:|\n| Original | 0.023834601 |\n| Ternary occupation alone | 0.023708492 |\n| Sharper tail alone | 0.023782535 |\n| Both refinements | 0.023656701 |\n\nOnly a higher-quality bound on the finite subtotal or a different charge argument could bring this combination below \\(64s/189=0.0236566603\\ldots\\). No novelty priority claim is intended.\n\n## 1. Pay only for reachable endpoints\n\nTake a finite union \\(A\\) of nontrivial positive cycles and let \\(R=\\sum_{x\\in A,\\ x\\text{ odd}}1/x\\). For \\(x\\in A\\), set \\(k=\\lfloor\\log_3 x\\rfloor\\) and \\(M=3^k\\). Write \\(I\\) for states in the lower interval \\([M,2M)\\) of their ternary band and \\(J\\) for those in \\([2M,3M)\\). In one shortcut step the change in \\(k\\) is\n\n| Source | Even | Odd |\n|---|---:|---:|\n| \\(I\\) | −1 | 0 |\n| \\(J\\) | 0 | +1 |\n\nFor instance the largest odd source in \\(I\\) is \\(2M-1\\), whose successor is \\(3M-1\\). This handles the additive term at the upper boundary exactly. Since \\(T\\) permutes \\(A\\), the sum of changes of \\(3^{-k}\\) vanishes. Hence\n\\[\n \\sum_{J,\\ \\mathrm{odd}}\\! 3^{-k}\n  = 3\\sum_{I,\\ \\mathrm{even}}\\! 3^{-k}.\n\\]\nOn \\(I\\), \\(1/x\\le 3^{-k}\\), and on \\(J\\), \\(1/x>3^{-k}/3\\). Consequently\n\\[\n  \\sum_{I,\\ \\mathrm{even}}\\!1/x\n  \\le \\sum_{J,\\ \\mathrm{odd}}\\!1/x,\\qquad\n  \\sum_{I}\\!1/x\\le R .\n\\]\n\nFor each odd start \\(x\\), take the unique \\(m\\) with \\(27\\le\\lfloor x/2^m\\rfloor<54\\). Its endpoint \\(y=T^m x\\), after \\(a\\) odd inputs, lies in \\([27,54)3^a\\subset I\\). Indeed \\(\\lfloor x/2^m\\rfloor=\\lfloor y/3^a\\rfloor\\) by following the integer quotients one step at a time. These intervals determine \\(a\\) uniquely. Retracing the cycle to its \\(a\\)-th previous odd input recovers \\(x\\), so all these endpoints are distinct.\n\nWrite \\(D_x\\) for Faulconer’s nonnegative cyclic charges and \\(\\gamma=1/64\\). Their sum is \\(R\\). Every positive charge starts at an odd \\(x\\). Bounding \\(\\min(D_x,\\gamma/y)\\) by \\(\\gamma/y\\) only on the indicated endpoints gives\n\\[\n (1-\\gamma)R\\le\\sum_{D_x>0}(D_x-\\gamma/y)_+ .\n\\]\nThe right side is exactly the original quantity bounded by the finite subtotal and the tail. The improved left side alone changes the final denominator to \\(3(1-\\gamma)=189/64\\). The same proof works with any positive integer base \\(B\\) for intervals \\([B,2B)3^a\\) if all states are at least \\(3B\\), by replacing \\(3^k\\) throughout by \\(B3^k\\).\n\n## 2. Bound the total charge above the last finite depth\n\nFor \\(m>525\\), \\(x\\ge H=27\\cdot 2^{526}\\). It suffices to bound \\(\\sum_{x\\ge H}D_x\\). Set\n\\[\n S_L=\\{x\\in A:x<2^L\\},\\quad\n W_L=\\sum_{S_L}xD_x,\\quad \\alpha=6309/10000 .\n\\]\nThe per-start bound in the paper gives \\(xD_x\\le K=321/64\\). Using \\(1/x\\le 1/H\\) for the first incomplete interval up to \\(2^{531}\\), and \\(1/x\\le2^{-j}\\) on the intervals \\([2^j,2^{j+1})\\) for \\(j\\ge531\\), summation by parts gives\n\\[\n \\sum_{x\\ge H}D_x\n \\le (H^{-1}-2^{-531})W_{531}+\\sum_{L\\ge532}2^{-L}W_L .\n\\]\nIn this expression we have discarded a nonpositive boundary term for \\(x<H\\). All displayed coefficients are positive.\n\nLet \\(k_L(x)\\) count odd inputs among the first \\(L\\) steps. Since \\(T^L\\) permutes \\(A\\) and \\(S_L\\) consists of the smallest states, the product over \\(S_L\\) of \\(T^Lx/x\\) is at least 1. For each member its log is at most \\(k_L(x)\\log 3-L\\log2+L/(3F)\\). Thus \\(\\sum_{S_L}(k_L-\\alpha L)\\ge0\\), using \\(\\log 2-1/(3F)>\\alpha\\log3\\). Distinct members have distinct \\(L\\)-bit parity words. This follows by induction, since the argument \\(h\\) of either branch \\(T(2h)=h\\) or \\(T(2h+1)=3h+2\\) is recovered modulo \\(2^{L-1}\\) from the successor modulo \\(2^{L-1}\\).\n\nFor a quick geometric estimate, apply the arithmetic-geometric mean inequality to \\((171/100)^{k_L}\\) and sum over all binary words. It gives \\(2^{-L}|S_L|\\le\\rho^L\\) with \\(\\rho=967/1000\\), since \\(((1+1.71)/(2\\rho))^{10000}<1.71^{6309}\\). The terms beyond \\(N=864\\) cost at most \\(K\\rho^{N+1}/(1-\\rho)<3.765\\cdot10^{-11}\\).\n\nFor \\(531\\le L\\le864\\), first observe that for any integer \\(b<\\alpha L\\),\n\\[\n W_L\\le K\\left\\lfloor\\frac{\\sum_{k>b}(k-b)\\binom Lk}{\\alpha L-b}\\right\\rfloor .\n\\]\nIndeed the fraction bounds the integer count \\(|S_L|\\) by the mean inequality. The minimum over seven consecutive integers at or below \\(\\lfloor\\alpha L\\rfloor\\), discarding any inadmissible one, already yields a residual below \\(2.442\\cdot10^{-7}\\) after summation.\n\n### Ten initial bits improve the bound\n\nHere are the charge details needed for a second estimate. With \\(b(z)=12\\) on residues 2 and 8 modulo 9 and \\(447/64\\) on the other units, the increments of the unwrapped partial sum are\n\\[\n \\frac{\\mathbf 1_{z\\text{ odd}}+b(z)}z-\\frac{b(Tz)}{Tz}.\n\\]\nThe successive changes of its future minimum define \\(D_x\\). Thus a positive \\(D_x\\) is bounded by the sum of the first \\(t\\) increments for every \\(t\\ge1\\). For even \\(x\\) the first increment is nonpositive. For odd \\(x\\), the successor has high weight because \\(x\\) is a unit modulo 3. Unless \\(x\\) has high weight too, its first increment is strictly negative. A positive charge therefore has initial residue 2 or 8 mod 9 and first successor 8 mod 9. Also \\(xD_x\\le5+8/(3x+1)<K\\).\n\nGiven a ten-bit prefix \\(w\\), put \\(B_w=0\\) if it starts even. Otherwise compute residues mod 9 starting from 2 and applying the indicated shortcut branches, interpreting division by 2 as multiplication by 5 mod 9. Both admissible initial residues have the same continuation. For \\(t\\le10\\), put \\(a_t=2^t/3^{k_t}\\) and \\(c_t=\\sum_{i<t,\\ w_i=1}a_i\\), taking \\(a_0=1\\). Set\n\\[\n B_w=\\max\\left(0,\\min\\!\\left(K,\\ \\min_{1\\le t\\le10}\n [12+c_t-(1-10/(3F))b(T^t x)a_t]\\right)\\right)\n\\]\nand round upward to multiples of \\(2^{-20}\\). The bound \\(xD_x\\le B_w\\) follows immediately from the increment sum because \\((1-10/(3F))a_t\\le x/T^t x\\le a_t\\).\n\nFor every positive \\(\\lambda\\), the mean inequality and distinctness of parity words now give\n\\[\n W_L\\le\n \\sum_{w\\in\\{0,1\\}^{10}}\n \\sum_{z=0}^{L-10}\\binom{L-10}{z}\n \\big[B_w+\\lambda(|w|_1+z-\\alpha L)\\big]_+ .\n\\]\nHere \\(|w|_1\\) counts the ones. The summation over all words relaxes the integer constraints, and dropping negative contributions preserves the upper bound. The script takes the minimum over \\(\\lambda=p/8\\), \\(1\\le p\\le32\\), and the previous integer-count bound at each \\(L\\). Prefixes with the same pair \\((|w|_1,B_w)\\) share a suffix calculation. The sum of the terms through 864 plus the geometric remainder is bounded above by\n\\[\n \\tau=\\frac{595797}{5000000000000}.\n\\]\nThis is an outward rounding. The calculation uses integer and rational arithmetic, including bounds for the logarithms from the odd-power series at \\((x-1)/(x+1)\\).\n\n## 3. Consequence for period counts\n\nThe product identity around the cycles gives \\(\\sum_C g_C\\le R/3\\), where \\(g_C=P_C\\log 2-Q_C\\log3\\). Combining the bounds gives \\(\\sum_C g_C\\le64(s+\\tau)/189\\) uniformly for finite collections. The supremum over finite collections proves the stated sum bound because every summand is positive.\n\nFor any individual odd period \\(Q\\), the smallest positive gap is \\(\\lceil Q\\log_2 3\\rceil\\log2-Q\\log3\\). If it exceeds the new cap, that \\(Q\\) is excluded. Equidistribution of the irrational rotation gives a limiting excluded fraction of \\(1-\\text{cap}/\\log2\\), improving from about 96.561394% to 96.587060%. This percentage refers to candidate odd periods. It gives no probability for the existence of a cycle.\n\n## Reproduction and limits\n\n- Run `python3 exact.py` in this directory with `screen.json` present to reconstruct the certificate. No external Python dependencies are required. The companion `crosscheck.py` uses a second binomial evaluation.\n- Run `milfoil verify gap.milfoil --replay --evidence` for the five Milfoil checks. Version 0.1.0.dev98 ran two truncation rankings, the 64-residue control and two affine Z3 implications. The rankings use equal weights over precision targets of 7 to 14 decimal places. They concern the coarse allowance \\(6(31/32)^{N+1}/(1-31/32)\\) for the omitted terms. The equal-cost screen tied at depths 864 and 992 at 0.954434 bits, and the length-weighted screen selected 864. These weights are assumptions about a proof budget.\n- The affine checks verify implications given the specified constraints. The mathematical derivation and binomial calculation supply those constraints. This refinement has no Lean formalization. Any improved finite subtotal can replace \\(s\\) if it bounds the same quantity with the same parameters.\n",
+    "exact": "\"\"\"Exact sensitivity comparison. Only two mathematical inputs are taken externally.\nNo assertions in this module establish Faulconer's finite subtotal or Bařina's range.\n\"\"\"\nfrom fractions import Fraction as R\nfrom pathlib import Path\nfrom math import comb\nfrom decimal import Decimal as D, localcontext\nfrom collections import Counter\nimport json\nF=2**71\nBASE=R(9601633043,137438953472)\nOLDTAIL=R(321,2097152)\nOLDDEN=3*(1-R(1,64)*(R(4,3)+R(1,3*F)))\nOLD=R(10580237664102933069824,443902449389746650087423)\nDEN=3*(1-R(1,64))\nassert (BASE+OLDTAIL)/OLDDEN==OLD and DEN==R(189,64)\nK=R(321,64)\nH=27*2**526\nN0=531\nassert 2**(N0-1)<=H<2**N0\nA,B=6309,10000\nrho=R(967,1000)\nw=R(171,100)\ndef rnd(x,k):\n return R(-(-x.numerator*10**k//x.denominator),10**k)\ndef dec(x,n=22):\n with localcontext() as c:\n  c.prec=n\n  return str(D(x.numerator)/D(x.denominator))\ndef log(x):\n t=R(x-1,x+1)\n low=sum(2*t**k/k for k in range(1,81,2))\n return low,low+2*t**81/(81*(1-t*t))\ndef conditions():\n assert log(2)[0]-R(1,3*F)>R(A,B)*log(3)[1]\n assert ((1+w)/(2*rho))**B < w**A\n assert rho<R(31,32)\ndef suffix(n):\n # Tail count and first moment indexed by minimum required ones.\n c=[0]*(n+2);s=c.copy()\n z=1\n for k in range(n,-1,-1):\n  c[k]=c[k+1]+z\n  s[k]=s[k+1]+k*z\n  z=z*k//(n-k+1)\n assert c[0]==1<<n and s[0]==n*(1<<(n-1))\n return c,s\ndef count(L):\n # Every cut from floor(alpha L) down to six lower gives a valid bound.\n c,s=suffix(L)\n return min(B*(s[b+1]-b*c[b+1])//(A*L-b*B) for b in range((A*L)//B-6,(A*L)//B+1) if b*B<A*L)\nU=2**20\ndef prefix(r):\n # Consider each ordered word with time zero in the least significant bit.\n out=Counter()\n for word in range(1<<r):\n  if not word&1:\n   out[word.bit_count(),0]+=1\n   continue\n  a=R(1); c=R(0); h=K; res=2\n  for i in range(r):\n   if (word>>i)&1:\n    c+=a\n    a*=R(2,3)\n    res=((3*res+1)*5)%9\n   else:\n    a*=2\n    res=(res*5)%9\n   assert res%3\n   if i==0:assert res==8\n   b=12 if res in (2,8) else R(447,64)\n   h=min(h,12+c-(1-R(r,3*F))*b*a)\n  v=h*U\n  q=max(0,-(-v.numerator//v.denominator))\n  out[word.bit_count(),q]+=1\n assert sum(out.values())==1<<r\n for k in range(r+1):assert sum(n for (s,q),n in out.items()if k==s)==comb(r,k)\n return out\ndef weighted(L,r,weights,dual):\n # For lambda=p/8, upper bound xD via q/U and dualize the mean lower bound on k.\n # The common denominator is 8*B*U, suffix one count is z.\n n=L-r\n c,s=suffix(n)\n best=None; best_p=None\n for p in range(1,33):\n  slope=p*B*U\n  upper=0\n  for (k,q),mult in weights.items():\n   intercept=8*B*q+p*U*(B*k-A*L)\n   t=max(0,min(n+1,(-intercept)//slope+1))\n   upper+=mult*(slope*s[t]+intercept*c[t])\n  if best is None or upper<best:\n   best=upper\n   best_p=p\n dual[best_p]+=1\n return R(best,8*B*U)\ndef cert(N=864):\n conditions()\n assert N>=N0\n residual=K*rho**(N+1)/(1-rho)\n geometric=K*((R(2**N0,H)-1)*rho**N0+rho**(N0+1)/(1-rho))\n r=10\n weights=prefix(r)\n dual=Counter()\n unc=con=residual\n for L in range(N0,N+1):\n  factor=R(1,H)-R(1,2**L) if L==N0 else R(1,2**L)\n  cnt=K*count(L)\n  unc+=cnt*factor\n  ideal=weighted(L,r,weights,dual)\n  con+=min(cnt,ideal)*factor\n tails={'published':OLDTAIL,'geometric':geometric,'count':unc,'tenbit':con}\n assert 0<con<=unc<geometric<OLDTAIL\n best=rnd(con,13)\n values={'old':OLD,'ternary_only':(BASE+OLDTAIL)/DEN,'sharp_tail_only':(BASE+best)/OLDDEN,'both':(BASE+best)/DEN}\n assert values['both']<min(values['sharp_tail_only'],values['ternary_only'])<OLD\n a=log(2)\n olddensity=100*(1-OLD/a[1])\n newdensity=100*(1-values['both']/a[0])\n assert newdensity>olddensity\n return dict(truncation=N,tail_estimates={k:dec(v)for k,v in tails.items()},\n   distinct_prefix_groups=len(weights),dual_histogram=dict(dual),\n   rounded_tail=str(best),caps={k:dict(exact=str(v),decimal=dec(v))for k,v in values.items()},\n   unchanged_subtotal=str(BASE),zero_tail_limit=dec(BASE/DEN),\n   old_odd_limit_percent_upper=dec(olddensity),new_odd_limit_percent_lower=dec(newdensity),\n   geometric_remainder=dec(residual),phase_denominator=str(DEN))\nif __name__=='__main__':\n n=json.loads(Path('screen.json').read_text())['chosen']\n report=cert(n)\n Path('certificate.json').write_text(json.dumps(report,indent=2)+'\\n')\n print(json.dumps(report,indent=2))\n",
+    "crosscheck": "\"\"\"Independent arithmetic verification using actual 2 mod 9 representatives,\nPascal tail recursion and the binomial first-moment identity.\n\"\"\"\nfrom pathlib import Path\nfrom collections import Counter\nimport json\nfrom fractions import Fraction as R\nfrom math import comb\nfrom decimal import Decimal as D\ndef verify():\n target=json.loads(Path('certificate.json').read_text())\n F=1<<71\n K=R(321,64)\n W=1<<20\n n=864\n grouped=Counter()\n patterns=set()\n for h in range(1024):\n  x=2+9*h\n  v=x\n  bits=[]\n  cum=R(12)\n  ceiling=K if v%2 else 0\n  for i in range(10):\n   odd=v%2\n   if odd: cum+=R(2**i,3**sum(bits))\n   bits.append(odd)\n   v=(3*v+1)//2 if odd else v//2\n   b=12 if v%9 in (2,8) else R(447,64)\n   ceiling=min(ceiling,cum-b*R(2**len(bits),3**sum(bits))*(1-R(10,3*F)))\n  patterns.add(tuple(bits))\n  grouped[sum(bits),max(0,-((-ceiling*W)//1))]+=1\n assert len(patterns)==1024 and len(grouped)==52\n # H(n,k) = sum_{j>=k} C(n,j).\n def advance(pr):\n  return [2*pr[0]]+[x+y for x,y in zip(pr,pr[1:])]+[pr[-1]]\n old=[1]\n for _ in range(520): old=advance(old)\n prev=R(0); total=R(0)\n for j in range(531,n+1):\n  now=advance(old)\n  assert now[0]==1<<(j-10)\n  choices=[]\n  for p in range(1,33):\n   den=8*10000*W\n   top=0\n   for (k,v),many in grouped.items():\n    pivot=R(6309*j,10000)-k-R(8*v,p*W)\n    t=pivot//1+1\n    assert 0<t<j-10\n    term=R(p,8)*((j-10)*old[t-1]-pivot*now[t])\n    top+=term*many\n   choices.append(top)\n  best=min(choices)\n  # A separate integer-count clipping bound can only improve this.\n  total+=(best-prev)/(27*2**526 if j==531 else 2**(j-1))\n  old=now\n  prev=best\n total-=prev/(1<<n)\n total+=K*R(967,1000)**(n+1)*R(1000,33)\n tau=R(target['rounded_tail'])\n assert tau-R(1,10**13)<total<=tau\n assert (R(9601633043,137438953472)+tau)*R(64,189)==R(target['caps']['both']['exact'])\n print('Independent positive-part tail',D(total.numerator)/D(total.denominator))\n print('Outward target and combined rational confirmed')\nif __name__=='__main__':verify()\n",
+    "certificate": {
+      "truncation": 864,
+      "tail_estimates": {
+        "published": "0.000153064727783203125",
+        "geometric": "0.000002700419827198634882338",
+        "count": "2.441477074657445596919E-7",
+        "tenbit": "1.191593016743425993539E-7"
+      },
+      "distinct_prefix_groups": 52,
+      "dual_histogram": {
+        "14": 95,
+        "15": 83,
+        "13": 104,
+        "12": 47,
+        "16": 5
+      },
+      "rounded_tail": "595797/5000000000000",
+      "caps": {
+        "old": {
+          "exact": "10580237664102933069824/443902449389746650087423",
+          "decimal": "0.02383460077467037642256"
+        },
+        "ternary_only": {
+          "exact": "1374667157/57982058496",
+          "decimal": "0.02370849177586259665313"
+        },
+        "sharp_tail_only": {
+          "exact": "12887115702241420807859448315904/541873107165218078719998779296875",
+          "decimal": "0.02378253419819949876298"
+        },
+        "both": {
+          "exact": "11720763452323281679/495452160000000000000",
+          "decimal": "0.02365670068392331093884"
+        }
+      },
+      "unchanged_subtotal": "9601633043/137438953472",
+      "zero_tail_limit": "0.02365666033365029506582",
+      "old_odd_limit_percent_upper": "96.56139396608148023825",
+      "new_odd_limit_percent_lower": "96.58705952395092903213",
+      "geometric_remainder": "3.764533795813065326976E-11",
+      "phase_denominator": "189/64"
+    },
+    "screen": "\"\"\"Preregistered tail precision screen. Cost proxies are design weights.\"\"\"\nfrom fractions import Fraction as F\nimport json,subprocess\nfrom pathlib import Path\nC=F(31,32)\nTESTS=(608,736,864,992,1120,1248)\nLABELS=tuple(range(7,15))\nunit='one cycle of algebraic verification'\ndef design(cost):\n    prior={f'places{p}':1/len(LABELS) for p in LABELS}\n    tests={}\n    for n in TESTS:\n        # Coarse residual allowance after the last exact dyadic index n.\n        # Factor 5+ excluded by 6; denominator ignored for the screen.\n        err=6*C**(n+1)/(1-C)\n        likelihoods={}\n        for p in LABELS:\n            yes=int(err * 10**p <= 1)\n            likelihoods[f'places{p}']=dict(covered=yes,outstanding=1-yes)\n        tests['through'+str(n)]=dict(cost=cost(n),likelihoods=likelihoods)\n    return dict(version='milfoil/v1',operation='investigate',prior=prior,cost_unit=unit,tests=tests)\ndef call(request):\n    proc=subprocess.run(['milfoil','agent'],input=json.dumps(request),text=True,capture_output=True)\n    data=json.loads(proc.stdout)\n    if not data['ok']: raise ValueError(str(data)[:420])\n    print([(d['test'],round(d['bits_per_cost'],5)) for d in data['result']['ranking']])\n    return dict(request=request,response=data)\nif __name__=='__main__':\n    equal=call(design(lambda n:1))\n    by_length=call(design(lambda n:(n-530)/462))\n    n=int(equal['response']['result']['ranking'][0]['test'].removeprefix('through'))\n    print('Primary depth',n)\n    Path('screen.json').write_text(json.dumps(dict(equal=equal,by_length=by_length,chosen=n),indent=2)+'\\n')\n",
+    "design": {
+      "equal": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "places7": 0.125,
+            "places8": 0.125,
+            "places9": 0.125,
+            "places10": 0.125,
+            "places11": 0.125,
+            "places12": 0.125,
+            "places13": 0.125,
+            "places14": 0.125
+          },
+          "cost_unit": "one cycle of algebraic verification",
+          "tests": {
+            "through608": {
+              "cost": 1,
+              "likelihoods": {
+                "places7": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places8": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places9": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places10": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places11": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through736": {
+              "cost": 1,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places9": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places10": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places11": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through864": {
+              "cost": 1,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places11": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through992": {
+              "cost": 1,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places11": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through1120": {
+              "cost": 1,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places11": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places12": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places13": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through1248": {
+              "cost": 1,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places11": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places12": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places13": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places14": {
+                  "covered": 1,
+                  "outstanding": 0
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "places7": 0.125,
+              "places8": 0.125,
+              "places9": 0.125,
+              "places10": 0.125,
+              "places11": 0.125,
+              "places12": 0.125,
+              "places13": 0.125,
+              "places14": 0.125
+            },
+            "posterior": {
+              "places7": 0.125,
+              "places8": 0.125,
+              "places9": 0.125,
+              "places10": 0.125,
+              "places11": 0.125,
+              "places12": 0.125,
+              "places13": 0.125,
+              "places14": 0.125
+            },
+            "conflict": null,
+            "entropy_bits": 3.0,
+            "cost_unit": "one cycle of algebraic verification",
+            "history": [],
+            "ranking": [
+              {
+                "test": "through864",
+                "cost": 1.0,
+                "forecast": {
+                  "covered": 0.375,
+                  "outstanding": 0.625
+                },
+                "expected_bits": 0.9544340029249649,
+                "bits_per_cost": 0.9544340029249649
+              },
+              {
+                "test": "through992",
+                "cost": 1.0,
+                "forecast": {
+                  "covered": 0.625,
+                  "outstanding": 0.375
+                },
+                "expected_bits": 0.9544340029249649,
+                "bits_per_cost": 0.9544340029249649
+              },
+              {
+                "test": "through736",
+                "cost": 1.0,
+                "forecast": {
+                  "covered": 0.125,
+                  "outstanding": 0.875
+                },
+                "expected_bits": 0.5435644431995963,
+                "bits_per_cost": 0.5435644431995963
+              },
+              {
+                "test": "through1120",
+                "cost": 1.0,
+                "forecast": {
+                  "covered": 0.875,
+                  "outstanding": 0.125
+                },
+                "expected_bits": 0.5435644431995963,
+                "bits_per_cost": 0.5435644431995963
+              },
+              {
+                "test": "through608",
+                "cost": 1.0,
+                "forecast": {
+                  "covered": 0.0,
+                  "outstanding": 1.0
+                },
+                "expected_bits": 0.0,
+                "bits_per_cost": 0.0
+              },
+              {
+                "test": "through1248",
+                "cost": 1.0,
+                "forecast": {
+                  "covered": 1.0,
+                  "outstanding": 0.0
+                },
+                "expected_bits": 0.0,
+                "bits_per_cost": 0.0
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      },
+      "by_length": {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "places7": 0.125,
+            "places8": 0.125,
+            "places9": 0.125,
+            "places10": 0.125,
+            "places11": 0.125,
+            "places12": 0.125,
+            "places13": 0.125,
+            "places14": 0.125
+          },
+          "cost_unit": "one cycle of algebraic verification",
+          "tests": {
+            "through608": {
+              "cost": 0.16883116883116883,
+              "likelihoods": {
+                "places7": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places8": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places9": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places10": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places11": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through736": {
+              "cost": 0.4458874458874459,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places9": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places10": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places11": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through864": {
+              "cost": 0.7229437229437229,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places11": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through992": {
+              "cost": 1.0,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places11": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places12": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places13": {
+                  "covered": 0,
+                  "outstanding": 1
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through1120": {
+              "cost": 1.277056277056277,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places11": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places12": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places13": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places14": {
+                  "covered": 0,
+                  "outstanding": 1
+                }
+              }
+            },
+            "through1248": {
+              "cost": 1.5541125541125542,
+              "likelihoods": {
+                "places7": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places8": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places9": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places10": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places11": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places12": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places13": {
+                  "covered": 1,
+                  "outstanding": 0
+                },
+                "places14": {
+                  "covered": 1,
+                  "outstanding": 0
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "places7": 0.125,
+              "places8": 0.125,
+              "places9": 0.125,
+              "places10": 0.125,
+              "places11": 0.125,
+              "places12": 0.125,
+              "places13": 0.125,
+              "places14": 0.125
+            },
+            "posterior": {
+              "places7": 0.125,
+              "places8": 0.125,
+              "places9": 0.125,
+              "places10": 0.125,
+              "places11": 0.125,
+              "places12": 0.125,
+              "places13": 0.125,
+              "places14": 0.125
+            },
+            "conflict": null,
+            "entropy_bits": 3.0,
+            "cost_unit": "one cycle of algebraic verification",
+            "history": [],
+            "ranking": [
+              {
+                "test": "through864",
+                "cost": 0.7229437229437229,
+                "forecast": {
+                  "covered": 0.375,
+                  "outstanding": 0.625
+                },
+                "expected_bits": 0.9544340029249649,
+                "bits_per_cost": 1.3202051178183647
+              },
+              {
+                "test": "through736",
+                "cost": 0.4458874458874459,
+                "forecast": {
+                  "covered": 0.125,
+                  "outstanding": 0.875
+                },
+                "expected_bits": 0.5435644431995963,
+                "bits_per_cost": 1.219062003680648
+              },
+              {
+                "test": "through992",
+                "cost": 1.0,
+                "forecast": {
+                  "covered": 0.625,
+                  "outstanding": 0.375
+                },
+                "expected_bits": 0.9544340029249649,
+                "bits_per_cost": 0.9544340029249649
+              },
+              {
+                "test": "through1120",
+                "cost": 1.277056277056277,
+                "forecast": {
+                  "covered": 0.875,
+                  "outstanding": 0.125
+                },
+                "expected_bits": 0.5435644431995963,
+                "bits_per_cost": 0.42563859789527714
+              },
+              {
+                "test": "through608",
+                "cost": 0.16883116883116883,
+                "forecast": {
+                  "covered": 0.0,
+                  "outstanding": 1.0
+                },
+                "expected_bits": 0.0,
+                "bits_per_cost": 0.0
+              },
+              {
+                "test": "through1248",
+                "cost": 1.5541125541125542,
+                "forecast": {
+                  "covered": 1.0,
+                  "outstanding": 0.0
+                },
+                "expected_bits": 0.0,
+                "bits_per_cost": 0.0
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      },
+      "chosen": 864
+    },
+    "native_run": "RUN-32947d0e7729e1d6c0d768169d73aba0"
+  }
+}

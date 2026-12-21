@@ -1,0 +1,107 @@
+schema_version: '1.3'
+id: BC-6ca14cb4c1064162b202b128e831bbcd
+submission_id: RUN-6ca14cb4c1064162b202b128e831bbcd
+input_method: source_material
+submission_sha256: ac4a42d373bd1b7b9f7924f391d9ef7870798b2cb955b9a92010b260484582a0
+completed_at: '2026-12-20T23:02:07.583221Z'
+claim_dispositions:
+- candidate_id: c-match
+  disposition: created
+  claim_id: C-40f1c8df60d15078905c1561e2af6650
+  reason: All field comparisons were exact. The two programs use different dyadic
+    and ternary recurrences and the same underlying proof. The claim is confined to
+    the observed replay.
+- candidate_id: c-pilot
+  disposition: created
+  claim_id: C-09eedcf589615982b41b7673d4e69ce8
+  reason: The exit messages and late count support the report on the truncated checker
+    alone. The six pilot exits furnish no counterexample.
+created:
+  claims:
+  - claims/C-09eedcf589615982b41b7673d4e69ce8.yaml
+  - claims/C-40f1c8df60d15078905c1561e2af6650.yaml
+  evidence:
+  - evidence/E-20ee64bb161e53eb9d3703b8c557fc71.yaml
+  - evidence/E-6da7373cd1f65457bbb0addd15b700cd.yaml
+  sources:
+  - sources/S-018c6ef83ad75874b61fbe99a8dba11b.yaml
+  - sources/S-cbecc58a04c95c2baa62d69ecfe03ed5.yaml
+  - sources/S-eafcdd5e7f935e709368526d0e80bcee.yaml
+  graph:
+  - graph/R-6dd2acc2846e5a939602af6eed67bc47.yaml
+  questions:
+  - questions/Q-e5939e375b3255c09999ca66b9d7b87e.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-09eedcf589615982b41b7673d4e69ce8.yaml
+- claims/C-40f1c8df60d15078905c1561e2af6650.yaml
+- evidence/E-20ee64bb161e53eb9d3703b8c557fc71.yaml
+- evidence/E-6da7373cd1f65457bbb0addd15b700cd.yaml
+- graph/R-6dd2acc2846e5a939602af6eed67bc47.yaml
+- questions/Q-e5939e375b3255c09999ca66b9d7b87e.yaml
+- sources/S-018c6ef83ad75874b61fbe99a8dba11b.yaml
+- sources/S-cbecc58a04c95c2baa62d69ecfe03ed5.yaml
+- sources/S-eafcdd5e7f935e709368526d0e80bcee.yaml
+connection_review:
+- considered_claim_ids:
+  - C-64659683fd0f5291a4d4e801950f0920
+  outcome: linked
+  reason: The execution profiles come from the same partitioned tree as the fixed-floor
+    certificate. Changing the partition or pruning policy can change agreement even
+    at the same floor. Agreement is a reproducibility check only.
+  candidate_id: c-match
+- considered_claim_ids:
+  - C-64659683fd0f5291a4d4e801950f0920
+  outcome: no_justified_connection
+  reason: Losing high bits in the supplemental sample checker is not a property of
+    the original representative-carrying checker or of the fixed-floor proposition.
+  candidate_id: c-pilot
+follow_up_gaps: []
+counts:
+  created_claims: 2
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 1
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 054edb417fdaeafaede3a8819adbf7a2598b8f562d1ffff719e6a16794bb425e
+model_decisions_sha256: 0e35a0ebba74ffdd1695c074adfa157ba6c2b8ad7e8274f3b6f1e83f71ad4e7e
+admission_decisions:
+  claims:
+    c-match:
+      action: accept
+      reason: All field comparisons were exact. The two programs use different dyadic
+        and ternary recurrences and the same underlying proof. The claim is confined
+        to the observed replay.
+    c-pilot:
+      action: accept
+      reason: The exit messages and late count support the report on the truncated
+        checker alone. The six pilot exits furnish no counterexample.
+  connection_review:
+    c-match:
+      considered_claim_ids:
+      - C-64659683fd0f5291a4d4e801950f0920
+      outcome: linked
+      reason: The execution profiles come from the same partitioned tree as the fixed-floor
+        certificate. Changing the partition or pruning policy can change agreement
+        even at the same floor. Agreement is a reproducibility check only.
+    c-pilot:
+      considered_claim_ids:
+      - C-64659683fd0f5291a4d4e801950f0920
+      outcome: no_justified_connection
+      reason: Losing high bits in the supplemental sample checker is not a property
+        of the original representative-carrying checker or of the fixed-floor proposition.
+  follow_up_gaps: []
+edition: 1

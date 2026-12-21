@@ -1,0 +1,54 @@
+id: C-770c0af8d2375dd2b2ef1399d03f7cef
+class: derived_inference
+statement: Under (T) and positive lower natural density of predecessors for every
+  fixed odd unit, any positive start missing 1 implies that a fixed a≥2 has N_H(a)≥cH
+  for every sufficiently large H and some c>0.
+uncertainty: medium
+evidence_ids:
+- E-ff91e4fc69a15ffc84300026bb5e3bd0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+      - Each fixed positive odd a prime to three is reached by at least λ_a X positive
+        odd starts up to X, for some λ_a>0 and all sufficiently large X.
+    observed: {}
+  outcome:
+    name: Pointwise lower density with peak control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under (T) and positive lower natural density of predecessors for every
+        fixed odd unit, any positive start missing 1 implies that a fixed a≥2 has
+        N_H(a)≥cH for every sufficiently large H and some c>0.
+  provenance:
+    evidence_ids:
+    - E-ff91e4fc69a15ffc84300026bb5e3bd0
+    source_ids:
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    derivation:
+      kind: calculated
+      method: Report §6. Choose B then D after the lower density constant. Intersect
+        the uncontrolled target set with the paths reaching B below DX. Finite terminal
+        paths fit below DX eventually. Exclude finitely many starts below the least
+        missed unit.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - Use P_z for unrestricted first odd entry at most z, with separate failure.
+        At α=1.001, r=α^(−3), Y=X^(1/α), assume the laws of P_(X^r) on uniform odds
+        up to X and Y differ by O((log X)^(−γ)) in total variation for all large X,
+        with a fixed γ>0.
+      - Each fixed positive odd a prime to three is reached by at least λ_a X positive
+        odd starts up to X, for some λ_a>0 and all sufficiently large X.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1

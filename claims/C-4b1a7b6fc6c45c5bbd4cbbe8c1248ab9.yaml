@@ -1,0 +1,50 @@
+id: C-4b1a7b6fc6c45c5bbd4cbbe8c1248ab9
+class: derived_inference
+statement: For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be
+  its least odd period, P the total divisions by two, M the minimum, H the number
+  of odd states at least 2M, and F=2075 times 2^60. If all positive starts below F
+  reach one and (P,Q)=(1474268398261,930159797213), then H≥341433482726, or more than
+  36.70697% of the odd dates.
+uncertainty: medium
+evidence_ids:
+- E-0d24c6ccc08158adac2683f5d0e0356d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be its
+        least odd period, P the total divisions by two, M the minimum, H the number
+        of odd states at least 2M, and F=2075 times 2^60.
+      - All positive starts below F reach one and P=1474268398261, Q=930159797213.
+    observed: {}
+  outcome:
+    name: Lower bound for the fraction of high odd states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be
+        its least odd period, P the total divisions by two, M the minimum, H the number
+        of odd states at least 2M, and F=2075 times 2^60. If all positive starts below
+        F reach one and (P,Q)=(1474268398261,930159797213), then H≥341433482726, or
+        more than 36.70697% of the odd dates.
+  provenance:
+    evidence_ids:
+    - E-0d24c6ccc08158adac2683f5d0e0356d
+    source_ids:
+    - S-147f8c8736c45b3b8b1fec379b293079
+    - S-bbc6a18fadf453bfaecabeb34b70ac8f
+    derivation:
+      kind: calculated
+      method: For the selected pair, depth-five ancestor restrictions on each low-return
+        word give k=27,t=17 and loss 789643312718 at M≤3117686247584614529020. Thus
+        44H≥17Q−789643312718.
+      inputs:
+      - Short-return count using exact rational phase cells, odd dyadic progressions
+        and common verification floor F.
+      - Inverse restrictions concern ordinary positive ancestors. The full below-floor
+        assumption is required and the inequality alone does not exclude this candidate.
+edition:
+  submission_id: RUN-3264429921b643cb8cb3e801215f18a1
+  number: 1

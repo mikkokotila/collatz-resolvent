@@ -1,0 +1,41 @@
+id: C-b5e460ee973155e4a748d087794939d0
+class: derived_inference
+statement: After the earlier cap G0 takes effect, a block of 10^12 successive odd
+  periods has at least 2071768327 extra exclusions from G1.
+uncertainty: medium
+evidence_ids:
+- E-481b7b1ee05756cbbdfd93419db95a10
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - The previous threshold is G0 throughout the block.
+    observed: {}
+  outcome:
+    name: Trillion-term uniform gain
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: After the earlier cap G0 takes effect, a block of 10^12 successive odd
+        periods has at least 2071768327 extra exclusions from G1.
+  provenance:
+    evidence_ids:
+    - E-481b7b1ee05756cbbdfd93419db95a10
+    source_ids:
+    - S-624a5d848a0c5fbdaadca90358265eaf
+    - S-21ca902293c6593d8cb5ae589b34018a
+    - S-2691f9ecebf057d1b2cb74b7956b5c5f
+    derivation:
+      kind: calculated
+      method: one-sided grid perturbation and integer partitioning
+      inputs:
+      - G0=10580237664102933069824/443902449389746650087423 and G1=14796553482899141197/660602880000000000000.
+      - Conditional on verification below 2^71 and the finite cap calculations.
+      - The previous threshold is G0 throughout the block.
+edition:
+  submission_id: RUN-1ab1e0777a82a167ba3d03f3d4f9188a
+  number: 1

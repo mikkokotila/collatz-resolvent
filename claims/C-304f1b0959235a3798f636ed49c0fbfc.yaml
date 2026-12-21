@@ -1,0 +1,38 @@
+id: C-304f1b0959235a3798f636ed49c0fbfc
+class: derived_inference
+statement: In the inspected Corollary 29 companion program, the final holdout counter
+  ignores returned failures from the depth-25 subtrees whenever c ≥ 2300, including
+  c = 8192 for S = 2^73.
+uncertainty: medium
+evidence_ids:
+- E-198f52f3d05c5b6b9367cf2a06aef711
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The program completes normally, ignoring any unrelated failures.
+      - No claim about which value an actual subtree would return.
+  outcome:
+    name: Failure accounting at higher floors
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the inspected Corollary 29 companion program, the final holdout counter
+        ignores returned failures from the depth-25 subtrees whenever c ≥ 2300, including
+        c = 8192 for S = 2^73.
+  provenance:
+    evidence_ids:
+    - E-198f52f3d05c5b6b9367cf2a06aef711
+    source_ids:
+    - S-420eedae3a825feb8a1dd116b9883a5e
+    derivation:
+      kind: calculated
+      method: Source inspection of main and iteration
+      inputs:
+      - The program completes normally, ignoring any unrelated failures.
+      - No claim about which value an actual subtree would return.
+edition:
+  submission_id: RUN-08e5c0ca5df5442cbae8a40d3207ecbf
+  number: 1

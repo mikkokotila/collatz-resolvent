@@ -1,0 +1,22 @@
+id: E-0a76b65769d156c281582870fb2fea8a
+kind: derivation
+summary: The earlier phase is 72057431991 odd steps away. Restart the finite prefix
+  test wherever at least 128 terms remain. Fewer than 128 uncovered terms cost at
+  most 128 units of surplus. The rational bounds in verify.py establish strict positivity.
+source_ids:
+- S-fef7b162778556df90193ca2bb6d62e5
+- S-61767d2ff55e5f80b4fec457b7664a7f
+independent: false
+limitations:
+- The integer results assume all positive starts below F reach one and use the fully
+  closed 128-step prefix enumeration at that floor.
+- The arithmetic control is provably nonintegral. No integer period has been eliminated
+  by this round.
+- The two numerical implementations are checks of one derivation, not independent
+  mathematical research.
+premise_claim_ids:
+- C-a0326bf37e315ec4a4de457a76da91cd
+- C-64659683fd0f5291a4d4e801950f0920
+- C-40f1c8df60d15078905c1561e2af6650
+claim_ids:
+- C-2fec5032cc6c54579a582cfca4c2595d

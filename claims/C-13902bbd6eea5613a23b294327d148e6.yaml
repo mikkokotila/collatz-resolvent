@@ -1,0 +1,39 @@
+id: C-13902bbd6eea5613a23b294327d148e6
+class: derived_inference
+statement: All 64 residues were checked. Exactly x=59 has 17x=43 modulo 64. Direct
+  iteration gives the same singleton for 110110. This finite control checks an anchor
+  identity only.
+uncertainty: medium
+evidence_ids:
+- E-caf3bfe1e6f7506096b9c17f222618bb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"modulus":64,"multiplier":17,"symbols":2,"width":1,"word":0}
+      - controls={"initial":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63]}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 64 residues were checked. Exactly x=59 has 17x=43 modulo 64. Direct
+        iteration gives the same singleton for 110110. This finite control checks
+        an anchor identity only.
+  provenance:
+    evidence_ids:
+    - E-caf3bfe1e6f7506096b9c17f222618bb
+    source_ids:
+    - S-dfb19d3adc91515ab6483613c23065c8
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"modulus":64,"multiplier":17,"symbols":2,"width":1,"word":0}
+      - controls = {"initial":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63]}
+edition:
+  submission_id: RUN-12663b11d63218b82320378d44835ed1
+  number: 1

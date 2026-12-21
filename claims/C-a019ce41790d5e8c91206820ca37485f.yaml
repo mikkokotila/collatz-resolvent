@@ -1,0 +1,38 @@
+id: C-a019ce41790d5e8c91206820ca37485f
+class: derived_inference
+statement: For D=10, a=6 and x=0, reducing the original step modulo the new circumference
+  6 gives 0 but the first return to [0,6) lands at 2.
+uncertainty: medium
+evidence_ids:
+- E-3753c4e306995055b1ca6b7ca1122698
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Rotation of step a on [0,D).
+      - Induce on [0,max(a,D−a)).
+    observed: {}
+  outcome:
+    name: Rejected high-step induction rule
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For D=10, a=6 and x=0, reducing the original step modulo the new circumference
+        6 gives 0 but the first return to [0,6) lands at 2.
+  provenance:
+    evidence_ids:
+    - E-3753c4e306995055b1ca6b7ca1122698
+    source_ids:
+    - S-fa056ee927835d75a7428199348489e5
+    - S-3a90829857c7511382ae61965169a68b
+    derivation:
+      kind: calculated
+      method: a direct two-step integer counterexample retained in support.py
+      inputs:
+      - Rotation of step a on [0,D).
+      - Induce on [0,max(a,D−a)).
+edition:
+  submission_id: RUN-4cce5f31cc649fd176041e72accede21
+  number: 1

@@ -1,0 +1,847 @@
+{
+  "schema_version": "1.5",
+  "id": "RUN-1d6043432ca24abe9378c464ee5f2e61",
+  "input_method": "source_material",
+  "created_at": "2026-12-20T22:58:53.300807+00:00",
+  "researcher": "Codex",
+  "title": "Collatz | disjoint valuation histories at the fixed candidate period",
+  "scope": "Ordinary odd Collatz equation on positive odd rationals of exact period 930159797213 with 1474268398261 divisions. Use F=2075 times 2^60. Check disjoint 45-step valuation histories, normalized reciprocal means, segment bounds and inverse paths through nine odd steps.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "The orbit is proved nonintegral. The disjoint histories do not enforce sliding-window distinctness or test whether the integer residue lies in the required real interval. No integer period is excluded. Computer-assisted proof subject to review."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Ordinary odd Collatz equation on positive odd rationals of exact period 930159797213 with 1474268398261 divisions. Use F=2075 times 2^60. Check disjoint 45-step valuation histories, normalized reciprocal means, segment bounds and inverse paths through nine odd steps.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "The orbit is proved nonintegral. The disjoint histories do not enforce sliding-window distinctness or test whether the integer residue lies in the required real interval. No integer period is excluded. Computer-assisted proof subject to review."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Disjoint histories and exact rational lift",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.proof, sections 1 through 4",
+      "excerpt": "Phase cells, recurrence and the nonintegrality obstruction.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-count",
+      "kind": "simulation",
+      "title": "Exact depth-nine transfer",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.replay and certificate",
+      "excerpt": "153 integer transfer counts and rational logarithm checks, with explicit saturation and bounds.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-90d6763daba7f26d4e17f97fc49117b3",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:90d6763daba7f26d4e17f97fc49117b3afce2ef7d708ceca7c7cc514602038af",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[\"Word counts and rotation occupancy bounds come from the separate proof.\"],\"domain\":{},\"id\":\"remaining\",\"question\":\"mathematical_possibility\",\"statement\":\"Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"remaining\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-packed",
+      "kind": "derivation",
+      "summary": "On 153 phase cells a backward transfer gives at least 5213920896 words per ordinary block with controlled auxiliary reciprocal mean and nine preceding reset levels. The candidate rotation leaves at most 4802171796 forbidden earlier words. A periodic affine lift using the recorded normalized gap converts the cyclic assignment into exact rational heights above the auxiliary ones. Two identical 49-step histories inside a zero-level run exclude integrality. The proof and replay are included.",
+      "source_ids": [
+        "s-proof",
+        "s-count"
+      ],
+      "independent": false,
+      "limitations": [
+        "The orbit is proved nonintegral. The disjoint histories do not enforce sliding-window distinctness or test whether the integer residue lies in the required real interval. No integer period is excluded. Computer-assisted proof subject to review."
+      ],
+      "premise_claim_ids": [
+        "C-a0326bf37e315ec4a4de457a76da91cd"
+      ]
+    },
+    {
+      "id": "e-90d6763daba7f26d4e17f97fc49117b3",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain. reported remaining z3=supported.",
+      "source_ids": [
+        "s-90d6763daba7f26d4e17f97fc49117b3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-packed",
+      "class": "derived_inference",
+      "statement": "At Q=930159797213, P=1474268398261 and F=2075 times 2^60 there exists a positive odd rational Collatz cycle of least odd period Q with 20,670,217,715 distinct consecutive disjoint 45-step valuation histories. Every inverse path integral at three through nine odd steps stays above F, every segment has sum of F/x−0.541 below 128, and the cycle mean exceeds 0.474664646943. The orbit fails integrality on unmarked windows.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-packed"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary odd Collatz equation on positive odd rationals of exact period 930159797213 with 1474268398261 divisions. Use F=2075 times 2^60. Check disjoint 45-step valuation histories, normalized reciprocal means, segment bounds and inverse paths through nine odd steps.",
+              "The orbit is proved nonintegral. The disjoint histories do not enforce sliding-window distinctness or test whether the integer residue lies in the required real interval. No integer period is excluded. Computer-assisted proof subject to review."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Finite disjoint-history packing on a closed rational cycle"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At Q=930159797213, P=1474268398261 and F=2075 times 2^60 there exists a positive odd rational Collatz cycle of least odd period Q with 20,670,217,715 distinct consecutive disjoint 45-step valuation histories. Every inverse path integral at three through nine odd steps stays above F, every segment has sum of F/x−0.541 below 128, and the cycle mean exceeds 0.474664646943. The orbit fails integrality on unmarked windows."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-packed"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-count"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Integer transfer with phase cells and exact affine lift",
+            "inputs": [
+              "F=2075 times 2^60",
+              "P=1474268398261",
+              "Q=930159797213",
+              "depth 9",
+              "45-step disjoint histories"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-90d6763daba7f26d4e17f97fc49117b3",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain. reported remaining z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-90d6763daba7f26d4e17f97fc49117b3"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "remaining z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-90d6763daba7f26d4e17f97fc49117b3"
+          ],
+          "source_ids": [
+            "s-90d6763daba7f26d4e17f97fc49117b3"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "remaining = Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d0",
+      "from": "c-packed",
+      "to": "C-a0326bf37e315ec4a4de457a76da91cd",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The normalized gap at the fixed candidate sets the scale of the periodic affine lift. It is also rechecked with rational logarithm bounds.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-packed"
+      ]
+    },
+    {
+      "id": "cross-2",
+      "from": "c-packed",
+      "to": "C-3f951c91b57b5c0aacba8b003aa054af",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Both constructions give rational controls at this exact pair. Distinct disjoint histories and the small-prime tests have been checked in separate constructions. Their joint satisfaction is not inferred.",
+      "evidence_ids": [
+        "e-packed"
+      ],
+      "uncertainty": "medium"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-period-entropy",
+      "question": "Can the joint packing of all overlapping integer windows, including windows across the disjoint block boundaries, exclude the last candidate at the original floor?",
+      "claim_ids": [
+        "c-packed"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Ordinary odd Collatz equation on positive odd rationals of exact period 930159797213 with 1474268398261 divisions. Use F=2075 times 2^60. Check disjoint 45-step valuation histories, normalized reciprocal means, segment bounds and inverse paths through nine odd steps.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can the joint packing of all overlapping integer windows, including windows across the disjoint block boundaries, exclude the last candidate at the original floor?"
+    ]
+  },
+  "method_metadata": {
+    "revision": "ef78a2b5898ff1e1360b0023304e282a12a1eb90",
+    "question": "Q-dba9c6a513ed5db283b5bcdeb5f9ee07",
+    "planning": {
+      "scope": "Deterministic planning among eight hypothetical configurations, indexed by whether endpoint-conditioned packing, ancestor filtering and phase refinement materially change the entropy bound. Equal design weights. A joint transfer screens all three in one setup with a comparative baseline. No orbit prior.",
+      "request": {
+        "version": "milfoil/v1",
+        "operation": "investigate",
+        "cost_unit": "one transfer setup",
+        "prior": {
+          "000": 0.125,
+          "001": 0.125,
+          "010": 0.125,
+          "011": 0.125,
+          "100": 0.125,
+          "101": 0.125,
+          "110": 0.125,
+          "111": 0.125
+        },
+        "tests": {
+          "endpoint": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 1,
+                "1": 0
+              },
+              "010": {
+                "0": 1,
+                "1": 0
+              },
+              "011": {
+                "0": 1,
+                "1": 0
+              },
+              "100": {
+                "0": 0,
+                "1": 1
+              },
+              "101": {
+                "0": 0,
+                "1": 1
+              },
+              "110": {
+                "0": 0,
+                "1": 1
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          },
+          "ancestry": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 1,
+                "1": 0
+              },
+              "010": {
+                "0": 0,
+                "1": 1
+              },
+              "011": {
+                "0": 0,
+                "1": 1
+              },
+              "100": {
+                "0": 1,
+                "1": 0
+              },
+              "101": {
+                "0": 1,
+                "1": 0
+              },
+              "110": {
+                "0": 0,
+                "1": 1
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          },
+          "phase": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 0,
+                "1": 1
+              },
+              "010": {
+                "0": 1,
+                "1": 0
+              },
+              "011": {
+                "0": 0,
+                "1": 1
+              },
+              "100": {
+                "0": 1,
+                "1": 0
+              },
+              "101": {
+                "0": 0,
+                "1": 1
+              },
+              "110": {
+                "0": 1,
+                "1": 0
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          },
+          "joint": {
+            "cost": 2,
+            "likelihoods": {
+              "000": {
+                "000": 1,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "001": {
+                "000": 0,
+                "001": 1,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "010": {
+                "000": 0,
+                "001": 0,
+                "010": 1,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "011": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 1,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "100": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 1,
+                "101": 0,
+                "110": 0,
+                "111": 0
+              },
+              "101": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 1,
+                "110": 0,
+                "111": 0
+              },
+              "110": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 1,
+                "111": 0
+              },
+              "111": {
+                "000": 0,
+                "001": 0,
+                "010": 0,
+                "011": 0,
+                "100": 0,
+                "101": 0,
+                "110": 0,
+                "111": 1
+              }
+            }
+          },
+          "all_sufficient": {
+            "cost": 1,
+            "likelihoods": {
+              "000": {
+                "0": 1,
+                "1": 0
+              },
+              "001": {
+                "0": 1,
+                "1": 0
+              },
+              "010": {
+                "0": 1,
+                "1": 0
+              },
+              "011": {
+                "0": 1,
+                "1": 0
+              },
+              "100": {
+                "0": 1,
+                "1": 0
+              },
+              "101": {
+                "0": 1,
+                "1": 0
+              },
+              "110": {
+                "0": 1,
+                "1": 0
+              },
+              "111": {
+                "0": 0,
+                "1": 1
+              }
+            }
+          }
+        }
+      },
+      "response": {
+        "version": "milfoil/v1",
+        "ok": true,
+        "result": {
+          "prior": {
+            "000": 0.125,
+            "001": 0.125,
+            "010": 0.125,
+            "011": 0.125,
+            "100": 0.125,
+            "101": 0.125,
+            "110": 0.125,
+            "111": 0.125
+          },
+          "posterior": {
+            "000": 0.125,
+            "001": 0.125,
+            "010": 0.125,
+            "011": 0.125,
+            "100": 0.125,
+            "101": 0.125,
+            "110": 0.125,
+            "111": 0.125
+          },
+          "conflict": null,
+          "entropy_bits": 3.0,
+          "cost_unit": "one transfer setup",
+          "history": [],
+          "ranking": [
+            {
+              "test": "joint",
+              "cost": 2.0,
+              "forecast": {
+                "000": 0.125,
+                "001": 0.125,
+                "010": 0.125,
+                "011": 0.125,
+                "100": 0.125,
+                "101": 0.125,
+                "110": 0.125,
+                "111": 0.125
+              },
+              "expected_bits": 3.0,
+              "bits_per_cost": 1.5
+            },
+            {
+              "test": "endpoint",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.5,
+                "1": 0.5
+              },
+              "expected_bits": 1.0,
+              "bits_per_cost": 1.0
+            },
+            {
+              "test": "ancestry",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.5,
+                "1": 0.5
+              },
+              "expected_bits": 1.0,
+              "bits_per_cost": 1.0
+            },
+            {
+              "test": "phase",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.5,
+                "1": 0.5
+              },
+              "expected_bits": 1.0,
+              "bits_per_cost": 1.0
+            },
+            {
+              "test": "all_sufficient",
+              "cost": 1.0,
+              "forecast": {
+                "0": 0.875,
+                "1": 0.125
+              },
+              "expected_bits": 0.5435644431995963,
+              "bits_per_cost": 0.5435644431995963
+            }
+          ],
+          "assumption": "Test outcomes are independent conditional on the hypothesis."
+        }
+      }
+    },
+    "certificate": {
+      "Q": 930159797213,
+      "P": 1474268398261,
+      "F": 2392312122059207475200,
+      "marked": 20670217715,
+      "unmarked": 38,
+      "blocked": 4802171796,
+      "least": 5213920896,
+      "counts": [
+        6417959769,
+        6158692281,
+        8790844822,
+        7760594029,
+        9225856818,
+        7839556878,
+        9514031296,
+        7942897751,
+        7082748999,
+        8226873137,
+        7066772330,
+        6950193415,
+        5368125044,
+        5368125044,
+        8611065438,
+        7765501450,
+        8750098592,
+        7205539015,
+        8926851618,
+        7630413465,
+        6705734956,
+        6011354759,
+        5213920896,
+        8477382922,
+        7554565120,
+        6725015047,
+        7708719838,
+        6596407943,
+        8197435089,
+        6982707759,
+        6182944474,
+        7936119288,
+        7077659335,
+        11412523527,
+        11347607326,
+        9924647401,
+        8653366769,
+        12379759191,
+        10937984838,
+        10381117090,
+        11226403191,
+        9649734980,
+        11897639333,
+        9963934141,
+        9092958277,
+        8331854039,
+        6976341205,
+        6852908324,
+        10574360798,
+        9151714191,
+        11403615831,
+        9426401767,
+        8717367252,
+        10299254278,
+        8849091698,
+        8073532313,
+        13916696100,
+        12395658290,
+        19888461574,
+        17853396838,
+        15456554175,
+        20194393159,
+        17472192274,
+        16414406480,
+        18583152602,
+        16575477332,
+        14725873102,
+        17435987873,
+        15784004400,
+        14407773483,
+        12996993293,
+        10905582815,
+        10905582815,
+        19450054883,
+        17039661949,
+        21353087763,
+        19282950839,
+        16132558271,
+        20162260967,
+        17323368813,
+        14886781064,
+        13220126074,
+        11680638416,
+        19177117511,
+        17316862221,
+        14900836840,
+        19128542319,
+        16706128638,
+        15225132753,
+        19131183611,
+        16447277895,
+        14027855958,
+        14027855958,
+        16696119126,
+        15253121546,
+        14458704291,
+        14100644452,
+        12537221459,
+        10558013345,
+        10558013345,
+        15291791088,
+        14048204368,
+        13018160139,
+        15077248185,
+        13525038295,
+        12428666292,
+        14916887914,
+        13288715364,
+        11810654094,
+        11709615091,
+        10136608476,
+        8793930993,
+        14758168111,
+        13864964625,
+        11665888723,
+        11665888723,
+        13732502803,
+        12242055084,
+        11579534147,
+        14036632679,
+        12501530062,
+        11003897234,
+        15527020675,
+        13975442595,
+        12725385407,
+        21125016517,
+        19054190948,
+        17570937295,
+        16093024861,
+        21227151216,
+        19185115888,
+        17843534180,
+        22220781069,
+        19668025282,
+        17407219143,
+        16461989184,
+        19779505855,
+        17724063282,
+        16067981586,
+        16067981586,
+        13947978780,
+        11815445094,
+        11815445094,
+        10580901581,
+        9703134023,
+        8771608278,
+        11109002761,
+        9952099657,
+        8723497621,
+        8400617655,
+        10129521068,
+        8873438324,
+        7849293942
+      ]
+    },
+    "proof": "# A closed rational cycle with 20,670,217,715 distinct histories\n\n**Result for the remaining candidate.** Put $Q=930159797213$, $P=1474268398261$, $F=2075\\cdot 2^{60}$. There exists a positive cycle of odd rationals of least odd period $Q$, with $P$ divisions by two, under the exact equation $2^{a_i}x_{i+1}=3x_i+1$. The reduced numerators and denominators are odd, and the denominators are prime to three. It meets all the following tests.\n\n* All states and all inverse paths integral at three through nine odd steps stay above $F$.\n* Every contiguous segment has $\\sum(F/x_i-.541)<128$. The cycle mean exceeds $.474664646943$.\n* The first $\\lfloor Q/45\\rfloor=20670217715$ disjoint strings of 45 valuations are all distinct. A uniformly sampled marked string has entropy $\\log_2(20670217715)>34$ bits, the maximum on those marked starts.\n\nThe cycle is **provably nonintegral**. A pair of overlapping-window tests can detect the failure. Thus counting distinct histories on one fixed disjoint partition, even with exact closure, the stated local inequalities and the prescribed period, cannot by itself remove this candidate. This result gives no obstruction to checking all sliding windows or intersecting actual integer residue classes with their real intervals.\n\n## 1. Why 45 steps\n\nFor integers sharing one valuation history of length 45, compare states at any split $r$ steps from its beginning. Their difference at the split is divisible by $3^r$ by the past and by $2^{1+S}$ by the future, where $S$ counts the remaining divisions. For the latter, subtract the iterated affine equations and use oddness at the end. On a marked word below, $S\\ge (45-r)\\log_2 3-1+k_r$ with terminal level zero and current level $k_r$. The product therefore exceeds $F2^{k_r}$ since $3^{45}>F$. This is the scale of a dyadic height interval at the split. We impose distinctness of the entire valuation words even without requiring shared scale or phase. We do not impose every possible shorter-history constraint.\n\n## 2. A finite count conditioned on phase and endpoints\n\nSet $\\lambda=P/Q$ and $\\gamma=\\log_2 3$. For cyclic time $i$ define $f_i=\\{i\\lambda\\}$ and $b_i=\\lfloor f_i+\\lambda\\rfloor$. Choose integer levels $0\\le k_i\\le5$ and require $a_i=b_i+k_i-k_{i+1}\\ge1$. The auxiliary heights\n$$\n Y_i=F2^{f_i+k_i}\n$$\nthen satisfy $Y_{i+1}/Y_i=2^{\\lambda-a_i}$. For a block beginning at phase $f$ write $e_j=\\lfloor f+j\\lambda\\rfloor$ even for negative $j$.\n\nThe depth-$d$ test at an odd residue $r$ modulo $3^d$ uses $G_0=1$ and\n$$\n G_d(r)=\\max\\left(1,\\max_v 3\\cdot 2^{-v}G_{d-1}((2^v r-1)/3)\\right).\n$$\nHere $1\\le v\\le 2d$ and $2^v r\\equiv1\\bmod3$. This is the maximum leading gain of any permitted inverse path, including the empty one. Larger first exponents cannot improve the maximum since $3^d<2^{2d}$. A value $G_9=3^h/2^v$ is retained exactly. At block date $j$ our sufficient test is\n$$\n k_j+v+e_{j-h}\\ge e_j.\n$$\nIndeed $Y_j/F=2^{k_j+\\{f+(j-h)\\lambda\\}+h\\lambda+e_{j-h}-e_j}\\ge G_9$, as $\\lambda>\\gamma$. Nine previous exponents determine the current residue independently of the starting residue by the factor $3^9$ in the forward equation.\n\n**Count.** Require level zero at block positions $0,36,\\ldots,45$ and at positions $-9,\\ldots,-1$ supplied by the preceding block. All dates from 0 to 45 pass the depth-nine test. At every starting phase at least **5,213,920,896** different allowed words have\n$$\n .47499<\\frac1{45}\\sum_{j=0}^{44}\\frac F{Y_j}<.54 .\n$$\nHere are the exact calculation and its rounding details.\n\nPartition the reference coordinate $t=2^f\\in[1,2)$ using all $3^j/2^{\\lfloor j\\gamma\\rfloor}$ for $-45\\le j\\le9$ and a mesh of width $1/100$. This gives 153 cells. For each half-open cell $[l,h)$ take reference floors $e_j=\\lfloor\\log_2(l3^j)\\rfloor$, $-9\\le j\\le45$. To apply these floors at the exact candidate slope, match the critical cuts $2^{\\{j\\lambda\\}}$ and $2^{\\{j\\gamma\\}}$ by increasing piecewise linear interpolation including 1 and 2. The reference gaps between critical cuts exceed $10^{-6}$ and the displacement is below $10^{-15}$ since $0<(\\lambda-\\gamma)\\ln 2<10^{-21}$. The cut at zero stays fixed. Thus matching preserves all floors, including at the cuts. The displacement of any reciprocal weight between true and matched reference coordinates is below $10^{-14}$ by the formula $2^{e_j-k_j}/(t2^{j\\lambda})$.\n\nOn the reference cell count the integer score\n$$\n \\sum_{j=0}^{44}\\left\\lfloor\\frac{64\\cdot 2^{e_j}}{h3^j 2^{k_j}}\\right\\rfloor .\n$$\nKeep scores from 1368 to 1479 inclusive. The mean is at least $1368/(45\\cdot64)-10^{-14}$ and at most $1479/(45\\cdot64)+1/64+.01+10^{-14}$ since the reference weight is at most one with derivative of magnitude at most one on the cell. These bounds imply the claimed strict interval.\n\nThe program reset.cpp counts suffixes by level, residue modulo 19683 and score. Starting from the allowed terminal states, prepend a level $k$ and branch over $k'\\le\\min(5,k+b-1)$, with the deterministic next residue $(3r+1)2^{-(k+b-k')}\\bmod19683$. Add the score and apply the inverse test at the current date. States of equal current level with identical lists of child histogram indices have equal histograms. Their indices are packed in six 16-bit slots in a 128-bit integer, with zero meaning no paths, and leading zero slots irrelevant to the sum. Each count saturates at $2^{59}$, so additions are safe and yield lower bounds. For inverse gain comparisons the selected exponent never exceeds 15 since a winning gain is at least one, and any trial adds at most 18. Thus products in comparison are at most $3^9 2^{33}$, safely below $2^{64}$. The initial residue is obtained from the nine pure zero levels before the block. The independent small check in verify.py also verifies the depth-nine condition on every pure zero-level history at all phases. For a fixed starting phase and initial level, a valuation word determines every following level, so the count has no duplicates.\n\n## 3. Joining the blocks without repeating a marked word\n\nThere are $n=20670217715$ full blocks and 38 dates left over. Give the first two blocks and those 38 dates pure zero levels. The first two valuation words are different already in the sum of their first three entries. For the remaining full blocks proceed in increasing order of their starting phases. Each block passes the required nine preceding zeros to the next, independently of the chosen word. This also handles the join across the period boundary.\n\nFor two ordinary blocks with the same word, their reciprocal means differ by the factor $2^{f'-f}$ because they start at level zero and have identical relative height ratios. Thus a previously assigned ordinary block can forbid a word only if its phase is within the preceding $1/5$ turn, since $(.54/.47499)^5<2$. The full block phases rotate by $\\theta=\\{45P/Q\\}$ with $0<99\\theta-32<.008$. Every consecutive 99 phases are within $.008$ of a rotated grid of mesh $1/99$ since 32 and 99 are coprime. A preceding interval of length $1/5$ contains at most 23 points of each group by enlarging it at both ends. Including the exceptional blocks, at most\n$$\n 23\\lceil n/99\\rceil+2=4802171796\n$$\nwords are forbidden. This is below the available count. Greedy choice gives all the distinct marked histories on a single cyclic word.\n\n## 4. Exact rational realization and the integer obstruction\n\nThe division total telescopes to $P$. The affine return map has multiplier $3^Q/2^P<1$ and positive offset, hence a unique positive periodic orbit. The starting value is an odd integer offset divided by $2^P-3^Q$, since the initial summand of the offset is odd and all later ones even. Rotating proves the same at every date. Thus each exponent is exact for rational odd states. Coprimality of $P,Q$ gives least period $Q$.\n\nWrite $u=(P\\ln 2-Q\\ln3)/Q$ and $R_i=x_i/Y_i$. Then\n$$\n e^u R_{i+1}=R_i+1/(3Y_i),\\qquad\n \\operatorname{avg}R_i=\\frac{\\operatorname{avg}(F/Y_i)}{3F(e^u-1)} .\n$$\nThe range of $R_i$ is at most $Q/(3F)$ by bounding every positive increment and using periodicity. The exact logarithm bounds in verify.py give $.474664646943<3Fu<.474664646944$ via the positive $\\operatorname{atanh}$ series with geometric tail. Using $(Q-128)\\cdot .47499/Q$ for the lower auxiliary mean and one for the upper, together with $u\\le e^u-1\\le u/(1-u)$, gives $1.0006<R_i<3$ throughout. For an inverse path of length $h\\le9$ and exponent sum $v$, the endpoint is\n$$\n (2^v/3^h)\\left(x_i-\\sum_{j=1}^h3^{j-1}2^{-v_1-\\cdots-v_j}\\right).\n$$\nThe deducted sum is below $(3/2)^9$. When the path stays integral at three, its gain is at most $G_9$. Since $Y_i\\ge F G_9$ and $.0006F>(3/2)^9$, every such endpoint exceeds $F$.\n\nOrdinary full blocks have negative surplus at $.541$ since $R_i>1$. The exceptional run costs at most $128\\cdot .459$ and the two partial ordinary ends at most $90\\cdot .459$. This totals less than 128. Even a segment spanning multiple periods has the bound by removing complete laps of negative surplus. The true mean exceeds $3Fu$ by the strict inequality $\\ln(1+t)<t$ applied around the lap.\n\nFinally, the 128 consecutive zero-level dates supply 80 starting positions for 49-step windows with both endpoint levels zero. There are at most 50 such valuation words by partitioning the rotation at its 49 cuts. Two distinct starts therefore have the same 49 valuations. If the cycle were integral their difference would be divisible by $2^{1+S}\\ge3^{49}>6F$, while both are below $6F$ since $R_i<3$ and $k_i=0$. This proves nonintegrality and exhibits exactly how an unmarked sliding window escapes the disjoint-history test.\n\n## Replay\n\nRun python3 verify.py with a C++17 compiler available and assertions enabled. It rebuilds the 153 transfers and writes certificate.json. The proof uses the counts and explicit construction rather than enumerating the roughly trillion states. The planning receipt compares hypothetical design options. The solver receipt checks the final counting margin conditional on its numerical inputs.\n\n",
+    "check": {
+      "request": {
+        "version": "milfoil/v1",
+        "operation": "evaluate",
+        "claims": [
+          {
+            "id": "remaining",
+            "statement": "Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain.",
+            "question": "mathematical_possibility",
+            "assumptions": [
+              "Word counts and rotation occupancy bounds come from the separate proof."
+            ],
+            "parameters": {
+              "z3": {
+                "variables": {
+                  "allowed": "real",
+                  "blocked": "real"
+                },
+                "assumptions": [
+                  {
+                    "coefficients": {
+                      "allowed": 1
+                    },
+                    "op": ">=",
+                    "rhs": "5213920896"
+                  },
+                  {
+                    "coefficients": {
+                      "blocked": 1
+                    },
+                    "op": "<=",
+                    "rhs": "4802171796"
+                  }
+                ],
+                "target": {
+                  "coefficients": {
+                    "allowed": 1,
+                    "blocked": -1
+                  },
+                  "op": ">=",
+                  "rhs": "411749100"
+                }
+              }
+            },
+            "stages": [
+              {
+                "solvers": [
+                  "z3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "response": {
+        "version": "milfoil/v1",
+        "ok": true,
+        "result": {
+          "profiles": {
+            "logical_possibility": [],
+            "mathematical_possibility": [
+              {
+                "claim": {
+                  "id": "remaining",
+                  "statement": "Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain.",
+                  "assumptions": [
+                    "Word counts and rotation occupancy bounds come from the separate proof."
+                  ],
+                  "domain": {},
+                  "units": {},
+                  "question": "mathematical_possibility"
+                },
+                "evidence": [
+                  {
+                    "solver": "z3",
+                    "claim_id": "remaining",
+                    "kind": "constraint",
+                    "status": "supported",
+                    "details": {
+                      "assumptions": "sat",
+                      "negated_target": "unsat"
+                    },
+                    "limitations": [
+                      "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                    ],
+                    "counterexample": null
+                  }
+                ]
+              }
+            ],
+            "physical_feasibility": [],
+            "practical_feasibility": [],
+            "empirical_validity": []
+          }
+        }
+      },
+      "receipt_id": "sha256:90d6763daba7f26d4e17f97fc49117b3afce2ef7d708ceca7c7cc514602038af",
+      "purpose": "Given at least 5213920896 available words and at most 4802171796 forbidden words, at least 411749100 choices remain."
+    },
+    "replay": {
+      "build.py": "from fractions import Fraction as R\nfrom pathlib import Path\nimport math,subprocess,json\nQ=930159797213\nP=1474268398261\nF=2075<<60\nD,N=9,45\ndef floorlog(t):\n i=t.numerator.bit_length()-t.denominator.bit_length()\n return i-(t<R(2)**i)\ndef cuts(h):\n t=R(3)**h\n return t/R(2)**floorlog(t)\ndef phase(t,i):\n return floorlog(t*R(3)**i)\ndef panel():\n grid=sorted({cuts(i)for i in range(-N,D+1)}|{R(i,100)for i in range(100,201)})\n for l,h in zip(grid,grid[1:]):\n    e=[phase(l,i)for i in range(-D,N+1)]\n    assert all(phase((l+h)/2,i)==e[i+D] for i in range(-D,N+1))\n    w=[int((64<<e[i+D])/(h*3**i)) for i in range(N)]\n    yield [*e,*w]\nif __name__=='__main__':\n t=list(panel())\n Path('rows').write_text('\\n'.join(' '.join(map(str,v))for v in t)+'\\n')\n\n",
+      "verify.py": "\"\"\"Exact arithmetic for the disjoint-history construction. Keep assertions on.\"\"\"\nfrom build import *\nimport tempfile\ndef logs(x):\n u=R(x-1,x+1)\n a=sum(2*u**(2*j+1)/(2*j+1)for j in range(120))\n return a,a+2*u**241/(1-u*u)\nl2,h2=logs(2);l3,h3=logs(3)\na=P*l2-Q*h3;b=P*h2-Q*l3\nassert R(474664646943,10**12)<3*F*a/Q<3*F*b/Q<R(474664646944,10**12)\nassert b<R(1,10**9) and b/Q<R(1,10**21) and math.gcd(P,Q)==1\n# Exact rotation versus the panel's log(3)/log(2).\ncritical=sorted({cuts(i)for i in range(-N,D+1)}|{R(2)})\nassert len(critical)==56\nassert min(h-l for l,h in zip(critical,critical[1:]))>R(1,10**6)\nassert 2*N*b/Q<R(1,10**16)\n# Verify a pure zero-level path through the 9-step inverse test on every cell.\ndef G():\n vals=[(1,0,0)]\n for i in range(1,D+1):\n  new=[]\n  for x in range(3**i):\n   z=(1,0,0)\n   for v in range(1,2*i+1):\n    y=(x<<v)-1\n    if y%3:continue\n    c,j,w=vals[y//3%len(vals)]\n    z=max(z,(3*R(c)/(1<<v),j+1,w+v))\n   new.append(z)\n  vals=new\n return vals\ng=G();grid=list(panel())\nfor row in grid:\n r=0\n for i in range(D):\n  r=(3*r+1)*pow(2,row[i]-row[i+1],3**D)%3**D\n c,j,v=g[r]\n assert row[D-j]+v>=row[D]\nassert len(grid)==153\n# Pointwise score bounds, including the displacement of rational rotation cuts.\neps=R(1,10**14)\nu0=R('0.47499')\nassert R(1368,45*64)-eps>u0\nassert R(1479,45*64)+R(1,64)+R(1,100)+eps<R('.54')\nassert (R('.54')/u0)**5<2\nn,t=divmod(Q,N); assert t==38\ntheta=R(N*P%Q,Q)\nassert 0<theta*99-32<R(8,1000)\nassert R(1,5)+R(16,1000)<R(22,99)\nassert math.gcd(32,99)==1\nassert (3*P)//Q!= (3*P+N*P%Q)//Q\nblocked=23*math.ceil(R(n,99))+2\nassert blocked==4802171796\n# e^u-1 in [u,u/(1-u)].\nu=b/Q\nassert (Q-128)*u0/Q*(1-u)/(3*F*u)-Q*R(1,3*F)>R(10006,10000)\nassert Q/(3*F*a)+Q*R(1,3*F)<3\nassert R('1.0006')-R(3,2)**D/F>1\nassert R('.459')*(2*N+128)<128\nassert 3**N>F and 3**49>6*F and 128-49>49+1\nassert 2**34<n\nwith tempfile.TemporaryDirectory() as td:\n app=Path(td)/'program'\n subprocess.run(['c++','-O3','-std=c++17','reset.cpp','-o',str(app)],check=True)\n data='\\n'.join(' '.join(map(str,row)) for row in grid)+'\\n'\n ans=list(map(int,subprocess.check_output([str(app)],input=data,text=True).split()))\n assert len(ans)==153 and min(ans)==5213920896>blocked\n out=dict(Q=Q,P=P,F=F,marked=n,unmarked=t,blocked=blocked,least=min(ans),counts=ans)\n Path('certificate.json').write_text(json.dumps(out,indent=2)+'\\n')\n print('Certified',n,'distinct marked histories.',min(ans),'choices minimum.',blocked,'blocked at most.')\n\n",
+      "reset.cpp": "#include <array>\n#include <vector>\n#include <iostream>\n#include <map>\n#include <cassert>\n#include <algorithm>\n#include <cstdint>\nusing namespace std;\nusing u=uint64_t;\nconstexpr int D=9,N=45,K=6, M=19683, U=1479,L=1368;\nconstexpr u CAP=1ULL<<59;\nusing H=array<u,U+1>;\nstruct Gain{int j,v;};\nGain G[M],A[M];\nint mod=1;\nint p3(int j){int a=1;while(j-->0)a*=3;return a;}\nvoid init(){\n for(int i=1;i<=D;i++){\n  mod*=3;\n  for(int x=0;x<mod;x++){\n   Gain best={0,0};\n   int t=x;\n   for(int a=1;a<=2*i;a++){\n    t=t*2%mod;\n    if(t%3!=1)continue;\n    Gain c=G[t/3];c.j++;c.v+=a;\n    if((u(p3(c.j))<<best.v)>(u(p3(best.j))<<c.v))best=c;\n   }\n   A[x]=best;\n  }\n  copy(A,A+mod,G);\n }\n assert(mod==M);\n}\nint nextx(int x,int a){\n x=(3*x+1)%M;\n while(a-->0)x=(x+(x%2)*M)/2;\n return x;\n}\nint V[K][M],W[K][M],E[N+D+1],wt[N];\nu trial(){\n auto e=E+D;\n int r=0;\n for(int i=-D;i<0;i++) r=nextx(r,e[i+1]-e[i]);\n vector<H> old(2);old[1][0]=1;\n for(int k=0;k<K;k++)for(int x=0;x<M;x++)V[k][x]=(k==0 && G[x].v+e[N-G[x].j]>=e[N]);\n for(int i=N-1;i>=0;i--){\n  map<__uint128_t,int> ids;\n  vector<H> curr(1);\n  assert(old.size()<65536);\n  for(int k=0;k<K;k++){\n   ids.clear();\n   int b=e[i+1]-e[i],w=wt[i]>>k;\n   for(int x=0;x<M;x++){\n    W[k][x]=0;\n    if(i>=36 && k>0)continue; if(k+G[x].v+e[i-G[x].j]<e[i])continue;\n    __uint128_t key=0;int y=(3*x+1)%M;\n    for(int k2=k+b-1;k2>=0;k2--){\n     y=(y+(y%2)*M)/2;\n     if(k2<K)key=(key<<16)+V[k2][y];\n    }\n    if(!key)continue;\n    auto p=ids.emplace(key,curr.size());\n    W[k][x]=p.first->second;\n    if(!p.second)continue;\n    curr.emplace_back();auto &row=curr.back();\n    for(;key;key>>=16){\n     int z=key&65535;\n     if(!z)continue;\n     auto &prev=old[z];\n     for(int s=0;s+w<=U;s++)row[s+w]=min(CAP,row[s+w]+prev[s]);\n    }\n   }\n  }\n  old.swap(curr);\n  for(int k=0;k<K;k++)copy(W[k],W[k]+M,V[k]);\n }\n u out=0;\n for(int i=L;i<=U;i++)out=min(CAP,out+old[V[0][r]][i]);\n return out;\n}\nint main(){\n init();\n while(cin>>E[0]){\n  for(int i=1;i<=D+N;i++)cin>>E[i];\n  for(auto &k:wt)cin>>k;\n  cout<<trial()<<endl;\n }\n}\n\n",
+      "plan.py": "import json\nfrom pathlib import Path\nfrom milfoil import agent\nfrom itertools import product\nr=dict(version='milfoil/v1',operation='investigate',cost_unit='one transfer setup',prior={},tests={})\nstates=[''.join(map(str,x))for x in product(range(2),repeat=3)]\nr['prior']={i:1/8 for i in states}\nfor name,fn,cost in [('endpoint',lambda s:s[0],1),('ancestry',lambda s:s[1],1),('phase',lambda s:s[2],1),('joint',lambda s:s,2),('all_sufficient',lambda s:str(int(s=='111')),1)]:\n obs={s:fn(s)for s in states}\n r['tests'][name]=dict(cost=cost,likelihoods={s:{y:int(y==x)for y in sorted(set(obs.values()))} for s,x in obs.items()})\nans=agent.run(r)\nassert ans['ok']\nprint(ans['result']['ranking'])\nPath('plan.json').write_text(json.dumps(dict(scope='Deterministic planning among eight hypothetical configurations, indexed by whether endpoint-conditioned packing, ancestor filtering and phase refinement materially change the entropy bound. Equal design weights. A joint transfer screens all three in one setup with a comparative baseline. No orbit prior.',request=r,response=ans),indent=2))\n\n",
+      "check_forward.py": "from build import *\nimport tempfile\nwith tempfile.TemporaryDirectory() as td:\n app=Path(td)/'program'\n subprocess.run(['c++','-O3','-std=c++17','forward.cpp','-o',str(app)],check=True)\n cert=json.load(open('certificate.json'))\n forward_counts=[]\n for i,row in enumerate(panel()):\n  calc=int(subprocess.check_output([str(app)],input=' '.join(map(str,row))+'\\n',text=True))\n  assert calc==cert['counts'][i],(i,calc,cert['counts'][i])\n  forward_counts.append(calc)\n  if i%10==0:print(i+1,flush=True)\n assert len(forward_counts)==153\n Path('forward.json').write_text(json.dumps(forward_counts))\n print('153 forward traversals matched')\n\n",
+      "forward.cpp": "#define main unused_check\n#include \"reset.cpp\"\n#undef main\nint main(){\n init();\n for(int &v:E)cin>>v;\n for(int &v:wt)cin>>v;\n auto e=E+D;\n int r=0;\n for(int i=-D;i<0;i++) r=nextx(r,e[i+1]-e[i]);\n map<pair<int,int>,H> A;\n A[{r,0}][0]=1;\n for(int i=0;i<45;i++){\n  map<pair<int,int>,H> B;\n  for(auto &[p,a]:A){\n    auto [x,k]=p;\n    int s=wt[i]>>k;\n    for(int h=0;h<=(i>=35?0:5);h++){\n     int v=e[i+1]-e[i]+k-h;\n     if(v<1)continue;\n     int y=nextx(x,v);\n     if(h+G[y].v+e[i+1-G[y].j]<e[i+1])continue;\n     auto &b=B[{y,h}];\n     for(int j=0;j+s<=U;j++)b[j+s]=min(CAP,b[j+s]+a[j]);\n    }\n  }\n  A.swap(B);\n }\n u sum=0;\n for(auto &[p,a]:A)for(int j=L;j<=U;j++)sum=min(CAP,sum+a[j]);\n cout<<sum<<endl;\n}\n\n",
+      "forward.json": "[6417959769, 6158692281, 8790844822, 7760594029, 9225856818, 7839556878, 9514031296, 7942897751, 7082748999, 8226873137, 7066772330, 6950193415, 5368125044, 5368125044, 8611065438, 7765501450, 8750098592, 7205539015, 8926851618, 7630413465, 6705734956, 6011354759, 5213920896, 8477382922, 7554565120, 6725015047, 7708719838, 6596407943, 8197435089, 6982707759, 6182944474, 7936119288, 7077659335, 11412523527, 11347607326, 9924647401, 8653366769, 12379759191, 10937984838, 10381117090, 11226403191, 9649734980, 11897639333, 9963934141, 9092958277, 8331854039, 6976341205, 6852908324, 10574360798, 9151714191, 11403615831, 9426401767, 8717367252, 10299254278, 8849091698, 8073532313, 13916696100, 12395658290, 19888461574, 17853396838, 15456554175, 20194393159, 17472192274, 16414406480, 18583152602, 16575477332, 14725873102, 17435987873, 15784004400, 14407773483, 12996993293, 10905582815, 10905582815, 19450054883, 17039661949, 21353087763, 19282950839, 16132558271, 20162260967, 17323368813, 14886781064, 13220126074, 11680638416, 19177117511, 17316862221, 14900836840, 19128542319, 16706128638, 15225132753, 19131183611, 16447277895, 14027855958, 14027855958, 16696119126, 15253121546, 14458704291, 14100644452, 12537221459, 10558013345, 10558013345, 15291791088, 14048204368, 13018160139, 15077248185, 13525038295, 12428666292, 14916887914, 13288715364, 11810654094, 11709615091, 10136608476, 8793930993, 14758168111, 13864964625, 11665888723, 11665888723, 13732502803, 12242055084, 11579534147, 14036632679, 12501530062, 11003897234, 15527020675, 13975442595, 12725385407, 21125016517, 19054190948, 17570937295, 16093024861, 21227151216, 19185115888, 17843534180, 22220781069, 19668025282, 17407219143, 16461989184, 19779505855, 17724063282, 16067981586, 16067981586, 13947978780, 11815445094, 11815445094, 10580901581, 9703134023, 8771608278, 11109002761, 9952099657, 8723497621, 8400617655, 10129521068, 8873438324, 7849293942]"
+    },
+    "additional_check": "The initial forward samples of minimum, maximum and row 80 were extended to all 153 phase cells. Every count agreed. This traversal uses the same inverse gain table, so this is a recurrence cross-check only. The C++ warning in the renamed unused main function is harmless as the function is never called."
+  }
+}

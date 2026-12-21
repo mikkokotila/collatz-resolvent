@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.5",
+  "input_method": "simulation",
+  "created_at": "2026-12-20T22:22:05.966363+00:00",
+  "researcher": "Milfoil",
+  "title": "Can the total logarithmic gap estimate for nontrivial positive Collatz cycles be strengthened under the same verification and finite subtotal?",
+  "scope": "Can the total logarithmic gap estimate for nontrivial positive Collatz cycles be strengthened under the same verification and finite subtotal?",
+  "origin": {
+    "mode": "retrospective",
+    "coverage": "partial",
+    "limitations": [
+      "Local model results only. Review the saved receipts and assumptions before reuse."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Milfoil thread snapshot with 3 active checks.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Local model results only. Review the saved receipts and assumptions before reuse."
+    ],
+    "artifacts": []
+  },
+  "claims": [
+    {
+      "id": "c-22ebe18c76b8438752f9336fc618a65b",
+      "class": "derived_inference",
+      "statement": "The 64 arguments h=0,…,63 give every residue exactly once under h ↦ 3h+2 modulo 64, a finite instance of the odd branch of the shortcut parity bijection.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-22ebe18c76b8438752f9336fc618a65b"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "fixed={\"modulus\":64,\"multiplier\":3,\"symbols\":3,\"width\":1,\"word\":2}",
+              "controls={\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63]}"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "computation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The 64 arguments h=0,…,63 give every residue exactly once under h ↦ 3h+2 modulo 64, a finite instance of the odd branch of the shortcut parity bijection."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-22ebe18c76b8438752f9336fc618a65b"
+          ],
+          "source_ids": [
+            "s-22ebe18c76b8438752f9336fc618a65b"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "computation",
+            "inputs": [
+              "fixed = {\"modulus\":64,\"multiplier\":3,\"symbols\":3,\"width\":1,\"word\":2}",
+              "controls = {\"initial\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63]}"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-a62477adaeec6d19c3835f2b7da58f28",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under On the cross-band mass constraints from telescoping the inverse ternary scale, even-inside reciprocal mass is no larger than odd-outside reciprocal mass. reported ternary_occupation z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-a62477adaeec6d19c3835f2b7da58f28"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "On the cross-band mass constraints from telescoping the inverse ternary scale, even-inside reciprocal mass is no larger than odd-outside reciprocal mass."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "ternary_occupation z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-a62477adaeec6d19c3835f2b7da58f28"
+          ],
+          "source_ids": [
+            "s-a62477adaeec6d19c3835f2b7da58f28"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "ternary_occupation = On the cross-band mass constraints from telescoping the inverse ternary scale, even-inside reciprocal mass is no larger than odd-outside reciprocal mass."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-d8512aee1c9e9de9cc96302889ed17be",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under Assume R ≤ s + t + R/64, gap ≤ R/3, s ≤ 9601633043/137438953472, and t ≤ 595797/5000000000000. Then gap ≤ 11720763452323281679/495452160000000000000. reported conditional_bound z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-d8512aee1c9e9de9cc96302889ed17be"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Assume R ≤ s + t + R/64, gap ≤ R/3, s ≤ 9601633043/137438953472, and t ≤ 595797/5000000000000. Then gap ≤ 11720763452323281679/495452160000000000000."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "conditional_bound z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-d8512aee1c9e9de9cc96302889ed17be"
+          ],
+          "source_ids": [
+            "s-d8512aee1c9e9de9cc96302889ed17be"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "conditional_bound = Assume R ≤ s + t + R/64, gap ≤ R/3, s ≤ 9601633043/137438953472, and t ≤ 595797/5000000000000. Then gap ≤ 11720763452323281679/495452160000000000000."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-22ebe18c76b8438752f9336fc618a65b",
+      "kind": "simulation",
+      "summary": "computation simulation of state",
+      "source_ids": [
+        "s-22ebe18c76b8438752f9336fc618a65b"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation.",
+        "Replay checks the calculation, not the interpretation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-a62477adaeec6d19c3835f2b7da58f28",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under On the cross-band mass constraints from telescoping the inverse ternary scale, even-inside reciprocal mass is no larger than odd-outside reciprocal mass. reported ternary_occupation z3=supported.",
+      "source_ids": [
+        "s-a62477adaeec6d19c3835f2b7da58f28"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-d8512aee1c9e9de9cc96302889ed17be",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under Assume R ≤ s + t + R/64, gap ≤ R/3, s ≤ 9601633043/137438953472, and t ≤ 595797/5000000000000. Then gap ≤ 11720763452323281679/495452160000000000000. reported conditional_bound z3=supported.",
+      "source_ids": [
+        "s-d8512aee1c9e9de9cc96302889ed17be"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s-22ebe18c76b8438752f9336fc618a65b",
+      "kind": "simulation",
+      "title": "computation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:22ebe18c76b8438752f9336fc618a65bcc8087a7d3785c3f9bc48282d2f890e4",
+      "excerpt": "{\"coverage\":{\"budget\":10000,\"cardinalities\":{\"initial\":64},\"coverage\":\"exact\",\"covered_points\":64,\"cutoff_pairs_per_case\":{},\"evaluations\":64,\"exact_evaluations\":64,\"logical_points\":64,\"mode\":\"exact\",\"model_calls_upper_bound\":64,\"seed\":0,\"within_budget\":true},\"covered_points\":64,\"displays\":{\"state\":\"final remainder\"},\"evaluations\":64,\"model_calls\":64,\"omitted_rows\":0,\"remaining_rows\":40,\"roles\":{\"controlled\":[\"initial\"],\"fixed\":[\"modulus\",\"multiplier\",\"symbols\",\"width\",\"word\"],\"uncertain\":[]},\"rows\":[{\"controls\":{\"initial\":0},\"index\":0,\"inputs\":{\"initial\":0},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":2}},\"ticks\":{\"initial\":0}},{\"controls\":{\"initial\":1},\"index\":1,\"inputs\":{\"initial\":1},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":5}},\"ticks\":{\"initial\":1}},{\"controls\":{\"initial\":2},\"index\":2,\"inputs\":{\"initial\":2},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":8}},\"ticks\":{\"initial\":2}},{\"controls\":{\"initial\":3},\"index\":3,\"inputs\":{\"initial\":3},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":11}},\"ticks\":{\"initial\":3}},{\"controls\":{\"initial\":4},\"index\":4,\"inputs\":{\"initial\":4},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":14}},\"ticks\":{\"initial\":4}},{\"controls\":{\"initial\":5},\"index\":5,\"inputs\":{\"initial\":5},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":17}},\"ticks\":{\"initial\":5}},{\"controls\":{\"initial\":6},\"index\":6,\"inputs\":{\"initial\":6},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":20}},\"ticks\":{\"initial\":6}},{\"controls\":{\"initial\":7},\"index\":7,\"inputs\":{\"initial\":7},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":23}},\"ticks\":{\"initial\":7}},{\"controls\":{\"initial\":8},\"index\":8,\"inputs\":{\"initial\":8},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":26}},\"ticks\":{\"initial\":8}},{\"controls\":{\"initial\":9},\"index\":9,\"inputs\":{\"initial\":9},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":29}},\"ticks\":{\"initial\":9}},{\"controls\":{\"initial\":10},\"index\":10,\"inputs\":{\"initial\":10},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":32}},\"ticks\":{\"initial\":10}},{\"controls\":{\"initial\":11},\"index\":11,\"inputs\":{\"initial\":11},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":35}},\"ticks\":{\"initial\":11}},{\"controls\":{\"initial\":12},\"index\":12,\"inputs\":{\"initial\":12},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":38}},\"ticks\":{\"initial\":12}},{\"controls\":{\"initial\":13},\"index\":13,\"inputs\":{\"initial\":13},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":41}},\"ticks\":{\"initial\":13}},{\"controls\":{\"initial\":14},\"index\":14,\"inputs\":{\"initial\":14},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":44}},\"ticks\":{\"initial\":14}},{\"controls\":{\"initial\":15},\"index\":15,\"inputs\":{\"initial\":15},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":47}},\"ticks\":{\"initial\":15}},{\"controls\":{\"initial\":16},\"index\":16,\"inputs\":{\"initial\":16},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":50}},\"ticks\":{\"initial\":16}},{\"controls\":{\"initial\":17},\"index\":17,\"inputs\":{\"initial\":17},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":53}},\"ticks\":{\"initial\":17}},{\"controls\":{\"initial\":18},\"index\":18,\"inputs\":{\"initial\":18},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":56}},\"ticks\":{\"initial\":18}},{\"controls\":{\"initial\":19},\"index\":19,\"inputs\":{\"initial\":19},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":59}},\"ticks\":{\"initial\":19}},{\"controls\":{\"initial\":20},\"index\":20,\"inputs\":{\"initial\":20},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":62}},\"ticks\":{\"initial\":20}},{\"controls\":{\"initial\":21},\"index\":21,\"inputs\":{\"initial\":21},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":1}},\"ticks\":{\"initial\":21}},{\"controls\":{\"initial\":22},\"index\":22,\"inputs\":{\"initial\":22},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":4}},\"ticks\":{\"initial\":22}},{\"controls\":{\"initial\":23},\"index\":23,\"inputs\":{\"initial\":23},\"multiplicity\":1,\"predictions\":{\"baseline\":{\"state\":7}},\"ticks\":{\"initial\":23}}],\"run_id\":\"sha256:1746a4541a52afd2c3abd6a28b07e3608af848a4bbb6dd48bd45f877ff604d99\",\"surfaces\":{\"baseline\":{\"boundaries\":[],\"boundary_count\":null,\"count\":64,\"effect_basis\":\"first_to_last_at_first_point\",\"hits\":null,\"interactions\":[],\"minimum_region_size\":null,\"near_target\":{},\"observed_cutoffs\":{\"state\":{\"count\":64,\"levels\":[{\"hits\":1,\"threshold\":63},{\"hits\":2,\"threshold\":62},{\"hits\":3,\"threshold\":61},{\"hits\":4,\"threshold\":60},{\"hits\":5,\"threshold\":59},{\"hits\":6,\"threshold\":58},{\"hits\":7,\"threshold\":57},{\"hits\":8,\"threshold\":56},{\"hits\":9,\"threshold\":55},{\"hits\":10,\"threshold\":54},{\"hits\":11,\"threshold\":53},{\"hits\":12,\"threshold\":52},{\"hits\":13,\"threshold\":51},{\"hits\":14,\"threshold\":50},{\"hits\":15,\"threshold\":49},{\"hits\":16,\"threshold\":48},{\"hits\":17,\"threshold\":47},{\"hits\":18,\"threshold\":46},{\"hits\":19,\"threshold\":45},{\"hits\":20,\"threshold\":44},{\"hits\":21,\"threshold\":43},{\"hits\":22,\"threshold\":42},{\"hits\":23,\"threshold\":41},{\"hits\":24,\"threshold\":40},{\"hits\":25,\"threshold\":39},{\"hits\":26,\"threshold\":38},{\"hits\":27,\"threshold\":37},{\"hits\":28,\"threshold\":36},{\"hits\":29,\"threshold\":35},{\"hits\":30,\"threshold\":34},{\"hits\":31,\"threshold\":33},{\"hits\":32,\"threshold\":32},{\"hits\":33,\"threshold\":31},{\"hits\":34,\"threshold\":30},{\"hits\":35,\"threshold\":29},{\"hits\":36,\"threshold\":28},{\"hits\":37,\"threshold\":27},{\"hits\":38,\"threshold\":26},{\"hits\":39,\"threshold\":25},{\"hits\":40,\"threshold\":24},{\"hits\":41,\"threshold\":23},{\"hits\":42,\"threshold\":22},{\"hits\":43,\"threshold\":21},{\"hits\":44,\"threshold\":20},{\"hits\":45,\"threshold\":19},{\"hits\":46,\"threshold\":18},{\"hits\":47,\"threshold\":17},{\"hits\":48,\"threshold\":16},{\"hits\":49,\"threshold\":15},{\"hits\":50,\"threshold\":14},{\"hits\":51,\"threshold\":13},{\"hits\":52,\"threshold\":12},{\"hits\":53,\"threshold\":11},{\"hits\":54,\"threshold\":10},{\"hits\":55,\"threshold\":9},{\"hits\":56,\"threshold\":8},{\"hits\":57,\"threshold\":7},{\"hits\":58,\"threshold\":6},{\"hits\":59,\"threshold\":5},{\"hits\":60,\"threshold\":4},{\"hits\":61,\"threshold\":3},{\"hits\":62,\"threshold\":2},{\"hits\":63,\"threshold\":1},{\"hits\":64,\"threshold\":0}],\"omitted\":0}},\"omitted_pairs\":0,\"ranges\":{\"state\":{\"max\":{\"controls\":{\"initial\":63},\"index\":63,\"value\":63},\"min\":{\"controls\":{\"initial\":42},\"index\":42,\"value\":0}}},\"reference\":{\"controls\":{\"initial\":0},\"index\":0},\"region_count\":null,\"regions\":[],\"scan_axis\":null,\"scan_basis\":null,\"sensitivity\":{\"initial\":{\"delta\":{\"state\":61},\"from\":0,\"to\":63}},\"trend_axis\":\"initial\",\"trends\":{\"state\":{\"falls\":2,\"reversals\":4,\"rises\":61,\"ties\":0}}}}}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-a62477adaeec6d19c3835f2b7da58f28",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:a62477adaeec6d19c3835f2b7da58f281bfb90f86215cab70b0f07165a057633",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"ternary_occupation\",\"question\":\"mathematical_possibility\",\"statement\":\"On the cross-band mass constraints from telescoping the inverse ternary scale, even-inside reciprocal mass is no larger than odd-outside reciprocal mass.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"ternary_occupation\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-d8512aee1c9e9de9cc96302889ed17be",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:d8512aee1c9e9de9cc96302889ed17bed351fc3c7a6192269c21c55bee7e9cbb",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"conditional_bound\",\"question\":\"mathematical_possibility\",\"statement\":\"Assume R \\u2264 s + t + R/64, gap \\u2264 R/3, s \\u2264 9601633043/137438953472, and t \\u2264 595797/5000000000000. Then gap \\u2264 11720763452323281679/495452160000000000000.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"conditional_bound\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "connectors": [],
+  "questions": [
+    {
+      "id": "next",
+      "question": "Which refinement most improves the finite subtotal?",
+      "claim_ids": []
+    }
+  ],
+  "handoff": {
+    "summary": "Milfoil thread snapshot with 3 active checks.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Which refinement most improves the finite subtotal?"
+    ]
+  },
+  "method_metadata": {
+    "spec_id": "milfoil/inquiry",
+    "spec_version": "v1",
+    "run_id": "sha256:ca9f209f18515e8e4d88909110724b38e458e3938874f7e5dba418fc3df12c79",
+    "parameters": {
+      "sha256:22ebe18c76b8438752f9336fc618a65bcc8087a7d3785c3f9bc48282d2f890e4": {
+        "version": "milfoil/v1",
+        "operation": "experiment",
+        "action": "run",
+        "document": {
+          "version": "milfoil/experiment/v1",
+          "model": "computation",
+          "stated": true,
+          "question": "Does the shortcut odd successor T(2h+1)=3h+2 permute h mod 64?",
+          "fixed": {
+            "multiplier": 3,
+            "modulus": 64,
+            "word": 2,
+            "width": 1,
+            "symbols": 3
+          },
+          "controls": {
+            "initial": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63
+            ]
+          },
+          "displays": [
+            "state"
+          ],
+          "sweep": {
+            "mode": "exact",
+            "retain": 64
+          }
+        }
+      },
+      "sha256:a62477adaeec6d19c3835f2b7da58f281bfb90f86215cab70b0f07165a057633": {
+        "version": "milfoil/v1",
+        "operation": "evaluate",
+        "claims": [
+          {
+            "id": "ternary_occupation",
+            "statement": "On the cross-band mass constraints from telescoping the inverse ternary scale, even-inside reciprocal mass is no larger than odd-outside reciprocal mass.",
+            "parameters": {
+              "z3": {
+                "variables": {
+                  "ein": "real",
+                  "oout": "real",
+                  "u": "real",
+                  "v": "real"
+                },
+                "assumptions": [
+                  {
+                    "coefficients": {
+                      "u": "1"
+                    },
+                    "op": ">=",
+                    "rhs": "0"
+                  },
+                  {
+                    "coefficients": {
+                      "v": "1",
+                      "u": "-3"
+                    },
+                    "op": "==",
+                    "rhs": "0"
+                  },
+                  {
+                    "coefficients": {
+                      "ein": "1",
+                      "u": "-1"
+                    },
+                    "op": "<=",
+                    "rhs": "0"
+                  },
+                  {
+                    "coefficients": {
+                      "oout": "3",
+                      "v": "-1"
+                    },
+                    "op": ">=",
+                    "rhs": "0"
+                  }
+                ],
+                "target": {
+                  "coefficients": {
+                    "ein": "1",
+                    "oout": "-1"
+                  },
+                  "op": "<=",
+                  "rhs": "0"
+                }
+              }
+            },
+            "stages": [
+              {
+                "solvers": [
+                  "z3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sha256:d8512aee1c9e9de9cc96302889ed17bed351fc3c7a6192269c21c55bee7e9cbb": {
+        "version": "milfoil/v1",
+        "operation": "evaluate",
+        "claims": [
+          {
+            "id": "conditional_bound",
+            "statement": "Assume R ≤ s + t + R/64, gap ≤ R/3, s ≤ 9601633043/137438953472, and t ≤ 595797/5000000000000. Then gap ≤ 11720763452323281679/495452160000000000000.",
+            "parameters": {
+              "z3": {
+                "variables": {
+                  "R": "real",
+                  "s": "real",
+                  "t": "real",
+                  "gap": "real"
+                },
+                "assumptions": [
+                  {
+                    "coefficients": {
+                      "R": "63/64",
+                      "s": "-1",
+                      "t": "-1"
+                    },
+                    "op": "<=",
+                    "rhs": "0"
+                  },
+                  {
+                    "coefficients": {
+                      "gap": "3",
+                      "R": "-1"
+                    },
+                    "op": "<=",
+                    "rhs": "0"
+                  },
+                  {
+                    "coefficients": {
+                      "s": "1"
+                    },
+                    "op": "<=",
+                    "rhs": "9601633043/137438953472"
+                  },
+                  {
+                    "coefficients": {
+                      "t": "1"
+                    },
+                    "op": "<=",
+                    "rhs": "595797/5000000000000"
+                  }
+                ],
+                "target": {
+                  "coefficients": {
+                    "gap": "1"
+                  },
+                  "op": "<=",
+                  "rhs": "11720763452323281679/495452160000000000000"
+                }
+              }
+            },
+            "stages": [
+              {
+                "solvers": [
+                  "z3"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "thread": "d9e17ad55ca6597c4a32d193"
+  },
+  "id": "RUN-32947d0e7729e1d6c0d768169d73aba0"
+}

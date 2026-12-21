@@ -1,0 +1,48 @@
+id: C-bb93af027bb251bab4792a627e744ee1
+class: derived_inference
+statement: Under verification below 2^71, the nonnegative Faulconer charges D_x of
+  starts with m>525 sum to at most 595797/5000000000000 over any finite union of nontrivial
+  positive shortcut cycles.
+uncertainty: medium
+evidence_ids:
+- E-2092a16f9158545da46dd07958bb2aa3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All positive starts below 2^71 converge to 1.
+      - Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64
+        and K=321/64.
+      - H=27·2^526, dyadic cutoff 864, ten-bit prefix and upward rounding in units
+        of 2^(-20).
+    observed: {}
+  outcome:
+    name: Total charge above the depth cutoff
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under verification below 2^71, the nonnegative Faulconer charges D_x of
+        starts with m>525 sum to at most 595797/5000000000000 over any finite union
+        of nontrivial positive shortcut cycles.
+  provenance:
+    evidence_ids:
+    - E-2092a16f9158545da46dd07958bb2aa3
+    source_ids:
+    - S-f3dd30e3857e55b69207aa3e3b1efdb4
+    - S-084b5f8786b85d97b8605d4bb2dd486a
+    - S-6694308ce9695cbe94a41f4d0ceabad1
+    - S-c1fdc415a0725bc5926be1d619428528
+    derivation:
+      kind: calculated
+      method: Exact clipped binomial bound followed by geometric summation
+      inputs:
+      - All positive starts below 2^71 converge to 1.
+      - Faulconer’s B=27 charge construction at γ=1/64, m≤525, with b=12 or 447/64
+        and K=321/64.
+      - H=27·2^526, dyadic cutoff 864, ten-bit prefix and upward rounding in units
+        of 2^(-20).
+edition:
+  submission_id: RUN-f46149e1645245ee9a0777050c1cf0f5
+  number: 1

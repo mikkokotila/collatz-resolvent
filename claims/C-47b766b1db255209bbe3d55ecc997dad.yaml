@@ -1,0 +1,47 @@
+id: C-47b766b1db255209bbe3d55ecc997dad
+class: derived_inference
+statement: For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be
+  its least odd period, P the total divisions by two, M the minimum, H the number
+  of odd states at least 2M, and F=2075 times 2^60. Whenever Q≥137528045312 and F≤M≤380764284831658724601025,
+  one has 48H≥12Q−85684254473 and H/Q>23.70201846%.
+uncertainty: medium
+evidence_ids:
+- E-bbbbb7587fda50a890dbd56b7b2a22bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be its
+        least odd period, P the total divisions by two, M the minimum, H the number
+        of odd states at least 2M, and F=2075 times 2^60.
+      - F≤M≤380764284831658724601025 and Q≥137528045312.
+    observed: {}
+  outcome:
+    name: Lower bound for the fraction of high odd states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a hypothetical nontrivial ordinary positive Collatz cycle, let Q be
+        its least odd period, P the total divisions by two, M the minimum, H the number
+        of odd states at least 2M, and F=2075 times 2^60. Whenever Q≥137528045312
+        and F≤M≤380764284831658724601025, one has 48H≥12Q−85684254473 and H/Q>23.70201846%.
+  provenance:
+    evidence_ids:
+    - E-bbbbb7587fda50a890dbd56b7b2a22bd
+    source_ids:
+    - S-147f8c8736c45b3b8b1fec379b293079
+    derivation:
+      kind: calculated
+      method: Each labeled low-to-low path fixes a dyadic class, and a third of each
+        complete triple of starts is impossible. The local count for k=36,t=12 gives
+        total deficit at most 85684254473.
+      inputs:
+      - Short-return count using exact rational phase cells, odd dyadic progressions
+        and common verification floor F.
+      - The fixed-window result needs only the indicated bounds on M and Q and distinct
+        odd states. A separate transition implementation reproduces the integer deficit.
+edition:
+  submission_id: RUN-3264429921b643cb8cb3e801215f18a1
+  number: 1

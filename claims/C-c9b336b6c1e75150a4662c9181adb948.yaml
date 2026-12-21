@@ -1,0 +1,53 @@
+id: C-c9b336b6c1e75150a4662c9181adb948
+class: derived_inference
+statement: For the sources counted in Lau v2, Proposition 7.4, the last three inverse
+  blocks occur within the first ⌊log₂ X⌋ shortcut steps from n. All following shortcut
+  values to the target t lie below n.
+uncertainty: medium
+evidence_ids:
+- E-d286cbe162ac5587bf1aac39720c8995
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+    observed: {}
+  outcome:
+    name: Shortcut clock and later peaks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the sources counted in Lau v2, Proposition 7.4, the last three inverse
+        blocks occur within the first ⌊log₂ X⌋ shortcut steps from n. All following
+        shortcut values to the target t lie below n.
+  provenance:
+    evidence_ids:
+    - E-d286cbe162ac5587bf1aac39720c8995
+    source_ids:
+    - S-aa5e2e88fd3a5b0b9f84c53af2bc2042
+    - S-16164299f7db5f15ae05ce0b8a8eee9e
+    - S-eb64b1b244ec5b929ab5cd82aee15827
+    derivation:
+      kind: calculated
+      method: Report §2. The last fifty nonterminal scales bound log₂ X below by 10δ−100.
+        The first three forward blocks cost less than 39δ/4. Later peaks have exponent
+        at most .96δ_i+1 against at least δ_i−6 of inverse growth.
+      inputs:
+      - Positive integers. T halves even inputs and sends odd n to (3n+1)/2. N_H(y)
+        counts starts H/2<n≤H with minimum y through first exit above H or repetition.
+      - For fixed t≥1 coprime to six, C_H(t) counts odd starts ≤H hitting t under
+        the shortcut ceiling. Write c_t=t^(−25/11)/D_A with D_A from Lau v2, Corollary
+        1.2.
+      - Assume the counted seed and block family in the proof of Lau v2, Proposition
+        7.4, including §§5–8, exists as stated for each required X.
+edition:
+  submission_id: RUN-d174add073754455add12cda27d13e47
+  number: 1
