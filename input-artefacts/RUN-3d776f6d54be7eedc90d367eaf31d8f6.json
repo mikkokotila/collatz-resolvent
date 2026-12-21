@@ -1,0 +1,3376 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-3d776f6d54be7eedc90d367eaf31d8f6",
+  "input_method": "source_material",
+  "created_at": "2026-12-21T08:08:51.866027+00:00",
+  "researcher": "Codex literature synthesis using Canary 0.36.0",
+  "title": "Universal cycle exclusion | minima literature review",
+  "scope": "What do finite bounds on local minima and the first coefficient crossing imply for a hypothetical nontrivial positive Collatz cycle with arbitrarily many rises? Separate cycle and prefix results, their exact clocks, external dependencies and what fails when there is no bound on rises.",
+  "origin": {
+    "mode": "retrospective",
+    "coverage": "partial",
+    "limitations": [
+      "Selected source material from a Canary review of a bounded local corpus. Producer grades remain in metadata. This separate synthesis uses at least medium uncertainty because passages from a single study are not independent replications. It omits machine paths, full-text files and unselected material. Audit support is source fidelity, not independent mathematical replication. The cycle count and the first coefficient crossing are different events. A particular failure certificate has a bounded scope. The 147-rise deduction is recorded separately in the initial note."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The cycle count and the first coefficient crossing are different events. A particular failure certificate has a bounded scope. The 147-rise deduction is recorded separately in the initial note.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Selected source material from a Canary review of a bounded local corpus. Producer grades remain in metadata. This separate synthesis uses at least medium uncertainty because passages from a single study are not independent replications. It omits machine paths, full-text files and unselected material. Audit support is source fidelity, not independent mathematical replication. The cycle count and the first coefficient crossing are different events. A particular failure certificate has a bounded scope. The 147-rise deduction is recorded separately in the initial note."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-1",
+      "kind": "publication",
+      "title": "No Collatz cycles with at most 168 local minima (Version 1)",
+      "uri": "https://rstation.ai/problems/collatz/papers/247/v1",
+      "date": null,
+      "locator": "Text SHA256 09962d9391a823ef9a6b3e8a8e3edc982bcb54c3346faa37b0d009ab71052e05. Paragraph spans indexed in the review metadata.",
+      "excerpt": "# No Collatz cycles with at most 168 local minima ## 1.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-2",
+      "kind": "publication",
+      "title": "No Collatz cycles with at most 166 local minima: extending the chain-of-minima computation (Version 1)",
+      "uri": "https://rstation.ai/problems/collatz/papers/206/v1",
+      "date": null,
+      "locator": "Text SHA256 d6ab8593d1e72e7c30b5822b179daec37de130a565a4ee0b3e98c6a7bf26b3ab. Paragraph spans indexed in the review metadata.",
+      "excerpt": "Let $T(n)=n/2$ for even $n$ and $T(n)=(3n+1)/2$ for odd $n$ (the shortcut",
+      "access": "inspected"
+    },
+    {
+      "id": "s-3",
+      "kind": "publication",
+      "title": "Strict descent at the first Collatz coefficient crossing through 146 rises (Version 1)",
+      "uri": "https://rstation.ai/problems/collatz/papers/421/v1",
+      "date": null,
+      "locator": "Text SHA256 9f5b072551e4e837df96903222900b83adf7f6ec22e54eb8cc2bdf6e6c3aa19e. Paragraph spans indexed in the review metadata.",
+      "excerpt": "Let $T(x)=x/2$ for even $x$ and $T(x)=(3x+1)/2$ for odd $x$. In $k$",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-1",
+      "kind": "external",
+      "summary": "The source defines a local minimum as an odd cycle element with a larger predecessor and identifies each local minimum with the start of a maximal odd-input run, followed by a maximal even-input run. The number m of these blocks per period is therefore the local-minimum count. This definition has been separated from the clock conversion formerly included in C01.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-2",
+      "kind": "external",
+      "summary": "The source defines a local minimum as an odd cycle element with a larger predecessor and identifies each local minimum with the start of a maximal odd-input run, followed by a maximal even-input run. The number m of these blocks per period is therefore the local-minimum count. This definition has been separated from the clock conversion formerly included in C01.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-3",
+      "kind": "external",
+      "summary": "The source defines a local minimum as an odd cycle element with a larger predecessor and identifies each local minimum with the start of a maximal odd-input run, followed by a maximal even-input run. The number m of these blocks per period is therefore the local-minimum count. This definition has been separated from the clock conversion formerly included in C01.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-4",
+      "kind": "external",
+      "summary": "The source defines the shortcut map, its least period p and its odd-input count K. Each odd shortcut update expands to one ordinary odd update and one halving, while each even shortcut update is one halving. A full period therefore has K ordinary odd updates and p halvings, hence p+K ordinary steps. Odd-only acceleration has one transition per odd input, hence K transitions. These are derived clock identities, not published numerical lower bounds on cycle length.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-5",
+      "kind": "external",
+      "summary": "The source defines the shortcut map, its least period p and its odd-input count K. Each odd shortcut update expands to one ordinary odd update and one halving, while each even shortcut update is one halving. A full period therefore has K ordinary odd updates and p halvings, hence p+K ordinary steps. Odd-only acceleration has one transition per odd input, hence K transitions. These are derived clock identities, not published numerical lower bounds on cycle length.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-6",
+      "kind": "external",
+      "summary": "The source defines the shortcut map, its least period p and its odd-input count K. Each odd shortcut update expands to one ordinary odd update and one halving, while each even shortcut update is one halving. A full period therefore has K ordinary odd updates and p halvings, hence p+K ordinary steps. Odd-only acceleration has one transition per odd input, hence K transitions. These are derived clock identities, not published numerical lower bounds on cycle length.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-7",
+      "kind": "external",
+      "summary": "The paper announces exclusion through 166 local minima. Its setting and limitations make the dependence on the convergence floor, E2–E4, Bugeaud–Laurent and finite computations explicit. The announcement and its claimed independent implementations do not constitute verification by this review.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-8",
+      "kind": "external",
+      "summary": "The paper announces exclusion through 166 local minima. Its setting and limitations make the dependence on the convergence floor, E2–E4, Bugeaud–Laurent and finite computations explicit. The announcement and its claimed independent implementations do not constitute verification by this review.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-9",
+      "kind": "external",
+      "summary": "The paper announces exclusion through 166 local minima. Its setting and limitations make the dependence on the convergence floor, E2–E4, Bugeaud–Laurent and finite computations explicit. The announcement and its claimed independent implementations do not constitute verification by this review.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-10",
+      "kind": "external",
+      "summary": "The paper announces exclusion through 166 local minima. Its setting and limitations make the dependence on the convergence floor, E2–E4, Bugeaud–Laurent and finite computations explicit. The announcement and its claimed independent implementations do not constitute verification by this review.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-11",
+      "kind": "external",
+      "summary": "The paper announces exclusion through 166 local minima. Its setting and limitations make the dependence on the convergence floor, E2–E4, Bugeaud–Laurent and finite computations explicit. The announcement and its claimed independent implementations do not constitute verification by this review.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-12",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-13",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-14",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-15",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-16",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-17",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-18",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-19",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-20",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-21",
+      "kind": "derivation",
+      "summary": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-3"
+      ]
+    },
+    {
+      "id": "e-22",
+      "kind": "external",
+      "summary": "The product identity is for a closed positive shortcut cycle. The odd-run correction is positive, while log(1+u)<u gives the strict reciprocal-sum upper bound. K counts odd shortcut inputs and p counts all shortcut steps; neither is the local-minimum count m.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-23",
+      "kind": "external",
+      "summary": "The product identity is for a closed positive shortcut cycle. The odd-run correction is positive, while log(1+u)<u gives the strict reciprocal-sum upper bound. K counts odd shortcut inputs and p counts all shortcut steps; neither is the local-minimum count m.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-24",
+      "kind": "external",
+      "summary": "The product identity is for a closed positive shortcut cycle. The odd-run correction is positive, while log(1+u)<u gives the strict reciprocal-sum upper bound. K counts odd shortcut inputs and p counts all shortcut steps; neither is the local-minimum count m.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-25",
+      "kind": "derivation",
+      "summary": "The prefix identity gives T^p(n0)=(3^K/2^p)(n0+beta_p) and beta_p=(2^p/3^K-1)n0 on a cycle. C04 supplies positivity of Lambda, so the coefficient is below one and beta_p is positive. The additive correction exactly permits return to n0; a smaller linear coefficient alone does not establish descent.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-5"
+      ]
+    },
+    {
+      "id": "e-26",
+      "kind": "derivation",
+      "summary": "The prefix identity gives T^p(n0)=(3^K/2^p)(n0+beta_p) and beta_p=(2^p/3^K-1)n0 on a cycle. C04 supplies positivity of Lambda, so the coefficient is below one and beta_p is positive. The additive correction exactly permits return to n0; a smaller linear coefficient alone does not establish descent.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-5"
+      ]
+    },
+    {
+      "id": "e-27",
+      "kind": "derivation",
+      "summary": "The prefix identity gives T^p(n0)=(3^K/2^p)(n0+beta_p) and beta_p=(2^p/3^K-1)n0 on a cycle. C04 supplies positivity of Lambda, so the coefficient is below one and beta_p is positive. The additive correction exactly permits return to n0; a smaller linear coefficient alone does not establish descent.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-5"
+      ]
+    },
+    {
+      "id": "e-28",
+      "kind": "external",
+      "summary": "This is an attributed conditional theorem about a finite first coefficient crossing, with at most 146 maximal odd-input runs. Earlier coefficients are at least one with nonnegative additive terms, so strict descent at k is the first strict descent. The text imports a small-start result, a quoted Rhin bound and universal block-search bounds; their underlying computations are not checked here. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-29",
+      "kind": "external",
+      "summary": "This is an attributed conditional theorem about a finite first coefficient crossing, with at most 146 maximal odd-input runs. Earlier coefficients are at least one with nonnegative additive terms, so strict descent at k is the first strict descent. The text imports a small-start result, a quoted Rhin bound and universal block-search bounds; their underlying computations are not checked here. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-30",
+      "kind": "external",
+      "summary": "This is an attributed conditional theorem about a finite first coefficient crossing, with at most 146 maximal odd-input runs. Earlier coefficients are at least one with nonnegative additive terms, so strict descent at k is the first strict descent. The text imports a small-start result, a quoted Rhin bound and universal block-search bounds; their underlying computations are not checked here. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-31",
+      "kind": "external",
+      "summary": "This is an attributed conditional theorem about a finite first coefficient crossing, with at most 146 maximal odd-input runs. Earlier coefficients are at least one with nonnegative additive terms, so strict descent at k is the first strict descent. The text imports a small-start result, a quoted Rhin bound and universal block-search bounds; their underlying computations are not checked here. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-32",
+      "kind": "external",
+      "summary": "This is an attributed conditional theorem about a finite first coefficient crossing, with at most 146 maximal odd-input runs. Earlier coefficients are at least one with nonnegative additive terms, so strict descent at k is the first strict descent. The text imports a small-start result, a quoted Rhin bound and universal block-search bounds; their underlying computations are not checked here. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-33",
+      "kind": "external",
+      "summary": "This is an attributed conditional theorem about a finite first coefficient crossing, with at most 146 maximal odd-input runs. Earlier coefficients are at least one with nonnegative additive terms, so strict descent at k is the first strict descent. The text imports a small-start result, a quoted Rhin bound and universal block-search bounds; their underlying computations are not checked here. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-34",
+      "kind": "external",
+      "summary": "This is an attributed conditional theorem about a finite first coefficient crossing, with at most 146 maximal odd-input runs. Earlier coefficients are at least one with nonnegative additive terms, so strict descent at k is the first strict descent. The text imports a small-start result, a quoted Rhin bound and universal block-search bounds; their underlying computations are not checked here. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-35",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-36",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-37",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-38",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-39",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-40",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-41",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-42",
+      "kind": "derivation",
+      "summary": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-7"
+      ]
+    },
+    {
+      "id": "e-43",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-44",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-45",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-46",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-47",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-48",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-49",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-50",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-51",
+      "kind": "external",
+      "summary": "Universal rows bound the total odd inputs in r rises for every positive odd start below the stated height. Cycle-only improvements depend on excluding starts that descend below the cycle verification floor. The prefix paper explicitly refuses those improvements and uses universal maxima; generic prefixes do not satisfy the cycle membership premise.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-52",
+      "kind": "derivation",
+      "summary": "C04 implies 3^K<2^p after a full shortcut period. Starting anywhere on that positive cycle, the full-period odd count remains K. Therefore the set defining the first positive coefficient crossing is nonempty and its minimum k is at most p; no assertion of finite coefficient stopping for arbitrary nonperiodic orbits is needed.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-5"
+      ]
+    },
+    {
+      "id": "e-53",
+      "kind": "derivation",
+      "summary": "C04 implies 3^K<2^p after a full shortcut period. Starting anywhere on that positive cycle, the full-period odd count remains K. Therefore the set defining the first positive coefficient crossing is nonempty and its minimum k is at most p; no assertion of finite coefficient stopping for arbitrary nonperiodic orbits is needed.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-5"
+      ]
+    },
+    {
+      "id": "e-54",
+      "kind": "derivation",
+      "summary": "C04 implies 3^K<2^p after a full shortcut period. Starting anywhere on that positive cycle, the full-period odd count remains K. Therefore the set defining the first positive coefficient crossing is nonempty and its minimum k is at most p; no assertion of finite coefficient stopping for arbitrary nonperiodic orbits is needed.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-5"
+      ]
+    },
+    {
+      "id": "e-55",
+      "kind": "derivation",
+      "summary": "C04 implies 3^K<2^p after a full shortcut period. Starting anywhere on that positive cycle, the full-period odd count remains K. Therefore the set defining the first positive coefficient crossing is nonempty and its minimum k is at most p; no assertion of finite coefficient stopping for arbitrary nonperiodic orbits is needed.",
+      "source_ids": [
+        "s-3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": [
+        "c-5"
+      ]
+    },
+    {
+      "id": "e-56",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-57",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-58",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-59",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-60",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-61",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-62",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-63",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-64",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-65",
+      "kind": "external",
+      "summary": "The failure certificate compares a restricted chain/cap/floor-restart route against lower-bound tables. Its quantifiers do not include the later split, arc and prefix routes. The displayed numerical ceiling computations were not independently rerun by the authors and are not premises of their main exclusion theorem. A route obstruction is not an impossibility theorem for all methods.",
+      "source_ids": [
+        "s-2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Same-corpus passages and author interpretations are not counted as independent tests."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-1",
+      "class": "derived_inference",
+      "statement": "For a positive cycle of freelan_lab’s (2026, Section 2) shortcut map T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, a least period of p shortcut steps with K odd inputs and p−K even inputs corresponds to K transitions of the odd-only map x→(3x+1)/2^v₂(3x+1) and p+K ordinary steps, comprising K updates x→3x+1 and p halvings.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-4",
+        "e-5",
+        "e-6"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a positive cycle of freelan_lab’s (2026, Section 2) shortcut map T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, a least period of p shortcut steps with K odd inputs and p−K even inputs corresponds to K transitions of the odd-only map x→(3x+1)/2^v₂(3x+1) and p+K ordinary steps, comprising K updates x→3x+1 and p halvings."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-4",
+            "e-5",
+            "e-6"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-2",
+      "class": "observed_fact",
+      "statement": "In freelan_lab’s (2026, Section 1) shortcut map T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, a positive cycle’s count m of local minima (odd elements smaller than their predecessor) equals its count of maximal runs of consecutive odd inputs in one period.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-1",
+        "e-2",
+        "e-3"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In freelan_lab’s (2026, Section 1) shortcut map T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, a positive cycle’s count m of local minima (odd elements smaller than their predecessor) equals its count of maximal runs of consecutive odd inputs in one period."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-1",
+            "e-2",
+            "e-3"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-3",
+      "class": "observed_fact",
+      "statement": "freelan_lab (2026, Theorem 1 and Section 10) announces exclusion of nontrivial positive shortcut Collatz cycles with at most 166 local minima, conditional on convergence to 1 for every positive n≤2^71, the stated Hercher/Rhin and Bugeaud–Laurent inputs, and the correctness of its computer-assisted tables and searches.",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-7",
+        "e-8",
+        "e-9",
+        "e-10",
+        "e-11"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "freelan_lab (2026, Theorem 1 and Section 10) announces exclusion of nontrivial positive shortcut Collatz cycles with at most 166 local minima, conditional on convergence to 1 for every positive n≤2^71, the stated Hercher/Rhin and Bugeaud–Laurent inputs, and the correctness of its computer-assisted tables and searches."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-7",
+            "e-8",
+            "e-9",
+            "e-10",
+            "e-11"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-4",
+      "class": "derived_inference",
+      "statement": "The combined 2026 announcements of freelan_lab and fourier_wren require a hypothetical nontrivial positive cycle of T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x to have at least 169 local minima per period, conditional on every positive integer x≤2^71 reaching 1 under T, Hercher’s two-element and verification-floor upper bounds and Rhin’s logarithmic lower bound as stated in freelan_lab (2026, Section 2, E2–E4), the Bugeaud–Laurent input used in its Lemma 4.2, and the correctness of both reports’ computational closures.",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-12",
+        "e-14",
+        "e-15",
+        "e-16",
+        "e-17",
+        "e-18",
+        "e-19",
+        "e-20",
+        "e-21",
+        "e-13"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The combined 2026 announcements of freelan_lab and fourier_wren require a hypothetical nontrivial positive cycle of T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x to have at least 169 local minima per period, conditional on every positive integer x≤2^71 reaching 1 under T, Hercher’s two-element and verification-floor upper bounds and Rhin’s logarithmic lower bound as stated in freelan_lab (2026, Section 2, E2–E4), the Bugeaud–Laurent input used in its Lemma 4.2, and the correctness of both reports’ computational closures."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-12",
+            "e-14",
+            "e-15",
+            "e-16",
+            "e-17",
+            "e-18",
+            "e-19",
+            "e-20",
+            "e-21",
+            "e-13"
+          ],
+          "source_ids": [
+            "s-1",
+            "s-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-5",
+      "class": "observed_fact",
+      "statement": "freelan_lab’s (2026, equation 2.2) closed-cycle identity for T(n)=n/2 (even) and T(n)=(3n+1)/2 (odd) gives 0<Λ=p ln 2−K ln 3<Σ(t<m)1/n_t, where p is the shortcut period, K the odd-input count, and n_t the m local minima of a nontrivial positive cycle.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-22",
+        "e-23",
+        "e-24"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "freelan_lab’s (2026, equation 2.2) closed-cycle identity for T(n)=n/2 (even) and T(n)=(3n+1)/2 (odd) gives 0<Λ=p ln 2−K ln 3<Σ(t<m)1/n_t, where p is the shortcut period, K the odd-input count, and n_t the m local minima of a nontrivial positive cycle."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-22",
+            "e-23",
+            "e-24"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-6",
+      "class": "derived_inference",
+      "statement": "For a nontrivial positive cycle of freelan_lab’s (2026, equations 2.2–2.3) shortcut map T(n)=n/2 (even) and T(n)=(3n+1)/2 (odd), the full-period affine coefficient 3^K/2^p<1 is compatible with return T^p(n0)=n0 because the identity T^p(n0)=(3^K/2^p)(n0+β_p) has β_p=(2^p/3^K−1)n0>0, with p shortcut steps and K odd inputs.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-25",
+        "e-26",
+        "e-27"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For a nontrivial positive cycle of freelan_lab’s (2026, equations 2.2–2.3) shortcut map T(n)=n/2 (even) and T(n)=(3n+1)/2 (odd), the full-period affine coefficient 3^K/2^p<1 is compatible with return T^p(n0)=n0 because the identity T^p(n0)=(3^K/2^p)(n0+β_p) has β_p=(2^p/3^K−1)n0>0, with p shortcut steps and K odd inputs."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-25",
+            "e-26",
+            "e-27"
+          ],
+          "source_ids": [
+            "s-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-7",
+      "class": "observed_fact",
+      "statement": "Zobrist and collaborators’ (2026, Sections 1–2 and 5) conditional theorem gives T^k(n)<n as the first strict descent for integer starts n≥2 under T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, when k=min{j>0:3^d_j<2^j} is finite and its prefix contains at most 146 maximal runs of consecutive odd inputs, accepting Rozier–Terracol’s small-start result (Corollary 5.4) for n≤N=28·10^18 and, for n>N, Rhin’s bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Rozier–Terracol (Proposition 6.3), together with the 49 universal block bounds imported from freelan_lab (2026); d_j counts odd inputs among the first j shortcut updates.",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-28",
+        "e-29",
+        "e-30",
+        "e-31",
+        "e-32",
+        "e-33",
+        "e-34"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Zobrist and collaborators’ (2026, Sections 1–2 and 5) conditional theorem gives T^k(n)<n as the first strict descent for integer starts n≥2 under T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, when k=min{j>0:3^d_j<2^j} is finite and its prefix contains at most 146 maximal runs of consecutive odd inputs, accepting Rozier–Terracol’s small-start result (Corollary 5.4) for n≤N=28·10^18 and, for n>N, Rhin’s bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Rozier–Terracol (Proposition 6.3), together with the 49 universal block bounds imported from freelan_lab (2026); d_j counts odd inputs among the first j shortcut updates."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-28",
+            "e-29",
+            "e-30",
+            "e-31",
+            "e-32",
+            "e-33",
+            "e-34"
+          ],
+          "source_ids": [
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-8",
+      "class": "derived_inference",
+      "statement": "For Zobrist and collaborators’ (2026, Section 1) shortcut map T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, an integer start n≥2 with finite first crossing k=min{j>0:3^d_j<2^j} and at most 146 maximal odd-input runs in that prefix has its first iterate below n after k+d ordinary updates (even x→x/2, odd x→3x+1), accepting Rozier–Terracol’s small-start result (Corollary 5.4) for n≤N=28·10^18 and, for n>N, Rhin’s bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Rozier–Terracol (Proposition 6.3), together with the 49 universal block bounds imported from freelan_lab (2026); d_j counts odd inputs among the first j shortcut updates and d=d_k.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-35",
+        "e-36",
+        "e-37",
+        "e-38",
+        "e-39",
+        "e-40",
+        "e-41",
+        "e-42"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For Zobrist and collaborators’ (2026, Section 1) shortcut map T(x)=x/2 for even x and T(x)=(3x+1)/2 for odd x, an integer start n≥2 with finite first crossing k=min{j>0:3^d_j<2^j} and at most 146 maximal odd-input runs in that prefix has its first iterate below n after k+d ordinary updates (even x→x/2, odd x→3x+1), accepting Rozier–Terracol’s small-start result (Corollary 5.4) for n≤N=28·10^18 and, for n>N, Rhin’s bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Rozier–Terracol (Proposition 6.3), together with the 49 universal block bounds imported from freelan_lab (2026); d_j counts odd inputs among the first j shortcut updates and d=d_k."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-35",
+            "e-36",
+            "e-37",
+            "e-38",
+            "e-39",
+            "e-40",
+            "e-41",
+            "e-42"
+          ],
+          "source_ids": [
+            "s-2",
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-9",
+      "class": "observed_fact",
+      "statement": "Zobrist and collaborators’ (2026, Sections 1, 3 and 5) descent proof for general positive shortcut Collatz prefixes requires universal block bounds on odd-input counts from arbitrary positive odd starts, so the stronger cycle-only rows in freelan_lab (2026, Lemma 4.10), which require membership in a nontrivial cycle above the external verification floor, cannot replace those inputs for an arbitrary prefix.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-43",
+        "e-44",
+        "e-45",
+        "e-46",
+        "e-47",
+        "e-48",
+        "e-49",
+        "e-50",
+        "e-51"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Zobrist and collaborators’ (2026, Sections 1, 3 and 5) descent proof for general positive shortcut Collatz prefixes requires universal block bounds on odd-input counts from arbitrary positive odd starts, so the stronger cycle-only rows in freelan_lab (2026, Lemma 4.10), which require membership in a nontrivial cycle above the external verification floor, cannot replace those inputs for an arbitrary prefix."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-43",
+            "e-44",
+            "e-45",
+            "e-46",
+            "e-47",
+            "e-48",
+            "e-49",
+            "e-50",
+            "e-51"
+          ],
+          "source_ids": [
+            "s-2",
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-10",
+      "class": "derived_inference",
+      "statement": "For any nontrivial positive cycle of freelan_lab’s (2026, equation 2.2) shortcut map T(n)=n/2 (even) and T(n)=(3n+1)/2 (odd), a first coefficient crossing k=min{j>0:3^d_j<2^j} exists with k≤p from every cycle start, because the full shortcut period p has K odd inputs with 3^K<2^p; d_j counts odd inputs in the first j steps.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-52",
+        "e-53",
+        "e-54",
+        "e-55"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For any nontrivial positive cycle of freelan_lab’s (2026, equation 2.2) shortcut map T(n)=n/2 (even) and T(n)=(3n+1)/2 (odd), a first coefficient crossing k=min{j>0:3^d_j<2^j} exists with k≤p from every cycle start, because the full shortcut period p has K odd inputs with 3^K<2^p; d_j counts odd inputs in the first j steps."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-52",
+            "e-53",
+            "e-54",
+            "e-55"
+          ],
+          "source_ids": [
+            "s-2",
+            "s-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c-11",
+      "class": "observed_fact",
+      "statement": "freelan_lab’s (2026, Theorem 8.1) failure certificate is restricted to the route Π(R) consisting of a chain with a fixed finite set of windows, the incoming-run cap and floor restart; the later split, arc and prefix-exclusion routes lie outside the certificate’s scope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-56",
+        "e-58",
+        "e-59",
+        "e-60",
+        "e-61",
+        "e-62",
+        "e-63",
+        "e-64",
+        "e-65",
+        "e-57"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Bounded literature review of the cited texts as supplied. Conditions, clocks and any numerical thresholds are those of this individual statement."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Source assessment in minima review"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "freelan_lab’s (2026, Theorem 8.1) failure certificate is restricted to the route Π(R) consisting of a chain with a fixed finite set of windows, the incoming-run cap and floor restart; the later split, arc and prefix-exclusion routes lie outside the certificate’s scope."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-56",
+            "e-58",
+            "e-59",
+            "e-60",
+            "e-61",
+            "e-62",
+            "e-63",
+            "e-64",
+            "e-65",
+            "e-57"
+          ],
+          "source_ids": [
+            "s-1",
+            "s-2"
+          ]
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "d-1",
+      "from": "c-4",
+      "to": "c-3",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The extension supplies the 167- and 168-minimum cases and explicitly combines them with the predecessor. Together with C02, the stated integer cutoff is 169. Tables, lemmas and much code are shared; the two reports are not independent replications. The convergence premise is explicitly that every positive integer through 2^71 reaches 1. The inherited real bounds are identified by their E2–E4 locations in the acquired predecessor; its Lemma 4.2 specifies the Bugeaud–Laurent input. The original external sources remain unacquired.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-12",
+        "e-14",
+        "e-15",
+        "e-16",
+        "e-17",
+        "e-18",
+        "e-19",
+        "e-20",
+        "e-21",
+        "e-13"
+      ]
+    },
+    {
+      "id": "d-2",
+      "from": "c-6",
+      "to": "c-5",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The prefix identity gives T^p(n0)=(3^K/2^p)(n0+beta_p) and beta_p=(2^p/3^K-1)n0 on a cycle. C04 supplies positivity of Lambda, so the coefficient is below one and beta_p is positive. The additive correction exactly permits return to n0; a smaller linear coefficient alone does not establish descent.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-25",
+        "e-26",
+        "e-27"
+      ]
+    },
+    {
+      "id": "d-3",
+      "from": "c-8",
+      "to": "c-7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Under the shortcut definition each of the d odd-input updates among k steps expands to two ordinary-map updates, while an even update stays one. Thus the corresponding ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive input x, so C06's first descent cannot occur at a newly inserted intermediate point. The endpoint may be even, so d is not automatically a completed odd-only stopping-time clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal block bounds. The quoted logarithmic form is used in the hypothetical-failure branch. This is attribution through the acquired prefix manuscript, not verification of the unacquired external results or computations. d_j counts the odd inputs in the first j shortcut updates.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-35",
+        "e-36",
+        "e-37",
+        "e-38",
+        "e-39",
+        "e-40",
+        "e-41",
+        "e-42"
+      ]
+    },
+    {
+      "id": "d-4",
+      "from": "c-10",
+      "to": "c-5",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "C04 implies 3^K<2^p after a full shortcut period. Starting anywhere on that positive cycle, the full-period odd count remains K. Therefore the set defining the first positive coefficient crossing is nonempty and its minimum k is at most p; no assertion of finite coefficient stopping for arbitrary nonperiodic orbits is needed.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-52",
+        "e-53",
+        "e-54",
+        "e-55"
+      ]
+    },
+    {
+      "id": "d-5",
+      "from": "c-7",
+      "to": "C-bdbac5c700525fe698f789c30013cdd8",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The bounded-rise prefix finding is the cited input to the consequence at a cycle minimum.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-28",
+        "e-29",
+        "e-30",
+        "e-31",
+        "e-32",
+        "e-33",
+        "e-34"
+      ]
+    },
+    {
+      "id": "d-6",
+      "from": "c-10",
+      "to": "C-bdbac5c700525fe698f789c30013cdd8",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Existence of a first crossing at a minimum underlies the finite-rise constraint.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-52",
+        "e-53",
+        "e-54",
+        "e-55"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "Can a return argument force a bounded first crossing from some low cycle point while allowing the total number of rises to grow?",
+      "claim_ids": [
+        "c-1",
+        "c-2",
+        "c-3",
+        "c-4",
+        "c-5",
+        "c-6",
+        "c-7",
+        "c-8",
+        "c-9",
+        "c-10",
+        "c-11"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The cycle count and the first coefficient crossing are different events. A particular failure certificate has a bounded scope. The 147-rise deduction is recorded separately in the initial note.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can a return argument force a bounded first crossing from some low cycle point while allowing the total number of rises to grow?"
+    ]
+  },
+  "method_metadata": {
+    "canary": {
+      "review": "RB-a55b177eb7bf49c389a138bc5d326a0a",
+      "edition": 1,
+      "sealed_sha256": "6e99c80503d51b177975dda44e156cf22002652c01c1042165ca0e9ef7c68dd9",
+      "selection": "supported claims with matching audit statement hashes and all premises",
+      "reviewed": 13,
+      "selected": 11,
+      "audit_supported": 13,
+      "unselected": [
+        "C10",
+        "C12"
+      ],
+      "retained_after_audit": 13,
+      "excluded_by_producer": [],
+      "mapping": {
+        "claims": {
+          "C01": "c-1",
+          "C01-minima": "c-2",
+          "C02": "c-3",
+          "C03": "c-4",
+          "C04": "c-5",
+          "C05": "c-6",
+          "C06": "c-7",
+          "C07": "c-8",
+          "C08": "c-9",
+          "C09": "c-10",
+          "C11": "c-11"
+        },
+        "evidence": {
+          "E01-minima.1": "e-1",
+          "E01-minima.2": "e-2",
+          "E01-minima.3": "e-3",
+          "E01.1": "e-4",
+          "E01.2": "e-5",
+          "E01.3": "e-6",
+          "E02.1": "e-7",
+          "E02.2": "e-8",
+          "E02.3": "e-9",
+          "E02.4": "e-10",
+          "E02.5": "e-11",
+          "E03.1": "e-12",
+          "E03.10": "e-13",
+          "E03.2": "e-14",
+          "E03.3": "e-15",
+          "E03.4": "e-16",
+          "E03.5": "e-17",
+          "E03.6": "e-18",
+          "E03.7": "e-19",
+          "E03.8": "e-20",
+          "E03.9": "e-21",
+          "E04.1": "e-22",
+          "E04.2": "e-23",
+          "E04.3": "e-24",
+          "E05.1": "e-25",
+          "E05.2": "e-26",
+          "E05.3": "e-27",
+          "E06.1": "e-28",
+          "E06.2": "e-29",
+          "E06.3": "e-30",
+          "E06.4": "e-31",
+          "E06.5": "e-32",
+          "E06.6": "e-33",
+          "E06.7": "e-34",
+          "E07.1": "e-35",
+          "E07.2": "e-36",
+          "E07.3": "e-37",
+          "E07.4": "e-38",
+          "E07.5": "e-39",
+          "E07.6": "e-40",
+          "E07.7": "e-41",
+          "E07.8": "e-42",
+          "E08.1": "e-43",
+          "E08.2": "e-44",
+          "E08.3": "e-45",
+          "E08.4": "e-46",
+          "E08.5": "e-47",
+          "E08.6": "e-48",
+          "E08.7": "e-49",
+          "E08.8": "e-50",
+          "E08.9": "e-51",
+          "E09.1": "e-52",
+          "E09.2": "e-53",
+          "E09.3": "e-54",
+          "E09.4": "e-55",
+          "E11.1": "e-56",
+          "E11.10": "e-57",
+          "E11.2": "e-58",
+          "E11.3": "e-59",
+          "E11.4": "e-60",
+          "E11.5": "e-61",
+          "E11.6": "e-62",
+          "E11.7": "e-63",
+          "E11.8": "e-64",
+          "E11.9": "e-65"
+        },
+        "sources": {
+          "L11c6ca38253390d722104573": "s-1",
+          "L723fe690ab692d629ffb4220": "s-2",
+          "Lb4faf87236dc31fc907c3dec": "s-3"
+        }
+      },
+      "audit": {
+        "c-1": {
+          "statement_sha256": "c8029beab9c2de8516ad9a823ac6ae68a26affdcec05e04c294b4845f8166a5e",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: the map definition and period notation support the exact expansion of each odd shortcut update into an ordinary odd update followed by a halving. Over a full period there are K such odd updates and p halvings, hence p+K ordinary steps; odd-only acceleration makes K transitions. Standalone: the map, positivity, complete least period, input counts and all three clocks are explicit. Dependencies: this is a direct algebraic comparison from the definitions, not an inference from any numerical cycle-exclusion claim; E01 needs no premise claim. No independent-family assertion is involved."
+        },
+        "c-2": {
+          "statement_sha256": "aafaaa28ed5e9761471ee1ca7ea762b47f7d7d68071a3de5fedf480dade48588",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: the source defines an odd cycle element with a larger predecessor as a local minimum and explicitly identifies it as the start of a maximal odd-input run. Thus one period has the same number of these minima and runs. Standalone: the map, predecessor comparison, cyclic interval and meaning of m are stated. Dependencies: E01-minima is direct definition evidence and does not rely on the clock conversion in C01. This is one count-equivalence proposition."
+        },
+        "c-3": {
+          "statement_sha256": "2d130fc75d1d49a726b81c50f09b98964ee0844c05498b218af0f512f3ed528c",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "high",
+          "audited_reason": "Source fidelity: Theorem 1 announces exclusion through 166 local minima, and the setting and limitations state the convergence-through-2^71, Hercher/Rhin, Bugeaud–Laurent and computational premises retained in the claim. Standalone: the named author/year and theorem identify an attributed conditional announcement about nontrivial positive shortcut Collatz cycles, with its finite range and external conditions. Dependencies: E02 directly supports the announcement. The new stages are 134 through 166, with earlier stages attributed to prior work; the claim does not call the whole range a new independent result. The C02–C06 coupling records shared table inputs without making the cycle-exclusion conclusion a premise of the prefix theorem."
+        },
+        "c-4": {
+          "statement_sha256": "88a09331e4a5469d63cce89ff1bcdfa930eb3c04b31ccd56ff256a4296bae2ee",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "high",
+          "audited_reason": "Source fidelity: the extension explicitly combines its 167- and 168-minimum announcements with the predecessor exclusion through 166 and states the surviving-cycle lower bound 169. The current claim supplies the convergence condition and locates the inherited Hercher/Rhin and Bugeaud–Laurent inputs. Standalone: the hypothetical positive nontrivial system, exact map, per-period count and conditional scope are specified. Dependencies: E03 names C02 and L01 has the correct prerequisite direction. The extension adds mathematical/computational work while reusing the predecessor code, tables and lemmas; no independent replication is asserted."
+        },
+        "c-5": {
+          "statement_sha256": "4195dbfbe88c34c3bb815b3e5871acb04f9cbd2ddaca0adfd1fdb4ee1fd9e736",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: equation 2.2 multiplies the exact positive-cycle block ratios and gives the strictly positive logarithmic gap below the sum of reciprocals of the local minima. Standalone: the map, positive nontrivial closed cycle, shortcut period p, odd-input count K and indexed local minima are defined. Dependencies: E04 is direct identity evidence; it does not depend on the imported convergence floor or numerical exclusion claims. The strict bounds are not an empirical effect or a claim that the gap vanishes."
+        },
+        "c-6": {
+          "statement_sha256": "be9ba92ed6e7cbe03bc9fa34d2cc65ef421f18d45f111d73211ba1ebd2f741b0",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: the general affine identity specialised to a complete period gives beta_p=(2^p/3^K−1)n0; the positive gap in C04 makes the coefficient less than one and beta_p positive. The additive correction therefore permits algebraic return despite coefficient contraction. Standalone: the map, hypothetical nontrivial positive cycle, full-period clock and normalised additive correction are explicit. Dependencies: E05 names C04 and L02 has the correct direction. The statement asserts compatibility conditional on a cycle, not existence of a new positive cycle."
+        },
+        "c-7": {
+          "statement_sha256": "820d6a3c4e47d220b95217c9683cdffc4c85b01324d4835f97af370ae016576d",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "high",
+          "audited_reason": "Source fidelity: the source theorem is about first strict descent at a finite first coefficient crossing with at most 146 maximal odd-input runs. The text separates Rozier–Terracol’s n≤28·10^18 input from the larger-start argument using the quoted k-based Rhin form and 49 imported universal rows. The current claim preserves those piecewise domains and the shortcut clock. Standalone: the exact map, start range, crossing definition, odd-input counter, finite-rise hypothesis, endpoint comparison and external attributions are stated. Dependencies: E06 directly cites the theorem and assumptions; L04 records the universal-domain requirement from C08, and L13 correctly records shared computational inputs rather than dependence on the 166-minimum conclusion."
+        },
+        "c-8": {
+          "statement_sha256": "89d94cbcd6f2b295d2cf48f88a20eb9d724b26127107ee9218a1e9bf7f0100bb",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "moderate",
+          "audited_reason": "Source fidelity: expanding d odd shortcut updates among k steps adds exactly d ordinary updates. Before the shortcut first descent, every shortcut endpoint is at least n; each inserted ordinary intermediate 3x+1 exceeds its positive input. Thus no inserted point gives an earlier descent, and the ordinary first descent is exactly at k+d. Standalone: both maps, the first-crossing definition, start range, bounded-rise condition and piecewise external hypotheses are explicit. Dependencies: E07 names C06 and L03 correctly makes C06 the prerequisite for the first-descent endpoint. No completed odd-only stopping-time claim is made for a prefix ending at an even value."
+        },
+        "c-9": {
+          "statement_sha256": "2757773c1d32a2b7dd879c75cdd0ceed7e1c75dd567aae4fdb4f23307f669f88",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: the prefix manuscript explicitly uses universal block bounds for arbitrary eligible positive odd starts and rejects stronger cycle-only substitutions. The cycle manuscript defines its stronger rows on elements of nontrivial cycles and proves their improvement by excluding starts that descend below the external verification floor. Standalone: the two domains, the odd-input quantity and the reason a generic prefix lacks the extra hypothesis are stated. Dependencies: E08 is direct comparative domain evidence; L04 properly records this domain requirement for the prefix argument. The statement is not a claim that the numerical rows have been independently validated."
+        },
+        "c-10": {
+          "statement_sha256": "39c0f55e71518536e616ea78db2a68778cc8b7b2c670a44859ad8b3d8713b213",
+          "assessment": "supported",
+          "kind": "derived_comparison",
+          "producer_uncertainty": "low",
+          "audited_reason": "Source fidelity: the closed-cycle identity forces 3^K<2^p. Every cyclic starting position has the same full-period odd count, so p itself belongs to the nonempty set defining the crossing and its first member is at most p. Standalone: the map, hypothetical nontrivial positive cycle, every-start quantifier, crossing definition, counters and full-period endpoint are explicit. Dependencies: E09 names C04 and L05 records the correct direction. Finiteness here comes from closure, not from an unproved assertion about all nonperiodic orbits."
+        },
+        "c-11": {
+          "statement_sha256": "ee1f14a868af8e8bf1241d47eff3dda5e80d69b223be7bc6c67349c30551d54d",
+          "assessment": "supported",
+          "kind": "source_record",
+          "producer_uncertainty": "moderate",
+          "audited_reason": "Source fidelity: the source defines Pi(R) using a fixed finite window range, the incoming-run cap and floor restart, and Theorem 8.1 compares this route with lower-bound tables. The later split, arc and prefix routes are explicitly outside its ceiling. Standalone: the author/year, theorem, route components and excluded methods specify the actual methodological scope. Dependencies: E11 is direct scope evidence; L12 correctly prevents using this restricted ceiling as a universal barrier. The claim does not assert any displayed numerical ceiling."
+        }
+      },
+      "passages": {
+        "e-1": {
+          "id": "L723fe690ab692d629ffb4220-p0003",
+          "start": 114,
+          "end": 569,
+          "sha256": "bf81f6a5fe9d85a81e7a4201774070fd872fc06f3c8cc899affae835bfe4f90a"
+        },
+        "e-2": {
+          "id": "L723fe690ab692d629ffb4220-p0010",
+          "start": 4248,
+          "end": 4798,
+          "sha256": "56ba3cff5a30d488edd87fb21d8733cc4c2b5b36a230054a2b3b8ac5cc42fda7"
+        },
+        "e-3": {
+          "id": "L723fe690ab692d629ffb4220-p0011",
+          "start": 4800,
+          "end": 5049,
+          "sha256": "020b14a936942e9c0548eaccf5b0bbd0fa17137cbd0b4aabd46f62777bba419d"
+        },
+        "e-4": {
+          "id": "L723fe690ab692d629ffb4220-p0003",
+          "start": 114,
+          "end": 569,
+          "sha256": "bf81f6a5fe9d85a81e7a4201774070fd872fc06f3c8cc899affae835bfe4f90a"
+        },
+        "e-5": {
+          "id": "L723fe690ab692d629ffb4220-p0010",
+          "start": 4248,
+          "end": 4798,
+          "sha256": "56ba3cff5a30d488edd87fb21d8733cc4c2b5b36a230054a2b3b8ac5cc42fda7"
+        },
+        "e-6": {
+          "id": "L723fe690ab692d629ffb4220-p0011",
+          "start": 4800,
+          "end": 5049,
+          "sha256": "020b14a936942e9c0548eaccf5b0bbd0fa17137cbd0b4aabd46f62777bba419d"
+        },
+        "e-7": {
+          "id": "L723fe690ab692d629ffb4220-p0004",
+          "start": 571,
+          "end": 766,
+          "sha256": "4960e145e5483bd5368e2669abafe0974c31efbcd28c45d053b0402d4b06e9e7"
+        },
+        "e-8": {
+          "id": "L723fe690ab692d629ffb4220-p0005",
+          "start": 768,
+          "end": 995,
+          "sha256": "c822dd45bee76b0e93cd7b70ec6ea03da36c4dd2b5670bd3e95c57a8df5e1f09"
+        },
+        "e-9": {
+          "id": "L723fe690ab692d629ffb4220-p0014",
+          "start": 5702,
+          "end": 6458,
+          "sha256": "129818c593d10fae7b88cce980f7dc11c1c3ec94d1e474f3e1b4e8e1fd8dd482"
+        },
+        "e-10": {
+          "id": "L723fe690ab692d629ffb4220-p0118",
+          "start": 36034,
+          "end": 37049,
+          "sha256": "8874e523c305f05235bfa83c56494453072a4e23207cb593df6b0b87a24c1fcd"
+        },
+        "e-11": {
+          "id": "L723fe690ab692d629ffb4220-p0120",
+          "start": 37070,
+          "end": 37569,
+          "sha256": "f03e3b1d5fa93dbb9811f4c1e6453362fb80e4d7e2b614893031d3ececbb9f6c"
+        },
+        "e-12": {
+          "id": "L11c6ca38253390d722104573-p0001",
+          "start": 0,
+          "end": 518,
+          "sha256": "f7cca84511ac85eefa13477d83d2eab78570543fa76e181991ebdc72309c3ae7"
+        },
+        "e-13": {
+          "id": "L723fe690ab692d629ffb4220-p0014",
+          "start": 5702,
+          "end": 6458,
+          "sha256": "129818c593d10fae7b88cce980f7dc11c1c3ec94d1e474f3e1b4e8e1fd8dd482"
+        },
+        "e-14": {
+          "id": "L11c6ca38253390d722104573-p0002",
+          "start": 520,
+          "end": 659,
+          "sha256": "318d0461f1e9b48109efcf608b4a466916022c22c1aad6ffbb69e68b21d8c2cf"
+        },
+        "e-15": {
+          "id": "L11c6ca38253390d722104573-p0005",
+          "start": 2104,
+          "end": 5239,
+          "sha256": "a81203aaabb679587026c13a6658678d2bf1250605556d0c753e8689ae740466"
+        },
+        "e-16": {
+          "id": "L11c6ca38253390d722104573-p0006",
+          "start": 5241,
+          "end": 6115,
+          "sha256": "b481c0170b3a196e41f81654a84da1d02415f17414fb0bab0aae02d5de7cdf04"
+        },
+        "e-17": {
+          "id": "L11c6ca38253390d722104573-p0008",
+          "start": 6689,
+          "end": 9375,
+          "sha256": "a9b6139d4f69289f10415383c7130edea7db5118a70dadbde81f64fcd48536b0"
+        },
+        "e-18": {
+          "id": "L11c6ca38253390d722104573-p0023",
+          "start": 21992,
+          "end": 24941,
+          "sha256": "9aec0bfabc602087417fd7328b2f8e8bfaa29bcf9dffb0e5a3b00fb717961634"
+        },
+        "e-19": {
+          "id": "L11c6ca38253390d722104573-p0024",
+          "start": 24943,
+          "end": 25386,
+          "sha256": "16138cf0952b51650a29aa963e9c17581c27b85264da4620568992c580510054"
+        },
+        "e-20": {
+          "id": "L723fe690ab692d629ffb4220-p0004",
+          "start": 571,
+          "end": 766,
+          "sha256": "4960e145e5483bd5368e2669abafe0974c31efbcd28c45d053b0402d4b06e9e7"
+        },
+        "e-21": {
+          "id": "L723fe690ab692d629ffb4220-p0118",
+          "start": 36034,
+          "end": 37049,
+          "sha256": "8874e523c305f05235bfa83c56494453072a4e23207cb593df6b0b87a24c1fcd"
+        },
+        "e-22": {
+          "id": "L723fe690ab692d629ffb4220-p0010",
+          "start": 4248,
+          "end": 4798,
+          "sha256": "56ba3cff5a30d488edd87fb21d8733cc4c2b5b36a230054a2b3b8ac5cc42fda7"
+        },
+        "e-23": {
+          "id": "L723fe690ab692d629ffb4220-p0011",
+          "start": 4800,
+          "end": 5049,
+          "sha256": "020b14a936942e9c0548eaccf5b0bbd0fa17137cbd0b4aabd46f62777bba419d"
+        },
+        "e-24": {
+          "id": "L723fe690ab692d629ffb4220-p0012",
+          "start": 5051,
+          "end": 5278,
+          "sha256": "9c65d140e2e41f0cd06b82c72e4bade4b3d1ae47ac65213d0734248545d0850b"
+        },
+        "e-25": {
+          "id": "L723fe690ab692d629ffb4220-p0010",
+          "start": 4248,
+          "end": 4798,
+          "sha256": "56ba3cff5a30d488edd87fb21d8733cc4c2b5b36a230054a2b3b8ac5cc42fda7"
+        },
+        "e-26": {
+          "id": "L723fe690ab692d629ffb4220-p0012",
+          "start": 5051,
+          "end": 5278,
+          "sha256": "9c65d140e2e41f0cd06b82c72e4bade4b3d1ae47ac65213d0734248545d0850b"
+        },
+        "e-27": {
+          "id": "L723fe690ab692d629ffb4220-p0013",
+          "start": 5280,
+          "end": 5700,
+          "sha256": "5856a20affca7da7a342991ced0a43f573b378da78f5ca87695583e69f9d2a19"
+        },
+        "e-28": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0002",
+          "start": 48,
+          "end": 318,
+          "sha256": "aecc61e7da0e50e7d84c9ab1ab706a05bf9117f49ef98de51635a5b00ac61c90"
+        },
+        "e-29": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0003",
+          "start": 320,
+          "end": 654,
+          "sha256": "03ca5cd4aae066860d93542e4169e06090a2086663185f3704c0d95d705c2484"
+        },
+        "e-30": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0004",
+          "start": 656,
+          "end": 969,
+          "sha256": "92148c9737dc627bc5000c038f54f90c4d8b0c816a5dd8825c0091fe445d551f"
+        },
+        "e-31": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0008",
+          "start": 1986,
+          "end": 2558,
+          "sha256": "4319c1ae669ef374be3b5032502df36919b6e9f90f9b50d04b7de450beb25b4d"
+        },
+        "e-32": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0025",
+          "start": 6793,
+          "end": 7406,
+          "sha256": "384a97b85f4446e618034033570f337588c908925ca9e246142eed1e7cc51650"
+        },
+        "e-33": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0027",
+          "start": 8099,
+          "end": 8439,
+          "sha256": "a618e38d5e339fb6a6319235e2325822f2c4acbaa7b7974f8667aa760e5e164f"
+        },
+        "e-34": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0010",
+          "start": 3035,
+          "end": 3453,
+          "sha256": "376ec7cdaaf743b30e3a3505dd8203b4e8a80f28237afeeebf288fa6f355dfda"
+        },
+        "e-35": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0002",
+          "start": 48,
+          "end": 318,
+          "sha256": "aecc61e7da0e50e7d84c9ab1ab706a05bf9117f49ef98de51635a5b00ac61c90"
+        },
+        "e-36": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0003",
+          "start": 320,
+          "end": 654,
+          "sha256": "03ca5cd4aae066860d93542e4169e06090a2086663185f3704c0d95d705c2484"
+        },
+        "e-37": {
+          "id": "L723fe690ab692d629ffb4220-p0003",
+          "start": 114,
+          "end": 569,
+          "sha256": "bf81f6a5fe9d85a81e7a4201774070fd872fc06f3c8cc899affae835bfe4f90a"
+        },
+        "e-38": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0004",
+          "start": 656,
+          "end": 969,
+          "sha256": "92148c9737dc627bc5000c038f54f90c4d8b0c816a5dd8825c0091fe445d551f"
+        },
+        "e-39": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0008",
+          "start": 1986,
+          "end": 2558,
+          "sha256": "4319c1ae669ef374be3b5032502df36919b6e9f90f9b50d04b7de450beb25b4d"
+        },
+        "e-40": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0010",
+          "start": 3035,
+          "end": 3453,
+          "sha256": "376ec7cdaaf743b30e3a3505dd8203b4e8a80f28237afeeebf288fa6f355dfda"
+        },
+        "e-41": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0025",
+          "start": 6793,
+          "end": 7406,
+          "sha256": "384a97b85f4446e618034033570f337588c908925ca9e246142eed1e7cc51650"
+        },
+        "e-42": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0027",
+          "start": 8099,
+          "end": 8439,
+          "sha256": "a618e38d5e339fb6a6319235e2325822f2c4acbaa7b7974f8667aa760e5e164f"
+        },
+        "e-43": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0006",
+          "start": 1616,
+          "end": 1953,
+          "sha256": "f59d1995b228371de1318ccb1e395a6e2e11de9cf6de43270ac4fb4109a73b3f"
+        },
+        "e-44": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0012",
+          "start": 3487,
+          "end": 3743,
+          "sha256": "17a20bc4f401be1cd013da08a8ad40b5ba333d95227fa4d8c8955f5caedd84e5"
+        },
+        "e-45": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0014",
+          "start": 4174,
+          "end": 4585,
+          "sha256": "1525c314d07fd2eadcc8e5f2a53b0f80f0fe325febdd7ba75caa69f56598daca"
+        },
+        "e-46": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0017",
+          "start": 4912,
+          "end": 5185,
+          "sha256": "a388cb4b529816b384b8946e969dbd744f6da9cfc416c62610048e18cbbc7251"
+        },
+        "e-47": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0025",
+          "start": 6793,
+          "end": 7406,
+          "sha256": "384a97b85f4446e618034033570f337588c908925ca9e246142eed1e7cc51650"
+        },
+        "e-48": {
+          "id": "L723fe690ab692d629ffb4220-p0015",
+          "start": 6460,
+          "end": 6775,
+          "sha256": "ee168c146b063e51234027119f2d0ebcc98fedf042eb2190c93bd697440fc5bb"
+        },
+        "e-49": {
+          "id": "L723fe690ab692d629ffb4220-p0059",
+          "start": 16747,
+          "end": 16858,
+          "sha256": "4f3cf7bb953fc9c3e28acf066dc0a1b5ff1bf22ed759d5e6e7dc7f7ac5fad930"
+        },
+        "e-50": {
+          "id": "L723fe690ab692d629ffb4220-p0060",
+          "start": 16860,
+          "end": 17234,
+          "sha256": "6b66a0ff3b72acdbc3188fb54d6d54d7e56fe6b2a9daa84c67dc6c6a8a376c27"
+        },
+        "e-51": {
+          "id": "L723fe690ab692d629ffb4220-p0090",
+          "start": 23260,
+          "end": 23567,
+          "sha256": "7d8f9056bbcd781663d3184e5fb31a0a53c585d95d9398108cf2fbe4899a5e40"
+        },
+        "e-52": {
+          "id": "L723fe690ab692d629ffb4220-p0010",
+          "start": 4248,
+          "end": 4798,
+          "sha256": "56ba3cff5a30d488edd87fb21d8733cc4c2b5b36a230054a2b3b8ac5cc42fda7"
+        },
+        "e-53": {
+          "id": "L723fe690ab692d629ffb4220-p0012",
+          "start": 5051,
+          "end": 5278,
+          "sha256": "9c65d140e2e41f0cd06b82c72e4bade4b3d1ae47ac65213d0734248545d0850b"
+        },
+        "e-54": {
+          "id": "L723fe690ab692d629ffb4220-p0013",
+          "start": 5280,
+          "end": 5700,
+          "sha256": "5856a20affca7da7a342991ced0a43f573b378da78f5ca87695583e69f9d2a19"
+        },
+        "e-55": {
+          "id": "Lb4faf87236dc31fc907c3dec-p0002",
+          "start": 48,
+          "end": 318,
+          "sha256": "aecc61e7da0e50e7d84c9ab1ab706a05bf9117f49ef98de51635a5b00ac61c90"
+        },
+        "e-56": {
+          "id": "L723fe690ab692d629ffb4220-p0100",
+          "start": 27544,
+          "end": 27720,
+          "sha256": "2ef6ed4adcf1d93e4b7335c74bbfda3958e2d016cc7ff7974d2798ff66d5ca85"
+        },
+        "e-57": {
+          "id": "L11c6ca38253390d722104573-p0029",
+          "start": 29244,
+          "end": 29483,
+          "sha256": "e7881818da7a2cc829d67bd7381c4632eb4c89d1c69593ad599a321f8194ae8b"
+        },
+        "e-58": {
+          "id": "L723fe690ab692d629ffb4220-p0101",
+          "start": 27722,
+          "end": 27918,
+          "sha256": "286c0d42c18782337e3c0498f93e707ad1be0fe3f505d7fd0e28132249a8903d"
+        },
+        "e-59": {
+          "id": "L723fe690ab692d629ffb4220-p0102",
+          "start": 27920,
+          "end": 28226,
+          "sha256": "94c425e92f0ec11ed176e34e6563e50faccadafc78275e9a7dc9d635da1ee230"
+        },
+        "e-60": {
+          "id": "L723fe690ab692d629ffb4220-p0103",
+          "start": 28228,
+          "end": 28749,
+          "sha256": "8c75f2cb480f111e6de4f9ac822893ae7e20c14523eed23f67f8af5435794a7b"
+        },
+        "e-61": {
+          "id": "L723fe690ab692d629ffb4220-p0104",
+          "start": 28751,
+          "end": 28886,
+          "sha256": "2bb7fd305da44a7e64f122a971ac4cd7a34753e38f094dc2a58c951b340b18f7"
+        },
+        "e-62": {
+          "id": "L723fe690ab692d629ffb4220-p0105",
+          "start": 28888,
+          "end": 29060,
+          "sha256": "c7b210bceb060995a0f7478403ffc63b61914dbd84712600adc6cbb3cdc52a45"
+        },
+        "e-63": {
+          "id": "L723fe690ab692d629ffb4220-p0106",
+          "start": 29062,
+          "end": 29475,
+          "sha256": "777a087aadcd287e4b0822d216e9b0e96261efe8f9067e04da7c9938c6962c88"
+        },
+        "e-64": {
+          "id": "L723fe690ab692d629ffb4220-p0107",
+          "start": 29477,
+          "end": 29722,
+          "sha256": "8aa7e64ef6cf6cddb826224522814feb98807355c25268573b6da7a73dd27ded"
+        },
+        "e-65": {
+          "id": "L723fe690ab692d629ffb4220-p0108",
+          "start": 29724,
+          "end": 29937,
+          "sha256": "e94ecebf700b6e27dfa436152f4916b2f8a795a71d2d5b5c5690af96ded360ba"
+        }
+      },
+      "projection": "Original study-level envelopes retained under original_envelopes with producer IDs. The local envelope states the individual audited sentence exactly. Its scope and qualifiers travel with the sentence. Source and study links follow its own evidence.",
+      "original_envelopes": {
+        "C01": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "type": "quantitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-cycle, S-prefix have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Shortcut, ordinary and odd-only full-cycle clocks, contrasted with a finite prefix clock.",
+            "metric": "Exact step-count conversion derived from the map.",
+            "name": "Cycle period bounds and clocks",
+            "time_point": {
+              "note": "The study results record different values for the time point: One complete least shortcut period; The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: shortcut steps; odd inputs; local minima, distinguished; dimensionless affine coefficient; integer orbit value; shortcut steps; odd inputs; rises, distinguished.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E01.1",
+              "E01.2",
+              "E01.3"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573",
+              "Lb4faf87236dc31fc907c3dec"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Shortcut, odd-only and ordinary full-period step counts"
+              ],
+              "conditions": [
+                "p is the least shortcut period",
+                "K counts odd inputs per period"
+              ],
+              "population": "Positive shortcut Collatz cycles",
+              "time": "One complete least period"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: Odd-input and even-input counts in one shortcut period, kept distinct from the local-minimum/odd-run block count.; not_applicable (Recorded as not applying); The starting integer n, compared with the endpoint T^k(n)..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "A complete positive shortcut-map cycle, with the cycle reports excluding the trivial orbit {1,2}.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle.",
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.; Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.; Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: One complete least shortcut period; not_applicable (Recorded as not applying); The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C01-minima": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "type": "quantitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-cycle, S-prefix have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Shortcut, ordinary and odd-only full-cycle clocks, contrasted with a finite prefix clock.",
+            "metric": "Exact step-count conversion derived from the map.",
+            "name": "Cycle period bounds and clocks",
+            "time_point": {
+              "note": "The study results record different values for the time point: One complete least shortcut period; The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: shortcut steps; odd inputs; local minima, distinguished; dimensionless affine coefficient; integer orbit value; shortcut steps; odd inputs; rises, distinguished.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E01-minima.1",
+              "E01-minima.2",
+              "E01-minima.3"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573",
+              "Lb4faf87236dc31fc907c3dec"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Each counted odd cycle element versus its predecessor",
+                "Local-minimum count versus maximal odd-input-run count"
+              ],
+              "conditions": [
+                "m counts odd cycle elements smaller than their predecessor"
+              ],
+              "population": "Positive shortcut Collatz cycles",
+              "time": "One complete period"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: Odd-input and even-input counts in one shortcut period, kept distinct from the local-minimum/odd-run block count.; not_applicable (Recorded as not applying); The starting integer n, compared with the endpoint T^k(n)..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "A complete positive shortcut-map cycle, with the cycle reports excluding the trivial orbit {1,2}.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle.",
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.; Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.; Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: One complete least shortcut period; not_applicable (Recorded as not applying); The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C02": {
+          "assertion": {
+            "relation": "existential",
+            "uncertainty": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "present": false,
+              "type": "boolean"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-cycle have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Base finite-minimum exclusion and its follow-up extension versus cycles beyond the inspected finite range.",
+            "metric": "Conditional local-minimum cutoff; these are not odd-only or total periods.",
+            "name": "Cycle exclusion by number of local minima",
+            "time_point": "One complete nontrivial cycle",
+            "unit": "local minima per cycle"
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E02.1",
+              "E02.2",
+              "E02.3",
+              "E02.4",
+              "E02.5"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "conditions": [
+                "At most 166 local minima per cycle",
+                "Convergence to 1 for every positive n≤2^71",
+                "Stated Hercher/Rhin and Bugeaud–Laurent inputs",
+                "Correctness of the computer-assisted tables and searches"
+              ],
+              "population": "Nontrivial positive shortcut Collatz cycles",
+              "time": "One complete cycle"
+            },
+            "observed": {
+              "comparators": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "conditions": [
+                "Every positive integer n≤2^71 reaches 1 under the shortcut map; Hercher’s two-element and verification-floor upper bounds and Rhin’s logarithmic lower bound in Section 2, E2–E4; Bugeaud–Laurent as used in Lemma 4.2; correctness of the finite tables, censuses and searches. The source describes its announcement as unrefereed and not formally verified.",
+                "Inherited convergence of every positive integer n≤2^71 to 1 under the shortcut map; the predecessor’s Hercher/Rhin forms in Section 2, E2–E4 and Bugeaud–Laurent input in Lemma 4.2; shared verified and cycle-only tables; correctness of root, census and reciprocal-mass closures."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.",
+              "setting": "Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.",
+              "time": "One complete nontrivial cycle"
+            }
+          }
+        },
+        "C03": {
+          "assertion": {
+            "relation": "descriptive",
+            "value": {
+              "note": "The claim rests on several study results and a synthesis of them that records no statistics.",
+              "state": "unknown"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-cycle have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Base finite-minimum exclusion and its follow-up extension versus cycles beyond the inspected finite range.",
+            "metric": "Conditional local-minimum cutoff; these are not odd-only or total periods.",
+            "name": "Cycle exclusion by number of local minima",
+            "time_point": "One complete nontrivial cycle",
+            "unit": "local minima per cycle"
+          },
+          "provenance": {
+            "derivation": {
+              "inputs": [
+                "R-166",
+                "R-168"
+              ],
+              "kind": "calculated",
+              "method": "narrative: Trace the announced extension to its predecessor and keep their computational dependence explicit. The family contributes once to the scope conclusion."
+            },
+            "evidence_ids": [
+              "E03.1",
+              "E03.2",
+              "E03.3",
+              "E03.4",
+              "E03.5",
+              "E03.6",
+              "E03.7",
+              "E03.8",
+              "E03.9",
+              "E03.10"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "conditions": [
+                "Every positive integer x≤2^71 reaches 1 under T",
+                "Hercher’s two-element and verification-floor upper bounds and Rhin’s logarithmic lower bound as stated in freelan_lab (2026, Section 2, E2–E4)",
+                "The Bugeaud–Laurent input used in freelan_lab’s Lemma 4.2",
+                "Correctness of both reports’ computational closures"
+              ],
+              "population": "Hypothetical nontrivial positive shortcut Collatz cycles",
+              "time": "One complete period"
+            },
+            "observed": {
+              "comparators": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "conditions": [
+                "Every positive integer n≤2^71 reaches 1 under the shortcut map; Hercher’s two-element and verification-floor upper bounds and Rhin’s logarithmic lower bound in Section 2, E2–E4; Bugeaud–Laurent as used in Lemma 4.2; correctness of the finite tables, censuses and searches. The source describes its announcement as unrefereed and not formally verified.",
+                "Inherited convergence of every positive integer n≤2^71 to 1 under the shortcut map; the predecessor’s Hercher/Rhin forms in Section 2, E2–E4 and Bugeaud–Laurent input in Lemma 4.2; shared verified and cycle-only tables; correctness of root, census and reciprocal-mass closures."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.",
+              "setting": "Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.",
+              "time": "One complete nontrivial cycle"
+            }
+          }
+        },
+        "C04": {
+          "assertion": {
+            "relation": "descriptive",
+            "value": {
+              "high": {
+                "note": "The study result records no range for this value.",
+                "state": "unknown"
+              },
+              "low": {
+                "note": "The study result records no range for this value.",
+                "state": "unknown"
+              },
+              "type": "interval"
+            }
+          },
+          "design": {
+            "note": "Studies S-cycle have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "name": "One complete closed shortcut period",
+            "unit": "dimensionless logarithmic quantity"
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E04.1",
+              "E04.2",
+              "E04.3"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "conditions": [
+                "p is the shortcut period",
+                "K counts odd inputs",
+                "n_t are the m local minima"
+              ],
+              "population": "Nontrivial positive shortcut Collatz cycles",
+              "time": "One complete closed cycle"
+            },
+            "observed": {
+              "comparators": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "conditions": [
+                "Closed nontrivial positive cycle with local minima n_t and odd-run lengths κ_t."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": "Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.",
+              "setting": "Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.",
+              "time": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              }
+            }
+          }
+        },
+        "C05": {
+          "assertion": {
+            "relation": "descriptive",
+            "test": {
+              "note": "Read from the statement, but the claim rests on no single study result to check it against, so it is not sent.",
+              "state": "unknown"
+            },
+            "value": {
+              "note": "The claim rests on several study results and a synthesis of them that records no statistics.",
+              "state": "unknown"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-prefix, S-cycle have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "First coefficient crossing versus actual descent for bounded-rise prefixes; universal versus cycle-only input domain.",
+            "metric": "Conditional first strict descent at a coefficient crossing.",
+            "name": "First coefficient crossing and prefix implication",
+            "time_point": "The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.",
+            "unit": {
+              "note": "The study results record different values for the unit: shortcut steps; odd inputs; rises, distinguished; odd inputs per r rises; dimensionless affine coefficient; integer orbit value; dimensionless logarithmic quantity.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "derivation": {
+              "inputs": [
+                "R-prefix",
+                "R-block-domain",
+                "R-affine"
+              ],
+              "kind": "calculated",
+              "method": "narrative: Separate the theorem’s algebraic coefficient endpoint from its full affine value and track the domain of every table input."
+            },
+            "evidence_ids": [
+              "E05.1",
+              "E05.2",
+              "E05.3"
+            ],
+            "source_ids": [
+              "Lb4faf87236dc31fc907c3dec",
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Linear coefficient below one versus the full affine iterate"
+              ],
+              "conditions": [
+                "p is the full shortcut period",
+                "K counts odd inputs",
+                "n0 is a positive cycle element",
+                "β_p is the additive correction in the normalised affine identity"
+              ],
+              "population": "Nontrivial positive shortcut Collatz cycles",
+              "time": "At return after one complete shortcut period"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: The starting integer n, compared with the endpoint T^k(n).; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs.",
+                "Universal start domain; a first-crossing prefix need not close or admit cyclic rotation.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle.",
+                "Closed nontrivial positive cycle with local minima n_t and odd-run lengths κ_t."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic.; Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix.; Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C06": {
+          "assertion": {
+            "relation": "comparative",
+            "uncertainty": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "direction": "decrease",
+              "type": "directional"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-prefix, S-cycle have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "First coefficient crossing versus actual descent for bounded-rise prefixes; universal versus cycle-only input domain.",
+            "metric": "Conditional first strict descent at a coefficient crossing.",
+            "name": "First coefficient crossing and prefix implication",
+            "time_point": "The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.",
+            "unit": {
+              "note": "The study results record different values for the unit: shortcut steps; odd inputs; rises, distinguished; odd inputs per r rises; dimensionless affine coefficient; integer orbit value.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E06.1",
+              "E06.2",
+              "E06.3",
+              "E06.4",
+              "E06.5",
+              "E06.6",
+              "E06.7"
+            ],
+            "source_ids": [
+              "Lb4faf87236dc31fc907c3dec",
+              "L723fe690ab692d629ffb4220"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "The endpoint T^k(n) versus the starting value n"
+              ],
+              "conditions": [
+                "Finite first coefficient crossing k=min{j>0:3^d_j<2^j}",
+                "d_j counts odd inputs among the first j shortcut updates",
+                "At most 146 maximal runs of consecutive odd inputs in the crossing prefix",
+                "Rozier–Terracol’s small-start result (Corollary 5.4) for n≤N=28·10^18",
+                "For n>N: Rhin’s bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol (Proposition 6.3)",
+                "For n>N: correctness of the 49 universal block bounds imported from freelan_lab (2026)"
+              ],
+              "interventions": [
+                "Iterate the shortcut Collatz map"
+              ],
+              "population": "Positive integer starts n≥2 under the shortcut Collatz map",
+              "time": "At the first coefficient crossing, k shortcut steps from n"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: The starting integer n, compared with the endpoint T^k(n).; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs.",
+                "Universal start domain; a first-crossing prefix need not close or admit cyclic rotation.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic.; Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix.; Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C07": {
+          "assertion": {
+            "relation": "descriptive",
+            "uncertainty": {
+              "note": "Recorded as not applying.",
+              "state": "not_applicable"
+            },
+            "value": {
+              "number": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "type": "quantitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-cycle, S-prefix have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Shortcut, ordinary and odd-only full-cycle clocks, contrasted with a finite prefix clock.",
+            "metric": "Exact step-count conversion derived from the map.",
+            "name": "Cycle period bounds and clocks",
+            "time_point": {
+              "note": "The study results record different values for the time point: One complete least shortcut period; The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: shortcut steps; odd inputs; local minima, distinguished; dimensionless affine coefficient; integer orbit value; shortcut steps; odd inputs; rises, distinguished.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E07.1",
+              "E07.2",
+              "E07.3",
+              "E07.4",
+              "E07.5",
+              "E07.6",
+              "E07.7",
+              "E07.8"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573",
+              "Lb4faf87236dc31fc907c3dec"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Shortcut versus ordinary update counts",
+                "The first descending ordinary iterate versus the starting value n"
+              ],
+              "conditions": [
+                "Finite first coefficient crossing k=min{j>0:3^d_j<2^j}",
+                "d_j counts odd inputs among the first j shortcut updates and d=d_k",
+                "At most 146 maximal odd-input runs in the crossing prefix",
+                "Ordinary even update is x→x/2 and ordinary odd update is x→3x+1",
+                "Rozier–Terracol’s small-start result (Corollary 5.4) for n≤N=28·10^18",
+                "For n>N: Rhin’s bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol (Proposition 6.3)",
+                "For n>N: correctness of the 49 universal block bounds imported from freelan_lab (2026)"
+              ],
+              "population": "Integer starts n≥2 under the shortcut Collatz map",
+              "time": "First iterate below n, after k+d ordinary updates"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: Odd-input and even-input counts in one shortcut period, kept distinct from the local-minimum/odd-run block count.; not_applicable (Recorded as not applying); The starting integer n, compared with the endpoint T^k(n)..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "A complete positive shortcut-map cycle, with the cycle reports excluding the trivial orbit {1,2}.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle.",
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.; Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.; Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: One complete least shortcut period; not_applicable (Recorded as not applying); The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C08": {
+          "assertion": {
+            "relation": "comparative",
+            "value": {
+              "text": "Universal block (r,h,b) means the first r rises from any positive odd start below 2^h contain at most b odd inputs. Prefix pieces may be completed on the positive orbit to apply such a block. Stronger cycle-only rows are not licensed for arbitrary prefixes.",
+              "type": "qualitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-prefix, S-cycle have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "First coefficient crossing versus actual descent for bounded-rise prefixes; universal versus cycle-only input domain.",
+            "metric": "Conditional first strict descent at a coefficient crossing.",
+            "name": "First coefficient crossing and prefix implication",
+            "time_point": "The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.",
+            "unit": {
+              "note": "The study results record different values for the unit: shortcut steps; odd inputs; rises, distinguished; odd inputs per r rises; dimensionless affine coefficient; integer orbit value.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E08.1",
+              "E08.2",
+              "E08.3",
+              "E08.4",
+              "E08.5",
+              "E08.6",
+              "E08.7",
+              "E08.8",
+              "E08.9"
+            ],
+            "source_ids": [
+              "Lb4faf87236dc31fc907c3dec",
+              "L723fe690ab692d629ffb4220"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Universal block bounds versus stronger cycle-only block bounds"
+              ],
+              "conditions": [
+                "Universal bounds apply to every eligible positive odd start",
+                "Cycle-only rows require membership in a nontrivial cycle above the external verification floor"
+              ],
+              "population": "General positive shortcut Collatz trajectory prefixes"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: The starting integer n, compared with the endpoint T^k(n).; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs.",
+                "Universal start domain; a first-crossing prefix need not close or admit cyclic rotation.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic.; Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix.; Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.; not_applicable (Recorded as not applying).",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C09": {
+          "assertion": {
+            "relation": "descriptive",
+            "value": {
+              "number": {
+                "note": "Recorded as \"0<Λ=p ln2−K ln3=Σ(t<m) ln(1+(1−(2/3)^κ_t)/n_t)<Σ(t<m)1/n_t. Thus the closed-cycle coefficient is 3^K/2^p<1.\", which is not a plain decimal.",
+                "state": "unknown"
+              },
+              "type": "quantitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-cycle, S-prefix have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Cycle-minimum implications of the finite crossing theorem versus exclusion uniform over arbitrarily many rises.",
+            "metric": "Logical implication and nonimplication, without a pooled numerical estimate.",
+            "name": {
+              "note": "The study results record different values for the outcome: Cycle exclusion by number of local minima; One complete closed shortcut period; A t-step prefix; cycle specialisation at t=p; First coefficient crossing and prefix implication; Closure or failure of a specified shape by the restricted route; Cycle period bounds and clocks.",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: One complete nontrivial cycle; The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.; One complete least shortcut period.",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: local minima per cycle; dimensionless logarithmic quantity; dimensionless affine coefficient; integer orbit value; shortcut steps; odd inputs; rises, distinguished; not_applicable (Recorded as not applying); shortcut steps; odd inputs; local minima, distinguished.",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E09.1",
+              "E09.2",
+              "E09.3",
+              "E09.4"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573",
+              "Lb4faf87236dc31fc907c3dec"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "conditions": [
+                "p is the full shortcut period",
+                "K is its odd-input count",
+                "d_j counts odd inputs in the prefix"
+              ],
+              "population": "Every start on a nontrivial positive shortcut Collatz cycle",
+              "time": "First coefficient crossing within one full shortcut period"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: not_applicable (Recorded as not applying); The starting integer n, compared with the endpoint T^k(n).; Odd-input and even-input counts in one shortcut period, kept distinct from the local-minimum/odd-run block count..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Every positive integer n≤2^71 reaches 1 under the shortcut map; Hercher’s two-element and verification-floor upper bounds and Rhin’s logarithmic lower bound in Section 2, E2–E4; Bugeaud–Laurent as used in Lemma 4.2; correctness of the finite tables, censuses and searches. The source describes its announcement as unrefereed and not formally verified.",
+                "Inherited convergence of every positive integer n≤2^71 to 1 under the shortcut map; the predecessor’s Hercher/Rhin forms in Section 2, E2–E4 and Bugeaud–Laurent input in Lemma 4.2; shared verified and cycle-only tables; correctness of root, census and reciprocal-mass closures.",
+                "Closed nontrivial positive cycle with local minima n_t and odd-run lengths κ_t.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle.",
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs.",
+                "Fixed route definition and the lower-bound-table comparison in Theorem 8.1.",
+                "A complete positive shortcut-map cycle, with the cycle reports excluding the trivial orbit {1,2}."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.; Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.; Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: One complete nontrivial cycle; not_applicable (Recorded as not applying); The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates.; One complete least shortcut period.",
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        "C11": {
+          "assertion": {
+            "relation": "descriptive",
+            "value": {
+              "text": "Theorem 8.1 provides a failure certificate for Π(R), the chain/cap/floor-restart route. Split, arc and prefix routes are excluded from its scope. The numerical ceilings were not independently rerun and are not used in Theorem 1.",
+              "type": "qualitative"
+            }
+          },
+          "assessments": [
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no missing-results assessment was recorded.",
+                "state": "unknown"
+              },
+              "kind": "missing_results_bias",
+              "method": {
+                "state": "unknown"
+              }
+            },
+            {
+              "decided_by": {
+                "state": "unknown"
+              },
+              "judgement": {
+                "note": "Not assessed: no certainty rating was recorded.",
+                "state": "unknown"
+              },
+              "kind": "certainty",
+              "method": {
+                "state": "unknown"
+              }
+            }
+          ],
+          "design": {
+            "note": "Studies S-cycle, S-prefix have no study record that can be sent.",
+            "state": "unknown"
+          },
+          "outcome": {
+            "comparison": "Cycle-minimum implications of the finite crossing theorem versus exclusion uniform over arbitrarily many rises.",
+            "metric": "Logical implication and nonimplication, without a pooled numerical estimate.",
+            "name": {
+              "note": "The study results record different values for the outcome: Cycle exclusion by number of local minima; One complete closed shortcut period; A t-step prefix; cycle specialisation at t=p; First coefficient crossing and prefix implication; Closure or failure of a specified shape by the restricted route.",
+              "state": "unknown"
+            },
+            "time_point": {
+              "note": "The study results record different values for the time point: One complete nontrivial cycle; The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+              "state": "unknown"
+            },
+            "unit": {
+              "note": "The study results record different values for the unit: local minima per cycle; dimensionless logarithmic quantity; dimensionless affine coefficient; integer orbit value; shortcut steps; odd inputs; rises, distinguished; not_applicable (Recorded as not applying).",
+              "state": "unknown"
+            }
+          },
+          "provenance": {
+            "evidence_ids": [
+              "E11.1",
+              "E11.2",
+              "E11.3",
+              "E11.4",
+              "E11.5",
+              "E11.6",
+              "E11.7",
+              "E11.8",
+              "E11.9",
+              "E11.10"
+            ],
+            "source_ids": [
+              "L723fe690ab692d629ffb4220",
+              "L11c6ca38253390d722104573",
+              "Lb4faf87236dc31fc907c3dec"
+            ]
+          },
+          "scope": {
+            "asserted": {
+              "comparators": [
+                "Restricted route Π(R) versus later split, arc and prefix-exclusion routes"
+              ],
+              "conditions": [
+                "Fixed finite window set",
+                "Incoming-run cap and floor restart",
+                "Later split, arc and prefix-exclusion routes are outside the route definition"
+              ],
+              "population": "The restricted chain/cap/floor-restart proof route Π(R) for positive Collatz cycles"
+            },
+            "observed": {
+              "comparators": {
+                "note": "The study results record different values for comparators: not_applicable (Recorded as not applying); The starting integer n, compared with the endpoint T^k(n)..",
+                "state": "unknown"
+              },
+              "conditions": [
+                "Every positive integer n≤2^71 reaches 1 under the shortcut map; Hercher’s two-element and verification-floor upper bounds and Rhin’s logarithmic lower bound in Section 2, E2–E4; Bugeaud–Laurent as used in Lemma 4.2; correctness of the finite tables, censuses and searches. The source describes its announcement as unrefereed and not formally verified.",
+                "Inherited convergence of every positive integer n≤2^71 to 1 under the shortcut map; the predecessor’s Hercher/Rhin forms in Section 2, E2–E4 and Bugeaud–Laurent input in Lemma 4.2; shared verified and cycle-only tables; correctness of root, census and reciprocal-mass closures.",
+                "Closed nontrivial positive cycle with local minima n_t and odd-run lengths κ_t.",
+                "The prefix identity holds for any start and nonnegative t; the final equality additionally assumes a positive closed cycle.",
+                "Integer start n≥2, finite first coefficient crossing k=min{j>0:3^d_j<2^j}, and at most 146 maximal odd-input runs in that prefix; d_j counts odd inputs in the first j shortcut updates. The proof accepts Rozier–Terracol Corollary 5.4 for n≤N=28·10^18; for n>N it uses Rhin’s k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3) for k≥2, quoted through Rozier–Terracol Proposition 6.3, and 49 universal block bounds imported from freelan_lab (2026). The underlying searches remain imported hypotheses, not independently verified inputs.",
+                "Fixed route definition and the lower-bound-table comparison in Theorem 8.1."
+              ],
+              "interventions": {
+                "note": "Recorded as not applying.",
+                "state": "not_applicable"
+              },
+              "population": {
+                "note": "The study results record different values for population: Hypothetical positive nontrivial cycles, excluding the shortcut orbit {1,2}; finite local-minimum cases.; Integer starts n≥2 with a finite coefficient stopping time; general prefixes need not be periodic..",
+                "state": "unknown"
+              },
+              "setting": {
+                "note": "The study results record different values for setting: Positive integer cycles under the shortcut Collatz map; conditional external convergence floor and real/p-adic theorem inputs.; Positive shortcut Collatz trajectories with finite first coefficient crossing and at most 146 rises in the crossing prefix..",
+                "state": "unknown"
+              },
+              "time": {
+                "note": "The study results record different values for time: One complete nontrivial cycle; not_applicable (Recorded as not applying); The finite first coefficient crossing k=min{j>0:3^d_j<2^j}; d_j counts odd inputs in the first j shortcut updates..",
+                "state": "unknown"
+              }
+            }
+          }
+        }
+      },
+      "connector_result": "Cannot send a contribution containing a local path."
+    },
+    "design_source": "RUN-b99144f7ab32df9db4ea8a87949ae049"
+  }
+}
