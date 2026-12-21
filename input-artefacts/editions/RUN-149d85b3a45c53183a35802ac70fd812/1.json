@@ -402,6 +402,21 @@
       ]
     },
     {
+      "id": "e-truncated",
+      "kind": "derivation",
+      "summary": "The endpoint is 2. The odd list consists only of 1, the matched prefix is empty and 3<0+6 holds by truncated subtraction. Over signed integers the right hand side would be 3.",
+      "source_ids": [
+        "s-formal"
+      ],
+      "independent": false,
+      "limitations": [
+        "Only the chapter formal/ has Lean and Nanoda checks. The remaining arguments and arithmetic controls have separate scope. Prior coverage, verification floor and literature claims are conditional inputs where used. No new period exclusion, general width ceiling, priority claim or resolution of universal exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-sharp"
+      ]
+    },
+    {
       "id": "e-first",
       "kind": "derivation",
       "summary": "The normalized increase per odd date is at most 1/3 and each earlier positive date has gain strictly above one.",
@@ -1728,7 +1743,7 @@
     },
     {
       "id": "c-close",
-      "statement": "Under the distinct endpoint hypotheses with x_P≥n and 3^Q<2^P, one has 3(x_P−n)<Q. Thus k matching inputs with 3·2^k≥Q force equality.",
+      "statement": "With all odd departures distinct and at least n, x_P≥n and 3^Q<2^P, one has 3(x_P−n)<Q. Thus k matching inputs with 3·2^k≥Q force equality.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -1751,7 +1766,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Under the distinct endpoint hypotheses with x_P≥n and 3^Q<2^P, one has 3(x_P−n)<Q. Thus k matching inputs with 3·2^k≥Q force equality."
+            "text": "With all odd departures distinct and at least n, x_P≥n and 3^Q<2^P, one has 3(x_P−n)<Q. Thus k matching inputs with 3·2^k≥Q force equality."
           }
         },
         "provenance": {
@@ -1773,7 +1788,7 @@
     },
     {
       "id": "c-sharp",
-      "statement": "With the same distinctness, departure floor, endpoint floor and k matching inputs, 3^Q Q < 3n(2^P−3^Q)+3·2^P2^k suffices for return.",
+      "statement": "With 3^Q<2^P, distinct odd departures at least n, x_P≥n and k matching inputs, 3^Q Q < 3n(2^P−3^Q)+3·2^P2^k suffices for return.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -1796,7 +1811,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "With the same distinctness, departure floor, endpoint floor and k matching inputs, 3^Q Q < 3n(2^P−3^Q)+3·2^P2^k suffices for return."
+            "text": "With 3^Q<2^P, distinct odd departures at least n, x_P≥n and k matching inputs, 3^Q Q < 3n(2^P−3^Q)+3·2^P2^k suffices for return."
           }
         },
         "provenance": {
@@ -1811,6 +1826,51 @@
             "method": "Gap-sensitive test",
             "inputs": [
               "Scope of the named Lean theorems in the independent replay. Each local hypothesis is part of the individual statement."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-truncated",
+      "statement": "In Lean natural arithmetic the gap-sensitive implication without contraction fails at n=P=Q=1, k=0.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-truncated"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integer shortcut T with x_i=T^i(n), Q odd inputs in P steps with multiplicity. A path need not close or have least period P.",
+              "Direct arithmetic boundary control for the formal statement sharp, with truncated natural subtraction. This counterexample is an observation about the hypotheses, outside the 18 exported targets."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Contraction cannot be omitted from the natural-number test"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In Lean natural arithmetic the gap-sensitive implication without contraction fails at n=P=Q=1, k=0."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-truncated"
+          ],
+          "source_ids": [
+            "s-formal"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Contraction cannot be omitted from the natural-number test",
+            "inputs": [
+              "Direct arithmetic boundary control for the formal statement sharp, with truncated natural subtraction. This counterexample is an observation about the hypotheses, outside the 18 exported targets."
             ]
           }
         }
@@ -3564,7 +3624,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           },
           "observed": {}
@@ -3590,7 +3650,7 @@
             "kind": "calculated",
             "method": "Positive transport",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           }
         }
@@ -3609,7 +3669,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           },
           "observed": {}
@@ -3635,7 +3695,7 @@
             "kind": "calculated",
             "method": "Equal ranks in arithmetic classes",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           }
         }
@@ -3654,7 +3714,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           },
           "observed": {}
@@ -3680,7 +3740,7 @@
             "kind": "calculated",
             "method": "Repeated centered progressions",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           }
         }
@@ -3688,7 +3748,7 @@
     },
     {
       "id": "c-least",
-      "statement": "If 2^(h+k)>n−a then x is least in its basin class modulo 2^k3^r. This applies to every prefix from a at k=0. For a maximizing arrival to any cycle point h+k≥(0.9442+ε)log₂a suffices asymptotically for any fixed ε>0.",
+      "statement": "For a path n→x in the basin, if 2^(h+k)>n−a then x is least in its basin class modulo 2^k3^r. This applies to every prefix from a at k=0. For a maximizing arrival to any cycle point h+k≥(0.9442+ε)log₂a suffices asymptotically for any fixed ε>0.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3699,7 +3759,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           },
           "observed": {}
@@ -3711,7 +3771,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "If 2^(h+k)>n−a then x is least in its basin class modulo 2^k3^r. This applies to every prefix from a at k=0. For a maximizing arrival to any cycle point h+k≥(0.9442+ε)log₂a suffices asymptotically for any fixed ε>0."
+            "text": "For a path n→x in the basin, if 2^(h+k)>n−a then x is least in its basin class modulo 2^k3^r. This applies to every prefix from a at k=0. For a maximizing arrival to any cycle point h+k≥(0.9442+ε)log₂a suffices asymptotically for any fixed ε>0."
           }
         },
         "provenance": {
@@ -3725,7 +3785,7 @@
             "kind": "calculated",
             "method": "Directed residue minimum",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           }
         }
@@ -3733,7 +3793,7 @@
     },
     {
       "id": "c-order",
-      "statement": "Among distinct endpoints with the preceding minimum protection at common k and matching k future bits, if r_x≤r_y and y≡x mod 3^r_x then x<y and r_x<r_y. For maximizing arrivals G(x)<G(y) too.",
+      "statement": "Among distinct endpoints of arrivals in this basin with the preceding minimum protection at common k and matching k future bits, if r_x≤r_y and y≡x mod 3^r_x then x<y and r_x<r_y. For maximizing arrivals G(x)<G(y) too.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3744,7 +3804,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           },
           "observed": {}
@@ -3756,7 +3816,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Among distinct endpoints with the preceding minimum protection at common k and matching k future bits, if r_x≤r_y and y≡x mod 3^r_x then x<y and r_x<r_y. For maximizing arrivals G(x)<G(y) too."
+            "text": "Among distinct endpoints of arrivals in this basin with the preceding minimum protection at common k and matching k future bits, if r_x≤r_y and y≡x mod 3^r_x then x<y and r_x<r_y. For maximizing arrivals G(x)<G(y) too."
           }
         },
         "provenance": {
@@ -3770,7 +3830,7 @@
             "kind": "calculated",
             "method": "Ordered lifts",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
             ]
           }
         }
@@ -3778,7 +3838,7 @@
     },
     {
       "id": "c-rival",
-      "statement": "On an arc x→y with gain g, any final path z→y with gain q and z≡x mod 3^r_x gives G(y)/(gG(x))≥q/g, where r_x is the winning odd count. For disjoint such arcs with q>g the product of q/g is at most 2^P/3^Q. Each contains a distinct cut.",
+      "statement": "On a path x→y with gain g, any final path z→y with gain q and z≡x mod 3^r_x gives G(y)/(gG(x))≥q/g, where r_x is the winning odd count. For edge-disjoint such arcs of one cycle lap with q>g the product of q/g is at most 2^P/3^Q. Each contains a distinct cut.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3789,7 +3849,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           },
           "observed": {}
@@ -3801,7 +3861,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "On an arc x→y with gain g, any final path z→y with gain q and z≡x mod 3^r_x gives G(y)/(gG(x))≥q/g, where r_x is the winning odd count. For disjoint such arcs with q>g the product of q/g is at most 2^P/3^Q. Each contains a distinct cut."
+            "text": "On a path x→y with gain g, any final path z→y with gain q and z≡x mod 3^r_x gives G(y)/(gG(x))≥q/g, where r_x is the winning odd count. For edge-disjoint such arcs of one cycle lap with q>g the product of q/g is at most 2^P/3^Q. Each contains a distinct cut."
           }
         },
         "provenance": {
@@ -3816,7 +3876,7 @@
             "kind": "calculated",
             "method": "Disjoint improvement budget",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           }
         }
@@ -3835,7 +3895,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           },
           "observed": {}
@@ -3862,7 +3922,7 @@
             "kind": "calculated",
             "method": "Necessary odd counts",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           }
         }
@@ -3881,7 +3941,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           },
           "observed": {}
@@ -3908,7 +3968,7 @@
             "kind": "calculated",
             "method": "One strict edge",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           }
         }
@@ -3927,7 +3987,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           },
           "observed": {}
@@ -3954,7 +4014,7 @@
             "kind": "calculated",
             "method": "Variable final segment",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Basin of a positive cycle with least basin member a. Consider only arrivals with targets in this basin. The symbol r_x denotes a winning odd count when a maximizing path is specified. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge. For lap budgets and cut conclusions every comparison arc follows the cycle within one lap. Disjointness concerns cycle edges. The local inequality alone also works for paths in the basin."
             ]
           }
         }
@@ -3973,7 +4033,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Transient positive paths in the basin of 1. Only the local improvement and rank identities are tested."
             ]
           },
           "observed": {}
@@ -4001,7 +4061,7 @@
             "kind": "calculated",
             "method": "Attained improvements",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Transient positive paths in the basin of 1. Only the local improvement and rank identities are tested."
             ]
           }
         }
@@ -4020,7 +4080,7 @@
           "asserted": {
             "conditions": [
               "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Transient positive paths in the basin of 1. Only the local improvement and rank identities are tested."
             ]
           },
           "observed": {}
@@ -4048,7 +4108,7 @@
             "kind": "calculated",
             "method": "Rank controls",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Transient positive paths in the basin of 1. Only the local improvement and rank identities are tested."
             ]
           }
         }
@@ -4066,8 +4126,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least shortcut period P, odd count Q. An arrival with r odd departures in h steps has gain 3^r/2^h. Include all positive starts and the empty path unless specified.",
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Numerators of positive rationals of fixed denominator five. Halve even inputs and send odd u to (3u+5)/2. Gain of h steps with r odd inputs is 3^r/2^h.",
+              "Maximize over all positive integer numerator starts, including empty arrivals. Test whether the positive integer transport conclusion extends to this different map."
             ]
           },
           "observed": {}
@@ -4095,7 +4155,7 @@
             "kind": "calculated",
             "method": "Rational obstruction and correction",
             "inputs": [
-              "Basin of a positive cycle with least basin member a. G maximizes incoming gain over all positive starts, including the empty arrival. A cut is a strict improvement over the best arrival extended along the incoming edge."
+              "Maximize over all positive integer numerator starts, including empty arrivals. Test whether the positive integer transport conclusion extends to this different map."
             ]
           }
         }
@@ -4261,6 +4321,18 @@
     },
     {
       "id": "r-9",
+      "from": "c-truncated",
+      "to": "c-sharp",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Scope of the test.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-truncated"
+      ]
+    },
+    {
+      "id": "r-10",
       "from": "c-first",
       "to": "c-checked",
       "type": "dependency",
@@ -4272,7 +4344,7 @@
       ]
     },
     {
-      "id": "r-10",
+      "id": "r-11",
       "from": "c-first",
       "to": "c-div",
       "type": "dependency",
@@ -4284,7 +4356,7 @@
       ]
     },
     {
-      "id": "r-11",
+      "id": "r-12",
       "from": "c-iff",
       "to": "c-close",
       "type": "dependency",
@@ -4296,7 +4368,7 @@
       ]
     },
     {
-      "id": "r-12",
+      "id": "r-13",
       "from": "c-iff",
       "to": "c-checked",
       "type": "dependency",
@@ -4308,7 +4380,7 @@
       ]
     },
     {
-      "id": "r-13",
+      "id": "r-14",
       "from": "c-iff",
       "to": "C-67111f9e1c8c5ca7bd0077bac188ba79",
       "type": "coupling",
@@ -4320,7 +4392,7 @@
       ]
     },
     {
-      "id": "r-14",
+      "id": "r-15",
       "from": "c-internal",
       "to": "c-iff",
       "type": "dependency",
@@ -4332,7 +4404,7 @@
       ]
     },
     {
-      "id": "r-15",
+      "id": "r-16",
       "from": "c-grid",
       "to": "c-rotate",
       "type": "dependency",
@@ -4344,7 +4416,7 @@
       ]
     },
     {
-      "id": "r-16",
+      "id": "r-17",
       "from": "c-bound",
       "to": "c-grid",
       "type": "dependency",
@@ -4356,7 +4428,7 @@
       ]
     },
     {
-      "id": "r-17",
+      "id": "r-18",
       "from": "c-bound",
       "to": "C-2290ee6147ba56c792f994eddfe3858e",
       "type": "dependency",
@@ -4368,7 +4440,7 @@
       ]
     },
     {
-      "id": "r-18",
+      "id": "r-19",
       "from": "c-flank",
       "to": "C-0e17c9ffd4ae5a0b8130cc65f6f7b3eb",
       "type": "coupling",
@@ -4380,7 +4452,7 @@
       ]
     },
     {
-      "id": "r-19",
+      "id": "r-20",
       "from": "c-predict",
       "to": "c-flank",
       "type": "dependency",
@@ -4392,7 +4464,7 @@
       ]
     },
     {
-      "id": "r-20",
+      "id": "r-21",
       "from": "c-predict",
       "to": "c-bound",
       "type": "dependency",
@@ -4404,7 +4476,7 @@
       ]
     },
     {
-      "id": "r-21",
+      "id": "r-22",
       "from": "c-meet",
       "to": "c-grid",
       "type": "dependency",
@@ -4416,7 +4488,7 @@
       ]
     },
     {
-      "id": "r-22",
+      "id": "r-23",
       "from": "c-meet",
       "to": "c-flank",
       "type": "dependency",
@@ -4428,7 +4500,7 @@
       ]
     },
     {
-      "id": "r-23",
+      "id": "r-24",
       "from": "c-meet",
       "to": "c-6e24499382f8ff81960b0cc058363e40",
       "type": "coupling",
@@ -4440,7 +4512,7 @@
       ]
     },
     {
-      "id": "r-24",
+      "id": "r-25",
       "from": "c-repeat",
       "to": "c-grid",
       "type": "dependency",
@@ -4452,7 +4524,7 @@
       ]
     },
     {
-      "id": "r-25",
+      "id": "r-26",
       "from": "c-repeat",
       "to": "c-div",
       "type": "dependency",
@@ -4464,7 +4536,7 @@
       ]
     },
     {
-      "id": "r-26",
+      "id": "r-27",
       "from": "c-mix",
       "to": "c-flank",
       "type": "dependency",
@@ -4476,7 +4548,7 @@
       ]
     },
     {
-      "id": "r-27",
+      "id": "r-28",
       "from": "c-mix",
       "to": "c-div",
       "type": "dependency",
@@ -4488,7 +4560,7 @@
       ]
     },
     {
-      "id": "r-28",
+      "id": "r-29",
       "from": "c-mix",
       "to": "c-close",
       "type": "dependency",
@@ -4500,7 +4572,7 @@
       ]
     },
     {
-      "id": "r-29",
+      "id": "r-30",
       "from": "c-strip",
       "to": "c-rotate",
       "type": "dependency",
@@ -4512,7 +4584,7 @@
       ]
     },
     {
-      "id": "r-30",
+      "id": "r-31",
       "from": "c-glue",
       "to": "c-strip",
       "type": "dependency",
@@ -4524,7 +4596,7 @@
       ]
     },
     {
-      "id": "r-31",
+      "id": "r-32",
       "from": "c-glue",
       "to": "c-flank",
       "type": "dependency",
@@ -4536,7 +4608,7 @@
       ]
     },
     {
-      "id": "r-32",
+      "id": "r-33",
       "from": "c-glue",
       "to": "c-1553674a86075c85f630e02ab0c26eda",
       "type": "coupling",
@@ -4548,7 +4620,7 @@
       ]
     },
     {
-      "id": "r-33",
+      "id": "r-34",
       "from": "c-width",
       "to": "c-glue",
       "type": "dependency",
@@ -4560,7 +4632,7 @@
       ]
     },
     {
-      "id": "r-34",
+      "id": "r-35",
       "from": "c-width",
       "to": "c-grid",
       "type": "dependency",
@@ -4572,7 +4644,7 @@
       ]
     },
     {
-      "id": "r-35",
+      "id": "r-36",
       "from": "c-gluecheck",
       "to": "c-glue",
       "type": "dependency",
@@ -4584,7 +4656,7 @@
       ]
     },
     {
-      "id": "r-36",
+      "id": "r-37",
       "from": "c-small",
       "to": "c-meet",
       "type": "dependency",
@@ -4596,7 +4668,7 @@
       ]
     },
     {
-      "id": "r-37",
+      "id": "r-38",
       "from": "c-uncapped",
       "to": "c-meet",
       "type": "dependency",
@@ -4608,7 +4680,7 @@
       ]
     },
     {
-      "id": "r-38",
+      "id": "r-39",
       "from": "c-bits",
       "to": "c-predict",
       "type": "dependency",
@@ -4620,7 +4692,7 @@
       ]
     },
     {
-      "id": "r-39",
+      "id": "r-40",
       "from": "c-bits",
       "to": "C-67111f9e1c8c5ca7bd0077bac188ba79",
       "type": "dependency",
@@ -4632,7 +4704,7 @@
       ]
     },
     {
-      "id": "r-40",
+      "id": "r-41",
       "from": "c-split",
       "to": "c-meet",
       "type": "dependency",
@@ -4644,7 +4716,7 @@
       ]
     },
     {
-      "id": "r-41",
+      "id": "r-42",
       "from": "c-split",
       "to": "c-repeat",
       "type": "dependency",
@@ -4656,7 +4728,7 @@
       ]
     },
     {
-      "id": "r-42",
+      "id": "r-43",
       "from": "c-split",
       "to": "c-bits",
       "type": "dependency",
@@ -4668,7 +4740,7 @@
       ]
     },
     {
-      "id": "r-43",
+      "id": "r-44",
       "from": "c-saving",
       "to": "c-split",
       "type": "dependency",
@@ -4680,7 +4752,7 @@
       ]
     },
     {
-      "id": "r-44",
+      "id": "r-45",
       "from": "c-saving",
       "to": "c-repeat",
       "type": "dependency",
@@ -4692,7 +4764,7 @@
       ]
     },
     {
-      "id": "r-45",
+      "id": "r-46",
       "from": "c-saving",
       "to": "c-close",
       "type": "dependency",
@@ -4704,7 +4776,7 @@
       ]
     },
     {
-      "id": "r-46",
+      "id": "r-47",
       "from": "c-carry",
       "to": "c-flank",
       "type": "dependency",
@@ -4716,7 +4788,7 @@
       ]
     },
     {
-      "id": "r-47",
+      "id": "r-48",
       "from": "c-arbitrary",
       "to": "c-carry",
       "type": "dependency",
@@ -4728,7 +4800,7 @@
       ]
     },
     {
-      "id": "r-48",
+      "id": "r-49",
       "from": "c-two",
       "to": "c-carry",
       "type": "dependency",
@@ -4740,7 +4812,7 @@
       ]
     },
     {
-      "id": "r-49",
+      "id": "r-50",
       "from": "c-two",
       "to": "c-arbitrary",
       "type": "dependency",
@@ -4752,7 +4824,7 @@
       ]
     },
     {
-      "id": "r-50",
+      "id": "r-51",
       "from": "c-maps",
       "to": "c-carry",
       "type": "dependency",
@@ -4764,7 +4836,7 @@
       ]
     },
     {
-      "id": "r-51",
+      "id": "r-52",
       "from": "c-density",
       "to": "c-carry",
       "type": "dependency",
@@ -4776,7 +4848,7 @@
       ]
     },
     {
-      "id": "r-52",
+      "id": "r-53",
       "from": "c-seventy",
       "to": "c-maps",
       "type": "dependency",
@@ -4788,7 +4860,7 @@
       ]
     },
     {
-      "id": "r-53",
+      "id": "r-54",
       "from": "c-seventy",
       "to": "c-density",
       "type": "dependency",
@@ -4800,7 +4872,7 @@
       ]
     },
     {
-      "id": "r-54",
+      "id": "r-55",
       "from": "c-seventy",
       "to": "c-two",
       "type": "dependency",
@@ -4812,7 +4884,7 @@
       ]
     },
     {
-      "id": "r-55",
+      "id": "r-56",
       "from": "c-seventy",
       "to": "c-5fdbf15a06b76e5cec06894dd97a50fb",
       "type": "coupling",
@@ -4824,7 +4896,7 @@
       ]
     },
     {
-      "id": "r-56",
+      "id": "r-57",
       "from": "c-negative",
       "to": "c-carry",
       "type": "dependency",
@@ -4836,7 +4908,7 @@
       ]
     },
     {
-      "id": "r-57",
+      "id": "r-58",
       "from": "c-negative",
       "to": "c-two",
       "type": "dependency",
@@ -4848,7 +4920,7 @@
       ]
     },
     {
-      "id": "r-58",
+      "id": "r-59",
       "from": "c-frequency",
       "to": "c-negative",
       "type": "dependency",
@@ -4860,7 +4932,7 @@
       ]
     },
     {
-      "id": "r-59",
+      "id": "r-60",
       "from": "c-onebad",
       "to": "c-negative",
       "type": "dependency",
@@ -4872,7 +4944,7 @@
       ]
     },
     {
-      "id": "r-60",
+      "id": "r-61",
       "from": "c-pieces",
       "to": "C-40f1c8df60d15078905c1561e2af6650",
       "type": "dependency",
@@ -4884,7 +4956,7 @@
       ]
     },
     {
-      "id": "r-61",
+      "id": "r-62",
       "from": "c-pieces",
       "to": "C-765265721593586f8c182faf709869bd",
       "type": "coupling",
@@ -4896,7 +4968,31 @@
       ]
     },
     {
-      "id": "r-62",
+      "id": "r-63",
+      "from": "c-pieces",
+      "to": "C-9abc52c066255faeb164921f9144b873",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Earlier log correction on stretches.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-pieces"
+      ]
+    },
+    {
+      "id": "r-64",
+      "from": "c-pieces",
+      "to": "C-64659683fd0f5291a4d4e801950f0920",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Earlier mean bound alone would be insufficient.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-pieces"
+      ]
+    },
+    {
+      "id": "r-65",
       "from": "c-climb",
       "to": "C-c2a955e5339c5660b47840645cf25bdf",
       "type": "coupling",
@@ -4908,7 +5004,7 @@
       ]
     },
     {
-      "id": "r-63",
+      "id": "r-66",
       "from": "c-peaks",
       "to": "c-pieces",
       "type": "dependency",
@@ -4920,7 +5016,7 @@
       ]
     },
     {
-      "id": "r-64",
+      "id": "r-67",
       "from": "c-peaks",
       "to": "c-climb",
       "type": "dependency",
@@ -4932,7 +5028,7 @@
       ]
     },
     {
-      "id": "r-65",
+      "id": "r-68",
       "from": "c-peaks",
       "to": "c-26b142923dbf4e3d61e69abb921945b8",
       "type": "coupling",
@@ -4944,7 +5040,7 @@
       ]
     },
     {
-      "id": "r-66",
+      "id": "r-69",
       "from": "c-peaks",
       "to": "C-5462f51982275bda8bb4c239f87e293b",
       "type": "coupling",
@@ -4956,7 +5052,7 @@
       ]
     },
     {
-      "id": "r-67",
+      "id": "r-70",
       "from": "c-plain",
       "to": "c-climb",
       "type": "dependency",
@@ -4968,7 +5064,7 @@
       ]
     },
     {
-      "id": "r-68",
+      "id": "r-71",
       "from": "c-plain",
       "to": "c-peaks",
       "type": "coupling",
@@ -4980,7 +5076,7 @@
       ]
     },
     {
-      "id": "r-69",
+      "id": "r-72",
       "from": "c-absolute",
       "to": "c-peaks",
       "type": "dependency",
@@ -4992,7 +5088,7 @@
       ]
     },
     {
-      "id": "r-70",
+      "id": "r-73",
       "from": "c-absolute",
       "to": "c-climb",
       "type": "dependency",
@@ -5004,7 +5100,7 @@
       ]
     },
     {
-      "id": "r-71",
+      "id": "r-74",
       "from": "c-absolute",
       "to": "c-pieces",
       "type": "dependency",
@@ -5016,7 +5112,7 @@
       ]
     },
     {
-      "id": "r-72",
+      "id": "r-75",
       "from": "c-compare",
       "to": "c-absolute",
       "type": "dependency",
@@ -5028,7 +5124,7 @@
       ]
     },
     {
-      "id": "r-73",
+      "id": "r-76",
       "from": "c-compare",
       "to": "C-c2a955e5339c5660b47840645cf25bdf",
       "type": "dependency",
@@ -5040,7 +5136,7 @@
       ]
     },
     {
-      "id": "r-74",
+      "id": "r-77",
       "from": "c-compare",
       "to": "c-bits",
       "type": "dependency",
@@ -5052,7 +5148,7 @@
       ]
     },
     {
-      "id": "r-75",
+      "id": "r-78",
       "from": "c-exponents",
       "to": "c-compare",
       "type": "dependency",
@@ -5064,7 +5160,7 @@
       ]
     },
     {
-      "id": "r-76",
+      "id": "r-79",
       "from": "c-exponents",
       "to": "c-absolute",
       "type": "dependency",
@@ -5076,7 +5172,7 @@
       ]
     },
     {
-      "id": "r-77",
+      "id": "r-80",
       "from": "c-shorten",
       "to": "c-two",
       "type": "dependency",
@@ -5088,7 +5184,7 @@
       ]
     },
     {
-      "id": "r-78",
+      "id": "r-81",
       "from": "c-shorten",
       "to": "c-absolute",
       "type": "dependency",
@@ -5100,7 +5196,7 @@
       ]
     },
     {
-      "id": "r-79",
+      "id": "r-82",
       "from": "c-shorten",
       "to": "c-compare",
       "type": "dependency",
@@ -5112,7 +5208,7 @@
       ]
     },
     {
-      "id": "r-80",
+      "id": "r-83",
       "from": "c-largest",
       "to": "c-shorten",
       "type": "dependency",
@@ -5124,7 +5220,7 @@
       ]
     },
     {
-      "id": "r-81",
+      "id": "r-84",
       "from": "c-largest",
       "to": "c-arbitrary",
       "type": "dependency",
@@ -5136,7 +5232,7 @@
       ]
     },
     {
-      "id": "r-82",
+      "id": "r-85",
       "from": "c-largest",
       "to": "c-exponents",
       "type": "dependency",
@@ -5148,7 +5244,7 @@
       ]
     },
     {
-      "id": "r-83",
+      "id": "r-86",
       "from": "c-lift",
       "to": "c-flank",
       "type": "coupling",
@@ -5160,7 +5256,7 @@
       ]
     },
     {
-      "id": "r-84",
+      "id": "r-87",
       "from": "c-lift",
       "to": "C-0e17c9ffd4ae5a0b8130cc65f6f7b3eb",
       "type": "coupling",
@@ -5172,7 +5268,7 @@
       ]
     },
     {
-      "id": "r-85",
+      "id": "r-88",
       "from": "c-ranks",
       "to": "c-lift",
       "type": "dependency",
@@ -5184,7 +5280,7 @@
       ]
     },
     {
-      "id": "r-86",
+      "id": "r-89",
       "from": "c-iterate",
       "to": "c-ranks",
       "type": "dependency",
@@ -5196,7 +5292,7 @@
       ]
     },
     {
-      "id": "r-87",
+      "id": "r-90",
       "from": "c-least",
       "to": "c-ranks",
       "type": "dependency",
@@ -5208,7 +5304,7 @@
       ]
     },
     {
-      "id": "r-88",
+      "id": "r-91",
       "from": "c-least",
       "to": "C-1398941c16025fb6bfd17f0881509b2a",
       "type": "dependency",
@@ -5220,7 +5316,7 @@
       ]
     },
     {
-      "id": "r-89",
+      "id": "r-92",
       "from": "c-order",
       "to": "c-least",
       "type": "dependency",
@@ -5232,7 +5328,7 @@
       ]
     },
     {
-      "id": "r-90",
+      "id": "r-93",
       "from": "c-order",
       "to": "c-lift",
       "type": "dependency",
@@ -5244,7 +5340,7 @@
       ]
     },
     {
-      "id": "r-91",
+      "id": "r-94",
       "from": "c-order",
       "to": "C-d24a1282a3e55d04aaa2e9631ae21c2f",
       "type": "dependency",
@@ -5256,7 +5352,7 @@
       ]
     },
     {
-      "id": "r-92",
+      "id": "r-95",
       "from": "c-rival",
       "to": "c-lift",
       "type": "dependency",
@@ -5268,7 +5364,7 @@
       ]
     },
     {
-      "id": "r-93",
+      "id": "r-96",
       "from": "c-rival",
       "to": "C-698cd6bd18b4566d843c884faa856714",
       "type": "dependency",
@@ -5280,7 +5376,7 @@
       ]
     },
     {
-      "id": "r-94",
+      "id": "r-97",
       "from": "c-rival",
       "to": "c-ea46d328110bcfc2b0e5c6a7979c30a3",
       "type": "coupling",
@@ -5292,7 +5388,7 @@
       ]
     },
     {
-      "id": "r-95",
+      "id": "r-98",
       "from": "c-vcap",
       "to": "c-rival",
       "type": "dependency",
@@ -5304,7 +5400,7 @@
       ]
     },
     {
-      "id": "r-96",
+      "id": "r-99",
       "from": "c-onecut",
       "to": "c-rival",
       "type": "dependency",
@@ -5316,7 +5412,7 @@
       ]
     },
     {
-      "id": "r-97",
+      "id": "r-100",
       "from": "c-onecut",
       "to": "C-d24a1282a3e55d04aaa2e9631ae21c2f",
       "type": "dependency",
@@ -5328,7 +5424,7 @@
       ]
     },
     {
-      "id": "r-98",
+      "id": "r-101",
       "from": "c-onecut",
       "to": "C-443fc3a2a8345c89ae086496a49c31fe",
       "type": "coupling",
@@ -5340,7 +5436,7 @@
       ]
     },
     {
-      "id": "r-99",
+      "id": "r-102",
       "from": "c-paths",
       "to": "c-lift",
       "type": "dependency",
@@ -5352,7 +5448,7 @@
       ]
     },
     {
-      "id": "r-100",
+      "id": "r-103",
       "from": "c-paths",
       "to": "c-rival",
       "type": "dependency",
@@ -5364,7 +5460,7 @@
       ]
     },
     {
-      "id": "r-101",
+      "id": "r-104",
       "from": "c-integer",
       "to": "c-rival",
       "type": "dependency",
@@ -5376,7 +5472,7 @@
       ]
     },
     {
-      "id": "r-102",
+      "id": "r-105",
       "from": "c-rankcheck",
       "to": "c-ranks",
       "type": "dependency",
@@ -5388,7 +5484,7 @@
       ]
     },
     {
-      "id": "r-103",
+      "id": "r-106",
       "from": "c-rational",
       "to": "c-lift",
       "type": "dependency",
@@ -5400,7 +5496,7 @@
       ]
     },
     {
-      "id": "r-104",
+      "id": "r-107",
       "from": "c-rational",
       "to": "c-rival",
       "type": "dependency",
@@ -5412,7 +5508,7 @@
       ]
     },
     {
-      "id": "r-105",
+      "id": "r-108",
       "from": "c-open",
       "to": "c-iff",
       "type": "dependency",
@@ -5424,7 +5520,7 @@
       ]
     },
     {
-      "id": "r-106",
+      "id": "r-109",
       "from": "c-open",
       "to": "c-glue",
       "type": "dependency",
@@ -5436,7 +5532,7 @@
       ]
     },
     {
-      "id": "r-107",
+      "id": "r-110",
       "from": "c-open",
       "to": "c-shorten",
       "type": "dependency",
@@ -5448,7 +5544,7 @@
       ]
     },
     {
-      "id": "r-108",
+      "id": "r-111",
       "from": "c-open",
       "to": "c-onecut",
       "type": "dependency",
@@ -5460,7 +5556,7 @@
       ]
     },
     {
-      "id": "r-109",
+      "id": "r-112",
       "from": "c-open",
       "to": "C-d6a5fb475a555a78884ad59bc73cb2a1",
       "type": "coupling",

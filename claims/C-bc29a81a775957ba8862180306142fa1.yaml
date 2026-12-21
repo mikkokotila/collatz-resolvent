@@ -13,9 +13,11 @@ envelope:
       - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
         shortcut period P, odd count Q. An arrival with r odd departures in h steps
         has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
-      - Basin of a positive cycle with least basin member a. G maximizes incoming
-        gain over all positive starts, including the empty arrival. A cut is a strict
-        improvement over the best arrival extended along the incoming edge.
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge.
     observed: {}
   outcome:
     name: Positive transport
@@ -34,9 +36,11 @@ envelope:
       kind: calculated
       method: Positive transport
       inputs:
-      - Basin of a positive cycle with least basin member a. G maximizes incoming
-        gain over all positive starts, including the empty arrival. A cut is a strict
-        improvement over the best arrival extended along the incoming edge.
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge.
 edition:
   submission_id: RUN-149d85b3a45c53183a35802ac70fd812
   number: 1

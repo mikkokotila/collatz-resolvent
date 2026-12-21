@@ -11,12 +11,11 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
-        shortcut period P, odd count Q. An arrival with r odd departures in h steps
-        has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
-      - Basin of a positive cycle with least basin member a. G maximizes incoming
-        gain over all positive starts, including the empty arrival. A cut is a strict
-        improvement over the best arrival extended along the incoming edge.
+      - Numerators of positive rationals of fixed denominator five. Halve even inputs
+        and send odd u to (3u+5)/2. Gain of h steps with r odd inputs is 3^r/2^h.
+      - Maximize over all positive integer numerator starts, including empty arrivals.
+        Test whether the positive integer transport conclusion extends to this different
+        map.
     observed: {}
   outcome:
     name: Rational obstruction and correction
@@ -38,9 +37,9 @@ envelope:
       kind: calculated
       method: Rational obstruction and correction
       inputs:
-      - Basin of a positive cycle with least basin member a. G maximizes incoming
-        gain over all positive starts, including the empty arrival. A cut is a strict
-        improvement over the best arrival extended along the incoming edge.
+      - Maximize over all positive integer numerator starts, including empty arrivals.
+        Test whether the positive integer transport conclusion extends to this different
+        map.
 edition:
   submission_id: RUN-149d85b3a45c53183a35802ac70fd812
   number: 1

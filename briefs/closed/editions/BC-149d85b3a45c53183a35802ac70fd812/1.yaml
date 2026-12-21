@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-149d85b3a45c53183a35802ac70fd812
 submission_id: RUN-149d85b3a45c53183a35802ac70fd812
 input_method: source_material
-submission_sha256: aff5be02be22798ecc327b54490bc0f1f9b2847423a91111af51259ebff4f297
-completed_at: '2026-12-21T21:43:53.923306Z'
+submission_sha256: 7359cfbadaa6ae14ae4b044b0e422bff65579b6475786ceacaacbaa57d7173c9
+completed_at: '2026-12-21T21:46:49.370379Z'
 claim_dispositions:
 - candidate_id: c-6e24499382f8ff81960b0cc058363e40
   disposition: created
@@ -66,6 +66,12 @@ claim_dispositions:
   disposition: created
   claim_id: C-449215d9d53356f099b093f92bd77f99
   reason: Subtract the starting value in the integer endpoint estimate.
+- candidate_id: c-truncated
+  disposition: created
+  claim_id: C-8888044c8b535e7fbed95eb60cc03d31
+  reason: The endpoint is 2. The odd list consists only of 1, the matched prefix is
+    empty and 3<0+6 holds by truncated subtraction. Over signed integers the right
+    hand side would be 3.
 - candidate_id: c-first
   disposition: created
   claim_id: C-b4edac64dc225d87bcd951b1e9d5984a
@@ -358,6 +364,7 @@ created:
   - claims/C-78d6fe0ad6135f3b9d849aaea1a1c2ea.yaml
   - claims/C-7bc3ab63b21d5f0286ac9e59684bdb6e.yaml
   - claims/C-87a95e4877a050f2b76eda8e7d21d68a.yaml
+  - claims/C-8888044c8b535e7fbed95eb60cc03d31.yaml
   - claims/C-8944a71f0d9f57a6bd2934b625440c27.yaml
   - claims/C-8ca222dfe7ff5641a8b1a0e2a67a30f8.yaml
   - claims/C-9053bf7ff094501780541ca04ddd0e8b.yaml
@@ -415,6 +422,7 @@ created:
   - evidence/E-6474e16335bd59b2995b7c4ccbe8dfa1.yaml
   - evidence/E-6575b9c49d6d5b4cabfa03f1ff1b3d78.yaml
   - evidence/E-6d8fa2ad96005c10be7fdd6d5fb0e7cd.yaml
+  - evidence/E-752791189b035fb099db3ab27ee90d48.yaml
   - evidence/E-75dd6f86a33755b481fa9f9867c4ca61.yaml
   - evidence/E-78b829da148e593199713eaf509732d0.yaml
   - evidence/E-7c7f600a0878552b9cfe9c8dc6dfa33a.yaml
@@ -485,6 +493,7 @@ created:
   - graph/R-22baf280b60f5b9b8d8ff4144063b472.yaml
   - graph/R-2553c924a65d5de3b38d3fe29fed960c.yaml
   - graph/R-26ef7ddaeb8f5c34953206abf365e7bf.yaml
+  - graph/R-299eb1c9fa4d5c4da95e9edc7d159a67.yaml
   - graph/R-2a450e4f1ac451a7833c93ad7d235000.yaml
   - graph/R-2c3774c1fc72510f893cb33b051fd445.yaml
   - graph/R-2c76c0254e645c94ad5275bda6f17e25.yaml
@@ -495,6 +504,7 @@ created:
   - graph/R-362814d4a12955c58f64ba0b7e2d85f9.yaml
   - graph/R-38cdce9f797555529d318addd4dca0a6.yaml
   - graph/R-38dffcd40a665a5cb80397bc0a55d876.yaml
+  - graph/R-3970645e412a5d5d9e546f225c1c8a8e.yaml
   - graph/R-39c83be1d337506a908db637f2d518b5.yaml
   - graph/R-3bc9456bc10958e3a9f23a39b3faf108.yaml
   - graph/R-3bfbfb9f59305f34addb476f7f5cc05f.yaml
@@ -571,6 +581,7 @@ created:
   - graph/R-e29734915ebd586e966070c1cef83c97.yaml
   - graph/R-e34addd7590e50a48780cc8ee8cb5aa8.yaml
   - graph/R-e36aa7fba0fa5572b6cbabd3633ebc89.yaml
+  - graph/R-e40ab5413ae6501083bc36a86c1ad3fc.yaml
   - graph/R-e9147f98976456848ede5b8dbd5c7ba3.yaml
   - graph/R-e9b935f40ba25745b0c1fdac785f3fb9.yaml
   - graph/R-ed4db797bd7c5753b76549a975356b55.yaml
@@ -631,6 +642,7 @@ touched_files:
 - claims/C-78d6fe0ad6135f3b9d849aaea1a1c2ea.yaml
 - claims/C-7bc3ab63b21d5f0286ac9e59684bdb6e.yaml
 - claims/C-87a95e4877a050f2b76eda8e7d21d68a.yaml
+- claims/C-8888044c8b535e7fbed95eb60cc03d31.yaml
 - claims/C-8944a71f0d9f57a6bd2934b625440c27.yaml
 - claims/C-8ca222dfe7ff5641a8b1a0e2a67a30f8.yaml
 - claims/C-9053bf7ff094501780541ca04ddd0e8b.yaml
@@ -687,6 +699,7 @@ touched_files:
 - evidence/E-6474e16335bd59b2995b7c4ccbe8dfa1.yaml
 - evidence/E-6575b9c49d6d5b4cabfa03f1ff1b3d78.yaml
 - evidence/E-6d8fa2ad96005c10be7fdd6d5fb0e7cd.yaml
+- evidence/E-752791189b035fb099db3ab27ee90d48.yaml
 - evidence/E-75dd6f86a33755b481fa9f9867c4ca61.yaml
 - evidence/E-78b829da148e593199713eaf509732d0.yaml
 - evidence/E-7c7f600a0878552b9cfe9c8dc6dfa33a.yaml
@@ -736,6 +749,7 @@ touched_files:
 - graph/R-22baf280b60f5b9b8d8ff4144063b472.yaml
 - graph/R-2553c924a65d5de3b38d3fe29fed960c.yaml
 - graph/R-26ef7ddaeb8f5c34953206abf365e7bf.yaml
+- graph/R-299eb1c9fa4d5c4da95e9edc7d159a67.yaml
 - graph/R-2a450e4f1ac451a7833c93ad7d235000.yaml
 - graph/R-2c3774c1fc72510f893cb33b051fd445.yaml
 - graph/R-2c76c0254e645c94ad5275bda6f17e25.yaml
@@ -746,6 +760,7 @@ touched_files:
 - graph/R-362814d4a12955c58f64ba0b7e2d85f9.yaml
 - graph/R-38cdce9f797555529d318addd4dca0a6.yaml
 - graph/R-38dffcd40a665a5cb80397bc0a55d876.yaml
+- graph/R-3970645e412a5d5d9e546f225c1c8a8e.yaml
 - graph/R-39c83be1d337506a908db637f2d518b5.yaml
 - graph/R-3bc9456bc10958e3a9f23a39b3faf108.yaml
 - graph/R-3bfbfb9f59305f34addb476f7f5cc05f.yaml
@@ -822,6 +837,7 @@ touched_files:
 - graph/R-e29734915ebd586e966070c1cef83c97.yaml
 - graph/R-e34addd7590e50a48780cc8ee8cb5aa8.yaml
 - graph/R-e36aa7fba0fa5572b6cbabd3633ebc89.yaml
+- graph/R-e40ab5413ae6501083bc36a86c1ad3fc.yaml
 - graph/R-e9147f98976456848ede5b8dbd5c7ba3.yaml
 - graph/R-e9b935f40ba25745b0c1fdac785f3fb9.yaml
 - graph/R-ed4db797bd7c5753b76549a975356b55.yaml
@@ -1104,8 +1120,11 @@ connection_review:
 - considered_claim_ids:
   - C-40f1c8df60d15078905c1561e2af6650
   - C-765265721593586f8c182faf709869bd
+  - C-9abc52c066255faeb164921f9144b873
+  - C-64659683fd0f5291a4d4e801950f0920
   outcome: linked
-  reason: Previous cover replay. Earlier application to stretches.
+  reason: Previous cover replay. Earlier application to stretches. Earlier log correction
+    on stretches. Earlier mean bound alone would be insufficient.
   candidate_id: c-pieces
 - considered_claim_ids:
   - C-68019c9d57aa5cc2b425245710d23390
@@ -1214,6 +1233,11 @@ connection_review:
   reason: Definitions of heights.
   candidate_id: c-strip
 - considered_claim_ids:
+  - C-449215d9d53356f099b093f92bd77f99
+  outcome: linked
+  reason: Scope of the test.
+  candidate_id: c-truncated
+- considered_claim_ids:
   - C-8ca222dfe7ff5641a8b1a0e2a67a30f8
   - C-ba0cc3b7af4958adb778017d68435543
   outcome: linked
@@ -1237,17 +1261,17 @@ connection_review:
   candidate_id: c-width
 follow_up_gaps: []
 counts:
-  created_claims: 64
+  created_claims: 65
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 110
+  created_connectors: 113
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: f68b18b51cd1dd1221c5586dc5613e5462c91012cf7f75b972d6ba0193886cfb
-model_decisions_sha256: 8d6aa232428eb26c47f8745fb08f097ac58bb483c84c30eb2ab8856cf478b22c
+model_decisions_sha256: 4559cd2ed0107552f4a1e6d668e6bb96592ecd9fe984bc4960b4ccacabd60bd4
 admission_decisions:
   claims:
     c-6e24499382f8ff81960b0cc058363e40:
@@ -1298,6 +1322,11 @@ admission_decisions:
     c-sharp:
       action: accept
       reason: Subtract the starting value in the integer endpoint estimate.
+    c-truncated:
+      action: accept
+      reason: The endpoint is 2. The odd list consists only of 1, the matched prefix
+        is empty and 3<0+6 holds by truncated subtraction. Over signed integers the
+        right hand side would be 3.
     c-first:
       action: accept
       reason: The normalized increase per odd date is at most 1/3 and each earlier
@@ -1576,6 +1605,11 @@ admission_decisions:
       - c-div
       outcome: linked
       reason: Endpoint. Divisibility.
+    c-truncated:
+      considered_claim_ids:
+      - c-sharp
+      outcome: linked
+      reason: Scope of the test.
     c-first:
       considered_claim_ids:
       - c-checked
@@ -1750,8 +1784,11 @@ admission_decisions:
       considered_claim_ids:
       - C-40f1c8df60d15078905c1561e2af6650
       - C-765265721593586f8c182faf709869bd
+      - C-9abc52c066255faeb164921f9144b873
+      - C-64659683fd0f5291a4d4e801950f0920
       outcome: linked
-      reason: Previous cover replay. Earlier application to stretches.
+      reason: Previous cover replay. Earlier application to stretches. Earlier log
+        correction on stretches. Earlier mean bound alone would be insufficient.
     c-climb:
       considered_claim_ids:
       - C-c2a955e5339c5660b47840645cf25bdf

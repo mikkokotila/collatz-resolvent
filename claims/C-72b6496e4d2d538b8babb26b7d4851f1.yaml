@@ -1,7 +1,7 @@
 id: C-72b6496e4d2d538b8babb26b7d4851f1
-statement: Among distinct endpoints with the preceding minimum protection at common
-  k and matching k future bits, if r_x≤r_y and y≡x mod 3^r_x then x<y and r_x<r_y.
-  For maximizing arrivals G(x)<G(y) too.
+statement: Among distinct endpoints of arrivals in this basin with the preceding minimum
+  protection at common k and matching k future bits, if r_x≤r_y and y≡x mod 3^r_x
+  then x<y and r_x<r_y. For maximizing arrivals G(x)<G(y) too.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -14,9 +14,11 @@ envelope:
       - Positive integers. T(x) halves even inputs and sends odd x to (3x+1)/2. Least
         shortcut period P, odd count Q. An arrival with r odd departures in h steps
         has gain 3^r/2^h. Include all positive starts and the empty path unless specified.
-      - Basin of a positive cycle with least basin member a. G maximizes incoming
-        gain over all positive starts, including the empty arrival. A cut is a strict
-        improvement over the best arrival extended along the incoming edge.
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge.
     observed: {}
   outcome:
     name: Ordered lifts
@@ -24,9 +26,9 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: Among distinct endpoints with the preceding minimum protection at common
-        k and matching k future bits, if r_x≤r_y and y≡x mod 3^r_x then x<y and r_x<r_y.
-        For maximizing arrivals G(x)<G(y) too.
+      text: Among distinct endpoints of arrivals in this basin with the preceding
+        minimum protection at common k and matching k future bits, if r_x≤r_y and
+        y≡x mod 3^r_x then x<y and r_x<r_y. For maximizing arrivals G(x)<G(y) too.
   provenance:
     evidence_ids:
     - E-9e63ce02e5795318a047466ce6399360
@@ -36,9 +38,11 @@ envelope:
       kind: calculated
       method: Ordered lifts
       inputs:
-      - Basin of a positive cycle with least basin member a. G maximizes incoming
-        gain over all positive starts, including the empty arrival. A cut is a strict
-        improvement over the best arrival extended along the incoming edge.
+      - Basin of a positive cycle with least basin member a. Consider only arrivals
+        with targets in this basin. The symbol r_x denotes a winning odd count when
+        a maximizing path is specified. G maximizes incoming gain over all positive
+        starts, including the empty arrival. A cut is a strict improvement over the
+        best arrival extended along the incoming edge.
 edition:
   submission_id: RUN-149d85b3a45c53183a35802ac70fd812
   number: 1
