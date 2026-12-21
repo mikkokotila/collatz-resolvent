@@ -1,0 +1,41 @@
+id: C-b48fa995bc3f5b529dfed0f458ed287d
+statement: In any nonempty selection of cycle sites and one qualifying arrival per
+  site, at some consecutive pair the signature of the first extended to the second
+  exceeds the second by at least q=v+V odd departures and p=u+U steps simultaneously.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a15994c21d155d709eb07d304caf4499
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut cycle of least period P and Q odd departures. Every
+        selected arrival has gain at least G(y)/(1+ε), relative to maximum gain over
+        all arrivals to its endpoint.
+      - Adjacent u/v<log₂3<P/Q<U/V, vU−uV=1, 0≤ε<v ln3−u ln2.
+    observed: {}
+  outcome:
+    name: A simultaneous jump
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In any nonempty selection of cycle sites and one qualifying arrival per
+        site, at some consecutive pair the signature of the first extended to the
+        second exceeds the second by at least q=v+V odd departures and p=u+U steps
+        simultaneously.
+  provenance:
+    evidence_ids:
+    - E-a15994c21d155d709eb07d304caf4499
+    source_ids:
+    - S-7a932fd3442451759ad199e73535c144
+    derivation:
+      kind: calculated
+      method: A simultaneous jump
+      inputs:
+      - Adjacent u/v<log₂3<P/Q<U/V, vU−uV=1, 0≤ε<v ln3−u ln2.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

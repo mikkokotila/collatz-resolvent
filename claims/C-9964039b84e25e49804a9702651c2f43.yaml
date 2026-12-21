@@ -1,0 +1,38 @@
+id: C-9964039b84e25e49804a9702651c2f43
+statement: On any m consecutive positive integers, O(m^η) starts have a qualifying
+  first contact including short paths and ties, η=.9442.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d213211c18f056449ddf68b32f2fb5c6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut cycle. G is maximum incoming gain and b_y=y/G(y).
+        A mark is a cycle site with some first contact within 1+ε of optimum. Let
+        a be the least basin source. Count all paths by their starts.
+      - 0≤ε≤1. No verification floor for asymptotic statements.
+    observed: {}
+  outcome:
+    name: Local counting of starts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On any m consecutive positive integers, O(m^η) starts have a qualifying
+        first contact including short paths and ties, η=.9442.
+  provenance:
+    evidence_ids:
+    - E-d213211c18f056449ddf68b32f2fb5c6
+    source_ids:
+    - S-c391800a35fa5708a4271f66d31c53b1
+    derivation:
+      kind: calculated
+      method: Local counting of starts
+      inputs:
+      - 0≤ε≤1. No verification floor for asymptotic statements.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

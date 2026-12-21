@@ -1,0 +1,40 @@
+id: C-342c787fe0215d409e826c9b84433632
+statement: At the final vertex before each strict switch the winning paths correspond
+  exactly to winning first contacts since the last switch. Summing these terminal
+  counts gives all winning first contacts, ties included.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2529053046cf580db05f4a2d53505010
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut cycle. G is maximum incoming gain and b_y=y/G(y).
+        A mark is a cycle site with some first contact within 1+ε of optimum. Let
+        a be the least basin source. Count all paths by their starts.
+      - 0≤ε≤1. No verification floor for asymptotic statements.
+    observed: {}
+  outcome:
+    name: Multiplicity on a run
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At the final vertex before each strict switch the winning paths correspond
+        exactly to winning first contacts since the last switch. Summing these terminal
+        counts gives all winning first contacts, ties included.
+  provenance:
+    evidence_ids:
+    - E-2529053046cf580db05f4a2d53505010
+    source_ids:
+    - S-c391800a35fa5708a4271f66d31c53b1
+    derivation:
+      kind: calculated
+      method: Multiplicity on a run
+      inputs:
+      - 0≤ε≤1. No verification floor for asymptotic statements.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

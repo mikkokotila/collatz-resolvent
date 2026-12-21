@@ -1,0 +1,40 @@
+id: C-81c179ad77115578906eef8b593e61c4
+statement: The sum over odd cycle vertices of their least qualifying odd counts is
+  at least q(q−1)/2. Over all shortcut vertices the analogous length sum is at least
+  p(p−1)/2. These need not count distinct path states.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f08d6a21226c5a759616c9f3de1ed3ca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut cycle of least period P and Q odd departures. Every
+        selected arrival has gain at least G(y)/(1+ε), relative to maximum gain over
+        all arrivals to its endpoint.
+      - Adjacent u/v<log₂3<P/Q<U/V, vU−uV=1, 0≤ε<v ln3−u ln2.
+    observed: {}
+  outcome:
+    name: Total required lengths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The sum over odd cycle vertices of their least qualifying odd counts is
+        at least q(q−1)/2. Over all shortcut vertices the analogous length sum is
+        at least p(p−1)/2. These need not count distinct path states.
+  provenance:
+    evidence_ids:
+    - E-f08d6a21226c5a759616c9f3de1ed3ca
+    source_ids:
+    - S-7a932fd3442451759ad199e73535c144
+    derivation:
+      kind: calculated
+      method: Total required lengths
+      inputs:
+      - Adjacent u/v<log₂3<P/Q<U/V, vU−uV=1, 0≤ε<v ln3−u ln2.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

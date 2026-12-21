@@ -1,0 +1,44 @@
+id: C-ae07ef14cb935e3aa1cddfd2cbde7126
+statement: From Q=100000000000000000000000001 through 1000000000000000000000000000
+  inclusive the updated filter retains 18805435719106560424207460 individual odd counts,
+  against 18805435719106560424207460 previously, 29082862761397920917119905 in the
+  draft and 30947454305266677855723996 in its frozen reference. Conditional on convergence
+  below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-289b303b755a50688be5bd16b6a797d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: bands through 10^27
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: From Q=100000000000000000000000001 through 1000000000000000000000000000
+        inclusive the updated filter retains 18805435719106560424207460 individual
+        odd counts, against 18805435719106560424207460 previously, 29082862761397920917119905
+        in the draft and 30947454305266677855723996 in its frozen reference. Conditional
+        on convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-289b303b755a50688be5bd16b6a797d1
+    source_ids:
+    - S-2764ce9125f658c2add623a4454f275d
+    derivation:
+      kind: calculated
+      method: bands through 10^27
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

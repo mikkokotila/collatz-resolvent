@@ -1,0 +1,40 @@
+id: C-87e92d493c325617a93f4a3bebca4f22
+statement: Passing along a cycle arc of at most one lap increases the loss factor
+  of any arrival by at most exp(Δ). Every marked start therefore supplies an arrival
+  within factor (1+ε)exp(Δ) at every cycle vertex.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-722450d1553159f7b84fad8c8c718ffc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut cycle. G is maximum incoming gain and b_y=y/G(y).
+        A mark is a cycle site with some first contact within 1+ε of optimum. Let
+        a be the least basin source. Count all paths by their starts.
+      - 0≤ε≤1. No verification floor for asymptotic statements.
+    observed: {}
+  outcome:
+    name: Qualifying paths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Passing along a cycle arc of at most one lap increases the loss factor
+        of any arrival by at most exp(Δ). Every marked start therefore supplies an
+        arrival within factor (1+ε)exp(Δ) at every cycle vertex.
+  provenance:
+    evidence_ids:
+    - E-722450d1553159f7b84fad8c8c718ffc
+    source_ids:
+    - S-c391800a35fa5708a4271f66d31c53b1
+    derivation:
+      kind: calculated
+      method: Qualifying paths
+      inputs:
+      - 0≤ε≤1. No verification floor for asymptotic statements.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

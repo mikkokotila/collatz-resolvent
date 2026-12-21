@@ -1,0 +1,42 @@
+id: C-cbd4d47f6ec75cb9baf2e31655816ddd
+statement: The 37-step cover uses starting trit depths 0 through 6, updating to min(13,p+s)
+  after s odds. Maximal occupancy is bounded on every multiple of 2^22 through 2^39.
+  For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60,
+  all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-08e96fae22685c4eb6a22b67eb6fe21e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+    observed: {}
+  outcome:
+    name: Interval capacities
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The 37-step cover uses starting trit depths 0 through 6, updating to min(13,p+s)
+        after s odds. Maximal occupancy is bounded on every multiple of 2^22 through
+        2^39. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075
+        times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-08e96fae22685c4eb6a22b67eb6fe21e
+    source_ids:
+    - S-c391800a35fa5708a4271f66d31c53b1
+    derivation:
+      kind: calculated
+      method: Interval capacities
+      inputs:
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1

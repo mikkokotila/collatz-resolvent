@@ -1,0 +1,42 @@
+id: C-770d6ca13b2c5c46b25678489ba95447
+statement: Both C++ traversals at c=.535 matched at all depths and all 1024 parts,
+  with 17359 assignments at depth 17, 58502059757 visits counting the trunk once,
+  64 high-limb tests and deepest index 86. Conditional on convergence below F=2075
+  times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-aa1c5d6eb98354af89e5f7adb569e7db
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer cycles of T, halving evens and applying (3x+1)/2
+        to odds. Least shortcut period P with Q odd departures. Δ=P ln 2−Q ln 3. No
+        width restriction. Assume convergence below the named even floor F.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Two complete prefix covers
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both C++ traversals at c=.535 matched at all depths and all 1024 parts,
+        with 17359 assignments at depth 17, 58502059757 visits counting the trunk
+        once, 64 high-limb tests and deepest index 86. Conditional on convergence
+        below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-aa1c5d6eb98354af89e5f7adb569e7db
+    source_ids:
+    - S-e8f06f93056659fbb141bed91d4078eb
+    derivation:
+      kind: calculated
+      method: Two complete prefix covers
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-91f0f3bef6dcc8d7edb034688ab2d03f
+  number: 1
