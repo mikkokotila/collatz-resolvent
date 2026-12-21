@@ -1,0 +1,45 @@
+id: C-e2a612a1aae259c2b9c4b92f93f2ef09
+statement: For formal traces the all-position B test implies 2^P/3^Q<5/3. The all-position
+  strengthened B* test implies 2^P/3^Q<4/3. Thus every all-position B passer uses
+  P=ceil(Q log₂3).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-80c87b8fa67c536693c85ada970c1cef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q.
+        Use their unique positive rational trace for the affine odd branches. No integrality
+        assumption. The comparator is the complete B_i of paper 309 v1, theorem 1
+        inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged
+        otherwise.
+      - An arithmetic fact about formal traces that satisfy the specified tests. It
+        cannot discard an unforced word as a putative integer cycle.
+    observed: {}
+  outcome:
+    name: Period selection in the formal test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For formal traces the all-position B test implies 2^P/3^Q<5/3. The all-position
+        strengthened B* test implies 2^P/3^Q<4/3. Thus every all-position B passer
+        uses P=ceil(Q log₂3).
+  provenance:
+    evidence_ids:
+    - E-80c87b8fa67c536693c85ada970c1cef
+    source_ids:
+    - S-1b3c2288b7495f7291f5e212b6e2cc25
+    - S-87f23f81f1d353d4a8546d13c57ef8a3
+    derivation:
+      kind: calculated
+      method: Period selection in the formal test
+      inputs:
+      - An arithmetic fact about formal traces that satisfy the specified tests. It
+        cannot discard an unforced word as a putative integer cycle.
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1

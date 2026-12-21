@@ -1,0 +1,580 @@
+schema_version: '1.3'
+id: BC-b6b3b6ae7be2539c93df2299fe6f8227
+submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+input_method: source_material
+submission_sha256: c92ed96297892e005b76527ea979ea1285ddd9c0dd0bbad6225f40e1b2c708b9
+completed_at: '2026-12-21T09:02:42.786255Z'
+claim_dispositions:
+- candidate_id: c-f694a0a960b7f6e86248e074c263555e
+  disposition: created
+  claim_id: C-6dd7fddd90f859889f434f1beb519be3
+  reason: Replayed conditional linear result only.
+- candidate_id: c-b6b825e0a6806c0f0ab263e768ef0787
+  disposition: created
+  claim_id: C-1c928e0f2cbf5c14b316d587c449b5bb
+  reason: Conditional linear result as recorded. A negative control refutes only the
+    implication missing a hypothesis.
+- candidate_id: c-6fe10441aef3305131031b433230ef41
+  disposition: created
+  claim_id: C-906d2eb629ff550ab9734f8d07c468b0
+  reason: Conditional linear result as recorded. A negative control refutes only the
+    implication missing a hypothesis.
+- candidate_id: c-0ca623ad35364fbafa0ca297993b7653
+  disposition: created
+  claim_id: C-f5daa041d6fd5c2e8927a2e55494ea3d
+  reason: Replayed conditional linear result only.
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-1ac75be4a1af536b8c2cfe2f7f827955
+  reason: Both likelihood tables identify the five design categories on the combined
+    probe. No probability of mathematical truth is assigned.
+- candidate_id: c-forced
+  disposition: created
+  claim_id: C-d1da5de0c0d75803b7a8060751fad365
+  reason: In the first case the label exceeds the full log gap. In the second case
+    the comparison lacks an oriented crossing implied by a sign change. Nonzero signs
+    must be constant, and the product of the scaled ratios is one half.
+- candidate_id: c-bound
+  disposition: created
+  claim_id: C-dbbdd04e64ff57779082e282c1f8155d
+  reason: An intermediate positive remainder X−2^h Y below 2^h is a reverse binary
+    prefix, forcing a sign change at the complementary shift. Oddness forbids equality.
+    Alternatively minimize W_i=−Z_i/2^max(h_i,0) and propagate equality through the
+    recurrence to a nonpositive height. Compare the odd rounding of the old floor
+    to locate strict improvements.
+- candidate_id: c-walls
+  disposition: created
+  claim_id: C-bbf67fb999ac5701b6138f9ec1e3957e
+  reason: For Qs−Pt=r>0 concatenate r windows at shift K. Since rK=t+jQ and rL=s+jP,
+    whole laps cancel. For negative determinant use the complement. Coprimality ensures
+    neither nearest determinant vanishes.
+- candidate_id: c-width
+  disposition: created
+  claim_id: C-36c611061c4d5c88b6ad97f133798076
+  reason: The block charge exceeds d and is below the sum of 1/(3x). Use the block
+    ending at the maximum and z_next+1≤3(z+1)/2. This gives nothing if no positive
+    lower wall exists.
+- candidate_id: c-endpoints
+  disposition: created
+  claim_id: C-b1c3b4a9db6c56cebe176f57060554fc
+  reason: Use W_i≥1 in each of the concatenated inequalities. Keep the final additive
+    term, then take the complement. The first log correction is smaller than the additive
+    term in the lower wall. See windows.md.
+- candidate_id: c-product
+  disposition: created
+  claim_id: C-e2a612a1aae259c2b9c4b92f93f2ef09
+  reason: Minimize W_i=−Z_i/2^max(h_i,0). At a minimum below one, the recurrence forces
+    W_i≥1/2 if all B pass. The strengthened floor gives W_i≥1. For the corresponding
+    a=1/2 or 1, multiply X≥2^h(Y+a), use sum h=−1 and expand the product strictly
+    beyond its linear terms for Q≥2.
+- candidate_id: c-infinite
+  disposition: created
+  claim_id: C-34035dcc113f54878db4770304647b2f
+  reason: For fixed H use consecutive lower and upper convergents and a triangular
+    perturbation of floor(jP/Q). After division by the homogeneous multiplier, the
+    paired runs have opposite limiting jumps. The exceptional jump is 1/6. The chosen
+    return gap makes the peak comparison approach 14/5, above B=1 and below B*=3.
+    The proof checks uniform slack off that peak, then takes a diagonal sequence in
+    H.
+- candidate_id: c-outside
+  disposition: created
+  claim_id: C-81de020d4c08573896bd280d85dbae4c
+  reason: Insert the five transitions of outside.md at earlier centers. On the only
+    −3 transition the target valuation equals four. All new limiting jumps telescope
+    offset by offset. Partial drops are bounded by J_1+J_2+J_3, giving a uniform limiting
+    W lower bound of 14/5 on the inserted part for H≥4. The original peak remains.
+- candidate_id: c-control
+  disposition: created
+  claim_id: C-1175a4f59bf35671962961c92b997083
+  reason: The original table uses the unit floor. Count each rotation once in the
+    recursion and give each primitive representative weight Q. The cap and thirteen
+    pairs are frozen in census.cpp.
+- candidate_id: c-count
+  disposition: created
+  claim_id: C-0e8da610ebc059d88895c40d7972dcb1
+  reason: Cyclic compositions were evaluated by integer comparisons after clearing
+    the positive denominator. Counts agree with binomial(P−1,Q−1)/Q. All 87 stored
+    examples were checked using rational arithmetic.
+- candidate_id: c-additional
+  disposition: created
+  claim_id: C-0d4ad3a0889f57298aabfd1153f97b68
+  reason: By missing alignment alone the decrease is 81,497 to 5,469. By excluding
+    a proper subgap alone it is 91,034 to 91,033. Where both tests apply, 26,694 pass
+    both thresholds with no gain. No removal in the unforced group is counted.
+- candidate_id: c-second
+  disposition: created
+  claim_id: C-e4d67eb823d05061a91a02f690a8588a
+  reason: The second program roots each word at the minimum of the integral prefix
+    discrepancy and uses the resulting one-sided enumeration. Its three count rows
+    agree with the first program. This verifies counts for this pair only.
+created:
+  claims:
+  - claims/C-0d4ad3a0889f57298aabfd1153f97b68.yaml
+  - claims/C-0e8da610ebc059d88895c40d7972dcb1.yaml
+  - claims/C-1175a4f59bf35671962961c92b997083.yaml
+  - claims/C-1ac75be4a1af536b8c2cfe2f7f827955.yaml
+  - claims/C-1c928e0f2cbf5c14b316d587c449b5bb.yaml
+  - claims/C-34035dcc113f54878db4770304647b2f.yaml
+  - claims/C-36c611061c4d5c88b6ad97f133798076.yaml
+  - claims/C-6dd7fddd90f859889f434f1beb519be3.yaml
+  - claims/C-81de020d4c08573896bd280d85dbae4c.yaml
+  - claims/C-906d2eb629ff550ab9734f8d07c468b0.yaml
+  - claims/C-b1c3b4a9db6c56cebe176f57060554fc.yaml
+  - claims/C-bbf67fb999ac5701b6138f9ec1e3957e.yaml
+  - claims/C-d1da5de0c0d75803b7a8060751fad365.yaml
+  - claims/C-dbbdd04e64ff57779082e282c1f8155d.yaml
+  - claims/C-e2a612a1aae259c2b9c4b92f93f2ef09.yaml
+  - claims/C-e4d67eb823d05061a91a02f690a8588a.yaml
+  - claims/C-f5daa041d6fd5c2e8927a2e55494ea3d.yaml
+  evidence:
+  - evidence/E-3c3eb006bbc55b58a0f1042d504f0b7e.yaml
+  - evidence/E-4a43b690aee85aeab81d48448ade9026.yaml
+  - evidence/E-5535b38215d05e14bfeab8e72c749164.yaml
+  - evidence/E-598d1783265b5ee786af4300c03c7ed4.yaml
+  - evidence/E-5c39f4a83cea539a9c1d0221d7c51746.yaml
+  - evidence/E-667a7fe2cecc56d9b426bfb051c74efe.yaml
+  - evidence/E-69b602dace785d09bbf64a2c36fdc432.yaml
+  - evidence/E-6bd44482a30c5a5ebdac5a18237b3c10.yaml
+  - evidence/E-6e3cafc001f35f55aa634a6886cbf7f5.yaml
+  - evidence/E-80c87b8fa67c536693c85ada970c1cef.yaml
+  - evidence/E-8d42fcda5856599b84e1d748491ebadd.yaml
+  - evidence/E-9490b5d9fdd15231a4faf2f7051f2efb.yaml
+  - evidence/E-94b1d35803465efb93ffdf8be1621bc8.yaml
+  - evidence/E-a64f607cb8705d9e9f51881c7d7ef324.yaml
+  - evidence/E-bd1eb65dae235868a9f4555c4b801274.yaml
+  - evidence/E-d805b1d656e6556b9d11635943bf7720.yaml
+  - evidence/E-daa169a8b40b560e85cdbacba3fe44e2.yaml
+  sources:
+  - sources/S-1b3c2288b7495f7291f5e212b6e2cc25.yaml
+  - sources/S-26fdf5bc647a55c6a07af0ab49314f9b.yaml
+  - sources/S-5351371128625cd58d3c8043af44f4e0.yaml
+  - sources/S-5e36d99996e95db891c7ac11c3e74888.yaml
+  - sources/S-87f23f81f1d353d4a8546d13c57ef8a3.yaml
+  - sources/S-bcf58f500f5a5e10862c9fda6fea9f5f.yaml
+  - sources/S-bd30b5dad8425c1b8a5056d1e878f1f5.yaml
+  - sources/S-bf16534831ee5ac1aab25c8a5245e803.yaml
+  graph:
+  - graph/R-05514308ccbd5fba87714126dd7480a7.yaml
+  - graph/R-11f19fe700315c329e635f7f4b775e72.yaml
+  - graph/R-1892ff0100565a54ae139cce1a262d7b.yaml
+  - graph/R-24d3d1584d8c512bbc158c5aadab2398.yaml
+  - graph/R-2aa045d5d6a55c088e710c91f1ddf0c3.yaml
+  - graph/R-41f1919b9c405bdca7b6a112b3b72e24.yaml
+  - graph/R-4483040361c85af5836ec93bd1c8ebee.yaml
+  - graph/R-478651d1bf0f533192c1ba16533e1d17.yaml
+  - graph/R-50c1fa9c67b35caa80fe7dba86207450.yaml
+  - graph/R-5b876522335153a597ff9d97d56be1f0.yaml
+  - graph/R-7aa9919c62e6501c90a5be5bad558548.yaml
+  - graph/R-9eca9881076b5630be3fd83dfedbf6d8.yaml
+  - graph/R-aa5006491e4c59e8b1195fd017b5649f.yaml
+  - graph/R-af4de907a1fc5f2a96a3443787aca3ba.yaml
+  - graph/R-b5d82788e0f152debb3126d199964724.yaml
+  - graph/R-c852a0c6231a5cd7b45b9d44a935475d.yaml
+  - graph/R-cc7ef7f2ebd75ac89216242827316c0f.yaml
+  - graph/R-d64f0171f0395becb66a9e8e9747f822.yaml
+  - graph/R-d7e2d0f7064b5e2181e0b5cc7dd90579.yaml
+  - graph/R-e102a938062e56b6b8052efc831062d9.yaml
+  - graph/R-e4090bfd37135a2e9fd7b5ac2b2c9024.yaml
+  - graph/R-f03bb1b18d43585ab4d132d92357448a.yaml
+  - graph/R-fa15e5ab580855488baebee0fb5315c4.yaml
+  - graph/R-fafbca6eead75596b56dfc777880d927.yaml
+  questions:
+  - questions/Q-b2e638a1e0b05900a524827206e901d9.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-0d4ad3a0889f57298aabfd1153f97b68.yaml
+- claims/C-0e8da610ebc059d88895c40d7972dcb1.yaml
+- claims/C-1175a4f59bf35671962961c92b997083.yaml
+- claims/C-1ac75be4a1af536b8c2cfe2f7f827955.yaml
+- claims/C-1c928e0f2cbf5c14b316d587c449b5bb.yaml
+- claims/C-34035dcc113f54878db4770304647b2f.yaml
+- claims/C-36c611061c4d5c88b6ad97f133798076.yaml
+- claims/C-6dd7fddd90f859889f434f1beb519be3.yaml
+- claims/C-81de020d4c08573896bd280d85dbae4c.yaml
+- claims/C-906d2eb629ff550ab9734f8d07c468b0.yaml
+- claims/C-b1c3b4a9db6c56cebe176f57060554fc.yaml
+- claims/C-bbf67fb999ac5701b6138f9ec1e3957e.yaml
+- claims/C-d1da5de0c0d75803b7a8060751fad365.yaml
+- claims/C-dbbdd04e64ff57779082e282c1f8155d.yaml
+- claims/C-e2a612a1aae259c2b9c4b92f93f2ef09.yaml
+- claims/C-e4d67eb823d05061a91a02f690a8588a.yaml
+- claims/C-f5daa041d6fd5c2e8927a2e55494ea3d.yaml
+- evidence/E-3c3eb006bbc55b58a0f1042d504f0b7e.yaml
+- evidence/E-4a43b690aee85aeab81d48448ade9026.yaml
+- evidence/E-5535b38215d05e14bfeab8e72c749164.yaml
+- evidence/E-598d1783265b5ee786af4300c03c7ed4.yaml
+- evidence/E-5c39f4a83cea539a9c1d0221d7c51746.yaml
+- evidence/E-667a7fe2cecc56d9b426bfb051c74efe.yaml
+- evidence/E-69b602dace785d09bbf64a2c36fdc432.yaml
+- evidence/E-6bd44482a30c5a5ebdac5a18237b3c10.yaml
+- evidence/E-6e3cafc001f35f55aa634a6886cbf7f5.yaml
+- evidence/E-80c87b8fa67c536693c85ada970c1cef.yaml
+- evidence/E-8d42fcda5856599b84e1d748491ebadd.yaml
+- evidence/E-9490b5d9fdd15231a4faf2f7051f2efb.yaml
+- evidence/E-94b1d35803465efb93ffdf8be1621bc8.yaml
+- evidence/E-a64f607cb8705d9e9f51881c7d7ef324.yaml
+- evidence/E-bd1eb65dae235868a9f4555c4b801274.yaml
+- evidence/E-d805b1d656e6556b9d11635943bf7720.yaml
+- evidence/E-daa169a8b40b560e85cdbacba3fe44e2.yaml
+- graph/R-05514308ccbd5fba87714126dd7480a7.yaml
+- graph/R-11f19fe700315c329e635f7f4b775e72.yaml
+- graph/R-1892ff0100565a54ae139cce1a262d7b.yaml
+- graph/R-24d3d1584d8c512bbc158c5aadab2398.yaml
+- graph/R-2aa045d5d6a55c088e710c91f1ddf0c3.yaml
+- graph/R-41f1919b9c405bdca7b6a112b3b72e24.yaml
+- graph/R-4483040361c85af5836ec93bd1c8ebee.yaml
+- graph/R-478651d1bf0f533192c1ba16533e1d17.yaml
+- graph/R-50c1fa9c67b35caa80fe7dba86207450.yaml
+- graph/R-5b876522335153a597ff9d97d56be1f0.yaml
+- graph/R-7aa9919c62e6501c90a5be5bad558548.yaml
+- graph/R-9eca9881076b5630be3fd83dfedbf6d8.yaml
+- graph/R-aa5006491e4c59e8b1195fd017b5649f.yaml
+- graph/R-af4de907a1fc5f2a96a3443787aca3ba.yaml
+- graph/R-b5d82788e0f152debb3126d199964724.yaml
+- graph/R-c852a0c6231a5cd7b45b9d44a935475d.yaml
+- graph/R-cc7ef7f2ebd75ac89216242827316c0f.yaml
+- graph/R-d64f0171f0395becb66a9e8e9747f822.yaml
+- graph/R-d7e2d0f7064b5e2181e0b5cc7dd90579.yaml
+- graph/R-e102a938062e56b6b8052efc831062d9.yaml
+- graph/R-e4090bfd37135a2e9fd7b5ac2b2c9024.yaml
+- graph/R-f03bb1b18d43585ab4d132d92357448a.yaml
+- graph/R-fa15e5ab580855488baebee0fb5315c4.yaml
+- graph/R-fafbca6eead75596b56dfc777880d927.yaml
+- questions/Q-b2e638a1e0b05900a524827206e901d9.yaml
+- sources/S-1b3c2288b7495f7291f5e212b6e2cc25.yaml
+- sources/S-26fdf5bc647a55c6a07af0ab49314f9b.yaml
+- sources/S-5351371128625cd58d3c8043af44f4e0.yaml
+- sources/S-5e36d99996e95db891c7ac11c3e74888.yaml
+- sources/S-87f23f81f1d353d4a8546d13c57ef8a3.yaml
+- sources/S-bcf58f500f5a5e10862c9fda6fea9f5f.yaml
+- sources/S-bd30b5dad8425c1b8a5056d1e878f1f5.yaml
+- sources/S-bf16534831ee5ac1aab25c8a5245e803.yaml
+connection_review:
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: This is an isolated linear calculation. The mathematical application reviews
+    its link to the orbit argument.
+  candidate_id: c-0ca623ad35364fbafa0ca297993b7653
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: This is an isolated linear calculation. The mathematical application reviews
+    its link to the orbit argument.
+  candidate_id: c-6fe10441aef3305131031b433230ef41
+- considered_claim_ids:
+  - C-d1da5de0c0d75803b7a8060751fad365
+  - C-0e8da610ebc059d88895c40d7972dcb1
+  outcome: linked
+  reason: Provides the additional sign criteria. Fixes the universe and the common
+    valuation enumeration.
+  candidate_id: c-additional
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: This is an isolated linear calculation. The mathematical application reviews
+    its link to the orbit argument.
+  candidate_id: c-b6b825e0a6806c0f0ab263e768ef0787
+- considered_claim_ids:
+  - C-fd04339cf5515bc5b32f93237fa8f84e
+  - C-6dd7fddd90f859889f434f1beb519be3
+  - C-d1da5de0c0d75803b7a8060751fad365
+  - C-1c928e0f2cbf5c14b316d587c449b5bb
+  - C-906d2eb629ff550ab9734f8d07c468b0
+  - C-f5daa041d6fd5c2e8927a2e55494ea3d
+  outcome: linked
+  reason: An odd reverse hit implies a sign change. Checks the final integer parity
+    implication conditional on no hit. Sufficient conditions for the sign hypothesis.
+    Removing parity permits equality. Oddness alone cannot exclude smaller remainders.
+    Checks one conditional rearrangement in the recurrence.
+  candidate_id: c-bound
+- considered_claim_ids:
+  - C-dbbdd04e64ff57779082e282c1f8155d
+  outcome: linked
+  reason: Tests the stated improvement against the full published floor.
+  candidate_id: c-control
+- considered_claim_ids:
+  - C-dbbdd04e64ff57779082e282c1f8155d
+  - C-1175a4f59bf35671962961c92b997083
+  outcome: linked
+  reason: Compares B and B* in the domain of the two integer tests. The small capped
+    table and this larger census overlap. They are separate comparisons.
+  candidate_id: c-count
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-design
+- considered_claim_ids:
+  - C-bbf67fb999ac5701b6138f9ec1e3957e
+  - C-dbbdd04e64ff57779082e282c1f8155d
+  - C-36c611061c4d5c88b6ad97f133798076
+  outcome: linked
+  reason: Uses the same decomposition for arbitrary lags. Supplies the unit lower
+    bound on W_i at positive height. At other heights parity suffices. Keeping the
+    additional term improves the upper bound by bounding the return in fewer steps.
+  candidate_id: c-endpoints
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: This is an isolated linear calculation. The mathematical application reviews
+    its link to the orbit argument.
+  candidate_id: c-f694a0a960b7f6e86248e074c263555e
+- considered_claim_ids:
+  - C-f08f87f06978578d9a4495bd08ec34c6
+  - C-f319c5b2ab175515a32f3e6c1571515f
+  - C-fd04339cf5515bc5b32f93237fa8f84e
+  outcome: linked
+  reason: Identifies the position requirements for each sign change. A mixed hit would
+    require a proper subgap. A sign change would give a hit.
+  candidate_id: c-forced
+- considered_claim_ids:
+  - C-dbbdd04e64ff57779082e282c1f8155d
+  outcome: linked
+  reason: Evaluates the strengthened threshold where constant sign is forced on an
+    integer realization.
+  candidate_id: c-infinite
+- considered_claim_ids:
+  - C-34035dcc113f54878db4770304647b2f
+  - C-d1da5de0c0d75803b7a8060751fad365
+  outcome: linked
+  reason: Uses the stated convergent and triangular construction. The missing orientation
+    makes the comparison applicable beyond the one-sided condition.
+  candidate_id: c-outside
+- considered_claim_ids:
+  - C-dbbdd04e64ff57779082e282c1f8155d
+  outcome: linked
+  reason: The inequalities being evaluated arise in the integer separation result.
+  candidate_id: c-product
+- considered_claim_ids:
+  - C-0e8da610ebc059d88895c40d7972dcb1
+  outcome: linked
+  reason: This is one part of the uncapped enumeration.
+  candidate_id: c-second
+- considered_claim_ids:
+  - C-d1da5de0c0d75803b7a8060751fad365
+  outcome: linked
+  reason: Uses the same constant order hypothesis.
+  candidate_id: c-walls
+- considered_claim_ids:
+  - C-bbf67fb999ac5701b6138f9ec1e3957e
+  outcome: linked
+  reason: Supplies the strict lower inequality for each block.
+  candidate_id: c-width
+follow_up_gaps: []
+counts:
+  created_claims: 17
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 24
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: da7d7669e8d1ea64af3e30ee098ff1ecd8d8cfbe08263333dccedeabc6392b57
+model_decisions_sha256: 4e82847c41f062f92d33eda609ccffb24ae516c07f8507a92753e2f1b418433f
+admission_decisions:
+  claims:
+    c-f694a0a960b7f6e86248e074c263555e:
+      action: accept
+      reason: Replayed conditional linear result only.
+    c-b6b825e0a6806c0f0ab263e768ef0787:
+      action: accept
+      reason: Conditional linear result as recorded. A negative control refutes only
+        the implication missing a hypothesis.
+    c-6fe10441aef3305131031b433230ef41:
+      action: accept
+      reason: Conditional linear result as recorded. A negative control refutes only
+        the implication missing a hypothesis.
+    c-0ca623ad35364fbafa0ca297993b7653:
+      action: accept
+      reason: Replayed conditional linear result only.
+    c-design:
+      action: accept
+      reason: Both likelihood tables identify the five design categories on the combined
+        probe. No probability of mathematical truth is assigned.
+    c-forced:
+      action: accept
+      reason: In the first case the label exceeds the full log gap. In the second
+        case the comparison lacks an oriented crossing implied by a sign change. Nonzero
+        signs must be constant, and the product of the scaled ratios is one half.
+    c-bound:
+      action: accept
+      reason: An intermediate positive remainder X−2^h Y below 2^h is a reverse binary
+        prefix, forcing a sign change at the complementary shift. Oddness forbids
+        equality. Alternatively minimize W_i=−Z_i/2^max(h_i,0) and propagate equality
+        through the recurrence to a nonpositive height. Compare the odd rounding of
+        the old floor to locate strict improvements.
+    c-walls:
+      action: accept
+      reason: For Qs−Pt=r>0 concatenate r windows at shift K. Since rK=t+jQ and rL=s+jP,
+        whole laps cancel. For negative determinant use the complement. Coprimality
+        ensures neither nearest determinant vanishes.
+    c-width:
+      action: accept
+      reason: The block charge exceeds d and is below the sum of 1/(3x). Use the block
+        ending at the maximum and z_next+1≤3(z+1)/2. This gives nothing if no positive
+        lower wall exists.
+    c-endpoints:
+      action: accept
+      reason: Use W_i≥1 in each of the concatenated inequalities. Keep the final additive
+        term, then take the complement. The first log correction is smaller than the
+        additive term in the lower wall. See windows.md.
+    c-product:
+      action: accept
+      reason: Minimize W_i=−Z_i/2^max(h_i,0). At a minimum below one, the recurrence
+        forces W_i≥1/2 if all B pass. The strengthened floor gives W_i≥1. For the
+        corresponding a=1/2 or 1, multiply X≥2^h(Y+a), use sum h=−1 and expand the
+        product strictly beyond its linear terms for Q≥2.
+    c-infinite:
+      action: accept
+      reason: For fixed H use consecutive lower and upper convergents and a triangular
+        perturbation of floor(jP/Q). After division by the homogeneous multiplier,
+        the paired runs have opposite limiting jumps. The exceptional jump is 1/6.
+        The chosen return gap makes the peak comparison approach 14/5, above B=1 and
+        below B*=3. The proof checks uniform slack off that peak, then takes a diagonal
+        sequence in H.
+    c-outside:
+      action: accept
+      reason: Insert the five transitions of outside.md at earlier centers. On the
+        only −3 transition the target valuation equals four. All new limiting jumps
+        telescope offset by offset. Partial drops are bounded by J_1+J_2+J_3, giving
+        a uniform limiting W lower bound of 14/5 on the inserted part for H≥4. The
+        original peak remains.
+    c-control:
+      action: accept
+      reason: The original table uses the unit floor. Count each rotation once in
+        the recursion and give each primitive representative weight Q. The cap and
+        thirteen pairs are frozen in census.cpp.
+    c-count:
+      action: accept
+      reason: Cyclic compositions were evaluated by integer comparisons after clearing
+        the positive denominator. Counts agree with binomial(P−1,Q−1)/Q. All 87 stored
+        examples were checked using rational arithmetic.
+    c-additional:
+      action: accept
+      reason: By missing alignment alone the decrease is 81,497 to 5,469. By excluding
+        a proper subgap alone it is 91,034 to 91,033. Where both tests apply, 26,694
+        pass both thresholds with no gain. No removal in the unforced group is counted.
+    c-second:
+      action: accept
+      reason: The second program roots each word at the minimum of the integral prefix
+        discrepancy and uses the resulting one-sided enumeration. Its three count
+        rows agree with the first program. This verifies counts for this pair only.
+  connection_review:
+    c-f694a0a960b7f6e86248e074c263555e:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: This is an isolated linear calculation. The mathematical application
+        reviews its link to the orbit argument.
+    c-b6b825e0a6806c0f0ab263e768ef0787:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: This is an isolated linear calculation. The mathematical application
+        reviews its link to the orbit argument.
+    c-6fe10441aef3305131031b433230ef41:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: This is an isolated linear calculation. The mathematical application
+        reviews its link to the orbit argument.
+    c-0ca623ad35364fbafa0ca297993b7653:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: This is an isolated linear calculation. The mathematical application
+        reviews its link to the orbit argument.
+    c-design:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-forced:
+      considered_claim_ids:
+      - C-f08f87f06978578d9a4495bd08ec34c6
+      - C-f319c5b2ab175515a32f3e6c1571515f
+      - C-fd04339cf5515bc5b32f93237fa8f84e
+      outcome: linked
+      reason: Identifies the position requirements for each sign change. A mixed hit
+        would require a proper subgap. A sign change would give a hit.
+    c-bound:
+      considered_claim_ids:
+      - C-fd04339cf5515bc5b32f93237fa8f84e
+      - c-f694a0a960b7f6e86248e074c263555e
+      - c-forced
+      - c-b6b825e0a6806c0f0ab263e768ef0787
+      - c-6fe10441aef3305131031b433230ef41
+      - c-0ca623ad35364fbafa0ca297993b7653
+      outcome: linked
+      reason: An odd reverse hit implies a sign change. Checks the final integer parity
+        implication conditional on no hit. Sufficient conditions for the sign hypothesis.
+        Removing parity permits equality. Oddness alone cannot exclude smaller remainders.
+        Checks one conditional rearrangement in the recurrence.
+    c-walls:
+      considered_claim_ids:
+      - c-forced
+      outcome: linked
+      reason: Uses the same constant order hypothesis.
+    c-width:
+      considered_claim_ids:
+      - c-walls
+      outcome: linked
+      reason: Supplies the strict lower inequality for each block.
+    c-endpoints:
+      considered_claim_ids:
+      - c-walls
+      - c-bound
+      - c-width
+      outcome: linked
+      reason: Uses the same decomposition for arbitrary lags. Supplies the unit lower
+        bound on W_i at positive height. At other heights parity suffices. Keeping
+        the additional term improves the upper bound by bounding the return in fewer
+        steps.
+    c-product:
+      considered_claim_ids:
+      - c-bound
+      outcome: linked
+      reason: The inequalities being evaluated arise in the integer separation result.
+    c-infinite:
+      considered_claim_ids:
+      - c-bound
+      outcome: linked
+      reason: Evaluates the strengthened threshold where constant sign is forced on
+        an integer realization.
+    c-outside:
+      considered_claim_ids:
+      - c-infinite
+      - c-forced
+      outcome: linked
+      reason: Uses the stated convergent and triangular construction. The missing
+        orientation makes the comparison applicable beyond the one-sided condition.
+    c-control:
+      considered_claim_ids:
+      - c-bound
+      outcome: linked
+      reason: Tests the stated improvement against the full published floor.
+    c-count:
+      considered_claim_ids:
+      - c-bound
+      - c-control
+      outcome: linked
+      reason: Compares B and B* in the domain of the two integer tests. The small
+        capped table and this larger census overlap. They are separate comparisons.
+    c-additional:
+      considered_claim_ids:
+      - c-forced
+      - c-count
+      outcome: linked
+      reason: Provides the additional sign criteria. Fixes the universe and the common
+        valuation enumeration.
+    c-second:
+      considered_claim_ids:
+      - c-count
+      outcome: linked
+      reason: This is one part of the uncapped enumeration.
+  follow_up_gaps: []
+edition: 1

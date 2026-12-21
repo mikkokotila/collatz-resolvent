@@ -1,0 +1,41 @@
+id: C-bbf67fb999ac5701b6138f9ec1e3957e
+statement: For a coprime positive cycle with all Bézout signs negative, every block
+  of t consecutive odd departures, 1≤t<Q, has total log correction C_t strictly between
+  floor(tP/Q) ln 2−t ln 3 and ceil(tP/Q) ln 2−t ln 3.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4a43b690aee85aeab81d48448ade9026
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P,
+        gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q,
+        0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X.
+        No verification threshold or bound on width.
+      - The log correction at x is ln(1+1/(3x)).
+    observed: {}
+  outcome:
+    name: Comparison at every odd lag
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a coprime positive cycle with all Bézout signs negative, every block
+        of t consecutive odd departures, 1≤t<Q, has total log correction C_t strictly
+        between floor(tP/Q) ln 2−t ln 3 and ceil(tP/Q) ln 2−t ln 3.
+  provenance:
+    evidence_ids:
+    - E-4a43b690aee85aeab81d48448ade9026
+    source_ids:
+    - S-1b3c2288b7495f7291f5e212b6e2cc25
+    derivation:
+      kind: calculated
+      method: Comparison at every odd lag
+      inputs:
+      - The log correction at x is ln(1+1/(3x)).
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1

@@ -1,0 +1,28 @@
+id: R-95903ac5649955e5ab574224ab3c7917
+from: C-f81fc740a9d65270b40873c54441fb38
+to: C-40e8a512734c57d3a6213a3d7f01f600
+type: dependency
+spec: structural:strong:inward
+reason: 'Under the shortcut definition each of the d odd-input updates among k steps
+  expands to two ordinary-map updates, while an even update stays one. Thus the corresponding
+  ordinary step is k+d. The intermediate ordinary value 3x+1 exceeds its positive
+  input x, so C06''s first descent cannot occur at a newly inserted intermediate point.
+  The endpoint may be even, so d is not automatically a completed odd-only stopping-time
+  clock. The premises are retained piecewise: Rozier–Terracol Corollary 5.4 for starts
+  at most N=28·10^18; for larger starts, the k-based bound Λ_k=k ln 2−d_k ln 3≥k^(−13.3)
+  for k≥2 as quoted through Proposition 6.3, together with the 49 imported universal
+  block bounds. The quoted logarithmic form is used in the hypothetical-failure branch.
+  This is attribution through the acquired prefix manuscript, not verification of
+  the unacquired external results or computations. d_j counts the odd inputs in the
+  first j shortcut updates.'
+uncertainty: medium
+evidence_ids:
+- E-3491c765c2105ce88e601c2dd304dfb8
+- E-981d7a3662cc55baab21f5767963fbe5
+- E-929d12e6efc65c2f86c0945b5809c47c
+- E-6d033ce54db353b2810f708b7cca7ea5
+- E-544ace39232552b98cc7dfaa6f5a4f8e
+- E-d4ca37f9d1155dda9f4b859ff264065b
+- E-5106eed1d2e355669f306818231418c1
+- E-d141754800f95ad5959089b90daf2db6
+state: active

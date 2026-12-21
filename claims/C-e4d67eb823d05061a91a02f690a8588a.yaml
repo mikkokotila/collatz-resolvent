@@ -1,0 +1,42 @@
+id: C-e4d67eb823d05061a91a02f690a8588a
+statement: At (Q,P)=(22,35), two implementations find 19,549,148 rotation classes
+  in the cone, 722,906 passing the complete B and 57,763 passing B*.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-69b602dace785d09bbf64a2c36fdc432
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cyclic words of Q≥2 positive division counts with sum P, gcd(P,Q)=1, and 2^P>3^Q.
+        Use their unique positive rational trace for the affine odd branches. No integrality
+        assumption. The comparator is the complete B_i of paper 309 v1, theorem 1
+        inside its cone. B* is the maximum of that floor and 2^h_i+1 for h_i>0, unchanged
+        otherwise.
+      - Both programs use the same mathematical inequalities. The period is already
+        excluded by established independent results.
+    observed: {}
+  outcome:
+    name: Distinct counting implementation at Q=22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At (Q,P)=(22,35), two implementations find 19,549,148 rotation classes
+        in the cone, 722,906 passing the complete B and 57,763 passing B*.
+  provenance:
+    evidence_ids:
+    - E-69b602dace785d09bbf64a2c36fdc432
+    source_ids:
+    - S-bd30b5dad8425c1b8a5056d1e878f1f5
+    derivation:
+      kind: calculated
+      method: Distinct counting implementation at Q=22
+      inputs:
+      - Both programs use the same mathematical inequalities. The period is already
+        excluded by established independent results.
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1

@@ -1,0 +1,45 @@
+id: C-b1c3b4a9db6c56cebe176f57060554fc
+statement: In the coprime constant-sign integer setting, writing d and U for the lower
+  and upper walls for a lag t, C_i(t) lies in [d+ln(1+1/z_i), U−ln(1+1/z_(i+t))].
+  The minimum exceeds 1/(exp(U)−1). If d>0, t≥2 and the maximum odd state is below
+  (3/2)^(t−2)(1+(t−1)/(3d))−1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6e3cafc001f35f55aa634a6886cbf7f5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive least Collatz cycle on the odd clock Q≥2 with shortcut period P,
+        gcd(P,Q)=1. Positive division counts v_i have prefix sums A_i. QL−PK=1, 0<K<Q,
+        0<L<P. Set j=i+K, X=z_i, Y=z_j, h_i=A_j−A_i−L and Z_i=2^max(h_i,0)Y−2^max(−h_i,0)X.
+        No verification threshold or bound on width.
+      - This includes only the cycles with proved fixed order. A bound on the maximum
+        is not obtained if no lower wall is positive.
+    observed: {}
+  outcome:
+    name: Endpoint correction and width
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the coprime constant-sign integer setting, writing d and U for the
+        lower and upper walls for a lag t, C_i(t) lies in [d+ln(1+1/z_i), U−ln(1+1/z_(i+t))].
+        The minimum exceeds 1/(exp(U)−1). If d>0, t≥2 and the maximum odd state is
+        below (3/2)^(t−2)(1+(t−1)/(3d))−1.
+  provenance:
+    evidence_ids:
+    - E-6e3cafc001f35f55aa634a6886cbf7f5
+    source_ids:
+    - S-1b3c2288b7495f7291f5e212b6e2cc25
+    derivation:
+      kind: calculated
+      method: Endpoint correction and width
+      inputs:
+      - This includes only the cycles with proved fixed order. A bound on the maximum
+        is not obtained if no lower wall is positive.
+edition:
+  submission_id: RUN-b6b3b6ae7be2539c93df2299fe6f8227
+  number: 1
