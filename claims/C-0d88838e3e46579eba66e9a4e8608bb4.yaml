@@ -1,0 +1,42 @@
+id: C-0d88838e3e46579eba66e9a4e8608bb4
+statement: All 11458 eliminations have a witness with fewer odd inputs than s. Exactly
+  5084 also have one with t=s, of which 5070 allow h<20. The 6374 remaining eliminations
+  require fewer odd inputs for a single uniform witness.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-12bdc7c8342e5cb1aa0f768b81bcdc95
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - Within the uniformly eliminated binary classes.
+    observed: {}
+  outcome:
+    name: Role of unequal odd counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 11458 eliminations have a witness with fewer odd inputs than s. Exactly
+        5084 also have one with t=s, of which 5070 allow h<20. The 6374 remaining
+        eliminations require fewer odd inputs for a single uniform witness.
+  provenance:
+    evidence_ids:
+    - E-12bdc7c8342e5cb1aa0f768b81bcdc95
+    source_ids:
+    - S-c3b315a5c1f05e1385d7374c71fa470f
+    derivation:
+      kind: calculated
+      method: Role of unequal odd counts
+      inputs:
+      - Within the uniformly eliminated binary classes.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

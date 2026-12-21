@@ -1,0 +1,48 @@
+id: C-117e056d565f5e68b3bf137bd6a82c54
+statement: For p=1 through 12 respectively, the counts of residues modulo 2^20·3^p
+  without any smaller visitor to step twenty using at most s+p odd inputs, among starts
+  surviving the original scan, are 31740, 79350, 238050, 682366, 2047098, 6028398,
+  17595834, 52787502, 156540794, 469622382, 1400409224, 4158718799.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4a3bd86a4f2a5238a703305c5020644a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. The original endpoint is
+        step 20 with s odd inputs. On the 15870 surviving binary residues n=b+2^20
+        k, test up to p additional odd inputs on the smaller path, 1≤p≤12.
+      - Pointwise classification for n≥2 by residues. No restriction on the number
+        of even visitor steps.
+    observed: {}
+  outcome:
+    name: Exact finer counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For p=1 through 12 respectively, the counts of residues modulo 2^20·3^p
+        without any smaller visitor to step twenty using at most s+p odd inputs, among
+        starts surviving the original scan, are 31740, 79350, 238050, 682366, 2047098,
+        6028398, 17595834, 52787502, 156540794, 469622382, 1400409224, 4158718799.
+  provenance:
+    evidence_ids:
+    - E-4a3bd86a4f2a5238a703305c5020644a
+    source_ids:
+    - S-72b22177802b500db2d3306414471fef
+    - S-ec2b21bc73715fcea56c68bf890afe78
+    - S-cfc24f57c3725279bc44b55bd360c6af
+    derivation:
+      kind: calculated
+      method: Exact finer counts
+      inputs:
+      - Pointwise classification for n≥2 by residues. No restriction on the number
+        of even visitor steps.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

@@ -1,0 +1,46 @@
+id: C-f6f55d1da94b568e87432f352ad376ce
+statement: For a visitor with q additional odd inputs, 1≤q≤p, and total inverse slope
+  below one, the suffix has 0≤e≤7. The 15870 bases give 2692 distinct lists of (e,c)
+  for z=2^e n+c at this cutoff.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e08b4954f5375fa787cdfd3753e8d1fb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. The original endpoint is
+        step 20 with s odd inputs. On the 15870 surviving binary residues n=b+2^20
+        k, test up to p additional odd inputs on the smaller path, 1≤p≤12.
+      - Sorted lists, including all possible suffixes up to e=7 before matching a
+        prefix.
+    observed: {}
+  outcome:
+    name: Finite suffix profiles
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a visitor with q additional odd inputs, 1≤q≤p, and total inverse slope
+        below one, the suffix has 0≤e≤7. The 15870 bases give 2692 distinct lists
+        of (e,c) for z=2^e n+c at this cutoff.
+  provenance:
+    evidence_ids:
+    - E-e08b4954f5375fa787cdfd3753e8d1fb
+    source_ids:
+    - S-cfc24f57c3725279bc44b55bd360c6af
+    - S-72b22177802b500db2d3306414471fef
+    - S-d73c901b383558cfa4464188b74945f9
+    derivation:
+      kind: calculated
+      method: Finite suffix profiles
+      inputs:
+      - Sorted lists, including all possible suffixes up to e=7 before matching a
+        prefix.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

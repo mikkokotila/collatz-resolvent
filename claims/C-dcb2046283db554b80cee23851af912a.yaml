@@ -1,0 +1,44 @@
+id: C-dcb2046283db554b80cee23851af912a
+statement: On all 15870 survivors, every legal inverse word with t≤s and h≤20 has
+  α=2^(h−20)3^(s−t)≥1. Its value upon substituting n=1 is at least 51/64, attained
+  at b=690687. With T^20(n)=3^s(n+F)/2^20 the largest F is 5230367/1594323 at b=941051.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6aa41281c09551b0a8536a41df1262d6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - The formal substitution need not be a member of its binary class.
+    observed: {}
+  outcome:
+    name: Positive value at the formal substitution
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On all 15870 survivors, every legal inverse word with t≤s and h≤20 has
+        α=2^(h−20)3^(s−t)≥1. Its value upon substituting n=1 is at least 51/64, attained
+        at b=690687. With T^20(n)=3^s(n+F)/2^20 the largest F is 5230367/1594323 at
+        b=941051.
+  provenance:
+    evidence_ids:
+    - E-6aa41281c09551b0a8536a41df1262d6
+    source_ids:
+    - S-4a4259105c285272b967b6b945720b18
+    - S-32af896487045bdabea50a993feaaae6
+    derivation:
+      kind: calculated
+      method: Positive value at the formal substitution
+      inputs:
+      - The formal substitution need not be a member of its binary class.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

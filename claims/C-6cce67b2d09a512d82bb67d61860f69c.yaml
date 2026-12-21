@@ -1,0 +1,41 @@
+id: C-6cce67b2d09a512d82bb67d61860f69c
+statement: Every visitor candidate to step 20 using t≤s odd inputs on one of the 15870
+  survivors starts at m≥n, regardless of its total number of steps.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cbde2fee35bc56c38e6b421bf7171290
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - Any actual legal path, including a different choice for each n.
+    observed: {}
+  outcome:
+    name: All lengths at bounded odd count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every visitor candidate to step 20 using t≤s odd inputs on one of the
+        15870 survivors starts at m≥n, regardless of its total number of steps.
+  provenance:
+    evidence_ids:
+    - E-cbde2fee35bc56c38e6b421bf7171290
+    source_ids:
+    - S-4a4259105c285272b967b6b945720b18
+    - S-32af896487045bdabea50a993feaaae6
+    derivation:
+      kind: calculated
+      method: All lengths at bounded odd count
+      inputs:
+      - Any actual legal path, including a different choice for each n.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

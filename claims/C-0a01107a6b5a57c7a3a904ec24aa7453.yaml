@@ -1,0 +1,43 @@
+id: C-0a01107a6b5a57c7a3a904ec24aa7453
+statement: The visitor filter applies to the least positive source entering a hypothetical
+  nontrivial cycle. Excluding a source this way need not establish descent of that
+  source or exclude its membership in the cycle.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a8391264159e5dcd8807e072bebc039b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - For the cycle exclusion application, P means eventual membership in the union
+        of nontrivial cycles, or entry to a specified one.
+    observed: {}
+  outcome:
+    name: Use the entire basin
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The visitor filter applies to the least positive source entering a hypothetical
+        nontrivial cycle. Excluding a source this way need not establish descent of
+        that source or exclude its membership in the cycle.
+  provenance:
+    evidence_ids:
+    - E-a8391264159e5dcd8807e072bebc039b
+    source_ids:
+    - S-754313c2d75f5a3f944d4036c2f30232
+    - S-9293c86a4fdf5cae8689067f4c31824c
+    derivation:
+      kind: calculated
+      method: Use the entire basin
+      inputs:
+      - For the cycle exclusion application, P means eventual membership in the union
+        of nontrivial cycles, or entry to a specified one.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

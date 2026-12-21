@@ -1,0 +1,42 @@
+id: C-ce6ac0c047c15090ae6184f93736920c
+statement: Exactly 11458 of 27328 classes have one uniform smaller visiting word to
+  step 20. The 15870 survivors have sorted SHA256 062df46c3497feb4d22d03bc3d40e92eed45874c175408d86956075f83c50ec0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-123876b75ff05b96bbd4312b58348a86
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - Decimal representatives in ascending order with a final newline.
+    observed: {}
+  outcome:
+    name: Binary visitor count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Exactly 11458 of 27328 classes have one uniform smaller visiting word
+        to step 20. The 15870 survivors have sorted SHA256 062df46c3497feb4d22d03bc3d40e92eed45874c175408d86956075f83c50ec0.
+  provenance:
+    evidence_ids:
+    - E-123876b75ff05b96bbd4312b58348a86
+    source_ids:
+    - S-c3b315a5c1f05e1385d7374c71fa470f
+    - S-ec2b21bc73715fcea56c68bf890afe78
+    - S-d73c901b383558cfa4464188b74945f9
+    derivation:
+      kind: calculated
+      method: Binary visitor count
+      inputs:
+      - Decimal representatives in ascending order with a final newline.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

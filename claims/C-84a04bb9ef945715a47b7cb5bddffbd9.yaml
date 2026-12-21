@@ -1,0 +1,41 @@
+id: C-84a04bb9ef945715a47b7cb5bddffbd9
+statement: The Collatz.lean source at the tested head of Problema PR 43 is byte identical
+  to that at e704884 after PR 44.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-621a9734a1545cf2842a127fe0ed8df8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - Source as inspected on 21 December 2026.
+    observed: {}
+  outcome:
+    name: Source identity
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Collatz.lean source at the tested head of Problema PR 43 is byte identical
+        to that at e704884 after PR 44.
+  provenance:
+    evidence_ids:
+    - E-621a9734a1545cf2842a127fe0ed8df8
+    source_ids:
+    - S-e88ce51b210b5f3a88cfe8f1b4d5a719
+    - S-ff4b615c49d45022b45059ed16179be4
+    - S-874c7c17b10a59518cf942133bee8bdc
+    - S-c56d8ad9dbbb52a9b819de2c5daafc1e
+    derivation:
+      kind: calculated
+      method: Source identity
+      inputs:
+      - Source as inspected on 21 December 2026.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

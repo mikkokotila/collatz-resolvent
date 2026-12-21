@@ -1,0 +1,40 @@
+id: C-9894791a9182531fba636b3d03415fb8
+statement: At d=4,8,12,16,20 shortcut steps the numbers of binary classes of starts
+  n≥2 without descent through that horizon are 3,19,226,2114,27328 respectively.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-db2b5cb70a7154dfbf6088e5042d51b6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - Classes modulo 2^d. No coefficient stopping-time conjecture used.
+    observed: {}
+  outcome:
+    name: Exact forward baseline
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At d=4,8,12,16,20 shortcut steps the numbers of binary classes of starts
+        n≥2 without descent through that horizon are 3,19,226,2114,27328 respectively.
+  provenance:
+    evidence_ids:
+    - E-db2b5cb70a7154dfbf6088e5042d51b6
+    source_ids:
+    - S-e88ce51b210b5f3a88cfe8f1b4d5a719
+    - S-ec2b21bc73715fcea56c68bf890afe78
+    - S-c3b315a5c1f05e1385d7374c71fa470f
+    derivation:
+      kind: calculated
+      method: Exact forward baseline
+      inputs:
+      - Classes modulo 2^d. No coefficient stopping-time conjecture used.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

@@ -1,0 +1,48 @@
+id: C-63a61d03074f5143bf08b56b8926a93e
+statement: For each L≥0, the 15870 surviving residues intersected with n≡1 mod 3^L
+  have natural density 15870/(2^20 3^L). Every such start defeats smaller visitors
+  with at most L extra odd inputs through forward step twenty. No finite list of visitor
+  words, even chosen by extra congruences, covers a single remaining binary class.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b9b9f5395cdf5dc596ae8b305df18720
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - The original horizon stays fixed. No single start has been proved to escape
+        for all budgets.
+    observed: {}
+  outcome:
+    name: Failure of every finite collection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each L≥0, the 15870 surviving residues intersected with n≡1 mod 3^L
+        have natural density 15870/(2^20 3^L). Every such start defeats smaller visitors
+        with at most L extra odd inputs through forward step twenty. No finite list
+        of visitor words, even chosen by extra congruences, covers a single remaining
+        binary class.
+  provenance:
+    evidence_ids:
+    - E-b9b9f5395cdf5dc596ae8b305df18720
+    source_ids:
+    - S-4a4259105c285272b967b6b945720b18
+    - S-754313c2d75f5a3f944d4036c2f30232
+    derivation:
+      kind: calculated
+      method: Failure of every finite collection
+      inputs:
+      - The original horizon stays fixed. No single start has been proved to escape
+        for all budgets.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

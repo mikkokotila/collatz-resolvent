@@ -1,0 +1,41 @@
+id: C-4146d1c21c2357c9ac7d3d504f58fc31
+statement: Every 63+256k has a smaller visitor 47+192k at respective shortcut times
+  8 and 6. Every 155+1048576k has a smaller visitor 111+746496k at times 20 and 10.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-be785ed2dc9c5073b08cad9e41ac0f61
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - k≥0. Independent of a convergence floor.
+    observed: {}
+  outcome:
+    name: Two formal families
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every 63+256k has a smaller visitor 47+192k at respective shortcut times
+        8 and 6. Every 155+1048576k has a smaller visitor 111+746496k at times 20
+        and 10.
+  provenance:
+    evidence_ids:
+    - E-be785ed2dc9c5073b08cad9e41ac0f61
+    source_ids:
+    - S-9293c86a4fdf5cae8689067f4c31824c
+    - S-754313c2d75f5a3f944d4036c2f30232
+    - S-c3b315a5c1f05e1385d7374c71fa470f
+    derivation:
+      kind: calculated
+      method: Two formal families
+      inputs:
+      - k≥0. Independent of a convergence floor.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1
