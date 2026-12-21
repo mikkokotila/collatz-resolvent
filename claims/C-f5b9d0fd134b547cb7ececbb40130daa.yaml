@@ -1,0 +1,47 @@
+id: C-f5b9d0fd134b547cb7ececbb40130daa
+statement: For that 281-block word the minimum aligned rotation distance is 94, above
+  the minority count 90. The proposed upper bound by the minority count failed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7c5118472cfb5c569b16fc3baa3979b9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive rational cycle
+        with common reduced denominator q prime to six, D=2^P−3^Q>0. At block i, p_i
+        and A_i are prior odd and division totals. Block w_i,V_i,C_i has 2^V_i X_next=3^w_i
+        X_i+C_i. Pick integers L,z_i cyclically and nonzero residuals r_i=L C_i+3^w_i
+        z_i−2^V_i z_next=G 2^f_i 3^b_i c_i with positive integer G, integer exponents
+        and signed integer c_i. Drop zero terms. Pick K≥1 and phases 0≤t_i<K. Write
+        a_i=A_i+f_i−Pt_i/K, d_i=−p_i−w_i+b_i+Qt_i/K and b′_j=Σ_{t_i=j} c_i 2^(a_i−min
+        a)3^(d_i−min d). Assume b′ is not zero. Let T=Z^K−3^Q/2^P, F=Σ_i c_i 2^(A_i+f_i)3^(−p_i−w_i+b_i)Z^t_i,
+        H=T/gcd(T,F) monic, t=deg H, g=gcd(K,P,Q), e=K/g and u=2^((P−λQ)/K).
+      - Finite example only.
+    observed: {}
+  outcome:
+    name: Rotation check correction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For that 281-block word the minimum aligned rotation distance is 94, above
+        the minority count 90. The proposed upper bound by the minority count failed.
+  provenance:
+    evidence_ids:
+    - E-7c5118472cfb5c569b16fc3baa3979b9
+    source_ids:
+    - S-e032fe03b8595888bdf9a71c33d16e37
+    - S-d0b95bc74c0153dbb35e0af1b3b3db27
+    derivation:
+      kind: calculated
+      method: Rotation check correction
+      inputs:
+      - Finite example only.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

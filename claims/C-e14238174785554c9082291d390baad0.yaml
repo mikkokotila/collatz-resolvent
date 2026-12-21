@@ -1,0 +1,45 @@
+id: C-e14238174785554c9082291d390baad0
+statement: If the signed histogram of each cumulative total A_i(j) vanishes for 0≤j<t
+  then Σ c_i 2^A_i(t) x_{i+t}=3^t Σ c_i x_i. If q max x_i Σ|c_i|<2^t, both sides vanish.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ba67bb8d958459b285ba94bc71305e04
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures
+        x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
+        denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
+        from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).
+      - The maximum runs over the selected starting states. Repeated-lap totals may
+        be used.
+    observed: {}
+  outcome:
+    name: Histograms force exact closure identities
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If the signed histogram of each cumulative total A_i(j) vanishes for 0≤j<t
+        then Σ c_i 2^A_i(t) x_{i+t}=3^t Σ c_i x_i. If q max x_i Σ|c_i|<2^t, both sides
+        vanish.
+  provenance:
+    evidence_ids:
+    - E-ba67bb8d958459b285ba94bc71305e04
+    source_ids:
+    - S-6c1906d91a935ff5b363b580af298796
+    derivation:
+      kind: calculated
+      method: Histograms force exact closure identities
+      inputs:
+      - The maximum runs over the selected starting states. Repeated-lap totals may
+        be used.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

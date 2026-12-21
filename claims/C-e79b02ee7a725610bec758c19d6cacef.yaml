@@ -1,0 +1,47 @@
+id: C-e79b02ee7a725610bec758c19d6cacef
+statement: On a primitive cycle partitioned into two occurring types A,B, set L=2^V_A−3^w_A
+  and z_i=C_A. Only the B residual L C_B−(2^V_B−3^w_B)C_A survives and it is nonzero.
+  Its magnitude can be taken as G once.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d6de67566544555dbf4ea0325dd683e1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive rational cycle
+        with common reduced denominator q prime to six, D=2^P−3^Q>0. At block i, p_i
+        and A_i are prior odd and division totals. Block w_i,V_i,C_i has 2^V_i X_next=3^w_i
+        X_i+C_i. Pick integers L,z_i cyclically and nonzero residuals r_i=L C_i+3^w_i
+        z_i−2^V_i z_next=G 2^f_i 3^b_i c_i with positive integer G, integer exponents
+        and signed integer c_i. Drop zero terms. Pick K≥1 and phases 0≤t_i<K. Write
+        a_i=A_i+f_i−Pt_i/K, d_i=−p_i−w_i+b_i+Qt_i/K and b′_j=Σ_{t_i=j} c_i 2^(a_i−min
+        a)3^(d_i−min d). Assume b′ is not zero.
+      - Distinct boundary states and at least two blocks.
+    observed: {}
+  outcome:
+    name: Two arbitrary block types
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a primitive cycle partitioned into two occurring types A,B, set L=2^V_A−3^w_A
+        and z_i=C_A. Only the B residual L C_B−(2^V_B−3^w_B)C_A survives and it is
+        nonzero. Its magnitude can be taken as G once.
+  provenance:
+    evidence_ids:
+    - E-d6de67566544555dbf4ea0325dd683e1
+    source_ids:
+    - S-63e31cf71bc9578b978e9c86c2a991ca
+    derivation:
+      kind: calculated
+      method: Two arbitrary block types
+      inputs:
+      - Distinct boundary states and at least two blocks.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

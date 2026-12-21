@@ -1,0 +1,41 @@
+id: C-38b30c2d4f7758559f72d02f983ea279
+statement: With the stated prefix test there are eventually fewer than 2^(ηk) qualifying
+  starts for (η,β)=(.94365,.00002) and (.94363,.000002).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c5ce114f9c2858dbb5d4653411bb7800
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - T is the shortcut Collatz map on nonnegative integers. J_t counts odd inputs
+        through time t−1. Use binary entropy and logs in bits, λ=log₂3, α=1/λ, θ=H₂(α).
+        Consider n=n₀+d i for 0≤i<2^k, n₀≥0, odd d≤2^(Ck) supported on a fixed finite
+        set of primes, fixed C. The prefix test requires J_t≥αt−βk through ceil(1.53k),
+        β either .00002 or .000002. All limiting thresholds are ineffective.
+      - First internal bound, subsequently strengthened.
+    observed: {}
+  outcome:
+    name: Biased seven-copy average
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With the stated prefix test there are eventually fewer than 2^(ηk) qualifying
+        starts for (η,β)=(.94365,.00002) and (.94363,.000002).
+  provenance:
+    evidence_ids:
+    - E-c5ce114f9c2858dbb5d4653411bb7800
+    source_ids:
+    - S-0fc69a678d6f5a80989f1c64d91f75f7
+    - S-175ae170878c5e65a2c38ec4d29c9ea9
+    derivation:
+      kind: calculated
+      method: Biased seven-copy average
+      inputs:
+      - First internal bound, subsequently strengthened.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

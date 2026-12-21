@@ -1,0 +1,45 @@
+id: C-279cf2e1d29a5b399ef008ed672b6879
+statement: Take N=floor(T^(1/6)), K=N³, t=N, s=floor((γ−1/N)/μ), L rounded from cT
+  and m from dL/(γN), c,d>1 fixed. Then every arrangement has log q≥(c−1−o(1))T. Only
+  O(T^(5/3)) initial dates are involved and m=O(T^(5/6)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-03eab4be76fb5f7f99ede0d7a7add89a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Rational word family
+        with P ln 2−Q ln 3 comparable to 1/Q, T=log Q, Q−1 bounded climb letters,
+        each complete K-block of total γK=floor(λK)−1 and a single final division
+        letter making total P. Put μ=λ−γ. Initial s tracks each have t successive
+        rows of L letters. For every row its first m letters are common across tracks.
+        L,m round up to multiples of K.
+      - No probabilistic thinning in this exclusion.
+    observed: {}
+  outcome:
+    name: Growing numbers of tracks and rows
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Take N=floor(T^(1/6)), K=N³, t=N, s=floor((γ−1/N)/μ), L rounded from cT
+        and m from dL/(γN), c,d>1 fixed. Then every arrangement has log q≥(c−1−o(1))T.
+        Only O(T^(5/3)) initial dates are involved and m=O(T^(5/6)).
+  provenance:
+    evidence_ids:
+    - E-03eab4be76fb5f7f99ede0d7a7add89a
+    source_ids:
+    - S-da94f978c8c8556895dcdf31fe5e0d8f
+    derivation:
+      kind: calculated
+      method: Growing numbers of tracks and rows
+      inputs:
+      - No probabilistic thinning in this exclusion.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

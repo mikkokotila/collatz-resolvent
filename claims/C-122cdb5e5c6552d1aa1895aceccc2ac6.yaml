@@ -1,0 +1,46 @@
+id: C-122cdb5e5c6552d1aa1895aceccc2ac6
+statement: For Q=Kw with length w pieces all having intercept C and gcd(P,K)=1, log
+  q≥log D−log C−K E−(K/2)log K where E is the range of A_i−Pi/K.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-bc62834eff0d5a9bab20b545aab99efb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive rational cycle
+        with common reduced denominator q prime to six, D=2^P−3^Q>0. At block i, p_i
+        and A_i are prior odd and division totals. Block w_i,V_i,C_i has 2^V_i X_next=3^w_i
+        X_i+C_i. Pick integers L,z_i cyclically and nonzero residuals r_i=L C_i+3^w_i
+        z_i−2^V_i z_next=G 2^f_i 3^b_i c_i with positive integer G, integer exponents
+        and signed integer c_i. Drop zero terms. Pick K≥1 and phases 0≤t_i<K. Write
+        a_i=A_i+f_i−Pt_i/K, d_i=−p_i−w_i+b_i+Qt_i/K and b′_j=Σ_{t_i=j} c_i 2^(a_i−min
+        a)3^(d_i−min d). Assume b′ is not zero. Let T=Z^K−3^Q/2^P, F=Σ_i c_i 2^(A_i+f_i)3^(−p_i−w_i+b_i)Z^t_i,
+        H=T/gcd(T,F) monic, t=deg H, g=gcd(K,P,Q), e=K/g and u=2^((P−λQ)/K).
+      - All last letters may vary.
+    observed: {}
+  outcome:
+    name: One common intercept
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For Q=Kw with length w pieces all having intercept C and gcd(P,K)=1, log
+        q≥log D−log C−K E−(K/2)log K where E is the range of A_i−Pi/K.
+  provenance:
+    evidence_ids:
+    - E-bc62834eff0d5a9bab20b545aab99efb
+    source_ids:
+    - S-63e31cf71bc9578b978e9c86c2a991ca
+    derivation:
+      kind: calculated
+      method: One common intercept
+      inputs:
+      - All last letters may vary.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

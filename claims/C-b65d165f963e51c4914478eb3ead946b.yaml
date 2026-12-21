@@ -1,0 +1,45 @@
+id: C-b65d165f963e51c4914478eb3ead946b
+statement: Suppose s starting heights successively increase by factors at least an
+  integer D≥2. Write C_ij=c_j+g_j z_ij with integer digits 0≤z_ij≤M_j and U=s(D−1).
+  If D^s>(1+U)Π(1+U M_j), then q>2^(ΣB_j)/(D Y_last,0).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e18d3e851470552d98308772316d2032
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive odd rational
+        paths with endpoint values Y_ij and common denominator q. Track i has consecutive
+        rows j of common length L_j and total B_j across tracks, with affine intercepts
+        C_ij. The starts are Y_i0.
+      - Positive integral g_j. Shared prefixes or suffixes give powers of two or three
+        in g_j.
+    observed: {}
+  outcome:
+    name: Growth precludes cancellation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Suppose s starting heights successively increase by factors at least an
+        integer D≥2. Write C_ij=c_j+g_j z_ij with integer digits 0≤z_ij≤M_j and U=s(D−1).
+        If D^s>(1+U)Π(1+U M_j), then q>2^(ΣB_j)/(D Y_last,0).
+  provenance:
+    evidence_ids:
+    - E-e18d3e851470552d98308772316d2032
+    source_ids:
+    - S-da94f978c8c8556895dcdf31fe5e0d8f
+    derivation:
+      kind: calculated
+      method: Growth precludes cancellation
+      inputs:
+      - Positive integral g_j. Shared prefixes or suffixes give powers of two or three
+        in g_j.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

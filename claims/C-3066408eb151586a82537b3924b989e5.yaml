@@ -1,0 +1,45 @@
+id: C-3066408eb151586a82537b3924b989e5
+statement: If gcd(K,P,Q)=1 then D≤qG(Σ_j|b′_j|²)^(K/2) for the grouped normalized
+  residuals of any cyclic partition, with no bound on dimension.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3c7319f1b5da56d695551180645272fc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive rational cycle
+        with common reduced denominator q prime to six, D=2^P−3^Q>0. At block i, p_i
+        and A_i are prior odd and division totals. Block w_i,V_i,C_i has 2^V_i X_next=3^w_i
+        X_i+C_i. Pick integers L,z_i cyclically and nonzero residuals r_i=L C_i+3^w_i
+        z_i−2^V_i z_next=G 2^f_i 3^b_i c_i with positive integer G, integer exponents
+        and signed integer c_i. Drop zero terms. Pick K≥1 and phases 0≤t_i<K. Write
+        a_i=A_i+f_i−Pt_i/K, d_i=−p_i−w_i+b_i+Qt_i/K and b′_j=Σ_{t_i=j} c_i 2^(a_i−min
+        a)3^(d_i−min d). Assume b′ is not zero.
+      - No smallness assumption on the residuals. The nonzero condition is essential.
+    observed: {}
+  outcome:
+    name: Whole-cycle determinant
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If gcd(K,P,Q)=1 then D≤qG(Σ_j|b′_j|²)^(K/2) for the grouped normalized
+        residuals of any cyclic partition, with no bound on dimension.
+  provenance:
+    evidence_ids:
+    - E-3c7319f1b5da56d695551180645272fc
+    source_ids:
+    - S-63e31cf71bc9578b978e9c86c2a991ca
+    derivation:
+      kind: calculated
+      method: Whole-cycle determinant
+      inputs:
+      - No smallness assumption on the residuals. The nonzero condition is essential.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

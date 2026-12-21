@@ -1,0 +1,46 @@
+id: C-e70413ec3c5d52779eaaaca03d842e50
+statement: When the surviving roots form whole packets grouped by the order of u^e
+  Z^e, D_H≥3^(Qt/K)min(1,u^e−1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1ff068c7586b5121a21716a6236a748e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Positive rational cycle
+        with common reduced denominator q prime to six, D=2^P−3^Q>0. At block i, p_i
+        and A_i are prior odd and division totals. Block w_i,V_i,C_i has 2^V_i X_next=3^w_i
+        X_i+C_i. Pick integers L,z_i cyclically and nonzero residuals r_i=L C_i+3^w_i
+        z_i−2^V_i z_next=G 2^f_i 3^b_i c_i with positive integer G, integer exponents
+        and signed integer c_i. Drop zero terms. Pick K≥1 and phases 0≤t_i<K. Write
+        a_i=A_i+f_i−Pt_i/K, d_i=−p_i−w_i+b_i+Qt_i/K and b′_j=Σ_{t_i=j} c_i 2^(a_i−min
+        a)3^(d_i−min d). Assume b′ is not zero. Let T=Z^K−3^Q/2^P, F=Σ_i c_i 2^(A_i+f_i)3^(−p_i−w_i+b_i)Z^t_i,
+        H=T/gcd(T,F) monic, t=deg H, g=gcd(K,P,Q), e=K/g and u=2^((P−λQ)/K).
+      - Complete packets only.
+    observed: {}
+  outcome:
+    name: Complete sets of primitive roots
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: When the surviving roots form whole packets grouped by the order of u^e
+        Z^e, D_H≥3^(Qt/K)min(1,u^e−1).
+  provenance:
+    evidence_ids:
+    - E-1ff068c7586b5121a21716a6236a748e
+    source_ids:
+    - S-d0b95bc74c0153dbb35e0af1b3b3db27
+    derivation:
+      kind: calculated
+      method: Complete sets of primitive roots
+      inputs:
+      - Complete packets only.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

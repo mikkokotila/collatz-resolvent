@@ -1,0 +1,45 @@
+id: C-e01929dfa64a55c499d16691a5f03949
+statement: For primitive integer cycles at K comparable to Q/log Q and G≤Q^O(1), if
+  J<K then log G/(J+1)≤log W+½ log(Kg)+O(log log Q). The last logarithmic coefficient
+  relative to log Q is at most .90228 eventually, and at most .5 when g=1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-18ae2394670d526c8d389fa7145ba156
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Primitive positive rational
+        cycles with common denominator q prime to six. Select K distinct dates p_i=floor(iQ/K)
+        in odd time with any origin, 2≤K≤Q. Set M=min x, W=max_i x_{p_i}/M, w=ceil(Q/K),
+        δ=P−λQ, g=gcd(K,P,Q), e=K/g. Let J<K be the number of classes occupied by
+        the samples modulo any integer G≥2 prime to q, using inverse denominators.
+      - q=1, any cyclic origin. A large sampled height ratio can absorb the cost.
+    observed: {}
+  outcome:
+    name: Every logarithmic sampling grid
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For primitive integer cycles at K comparable to Q/log Q and G≤Q^O(1),
+        if J<K then log G/(J+1)≤log W+½ log(Kg)+O(log log Q). The last logarithmic
+        coefficient relative to log Q is at most .90228 eventually, and at most .5
+        when g=1.
+  provenance:
+    evidence_ids:
+    - E-18ae2394670d526c8d389fa7145ba156
+    source_ids:
+    - S-37f6c07260895e86aeed9cf4cc1ad130
+    derivation:
+      kind: calculated
+      method: Every logarithmic sampling grid
+      inputs:
+      - q=1, any cyclic origin. A large sampled height ratio can absorb the cost.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1

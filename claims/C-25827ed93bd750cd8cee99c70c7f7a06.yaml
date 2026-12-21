@@ -1,0 +1,44 @@
+id: C-25827ed93bd750cd8cee99c70c7f7a06
+statement: For a subset of at least Q^ε starts with x_i≤Q^C the one-anchor bounded-support
+  argument leaves at most O(Q^(2ε/3)) dimensions unmatched.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-de80b7cdb106594fb2daa87c7d3e98a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz cycles and path intervals, without a verification
+        floor or width cap. Q counts odd departures and P total divisions. λ=log₂3
+        and β=λ−1. All logarithms binary unless ln is shown. Distinct odd departures
+        x_i, 2^a x_next=3x+1, minimum M and maximum B. Rational controls have common
+        denominator q prime to six. D=P−λQ and A_i(t) is the cumulative division count
+        from i over t letters. Signed means coefficients in {−1,0,1}, balanced means
+        coefficient sum zero. T=log Q. H=λlog λ−(λ−1)log(λ−1).
+      - Fixed positive ε,C and fixed multiple of log Q. No assertion that this many
+        low starts are available.
+    observed: {}
+  outcome:
+    name: Restricting to low starting states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a subset of at least Q^ε starts with x_i≤Q^C the one-anchor bounded-support
+        argument leaves at most O(Q^(2ε/3)) dimensions unmatched.
+  provenance:
+    evidence_ids:
+    - E-de80b7cdb106594fb2daa87c7d3e98a7
+    source_ids:
+    - S-6c1906d91a935ff5b363b580af298796
+    derivation:
+      kind: calculated
+      method: Restricting to low starting states
+      inputs:
+      - Fixed positive ε,C and fixed multiple of log Q. No assertion that this many
+        low starts are available.
+edition:
+  submission_id: RUN-7d96a0c647f994df32b3ef10bc6480af
+  number: 1
