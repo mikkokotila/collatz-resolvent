@@ -1,0 +1,45 @@
+id: C-1716c38f1d925675b848b9406faae636
+statement: Using the gap tail with η=0.9442, for every sufficiently large convergent
+  denominator b of ln3/ln2 and every b≤N≤b^(1+η), the number of distinct realized
+  least odd periods in any N consecutive integers is O(N^(4721/9721)), uniformly in
+  the starting point. The exponent is below 0.48565.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1bb1af32299a526297352110c836386a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Use the prior estimate on cycles of gap ≥d, with no numerical verification
+        floor.
+    observed: {}
+  outcome:
+    name: A stronger exponent on specified interval lengths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Using the gap tail with η=0.9442, for every sufficiently large convergent
+        denominator b of ln3/ln2 and every b≤N≤b^(1+η), the number of distinct realized
+        least odd periods in any N consecutive integers is O(N^(4721/9721)), uniformly
+        in the starting point. The exponent is below 0.48565.
+  provenance:
+    evidence_ids:
+    - E-1bb1af32299a526297352110c836386a
+    source_ids:
+    - S-45c3d353e4685fefa3e0a3158070e82f
+    derivation:
+      kind: calculated
+      method: A stronger exponent on specified interval lengths
+      inputs:
+      - Use the prior estimate on cycles of gap ≥d, with no numerical verification
+        floor.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1

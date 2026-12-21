@@ -1,0 +1,55 @@
+id: C-b36b2bd6f1b157fe91de2a822e1100f4
+statement: In the cumulative G2 joint problem at 10^18 the stated rational upper bound
+  first rounds down to 207428355. A nonnegative loss argument rules out that integer.
+  The scalar maximum is 207428354.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-be9a212048b9599dbf3e6effe018f4e7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Use F=2075 times 2^60. Assume convergence below F, Q>137500000000, the 0.541
+        prefix, the archived 25 rows and gap bounds where invoked. G0=10580237664102933069824/443902449389746650087423,
+        G1=14796553482899141197/660602880000000000000, G2=14911867/10^9. No change
+        to endpoints, clocks or paper and companion program slopes.
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+    observed: {}
+  outcome:
+    name: Integer correction at one quintillion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the cumulative G2 joint problem at 10^18 the stated rational upper
+        bound first rounds down to 207428355. A nonnegative loss argument rules out
+        that integer. The scalar maximum is 207428354.
+  provenance:
+    evidence_ids:
+    - E-be9a212048b9599dbf3e6effe018f4e7
+    source_ids:
+    - S-b1563ce040b65056aff986ff323a77ad
+    - S-73ca0da09c86545e8947497cabd8ca39
+    - S-6e96a16825395737a5c7ed3ad3d7ddcb
+    derivation:
+      kind: calculated
+      method: Integer correction at one quintillion
+      inputs:
+      - Use F=2075 times 2^60. Assume convergence below F, Q>137500000000, the 0.541
+        prefix, the archived 25 rows and gap bounds where invoked. G0=10580237664102933069824/443902449389746650087423,
+        G1=14796553482899141197/660602880000000000000, G2=14911867/10^9. No change
+        to endpoints, clocks or paper and companion program slopes.
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1

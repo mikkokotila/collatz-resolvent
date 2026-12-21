@@ -1,0 +1,51 @@
+id: C-4b8a2f78d45152a48321f82679410be2
+statement: For the 26 shared bounds, let v_Q=Σ_i λ_i(X_Q−c_i Q)_+/t_i with rational
+  λ_i≥0. Every feasible set of distinct Q has cardinality at most U=Σ_i λ_i+Σ_Q(1−v_Q)_+,
+  summing over individual candidates. Its slack equals the unused priced capacities
+  plus Σ(1−v_Q) on omitted items below price one and Σ(v_Q−1) on included items above
+  price one.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-245a5c7fecd0594cb29841f91a681ba3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+      - A finite set inequality.
+    observed: {}
+  outcome:
+    name: Weighted upper certificate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the 26 shared bounds, let v_Q=Σ_i λ_i(X_Q−c_i Q)_+/t_i with rational
+        λ_i≥0. Every feasible set of distinct Q has cardinality at most U=Σ_i λ_i+Σ_Q(1−v_Q)_+,
+        summing over individual candidates. Its slack equals the unused priced capacities
+        plus Σ(1−v_Q) on omitted items below price one and Σ(v_Q−1) on included items
+        above price one.
+  provenance:
+    evidence_ids:
+    - E-245a5c7fecd0594cb29841f91a681ba3
+    source_ids:
+    - S-b1563ce040b65056aff986ff323a77ad
+    derivation:
+      kind: calculated
+      method: Weighted upper certificate
+      inputs:
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+      - A finite set inequality.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1

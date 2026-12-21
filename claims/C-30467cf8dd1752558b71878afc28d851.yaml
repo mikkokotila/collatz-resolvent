@@ -1,0 +1,49 @@
+id: C-30467cf8dd1752558b71878afc28d851
+statement: For nonnegative prices in the 26-row calculation, v_Q<1 adds only upper
+  affine constraints on X_Q. Counts and sums of Q and P between consecutive active
+  lines suffice to recover every positive charge sum by subtracting an initial range
+  below slope c.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-94d43a31932f5b9f9cd470995c3a14b7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+      - Use the pointwise minimum as the upper edge.
+    observed: {}
+  outcome:
+    name: Exact computation without enumerating the periods
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For nonnegative prices in the 26-row calculation, v_Q<1 adds only upper
+        affine constraints on X_Q. Counts and sums of Q and P between consecutive
+        active lines suffice to recover every positive charge sum by subtracting an
+        initial range below slope c.
+  provenance:
+    evidence_ids:
+    - E-94d43a31932f5b9f9cd470995c3a14b7
+    source_ids:
+    - S-b1563ce040b65056aff986ff323a77ad
+    derivation:
+      kind: calculated
+      method: Exact computation without enumerating the periods
+      inputs:
+      - Admit individual candidates under G2 and the fixed project filter. Write X=3FΔ.
+        Impose sum of (X−cQ)_+ at most t for all 25 rows c=C/U, t=T/U, plus sum X
+        at most 3F G2. Use each Q at most once.
+      - Use the pointwise minimum as the upper edge.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1

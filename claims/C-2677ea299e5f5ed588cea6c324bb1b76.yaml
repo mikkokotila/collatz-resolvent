@@ -1,0 +1,43 @@
+id: C-2677ea299e5f5ed588cea6c324bb1b76
+statement: At F=2075 times 2^60, for each of the 25 archived charge rows with c=C/U
+  and t=T/U, any finite collection of distinct nontrivial positive integer cycles
+  satisfies Σ(3FΔ−cQ)_+≤t.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5fa6cbd91e455f6d84128e1f2846c9a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - The earlier finite charge proof, including its bound on all possible contributing
+        starts, under convergence below F.
+    observed: {}
+  outcome:
+    name: A single bound across a union
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F=2075 times 2^60, for each of the 25 archived charge rows with c=C/U
+        and t=T/U, any finite collection of distinct nontrivial positive integer cycles
+        satisfies Σ(3FΔ−cQ)_+≤t.
+  provenance:
+    evidence_ids:
+    - E-5fa6cbd91e455f6d84128e1f2846c9a7
+    source_ids:
+    - S-9cfcc7d5f6815440a03fcb633b886f6b
+    derivation:
+      kind: calculated
+      method: A single bound across a union
+      inputs:
+      - The earlier finite charge proof, including its bound on all possible contributing
+        starts, under convergence below F.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1

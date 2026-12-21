@@ -1,0 +1,46 @@
+id: C-a910eb7d2e245066a8b474c4bb53e485
+statement: For disjoint departure sets of consecutive stretches I contained within
+  one lap, possibly on different cycles, Σ(3F E_I−c q_I−(J−1)(1−c))_+≤t, where q_I
+  counts odd departures and E_I sums ln(1+1/(3x)) at those departures. Here F=2075
+  times 2^60 and J is the horizon of the selected charge row.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8fc3def2b19f5fcf889524c3c9ddf8b1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz cycles other than the cycle through 1. Least
+        period Q counts odd departures and P counts shortcut steps, with even x sent
+        to x/2 and odd x to (3x+1)/2. No width restriction. Δ=P ln2−Q ln3. Each calculation
+        uses the indicated hypotheses only.
+      - Use the same floor assumption and row certificates. A stretch may wrap through
+        the cycle indexing origin but cannot use any departure twice.
+    observed: {}
+  outcome:
+    name: Open stretches on a single lap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For disjoint departure sets of consecutive stretches I contained within
+        one lap, possibly on different cycles, Σ(3F E_I−c q_I−(J−1)(1−c))_+≤t, where
+        q_I counts odd departures and E_I sums ln(1+1/(3x)) at those departures. Here
+        F=2075 times 2^60 and J is the horizon of the selected charge row.
+  provenance:
+    evidence_ids:
+    - E-8fc3def2b19f5fcf889524c3c9ddf8b1
+    source_ids:
+    - S-9cfcc7d5f6815440a03fcb633b886f6b
+    - S-9ad50943ca3651b6b74453b457267eae
+    derivation:
+      kind: calculated
+      method: Open stretches on a single lap
+      inputs:
+      - Use the same floor assumption and row certificates. A stretch may wrap through
+        the cycle indexing origin but cannot use any departure twice.
+edition:
+  submission_id: RUN-98db567f31769988ac9a624856a5302e
+  number: 1
