@@ -1,0 +1,49 @@
+id: C-5d249e0337855788b50b017cfb5528b8
+statement: For each generated p at F both counts q and q+1 occur. Every orbit of the
+  shift by p has both rises and falls. From the cycle minimum T^p(x)>2.99x.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2811d2bb0b005fd78b52eb0fc3cb9e65
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+      - Set (h,k)=(3644226622737,2299251005042), (a,b)=(114208327604,72057431991).
+        A,B are nonnegative integers. p=Ah+Ba, q=Ak+Bb, D=p ln2−q ln3, 0<D≤1/300.
+    observed: {}
+  outcome:
+    name: Counts at both sides of the gap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each generated p at F both counts q and q+1 occur. Every orbit of
+        the shift by p has both rises and falls. From the cycle minimum T^p(x)>2.99x.
+  provenance:
+    evidence_ids:
+    - E-2811d2bb0b005fd78b52eb0fc3cb9e65
+    source_ids:
+    - S-abf183df17875c8d8894512cafecfbe3
+    derivation:
+      kind: calculated
+      method: Counts at both sides of the gap
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+      - Set (h,k)=(3644226622737,2299251005042), (a,b)=(114208327604,72057431991).
+        A,B are nonnegative integers. p=Ah+Ba, q=Ak+Bb, D=p ln2−q ln3, 0<D≤1/300.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

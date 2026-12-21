@@ -1,0 +1,1668 @@
+schema_version: '1.3'
+id: BC-42f88e9c88490933fc346d7c76c0eb46
+submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+input_method: source_material
+submission_sha256: 927270c0a8e6dd7f442f081230c95f823d06efa4ad3b67f723a986e0a31fcc47
+completed_at: '2026-12-21T15:03:38.350080Z'
+claim_dispositions:
+- candidate_id: c-5a40866bbb77f3289b36224b2b0b0651
+  disposition: created
+  claim_id: C-92c0dbf183c15fe9a6f86216fdfa5859
+  reason: Replayed the stipulated linear implication and retained the native verdict,
+    including any counterexample.
+- candidate_id: c-c6d23b98da847a2eb457b50cae7d6049
+  disposition: created
+  claim_id: C-2f007140229c55269bade1269033724b
+  reason: Replayed the stipulated linear implication and retained the native verdict,
+    including any counterexample.
+- candidate_id: c-7fc749261a3a3e481e2b94d9b3f331be
+  disposition: created
+  claim_id: C-d72f7bc96afa5458a7423a08f9defa0d
+  reason: Replayed the stipulated linear implication and retained the native verdict,
+    including any counterexample.
+- candidate_id: c-889c067e85f37a2fef6c7d5acace2420
+  disposition: created
+  claim_id: C-c1ede461020b54d6a82c0c8e55e23c67
+  reason: Replayed the stipulated linear implication and retained the native verdict,
+    including any counterexample.
+- candidate_id: c-98ca33eac6847e799adce454ef1e37b7
+  disposition: created
+  claim_id: C-d1ca8bd8eca45390aaef98077b5703b9
+  reason: Replayed the stipulated linear implication and retained the native verdict,
+    including any counterexample.
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-35316a7630035a4fb6334dc2abe64b27
+  reason: Replaying the two original requests recovers their rankings. Both tests
+    were used.
+- candidate_id: c-limits
+  disposition: created
+  claim_id: C-bf7237295386510bad9a6e6a48664391
+  reason: Point scores require equality of endpoints. Counting at most 2^63 suffixes
+    per compact state justifies the narrower storage. The unused trial contributes
+    no quantity.
+- candidate_id: c-suffix
+  disposition: created
+  claim_id: C-a270d1c66e775facba2a34fe63376f37
+  reason: Lift parity one bit at a time, apply the Chinese remainder theorem and take
+    the minimum deficit over viable continuations. Use horizon H for terminal costs.
+- candidate_id: c-cells
+  disposition: created
+  claim_id: C-d6d766b9564753dca54fb3ba3a124fd7
+  reason: Pair each earlier cell with its right deduction and each later cell with
+    its left. Preserve either edge by leaving the extreme cell. Monotonicity holds
+    after taking the best suffix.
+- candidate_id: c-pilot
+  disposition: created
+  claim_id: C-59029819961056dc9f4f05967db119b4
+  reason: Under the original tests both thresholds lie below this allowance. The extension
+    to horizon 90 also gives the 120 total in the forward run.
+- candidate_id: c-six
+  disposition: created
+  claim_id: C-b46a55a0cc7558fe9cc6793e6aa4eca2
+  reason: Both solvers match. The lower charge for the first length is between the
+    two-cell and four-cell bounds.
+- candidate_id: c-refine
+  disposition: created
+  claim_id: C-84ed95548a855f949ea2ab6a38a3afc4
+  reason: Two independent implementations match 43 unrefined bin totals, 17 old scores
+    and 187 refined terms. The choice of cells need not be optimal.
+- candidate_id: c-companions
+  disposition: created
+  claim_id: C-29033803e41c5a6ba03cc2a74d4c54e3
+  reason: Forward and reverse totals agree at all four slopes.
+- candidate_id: c-checks
+  disposition: created
+  claim_id: C-5fa87658ce0a52ee851206b7f59f206c
+  reason: The direct enumeration and gain recurrences match. These controls cover
+    only the stipulated finite tests.
+- candidate_id: c-affine
+  disposition: created
+  claim_id: C-1dcaa8d97ad253ea9f92d0f7ceab8d9c
+  reason: On positive-drift cycles sum increments of future minima. On finite arcs
+    truncate the minima at the endpoint and charge the last 95 positions individually.
+- candidate_id: c-single
+  disposition: created
+  claim_id: C-f3291720434c5f32990724227c40d709
+  reason: The ratio determines the odd count, then the log correction gives the necessary
+    charge. Both exceed even the four-cell depth-six allowance.
+- candidate_id: c-local
+  disposition: created
+  claim_id: C-9abc52c066255faeb164921f9144b873
+  reason: There was no global drift test at the root of the search. Take successive
+    prefixes with nonpositive weight until fewer than 128 terms remain.
+- candidate_id: c-small
+  disposition: created
+  claim_id: C-d6d668f8610f5f01850d4ea44847e40b
+  reason: Apply the prefix estimate and the outward bound on d.
+- candidate_id: c-det
+  disposition: created
+  claim_id: C-8616db9cc86a5153a372515ded7dac20
+  reason: The bound 0.541 on the global mean makes aQ−bP positive, and the 0.505 condition
+    makes it less than two. Now ak−bh=1. The upper endpoint for j follows by substitution.
+- candidate_id: c-long
+  disposition: created
+  claim_id: C-765265721593586f8c182faf709869bd
+  reason: Cover the remainder once when the full-lap average is at most 0.505. For
+    a shorter high-average lap the remaining j blocks of b have a strict correction
+    deficit.
+- candidate_id: c-wrap
+  disposition: created
+  claim_id: C-22c1486bb7d85f5987a5a93e08430b6d
+  reason: Enumerating the prior heavy candidates independently reproduces the determinant
+    progressions. The last case with only one residual unit is removed by refinement.
+- candidate_id: c-rule
+  disposition: created
+  claim_id: C-c7fc2dc702145cc3bb1e190d97680823
+  reason: Pad with further positive corrections if needed. Concatenate A and B blocks.
+    An extra odd step contributes at least a factor 3 exp(−D).
+- candidate_id: c-forced
+  disposition: created
+  claim_id: C-5d249e0337855788b50b017cfb5528b8
+  reason: The ratios on each shift orbit multiply to one. The count changes by at
+    most one between adjacent starting dates on the full cycle.
+- candidate_id: c-family
+  disposition: created
+  claim_id: C-33fea19e9cda56b68b5e0884678648ef
+  reason: Two integer floor sums agree on 6064688386761861 pairs including the origin.
+    Equal lengths force equal odd counts since the gap range is shorter than ln3.
+    The determinant is one. The remaining losses all exceed ε/(1−ε).
+- candidate_id: c-space
+  disposition: created
+  claim_id: C-6b4b7d1312775af88c59f13f800318f7
+  reason: For a separation la the lower loss is l times the short loss, or the gain
+    is at least ln3−ld, still above the short loss. Average blocks over their starting
+    dates.
+- candidate_id: c-compare
+  disposition: created
+  claim_id: C-4540e778558a5349aa5b230199cd06f8
+  reason: Exact agreement on every affine segment using two series and two floor methods.
+    The number of additional exclusions through 10^14 already equals the number through
+    10^29.
+- candidate_id: c-first
+  disposition: created
+  claim_id: C-43c24db285895dbfaf24177b85f9089d
+  reason: Enumerate by the determinant with the first candidate and check counts on
+    each side of the change. The new tests are nested inside each reference.
+- candidate_id: c-row12
+  disposition: created
+  claim_id: C-b74e09a3a3dd5c34b00f64634797f4f9
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row13
+  disposition: created
+  claim_id: C-4cd07ff1b64059c4940250fa3501bd58
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row14
+  disposition: created
+  claim_id: C-f2e838a23f8950109af116994e1521eb
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row15
+  disposition: created
+  claim_id: C-6033c2c1e38e52d4bcb8d73e5ba500d9
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row16
+  disposition: created
+  claim_id: C-e84b130493be55ff92bb50699e712361
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row17
+  disposition: created
+  claim_id: C-8406f2097e075744ad7ad5fc3a2f66a5
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row18
+  disposition: created
+  claim_id: C-01ee0a56073253cbbacc2ccec8252d02
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row19
+  disposition: created
+  claim_id: C-e302d4c9d56552fcb2682cad720006b3
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row20
+  disposition: created
+  claim_id: C-e11a24ecbf515e2086614ed421db7780
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row21
+  disposition: created
+  claim_id: C-e9f7d769e18b5a6aa60e4ac621ce8f06
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row22
+  disposition: created
+  claim_id: C-5c4e5119fdd05411972a5c88b5078601
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row23
+  disposition: created
+  claim_id: C-0e209c9172ac54319f504c09c1bf600a
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row24
+  disposition: created
+  claim_id: C-692dee19c32f5446acd8323fc3dc02dc
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row25
+  disposition: created
+  claim_id: C-09aa82c1b446521f8e525b5b0f18a51d
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row26
+  disposition: created
+  claim_id: C-55e2d0106dec529cbf123c8b9e1c1cf6
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row27
+  disposition: created
+  claim_id: C-f81ef58dea7f52268d267ff395840ae5
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row28
+  disposition: created
+  claim_id: C-1e0751dff4965eef8e3f0543ba8b1e88
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-row29
+  disposition: created
+  claim_id: C-cb930005f7455c50b35716c80194280c
+  reason: Use the two fixed endpoints, count between the outward brackets and match
+    the frozen columns. Both intervals include their last integer.
+- candidate_id: c-word
+  disposition: created
+  claim_id: C-c99d9f3187bb5a619fef737b41e82eb2
+  reason: The moving count has mean within one of q and successive values change by
+    at most one.
+- candidate_id: c-threshold
+  disposition: created
+  claim_id: C-23165d91b57e5c4c949d6c2578161137
+  reason: The upper cap controls every one-lap correction. A count error changes the
+    leading factor by at least three.
+- candidate_id: c-minimum
+  disposition: created
+  claim_id: C-06a8772354ed534d81e23c11c13a6780
+  reason: The two coprime phase grids give a sum bound after a one-sided translation.
+    The direct bounds were 1.924928651 and 1.921722841. Both arithmetic paths agree.
+- candidate_id: c-coded
+  disposition: created
+  claim_id: C-85fbc8eb42455707aad36a8a6cc7ca22
+  reason: Fix prescribed patterns on block prefixes and distribute suffix weights
+    independently with bounded discrepancy. Bounded differences and a union bound
+    control all shifts. The sum over shift distances is 2Q(P−Q).
+- candidate_id: c-rational
+  disposition: created
+  claim_id: C-b332904bb3e55f96be0645a99eb7dbe8
+  reason: A cyclic numerator gives exact closure. A swap in a free suffix changes
+    it by a unit modulo the denominator before reduction. One variant has large reduced
+    denominator. Bounded discrepancy controls the height ratio, and the minimum tends
+    to infinity.
+- candidate_id: c-moduli
+  disposition: created
+  claim_id: C-e5ac652ffb1e519fab9ccce7413f254e
+  reason: Use consecutive mediants at switches and bounded coefficients chosen modulo
+    a common multiple of the relevant prime predecessor orders. The determinant fixes
+    the residues. Lift finite words by the Chinese remainder theorem.
+- candidate_id: c-negative
+  disposition: created
+  claim_id: C-7c89d109de1b5a63af0bb881a0e4ff16
+  reason: The two block lengths are fixed, their upper correction thresholds positive,
+    and each summand tends uniformly to zero as the minimum grows. Apply the concatenation
+    proof.
+- candidate_id: c-archiveexamples
+  disposition: created
+  claim_id: C-9026bf52b0a9540cb5b66fd4788e9d4c
+  reason: The positive mark threshold is fixed while the full-lap correction tends
+    to zero. This implication uses the earlier examples only as stated in the control
+    report.
+- candidate_id: c-moments
+  disposition: created
+  claim_id: C-aa9ecce1568f51d6b267bef09ed7b4e7
+  reason: Separation in a q-block bounds the number above one free term via the gap
+    moment. Use convexity across blocks and a vanishing tail on the denominator sequence.
+- candidate_id: c-growth
+  disposition: created
+  claim_id: C-0ff565a3d2c25753a13306207b34cd8f
+  reason: Balance N/q against q^(2·19/39+ε). The attribution to an additional preprint
+    in the archive remains unaudited.
+- candidate_id: c-crest
+  disposition: created
+  claim_id: C-301c730f5d3a55c8b169bdcd12843c1b
+  reason: Follow successive halvings until a failed drop. Injectivity on the periodic
+    set gives at most one start for each exceptional endpoint and elapsed time. The
+    onset is ineffective.
+- candidate_id: c-combined
+  disposition: created
+  claim_id: C-4a339f6c851e526a9451877ecf46cc29
+  reason: The periodic count implies a finite s moment for any s>0.93638 below one.
+    Use the same block balance with 2s/(1+3s) below 0.49166 for s sufficiently close
+    to 0.93638.
+created:
+  claims:
+  - claims/C-01ee0a56073253cbbacc2ccec8252d02.yaml
+  - claims/C-06a8772354ed534d81e23c11c13a6780.yaml
+  - claims/C-09aa82c1b446521f8e525b5b0f18a51d.yaml
+  - claims/C-0e209c9172ac54319f504c09c1bf600a.yaml
+  - claims/C-0ff565a3d2c25753a13306207b34cd8f.yaml
+  - claims/C-1dcaa8d97ad253ea9f92d0f7ceab8d9c.yaml
+  - claims/C-1e0751dff4965eef8e3f0543ba8b1e88.yaml
+  - claims/C-22c1486bb7d85f5987a5a93e08430b6d.yaml
+  - claims/C-23165d91b57e5c4c949d6c2578161137.yaml
+  - claims/C-29033803e41c5a6ba03cc2a74d4c54e3.yaml
+  - claims/C-2f007140229c55269bade1269033724b.yaml
+  - claims/C-301c730f5d3a55c8b169bdcd12843c1b.yaml
+  - claims/C-33fea19e9cda56b68b5e0884678648ef.yaml
+  - claims/C-35316a7630035a4fb6334dc2abe64b27.yaml
+  - claims/C-43c24db285895dbfaf24177b85f9089d.yaml
+  - claims/C-4540e778558a5349aa5b230199cd06f8.yaml
+  - claims/C-4a339f6c851e526a9451877ecf46cc29.yaml
+  - claims/C-4cd07ff1b64059c4940250fa3501bd58.yaml
+  - claims/C-55e2d0106dec529cbf123c8b9e1c1cf6.yaml
+  - claims/C-59029819961056dc9f4f05967db119b4.yaml
+  - claims/C-5c4e5119fdd05411972a5c88b5078601.yaml
+  - claims/C-5d249e0337855788b50b017cfb5528b8.yaml
+  - claims/C-5fa87658ce0a52ee851206b7f59f206c.yaml
+  - claims/C-6033c2c1e38e52d4bcb8d73e5ba500d9.yaml
+  - claims/C-692dee19c32f5446acd8323fc3dc02dc.yaml
+  - claims/C-6b4b7d1312775af88c59f13f800318f7.yaml
+  - claims/C-765265721593586f8c182faf709869bd.yaml
+  - claims/C-7c89d109de1b5a63af0bb881a0e4ff16.yaml
+  - claims/C-8406f2097e075744ad7ad5fc3a2f66a5.yaml
+  - claims/C-84ed95548a855f949ea2ab6a38a3afc4.yaml
+  - claims/C-85fbc8eb42455707aad36a8a6cc7ca22.yaml
+  - claims/C-8616db9cc86a5153a372515ded7dac20.yaml
+  - claims/C-9026bf52b0a9540cb5b66fd4788e9d4c.yaml
+  - claims/C-92c0dbf183c15fe9a6f86216fdfa5859.yaml
+  - claims/C-9abc52c066255faeb164921f9144b873.yaml
+  - claims/C-a270d1c66e775facba2a34fe63376f37.yaml
+  - claims/C-aa9ecce1568f51d6b267bef09ed7b4e7.yaml
+  - claims/C-b332904bb3e55f96be0645a99eb7dbe8.yaml
+  - claims/C-b46a55a0cc7558fe9cc6793e6aa4eca2.yaml
+  - claims/C-b74e09a3a3dd5c34b00f64634797f4f9.yaml
+  - claims/C-bf7237295386510bad9a6e6a48664391.yaml
+  - claims/C-c1ede461020b54d6a82c0c8e55e23c67.yaml
+  - claims/C-c7fc2dc702145cc3bb1e190d97680823.yaml
+  - claims/C-c99d9f3187bb5a619fef737b41e82eb2.yaml
+  - claims/C-cb930005f7455c50b35716c80194280c.yaml
+  - claims/C-d1ca8bd8eca45390aaef98077b5703b9.yaml
+  - claims/C-d6d668f8610f5f01850d4ea44847e40b.yaml
+  - claims/C-d6d766b9564753dca54fb3ba3a124fd7.yaml
+  - claims/C-d72f7bc96afa5458a7423a08f9defa0d.yaml
+  - claims/C-e11a24ecbf515e2086614ed421db7780.yaml
+  - claims/C-e302d4c9d56552fcb2682cad720006b3.yaml
+  - claims/C-e5ac652ffb1e519fab9ccce7413f254e.yaml
+  - claims/C-e84b130493be55ff92bb50699e712361.yaml
+  - claims/C-e9f7d769e18b5a6aa60e4ac621ce8f06.yaml
+  - claims/C-f2e838a23f8950109af116994e1521eb.yaml
+  - claims/C-f3291720434c5f32990724227c40d709.yaml
+  - claims/C-f81ef58dea7f52268d267ff395840ae5.yaml
+  evidence:
+  - evidence/E-0795f363e139575db5b677b14d9cce56.yaml
+  - evidence/E-0b2aa18e33e75c34afceb4719270fa44.yaml
+  - evidence/E-2811d2bb0b005fd78b52eb0fc3cb9e65.yaml
+  - evidence/E-284d0324c5a05116b24a05c4b0f7b708.yaml
+  - evidence/E-2b4e4c341ad155fbb8f215df86154ddd.yaml
+  - evidence/E-2b7038df1ce652a6bd91cd8962b3fe0c.yaml
+  - evidence/E-2e46a6a464b155e0b1f68b1618b6c106.yaml
+  - evidence/E-30d3a2f694415c9588095b1b6ff91f32.yaml
+  - evidence/E-3299e1afb731533badb866524ab1cf3c.yaml
+  - evidence/E-335546870b0050d8821f95091725676a.yaml
+  - evidence/E-38fec32938af5fbe9b6670c07f6443b8.yaml
+  - evidence/E-3a6bfa2a5141599cabcb7f62284f5509.yaml
+  - evidence/E-3f7d722d2edf5986a28065bd11bab7a5.yaml
+  - evidence/E-4265589830f35c63a4d2301b83b989bc.yaml
+  - evidence/E-4d84ea0abbfd5e75b25b7e932b987150.yaml
+  - evidence/E-524ab2704814510bafff5ebb9ed9c83b.yaml
+  - evidence/E-5e389916463657b2980d70793d324287.yaml
+  - evidence/E-6348890180555cfdb056e84068510852.yaml
+  - evidence/E-639339d153245231999ac18265f61587.yaml
+  - evidence/E-665aa8aff7db5757ae32f5d5ea2e0348.yaml
+  - evidence/E-7530d0fe7be7586ba4fa2fc77485502b.yaml
+  - evidence/E-7ac166d17ad45c6b83d755e9551bf312.yaml
+  - evidence/E-7b6488523f365e518f6843bc61784673.yaml
+  - evidence/E-7f55da77f7bb5bb69758ceb4d4121d84.yaml
+  - evidence/E-8457019074a05b848263653d87454016.yaml
+  - evidence/E-84c53c7e1fa75327bb172070ab67fc75.yaml
+  - evidence/E-8697a7c762055e0b921c9f71a08f59f2.yaml
+  - evidence/E-8a508cb0e5b4523fba179cf7746b8c0b.yaml
+  - evidence/E-8fae7b60b6c75cfaaa25c22ff0de4c55.yaml
+  - evidence/E-94053f4c37ac54c4945104ae97731bd0.yaml
+  - evidence/E-a6d2f766ff5957808e3dc74eb689792b.yaml
+  - evidence/E-aa30c792c78c5ea2a62a06695f858f96.yaml
+  - evidence/E-aa3839839f8552bbb338d20730ccf127.yaml
+  - evidence/E-aa6a81aa8aa9530ca98e41610dd12db6.yaml
+  - evidence/E-ad4248784d455d06a687f5d77316d5fd.yaml
+  - evidence/E-ad9784058d2858cab910f6cbbbc5f46f.yaml
+  - evidence/E-b3589e4b16335228a5f9ebadc5986d07.yaml
+  - evidence/E-b6b3643ddb8e5e43a15d8fcacdac5c6f.yaml
+  - evidence/E-b8b61e0e5d0f5800abef1ac530e34025.yaml
+  - evidence/E-ba1a1822342857e28b566f81b7c2ef14.yaml
+  - evidence/E-bfa4cdbfe2f458b3966600d6e3d99982.yaml
+  - evidence/E-c0b6555e2ae15f96b578f008e0f44c9c.yaml
+  - evidence/E-c19801df202c5bdfbf12e47f06d8b920.yaml
+  - evidence/E-c33e1a4c6f12555280064ca342e60a98.yaml
+  - evidence/E-c3c3244c204958d29229f27aaa7d291b.yaml
+  - evidence/E-cb2a9e622c5c52dbae1d294a643fd64d.yaml
+  - evidence/E-cce6738b10205b10a646ae6c098f81bd.yaml
+  - evidence/E-cd09c4c85b5e5c5bbdc6c1270ff5d160.yaml
+  - evidence/E-d87dbf1a36245448b048b6c57428fe54.yaml
+  - evidence/E-d9de792e52e45a9f8f042edaebd3a6e0.yaml
+  - evidence/E-dafbb3abcd3a550e92f6a9d77426f146.yaml
+  - evidence/E-de92fcf469f95f3c869f909d072b4513.yaml
+  - evidence/E-df36cb2ad81558a08233409abd9f316d.yaml
+  - evidence/E-e15150e0832d57bfb9d07f2937124c42.yaml
+  - evidence/E-e1a3d71e000158debe629189aa03e8e6.yaml
+  - evidence/E-e331441a3a015a76ba58420494d6b460.yaml
+  - evidence/E-ea4bcd2bac8e5d2196f79712b582f844.yaml
+  sources:
+  - sources/S-0cf5267226f55983901e51b70b33d575.yaml
+  - sources/S-1c6e9ebe81e754a4aabe61ba6ff0bb26.yaml
+  - sources/S-24160f6604c55e8e8875b9760cc78a2f.yaml
+  - sources/S-272f918d6e245fc0a48e584fc20dedb5.yaml
+  - sources/S-314ebe7e77fe56339346c47437427c5c.yaml
+  - sources/S-46cc2aebe60b5fad969eb38f7fe9ba07.yaml
+  - sources/S-52e9f10f45855a25b6057abf538b1327.yaml
+  - sources/S-6d6db2bd094e5aebbafb65dd9f76647d.yaml
+  - sources/S-7a9235c6642a508993b921d2c14a47f5.yaml
+  - sources/S-a57d097e90935540ba2043a679456cae.yaml
+  - sources/S-abf183df17875c8d8894512cafecfbe3.yaml
+  - sources/S-b853cdcd006a5ee4a9bd0e19e21d3d5c.yaml
+  - sources/S-c0886454bd4b51d68a1afa3ad59e11bd.yaml
+  - sources/S-c21dcea2f4b258d5b5439630de07460a.yaml
+  - sources/S-df25e156ff115eb58fa2a35fb9909430.yaml
+  - sources/S-f2babee01fec5079bd37e0ff6a0dba17.yaml
+  graph:
+  - graph/R-0255fdf59cd65e68adfd932a3f53c14e.yaml
+  - graph/R-037577472ec45de9b5eec29e8b7f182c.yaml
+  - graph/R-0c1ea07e972954b293a124f2441e0217.yaml
+  - graph/R-0efac526dc5a599aa6c85c036be20353.yaml
+  - graph/R-11d0c45c8e5b502a9b4625f06b2ed3cf.yaml
+  - graph/R-1b45d858d2d254a4b5cba92be27b1112.yaml
+  - graph/R-1e4ad2478bf551a09d601a505bc0f956.yaml
+  - graph/R-1f14a759443a57f6864b97cd1f2492b5.yaml
+  - graph/R-24acfbaafd7b573484e1c1076fef9ce6.yaml
+  - graph/R-2aa254bb53b95afd9955d62fe052c2be.yaml
+  - graph/R-2c8ab5d9580250ad83b0f3287253303b.yaml
+  - graph/R-2f62428dfbf25dc2be015e4cb678d151.yaml
+  - graph/R-2fde6b94bbf25faab2d4baba9916ba69.yaml
+  - graph/R-31e3bc1d60235686a85ecd3f311322cf.yaml
+  - graph/R-3365983a32015a1187752d547f6362bc.yaml
+  - graph/R-348a06deb75c545fad59a722b4847140.yaml
+  - graph/R-3958bfe227e85db3aee7db5a2f0e3451.yaml
+  - graph/R-3bafc398f8ec585ba2fd0f16ae720b60.yaml
+  - graph/R-3eb2221c2dd752029869a9665028e541.yaml
+  - graph/R-46622588f88253739535cdb24c04f15a.yaml
+  - graph/R-48e8a04adcb650f9bd61e1e95697a681.yaml
+  - graph/R-4cc4ff3e28535294b37939c31703bb9c.yaml
+  - graph/R-4defed868cbf5232b52156ffdc25e7fc.yaml
+  - graph/R-51cd8bed3d14508089184a5601a31a01.yaml
+  - graph/R-52a19693479e59d6b736d9ddd5db10f5.yaml
+  - graph/R-551c884979d252539b3adc8051642574.yaml
+  - graph/R-57b6e4464f3a5d89a957049c13e36fbe.yaml
+  - graph/R-592c6e8f54845de1926e83dc48612359.yaml
+  - graph/R-59685c5d01ed5a31a31c331db7f897e2.yaml
+  - graph/R-5e2ec1dd4a0f5b728fce71e288ce1fc1.yaml
+  - graph/R-6167cf47f7fc5e0c8909543c03fd9ce9.yaml
+  - graph/R-631d303f1b2d5d7c80926ed8ce624798.yaml
+  - graph/R-6556f832ef1751589773e89c41bde7d0.yaml
+  - graph/R-65e7e71ab2d85e32885beb10b00924f9.yaml
+  - graph/R-6a72d41be1b35e5386722282b5a3c1c8.yaml
+  - graph/R-6acd86d061ca5350b63ae473b704faca.yaml
+  - graph/R-6fdfab38db3a5bd49f1cdf678da3c224.yaml
+  - graph/R-74c8ae221a5356aabfb15fc62ea42a56.yaml
+  - graph/R-755ef1dfa8075d4ab1994150ff0717a9.yaml
+  - graph/R-775803743b5f56db944334010b9894a9.yaml
+  - graph/R-7e218300cfcc5e46b4057658a944e5ea.yaml
+  - graph/R-7f7bc8fadb6a57fda68b7d69ba1dab67.yaml
+  - graph/R-8ab798cb42725354a4136fd17021bdc7.yaml
+  - graph/R-94c26dc18fda581197008fef73f0d3a2.yaml
+  - graph/R-9a4dc46d6f00507abb0eef05c0262efc.yaml
+  - graph/R-a0e0df3a938056aaa38c708b1a1531ca.yaml
+  - graph/R-a49dd6a26dd65f348d3b180f47303957.yaml
+  - graph/R-a598a9472c1f50e99e9c8ccc36523cc2.yaml
+  - graph/R-a7c90a66012c5602bc68ba0a2d559cac.yaml
+  - graph/R-ac49f61ca09756d7ac962fb32620489a.yaml
+  - graph/R-ac865daf368f5f5d9ebfb1ff83976721.yaml
+  - graph/R-af06f1f66b2f5455a2a10ad042d3a9f7.yaml
+  - graph/R-b2a551335bd55522aec34a4b53f63517.yaml
+  - graph/R-b2baba6ae58f5c9bac990b39b6fc04e7.yaml
+  - graph/R-b32d428e23775a9587fb305b7daf9c52.yaml
+  - graph/R-b3eb173b9b9c59d088ecfe45564958e3.yaml
+  - graph/R-b6a0b9b462e5549fac6e6d12ef34924e.yaml
+  - graph/R-b8eda626efb651daac50676e9c0c39f5.yaml
+  - graph/R-b978c5f039d3555db321c8f7bccb22fa.yaml
+  - graph/R-ba0de0b08fe850579c222fcb43a1728c.yaml
+  - graph/R-bb06251c52e854c491edb4007b56fa44.yaml
+  - graph/R-bcaee7ca252e55ada1c2eb8f0430e4b8.yaml
+  - graph/R-ca2212c36ffc5da7967369e252a1993c.yaml
+  - graph/R-cd4090ad194a5bd7b1e1aef7377ca295.yaml
+  - graph/R-cefd6ecea90554e4b566339e0e2902bf.yaml
+  - graph/R-cfb311d3709958579180655d84d37f58.yaml
+  - graph/R-d2a33d17b8375a5697e6cf2d6bd8a190.yaml
+  - graph/R-d2c8b9017dea535eba2a824c2a8b75d6.yaml
+  - graph/R-d790f5e9a13b5c0fbb60ffd62108bfed.yaml
+  - graph/R-e122ad04df0e5cafb2875dddac8a181d.yaml
+  - graph/R-eb74126062aa55deb0d03c2edc9df982.yaml
+  - graph/R-ed1773f2c6965069ae4d6818574c5703.yaml
+  - graph/R-ed726e67e005568a9ffda96273b2eaf5.yaml
+  - graph/R-ef71a78ee85c57c39b1aefd90ac1b67f.yaml
+  - graph/R-f285101cd3b85056814cfe6bd23e7a57.yaml
+  - graph/R-f4016ba2897f58a89695ae2940b1a5c8.yaml
+  - graph/R-fa396190071f56abbf5769fd82322095.yaml
+  - graph/R-faa05b5c415455c0be8efbbe6199d814.yaml
+  - graph/R-fbb10060991d568792a132bd28a332d3.yaml
+  - graph/R-fbd8873e6a185abebcdbb1101bb7271d.yaml
+  - graph/R-fefaf1c49f3f5d4fafea9829a4143dce.yaml
+  questions:
+  - questions/Q-2c7c11364ed05445ac61ee2361b685ef.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-01ee0a56073253cbbacc2ccec8252d02.yaml
+- claims/C-06a8772354ed534d81e23c11c13a6780.yaml
+- claims/C-09aa82c1b446521f8e525b5b0f18a51d.yaml
+- claims/C-0e209c9172ac54319f504c09c1bf600a.yaml
+- claims/C-0ff565a3d2c25753a13306207b34cd8f.yaml
+- claims/C-1dcaa8d97ad253ea9f92d0f7ceab8d9c.yaml
+- claims/C-1e0751dff4965eef8e3f0543ba8b1e88.yaml
+- claims/C-22c1486bb7d85f5987a5a93e08430b6d.yaml
+- claims/C-23165d91b57e5c4c949d6c2578161137.yaml
+- claims/C-29033803e41c5a6ba03cc2a74d4c54e3.yaml
+- claims/C-2f007140229c55269bade1269033724b.yaml
+- claims/C-301c730f5d3a55c8b169bdcd12843c1b.yaml
+- claims/C-33fea19e9cda56b68b5e0884678648ef.yaml
+- claims/C-35316a7630035a4fb6334dc2abe64b27.yaml
+- claims/C-43c24db285895dbfaf24177b85f9089d.yaml
+- claims/C-4540e778558a5349aa5b230199cd06f8.yaml
+- claims/C-4a339f6c851e526a9451877ecf46cc29.yaml
+- claims/C-4cd07ff1b64059c4940250fa3501bd58.yaml
+- claims/C-55e2d0106dec529cbf123c8b9e1c1cf6.yaml
+- claims/C-59029819961056dc9f4f05967db119b4.yaml
+- claims/C-5c4e5119fdd05411972a5c88b5078601.yaml
+- claims/C-5d249e0337855788b50b017cfb5528b8.yaml
+- claims/C-5fa87658ce0a52ee851206b7f59f206c.yaml
+- claims/C-6033c2c1e38e52d4bcb8d73e5ba500d9.yaml
+- claims/C-692dee19c32f5446acd8323fc3dc02dc.yaml
+- claims/C-6b4b7d1312775af88c59f13f800318f7.yaml
+- claims/C-765265721593586f8c182faf709869bd.yaml
+- claims/C-7c89d109de1b5a63af0bb881a0e4ff16.yaml
+- claims/C-8406f2097e075744ad7ad5fc3a2f66a5.yaml
+- claims/C-84ed95548a855f949ea2ab6a38a3afc4.yaml
+- claims/C-85fbc8eb42455707aad36a8a6cc7ca22.yaml
+- claims/C-8616db9cc86a5153a372515ded7dac20.yaml
+- claims/C-9026bf52b0a9540cb5b66fd4788e9d4c.yaml
+- claims/C-92c0dbf183c15fe9a6f86216fdfa5859.yaml
+- claims/C-9abc52c066255faeb164921f9144b873.yaml
+- claims/C-a270d1c66e775facba2a34fe63376f37.yaml
+- claims/C-aa9ecce1568f51d6b267bef09ed7b4e7.yaml
+- claims/C-b332904bb3e55f96be0645a99eb7dbe8.yaml
+- claims/C-b46a55a0cc7558fe9cc6793e6aa4eca2.yaml
+- claims/C-b74e09a3a3dd5c34b00f64634797f4f9.yaml
+- claims/C-bf7237295386510bad9a6e6a48664391.yaml
+- claims/C-c1ede461020b54d6a82c0c8e55e23c67.yaml
+- claims/C-c7fc2dc702145cc3bb1e190d97680823.yaml
+- claims/C-c99d9f3187bb5a619fef737b41e82eb2.yaml
+- claims/C-cb930005f7455c50b35716c80194280c.yaml
+- claims/C-d1ca8bd8eca45390aaef98077b5703b9.yaml
+- claims/C-d6d668f8610f5f01850d4ea44847e40b.yaml
+- claims/C-d6d766b9564753dca54fb3ba3a124fd7.yaml
+- claims/C-d72f7bc96afa5458a7423a08f9defa0d.yaml
+- claims/C-e11a24ecbf515e2086614ed421db7780.yaml
+- claims/C-e302d4c9d56552fcb2682cad720006b3.yaml
+- claims/C-e5ac652ffb1e519fab9ccce7413f254e.yaml
+- claims/C-e84b130493be55ff92bb50699e712361.yaml
+- claims/C-e9f7d769e18b5a6aa60e4ac621ce8f06.yaml
+- claims/C-f2e838a23f8950109af116994e1521eb.yaml
+- claims/C-f3291720434c5f32990724227c40d709.yaml
+- claims/C-f81ef58dea7f52268d267ff395840ae5.yaml
+- evidence/E-0795f363e139575db5b677b14d9cce56.yaml
+- evidence/E-0b2aa18e33e75c34afceb4719270fa44.yaml
+- evidence/E-2811d2bb0b005fd78b52eb0fc3cb9e65.yaml
+- evidence/E-284d0324c5a05116b24a05c4b0f7b708.yaml
+- evidence/E-2b4e4c341ad155fbb8f215df86154ddd.yaml
+- evidence/E-2b7038df1ce652a6bd91cd8962b3fe0c.yaml
+- evidence/E-2e46a6a464b155e0b1f68b1618b6c106.yaml
+- evidence/E-30d3a2f694415c9588095b1b6ff91f32.yaml
+- evidence/E-3299e1afb731533badb866524ab1cf3c.yaml
+- evidence/E-335546870b0050d8821f95091725676a.yaml
+- evidence/E-38fec32938af5fbe9b6670c07f6443b8.yaml
+- evidence/E-3a6bfa2a5141599cabcb7f62284f5509.yaml
+- evidence/E-3f7d722d2edf5986a28065bd11bab7a5.yaml
+- evidence/E-4265589830f35c63a4d2301b83b989bc.yaml
+- evidence/E-4d84ea0abbfd5e75b25b7e932b987150.yaml
+- evidence/E-524ab2704814510bafff5ebb9ed9c83b.yaml
+- evidence/E-5e389916463657b2980d70793d324287.yaml
+- evidence/E-6348890180555cfdb056e84068510852.yaml
+- evidence/E-639339d153245231999ac18265f61587.yaml
+- evidence/E-665aa8aff7db5757ae32f5d5ea2e0348.yaml
+- evidence/E-7530d0fe7be7586ba4fa2fc77485502b.yaml
+- evidence/E-7ac166d17ad45c6b83d755e9551bf312.yaml
+- evidence/E-7b6488523f365e518f6843bc61784673.yaml
+- evidence/E-7f55da77f7bb5bb69758ceb4d4121d84.yaml
+- evidence/E-8457019074a05b848263653d87454016.yaml
+- evidence/E-84c53c7e1fa75327bb172070ab67fc75.yaml
+- evidence/E-8697a7c762055e0b921c9f71a08f59f2.yaml
+- evidence/E-8a508cb0e5b4523fba179cf7746b8c0b.yaml
+- evidence/E-8fae7b60b6c75cfaaa25c22ff0de4c55.yaml
+- evidence/E-94053f4c37ac54c4945104ae97731bd0.yaml
+- evidence/E-a6d2f766ff5957808e3dc74eb689792b.yaml
+- evidence/E-aa30c792c78c5ea2a62a06695f858f96.yaml
+- evidence/E-aa3839839f8552bbb338d20730ccf127.yaml
+- evidence/E-aa6a81aa8aa9530ca98e41610dd12db6.yaml
+- evidence/E-ad4248784d455d06a687f5d77316d5fd.yaml
+- evidence/E-ad9784058d2858cab910f6cbbbc5f46f.yaml
+- evidence/E-b3589e4b16335228a5f9ebadc5986d07.yaml
+- evidence/E-b6b3643ddb8e5e43a15d8fcacdac5c6f.yaml
+- evidence/E-b8b61e0e5d0f5800abef1ac530e34025.yaml
+- evidence/E-ba1a1822342857e28b566f81b7c2ef14.yaml
+- evidence/E-bfa4cdbfe2f458b3966600d6e3d99982.yaml
+- evidence/E-c0b6555e2ae15f96b578f008e0f44c9c.yaml
+- evidence/E-c19801df202c5bdfbf12e47f06d8b920.yaml
+- evidence/E-c33e1a4c6f12555280064ca342e60a98.yaml
+- evidence/E-c3c3244c204958d29229f27aaa7d291b.yaml
+- evidence/E-cb2a9e622c5c52dbae1d294a643fd64d.yaml
+- evidence/E-cce6738b10205b10a646ae6c098f81bd.yaml
+- evidence/E-cd09c4c85b5e5c5bbdc6c1270ff5d160.yaml
+- evidence/E-d87dbf1a36245448b048b6c57428fe54.yaml
+- evidence/E-d9de792e52e45a9f8f042edaebd3a6e0.yaml
+- evidence/E-dafbb3abcd3a550e92f6a9d77426f146.yaml
+- evidence/E-de92fcf469f95f3c869f909d072b4513.yaml
+- evidence/E-df36cb2ad81558a08233409abd9f316d.yaml
+- evidence/E-e15150e0832d57bfb9d07f2937124c42.yaml
+- evidence/E-e1a3d71e000158debe629189aa03e8e6.yaml
+- evidence/E-e331441a3a015a76ba58420494d6b460.yaml
+- evidence/E-ea4bcd2bac8e5d2196f79712b582f844.yaml
+- graph/R-0255fdf59cd65e68adfd932a3f53c14e.yaml
+- graph/R-037577472ec45de9b5eec29e8b7f182c.yaml
+- graph/R-0c1ea07e972954b293a124f2441e0217.yaml
+- graph/R-0efac526dc5a599aa6c85c036be20353.yaml
+- graph/R-11d0c45c8e5b502a9b4625f06b2ed3cf.yaml
+- graph/R-1b45d858d2d254a4b5cba92be27b1112.yaml
+- graph/R-1e4ad2478bf551a09d601a505bc0f956.yaml
+- graph/R-1f14a759443a57f6864b97cd1f2492b5.yaml
+- graph/R-24acfbaafd7b573484e1c1076fef9ce6.yaml
+- graph/R-2aa254bb53b95afd9955d62fe052c2be.yaml
+- graph/R-2c8ab5d9580250ad83b0f3287253303b.yaml
+- graph/R-2f62428dfbf25dc2be015e4cb678d151.yaml
+- graph/R-2fde6b94bbf25faab2d4baba9916ba69.yaml
+- graph/R-31e3bc1d60235686a85ecd3f311322cf.yaml
+- graph/R-3365983a32015a1187752d547f6362bc.yaml
+- graph/R-348a06deb75c545fad59a722b4847140.yaml
+- graph/R-3958bfe227e85db3aee7db5a2f0e3451.yaml
+- graph/R-3bafc398f8ec585ba2fd0f16ae720b60.yaml
+- graph/R-3eb2221c2dd752029869a9665028e541.yaml
+- graph/R-46622588f88253739535cdb24c04f15a.yaml
+- graph/R-48e8a04adcb650f9bd61e1e95697a681.yaml
+- graph/R-4cc4ff3e28535294b37939c31703bb9c.yaml
+- graph/R-4defed868cbf5232b52156ffdc25e7fc.yaml
+- graph/R-51cd8bed3d14508089184a5601a31a01.yaml
+- graph/R-52a19693479e59d6b736d9ddd5db10f5.yaml
+- graph/R-551c884979d252539b3adc8051642574.yaml
+- graph/R-57b6e4464f3a5d89a957049c13e36fbe.yaml
+- graph/R-592c6e8f54845de1926e83dc48612359.yaml
+- graph/R-59685c5d01ed5a31a31c331db7f897e2.yaml
+- graph/R-5e2ec1dd4a0f5b728fce71e288ce1fc1.yaml
+- graph/R-6167cf47f7fc5e0c8909543c03fd9ce9.yaml
+- graph/R-631d303f1b2d5d7c80926ed8ce624798.yaml
+- graph/R-6556f832ef1751589773e89c41bde7d0.yaml
+- graph/R-65e7e71ab2d85e32885beb10b00924f9.yaml
+- graph/R-6a72d41be1b35e5386722282b5a3c1c8.yaml
+- graph/R-6acd86d061ca5350b63ae473b704faca.yaml
+- graph/R-6fdfab38db3a5bd49f1cdf678da3c224.yaml
+- graph/R-74c8ae221a5356aabfb15fc62ea42a56.yaml
+- graph/R-755ef1dfa8075d4ab1994150ff0717a9.yaml
+- graph/R-775803743b5f56db944334010b9894a9.yaml
+- graph/R-7e218300cfcc5e46b4057658a944e5ea.yaml
+- graph/R-7f7bc8fadb6a57fda68b7d69ba1dab67.yaml
+- graph/R-8ab798cb42725354a4136fd17021bdc7.yaml
+- graph/R-94c26dc18fda581197008fef73f0d3a2.yaml
+- graph/R-9a4dc46d6f00507abb0eef05c0262efc.yaml
+- graph/R-a0e0df3a938056aaa38c708b1a1531ca.yaml
+- graph/R-a49dd6a26dd65f348d3b180f47303957.yaml
+- graph/R-a598a9472c1f50e99e9c8ccc36523cc2.yaml
+- graph/R-a7c90a66012c5602bc68ba0a2d559cac.yaml
+- graph/R-ac49f61ca09756d7ac962fb32620489a.yaml
+- graph/R-ac865daf368f5f5d9ebfb1ff83976721.yaml
+- graph/R-af06f1f66b2f5455a2a10ad042d3a9f7.yaml
+- graph/R-b2a551335bd55522aec34a4b53f63517.yaml
+- graph/R-b2baba6ae58f5c9bac990b39b6fc04e7.yaml
+- graph/R-b32d428e23775a9587fb305b7daf9c52.yaml
+- graph/R-b3eb173b9b9c59d088ecfe45564958e3.yaml
+- graph/R-b6a0b9b462e5549fac6e6d12ef34924e.yaml
+- graph/R-b8eda626efb651daac50676e9c0c39f5.yaml
+- graph/R-b978c5f039d3555db321c8f7bccb22fa.yaml
+- graph/R-ba0de0b08fe850579c222fcb43a1728c.yaml
+- graph/R-bb06251c52e854c491edb4007b56fa44.yaml
+- graph/R-bcaee7ca252e55ada1c2eb8f0430e4b8.yaml
+- graph/R-ca2212c36ffc5da7967369e252a1993c.yaml
+- graph/R-cd4090ad194a5bd7b1e1aef7377ca295.yaml
+- graph/R-cefd6ecea90554e4b566339e0e2902bf.yaml
+- graph/R-cfb311d3709958579180655d84d37f58.yaml
+- graph/R-d2a33d17b8375a5697e6cf2d6bd8a190.yaml
+- graph/R-d2c8b9017dea535eba2a824c2a8b75d6.yaml
+- graph/R-d790f5e9a13b5c0fbb60ffd62108bfed.yaml
+- graph/R-e122ad04df0e5cafb2875dddac8a181d.yaml
+- graph/R-eb74126062aa55deb0d03c2edc9df982.yaml
+- graph/R-ed1773f2c6965069ae4d6818574c5703.yaml
+- graph/R-ed726e67e005568a9ffda96273b2eaf5.yaml
+- graph/R-ef71a78ee85c57c39b1aefd90ac1b67f.yaml
+- graph/R-f285101cd3b85056814cfe6bd23e7a57.yaml
+- graph/R-f4016ba2897f58a89695ae2940b1a5c8.yaml
+- graph/R-fa396190071f56abbf5769fd82322095.yaml
+- graph/R-faa05b5c415455c0be8efbbe6199d814.yaml
+- graph/R-fbb10060991d568792a132bd28a332d3.yaml
+- graph/R-fbd8873e6a185abebcdbb1101bb7271d.yaml
+- graph/R-fefaf1c49f3f5d4fafea9829a4143dce.yaml
+- questions/Q-2c7c11364ed05445ac61ee2361b685ef.yaml
+- sources/S-0cf5267226f55983901e51b70b33d575.yaml
+- sources/S-1c6e9ebe81e754a4aabe61ba6ff0bb26.yaml
+- sources/S-24160f6604c55e8e8875b9760cc78a2f.yaml
+- sources/S-272f918d6e245fc0a48e584fc20dedb5.yaml
+- sources/S-314ebe7e77fe56339346c47437427c5c.yaml
+- sources/S-46cc2aebe60b5fad969eb38f7fe9ba07.yaml
+- sources/S-52e9f10f45855a25b6057abf538b1327.yaml
+- sources/S-6d6db2bd094e5aebbafb65dd9f76647d.yaml
+- sources/S-7a9235c6642a508993b921d2c14a47f5.yaml
+- sources/S-a57d097e90935540ba2043a679456cae.yaml
+- sources/S-abf183df17875c8d8894512cafecfbe3.yaml
+- sources/S-b853cdcd006a5ee4a9bd0e19e21d3d5c.yaml
+- sources/S-c0886454bd4b51d68a1afa3ad59e11bd.yaml
+- sources/S-c21dcea2f4b258d5b5439630de07460a.yaml
+- sources/S-df25e156ff115eb58fa2a35fb9909430.yaml
+- sources/S-f2babee01fec5079bd37e0ff6a0dba17.yaml
+connection_review:
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The logical scope is limited to the exact linear premises supplied to this
+    solver.
+  candidate_id: c-5a40866bbb77f3289b36224b2b0b0651
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The logical scope is limited to the exact linear premises supplied to this
+    solver.
+  candidate_id: c-7fc749261a3a3e481e2b94d9b3f331be
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The logical scope is limited to the exact linear premises supplied to this
+    solver.
+  candidate_id: c-889c067e85f37a2fef6c7d5acace2420
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The logical scope is limited to the exact linear premises supplied to this
+    solver.
+  candidate_id: c-98ca33eac6847e799adce454ef1e37b7
+- considered_claim_ids:
+  - C-84ed95548a855f949ea2ab6a38a3afc4
+  - C-a910eb7d2e245066a8b474c4bb53e485
+  outcome: linked
+  reason: The new charge covers all distinct eligible starts. Apply the finite increment
+    inequality with H=96.
+  candidate_id: c-affine
+- considered_claim_ids:
+  - C-23165d91b57e5c4c949d6c2578161137
+  outcome: linked
+  reason: Use E≤Δ.
+  candidate_id: c-archiveexamples
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: The logical scope is limited to the exact linear premises supplied to this
+    solver.
+  candidate_id: c-c6d23b98da847a2eb457b50cae7d6049
+- considered_claim_ids:
+  - C-a270d1c66e775facba2a34fe63376f37
+  - C-d1ca8bd8eca45390aaef98077b5703b9
+  outcome: linked
+  reason: Use at most one start per key. Three-cell linear control.
+  candidate_id: c-cells
+- considered_claim_ids:
+  - C-84ed95548a855f949ea2ab6a38a3afc4
+  - C-b46a55a0cc7558fe9cc6793e6aa4eca2
+  outcome: linked
+  reason: The high-depth run uses the same scoring rule. The lower-depth control.
+  candidate_id: c-checks
+- considered_claim_ids:
+  - C-c99d9f3187bb5a619fef737b41e82eb2
+  outcome: linked
+  reason: Many occurrences, beyond the compulsory one.
+  candidate_id: c-coded
+- considered_claim_ids:
+  - C-301c730f5d3a55c8b169bdcd12843c1b
+  - C-0ff565a3d2c25753a13306207b34cd8f
+  outcome: linked
+  reason: Improved summability. Apply the same balancing argument at the smaller moment.
+  candidate_id: c-combined
+- considered_claim_ids:
+  - C-d6d766b9564753dca54fb3ba3a124fd7
+  outcome: linked
+  reason: These four estimates use the same subdivision proof.
+  candidate_id: c-companions
+- considered_claim_ids:
+  - C-1dcaa8d97ad253ea9f92d0f7ceab8d9c
+  - C-29033803e41c5a6ba03cc2a74d4c54e3
+  - C-6c0d8dfd862c59e4b32c7dc8b87bdcc4
+  - C-64659683fd0f5291a4d4e801950f0920
+  - C-9d23c605ae1f50b9a7aa6b5453f6d3d5
+  - C-e9c75fb74a8c5efeb5c929ba234f28d4
+  - C-1e0e30f54df6581f9a57b48c5ecd0277
+  outcome: linked
+  reason: Add the refined row. Add the other four rows. Preserve the previous project
+    and reference columns. Original slope. Keep the old rows. Keep the G2 ceiling.
+    Common Q floor.
+  candidate_id: c-compare
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-crest
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-design
+- considered_claim_ids:
+  - C-9abc52c066255faeb164921f9144b873
+  outcome: linked
+  reason: Apply over arbitrarily many laps.
+  candidate_id: c-det
+- considered_claim_ids:
+  - C-c7fc2dc702145cc3bb1e190d97680823
+  - C-22c1486bb7d85f5987a5a93e08430b6d
+  outcome: linked
+  reason: Apply the log loss and expansion bounds. Includes both original lags.
+  candidate_id: c-family
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  - C-6191eda7e3c35f109eafd6bbe25b040e
+  - C-d3de31b2ca1d51338af1fd892114275f
+  outcome: linked
+  reason: Use the same individual comparison. Before updating the charges there were
+    531 earlier ties. Both members of the old pair now fail individually.
+  candidate_id: c-first
+- considered_claim_ids:
+  - C-c7fc2dc702145cc3bb1e190d97680823
+  outcome: linked
+  reason: Strict dichotomy at all dates.
+  candidate_id: c-forced
+- considered_claim_ids:
+  - C-aa9ecce1568f51d6b267bef09ed7b4e7
+  outcome: linked
+  reason: Use both block bounds.
+  candidate_id: c-growth
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-limits
+- considered_claim_ids:
+  - C-64659683fd0f5291a4d4e801950f0920
+  outcome: linked
+  reason: The previous claim records the mean consequence of the same search.
+  candidate_id: c-local
+- considered_claim_ids:
+  - C-1dcaa8d97ad253ea9f92d0f7ceab8d9c
+  - C-8616db9cc86a5153a372515ded7dac20
+  - C-d6d668f8610f5f01850d4ea44847e40b
+  outcome: linked
+  reason: Control one-lap remainders. Identify the exceptional shorter periods. Control
+    the residual blocks.
+  candidate_id: c-long
+- considered_claim_ids:
+  - C-23165d91b57e5c4c949d6c2578161137
+  outcome: linked
+  reason: Use the equivalent correction threshold.
+  candidate_id: c-minimum
+- considered_claim_ids:
+  - C-b332904bb3e55f96be0645a99eb7dbe8
+  outcome: linked
+  reason: Specialize the family to this subsequence.
+  candidate_id: c-moduli
+- considered_claim_ids:
+  - C-1716c38f1d925675b848b9406faae636
+  outcome: linked
+  reason: Separate recent bound on the odd clock for certain interval lengths.
+  candidate_id: c-moments
+- considered_claim_ids:
+  - C-e5ac652ffb1e519fab9ccce7413f254e
+  - C-c7fc2dc702145cc3bb1e190d97680823
+  outcome: linked
+  reason: Use the fixed-modulus family. The same proof uses just the two block inequalities.
+  candidate_id: c-negative
+- considered_claim_ids:
+  - C-a270d1c66e775facba2a34fe63376f37
+  - C-9dd692a73e91594e98bba826668ba88d
+  outcome: linked
+  reason: Use a best feasible continuation. Earlier two-stretch obstruction.
+  candidate_id: c-pilot
+- considered_claim_ids:
+  - C-85fbc8eb42455707aad36a8a6cc7ca22
+  - C-06a8772354ed534d81e23c11c13a6780
+  - C-9d58b9f82dc3517db13e8db85e231ce9
+  outcome: linked
+  reason: Use the fixed discrepancy and margin on every shift. Growing minimum precludes
+    a mark. Supplies a counterexample to forcing the ratio in this relaxation.
+  candidate_id: c-rational
+- considered_claim_ids:
+  - C-d6d766b9564753dca54fb3ba3a124fd7
+  - C-b46a55a0cc7558fe9cc6793e6aa4eca2
+  - C-bf7237295386510bad9a6e6a48664391
+  outcome: linked
+  reason: Each refined cell retains both endpoint bounds. Same keys with shallower
+    residue information. Memory controls for the deeper run.
+  candidate_id: c-refine
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row12
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row13
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row14
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row15
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row16
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row17
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row18
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row19
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row20
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row21
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row22
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row23
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row24
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row25
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row26
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row27
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row28
+- considered_claim_ids:
+  - C-4540e778558a5349aa5b230199cd06f8
+  outcome: linked
+  reason: Common slopes, cap and period clock.
+  candidate_id: c-row29
+- considered_claim_ids:
+  - C-d6d668f8610f5f01850d4ea44847e40b
+  - C-765265721593586f8c182faf709869bd
+  outcome: linked
+  reason: Short-block bound. Long-block bound.
+  candidate_id: c-rule
+- considered_claim_ids:
+  - C-b46a55a0cc7558fe9cc6793e6aa4eca2
+  - C-a910eb7d2e245066a8b474c4bb53e485
+  - C-9dd692a73e91594e98bba826668ba88d
+  - C-92c0dbf183c15fe9a6f86216fdfa5859
+  outcome: linked
+  reason: Apply the four-cell bound. Pay the terminal cost of 95 steps. Previous rule
+    only prohibited a disjoint pair. Eight-cell scalar check.
+  candidate_id: c-single
+- considered_claim_ids:
+  - C-d6d766b9564753dca54fb3ba3a124fd7
+  - C-2f007140229c55269bade1269033724b
+  outcome: linked
+  reason: Apply internal deductions at each subdivision. Two-cell counterexample in
+    the scalar relaxation.
+  candidate_id: c-six
+- considered_claim_ids:
+  - C-9abc52c066255faeb164921f9144b873
+  outcome: linked
+  reason: Use the prefix bound without a lap restriction.
+  candidate_id: c-small
+- considered_claim_ids:
+  - C-d6d668f8610f5f01850d4ea44847e40b
+  outcome: linked
+  reason: Repeat the short estimate.
+  candidate_id: c-space
+- considered_claim_ids:
+  - C-17a094be4d7557cb9681196a1ee26906
+  - C-2677ea299e5f5ed588cea6c324bb1b76
+  outcome: linked
+  reason: Use the forward minimum charge. The original shared calculation.
+  candidate_id: c-suffix
+- considered_claim_ids:
+  - C-c199d25c59525ca8b6cf61fef5608fa5
+  - C-d72f7bc96afa5458a7423a08f9defa0d
+  outcome: linked
+  reason: Earlier necessary count. Linear relaxation alone leaves E undetermined.
+  candidate_id: c-threshold
+- considered_claim_ids:
+  - C-9d58b9f82dc3517db13e8db85e231ce9
+  - C-5d249e0337855788b50b017cfb5528b8
+  outcome: linked
+  reason: This does not force the endpoint ratio. Integer cycles have the stronger
+    adjacent-count property.
+  candidate_id: c-word
+- considered_claim_ids:
+  - C-765265721593586f8c182faf709869bd
+  - C-d6d668f8610f5f01850d4ea44847e40b
+  - C-c1ede461020b54d6a82c0c8e55e23c67
+  - C-f3291720434c5f32990724227c40d709
+  outcome: linked
+  reason: Apply the long block. Append one or two short blocks. Linear check on two
+    residual losses. One-lap versions.
+  candidate_id: c-wrap
+follow_up_gaps: []
+counts:
+  created_claims: 57
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 81
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 7776693b02c51f304cef6f6669e77227175f52a5b6448e5855a12b8c2a2a8100
+model_decisions_sha256: dcd4a2be1a67cb9ee98f4163793fb0e4c5b35976e8e68e1135e68d533e6268c5
+admission_decisions:
+  claims:
+    c-5a40866bbb77f3289b36224b2b0b0651:
+      action: accept
+      reason: Replayed the stipulated linear implication and retained the native verdict,
+        including any counterexample.
+    c-c6d23b98da847a2eb457b50cae7d6049:
+      action: accept
+      reason: Replayed the stipulated linear implication and retained the native verdict,
+        including any counterexample.
+    c-7fc749261a3a3e481e2b94d9b3f331be:
+      action: accept
+      reason: Replayed the stipulated linear implication and retained the native verdict,
+        including any counterexample.
+    c-889c067e85f37a2fef6c7d5acace2420:
+      action: accept
+      reason: Replayed the stipulated linear implication and retained the native verdict,
+        including any counterexample.
+    c-98ca33eac6847e799adce454ef1e37b7:
+      action: accept
+      reason: Replayed the stipulated linear implication and retained the native verdict,
+        including any counterexample.
+    c-design:
+      action: accept
+      reason: Replaying the two original requests recovers their rankings. Both tests
+        were used.
+    c-limits:
+      action: accept
+      reason: Point scores require equality of endpoints. Counting at most 2^63 suffixes
+        per compact state justifies the narrower storage. The unused trial contributes
+        no quantity.
+    c-suffix:
+      action: accept
+      reason: Lift parity one bit at a time, apply the Chinese remainder theorem and
+        take the minimum deficit over viable continuations. Use horizon H for terminal
+        costs.
+    c-cells:
+      action: accept
+      reason: Pair each earlier cell with its right deduction and each later cell
+        with its left. Preserve either edge by leaving the extreme cell. Monotonicity
+        holds after taking the best suffix.
+    c-pilot:
+      action: accept
+      reason: Under the original tests both thresholds lie below this allowance. The
+        extension to horizon 90 also gives the 120 total in the forward run.
+    c-six:
+      action: accept
+      reason: Both solvers match. The lower charge for the first length is between
+        the two-cell and four-cell bounds.
+    c-refine:
+      action: accept
+      reason: Two independent implementations match 43 unrefined bin totals, 17 old
+        scores and 187 refined terms. The choice of cells need not be optimal.
+    c-companions:
+      action: accept
+      reason: Forward and reverse totals agree at all four slopes.
+    c-checks:
+      action: accept
+      reason: The direct enumeration and gain recurrences match. These controls cover
+        only the stipulated finite tests.
+    c-affine:
+      action: accept
+      reason: On positive-drift cycles sum increments of future minima. On finite
+        arcs truncate the minima at the endpoint and charge the last 95 positions
+        individually.
+    c-single:
+      action: accept
+      reason: The ratio determines the odd count, then the log correction gives the
+        necessary charge. Both exceed even the four-cell depth-six allowance.
+    c-local:
+      action: accept
+      reason: There was no global drift test at the root of the search. Take successive
+        prefixes with nonpositive weight until fewer than 128 terms remain.
+    c-small:
+      action: accept
+      reason: Apply the prefix estimate and the outward bound on d.
+    c-det:
+      action: accept
+      reason: The bound 0.541 on the global mean makes aQ−bP positive, and the 0.505
+        condition makes it less than two. Now ak−bh=1. The upper endpoint for j follows
+        by substitution.
+    c-long:
+      action: accept
+      reason: Cover the remainder once when the full-lap average is at most 0.505.
+        For a shorter high-average lap the remaining j blocks of b have a strict correction
+        deficit.
+    c-wrap:
+      action: accept
+      reason: Enumerating the prior heavy candidates independently reproduces the
+        determinant progressions. The last case with only one residual unit is removed
+        by refinement.
+    c-rule:
+      action: accept
+      reason: Pad with further positive corrections if needed. Concatenate A and B
+        blocks. An extra odd step contributes at least a factor 3 exp(−D).
+    c-forced:
+      action: accept
+      reason: The ratios on each shift orbit multiply to one. The count changes by
+        at most one between adjacent starting dates on the full cycle.
+    c-family:
+      action: accept
+      reason: Two integer floor sums agree on 6064688386761861 pairs including the
+        origin. Equal lengths force equal odd counts since the gap range is shorter
+        than ln3. The determinant is one. The remaining losses all exceed ε/(1−ε).
+    c-space:
+      action: accept
+      reason: For a separation la the lower loss is l times the short loss, or the
+        gain is at least ln3−ld, still above the short loss. Average blocks over their
+        starting dates.
+    c-compare:
+      action: accept
+      reason: Exact agreement on every affine segment using two series and two floor
+        methods. The number of additional exclusions through 10^14 already equals
+        the number through 10^29.
+    c-first:
+      action: accept
+      reason: Enumerate by the determinant with the first candidate and check counts
+        on each side of the change. The new tests are nested inside each reference.
+    c-row12:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row13:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row14:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row15:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row16:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row17:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row18:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row19:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row20:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row21:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row22:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row23:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row24:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row25:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row26:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row27:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row28:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-row29:
+      action: accept
+      reason: Use the two fixed endpoints, count between the outward brackets and
+        match the frozen columns. Both intervals include their last integer.
+    c-word:
+      action: accept
+      reason: The moving count has mean within one of q and successive values change
+        by at most one.
+    c-threshold:
+      action: accept
+      reason: The upper cap controls every one-lap correction. A count error changes
+        the leading factor by at least three.
+    c-minimum:
+      action: accept
+      reason: The two coprime phase grids give a sum bound after a one-sided translation.
+        The direct bounds were 1.924928651 and 1.921722841. Both arithmetic paths
+        agree.
+    c-coded:
+      action: accept
+      reason: Fix prescribed patterns on block prefixes and distribute suffix weights
+        independently with bounded discrepancy. Bounded differences and a union bound
+        control all shifts. The sum over shift distances is 2Q(P−Q).
+    c-rational:
+      action: accept
+      reason: A cyclic numerator gives exact closure. A swap in a free suffix changes
+        it by a unit modulo the denominator before reduction. One variant has large
+        reduced denominator. Bounded discrepancy controls the height ratio, and the
+        minimum tends to infinity.
+    c-moduli:
+      action: accept
+      reason: Use consecutive mediants at switches and bounded coefficients chosen
+        modulo a common multiple of the relevant prime predecessor orders. The determinant
+        fixes the residues. Lift finite words by the Chinese remainder theorem.
+    c-negative:
+      action: accept
+      reason: The two block lengths are fixed, their upper correction thresholds positive,
+        and each summand tends uniformly to zero as the minimum grows. Apply the concatenation
+        proof.
+    c-archiveexamples:
+      action: accept
+      reason: The positive mark threshold is fixed while the full-lap correction tends
+        to zero. This implication uses the earlier examples only as stated in the
+        control report.
+    c-moments:
+      action: accept
+      reason: Separation in a q-block bounds the number above one free term via the
+        gap moment. Use convexity across blocks and a vanishing tail on the denominator
+        sequence.
+    c-growth:
+      action: accept
+      reason: Balance N/q against q^(2·19/39+ε). The attribution to an additional
+        preprint in the archive remains unaudited.
+    c-crest:
+      action: accept
+      reason: Follow successive halvings until a failed drop. Injectivity on the periodic
+        set gives at most one start for each exceptional endpoint and elapsed time.
+        The onset is ineffective.
+    c-combined:
+      action: accept
+      reason: The periodic count implies a finite s moment for any s>0.93638 below
+        one. Use the same block balance with 2s/(1+3s) below 0.49166 for s sufficiently
+        close to 0.93638.
+  connection_review:
+    c-5a40866bbb77f3289b36224b2b0b0651:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The logical scope is limited to the exact linear premises supplied to
+        this solver.
+    c-c6d23b98da847a2eb457b50cae7d6049:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The logical scope is limited to the exact linear premises supplied to
+        this solver.
+    c-7fc749261a3a3e481e2b94d9b3f331be:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The logical scope is limited to the exact linear premises supplied to
+        this solver.
+    c-889c067e85f37a2fef6c7d5acace2420:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The logical scope is limited to the exact linear premises supplied to
+        this solver.
+    c-98ca33eac6847e799adce454ef1e37b7:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: The logical scope is limited to the exact linear premises supplied to
+        this solver.
+    c-design:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-limits:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-suffix:
+      considered_claim_ids:
+      - C-17a094be4d7557cb9681196a1ee26906
+      - C-2677ea299e5f5ed588cea6c324bb1b76
+      outcome: linked
+      reason: Use the forward minimum charge. The original shared calculation.
+    c-cells:
+      considered_claim_ids:
+      - c-suffix
+      - c-98ca33eac6847e799adce454ef1e37b7
+      outcome: linked
+      reason: Use at most one start per key. Three-cell linear control.
+    c-pilot:
+      considered_claim_ids:
+      - c-suffix
+      - C-9dd692a73e91594e98bba826668ba88d
+      outcome: linked
+      reason: Use a best feasible continuation. Earlier two-stretch obstruction.
+    c-six:
+      considered_claim_ids:
+      - c-cells
+      - c-c6d23b98da847a2eb457b50cae7d6049
+      outcome: linked
+      reason: Apply internal deductions at each subdivision. Two-cell counterexample
+        in the scalar relaxation.
+    c-refine:
+      considered_claim_ids:
+      - c-cells
+      - c-six
+      - c-limits
+      outcome: linked
+      reason: Each refined cell retains both endpoint bounds. Same keys with shallower
+        residue information. Memory controls for the deeper run.
+    c-companions:
+      considered_claim_ids:
+      - c-cells
+      outcome: linked
+      reason: These four estimates use the same subdivision proof.
+    c-checks:
+      considered_claim_ids:
+      - c-refine
+      - c-six
+      outcome: linked
+      reason: The high-depth run uses the same scoring rule. The lower-depth control.
+    c-affine:
+      considered_claim_ids:
+      - c-refine
+      - C-a910eb7d2e245066a8b474c4bb53e485
+      outcome: linked
+      reason: The new charge covers all distinct eligible starts. Apply the finite
+        increment inequality with H=96.
+    c-single:
+      considered_claim_ids:
+      - c-six
+      - C-a910eb7d2e245066a8b474c4bb53e485
+      - C-9dd692a73e91594e98bba826668ba88d
+      - c-5a40866bbb77f3289b36224b2b0b0651
+      outcome: linked
+      reason: Apply the four-cell bound. Pay the terminal cost of 95 steps. Previous
+        rule only prohibited a disjoint pair. Eight-cell scalar check.
+    c-local:
+      considered_claim_ids:
+      - C-64659683fd0f5291a4d4e801950f0920
+      outcome: linked
+      reason: The previous claim records the mean consequence of the same search.
+    c-small:
+      considered_claim_ids:
+      - c-local
+      outcome: linked
+      reason: Use the prefix bound without a lap restriction.
+    c-det:
+      considered_claim_ids:
+      - c-local
+      outcome: linked
+      reason: Apply over arbitrarily many laps.
+    c-long:
+      considered_claim_ids:
+      - c-affine
+      - c-det
+      - c-small
+      outcome: linked
+      reason: Control one-lap remainders. Identify the exceptional shorter periods.
+        Control the residual blocks.
+    c-wrap:
+      considered_claim_ids:
+      - c-long
+      - c-small
+      - c-889c067e85f37a2fef6c7d5acace2420
+      - c-single
+      outcome: linked
+      reason: Apply the long block. Append one or two short blocks. Linear check on
+        two residual losses. One-lap versions.
+    c-rule:
+      considered_claim_ids:
+      - c-small
+      - c-long
+      outcome: linked
+      reason: Short-block bound. Long-block bound.
+    c-forced:
+      considered_claim_ids:
+      - c-rule
+      outcome: linked
+      reason: Strict dichotomy at all dates.
+    c-family:
+      considered_claim_ids:
+      - c-rule
+      - c-wrap
+      outcome: linked
+      reason: Apply the log loss and expansion bounds. Includes both original lags.
+    c-space:
+      considered_claim_ids:
+      - c-small
+      outcome: linked
+      reason: Repeat the short estimate.
+    c-compare:
+      considered_claim_ids:
+      - c-affine
+      - c-companions
+      - C-6c0d8dfd862c59e4b32c7dc8b87bdcc4
+      - C-64659683fd0f5291a4d4e801950f0920
+      - C-9d23c605ae1f50b9a7aa6b5453f6d3d5
+      - C-e9c75fb74a8c5efeb5c929ba234f28d4
+      - C-1e0e30f54df6581f9a57b48c5ecd0277
+      outcome: linked
+      reason: Add the refined row. Add the other four rows. Preserve the previous
+        project and reference columns. Original slope. Keep the old rows. Keep the
+        G2 ceiling. Common Q floor.
+    c-first:
+      considered_claim_ids:
+      - c-compare
+      - C-6191eda7e3c35f109eafd6bbe25b040e
+      - C-d3de31b2ca1d51338af1fd892114275f
+      outcome: linked
+      reason: Use the same individual comparison. Before updating the charges there
+        were 531 earlier ties. Both members of the old pair now fail individually.
+    c-row12:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row13:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row14:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row15:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row16:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row17:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row18:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row19:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row20:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row21:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row22:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row23:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row24:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row25:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row26:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row27:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row28:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-row29:
+      considered_claim_ids:
+      - c-compare
+      outcome: linked
+      reason: Common slopes, cap and period clock.
+    c-word:
+      considered_claim_ids:
+      - C-9d58b9f82dc3517db13e8db85e231ce9
+      - c-forced
+      outcome: linked
+      reason: This does not force the endpoint ratio. Integer cycles have the stronger
+        adjacent-count property.
+    c-threshold:
+      considered_claim_ids:
+      - C-c199d25c59525ca8b6cf61fef5608fa5
+      - c-7fc749261a3a3e481e2b94d9b3f331be
+      outcome: linked
+      reason: Earlier necessary count. Linear relaxation alone leaves E undetermined.
+    c-minimum:
+      considered_claim_ids:
+      - c-threshold
+      outcome: linked
+      reason: Use the equivalent correction threshold.
+    c-coded:
+      considered_claim_ids:
+      - c-word
+      outcome: linked
+      reason: Many occurrences, beyond the compulsory one.
+    c-rational:
+      considered_claim_ids:
+      - c-coded
+      - c-minimum
+      - C-9d58b9f82dc3517db13e8db85e231ce9
+      outcome: linked
+      reason: Use the fixed discrepancy and margin on every shift. Growing minimum
+        precludes a mark. Supplies a counterexample to forcing the ratio in this relaxation.
+    c-moduli:
+      considered_claim_ids:
+      - c-rational
+      outcome: linked
+      reason: Specialize the family to this subsequence.
+    c-negative:
+      considered_claim_ids:
+      - c-moduli
+      - c-rule
+      outcome: linked
+      reason: Use the fixed-modulus family. The same proof uses just the two block
+        inequalities.
+    c-archiveexamples:
+      considered_claim_ids:
+      - c-threshold
+      outcome: linked
+      reason: Use E≤Δ.
+    c-moments:
+      considered_claim_ids:
+      - C-1716c38f1d925675b848b9406faae636
+      outcome: linked
+      reason: Separate recent bound on the odd clock for certain interval lengths.
+    c-growth:
+      considered_claim_ids:
+      - c-moments
+      outcome: linked
+      reason: Use both block bounds.
+    c-crest:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-combined:
+      considered_claim_ids:
+      - c-crest
+      - c-growth
+      outcome: linked
+      reason: Improved summability. Apply the same balancing argument at the smaller
+        moment.
+  follow_up_gaps: []
+edition: 1

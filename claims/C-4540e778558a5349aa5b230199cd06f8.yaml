@@ -1,0 +1,52 @@
+id: C-4540e778558a5349aa5b230199cd06f8
+statement: At F the five updated rows eliminate 2621 extra odd counts Q through 10^14
+  relative to the preceding G2 table. Through 10^29 the gains stay at 2621. Each frozen
+  reference loses in 17 of 18 cumulative endpoints and 17 of 18 open-left bands. The
+  prior joint optimum applies only to its older constraints.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cd09c4c85b5e5c5bbdc6c1270ff5d160
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+    observed: {}
+  outcome:
+    name: Individual filter at the original floor
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F the five updated rows eliminate 2621 extra odd counts Q through 10^14
+        relative to the preceding G2 table. Through 10^29 the gains stay at 2621.
+        Each frozen reference loses in 17 of 18 cumulative endpoints and 17 of 18
+        open-left bands. The prior joint optimum applies only to its older constraints.
+  provenance:
+    evidence_ids:
+    - E-cd09c4c85b5e5c5bbdc6c1270ff5d160
+    source_ids:
+    - S-c21dcea2f4b258d5b5439630de07460a
+    - S-1c6e9ebe81e754a4aabe61ba6ff0bb26
+    derivation:
+      kind: calculated
+      method: Individual filter at the original floor
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

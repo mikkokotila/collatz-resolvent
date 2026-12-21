@@ -1,0 +1,52 @@
+id: C-4cd07ff1b64059c4940250fa3501bd58
+statement: At F, individually admissible Q in order of frozen paper, companion program,
+  prior G2, depth six, and final filter at 10^13, from 1 through 10000000000000 the
+  counts are 5444, 5444, 5173, 5069, 5068. In the open-left decade band from 1000000000001
+  through 10000000000000 the counts are 5395, 5395, 5124, 5020, 5019.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0b2aa18e33e75c34afceb4719270fa44
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+    observed: {}
+  outcome:
+    name: Odd period counts at 10^13
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F, individually admissible Q in order of frozen paper, companion program,
+        prior G2, depth six, and final filter at 10^13, from 1 through 10000000000000
+        the counts are 5444, 5444, 5173, 5069, 5068. In the open-left decade band
+        from 1000000000001 through 10000000000000 the counts are 5395, 5395, 5124,
+        5020, 5019.
+  provenance:
+    evidence_ids:
+    - E-0b2aa18e33e75c34afceb4719270fa44
+    source_ids:
+    - S-c21dcea2f4b258d5b5439630de07460a
+    derivation:
+      kind: calculated
+      method: Odd period counts at 10^13
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

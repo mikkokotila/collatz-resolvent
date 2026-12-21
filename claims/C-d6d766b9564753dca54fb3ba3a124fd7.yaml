@@ -1,0 +1,44 @@
+id: C-d6d766b9564753dca54fb3ba3a124fd7
+statement: For a fixed key, sum upper scores over a subdivision and deduct each internal
+  point score once. This covers the charge and each outer endpoint score separately.
+  A refined or unrefined whole cell total can be chosen before outer deductions.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e331441a3a015a76ba58420494d6b460
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+    observed: {}
+  outcome:
+    name: Nested subtractions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a fixed key, sum upper scores over a subdivision and deduct each internal
+        point score once. This covers the charge and each outer endpoint score separately.
+        A refined or unrefined whole cell total can be chosen before outer deductions.
+  provenance:
+    evidence_ids:
+    - E-e331441a3a015a76ba58420494d6b460
+    source_ids:
+    - S-1c6e9ebe81e754a4aabe61ba6ff0bb26
+    - S-52e9f10f45855a25b6057abf538b1327
+    derivation:
+      kind: calculated
+      method: Nested subtractions
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

@@ -1,0 +1,57 @@
+id: C-cb930005f7455c50b35716c80194280c
+statement: At F, individually admissible Q in order of frozen paper, companion program,
+  prior G2, depth six, and final filter at 10^29, from 1 through 100000000000000000000000000000
+  the counts are 3438606028559467662597940961, 3438606028546185838036870493, 2151327638426697937712913904,
+  2151327638426697937712911284, 2151327638426697937712911283. In the open-left decade
+  band from 10000000000000000000000000001 through 100000000000000000000000000000 the
+  counts are 3094745430526667785572398715, 3094745430526667785572398715, 1936194891416620568857621617,
+  1936194891416620568857621617, 1936194891416620568857621617.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2e46a6a464b155e0b1f68b1618b6c106
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+    observed: {}
+  outcome:
+    name: Odd period counts at 10^29
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F, individually admissible Q in order of frozen paper, companion program,
+        prior G2, depth six, and final filter at 10^29, from 1 through 100000000000000000000000000000
+        the counts are 3438606028559467662597940961, 3438606028546185838036870493,
+        2151327638426697937712913904, 2151327638426697937712911284, 2151327638426697937712911283.
+        In the open-left decade band from 10000000000000000000000000001 through 100000000000000000000000000000
+        the counts are 3094745430526667785572398715, 3094745430526667785572398715,
+        1936194891416620568857621617, 1936194891416620568857621617, 1936194891416620568857621617.
+  provenance:
+    evidence_ids:
+    - E-2e46a6a464b155e0b1f68b1618b6c106
+    source_ids:
+    - S-c21dcea2f4b258d5b5439630de07460a
+    derivation:
+      kind: calculated
+      method: Odd period counts at 10^29
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Keep Q>137500000000, 0<Δ<14911867/10^9, 0.541 prefix and 25 old rows. Add
+        the refined 0.505 row and four depth-six companion rows. Compare individual
+        necessary tests only.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

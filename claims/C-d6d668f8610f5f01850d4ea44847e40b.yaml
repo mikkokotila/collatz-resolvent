@@ -1,0 +1,46 @@
+id: C-d6d668f8610f5f01850d4ea44847e40b
+statement: For b=72057431991, a=114208327604, d=a ln2−b ln3, every b successive odd
+  departures at F satisfy E(b)<d−79175/10^18.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ba1a1822342857e28b566f81b7c2ef14
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+    observed: {}
+  outcome:
+    name: Short block drift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For b=72057431991, a=114208327604, d=a ln2−b ln3, every b successive odd
+        departures at F satisfy E(b)<d−79175/10^18.
+  provenance:
+    evidence_ids:
+    - E-ba1a1822342857e28b566f81b7c2ef14
+    source_ids:
+    - S-abf183df17875c8d8894512cafecfbe3
+    - S-a57d097e90935540ba2043a679456cae
+    derivation:
+      kind: calculated
+      method: Short block drift
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

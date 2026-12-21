@@ -1,0 +1,48 @@
+id: C-8616db9cc86a5153a372515ded7dac20
+statement: Write h=3644226622737 and k=2299251005042. At F if Q<k and MΔ>0.505Q then
+  (P,Q)=(h−ja,k−jb) with 1≤j≤10, a=114208327604 and b=72057431991. No total gap or
+  earlier period cutoff is needed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b3589e4b16335228a5f9ebadc5986d07
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+    observed: {}
+  outcome:
+    name: Only one possible determinant
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Write h=3644226622737 and k=2299251005042. At F if Q<k and MΔ>0.505Q then
+        (P,Q)=(h−ja,k−jb) with 1≤j≤10, a=114208327604 and b=72057431991. No total
+        gap or earlier period cutoff is needed.
+  provenance:
+    evidence_ids:
+    - E-b3589e4b16335228a5f9ebadc5986d07
+    source_ids:
+    - S-abf183df17875c8d8894512cafecfbe3
+    - S-a57d097e90935540ba2043a679456cae
+    derivation:
+      kind: calculated
+      method: Only one possible determinant
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

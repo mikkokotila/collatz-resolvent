@@ -1,0 +1,51 @@
+id: C-c7fc2dc702145cc3bb1e190d97680823
+statement: At F for every generated length p the ratio T^p(x)/x is below exp(−(34203A+79175B)/10^18)
+  when its odd count is at most q, and above 2.99 otherwise. This also applies across
+  laps.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-639339d153245231999ac18265f61587
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+      - Set (h,k)=(3644226622737,2299251005042), (a,b)=(114208327604,72057431991).
+        A,B are nonnegative integers. p=Ah+Ba, q=Ak+Bb, D=p ln2−q ln3, 0<D≤1/300.
+    observed: {}
+  outcome:
+    name: A family of forced alternatives
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F for every generated length p the ratio T^p(x)/x is below exp(−(34203A+79175B)/10^18)
+        when its odd count is at most q, and above 2.99 otherwise. This also applies
+        across laps.
+  provenance:
+    evidence_ids:
+    - E-639339d153245231999ac18265f61587
+    source_ids:
+    - S-abf183df17875c8d8894512cafecfbe3
+    derivation:
+      kind: calculated
+      method: A family of forced alternatives
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+      - Use the archived 0.541 prefix search at F with H=128 and all 512 parts as
+        a premise.
+      - Set (h,k)=(3644226622737,2299251005042), (a,b)=(114208327604,72057431991).
+        A,B are nonnegative integers. p=Ah+Ba, q=Ak+Bb, D=p ln2−q ln3, 0<D≤1/300.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1

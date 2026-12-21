@@ -1,0 +1,45 @@
+id: C-b46a55a0cc7558fe9cc6793e6aa4eca2
+statement: At F and slope 0.505 the D=6, J=64, H=96, e=1, U=1000 bounds are 34546442067.059,
+  33764614892.182 and 33319160775.532 at two, four and eight cells. Four cells already
+  suffice for each original one-lap obstruction.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3f7d722d2edf5986a28065bd11bab7a5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary nontrivial positive Collatz cycles. Shortcut steps halve even x or
+        take (3x+1)/2 on odd x. P counts all steps in the least cycle and Q counts
+        odd departures. No width bound. F=2075 times 2^60. Δ=P ln2−Q ln3. A stretch
+        excludes its final state from the departures.
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+    observed: {}
+  outcome:
+    name: Depth six transition
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At F and slope 0.505 the D=6, J=64, H=96, e=1, U=1000 bounds are 34546442067.059,
+        33764614892.182 and 33319160775.532 at two, four and eight cells. Four cells
+        already suffice for each original one-lap obstruction.
+  provenance:
+    evidence_ids:
+    - E-3f7d722d2edf5986a28065bd11bab7a5
+    source_ids:
+    - S-0cf5267226f55983901e51b70b33d575
+    - S-52e9f10f45855a25b6057abf538b1327
+    - S-a57d097e90935540ba2043a679456cae
+    derivation:
+      kind: calculated
+      method: Depth six transition
+      inputs:
+      - Assume convergence below F. E(l) is the sum of ln(1+1/(3x)) over l consecutive
+        odd departures. M=3F.
+edition:
+  submission_id: RUN-42f88e9c88490933fc346d7c76c0eb46
+  number: 1
