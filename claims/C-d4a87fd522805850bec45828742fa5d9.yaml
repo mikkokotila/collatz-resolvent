@@ -1,0 +1,42 @@
+id: C-d4a87fd522805850bec45828742fa5d9
+statement: At p=4 exactly 46 of the surviving bases permit a smaller visitor on n≡0
+  mod 81. Their shared suffix type z=4n−1 can be reached in four odd inputs from 64n/81−1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c3a75405775a55678590a4b99415a050
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. The original endpoint is
+        step 20 with s odd inputs. On the 15870 surviving binary residues n=b+2^20
+        k, test up to p additional odd inputs on the smaller path, 1≤p≤12.
+      - This family has a different congruence from n≡1 modulo powers of three.
+    observed: {}
+  outcome:
+    name: Visitors at high divisibility of n
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At p=4 exactly 46 of the surviving bases permit a smaller visitor on n≡0
+        mod 81. Their shared suffix type z=4n−1 can be reached in four odd inputs
+        from 64n/81−1.
+  provenance:
+    evidence_ids:
+    - E-c3a75405775a55678590a4b99415a050
+    source_ids:
+    - S-72b22177802b500db2d3306414471fef
+    - S-cfc24f57c3725279bc44b55bd360c6af
+    derivation:
+      kind: calculated
+      method: Visitors at high divisibility of n
+      inputs:
+      - This family has a different congruence from n≡1 modulo powers of three.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

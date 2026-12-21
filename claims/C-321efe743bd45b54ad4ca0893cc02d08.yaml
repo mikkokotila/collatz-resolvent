@@ -1,0 +1,45 @@
+id: C-321efe743bd45b54ad4ca0893cc02d08
+statement: For each n on each of the 15870 branches, a smaller positive start reaching
+  T^i(n), 0≤i≤20, must use more than s_i(n)+v₃(n−1) odd inputs, where s_i counts the
+  original odd inputs through i.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3047449517035585a5da7758b29e44b5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - No bound on visitor length. This is a proposed proof with finite arithmetic,
+        not a Lean theorem.
+    observed: {}
+  outcome:
+    name: Unbounded visitor requirement
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each n on each of the 15870 branches, a smaller positive start reaching
+        T^i(n), 0≤i≤20, must use more than s_i(n)+v₃(n−1) odd inputs, where s_i counts
+        the original odd inputs through i.
+  provenance:
+    evidence_ids:
+    - E-3047449517035585a5da7758b29e44b5
+    source_ids:
+    - S-4a4259105c285272b967b6b945720b18
+    - S-754313c2d75f5a3f944d4036c2f30232
+    derivation:
+      kind: calculated
+      method: Unbounded visitor requirement
+      inputs:
+      - No bound on visitor length. This is a proposed proof with finite arithmetic,
+        not a Lean theorem.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

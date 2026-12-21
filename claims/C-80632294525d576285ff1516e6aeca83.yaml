@@ -1,0 +1,40 @@
+id: C-80632294525d576285ff1516e6aeca83
+statement: Using only an odd predecessor of a forward endpoint at steps 1 through
+  20 eliminates 4843 binary classes. It recognizes 155 but misses 63.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8717a5e182375126a5dbf1583b709890
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - One odd predecessor of the endpoint, then the original continuation.
+    observed: {}
+  outcome:
+    name: One odd predecessor
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Using only an odd predecessor of a forward endpoint at steps 1 through
+        20 eliminates 4843 binary classes. It recognizes 155 but misses 63.
+  provenance:
+    evidence_ids:
+    - E-8717a5e182375126a5dbf1583b709890
+    source_ids:
+    - S-c3b315a5c1f05e1385d7374c71fa470f
+    derivation:
+      kind: calculated
+      method: One odd predecessor
+      inputs:
+      - One odd predecessor of the endpoint, then the original continuation.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

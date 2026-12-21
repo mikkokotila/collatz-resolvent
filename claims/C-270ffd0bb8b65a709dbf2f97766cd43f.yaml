@@ -1,0 +1,43 @@
+id: C-270ffd0bb8b65a709dbf2f97766cd43f
+statement: For any property P of positive starts shared across a common future and
+  false at one, absence of P is equivalent to its absence among starts above one surviving
+  descent to step d and having no smaller visitor at that endpoint.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f9ef1e090f8f5b38aec27b47706c6645
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - P is stated on natural numbers in the formal file. The positive restriction
+        extends by taking P false at zero.
+    observed: {}
+  outcome:
+    name: Formal reduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any property P of positive starts shared across a common future and
+        false at one, absence of P is equivalent to its absence among starts above
+        one surviving descent to step d and having no smaller visitor at that endpoint.
+  provenance:
+    evidence_ids:
+    - E-f9ef1e090f8f5b38aec27b47706c6645
+    source_ids:
+    - S-9293c86a4fdf5cae8689067f4c31824c
+    - S-754313c2d75f5a3f944d4036c2f30232
+    derivation:
+      kind: calculated
+      method: Formal reduction
+      inputs:
+      - P is stated on natural numbers in the formal file. The positive restriction
+        extends by taking P false at zero.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

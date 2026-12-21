@@ -1,0 +1,39 @@
+id: C-80824c662f0558adbd2e37facc34eb4d
+statement: For p≥1 the library bounds the number of starts above one without descent
+  by ordinary step 164p in any block of 2^(82p) consecutive naturals by 2^(82p)/10^p.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2be5dc3d07aa5238abc363f4d06a0e20
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - The million-digit case is symbolic. No timing replication.
+    observed: {}
+  outcome:
+    name: Symbolic bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For p≥1 the library bounds the number of starts above one without descent
+        by ordinary step 164p in any block of 2^(82p) consecutive naturals by 2^(82p)/10^p.
+  provenance:
+    evidence_ids:
+    - E-2be5dc3d07aa5238abc363f4d06a0e20
+    source_ids:
+    - S-ff4b615c49d45022b45059ed16179be4
+    - S-e88ce51b210b5f3a88cfe8f1b4d5a719
+    derivation:
+      kind: calculated
+      method: Symbolic bound
+      inputs:
+      - The million-digit case is symbolic. No timing replication.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

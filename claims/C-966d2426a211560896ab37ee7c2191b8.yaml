@@ -1,0 +1,46 @@
+id: C-966d2426a211560896ab37ee7c2191b8
+statement: The p=12 threshold leaves 4158718799 of 557256278016 combined residues.
+  This removes about 71.3650 percent of the original unresolved set, leaving about
+  0.746285 percent of all starts as possible least sources under this test.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4a5da9005e905375a970bda6005e09ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. The original endpoint is
+        step 20 with s odd inputs. On the 15870 surviving binary residues n=b+2^20
+        k, test up to p additional odd inputs on the smaller path, 1≤p≤12.
+      - Residue count only. No probability of convergence and no fraction of periods
+        excluded.
+    observed: {}
+  outcome:
+    name: Population comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The p=12 threshold leaves 4158718799 of 557256278016 combined residues.
+        This removes about 71.3650 percent of the original unresolved set, leaving
+        about 0.746285 percent of all starts as possible least sources under this
+        test.
+  provenance:
+    evidence_ids:
+    - E-4a5da9005e905375a970bda6005e09ed
+    source_ids:
+    - S-72b22177802b500db2d3306414471fef
+    - S-754313c2d75f5a3f944d4036c2f30232
+    derivation:
+      kind: calculated
+      method: Population comparison
+      inputs:
+      - Residue count only. No probability of convergence and no fraction of periods
+        excluded.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

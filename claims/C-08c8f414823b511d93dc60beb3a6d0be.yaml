@@ -1,0 +1,45 @@
+id: C-08c8f414823b511d93dc60beb3a6d0be
+statement: A fixed word with h steps and t odd inputs reaching T^20(n) gives visitor
+  increment 2^h 3^(s−t). A positive smaller visitor uniform for all k requires t≤s
+  and increment ≤2^20, hence h≤20. Together with a legal strict representative these
+  conditions suffice.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ea3c34ce9ddb5db3abb74d363bc567c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - Same visiting word for the entire progression.
+    observed: {}
+  outcome:
+    name: All fixed visiting words
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A fixed word with h steps and t odd inputs reaching T^20(n) gives visitor
+        increment 2^h 3^(s−t). A positive smaller visitor uniform for all k requires
+        t≤s and increment ≤2^20, hence h≤20. Together with a legal strict representative
+        these conditions suffice.
+  provenance:
+    evidence_ids:
+    - E-ea3c34ce9ddb5db3abb74d363bc567c5
+    source_ids:
+    - S-c3b315a5c1f05e1385d7374c71fa470f
+    - S-ec2b21bc73715fcea56c68bf890afe78
+    derivation:
+      kind: calculated
+      method: All fixed visiting words
+      inputs:
+      - Same visiting word for the entire progression.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

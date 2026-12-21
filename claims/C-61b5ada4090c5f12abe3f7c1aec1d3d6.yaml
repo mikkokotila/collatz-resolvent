@@ -1,0 +1,43 @@
+id: C-61b5ada4090c5f12abe3f7c1aec1d3d6
+statement: On these survivors any path to the endpoint with s+q odd inputs, q≥1, has
+  a suffix starting at its last s odd inputs of length 20+e with e≥0. Its first state
+  is z=2^e n+c, with positive odd z*=2^e+c≤2^e(1+F).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f7d82697a584554c9591852a9c96f331
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - The cut is just before the first of the final s odd inputs.
+    observed: {}
+  outcome:
+    name: Cut at the final s odds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On these survivors any path to the endpoint with s+q odd inputs, q≥1,
+        has a suffix starting at its last s odd inputs of length 20+e with e≥0. Its
+        first state is z=2^e n+c, with positive odd z*=2^e+c≤2^e(1+F).
+  provenance:
+    evidence_ids:
+    - E-f7d82697a584554c9591852a9c96f331
+    source_ids:
+    - S-4a4259105c285272b967b6b945720b18
+    - S-cfc24f57c3725279bc44b55bd360c6af
+    derivation:
+      kind: calculated
+      method: Cut at the final s odds
+      inputs:
+      - The cut is just before the first of the final s odd inputs.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

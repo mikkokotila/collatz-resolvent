@@ -1,0 +1,44 @@
+id: C-5e1ba890abcb5525ac4c5afae72a4007
+statement: For positive m<b with T^h(m)=T^d(b) and equal endpoint increments at starting
+  increments 2^h r≤2^d t, the same visitor works at every lift m+2^h r k to b+2^d
+  t k.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-76f35d98acad522ea83830f033b19c46
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - Integer k,r,t≥0. The comparison of endpoint increments uses the actual parity
+        slopes.
+    observed: {}
+  outcome:
+    name: Formal visitor certificate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For positive m<b with T^h(m)=T^d(b) and equal endpoint increments at starting
+        increments 2^h r≤2^d t, the same visitor works at every lift m+2^h r k to
+        b+2^d t k.
+  provenance:
+    evidence_ids:
+    - E-76f35d98acad522ea83830f033b19c46
+    source_ids:
+    - S-9293c86a4fdf5cae8689067f4c31824c
+    - S-ff4b615c49d45022b45059ed16179be4
+    - S-559a9ed898fc5c0a8757302d9a5baa85
+    derivation:
+      kind: calculated
+      method: Formal visitor certificate
+      inputs:
+      - Integer k,r,t≥0. The comparison of endpoint increments uses the actual parity
+        slopes.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

@@ -1,0 +1,40 @@
+id: C-b40d17b712b255fba3e047b11f66221f
+statement: For 1≤m*≤4, u≥1, e≥0 with q≥1 odd inputs and 2^(u+e)<3^q, the only odd
+  T^u(m*) is 5, with m*=3 and e=0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8874768c64f05dfa831878c71da9ef72
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction. Fix n=b+2^20 k, k≥0, 2≤b≤2^20+1,
+        in the 27328 surviving binary classes. Write s for the odd input count through
+        20 steps.
+      - T is the shortcut map. No numerical floor needed.
+    observed: {}
+  outcome:
+    name: Six small visits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 1≤m*≤4, u≥1, e≥0 with q≥1 odd inputs and 2^(u+e)<3^q, the only odd
+        T^u(m*) is 5, with m*=3 and e=0.
+  provenance:
+    evidence_ids:
+    - E-8874768c64f05dfa831878c71da9ef72
+    source_ids:
+    - S-4a4259105c285272b967b6b945720b18
+    derivation:
+      kind: calculated
+      method: Six small visits
+      inputs:
+      - T is the shortcut map. No numerical floor needed.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1

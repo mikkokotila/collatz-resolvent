@@ -1,0 +1,39 @@
+id: C-f45840c78d4350ba90441a5e0cbb3c6c
+statement: The set of starts never falling below themselves has natural density zero.
+  This statement alone allows an exceptional minimum.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d4ce1df10cb5530f87a47b66b99133ea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive ordinary Collatz. T halves even inputs and sends odd x to (3x+1)/2.
+        A visitor m is a smaller positive start reaching the same T endpoint at any
+        time. No verification floor or width restriction.
+      - Natural density over positive starts.
+    observed: {}
+  outcome:
+    name: Density consequence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The set of starts never falling below themselves has natural density zero.
+        This statement alone allows an exceptional minimum.
+  provenance:
+    evidence_ids:
+    - E-d4ce1df10cb5530f87a47b66b99133ea
+    source_ids:
+    - S-ff4b615c49d45022b45059ed16179be4
+    - S-e88ce51b210b5f3a88cfe8f1b4d5a719
+    derivation:
+      kind: calculated
+      method: Density consequence
+      inputs:
+      - Natural density over positive starts.
+edition:
+  submission_id: RUN-e3455f61556cfecfda7d3c0346d9b943
+  number: 1
