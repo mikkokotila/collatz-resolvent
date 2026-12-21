@@ -1,0 +1,42 @@
+id: C-43475099303c58719342023816e3a328
+statement: All 10 supplied depth rows with seven columns and 90 height rows match.
+  All 647 remaining starts below the floor reach one, with latest first drop 135 at
+  35655. The 32-step explicit count is 26809795 of 50164736 children.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-210a192cefc7576ca09e584fedaef42a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Supplied FrontierStudy.zip with 23 and 9 starting pages. Shortcut depth 23
+        through 1024. Later dates use a growth test with floor 100000.
+    observed: {}
+  outcome:
+    name: Independent study counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 10 supplied depth rows with seven columns and 90 height rows match.
+        All 647 remaining starts below the floor reach one, with latest first drop
+        135 at 35655. The 32-step explicit count is 26809795 of 50164736 children.
+  provenance:
+    evidence_ids:
+    - E-210a192cefc7576ca09e584fedaef42a
+    source_ids:
+    - S-3cfd2156940c5053bc3f8ad0d0bb1712
+    derivation:
+      kind: calculated
+      method: Independent study counts
+      inputs:
+      - Supplied FrontierStudy.zip with 23 and 9 starting pages. Shortcut depth 23
+        through 1024. Later dates use a growth test with floor 100000.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

@@ -1,0 +1,46 @@
+id: C-4141ab5070a755f3948aea24887ea2d8
+statement: If the closing edge at e is not strict, a winning first arrival from u≠a
+  at a later c has price multiplied by E/Π_c at most A. Thus the original correction
+  covers the positive source gap plus rival correction and remaining price increase.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0d7e95ac734b5a39b171acbb6169065e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - A positive cycle with shortcut period P and Q odd inputs. Write a for its
+        least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+    observed: {}
+  outcome:
+    name: Cost of moving a strict edge
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If the closing edge at e is not strict, a winning first arrival from u≠a
+        at a later c has price multiplied by E/Π_c at most A. Thus the original correction
+        covers the positive source gap plus rival correction and remaining price increase.
+  provenance:
+    evidence_ids:
+    - E-0d7e95ac734b5a39b171acbb6169065e
+    source_ids:
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Cost of moving a strict edge
+      inputs:
+      - A positive cycle with shortcut period P and Q odd inputs. Write a for its
+        least basin source, e for the first cycle entry from a, E=2^P/3^Q. A path
+        from u has price y/gain = u+F. A strict edge has greater G at its target than
+        the gain propagated across the edge.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

@@ -1,0 +1,42 @@
+id: C-d390b31f04dc5beb94b415c2fc490f45
+statement: At (32,20,12433583) the clustered width is 4096 with a single cut at date
+  22, from source 2246481.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7c2fa1bb07a25391b32a0dd6ce6b404f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
+        that denominator.
+    observed: {}
+  outcome:
+    name: Another wide rational control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At (32,20,12433583) the clustered width is 4096 with a single cut at date
+        22, from source 2246481.
+  provenance:
+    evidence_ids:
+    - E-7c2fa1bb07a25391b32a0dd6ce6b404f
+    source_ids:
+    - S-fa0ec98ec1fc57ddb6792c70de8ddc0f
+    derivation:
+      kind: calculated
+      method: Another wide rational control
+      inputs:
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
+        that denominator.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

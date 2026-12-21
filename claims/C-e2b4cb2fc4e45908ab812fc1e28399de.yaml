@@ -1,0 +1,41 @@
+id: C-e2b4cb2fc4e45908ab812fc1e28399de
+statement: A one-cut cycle with a low numerator represents the trivial rational orbit.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-12628e725a3a50778c425f32e415ac6d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
+        that denominator.
+    observed: {}
+  outcome:
+    name: A low single-cut case
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A one-cut cycle with a low numerator represents the trivial rational orbit.
+  provenance:
+    evidence_ids:
+    - E-12628e725a3a50778c425f32e415ac6d
+    source_ids:
+    - S-5e41e0e101c55e26b68728f7a98cc4a5
+    - S-fa0ec98ec1fc57ddb6792c70de8ddc0f
+    derivation:
+      kind: calculated
+      method: A low single-cut case
+      inputs:
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
+        that denominator.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

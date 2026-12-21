@@ -1,0 +1,45 @@
+id: C-cbc2d2e4b6635c1286b628a2cebbfdf7
+statement: At p=3 and floor 100000 bases 31 and 533951 have h=16 and 9880 retained
+  starting trits each, yet respectively two and one passing children. At p=1 the bases
+  31 and 111 split at depth 25 with three versus four tails.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-08d6363f426154eaafd696611939b7e8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Supplied binary roots after 23 shortcut steps, intersected starting masks
+        modulo 3^9. Candidate counts use block length 19683·2^d. All continued counts
+        below are exact arithmetic with no theorem-level numerical certification.
+    observed: {}
+  outcome:
+    name: Odd count alone fails
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At p=3 and floor 100000 bases 31 and 533951 have h=16 and 9880 retained
+        starting trits each, yet respectively two and one passing children. At p=1
+        the bases 31 and 111 split at depth 25 with three versus four tails.
+  provenance:
+    evidence_ids:
+    - E-08d6363f426154eaafd696611939b7e8
+    source_ids:
+    - S-811b612bb19a54c68c42a251880fce88
+    - S-53946d91f1755c159b995f3a95203ecb
+    derivation:
+      kind: calculated
+      method: Odd count alone fails
+      inputs:
+      - Supplied binary roots after 23 shortcut steps, intersected starting masks
+        modulo 3^9. Candidate counts use block length 19683·2^d. All continued counts
+        below are exact arithmetic with no theorem-level numerical certification.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

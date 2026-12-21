@@ -1,0 +1,44 @@
+id: C-ff39c6495faf56c496a3af0dbea887fd
+statement: Among 26 selected nontrivial rational rows, 18 have one cut, five have
+  two and three have three. At (7,4,47) balanced gives two and clustered one. Clustered
+  Q=11,12,16 refute universal single-cut behavior at the ceiling period.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-209e35c12ac45aea94f3d21003141aa1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
+        that denominator.
+    observed: {}
+  outcome:
+    name: Cut count controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among 26 selected nontrivial rational rows, 18 have one cut, five have
+        two and three have three. At (7,4,47) balanced gives two and clustered one.
+        Clustered Q=11,12,16 refute universal single-cut behavior at the ceiling period.
+  provenance:
+    evidence_ids:
+    - E-209e35c12ac45aea94f3d21003141aa1
+    source_ids:
+    - S-fa0ec98ec1fc57ddb6792c70de8ddc0f
+    derivation:
+      kind: calculated
+      method: Cut count controls
+      inputs:
+      - Rational control only. Positive numerator x, fixed positive D prime to six,
+        odd step (3x+D)/2. Period P, Q odd inputs. Compare all positive arrivals on
+        that denominator.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

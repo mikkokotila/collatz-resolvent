@@ -1,0 +1,44 @@
+id: C-34f29bce2e165e88bc9c031696b1793d
+statement: At depth 23 and budget two the unique extra pair is b=1037423 and n≡7 modulo
+  9. On n=9426031+75497472k the smaller 8378695+67108864k reaches its endpoint at
+  26.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-bae7113ab56158f187eccedd20072a1b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Binary depth d and extra odd budget p equal to (20,7) or (23,9). Original
+        odd count s. Positive n≥2. Visitors are measured at the endpoint after d steps.
+    observed: {}
+  outcome:
+    name: Two extra odd inputs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At depth 23 and budget two the unique extra pair is b=1037423 and n≡7
+        modulo 9. On n=9426031+75497472k the smaller 8378695+67108864k reaches its
+        endpoint at 26.
+  provenance:
+    evidence_ids:
+    - E-bae7113ab56158f187eccedd20072a1b
+    source_ids:
+    - S-2ea01cc3e4b05e42a96f45b20d8db99b
+    - S-c57f386a1f0e5373bc4ae67edd1d0ac0
+    - S-746b35227e3654bab084cd3c5f742746
+    derivation:
+      kind: calculated
+      method: Two extra odd inputs
+      inputs:
+      - Binary depth d and extra odd budget p equal to (20,7) or (23,9). Original
+        odd count s. Positive n≥2. Visitors are measured at the endpoint after d steps.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

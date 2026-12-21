@@ -1,0 +1,45 @@
+id: C-ca6de017a2f9578e8144093bab7ef882
+statement: At 20 and 7 the two pages retain 15870 and 1174 entries, with product 18631380
+  per 2293235712. At 23 and 9 they retain 97978 and 10538, with product 1032492164
+  per 165112971264.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-01d6461e152650af87350f65be27a52e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+    observed: {}
+  outcome:
+    name: Matching the supplied pages
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At 20 and 7 the two pages retain 15870 and 1174 entries, with product
+        18631380 per 2293235712. At 23 and 9 they retain 97978 and 10538, with product
+        1032492164 per 165112971264.
+  provenance:
+    evidence_ids:
+    - E-01d6461e152650af87350f65be27a52e
+    source_ids:
+    - S-9474e273646d5c219fd96dfd26ca9d63
+    - S-f55d0ce3e84559478a709e931595e7cb
+    derivation:
+      kind: calculated
+      method: Matching the supplied pages
+      inputs:
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

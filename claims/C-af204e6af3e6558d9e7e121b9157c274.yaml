@@ -1,0 +1,42 @@
+id: C-af204e6af3e6558d9e7e121b9157c274
+statement: If r(h)≤h initially and r(j+1)≤r(j)+1, the compressed recurrence counts
+  exactly the explicit surviving leaves for any horizon. Fixed r≤h and capped min(h,r)
+  are corollaries.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8f2472f5ca6859759570126aa166438f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Binary splitting from depth d with h odd updates. The test is any Boolean
+        function of date, odd count and endpoint residue modulo 3^r(h).
+    observed: {}
+  outcome:
+    name: General compressed recurrence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If r(h)≤h initially and r(j+1)≤r(j)+1, the compressed recurrence counts
+        exactly the explicit surviving leaves for any horizon. Fixed r≤h and capped
+        min(h,r) are corollaries.
+  provenance:
+    evidence_ids:
+    - E-8f2472f5ca6859759570126aa166438f
+    source_ids:
+    - S-381725d96bdb5c1a8437aae45984abaf
+    derivation:
+      kind: calculated
+      method: General compressed recurrence
+      inputs:
+      - Binary splitting from depth d with h odd updates. The test is any Boolean
+        function of date, odd count and endpoint residue modulo 3^r(h).
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

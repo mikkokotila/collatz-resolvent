@@ -1,0 +1,43 @@
+id: C-0eb44649211b5849b460f83cf1da060e
+statement: Starts 63+2304k, 47+1728k, 31+1152k and 27+1024k meet at 182+6561k after
+  8, 6, 7 and 10 shortcuts respectively.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3365c69181355214a07c6bbe4dbdd58e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+    observed: {}
+  outcome:
+    name: Four linked progressions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Starts 63+2304k, 47+1728k, 31+1152k and 27+1024k meet at 182+6561k after
+        8, 6, 7 and 10 shortcuts respectively.
+  provenance:
+    evidence_ids:
+    - E-3365c69181355214a07c6bbe4dbdd58e
+    source_ids:
+    - S-9474e273646d5c219fd96dfd26ca9d63
+    - S-f55d0ce3e84559478a709e931595e7cb
+    derivation:
+      kind: calculated
+      method: Four linked progressions
+      inputs:
+      - Supplied VerifiedDependencies.zip with Problema dependency library at merge
+        7493d56. Positive starts, shortcut clock. Numerical list identity is checked
+        separately from kernel proofs.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

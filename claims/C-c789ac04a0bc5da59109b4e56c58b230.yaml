@@ -1,0 +1,45 @@
+id: C-c789ac04a0bc5da59109b4e56c58b230
+statement: Write G_p for best gain into y from paths with at most p odd inputs, including
+  the empty arrival. At date d with h odd inputs of a least exception a≥L one needs
+  2^d L^h G_p(y)≤(3L+1)^h. G_p depends only on y modulo 3^p.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c083bb67a7225eee90168fb75f963cd9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Supplied binary roots after 23 shortcut steps, intersected starting masks
+        modulo 3^9. Candidate counts use block length 19683·2^d. All continued counts
+        below are exact arithmetic with no theorem-level numerical certification.
+    observed: {}
+  outcome:
+    name: Ongoing necessary condition
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Write G_p for best gain into y from paths with at most p odd inputs, including
+        the empty arrival. At date d with h odd inputs of a least exception a≥L one
+        needs 2^d L^h G_p(y)≤(3L+1)^h. G_p depends only on y modulo 3^p.
+  provenance:
+    evidence_ids:
+    - E-c083bb67a7225eee90168fb75f963cd9
+    source_ids:
+    - S-811b612bb19a54c68c42a251880fce88
+    - S-53946d91f1755c159b995f3a95203ecb
+    derivation:
+      kind: calculated
+      method: Ongoing necessary condition
+      inputs:
+      - Supplied binary roots after 23 shortcut steps, intersected starting masks
+        modulo 3^9. Candidate counts use block length 19683·2^d. All continued counts
+        below are exact arithmetic with no theorem-level numerical certification.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

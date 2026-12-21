@@ -1,0 +1,43 @@
+id: C-11df36e2388d5a43b79c6b55084722c4
+statement: Other optimizing basin sources differ from a by at least 4. This improves
+  to 8 if 3 does not divide a, or 12 if 3 divides a and G(a+4)>1, including 9 dividing
+  a.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0a33aba41dea53dcb167dd45eb37b8c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+    observed: {}
+  outcome:
+    name: Small displacements
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Other optimizing basin sources differ from a by at least 4. This improves
+        to 8 if 3 does not divide a, or 12 if 3 divides a and G(a+4)>1, including
+        9 dividing a.
+  provenance:
+    evidence_ids:
+    - E-0a33aba41dea53dcb167dd45eb37b8c5
+    source_ids:
+    - S-d812146d6d3251b8aea8e61c8262fb4e
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Small displacements
+      inputs:
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

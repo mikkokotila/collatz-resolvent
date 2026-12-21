@@ -1,0 +1,41 @@
+id: C-54a8bb30b48c512a9fe9dad630c1565e
+statement: With n=5,d=4,h=1,r=2, testing endpoint residue 2 modulo 9 at the next date
+  keeps two explicit leaves but only one by the unrestricted fixed-precision recurrence.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-80bd7d11c36e52d8bb58701ed6cfa73d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Binary splitting from depth d with h odd updates. The test is any Boolean
+        function of date, odd count and endpoint residue modulo 3^r(h).
+    observed: {}
+  outcome:
+    name: Formal precision counterexample
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With n=5,d=4,h=1,r=2, testing endpoint residue 2 modulo 9 at the next
+        date keeps two explicit leaves but only one by the unrestricted fixed-precision
+        recurrence.
+  provenance:
+    evidence_ids:
+    - E-80bd7d11c36e52d8bb58701ed6cfa73d
+    source_ids:
+    - S-381725d96bdb5c1a8437aae45984abaf
+    derivation:
+      kind: calculated
+      method: Formal precision counterexample
+      inputs:
+      - Binary splitting from depth d with h odd updates. The test is any Boolean
+        function of date, odd count and endpoint residue modulo 3^r(h).
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

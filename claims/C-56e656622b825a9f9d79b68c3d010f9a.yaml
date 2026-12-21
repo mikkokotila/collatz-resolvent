@@ -1,0 +1,41 @@
+id: C-56e656622b825a9f9d79b68c3d010f9a
+statement: Within 4096 of a, every basin start passes both strict-gain tests, leaving
+  15870 binary and 31614 ternary residues at precisions 20 and 10.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e10f5f46714450da9d8a9febe4bffd69
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+    observed: {}
+  outcome:
+    name: Neighborhood at 20 and 10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Within 4096 of a, every basin start passes both strict-gain tests, leaving
+        15870 binary and 31614 ternary residues at precisions 20 and 10.
+  provenance:
+    evidence_ids:
+    - E-e10f5f46714450da9d8a9febe4bffd69
+    source_ids:
+    - S-d812146d6d3251b8aea8e61c8262fb4e
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Neighborhood at 20 and 10
+      inputs:
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

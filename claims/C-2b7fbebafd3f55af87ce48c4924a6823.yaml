@@ -1,0 +1,41 @@
+id: C-2b7fbebafd3f55af87ce48c4924a6823
+statement: Among 3905 price lists with E=3/2, 3407 have one strict drop. Direct transport
+  agrees with the record test including ties.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a51d90eea9e95a8f947b0286ce2eed80
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+    observed: {}
+  outcome:
+    name: Synthetic record lists
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among 3905 price lists with E=3/2, 3407 have one strict drop. Direct transport
+        agrees with the record test including ties.
+  provenance:
+    evidence_ids:
+    - E-a51d90eea9e95a8f947b0286ce2eed80
+    source_ids:
+    - S-d812146d6d3251b8aea8e61c8262fb4e
+    - S-6cc5e1850ed5599aa8b0f609c1be4e61
+    derivation:
+      kind: calculated
+      method: Synthetic record lists
+      inputs:
+      - Positive integers. Numerical sweeps and proposed implications for a hypothetical
+        nontrivial cycle. Horizons stop before first repetition of the path from a.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1

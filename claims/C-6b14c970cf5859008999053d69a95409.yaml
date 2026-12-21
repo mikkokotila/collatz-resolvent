@@ -1,0 +1,41 @@
+id: C-6b14c970cf5859008999053d69a95409
+statement: Every least failure n forces failure at each S_j(n)=2^j n+(2^(j+(j mod
+  2))−1)/3 for j≥0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ca444e548ba553f2976d5f97716184a0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x) is x/2 on even inputs and (3x+1)/2 on odd inputs.
+        A path of length i with h odd inputs has gain 3^h/2^i. G(y) maximizes gain
+        over all arrivals, including the empty path.
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+    observed: {}
+  outcome:
+    name: A necessary family
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every least failure n forces failure at each S_j(n)=2^j n+(2^(j+(j mod
+        2))−1)/3 for j≥0.
+  provenance:
+    evidence_ids:
+    - E-ca444e548ba553f2976d5f97716184a0
+    source_ids:
+    - S-2ea01cc3e4b05e42a96f45b20d8db99b
+    - S-c57f386a1f0e5373bc4ae67edd1d0ac0
+    derivation:
+      kind: calculated
+      method: A necessary family
+      inputs:
+      - Any property invariant under T, true at one. Use the least positive failure
+        when one exists. Meeting time on the original side is unrestricted.
+edition:
+  submission_id: RUN-44233c46ff939300bcd551ce4990543e
+  number: 1
