@@ -1,0 +1,48 @@
+id: C-2f3e36de768454bfae579e0e264bc38d
+statement: Toy graph, old prices (1,1) and target prices (1,0). Use initial layers
+  specified in verification.md. Two initial mass distributions on the toy graph with
+  identical integer totals (2,2) and reverse cost 2 give distinct targets 3/2 and
+  5/4 under (1,0). A third gives reverse 3, and its sole forward error lies at a target
+  zero. This disproves both direct scalar repricing and reuse with another starting
+  measure.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1eb4905f2bbf597181981226e23a87a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision b32d620e of the positive shortcut Collatz model.
+      - Toy graph, old prices (1,1) and target prices (1,0).
+      - Use initial layers specified in verification.md.
+      - No counterexample to the certificate with common initial masses.
+    observed: {}
+  outcome:
+    name: Transfer of a printed aggregate to revised mass coefficients (one-27)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Toy graph, old prices (1,1) and target prices (1,0). Use initial layers
+        specified in verification.md. Two initial mass distributions on the toy graph
+        with identical integer totals (2,2) and reverse cost 2 give distinct targets
+        3/2 and 5/4 under (1,0). A third gives reverse 3, and its sole forward error
+        lies at a target zero. This disproves both direct scalar repricing and reuse
+        with another starting measure.
+  provenance:
+    evidence_ids:
+    - E-1eb4905f2bbf597181981226e23a87a7
+    source_ids:
+    - S-90f4f79504665fd599f306945122ce87
+    derivation:
+      kind: calculated
+      method: Transfer of a printed aggregate to revised mass coefficients (one-27)
+      inputs:
+      - Toy graph, old prices (1,1) and target prices (1,0).
+      - Use initial layers specified in verification.md.
+      - No counterexample to the certificate with common initial masses.
+edition:
+  submission_id: RUN-aeef1a9abc7a2ab8d637849e3d4808d6
+  number: 1

@@ -1,0 +1,52 @@
+id: C-d06878b4f4b15bf5a05ae6a6b2718103
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  Use the pinned round 53 price 398 cells and plan at H=116, J=52, PASS=55000000.
+  At cell b=2267, take s=33, flag 1, L=34 and residual range [4324,11394). The staged
+  quotient with 76 bits gives the actual shortcut value in all 3024 tests. Truncating
+  to 64 bits before multiplication and lifting to 76 fails on all of them.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-252677e94c675d43b62c322ae716954d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - Use the pinned round 53 price 398 cells and plan at H=116, J=52, PASS=55000000.
+        At cell b=2267, take s=33, flag 1, L=34 and residual range [4324,11394).
+    observed: {}
+  outcome:
+    name: Truncation test on actual 52-step words
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. Use the pinned round 53 price 398 cells and plan at H=116,
+        J=52, PASS=55000000. At cell b=2267, take s=33, flag 1, L=34 and residual
+        range [4324,11394). The staged quotient with 76 bits gives the actual shortcut
+        value in all 3024 tests. Truncating to 64 bits before multiplication and lifting
+        to 76 fails on all of them.
+  provenance:
+    evidence_ids:
+    - E-252677e94c675d43b62c322ae716954d
+    source_ids:
+    - S-a2f18e17b61852ff974230360a4e28b9
+    derivation:
+      kind: calculated
+      method: Truncation test on actual 52-step words
+      inputs:
+      - Use the pinned round 53 price 398 cells and plan at H=116, J=52, PASS=55000000.
+        At cell b=2267, take s=33, flag 1, L=34 and residual range [4324,11394).
+edition:
+  submission_id: RUN-aeef1a9abc7a2ab8d637849e3d4808d6
+  number: 1

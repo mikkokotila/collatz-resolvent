@@ -1,0 +1,54 @@
+id: C-961867c028145991bc7f643c66f24e99
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  Use the pinned round 53 price 398 cells and plan at H=116, J=52, PASS=55000000.
+  At cell b=2267, take s=33, flag 1, L=34 and residual range [4324,11394). For either
+  input trit, starting the two ceilings with 128 bits leaves 76 usable bits. Multiplying
+  the lifted normalized quotient by 3^34 modulo 2^76 recovers the actual positive
+  integer at 52, since its upper bound is 3^33(2315·256+1)<2^76.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7c74eab2eadb550193da2423ab59656d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - Use the pinned round 53 price 398 cells and plan at H=116, J=52, PASS=55000000.
+        At cell b=2267, take s=33, flag 1, L=34 and residual range [4324,11394).
+    observed: {}
+  outcome:
+    name: Physical lift to date 52
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. Use the pinned round 53 price 398 cells and plan at H=116,
+        J=52, PASS=55000000. At cell b=2267, take s=33, flag 1, L=34 and residual
+        range [4324,11394). For either input trit, starting the two ceilings with
+        128 bits leaves 76 usable bits. Multiplying the lifted normalized quotient
+        by 3^34 modulo 2^76 recovers the actual positive integer at 52, since its
+        upper bound is 3^33(2315·256+1)<2^76.
+  provenance:
+    evidence_ids:
+    - E-7c74eab2eadb550193da2423ab59656d
+    source_ids:
+    - S-a2f18e17b61852ff974230360a4e28b9
+    derivation:
+      kind: calculated
+      method: Physical lift to date 52
+      inputs:
+      - Use the pinned round 53 price 398 cells and plan at H=116, J=52, PASS=55000000.
+        At cell b=2267, take s=33, flag 1, L=34 and residual range [4324,11394).
+edition:
+  submission_id: RUN-aeef1a9abc7a2ab8d637849e3d4808d6
+  number: 1
