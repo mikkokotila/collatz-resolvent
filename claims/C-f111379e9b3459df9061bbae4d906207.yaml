@@ -1,0 +1,45 @@
+id: C-f111379e9b3459df9061bbae4d906207
+statement: Under the matched round 43 to 44 comparison, one removal through 10^12
+  belongs to the 43,840 through 10^15. The disjoint increment on (10^12,10^15] is
+  43,839. This change is finite, with last removed Q=255599348331734.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0f50b71441db5113ad913a0f8ad4ae2f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x)=x/2 on even x and (3x+1)/2 on odd x. Nontrivial cycles
+        of least shortcut period P with Q odd departures. Arbitrary width. Separate
+        the possibility of escape.
+      - For the round 44 comparison assume convergence below F=2075·2^60 and all inherited
+        finite and analytical inputs of RUN-a27603561d9a823140add220369fef4d. Inclusive
+        endpoints. Count individually eligible Q under those tests.
+    observed: {}
+  outcome:
+    name: Nested endpoint control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under the matched round 43 to 44 comparison, one removal through 10^12
+        belongs to the 43,840 through 10^15. The disjoint increment on (10^12,10^15]
+        is 43,839. This change is finite, with last removed Q=255599348331734.
+  provenance:
+    evidence_ids:
+    - E-0f50b71441db5113ad913a0f8ad4ae2f
+    source_ids:
+    - S-ee3e869ebb675200b69de9b951362344
+    derivation:
+      kind: calculated
+      method: Compare the distinct entries in excluded.csv to both cumulative differences
+        in counts.csv. The reported last removal bounds the domain of the change.
+      inputs:
+      - For the round 44 comparison assume convergence below F=2075·2^60 and all inherited
+        finite and analytical inputs of RUN-a27603561d9a823140add220369fef4d. Inclusive
+        endpoints. Count individually eligible Q under those tests.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1

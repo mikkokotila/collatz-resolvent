@@ -1,0 +1,52 @@
+id: C-660427d6c5665070b29dc487d91455cf
+statement: For the round 46 ordinary Collatz cycle design on e3123adb, Milfoil ranked
+  the common-clock family first at 0.690160 and 0.655368 expected bits per cost and
+  uniform price-zero source occupancy second at 0.657296 and 0.591559 under the balanced
+  and skeptical priors respectively. Both comparison checks tied at zero under their
+  prescribed likelihoods. Both structural tests were selected. These are design rankings
+  only.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-db092609f85b548796b373674b7e92cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integer shortcut T, E(x)=x/2, O(x)=(3x+1)/2. Least shortcut period
+        P, Q odd departures, Δ=P ln2−Q ln3. No width restriction, no upper cutoff
+        on P or Q, no divergence claim.
+      - Weights, likelihoods and analysis costs as specified in the two investigation
+        requests. The occupancy design assumes convergence below 2075·2^60. The clock
+        design imposes no verification floor. Both allow arbitrary width. They explicitly
+        condition polynomial estimates on the logarithmic gap input C-45d7469ff867583aa645e314bfb9d907.
+    observed: {}
+  outcome:
+    name: Round 46 test selection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the round 46 ordinary Collatz cycle design on e3123adb, Milfoil ranked
+        the common-clock family first at 0.690160 and 0.655368 expected bits per cost
+        and uniform price-zero source occupancy second at 0.657296 and 0.591559 under
+        the balanced and skeptical priors respectively. Both comparison checks tied
+        at zero under their prescribed likelihoods. Both structural tests were selected.
+        These are design rankings only.
+  provenance:
+    evidence_ids:
+    - E-db092609f85b548796b373674b7e92cb
+    source_ids:
+    - S-a436eff324175600afdd9409979045f1
+    derivation:
+      kind: calculated
+      method: Milfoil investigate, comparing information per session under two priors
+      inputs:
+      - Weights, likelihoods and analysis costs as specified in the two investigation
+        requests. The occupancy design assumes convergence below 2075·2^60. The clock
+        design imposes no verification floor. Both allow arbitrary width. They explicitly
+        condition polynomial estimates on the logarithmic gap input C-45d7469ff867583aa645e314bfb9d907.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1

@@ -1,0 +1,44 @@
+id: C-df3a0b05230858299587dce60d0f440c
+statement: f(s)=exp(−(s mod ln2)), remainder in [0,ln2). A downward comparison shift
+  by v. At s=0 and v=ln(1+10^(−12)), exp(v)f(−v)=(1+10^(−12))²/2<1=f(0). A downward
+  comparator shift can fail at the wrap.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3dcaa3c187b25a079c1a46572005bede
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision e3123adb of the positive shortcut Collatz model.
+      - f(s)=exp(−(s mod ln2)), remainder in [0,ln2).
+      - A downward comparison shift by v.
+      - Exact arithmetic only. No cycle realization or independent verification of
+        mathematical inputs.
+    observed: {}
+  outcome:
+    name: A uniform high-source bound at zero price (one-12)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: f(s)=exp(−(s mod ln2)), remainder in [0,ln2). A downward comparison shift
+        by v. At s=0 and v=ln(1+10^(−12)), exp(v)f(−v)=(1+10^(−12))²/2<1=f(0). A downward
+        comparator shift can fail at the wrap.
+  provenance:
+    evidence_ids:
+    - E-3dcaa3c187b25a079c1a46572005bede
+    source_ids:
+    - S-20c6374b499a57219b4ab8be47cf719c
+    derivation:
+      kind: calculated
+      method: A uniform high-source bound at zero price (one-12)
+      inputs:
+      - f(s)=exp(−(s mod ln2)), remainder in [0,ln2).
+      - A downward comparison shift by v.
+      - Exact arithmetic only. No cycle realization or independent verification of
+        mathematical inputs.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1

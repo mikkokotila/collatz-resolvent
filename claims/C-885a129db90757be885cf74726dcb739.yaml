@@ -1,0 +1,48 @@
+id: C-885a129db90757be885cf74726dcb739
+statement: Positive shortcut cycle, least shortcut period P, Q odd departures and
+  Δ=P ln2−Q ln3. Arbitrary width, no floor. Elementary step ratios only. For a cycle
+  of maximum z and minimum A, P≤2Q, z≤2^Q A and 0<Δ<Q/(3A). Thus mΔ≥2 with h=mQ+1
+  implies 3^h>z. At each integer D≥1 one can choose m*=ceil(max(32·3^D/Q,2/Δ)), so
+  32·3^D≤h*=m*Q+1≤max(32·3^D,2Q/Δ)+Q+1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f742f1484ca45a0b86e2bf23fe08c674
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision e3123adb of the positive shortcut Collatz model.
+      - Positive shortcut cycle, least shortcut period P, Q odd departures and Δ=P
+        ln2−Q ln3. Arbitrary width, no floor.
+      - Elementary step ratios only.
+      - The bound still depends on the actual gap.
+    observed: {}
+  outcome:
+    name: Multiple partners at one clock pair (two-laps)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Positive shortcut cycle, least shortcut period P, Q odd departures and
+        Δ=P ln2−Q ln3. Arbitrary width, no floor. Elementary step ratios only. For
+        a cycle of maximum z and minimum A, P≤2Q, z≤2^Q A and 0<Δ<Q/(3A). Thus mΔ≥2
+        with h=mQ+1 implies 3^h>z. At each integer D≥1 one can choose m*=ceil(max(32·3^D/Q,2/Δ)),
+        so 32·3^D≤h*=m*Q+1≤max(32·3^D,2Q/Δ)+Q+1.
+  provenance:
+    evidence_ids:
+    - E-f742f1484ca45a0b86e2bf23fe08c674
+    source_ids:
+    - S-8793b6d830505459a9ba9fa48fdb5948
+    derivation:
+      kind: calculated
+      method: Multiple partners at one clock pair (two-laps)
+      inputs:
+      - Positive shortcut cycle, least shortcut period P, Q odd departures and Δ=P
+        ln2−Q ln3. Arbitrary width, no floor.
+      - Elementary step ratios only.
+      - The bound still depends on the actual gap.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1
