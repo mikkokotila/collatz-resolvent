@@ -1,0 +1,47 @@
+id: C-3363a22b567f5d37aa185d757f21b267
+statement: At two digits and grid 1024 the upward partial sums through dates 70, 120,
+  230 and 752 before adding the tail, in trillionths, are 1255125559, 12261568928,
+  13712675633 and 13729827329. This coarse control loses against the prior finer grid.
+  Numerical control for the same arbitrary-width problem under F. The control does
+  not set the final bound.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-614a5aa516d8534a80bad146fcc7cd96
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Numerical control for the same arbitrary-width problem under F. The control
+        does not set the final bound.
+    observed: {}
+  outcome:
+    name: Timing of harmonic costs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At two digits and grid 1024 the upward partial sums through dates 70,
+        120, 230 and 752 before adding the tail, in trillionths, are 1255125559, 12261568928,
+        13712675633 and 13729827329. This coarse control loses against the prior finer
+        grid. Numerical control for the same arbitrary-width problem under F. The
+        control does not set the final bound.
+  provenance:
+    evidence_ids:
+    - E-614a5aa516d8534a80bad146fcc7cd96
+    source_ids:
+    - S-6f6390289d9050979367a5883703089e
+    derivation:
+      kind: calculated
+      method: Timing of harmonic costs
+      inputs:
+      - Numerical control for the same arbitrary-width problem under F. The control
+        does not set the final bound.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

@@ -1,0 +1,49 @@
+id: C-3a64856a944b566eb9975439fd29e569
+statement: At 7 digits with 2048 subdivisions per octave the reverse upper bound in
+  units 10^−18 is 12400241107595764. This is a one-direction control only. Assume
+  convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.
+  For any finite union of distinct cycles, use the harmonic price inputs of the 31st
+  admission, depth 22, ending at 752, with grid bounds rounded upward.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ea915445e48f5f528806c8e1e15823d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. For any finite union of distinct cycles, use the harmonic price inputs
+        of the 31st admission, depth 22, ending at 752, with grid bounds rounded upward.
+    observed: {}
+  outcome:
+    name: Grid 7-2048
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At 7 digits with 2048 subdivisions per octave the reverse upper bound
+        in units 10^−18 is 12400241107595764. This is a one-direction control only.
+        Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. For any finite union of distinct cycles, use the harmonic price inputs
+        of the 31st admission, depth 22, ending at 752, with grid bounds rounded upward.
+  provenance:
+    evidence_ids:
+    - E-ea915445e48f5f528806c8e1e15823d2
+    source_ids:
+    - S-fb11af8bab495a33a19e6fccc8b22b47
+    derivation:
+      kind: calculated
+      method: Grid 7-2048
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. For any finite union of distinct cycles, use the harmonic price inputs
+        of the 31st admission, depth 22, ending at 752, with grid bounds rounded upward.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

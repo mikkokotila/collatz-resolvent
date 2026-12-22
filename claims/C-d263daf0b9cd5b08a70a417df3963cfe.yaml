@@ -1,0 +1,52 @@
+id: C-d263daf0b9cd5b08a70a417df3963cfe
+statement: Refinement respecting the immediate barrier and both future labels leaves
+  every residue state distinct at each tested precision two through nine. The 13122
+  states at nine digits have 358 immediate barrier values, with maximum 270.375. Assume
+  convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.
+  For any finite union of distinct cycles, use the harmonic price inputs of the 31st
+  admission, depth 22, ending at 752, with grid bounds rounded upward.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e441a7104a3f580cb9c7c4ed0115b25f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. For any finite union of distinct cycles, use the harmonic price inputs
+        of the 31st admission, depth 22, ending at 752, with grid bounds rounded upward.
+    observed: {}
+  outcome:
+    name: No exact state merging
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Refinement respecting the immediate barrier and both future labels leaves
+        every residue state distinct at each tested precision two through nine. The
+        13122 states at nine digits have 358 immediate barrier values, with maximum
+        270.375. Assume convergence below F=2075×2^60. Nontrivial positive cycles,
+        with arbitrary width. For any finite union of distinct cycles, use the harmonic
+        price inputs of the 31st admission, depth 22, ending at 752, with grid bounds
+        rounded upward.
+  provenance:
+    evidence_ids:
+    - E-e441a7104a3f580cb9c7c4ed0115b25f
+    source_ids:
+    - S-fb11af8bab495a33a19e6fccc8b22b47
+    derivation:
+      kind: calculated
+      method: No exact state merging
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. For any finite union of distinct cycles, use the harmonic price inputs
+        of the 31st admission, depth 22, ending at 752, with grid bounds rounded upward.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

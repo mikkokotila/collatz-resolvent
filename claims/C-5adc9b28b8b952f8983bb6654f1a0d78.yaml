@@ -1,0 +1,45 @@
+id: C-5adc9b28b8b952f8983bb6654f1a0d78
+statement: For a fixed prefix, allowed slots are bounded by the maximum coverage of
+  K consecutive positions by the joint suffix list modulo 2^(b_n−b_m+e_m), including
+  full wraps. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with
+  arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7b2c4d3cd0fa516f8682c418c13ab687
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Suffix alignment
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a fixed prefix, allowed slots are bounded by the maximum coverage
+        of K consecutive positions by the joint suffix list modulo 2^(b_n−b_m+e_m),
+        including full wraps. Assume convergence below F=2075×2^60. Nontrivial positive
+        cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-7b2c4d3cd0fa516f8682c418c13ab687
+    source_ids:
+    - S-4dc39343cd505a4f801ec08c323bf83d
+    derivation:
+      kind: calculated
+      method: Suffix alignment
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1
