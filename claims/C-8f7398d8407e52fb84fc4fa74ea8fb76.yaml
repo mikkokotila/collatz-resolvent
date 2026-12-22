@@ -1,0 +1,52 @@
+id: C-8f7398d8407e52fb84fc4fa74ea8fb76
+statement: For (c,J)=(462,45) or (456,46), fixing the first trit and J parity bits
+  leaves exactly 2^(64−J) possible positions per full cell. A suffix of length L=20
+  through 38 and numerator D with h odd steps has position −D·3^(−s−h−1) modulo 2^L
+  up to a single translation for the prefix with s odds. Assume convergence below
+  F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P and Q odd
+  departures, unrestricted width. Y=3000F(P ln2−Q ln3), m=Y/(1000Q).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-48d388ec4a15556da7cc6f900dc9389b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles
+        of least period P and Q odd departures, unrestricted width. Y=3000F(P ln2−Q
+        ln3), m=Y/(1000Q).
+    observed: {}
+  outcome:
+    name: One translation per prefix
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For (c,J)=(462,45) or (456,46), fixing the first trit and J parity bits
+        leaves exactly 2^(64−J) possible positions per full cell. A suffix of length
+        L=20 through 38 and numerator D with h odd steps has position −D·3^(−s−h−1)
+        modulo 2^L up to a single translation for the prefix with s odds. Assume convergence
+        below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period
+        P and Q odd departures, unrestricted width. Y=3000F(P ln2−Q ln3), m=Y/(1000Q).
+  provenance:
+    evidence_ids:
+    - E-48d388ec4a15556da7cc6f900dc9389b
+    source_ids:
+    - S-1ef46a0a546b509fb8662e18890d7ed4
+    - S-1c1df8bdc60552e490fe22a92eba20b6
+    - S-1ebf1b0f45655ec18f5b879a9247053e
+    - S-e0c84743e75254338289d560773286ba
+    derivation:
+      kind: calculated
+      method: One translation per prefix
+      inputs:
+      - Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles
+        of least period P and Q odd departures, unrestricted width. Y=3000F(P ln2−Q
+        ln3), m=Y/(1000Q).
+edition:
+  submission_id: RUN-0e3c27e268702c6cc3f29cea870091b0
+  number: 1
