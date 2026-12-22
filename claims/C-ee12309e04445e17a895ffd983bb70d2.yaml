@@ -1,0 +1,47 @@
+id: C-ee12309e04445e17a895ffd983bb70d2
+statement: Taking the minimum over deeper lifts at trit depths 5 to 7, 5 to 12, 7
+  to 11 and 8 to 12 with 21 steps improves zero coarse barriers relative to the 17-step
+  baseline. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with
+  arbitrary width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f4b662f8540552c99931593b02b65bdc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+    observed: {}
+  outcome:
+    name: Worst-lift test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Taking the minimum over deeper lifts at trit depths 5 to 7, 5 to 12, 7
+        to 11 and 8 to 12 with 21 steps improves zero coarse barriers relative to
+        the 17-step baseline. Assume convergence below F=2075×2^60. Nontrivial positive
+        cycles, with arbitrary width. Use shifted unit scores with b=13 on 2 and 8
+        modulo 9, b=23/3 otherwise.
+  provenance:
+    evidence_ids:
+    - E-f4b662f8540552c99931593b02b65bdc
+    source_ids:
+    - S-309f1418e0465f6c9fec60ee16d72d85
+    - S-83f3184262bc5d0ea82de38eed4b7d3e
+    derivation:
+      kind: calculated
+      method: Worst-lift test
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+edition:
+  submission_id: RUN-2c7ec5564c590d8d9ef2484c5beb0dec
+  number: 1

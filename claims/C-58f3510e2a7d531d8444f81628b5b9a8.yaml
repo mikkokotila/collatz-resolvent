@@ -1,0 +1,48 @@
+id: C-58f3510e2a7d531d8444f81628b5b9a8
+statement: Forward cell overlaps and successive halvings rounded up at scale 2^60
+  and reverse mean prices rounded up at scale 2^46 both dominate the integral. The
+  methods share the grouped graph and price table. Assume convergence below F=2075×2^60.
+  Nontrivial positive cycles, with arbitrary width. Use shifted unit scores with b=13
+  on 2 and 8 modulo 9, b=23/3 otherwise.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-52c15a922e835e90b76db0ed87e1ab9d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+    observed: {}
+  outcome:
+    name: Two upper bounds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Forward cell overlaps and successive halvings rounded up at scale 2^60
+        and reverse mean prices rounded up at scale 2^46 both dominate the integral.
+        The methods share the grouped graph and price table. Assume convergence below
+        F=2075×2^60. Nontrivial positive cycles, with arbitrary width. Use shifted
+        unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+  provenance:
+    evidence_ids:
+    - E-52c15a922e835e90b76db0ed87e1ab9d
+    source_ids:
+    - S-83f3184262bc5d0ea82de38eed4b7d3e
+    - S-b5aeb929e8e95eb6b65860fc2dd50a4f
+    derivation:
+      kind: calculated
+      method: Two upper bounds
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+edition:
+  submission_id: RUN-2c7ec5564c590d8d9ef2484c5beb0dec
+  number: 1
