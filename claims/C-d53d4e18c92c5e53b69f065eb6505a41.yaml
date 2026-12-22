@@ -1,12 +1,13 @@
 id: C-d53d4e18c92c5e53b69f065eb6505a41
 statement: At 8639 the 13-step schedules in returns.json first rejoin at 62279 with
   odd count 10 and additive constant 65257. All 91 equal-duration inverse comparisons
-  pass, even after lifting the start by a multiple of 2^13·3^14. Finite paths only,
-  no assertion of global minimality or closure.
+  against unit arrivals pass, even after lifting the start by a nonnegative multiple
+  of 2^13·3^14. Finite paths only. The inverse comparisons in this test restrict every
+  arrival to sources coprime to three. No assertion of global minimality.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
-- E-c93d8c1450525ed6a360100fa4e7bb7a
+- E-8f4f5bbcdcd55aaea5710befa65c8467
 state: active
 envelope:
   scope:
@@ -16,7 +17,8 @@ envelope:
         on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
         Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
         width. A unit here means coprime to three.
-      - Finite paths only, no assertion of global minimality or closure.
+      - Finite paths only. The inverse comparisons in this test restrict every arrival
+        to sources coprime to three. No assertion of global minimality.
     observed: {}
   outcome:
     name: Local length-thirteen return
@@ -26,19 +28,22 @@ envelope:
       type: qualitative
       text: At 8639 the 13-step schedules in returns.json first rejoin at 62279 with
         odd count 10 and additive constant 65257. All 91 equal-duration inverse comparisons
-        pass, even after lifting the start by a multiple of 2^13·3^14. Finite paths
-        only, no assertion of global minimality or closure.
+        against unit arrivals pass, even after lifting the start by a nonnegative
+        multiple of 2^13·3^14. Finite paths only. The inverse comparisons in this
+        test restrict every arrival to sources coprime to three. No assertion of global
+        minimality.
   provenance:
     evidence_ids:
-    - E-c93d8c1450525ed6a360100fa4e7bb7a
+    - E-8f4f5bbcdcd55aaea5710befa65c8467
     source_ids:
     - S-875f71abd56f59c38435a58d5abc6acd
-    - S-f6729212a5675e65a0281233ea9676ac
+    - S-93edd0d4f5b759c79e5a244d9d6fd3a7
     derivation:
       kind: calculated
       method: Local length-thirteen return
       inputs:
-      - Finite paths only, no assertion of global minimality or closure.
+      - Finite paths only. The inverse comparisons in this test restrict every arrival
+        to sources coprime to three. No assertion of global minimality.
 edition:
   submission_id: RUN-61a795c2f69edadc39c9b096a13c6a21
   number: 1

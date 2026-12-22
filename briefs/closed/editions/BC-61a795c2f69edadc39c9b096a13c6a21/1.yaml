@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-61a795c2f69edadc39c9b096a13c6a21
 submission_id: RUN-61a795c2f69edadc39c9b096a13c6a21
 input_method: source_material
-submission_sha256: e78afe28f83f6b3dd21061c63650aeb4289845bee6b5b860eea620e5558d59a4
-completed_at: '2026-12-22T04:06:24.884453Z'
+submission_sha256: 0e49d63f6d0ca6e95b635c183aec07f3b1332b6c5cfc11514bdb9279119416fd
+completed_at: '2026-12-22T04:09:00.849130Z'
 claim_dispositions:
 - candidate_id: c-6574c04e90d2bb7f685c839c3ebddeb1
   disposition: created
@@ -522,6 +522,11 @@ claim_dispositions:
   claim_id: C-d53d4e18c92c5e53b69f065eb6505a41
   reason: Maximize the inverse additive constant over unit arrivals. The lift preserves
     all unit trees through depth 13.
+- candidate_id: c-unrestricted
+  disposition: created
+  claim_id: C-28b0d6ac8a3f5219be25eec2fe215ed2
+  reason: Exhaust inverse branches modulo three and replay every arrival forward.
+    The failures all involve a multiple of three.
 - candidate_id: c-potential
   disposition: created
   claim_id: C-f772a803a2185baaaa8765d624d10475
@@ -779,6 +784,7 @@ created:
   - claims/C-2029392ef4825839b18b98dc4268b856.yaml
   - claims/C-233a33ed35ca59d5866f20b3680dcdb7.yaml
   - claims/C-25d8eb314ac55e75bad1ba97577a3e1a.yaml
+  - claims/C-28b0d6ac8a3f5219be25eec2fe215ed2.yaml
   - claims/C-29f46fb4085e5c9ca53a25723479c280.yaml
   - claims/C-2a1ca22dd45a59aea6473d1e629f5822.yaml
   - claims/C-2a3ef1677d1d55ee892007b54f07b975.yaml
@@ -919,6 +925,7 @@ created:
   - evidence/E-040d6aaae1795b67b6629a8c77cd216a.yaml
   - evidence/E-04f5b81e3d56579699100bb296854f4d.yaml
   - evidence/E-068aa7098d0150cabe02be3fdeb9c7d3.yaml
+  - evidence/E-06b8f806573a5aa68986f67bff2c81ea.yaml
   - evidence/E-095ab59622c35f22bdac3d5dd11f46ae.yaml
   - evidence/E-0aa812b061445e499d2a2c22486f97c0.yaml
   - evidence/E-0b538f33966e5e95a316fcafd71de79b.yaml
@@ -929,6 +936,7 @@ created:
   - evidence/E-123b326a96cb5b80951a08ae5cddabce.yaml
   - evidence/E-124fcbf1507e5ac6bfa3c742dbb01132.yaml
   - evidence/E-1314f5d71a46569da4e83bf1f6baf442.yaml
+  - evidence/E-14e7495e752a5f6d97536499018e1490.yaml
   - evidence/E-1978f46ac0f3559d8551ee522aaba18d.yaml
   - evidence/E-1b27e41f27925005b648d0bfcfbc324c.yaml
   - evidence/E-1bfe4dda83bb5afc82cb84dd28f59329.yaml
@@ -936,7 +944,6 @@ created:
   - evidence/E-1e2217e3b2285e0ca1e7194abf6db543.yaml
   - evidence/E-22dd483fbf855a8c88758cad1944ff49.yaml
   - evidence/E-29c916d64b095fddbdb59e428da15f54.yaml
-  - evidence/E-2c5487fe685355d89b944ccc05b740ce.yaml
   - evidence/E-2d972da22d9e5f36b81b9a3c8a397b33.yaml
   - evidence/E-2e079695a1ea5a6b8eb821c1564c6a8f.yaml
   - evidence/E-2f7e0debcb635a469aa1ee2a5e3c6570.yaml
@@ -947,8 +954,9 @@ created:
   - evidence/E-366613a889bd5827bb9e841578d25f35.yaml
   - evidence/E-36b5b9f6cf8e57f1b126e12f51e23463.yaml
   - evidence/E-36c344bde81159bf80782b5aa1b570f4.yaml
-  - evidence/E-37bbe5a3fdd65c82bd19a0ac5ced57b0.yaml
+  - evidence/E-37359056b16855d8badacb99d4668fe9.yaml
   - evidence/E-3c516cf798b356b7a5c8673cc8569701.yaml
+  - evidence/E-3c93991ff65851679b94cdf0ede5b299.yaml
   - evidence/E-3eca77e0d2375964a87c2fd1ee7e3fa6.yaml
   - evidence/E-3ed692ef90f655f4aa156e70b47757f2.yaml
   - evidence/E-449db356bb27548a935862df5e1e6150.yaml
@@ -956,9 +964,9 @@ created:
   - evidence/E-4ae97b175d8e546797339413195cf8e0.yaml
   - evidence/E-511a6dc1c8515e1b839048122a13c1a9.yaml
   - evidence/E-555bda35cd855100a152524e50a10dc0.yaml
+  - evidence/E-556633e23fdd5ad2887f688e0a9374c1.yaml
   - evidence/E-55c9193a17f052a68a5b46acce7b7a34.yaml
   - evidence/E-567674a443855f81ba845a970e33fdd9.yaml
-  - evidence/E-57a1aeca370f54f09d36d959a42a5ee6.yaml
   - evidence/E-585b988d25ea5cecba8830abb509d3d6.yaml
   - evidence/E-59468781c83f5b4395f222ffe9055431.yaml
   - evidence/E-5cf6c2cf9efc5360bbbed8239fd96c1f.yaml
@@ -977,14 +985,13 @@ created:
   - evidence/E-6fb9bea1e90552598497a415ea038207.yaml
   - evidence/E-7295b99cf1365a5eacd0b7ded514354f.yaml
   - evidence/E-735dea4cf86851109b8eaeeb4d31a018.yaml
-  - evidence/E-745dee965094590c913f8413ad7cbba3.yaml
   - evidence/E-74fbe5bf4086529197310252c36efa11.yaml
   - evidence/E-756e66033d6a518f926947e65ebd8b82.yaml
   - evidence/E-77f7e0fb5ae6586d933882d19f36b6c6.yaml
   - evidence/E-7bd00bf1b0235eef8c107504b533fc45.yaml
   - evidence/E-7d042d06bb705af58d95310dbc23db5a.yaml
   - evidence/E-7d264865fdb25694bb05a43b823a82be.yaml
-  - evidence/E-7eb4717d160c5fa7ad495d46d0af33ff.yaml
+  - evidence/E-7d74fbb950f15d10b5312d5862204eae.yaml
   - evidence/E-7efbed512d825794ae29c63b6b9fb90b.yaml
   - evidence/E-7fb26857431654e187c40db286406193.yaml
   - evidence/E-7fde7f8f2da25991af6f898b45305110.yaml
@@ -993,13 +1000,13 @@ created:
   - evidence/E-885c42855a255bf6b6a2cc69f924aa49.yaml
   - evidence/E-890b82c37fce57118b564c49bb84f5b2.yaml
   - evidence/E-89690b8059ef5b9f8353613efbe85e31.yaml
+  - evidence/E-8f4f5bbcdcd55aaea5710befa65c8467.yaml
   - evidence/E-90ede12db4da54d89c4eb89c16bb499b.yaml
   - evidence/E-9376f447b0b45612a8ee4570f055a899.yaml
   - evidence/E-95bf38faed515e7db6a514607d9ee2c4.yaml
   - evidence/E-9aa491b9a0915503b7ab807a1fd8875e.yaml
   - evidence/E-9b57f7e55996504abd16380f5b064eae.yaml
   - evidence/E-9d22cfa1f363572cac96e9b9a165d869.yaml
-  - evidence/E-9d4636792cfe5693978f70c61722e414.yaml
   - evidence/E-a3fef70148e855539d96d6fb51f40af1.yaml
   - evidence/E-a66f593906015466aba85c772034fc72.yaml
   - evidence/E-a69399843f205c479d448ba5b71bd48f.yaml
@@ -1015,9 +1022,7 @@ created:
   - evidence/E-afbce9d283955d4985ae804b2654db27.yaml
   - evidence/E-b3cf33a9b87b527fbc70201ee574e90e.yaml
   - evidence/E-b50fafb0ec0b582b8e40670c4f927568.yaml
-  - evidence/E-b5234ca4daab5431860aee3ce6c40c84.yaml
   - evidence/E-b68c24fc23745549bda92b4df7698d5a.yaml
-  - evidence/E-b78899171c735eb1b54112e7fdf4bd26.yaml
   - evidence/E-bbaf5d16d34b5169adb03a597a1d2f4d.yaml
   - evidence/E-bc27a15653e053018f0ce66cafdecd6e.yaml
   - evidence/E-bdce3fd890f059608eca7a5fd731228a.yaml
@@ -1025,12 +1030,11 @@ created:
   - evidence/E-bf6bbd9c26d957c690848af15caee257.yaml
   - evidence/E-c015dd5862ec508f8a12f5f1926d3773.yaml
   - evidence/E-c03221ee866d5e05ba28c204cb932c92.yaml
+  - evidence/E-c1e9eb1e769d5fed8b39413f191f998c.yaml
   - evidence/E-c262a614ef665dea95831163e26ebe4c.yaml
   - evidence/E-c631e07265075877a893d828f23528a9.yaml
   - evidence/E-c64e080567ac560d894b8c31920bcbdb.yaml
   - evidence/E-c8007731df1a5dc0816a70330aac287e.yaml
-  - evidence/E-c93d8c1450525ed6a360100fa4e7bb7a.yaml
-  - evidence/E-c94abf96074950ccab6ef8420ad07414.yaml
   - evidence/E-c9bfd2310839583d957df7d6255300dd.yaml
   - evidence/E-ca3f7e247f085ee1a810b8faa30c8b1f.yaml
   - evidence/E-cc2a718cc80056f1be28929ce86ba25e.yaml
@@ -1039,6 +1043,7 @@ created:
   - evidence/E-d3c128234740541d9decf39eb39b34e2.yaml
   - evidence/E-d4f398ec2c4a5cfe9488a4d60c4ccfeb.yaml
   - evidence/E-d681a8e816905ccea46d1f5b3f054f34.yaml
+  - evidence/E-d78e84bfaac855239e00401f7631b9a5.yaml
   - evidence/E-d80e425b34215d6192002afd8074443c.yaml
   - evidence/E-da1568edd3b55ed2becb2b64b2d01c87.yaml
   - evidence/E-daec78f00fcf52e6b0ec8a5837ac7526.yaml
@@ -1054,6 +1059,7 @@ created:
   - evidence/E-e6687834452851a0af41fc7f31bf4867.yaml
   - evidence/E-e6d4ee78c21054659d13ce20af788eb2.yaml
   - evidence/E-e93fb28d5e2c51678e3491168eb398a2.yaml
+  - evidence/E-e955bc3a52a25b2c9ffccfe72bb7597e.yaml
   - evidence/E-e96b45e5e3395a7b96b8170939ecfe2c.yaml
   - evidence/E-ec855a1170185f86849aff4583ee34a9.yaml
   - evidence/E-ed2ac2591a155f94b302815666ed96b4.yaml
@@ -1063,6 +1069,7 @@ created:
   - evidence/E-f37494ebca6550b38966cf42265bf985.yaml
   - evidence/E-f5ea67b7f5b15cf1943045ae0241ccd0.yaml
   - evidence/E-f87df827eb78540381d9a46e8e548d0d.yaml
+  - evidence/E-fc6c55301dae5801af68bae00ba25330.yaml
   - evidence/E-fe4e80fbd0e1580496e28a606d9adc7d.yaml
   - evidence/E-fe8b9aa5e57d54c0b7db4d7878f91195.yaml
   sources:
@@ -1076,6 +1083,7 @@ created:
   - sources/S-420394aa915158ecbc3d80b3ceaecd36.yaml
   - sources/S-875f71abd56f59c38435a58d5abc6acd.yaml
   - sources/S-8d2765473ec457dd848701e7945903a2.yaml
+  - sources/S-93edd0d4f5b759c79e5a244d9d6fd3a7.yaml
   - sources/S-9684860f0e0b5ec7a557c903d3f8f3ed.yaml
   - sources/S-9e1232c651395b4f8be02f016638212e.yaml
   - sources/S-b20adc4fc6f852b5a56115da6a6218fc.yaml
@@ -1085,7 +1093,6 @@ created:
   - sources/S-d18acf70d962518e8a64bef71d3b18c9.yaml
   - sources/S-e5be0b6b9a8c5667b47233b7ae071563.yaml
   - sources/S-f1a2fe031196532fa0b16d6b50c13ebd.yaml
-  - sources/S-f6729212a5675e65a0281233ea9676ac.yaml
   graph:
   - graph/R-003fff1758245c1185c749be8c80aa9d.yaml
   - graph/R-004884e3f7e15386ab3d8b7b79379cbe.yaml
@@ -1248,6 +1255,7 @@ created:
   - graph/R-4cef3747866d5808b24af51191f26130.yaml
   - graph/R-4dc2bff38c7d517fb73bb9454163f740.yaml
   - graph/R-4ef0643b4bb55adeb1405fcad93268aa.yaml
+  - graph/R-4f24b12f00f052e9b152464fc7dc04d0.yaml
   - graph/R-4f350ea5ee995467ad6d0abe264bbe32.yaml
   - graph/R-4f95af70509e5c8ba9248b8fb745d1db.yaml
   - graph/R-5019d5f0303c5b239d4da02e7d5e26ae.yaml
@@ -1349,6 +1357,7 @@ created:
   - graph/R-84287b392f3552d4a99eeac60a3f66bf.yaml
   - graph/R-84af310941105ce29efdead8d1c25dbc.yaml
   - graph/R-84f89f4403cf5e74ac17e5590113660d.yaml
+  - graph/R-854b8bf4cdd25a34ba14a01031bcf7b4.yaml
   - graph/R-85c6f58e7ab8587f983a050cd0f75be4.yaml
   - graph/R-85f8495d79145452a56f420f19f9873e.yaml
   - graph/R-86a13bb727615ecab5c57e054b087a35.yaml
@@ -1362,6 +1371,7 @@ created:
   - graph/R-8b287740545f5341950a6303bafd69be.yaml
   - graph/R-8b44775d727a552d90f90be6b5869252.yaml
   - graph/R-8b9f12bf6dd55ac690cf50f884cd8e7c.yaml
+  - graph/R-8bc38ef8e4335325bd4bc77771d55846.yaml
   - graph/R-8c0586d3c6b950d0a2e2a78e7d5db91e.yaml
   - graph/R-8c14ba3d88ea54e7a3efa689d7d105d0.yaml
   - graph/R-8c1fab2120e750b9a87bbd55ac5eedf3.yaml
@@ -1620,6 +1630,7 @@ touched_files:
 - claims/C-2029392ef4825839b18b98dc4268b856.yaml
 - claims/C-233a33ed35ca59d5866f20b3680dcdb7.yaml
 - claims/C-25d8eb314ac55e75bad1ba97577a3e1a.yaml
+- claims/C-28b0d6ac8a3f5219be25eec2fe215ed2.yaml
 - claims/C-29f46fb4085e5c9ca53a25723479c280.yaml
 - claims/C-2a1ca22dd45a59aea6473d1e629f5822.yaml
 - claims/C-2a3ef1677d1d55ee892007b54f07b975.yaml
@@ -1759,6 +1770,7 @@ touched_files:
 - evidence/E-040d6aaae1795b67b6629a8c77cd216a.yaml
 - evidence/E-04f5b81e3d56579699100bb296854f4d.yaml
 - evidence/E-068aa7098d0150cabe02be3fdeb9c7d3.yaml
+- evidence/E-06b8f806573a5aa68986f67bff2c81ea.yaml
 - evidence/E-095ab59622c35f22bdac3d5dd11f46ae.yaml
 - evidence/E-0aa812b061445e499d2a2c22486f97c0.yaml
 - evidence/E-0b538f33966e5e95a316fcafd71de79b.yaml
@@ -1769,6 +1781,7 @@ touched_files:
 - evidence/E-123b326a96cb5b80951a08ae5cddabce.yaml
 - evidence/E-124fcbf1507e5ac6bfa3c742dbb01132.yaml
 - evidence/E-1314f5d71a46569da4e83bf1f6baf442.yaml
+- evidence/E-14e7495e752a5f6d97536499018e1490.yaml
 - evidence/E-1978f46ac0f3559d8551ee522aaba18d.yaml
 - evidence/E-1b27e41f27925005b648d0bfcfbc324c.yaml
 - evidence/E-1bfe4dda83bb5afc82cb84dd28f59329.yaml
@@ -1776,7 +1789,6 @@ touched_files:
 - evidence/E-1e2217e3b2285e0ca1e7194abf6db543.yaml
 - evidence/E-22dd483fbf855a8c88758cad1944ff49.yaml
 - evidence/E-29c916d64b095fddbdb59e428da15f54.yaml
-- evidence/E-2c5487fe685355d89b944ccc05b740ce.yaml
 - evidence/E-2d972da22d9e5f36b81b9a3c8a397b33.yaml
 - evidence/E-2e079695a1ea5a6b8eb821c1564c6a8f.yaml
 - evidence/E-2f7e0debcb635a469aa1ee2a5e3c6570.yaml
@@ -1787,8 +1799,9 @@ touched_files:
 - evidence/E-366613a889bd5827bb9e841578d25f35.yaml
 - evidence/E-36b5b9f6cf8e57f1b126e12f51e23463.yaml
 - evidence/E-36c344bde81159bf80782b5aa1b570f4.yaml
-- evidence/E-37bbe5a3fdd65c82bd19a0ac5ced57b0.yaml
+- evidence/E-37359056b16855d8badacb99d4668fe9.yaml
 - evidence/E-3c516cf798b356b7a5c8673cc8569701.yaml
+- evidence/E-3c93991ff65851679b94cdf0ede5b299.yaml
 - evidence/E-3eca77e0d2375964a87c2fd1ee7e3fa6.yaml
 - evidence/E-3ed692ef90f655f4aa156e70b47757f2.yaml
 - evidence/E-449db356bb27548a935862df5e1e6150.yaml
@@ -1796,9 +1809,9 @@ touched_files:
 - evidence/E-4ae97b175d8e546797339413195cf8e0.yaml
 - evidence/E-511a6dc1c8515e1b839048122a13c1a9.yaml
 - evidence/E-555bda35cd855100a152524e50a10dc0.yaml
+- evidence/E-556633e23fdd5ad2887f688e0a9374c1.yaml
 - evidence/E-55c9193a17f052a68a5b46acce7b7a34.yaml
 - evidence/E-567674a443855f81ba845a970e33fdd9.yaml
-- evidence/E-57a1aeca370f54f09d36d959a42a5ee6.yaml
 - evidence/E-585b988d25ea5cecba8830abb509d3d6.yaml
 - evidence/E-59468781c83f5b4395f222ffe9055431.yaml
 - evidence/E-5cf6c2cf9efc5360bbbed8239fd96c1f.yaml
@@ -1817,14 +1830,13 @@ touched_files:
 - evidence/E-6fb9bea1e90552598497a415ea038207.yaml
 - evidence/E-7295b99cf1365a5eacd0b7ded514354f.yaml
 - evidence/E-735dea4cf86851109b8eaeeb4d31a018.yaml
-- evidence/E-745dee965094590c913f8413ad7cbba3.yaml
 - evidence/E-74fbe5bf4086529197310252c36efa11.yaml
 - evidence/E-756e66033d6a518f926947e65ebd8b82.yaml
 - evidence/E-77f7e0fb5ae6586d933882d19f36b6c6.yaml
 - evidence/E-7bd00bf1b0235eef8c107504b533fc45.yaml
 - evidence/E-7d042d06bb705af58d95310dbc23db5a.yaml
 - evidence/E-7d264865fdb25694bb05a43b823a82be.yaml
-- evidence/E-7eb4717d160c5fa7ad495d46d0af33ff.yaml
+- evidence/E-7d74fbb950f15d10b5312d5862204eae.yaml
 - evidence/E-7efbed512d825794ae29c63b6b9fb90b.yaml
 - evidence/E-7fb26857431654e187c40db286406193.yaml
 - evidence/E-7fde7f8f2da25991af6f898b45305110.yaml
@@ -1833,13 +1845,13 @@ touched_files:
 - evidence/E-885c42855a255bf6b6a2cc69f924aa49.yaml
 - evidence/E-890b82c37fce57118b564c49bb84f5b2.yaml
 - evidence/E-89690b8059ef5b9f8353613efbe85e31.yaml
+- evidence/E-8f4f5bbcdcd55aaea5710befa65c8467.yaml
 - evidence/E-90ede12db4da54d89c4eb89c16bb499b.yaml
 - evidence/E-9376f447b0b45612a8ee4570f055a899.yaml
 - evidence/E-95bf38faed515e7db6a514607d9ee2c4.yaml
 - evidence/E-9aa491b9a0915503b7ab807a1fd8875e.yaml
 - evidence/E-9b57f7e55996504abd16380f5b064eae.yaml
 - evidence/E-9d22cfa1f363572cac96e9b9a165d869.yaml
-- evidence/E-9d4636792cfe5693978f70c61722e414.yaml
 - evidence/E-a3fef70148e855539d96d6fb51f40af1.yaml
 - evidence/E-a66f593906015466aba85c772034fc72.yaml
 - evidence/E-a69399843f205c479d448ba5b71bd48f.yaml
@@ -1855,9 +1867,7 @@ touched_files:
 - evidence/E-afbce9d283955d4985ae804b2654db27.yaml
 - evidence/E-b3cf33a9b87b527fbc70201ee574e90e.yaml
 - evidence/E-b50fafb0ec0b582b8e40670c4f927568.yaml
-- evidence/E-b5234ca4daab5431860aee3ce6c40c84.yaml
 - evidence/E-b68c24fc23745549bda92b4df7698d5a.yaml
-- evidence/E-b78899171c735eb1b54112e7fdf4bd26.yaml
 - evidence/E-bbaf5d16d34b5169adb03a597a1d2f4d.yaml
 - evidence/E-bc27a15653e053018f0ce66cafdecd6e.yaml
 - evidence/E-bdce3fd890f059608eca7a5fd731228a.yaml
@@ -1865,12 +1875,11 @@ touched_files:
 - evidence/E-bf6bbd9c26d957c690848af15caee257.yaml
 - evidence/E-c015dd5862ec508f8a12f5f1926d3773.yaml
 - evidence/E-c03221ee866d5e05ba28c204cb932c92.yaml
+- evidence/E-c1e9eb1e769d5fed8b39413f191f998c.yaml
 - evidence/E-c262a614ef665dea95831163e26ebe4c.yaml
 - evidence/E-c631e07265075877a893d828f23528a9.yaml
 - evidence/E-c64e080567ac560d894b8c31920bcbdb.yaml
 - evidence/E-c8007731df1a5dc0816a70330aac287e.yaml
-- evidence/E-c93d8c1450525ed6a360100fa4e7bb7a.yaml
-- evidence/E-c94abf96074950ccab6ef8420ad07414.yaml
 - evidence/E-c9bfd2310839583d957df7d6255300dd.yaml
 - evidence/E-ca3f7e247f085ee1a810b8faa30c8b1f.yaml
 - evidence/E-cc2a718cc80056f1be28929ce86ba25e.yaml
@@ -1879,6 +1888,7 @@ touched_files:
 - evidence/E-d3c128234740541d9decf39eb39b34e2.yaml
 - evidence/E-d4f398ec2c4a5cfe9488a4d60c4ccfeb.yaml
 - evidence/E-d681a8e816905ccea46d1f5b3f054f34.yaml
+- evidence/E-d78e84bfaac855239e00401f7631b9a5.yaml
 - evidence/E-d80e425b34215d6192002afd8074443c.yaml
 - evidence/E-da1568edd3b55ed2becb2b64b2d01c87.yaml
 - evidence/E-daec78f00fcf52e6b0ec8a5837ac7526.yaml
@@ -1894,6 +1904,7 @@ touched_files:
 - evidence/E-e6687834452851a0af41fc7f31bf4867.yaml
 - evidence/E-e6d4ee78c21054659d13ce20af788eb2.yaml
 - evidence/E-e93fb28d5e2c51678e3491168eb398a2.yaml
+- evidence/E-e955bc3a52a25b2c9ffccfe72bb7597e.yaml
 - evidence/E-e96b45e5e3395a7b96b8170939ecfe2c.yaml
 - evidence/E-ec855a1170185f86849aff4583ee34a9.yaml
 - evidence/E-ed2ac2591a155f94b302815666ed96b4.yaml
@@ -1903,6 +1914,7 @@ touched_files:
 - evidence/E-f37494ebca6550b38966cf42265bf985.yaml
 - evidence/E-f5ea67b7f5b15cf1943045ae0241ccd0.yaml
 - evidence/E-f87df827eb78540381d9a46e8e548d0d.yaml
+- evidence/E-fc6c55301dae5801af68bae00ba25330.yaml
 - evidence/E-fe4e80fbd0e1580496e28a606d9adc7d.yaml
 - evidence/E-fe8b9aa5e57d54c0b7db4d7878f91195.yaml
 - graph/R-003fff1758245c1185c749be8c80aa9d.yaml
@@ -2066,6 +2078,7 @@ touched_files:
 - graph/R-4cef3747866d5808b24af51191f26130.yaml
 - graph/R-4dc2bff38c7d517fb73bb9454163f740.yaml
 - graph/R-4ef0643b4bb55adeb1405fcad93268aa.yaml
+- graph/R-4f24b12f00f052e9b152464fc7dc04d0.yaml
 - graph/R-4f350ea5ee995467ad6d0abe264bbe32.yaml
 - graph/R-4f95af70509e5c8ba9248b8fb745d1db.yaml
 - graph/R-5019d5f0303c5b239d4da02e7d5e26ae.yaml
@@ -2167,6 +2180,7 @@ touched_files:
 - graph/R-84287b392f3552d4a99eeac60a3f66bf.yaml
 - graph/R-84af310941105ce29efdead8d1c25dbc.yaml
 - graph/R-84f89f4403cf5e74ac17e5590113660d.yaml
+- graph/R-854b8bf4cdd25a34ba14a01031bcf7b4.yaml
 - graph/R-85c6f58e7ab8587f983a050cd0f75be4.yaml
 - graph/R-85f8495d79145452a56f420f19f9873e.yaml
 - graph/R-86a13bb727615ecab5c57e054b087a35.yaml
@@ -2180,6 +2194,7 @@ touched_files:
 - graph/R-8b287740545f5341950a6303bafd69be.yaml
 - graph/R-8b44775d727a552d90f90be6b5869252.yaml
 - graph/R-8b9f12bf6dd55ac690cf50f884cd8e7c.yaml
+- graph/R-8bc38ef8e4335325bd4bc77771d55846.yaml
 - graph/R-8c0586d3c6b950d0a2e2a78e7d5db91e.yaml
 - graph/R-8c14ba3d88ea54e7a3efa689d7d105d0.yaml
 - graph/R-8c1fab2120e750b9a87bbd55ac5eedf3.yaml
@@ -2415,6 +2430,7 @@ touched_files:
 - sources/S-420394aa915158ecbc3d80b3ceaecd36.yaml
 - sources/S-875f71abd56f59c38435a58d5abc6acd.yaml
 - sources/S-8d2765473ec457dd848701e7945903a2.yaml
+- sources/S-93edd0d4f5b759c79e5a244d9d6fd3a7.yaml
 - sources/S-9684860f0e0b5ec7a557c903d3f8f3ed.yaml
 - sources/S-9e1232c651395b4f8be02f016638212e.yaml
 - sources/S-b20adc4fc6f852b5a56115da6a6218fc.yaml
@@ -2424,7 +2440,6 @@ touched_files:
 - sources/S-d18acf70d962518e8a64bef71d3b18c9.yaml
 - sources/S-e5be0b6b9a8c5667b47233b7ae071563.yaml
 - sources/S-f1a2fe031196532fa0b16d6b50c13ebd.yaml
-- sources/S-f6729212a5675e65a0281233ea9676ac.yaml
 connection_review:
 - considered_claim_ids: []
   outcome: no_justified_connection
@@ -2515,8 +2530,9 @@ connection_review:
   - C-dc4d99b5989459b4b3d330860efd1d38
   - C-ce362442e8c05354a3ac0f0af6274685
   - C-d53d4e18c92c5e53b69f065eb6505a41
+  - C-28b0d6ac8a3f5219be25eec2fe215ed2
   outcome: linked
-  reason: Minimization. Actual steps. Local comparison control.
+  reason: Minimization. Actual steps. Unit control. Unrestricted control.
   candidate_id: c-best
 - considered_claim_ids:
   - C-c73d5f0f48845d5e89c8436ea252ef2a
@@ -3527,6 +3543,12 @@ connection_review:
   reason: Synchronized phases. Attainment method. Floor. Shifted counterpart.
   candidate_id: c-unit
 - considered_claim_ids:
+  - C-d53d4e18c92c5e53b69f065eb6505a41
+  - C-4aa9656749025f96a5c07fc55c0b65e6
+  outcome: linked
+  reason: Selected list. A different unit-scope control.
+  candidate_id: c-unrestricted
+- considered_claim_ids:
   - C-ac9fcc0f7ead5d85a5ba37defe895460
   - C-3e1926b09b8f5f8d90f4d0d41c9e1b02
   - C-1c4cc7c059265b958c2c645b675707c4
@@ -3564,17 +3586,17 @@ connection_review:
   candidate_id: c-witness
 follow_up_gaps: []
 counts:
-  created_claims: 153
+  created_claims: 154
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 499
+  created_connectors: 502
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: f46d5a3030f36b5fb6ac8ed9f00de7e60a890318e1dd826406fbd490c84019f4
-model_decisions_sha256: 8082e862e387c4aaaffa7f57427e1a5473fb7b8712c388dff93c7557da6164c5
+model_decisions_sha256: b983d15bcd51a1fdc70a27daa06133fac50817bf5f79a60e8da5d1a579003fea
 admission_decisions:
   claims:
     c-6574c04e90d2bb7f685c839c3ebddeb1:
@@ -3989,6 +4011,10 @@ admission_decisions:
       action: accept
       reason: Maximize the inverse additive constant over unit arrivals. The lift
         preserves all unit trees through depth 13.
+    c-unrestricted:
+      action: accept
+      reason: Exhaust inverse branches modulo three and replay every arrival forward.
+        The failures all involve a multiple of three.
     c-potential:
       action: accept
       reason: A drop 1→0 is covered by f/3. A rise 0→1 has ρ≤λ/2, so the extra sixth
@@ -4977,6 +5003,12 @@ admission_decisions:
       - c-unit
       outcome: linked
       reason: Relaxation. Required optimality.
+    c-unrestricted:
+      considered_claim_ids:
+      - c-witness
+      - C-4aa9656749025f96a5c07fc55c0b65e6
+      outcome: linked
+      reason: Selected list. A different unit-scope control.
     c-potential:
       considered_claim_ids:
       - c-outside
@@ -5274,8 +5306,9 @@ admission_decisions:
       - c-unit
       - c-exact
       - c-witness
+      - c-unrestricted
       outcome: linked
-      reason: Minimization. Actual steps. Local comparison control.
+      reason: Minimization. Actual steps. Unit control. Unrestricted control.
     c-pilot0:
       considered_claim_ids:
       - c-best
