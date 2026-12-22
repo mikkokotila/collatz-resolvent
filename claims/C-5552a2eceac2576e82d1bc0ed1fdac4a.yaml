@@ -1,0 +1,54 @@
+id: C-5552a2eceac2576e82d1bc0ed1fdac4a
+statement: Period study price 398 through row 54 and price 371 through row 14 reports
+  the following. Price 398 reportedly reached 187795554766 raw in 54 cells, with 260922143205
+  viable prefix keys counted once per cell and 2585 joins matched. Price 371 reached
+  21822856806 raw in 14 cells with 749 joins matched.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-7402827ee7d15afca091fb613dd64723
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Paired derivations and companion reports on ordinary positive Collatz. T halves
+        even inputs and maps odd x to (3x+1)/2. Any other sign, domain or sampling
+        is explicitly a comparison.
+      - Study scope — Period study price 398 through row 54 and price 371 through
+        row 14
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). A 43-pair list through Q≤10^12 assumes the stated
+        price 416 bound. A record means a strict new maximum of t ln 2 minus ln 3
+        times the cumulative odd departures.
+    observed: {}
+  outcome:
+    name: Reported checks at 54 of 66 and 14 of 74 cells
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Period study price 398 through row 54 and price 371 through row 14 reports
+        the following. Price 398 reportedly reached 187795554766 raw in 54 cells,
+        with 260922143205 viable prefix keys counted once per cell and 2585 joins
+        matched. Price 371 reached 21822856806 raw in 14 cells with 749 joins matched.
+  provenance:
+    evidence_ids:
+    - E-7402827ee7d15afca091fb613dd64723
+    source_ids:
+    - S-6d46762438fc57ceb9be0b5024d216d2
+    derivation:
+      kind: calculated
+      method: Reported checks at 54 of 66 and 14 of 74 cells
+      inputs:
+      - Study scope — Period study price 398 through row 54 and price 371 through
+        row 14
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). A 43-pair list through Q≤10^12 assumes the stated
+        price 416 bound. A record means a strict new maximum of t ln 2 minus ln 3
+        times the cumulative odd departures.
+edition:
+  submission_id: RUN-8d09baec8f5dd74710d61b4f8b230fa6
+  number: 1
