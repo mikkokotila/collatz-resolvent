@@ -1,0 +1,55 @@
+id: C-0c5ea22b27485338ace70243614e6e1b
+statement: Ordinary positive shortcut Collatz, least cycles excluding the trivial
+  shortcut loop 1→2→1, of period P with Q odd departures, Δ=P ln2−Q ln3, F=2075·2^60
+  and Y=3000FΔ, no width restriction. The potential maximizes over all positive starts
+  prime to three, including off-cycle starts. Let V_h be the maximum score over unit
+  paths of at most h shortcuts ending at a unit, with odd score 1000F/x−416 and even
+  score zero. Then Y−416Q is strictly less than the sum over cycle endpoints of V_104−V_103.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-b28f99c08b63592fa5d89536f866ee91
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision c2199650 of the positive shortcut Collatz model.
+      - Ordinary positive shortcut Collatz, least cycles excluding the trivial shortcut
+        loop 1→2→1, of period P with Q odd departures, Δ=P ln2−Q ln3, F=2075·2^60
+        and Y=3000FΔ, no width restriction.
+      - The potential maximizes over all positive starts prime to three, including
+        off-cycle starts.
+      - The inequality by itself supplies no numerical cap.
+    observed: {}
+  outcome:
+    name: Raw price 416 coverage (one-01)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz, least cycles excluding the trivial
+        shortcut loop 1→2→1, of period P with Q odd departures, Δ=P ln2−Q ln3, F=2075·2^60
+        and Y=3000FΔ, no width restriction. The potential maximizes over all positive
+        starts prime to three, including off-cycle starts. Let V_h be the maximum
+        score over unit paths of at most h shortcuts ending at a unit, with odd score
+        1000F/x−416 and even score zero. Then Y−416Q is strictly less than the sum
+        over cycle endpoints of V_104−V_103.
+  provenance:
+    evidence_ids:
+    - E-b28f99c08b63592fa5d89536f866ee91
+    source_ids:
+    - S-e55b5db9c93f53c19567b41bedeefcef
+    derivation:
+      kind: calculated
+      method: Raw price 416 coverage (one-01)
+      inputs:
+      - Ordinary positive shortcut Collatz, least cycles excluding the trivial shortcut
+        loop 1→2→1, of period P with Q odd departures, Δ=P ln2−Q ln3, F=2075·2^60
+        and Y=3000FΔ, no width restriction.
+      - The potential maximizes over all positive starts prime to three, including
+        off-cycle starts.
+      - The inequality by itself supplies no numerical cap.
+edition:
+  submission_id: RUN-029bff31bed7c9fc46d4d96ffc11f6c1
+  number: 1

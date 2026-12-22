@@ -1,0 +1,72 @@
+id: C-d059f16ce7fa5b66880f5c742288d7aa
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  Consider only hypothetical nontrivial positive integer cycles, excluding the shortcut
+  loop 1→2→1. Assume convergence below F=2075·2^60 and the 61 raw charge bounds on
+  successful runs in one/proof.md §1 with assertions, C++20, J=55, A=0 and default
+  PASS=130000000. Set M=3000F, Y=MΔ and B=5539890100555. A short arc is a nonempty
+  simple arc on such a least lap with p<217976794617 shortcuts or q<137528045312 odd
+  departures. D denotes the absolute difference of its endpoint values. Any two short
+  returns with D≤2268490239 share an arrival vertex, even when comparing across all
+  nontrivial cycles. Hence at most one cycle contains any of them. When P≥342624982812
+  a single arrival belongs to all such returns on that cycle, if any occur.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-02bb67b8c4155d9981e8abb95356c63a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - Consider only hypothetical nontrivial positive integer cycles, excluding the
+        shortcut loop 1→2→1. Assume convergence below F=2075·2^60 and the 61 raw charge
+        bounds on successful runs in one/proof.md §1 with assertions, C++20, J=55,
+        A=0 and default PASS=130000000. Set M=3000F, Y=MΔ and B=5539890100555. A short
+        arc is a nonempty simple arc on such a least lap with p<217976794617 shortcuts
+        or q<137528045312 odd departures. D denotes the absolute difference of its
+        endpoint values.
+    observed: {}
+  outcome:
+    name: Intersection of close returns
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. Consider only hypothetical nontrivial positive integer
+        cycles, excluding the shortcut loop 1→2→1. Assume convergence below F=2075·2^60
+        and the 61 raw charge bounds on successful runs in one/proof.md §1 with assertions,
+        C++20, J=55, A=0 and default PASS=130000000. Set M=3000F, Y=MΔ and B=5539890100555.
+        A short arc is a nonempty simple arc on such a least lap with p<217976794617
+        shortcuts or q<137528045312 odd departures. D denotes the absolute difference
+        of its endpoint values. Any two short returns with D≤2268490239 share an arrival
+        vertex, even when comparing across all nontrivial cycles. Hence at most one
+        cycle contains any of them. When P≥342624982812 a single arrival belongs to
+        all such returns on that cycle, if any occur.
+  provenance:
+    evidence_ids:
+    - E-02bb67b8c4155d9981e8abb95356c63a
+    source_ids:
+    - S-c03d58f478ed5b7ab3f80c8b1e8d0f05
+    derivation:
+      kind: calculated
+      method: Intersection of close returns
+      inputs:
+      - Consider only hypothetical nontrivial positive integer cycles, excluding the
+        shortcut loop 1→2→1. Assume convergence below F=2075·2^60 and the 61 raw charge
+        bounds on successful runs in one/proof.md §1 with assertions, C++20, J=55,
+        A=0 and default PASS=130000000. Set M=3000F, Y=MΔ and B=5539890100555. A short
+        arc is a nonempty simple arc on such a least lap with p<217976794617 shortcuts
+        or q<137528045312 odd departures. D denotes the absolute difference of its
+        endpoint values.
+edition:
+  submission_id: RUN-029bff31bed7c9fc46d4d96ffc11f6c1
+  number: 1
