@@ -1,0 +1,50 @@
+id: C-2a1ca22dd45a59aea6473d1e629f5822
+statement: A run of h highs costs at most .182h+.153 in reciprocal weight F/x. Assume
+  convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.
+  The conditional target has Q=930159797213, P=1474268398261. Here M is the cycle
+  minimum. H counts odd dates at or above 4M and T_4 upward crossings through 4M.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-861ec65aa1a951e48d0469388471ed11
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. The conditional target has Q=930159797213, P=1474268398261. Here M
+        is the cycle minimum. H counts odd dates at or above 4M and T_4 upward crossings
+        through 4M.
+    observed: {}
+  outcome:
+    name: High-run remainder
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A run of h highs costs at most .182h+.153 in reciprocal weight F/x. Assume
+        convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. The conditional target has Q=930159797213, P=1474268398261. Here M
+        is the cycle minimum. H counts odd dates at or above 4M and T_4 upward crossings
+        through 4M.
+  provenance:
+    evidence_ids:
+    - E-861ec65aa1a951e48d0469388471ed11
+    source_ids:
+    - S-0b1706d94de15da48498d8aede0320c2
+    derivation:
+      kind: calculated
+      method: High-run remainder
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. The conditional target has Q=930159797213, P=1474268398261. Here M
+        is the cycle minimum. H counts odd dates at or above 4M and T_4 upward crossings
+        through 4M.
+edition:
+  submission_id: RUN-61a795c2f69edadc39c9b096a13c6a21
+  number: 1

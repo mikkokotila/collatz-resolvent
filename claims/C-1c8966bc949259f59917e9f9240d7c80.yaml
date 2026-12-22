@@ -1,0 +1,57 @@
+id: C-1c8966bc949259f59917e9f9240d7c80
+statement: On B={r_i>0}, write n for size and a for run count. With λ=1+1/F, f=3^(−z)
+  below ln2/ln3 and zero otherwise, L=λΣ f and L_B its restriction, (1−D)X<L−2L_B/3+λa/3.
+  Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+  odd departures before first cycle entry over the parallel cycle segment. Let r_i=−d(q_i),
+  u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2 and E is Q less
+  the number of odd minima.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d10fb2a010865f509f9e9f94848761a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2
+        and E is Q less the number of odd minima.
+    observed: {}
+  outcome:
+    name: Cost of positive runs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On B={r_i>0}, write n for size and a for run count. With λ=1+1/F, f=3^(−z)
+        below ln2/ln3 and zero otherwise, L=λΣ f and L_B its restriction, (1−D)X<L−2L_B/3+λa/3.
+        Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2
+        and E is Q less the number of odd minima.
+  provenance:
+    evidence_ids:
+    - E-d10fb2a010865f509f9e9f94848761a7
+    source_ids:
+    - S-875f71abd56f59c38435a58d5abc6acd
+    derivation:
+      kind: calculated
+      method: Cost of positive runs
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2
+        and E is Q less the number of odd minima.
+edition:
+  submission_id: RUN-61a795c2f69edadc39c9b096a13c6a21
+  number: 1
