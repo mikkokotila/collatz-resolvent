@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-2c7ec5564c590d8d9ef2484c5beb0dec
 submission_id: RUN-2c7ec5564c590d8d9ef2484c5beb0dec
 input_method: source_material
-submission_sha256: a3faf9d47c1b502f0cf843354b35c134ca992e0288ef5d78733b2c4db915cc28
-completed_at: '2026-12-22T04:48:57.329576Z'
+submission_sha256: de0b62d055410782317ebe385752afd06c9093aa8d57dfe83ecef7e519e09d61
+completed_at: '2026-12-22T04:52:06.859552Z'
 claim_dispositions:
 - candidate_id: c-deae30adbb655b806d6d5e537c8331d8
   disposition: created
@@ -511,8 +511,8 @@ claim_dispositions:
 - candidate_id: c-tailbug
   disposition: created
   claim_id: C-849207ce8caf517b904504e965247c92
-  reason: The saved code checks 3^k<9·2^(l−1) for prefix length l and up to 51 odd
-    inputs.
+  reason: The saved code uses the corrected upper endpoint to check 3^k<9·2^(l−1)
+    for prefix length l and up to 51 odd inputs.
 - candidate_id: c-interruption
   disposition: created
   claim_id: C-b64265ef540e511da88e8590826fdea5
@@ -1287,6 +1287,7 @@ created:
   - evidence/E-432537b4ea015c5085f5a915fe134099.yaml
   - evidence/E-451d922b4e7f59ae85979ac22ba8de28.yaml
   - evidence/E-45e1c3892e9856c19d78b92fadfe1673.yaml
+  - evidence/E-47990a6e2b91524981c0181ec0635ef8.yaml
   - evidence/E-49480f019936550fb4f7eebb447ee8d2.yaml
   - evidence/E-4970b61fa14d5245a7d1cbed5ec581b0.yaml
   - evidence/E-49855b0f5db15e8faf991e4c9b5b4e56.yaml
@@ -1363,7 +1364,6 @@ created:
   - evidence/E-a8cc4acc805451eaa3d82e8a4fa519fd.yaml
   - evidence/E-a91c0aec19e85355a84b57def03fc6f8.yaml
   - evidence/E-a96223c39d9659dda4ad6338b9f127c0.yaml
-  - evidence/E-a9cc4416b69a5653ac18f8047ff75c2e.yaml
   - evidence/E-aa46bab2c1fb51b689639187bdda656c.yaml
   - evidence/E-aae4d087d45f5024b249fdd24cd30130.yaml
   - evidence/E-abf54c25f6e9551491251e63e17efe7e.yaml
@@ -2251,6 +2251,7 @@ touched_files:
 - evidence/E-432537b4ea015c5085f5a915fe134099.yaml
 - evidence/E-451d922b4e7f59ae85979ac22ba8de28.yaml
 - evidence/E-45e1c3892e9856c19d78b92fadfe1673.yaml
+- evidence/E-47990a6e2b91524981c0181ec0635ef8.yaml
 - evidence/E-49480f019936550fb4f7eebb447ee8d2.yaml
 - evidence/E-4970b61fa14d5245a7d1cbed5ec581b0.yaml
 - evidence/E-49855b0f5db15e8faf991e4c9b5b4e56.yaml
@@ -2327,7 +2328,6 @@ touched_files:
 - evidence/E-a8cc4acc805451eaa3d82e8a4fa519fd.yaml
 - evidence/E-a91c0aec19e85355a84b57def03fc6f8.yaml
 - evidence/E-a96223c39d9659dda4ad6338b9f127c0.yaml
-- evidence/E-a9cc4416b69a5653ac18f8047ff75c2e.yaml
 - evidence/E-aa46bab2c1fb51b689639187bdda656c.yaml
 - evidence/E-aae4d087d45f5024b249fdd24cd30130.yaml
 - evidence/E-abf54c25f6e9551491251e63e17efe7e.yaml
@@ -4149,7 +4149,7 @@ connection_review:
 - considered_claim_ids:
   - C-60e98902654e5dba880085dd89f888fb
   outcome: linked
-  reason: Physical prices.
+  reason: Context of the terminal price.
   candidate_id: c-tailbug
 - considered_claim_ids:
   - C-4b227ebdb15a523ca1c035162971e257
@@ -4308,7 +4308,7 @@ counts:
   released_claims: 0
 model_operations: []
 model_base_sha256: 58400815267282b3b4362117a1a2719956d7033a5d95d36701605156b2d3f787
-model_decisions_sha256: 459220242d4824421bb5399899d3012e7fa51626e22644bd58acb157be1ce80a
+model_decisions_sha256: 8e6d4ab7920df81763ee7870fc261fd998aeac6535df00158f8a3619390ce6c9
 admission_decisions:
   claims:
     c-deae30adbb655b806d6d5e537c8331d8:
@@ -4716,8 +4716,8 @@ admission_decisions:
         points are charged once at their earliest possible bin.
     c-tailbug:
       action: accept
-      reason: The saved code checks 3^k<9·2^(l−1) for prefix length l and up to 51
-        odd inputs.
+      reason: The saved code uses the corrected upper endpoint to check 3^k<9·2^(l−1)
+        for prefix length l and up to 51 odd inputs.
     c-interruption:
       action: accept
       reason: For h≥m use the distance-dependent shell floor and a geometric sum.
@@ -5802,7 +5802,7 @@ admission_decisions:
       considered_claim_ids:
       - c-mark
       outcome: linked
-      reason: Physical prices.
+      reason: Context of the terminal price.
     c-interruption:
       considered_claim_ids:
       - c-tailbug
