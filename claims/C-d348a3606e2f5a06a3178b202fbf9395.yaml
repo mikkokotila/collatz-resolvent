@@ -1,0 +1,59 @@
+id: C-d348a3606e2f5a06a3178b202fbf9395
+statement: Every start through 2^20 reaches 1 in at most 329 shortcuts. The largest
+  sum of ceiling(10^9/(3u)) over odd departures before first arrival is 229954505,
+  attained at 993. Positive shortcuts T(n)=n/2 for even n and (3n+1)/2 for odd n.
+  E(x,j) sums ln(1+1/(3u)) over odd departures before date j. Eligible inputs are
+  odd x>1 with 3x+1 not a power of two. A unit is prime to three. R_H is the minimum
+  over positive y with T^j x=T^t y, H≥j>t≥0, s=h_j(x)−h_t(y)≥1, of r=(2^(j−t)y/x)^(1/s),
+  where h counts odd departures. R is the infimum without a date limit. No imported
+  verification floor or width restriction.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-419cca0e0dfb5264b47f9fedfd09ffc3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Positive shortcuts T(n)=n/2 for even n and (3n+1)/2 for odd n. E(x,j) sums
+        ln(1+1/(3u)) over odd departures before date j. Eligible inputs are odd x>1
+        with 3x+1 not a power of two. A unit is prime to three. R_H is the minimum
+        over positive y with T^j x=T^t y, H≥j>t≥0, s=h_j(x)−h_t(y)≥1, of r=(2^(j−t)y/x)^(1/s),
+        where h counts odd departures. R is the infimum without a date limit. No imported
+        verification floor or width restriction.
+    observed: {}
+  outcome:
+    name: Delay study low
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every start through 2^20 reaches 1 in at most 329 shortcuts. The largest
+        sum of ceiling(10^9/(3u)) over odd departures before first arrival is 229954505,
+        attained at 993. Positive shortcuts T(n)=n/2 for even n and (3n+1)/2 for odd
+        n. E(x,j) sums ln(1+1/(3u)) over odd departures before date j. Eligible inputs
+        are odd x>1 with 3x+1 not a power of two. A unit is prime to three. R_H is
+        the minimum over positive y with T^j x=T^t y, H≥j>t≥0, s=h_j(x)−h_t(y)≥1,
+        of r=(2^(j−t)y/x)^(1/s), where h counts odd departures. R is the infimum without
+        a date limit. No imported verification floor or width restriction.
+  provenance:
+    evidence_ids:
+    - E-419cca0e0dfb5264b47f9fedfd09ffc3
+    source_ids:
+    - S-f780a6bcea2f5296ab5a014952fd080b
+    derivation:
+      kind: calculated
+      method: Delay study low
+      inputs:
+      - Positive shortcuts T(n)=n/2 for even n and (3n+1)/2 for odd n. E(x,j) sums
+        ln(1+1/(3u)) over odd departures before date j. Eligible inputs are odd x>1
+        with 3x+1 not a power of two. A unit is prime to three. R_H is the minimum
+        over positive y with T^j x=T^t y, H≥j>t≥0, s=h_j(x)−h_t(y)≥1, of r=(2^(j−t)y/x)^(1/s),
+        where h counts odd departures. R is the infimum without a date limit. No imported
+        verification floor or width restriction.
+edition:
+  submission_id: RUN-a27603561d9a823140add220369fef4d
+  number: 1

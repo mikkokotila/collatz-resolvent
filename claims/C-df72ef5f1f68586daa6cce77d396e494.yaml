@@ -1,0 +1,42 @@
+id: C-df72ef5f1f68586daa6cce77d396e494
+statement: There are 16,384 lifts per key. A 32-bit prefix coordinate starting at
+  bit 11 in the first cell or bit 12 elsewhere retains the 29 or 28 required bits
+  through length 40. Splitting at max(shift,L−15) preserves bucket-index addition.
+  Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9c31f3e3eac655c2900c76153091bbdf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+    observed: {}
+  outcome:
+    name: Split arithmetic for slot44
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: There are 16,384 lifts per key. A 32-bit prefix coordinate starting at
+        bit 11 in the first cell or bit 12 elsewhere retains the 29 or 28 required
+        bits through length 40. Splitting at max(shift,L−15) preserves bucket-index
+        addition. Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+  provenance:
+    evidence_ids:
+    - E-9c31f3e3eac655c2900c76153091bbdf
+    source_ids:
+    - S-c91b007f70e4546d8eb77a03b515b105
+    - S-83c9088630235e73afe42ce1e2aeb082
+    derivation:
+      kind: calculated
+      method: Split arithmetic for slot44
+      inputs:
+      - Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+edition:
+  submission_id: RUN-a27603561d9a823140add220369fef4d
+  number: 1

@@ -1,0 +1,44 @@
+id: C-18e36bcc61db51e491ce656e856a19d7
+statement: At origin 3851 the full arena, live keys, event arrays, cached atoms and
+  dense accumulator peak at 11,613,748,880 logical bytes and a conservative 15,618,354,608
+  bytes in the doubling-capacity model including growth. The profile excludes maps,
+  headers and allocator overhead. It gives no total RSS bound. Finite controls on
+  the 440 plan, H=96 and J=50. No convergence assumption.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d3753574cfbb502e94f0c6482a18fa72
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+    observed: {}
+  outcome:
+    name: Split arithmetic for storage44
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At origin 3851 the full arena, live keys, event arrays, cached atoms and
+        dense accumulator peak at 11,613,748,880 logical bytes and a conservative
+        15,618,354,608 bytes in the doubling-capacity model including growth. The
+        profile excludes maps, headers and allocator overhead. It gives no total RSS
+        bound. Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+  provenance:
+    evidence_ids:
+    - E-d3753574cfbb502e94f0c6482a18fa72
+    source_ids:
+    - S-c91b007f70e4546d8eb77a03b515b105
+    - S-83c9088630235e73afe42ce1e2aeb082
+    derivation:
+      kind: calculated
+      method: Split arithmetic for storage44
+      inputs:
+      - Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+edition:
+  submission_id: RUN-a27603561d9a823140add220369fef4d
+  number: 1
