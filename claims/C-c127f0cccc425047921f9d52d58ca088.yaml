@@ -1,7 +1,8 @@
 id: C-c127f0cccc425047921f9d52d58ca088
 statement: At the equality cases, the cyclic log heights satisfy the necessary normalized
   constraints in pressure.md §1 including X₀≤f₀+80 and max(X_i,X_j)≥n_t+f_t+min(u_i,u_j)+αw
-  before normalization. Conditional on convergence below F=2075 times 2^60, all widths.
+  before normalization. Restricted to the 49 candidate pairs through Q=10^12 under
+  convergence below F=2075 times 2^60, all widths.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -16,7 +17,8 @@ envelope:
         x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
         put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
         and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
-      - Numerical results use convergence below F=2075 times 2^60.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
     observed: {}
   outcome:
     name: Closed system of height inequalities
@@ -26,8 +28,8 @@ envelope:
       type: qualitative
       text: At the equality cases, the cyclic log heights satisfy the necessary normalized
         constraints in pressure.md §1 including X₀≤f₀+80 and max(X_i,X_j)≥n_t+f_t+min(u_i,u_j)+αw
-        before normalization. Conditional on convergence below F=2075 times 2^60,
-        all widths.
+        before normalization. Restricted to the 49 candidate pairs through Q=10^12
+        under convergence below F=2075 times 2^60, all widths.
   provenance:
     evidence_ids:
     - E-12dfbff77e805e12a6cd1f49d942156c
@@ -38,7 +40,8 @@ envelope:
       kind: calculated
       method: Closed system of height inequalities
       inputs:
-      - Numerical results use convergence below F=2075 times 2^60.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
 edition:
   submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
   number: 1

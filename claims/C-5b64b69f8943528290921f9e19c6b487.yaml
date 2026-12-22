@@ -1,7 +1,7 @@
 id: C-5b64b69f8943528290921f9e19c6b487
 statement: For any s=6 on the 49 rows the geometric test requires J≥4517751700. The
-  reciprocal-only test gives 3683968903 uniformly. Conditional on convergence below
-  F=2075 times 2^60, all widths.
+  reciprocal-only test gives 3683968903 uniformly. Restricted to the 49 candidate
+  pairs through Q=10^12 under convergence below F=2075 times 2^60, all widths.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -16,7 +16,8 @@ envelope:
         x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
         put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
         and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
-      - Numerical results use convergence below F=2075 times 2^60.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
     observed: {}
   outcome:
     name: First six-change cost
@@ -25,8 +26,8 @@ envelope:
     value:
       type: qualitative
       text: For any s=6 on the 49 rows the geometric test requires J≥4517751700. The
-        reciprocal-only test gives 3683968903 uniformly. Conditional on convergence
-        below F=2075 times 2^60, all widths.
+        reciprocal-only test gives 3683968903 uniformly. Restricted to the 49 candidate
+        pairs through Q=10^12 under convergence below F=2075 times 2^60, all widths.
   provenance:
     evidence_ids:
     - E-7b0eae708ea35106a66cb7d6008ce24a
@@ -37,7 +38,8 @@ envelope:
       kind: calculated
       method: First six-change cost
       inputs:
-      - Numerical results use convergence below F=2075 times 2^60.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
 edition:
   submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
   number: 1

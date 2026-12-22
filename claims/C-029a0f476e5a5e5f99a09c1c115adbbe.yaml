@@ -1,6 +1,7 @@
 id: C-029a0f476e5a5e5f99a09c1c115adbbe
-statement: Whenever c>0, αL≤(eg+2−2/α)(L−c)+e(58e+132) on the 49 rows. Conditional
-  on convergence below F=2075 times 2^60, all widths.
+statement: Whenever c>0, αL≤(eg+2−2/α)(L−c)+e(58e+132) on the 49 rows. Restricted
+  to the 49 candidate pairs through Q=10^12 under convergence below F=2075 times 2^60,
+  all widths.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -15,7 +16,8 @@ envelope:
         x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
         put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
         and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
-      - Numerical results use convergence below F=2075 times 2^60.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
     observed: {}
   outcome:
     name: Cost of missing the low region
@@ -23,8 +25,9 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: Whenever c>0, αL≤(eg+2−2/α)(L−c)+e(58e+132) on the 49 rows. Conditional
-        on convergence below F=2075 times 2^60, all widths.
+      text: Whenever c>0, αL≤(eg+2−2/α)(L−c)+e(58e+132) on the 49 rows. Restricted
+        to the 49 candidate pairs through Q=10^12 under convergence below F=2075 times
+        2^60, all widths.
   provenance:
     evidence_ids:
     - E-e8353eb13617523facf461b3fbef5b6d
@@ -35,7 +38,8 @@ envelope:
       kind: calculated
       method: Cost of missing the low region
       inputs:
-      - Numerical results use convergence below F=2075 times 2^60.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
 edition:
   submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
   number: 1

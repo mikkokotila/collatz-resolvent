@@ -1,7 +1,9 @@
 id: C-6695c5c2195d5925a3947f9123915f8f
 statement: At two mismatch dates with the same side larger and both relative gaps
-  at least 1−2^(−p), the log gap error over n<H dates is at most (.535H+17)/(3F)+1/(2^p−1),
-  even for differing window totals.
+  at least 1−2^(−p), the natural-log error |ln(d′/d)−n ln 3+A ln 2| over 0<n<H dates,
+  where d and d′ are absolute differences and A counts divisions on the larger side,
+  is at most (.535H+17)/(3F)+1/(2^p−1), even for differing window totals. Conditional
+  on convergence below F=2075 times 2^60.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -26,8 +28,10 @@ envelope:
     value:
       type: qualitative
       text: At two mismatch dates with the same side larger and both relative gaps
-        at least 1−2^(−p), the log gap error over n<H dates is at most (.535H+17)/(3F)+1/(2^p−1),
-        even for differing window totals.
+        at least 1−2^(−p), the natural-log error |ln(d′/d)−n ln 3+A ln 2| over 0<n<H
+        dates, where d and d′ are absolute differences and A counts divisions on the
+        larger side, is at most (.535H+17)/(3F)+1/(2^p−1), even for differing window
+        totals. Conditional on convergence below F=2075 times 2^60.
   provenance:
     evidence_ids:
     - E-a7129ff42c5c51df8368a307a855d2cb
