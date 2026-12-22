@@ -1,0 +1,50 @@
+id: C-193fb81af69b5695a25568cb0aa0dc3a
+statement: On a least lap, add a external states for every block with b≥2 to Σ_runs
+  Σ_{r=1}^a floor(b/(2·3^(r−1))). The additions and the guaranteed r=1,2 starts have
+  distinct phase labels. For a=277,…,281 with b=162 this gives at least 398,…,402
+  external states per occurrence, counting all guaranteed depths. Ordinary positive
+  shortcut map, no verification or width assumptions. O and E are odd and even shortcut
+  departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e311029c07935756b8ef1e95bbd4679b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Ordinary positive shortcut map, no verification or width assumptions. O and
+        E are odd and even shortcut departures. For cycle statements use a least lap
+        and maximal cyclic O^a E^b runs.
+    observed: {}
+  outcome:
+    name: Additional distinct states
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On a least lap, add a external states for every block with b≥2 to Σ_runs
+        Σ_{r=1}^a floor(b/(2·3^(r−1))). The additions and the guaranteed r=1,2 starts
+        have distinct phase labels. For a=277,…,281 with b=162 this gives at least
+        398,…,402 external states per occurrence, counting all guaranteed depths.
+        Ordinary positive shortcut map, no verification or width assumptions. O and
+        E are odd and even shortcut departures. For cycle statements use a least lap
+        and maximal cyclic O^a E^b runs.
+  provenance:
+    evidence_ids:
+    - E-e311029c07935756b8ef1e95bbd4679b
+    source_ids:
+    - S-da506c7b46df51ed88c61cb51d1ff630
+    derivation:
+      kind: calculated
+      method: Additional distinct states
+      inputs:
+      - Ordinary positive shortcut map, no verification or width assumptions. O and
+        E are odd and even shortcut departures. For cycle statements use a least lap
+        and maximal cyclic O^a E^b runs.
+edition:
+  submission_id: RUN-604a38149fbfb009151ebe1d1e2b1b26
+  number: 1

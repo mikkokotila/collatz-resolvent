@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-604a38149fbfb009151ebe1d1e2b1b26
 submission_id: RUN-604a38149fbfb009151ebe1d1e2b1b26
 input_method: source_material
-submission_sha256: c8d948bf456902a6696c412739b86b991147be829c053048d3be10b20a91a99a
-completed_at: '2026-12-22T09:31:36.310544Z'
+submission_sha256: b8ea9e1e61aab5fe92471f6643d0675aaa0470c32c69fbaa35832807ee6f863a
+completed_at: '2026-12-22T09:39:14.326069Z'
 claim_dispositions:
 - candidate_id: c-928974f09ebf604810530b6ee889cb62
   disposition: created
@@ -419,6 +419,18 @@ claim_dispositions:
   claim_id: C-cad2cdc75b715dc9bd5f3a66b1e530b5
   reason: The terminal slope exceeds one and there is no descent, yet r=5 suffices
     for the incoming source. Count 81+27+9+3+1.
+- candidate_id: c-second
+  disposition: created
+  claim_id: C-b2816baf2bc5542fbcb62d812b8eb9ba
+  reason: Writing x+1=2^a u gives 3^(a−1)u≡3 mod 4, so T^a v=w_(2,1). At x=9 the one-E
+    comparison gives 1 and 7. The half-size merger already rules out the five families
+    as least basin sources.
+- candidate_id: c-extend
+  disposition: created
+  claim_id: C-193fb81af69b5695a25568cb0aa0dc3a
+  reason: The path from v adds first-entry depths 2 through a+1 at the second even
+    endpoint. Its labels use offsets 1 through a. The depth-one and depth-two guaranteed
+    starts have larger offsets interior to the same block.
 - candidate_id: c-arbitrary
   disposition: created
   claim_id: C-98fe621d9d5d5af3b5b1e9b013ec7490
@@ -460,6 +472,7 @@ created:
   - claims/C-110a1a023b1553d1ac11f89d0364aeb1.yaml
   - claims/C-14372e3a804c59f78661327d01585b16.yaml
   - claims/C-182e9be0174e5d189d20b5655644d6e8.yaml
+  - claims/C-193fb81af69b5695a25568cb0aa0dc3a.yaml
   - claims/C-1b21049e9da85e61b409825b313fb888.yaml
   - claims/C-1cd97b9559d558859992193804f4536a.yaml
   - claims/C-207219dd6c1a52ab93b8597558459c0a.yaml
@@ -512,6 +525,7 @@ created:
   - claims/C-b0262d50fd9c57f0bd1c494d449d4fc2.yaml
   - claims/C-b0c2532dfcc953e39559c0ad1b9ddaa7.yaml
   - claims/C-b154ab367666573aa0eca6411812b166.yaml
+  - claims/C-b2816baf2bc5542fbcb62d812b8eb9ba.yaml
   - claims/C-b9ea922943f05ec3beb21cb6770c4f42.yaml
   - claims/C-bb9e6efc82d7536fa3ba19e7870aae87.yaml
   - claims/C-c13b8e94613f5635b73f4bde234bbd8e.yaml
@@ -602,8 +616,8 @@ created:
   - evidence/E-a8d83835219953598b0f4a1448fea362.yaml
   - evidence/E-aa437fdad8f654298c0e305fefd7f596.yaml
   - evidence/E-adffb00058fe5991b1a22b914b2734e0.yaml
+  - evidence/E-b0c4932899145e79895c1fa38cab4228.yaml
   - evidence/E-b0dfc97f11785586b03c325ba410e00b.yaml
-  - evidence/E-b339104b9eba50de80ae4b5fd823c8eb.yaml
   - evidence/E-b7a254a5e23158b39a10955d8bb435fa.yaml
   - evidence/E-b8bfd84cb769518bb38809b71f962ec8.yaml
   - evidence/E-bb230ebace035cd683c8154835804e2b.yaml
@@ -619,7 +633,9 @@ created:
   - evidence/E-d0a5856de002566b923f0f791e77e36a.yaml
   - evidence/E-d471d84fa4d25859a9ae75faa80a6de3.yaml
   - evidence/E-d5da3bdeee8155e1beae56e8ce16b48f.yaml
+  - evidence/E-d7c0b1287b945bfcb262662a19fa1366.yaml
   - evidence/E-dd70daa6acca5507b9079d60cf6d24a7.yaml
+  - evidence/E-e311029c07935756b8ef1e95bbd4679b.yaml
   - evidence/E-ee1bf567a4bd50fb9efdf1bdaefaf24a.yaml
   - evidence/E-f6b45a1ef74755f299fa20be88a6d66e.yaml
   - evidence/E-f78801c976b45825b918757a77cb67d0.yaml
@@ -678,6 +694,7 @@ created:
   - graph/R-24c674ccfe19563c9a0350ce29d16948.yaml
   - graph/R-25aa403d82d35aa9aeb8863d504308d6.yaml
   - graph/R-26e913ba2ac15a739f1207d236312024.yaml
+  - graph/R-2b1d58ddb4315b68bfef0baf080e09b4.yaml
   - graph/R-2d4d4e4b414f54f0ad59f966c891df41.yaml
   - graph/R-2de669b94178523086d578fe4c2b43db.yaml
   - graph/R-3078a1401be25204a3149e7b430b2a6c.yaml
@@ -691,6 +708,7 @@ created:
   - graph/R-3bb9650ab4145eb6a28c2a9205b952d5.yaml
   - graph/R-3e81755007f2573aa908696b015744e5.yaml
   - graph/R-415730c3fb7259b1a7c18b1f88e25cb8.yaml
+  - graph/R-416b24bbb6db5ff2b6cb179c239779d6.yaml
   - graph/R-41a0dd6e92df5fca897f3df978b43c9c.yaml
   - graph/R-457437fb41e85ac3b87642ac6af8fc05.yaml
   - graph/R-4651209c3cca5d38a1092a116957a393.yaml
@@ -704,6 +722,7 @@ created:
   - graph/R-4f7413c86c1755609577980f1dfe3b7a.yaml
   - graph/R-5274354400515024936ee00fbf46a81f.yaml
   - graph/R-53152b60a1b85f638b3ed3d7aacfee33.yaml
+  - graph/R-59d78804ea31565e8ec2a335881e5d64.yaml
   - graph/R-5a5b53fee1cd50c8b61ee3fb0bd5bbcf.yaml
   - graph/R-5b22c9a67d6a5e55804eeae864d578ba.yaml
   - graph/R-5c7f3cf98fa45e85a8bdad85f8199b7d.yaml
@@ -723,6 +742,7 @@ created:
   - graph/R-82a015a7a7c15845a7e9875e99ab50ce.yaml
   - graph/R-8328ba6330fd53e295be6ee8342608aa.yaml
   - graph/R-868cc628e7355f80981bf9bdffe70406.yaml
+  - graph/R-87658319815f5ab7be2b843fe484620a.yaml
   - graph/R-89e9c9f59f7e5c8f998e5396ce6f270c.yaml
   - graph/R-8bd99f00df715169a4f548f32cef15d9.yaml
   - graph/R-8c342429758058439787b31e32fc628e.yaml
@@ -801,6 +821,7 @@ created:
   - graph/R-efe7151b1b5a550a8fb3fa88dd494ba6.yaml
   - graph/R-f07f708fff74579694477a729d7f0eb5.yaml
   - graph/R-f0cb2ae813b656579ea15f0fc9e57e04.yaml
+  - graph/R-f25b59d73f7857289b4cbcf351e810a9.yaml
   - graph/R-f4b06b3adb2951ff9804ff6aa6f28bc1.yaml
   - graph/R-f4d3820ea12651c594f475d2e0e3d51e.yaml
   - graph/R-f94ccdbd0ccb53e7a64457981050dec1.yaml
@@ -831,6 +852,7 @@ touched_files:
 - claims/C-110a1a023b1553d1ac11f89d0364aeb1.yaml
 - claims/C-14372e3a804c59f78661327d01585b16.yaml
 - claims/C-182e9be0174e5d189d20b5655644d6e8.yaml
+- claims/C-193fb81af69b5695a25568cb0aa0dc3a.yaml
 - claims/C-1b21049e9da85e61b409825b313fb888.yaml
 - claims/C-1cd97b9559d558859992193804f4536a.yaml
 - claims/C-207219dd6c1a52ab93b8597558459c0a.yaml
@@ -883,6 +905,7 @@ touched_files:
 - claims/C-b0262d50fd9c57f0bd1c494d449d4fc2.yaml
 - claims/C-b0c2532dfcc953e39559c0ad1b9ddaa7.yaml
 - claims/C-b154ab367666573aa0eca6411812b166.yaml
+- claims/C-b2816baf2bc5542fbcb62d812b8eb9ba.yaml
 - claims/C-b9ea922943f05ec3beb21cb6770c4f42.yaml
 - claims/C-bb9e6efc82d7536fa3ba19e7870aae87.yaml
 - claims/C-c13b8e94613f5635b73f4bde234bbd8e.yaml
@@ -972,8 +995,8 @@ touched_files:
 - evidence/E-a8d83835219953598b0f4a1448fea362.yaml
 - evidence/E-aa437fdad8f654298c0e305fefd7f596.yaml
 - evidence/E-adffb00058fe5991b1a22b914b2734e0.yaml
+- evidence/E-b0c4932899145e79895c1fa38cab4228.yaml
 - evidence/E-b0dfc97f11785586b03c325ba410e00b.yaml
-- evidence/E-b339104b9eba50de80ae4b5fd823c8eb.yaml
 - evidence/E-b7a254a5e23158b39a10955d8bb435fa.yaml
 - evidence/E-b8bfd84cb769518bb38809b71f962ec8.yaml
 - evidence/E-bb230ebace035cd683c8154835804e2b.yaml
@@ -989,7 +1012,9 @@ touched_files:
 - evidence/E-d0a5856de002566b923f0f791e77e36a.yaml
 - evidence/E-d471d84fa4d25859a9ae75faa80a6de3.yaml
 - evidence/E-d5da3bdeee8155e1beae56e8ce16b48f.yaml
+- evidence/E-d7c0b1287b945bfcb262662a19fa1366.yaml
 - evidence/E-dd70daa6acca5507b9079d60cf6d24a7.yaml
+- evidence/E-e311029c07935756b8ef1e95bbd4679b.yaml
 - evidence/E-ee1bf567a4bd50fb9efdf1bdaefaf24a.yaml
 - evidence/E-f6b45a1ef74755f299fa20be88a6d66e.yaml
 - evidence/E-f78801c976b45825b918757a77cb67d0.yaml
@@ -1023,6 +1048,7 @@ touched_files:
 - graph/R-24c674ccfe19563c9a0350ce29d16948.yaml
 - graph/R-25aa403d82d35aa9aeb8863d504308d6.yaml
 - graph/R-26e913ba2ac15a739f1207d236312024.yaml
+- graph/R-2b1d58ddb4315b68bfef0baf080e09b4.yaml
 - graph/R-2d4d4e4b414f54f0ad59f966c891df41.yaml
 - graph/R-2de669b94178523086d578fe4c2b43db.yaml
 - graph/R-3078a1401be25204a3149e7b430b2a6c.yaml
@@ -1036,6 +1062,7 @@ touched_files:
 - graph/R-3bb9650ab4145eb6a28c2a9205b952d5.yaml
 - graph/R-3e81755007f2573aa908696b015744e5.yaml
 - graph/R-415730c3fb7259b1a7c18b1f88e25cb8.yaml
+- graph/R-416b24bbb6db5ff2b6cb179c239779d6.yaml
 - graph/R-41a0dd6e92df5fca897f3df978b43c9c.yaml
 - graph/R-457437fb41e85ac3b87642ac6af8fc05.yaml
 - graph/R-4651209c3cca5d38a1092a116957a393.yaml
@@ -1049,6 +1076,7 @@ touched_files:
 - graph/R-4f7413c86c1755609577980f1dfe3b7a.yaml
 - graph/R-5274354400515024936ee00fbf46a81f.yaml
 - graph/R-53152b60a1b85f638b3ed3d7aacfee33.yaml
+- graph/R-59d78804ea31565e8ec2a335881e5d64.yaml
 - graph/R-5a5b53fee1cd50c8b61ee3fb0bd5bbcf.yaml
 - graph/R-5b22c9a67d6a5e55804eeae864d578ba.yaml
 - graph/R-5c7f3cf98fa45e85a8bdad85f8199b7d.yaml
@@ -1068,6 +1096,7 @@ touched_files:
 - graph/R-82a015a7a7c15845a7e9875e99ab50ce.yaml
 - graph/R-8328ba6330fd53e295be6ee8342608aa.yaml
 - graph/R-868cc628e7355f80981bf9bdffe70406.yaml
+- graph/R-87658319815f5ab7be2b843fe484620a.yaml
 - graph/R-89e9c9f59f7e5c8f998e5396ce6f270c.yaml
 - graph/R-8bd99f00df715169a4f548f32cef15d9.yaml
 - graph/R-8c342429758058439787b31e32fc628e.yaml
@@ -1146,6 +1175,7 @@ touched_files:
 - graph/R-efe7151b1b5a550a8fb3fa88dd494ba6.yaml
 - graph/R-f07f708fff74579694477a729d7f0eb5.yaml
 - graph/R-f0cb2ae813b656579ea15f0fc9e57e04.yaml
+- graph/R-f25b59d73f7857289b4cbcf351e810a9.yaml
 - graph/R-f4b06b3adb2951ff9804ff6aa6f28bc1.yaml
 - graph/R-f4d3820ea12651c594f475d2e0e3d51e.yaml
 - graph/R-f94ccdbd0ccb53e7a64457981050dec1.yaml
@@ -1302,6 +1332,15 @@ connection_review:
   reason: Archived direct count.
   candidate_id: c-entry
 - considered_claim_ids:
+  - C-b2816baf2bc5542fbcb62d812b8eb9ba
+  - C-7cdc0b6af3415a348fc27f328b280524
+  - C-52d537c72aa657faa58c41128829cc49
+  - C-10712c42372a5c159510fed8a194555c
+  outcome: linked
+  reason: Longer path. Earlier external count. Distinct offsets of the two layers.
+    Packing for distinct labels.
+  candidate_id: c-extend
+- considered_claim_ids:
   - C-c13b8e94613f5635b73f4bde234bbd8e
   - C-7eb25c89f9f45794bdc7466204702c3b
   - C-b3ab135415c55c46ac995afbee32e47a
@@ -1338,10 +1377,9 @@ connection_review:
   reason: Earlier price with integrality.
   candidate_id: c-forest1
 - considered_claim_ids:
-  - C-e36fb65b5c0a56d9a19f15a39ac680fd
-  - C-110a1a023b1553d1ac11f89d0364aeb1
+  - C-2181135cf4505361809c8ed6fbad8649
   outcome: linked
-  reason: Second-partner rule. Filtered ceilings.
+  reason: Earlier joint age certificate for the same row.
   candidate_id: c-forest2
 - considered_claim_ids:
   - C-e36fb65b5c0a56d9a19f15a39ac680fd
@@ -1646,6 +1684,12 @@ connection_review:
   candidate_id: c-rescan
 - considered_claim_ids:
   - C-c13b8e94613f5635b73f4bde234bbd8e
+  - C-cad2cdc75b715dc9bd5f3a66b1e530b5
+  outcome: linked
+  reason: Earlier neighbor mechanism. Shorter visitor comparison.
+  candidate_id: c-second
+- considered_claim_ids:
+  - C-c13b8e94613f5635b73f4bde234bbd8e
   - C-b3ab135415c55c46ac995afbee32e47a
   outcome: linked
   reason: Intermediate source. Previous count.
@@ -1704,17 +1748,17 @@ connection_review:
   candidate_id: c-valuation
 follow_up_gaps: []
 counts:
-  created_claims: 86
+  created_claims: 88
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 160
+  created_connectors: 165
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: a5218cd9e757ab17a50eb879a8121823ac2051dc789b1587ef71c36c1000580f
-model_decisions_sha256: 88e18c6a2ff6de1ee71c1e35c3d0abc1529eb00659fb176243bb968faeeaaca7
+model_decisions_sha256: b1b9acb09d4aae58b34fee1d6119b4b0bd1da04e0dbba1f667db6f18ae0727d5
 admission_decisions:
   claims:
     c-928974f09ebf604810530b6ee889cb62:
@@ -2056,6 +2100,16 @@ admission_decisions:
       action: accept
       reason: The terminal slope exceeds one and there is no descent, yet r=5 suffices
         for the incoming source. Count 81+27+9+3+1.
+    c-second:
+      action: accept
+      reason: Writing x+1=2^a u gives 3^(a−1)u≡3 mod 4, so T^a v=w_(2,1). At x=9 the
+        one-E comparison gives 1 and 7. The half-size merger already rules out the
+        five families as least basin sources.
+    c-extend:
+      action: accept
+      reason: The path from v adds first-entry depths 2 through a+1 at the second
+        even endpoint. Its labels use offsets 1 through a. The depth-one and depth-two
+        guaranteed starts have larger offsets interior to the same block.
     c-arbitrary:
       action: accept
       reason: Choose u inverse to 3^a modulo 2^d. Then 1≤λ<3/2 and τλ≤1−τ. All these
@@ -2498,10 +2552,9 @@ admission_decisions:
       reason: Earlier price with integrality.
     c-forest2:
       considered_claim_ids:
-      - c-later
-      - c-fees
+      - c-jointprice
       outcome: linked
-      reason: Second-partner rule. Filtered ceilings.
+      reason: Earlier joint age certificate for the same row.
     c-forest3:
       considered_claim_ids:
       - c-later
@@ -2569,6 +2622,21 @@ admission_decisions:
       - c-transfer
       outcome: linked
       reason: Distinctness by first entry. Ratio upper.
+    c-second:
+      considered_claim_ids:
+      - c-fork
+      - c-five
+      outcome: linked
+      reason: Earlier neighbor mechanism. Shorter visitor comparison.
+    c-extend:
+      considered_claim_ids:
+      - c-second
+      - c-branches
+      - c-branchlabels
+      - c-translated
+      outcome: linked
+      reason: Longer path. Earlier external count. Distinct offsets of the two layers.
+        Packing for distinct labels.
     c-arbitrary:
       considered_claim_ids:
       - c-transfer

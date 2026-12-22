@@ -1345,8 +1345,7 @@
         "Written mathematical arguments and finite arithmetic checks, subject to the stated inherited inputs. No proof-kernel verification of this submission. Upper bounds on candidates or counts allow exceptions. Incoming reports are attributed separately. No proof of universal exclusion or priority claim."
       ],
       "premise_claim_ids": [
-        "c-later",
-        "c-fees"
+        "c-jointprice"
       ]
     },
     {
@@ -1514,6 +1513,36 @@
       "premise_claim_ids": [
         "c-branches",
         "c-transfer"
+      ]
+    },
+    {
+      "id": "e-second",
+      "kind": "derivation",
+      "summary": "Writing x+1=2^a u gives 3^(a−1)u≡3 mod 4, so T^a v=w_(2,1). At x=9 the one-E comparison gives 1 and 7. The half-size merger already rules out the five families as least basin sources.",
+      "source_ids": [
+        "s-runs"
+      ],
+      "independent": false,
+      "limitations": [
+        "Written mathematical arguments and finite arithmetic checks, subject to the stated inherited inputs. No proof-kernel verification of this submission. Upper bounds on candidates or counts allow exceptions. Incoming reports are attributed separately. No proof of universal exclusion or priority claim."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-extend",
+      "kind": "derivation",
+      "summary": "The path from v adds first-entry depths 2 through a+1 at the second even endpoint. Its labels use offsets 1 through a. The depth-one and depth-two guaranteed starts have larger offsets interior to the same block.",
+      "source_ids": [
+        "s-runs"
+      ],
+      "independent": false,
+      "limitations": [
+        "Written mathematical arguments and finite arithmetic checks, subject to the stated inherited inputs. No proof-kernel verification of this submission. Upper bounds on candidates or counts allow exceptions. Incoming reports are attributed separately. No proof of universal exclusion or priority claim."
+      ],
+      "premise_claim_ids": [
+        "c-second",
+        "c-branches",
+        "c-branchlabels"
       ]
     },
     {
@@ -3512,7 +3541,7 @@
     },
     {
       "id": "c-moment",
-      "statement": "On the preceding union the sum of x^(−θ) is at most 56000 μ^(1−θ). The power on μ cannot be reduced uniformly. All positive integers under the shortcut map. No verification floor. θ=H₂(log₃2), μ=max(1,k).",
+      "statement": "On the union of a forward invariant T-injective set S and k finite lists of consecutive trajectory states, counting each distinct state once, the sum of x^(−θ) is at most 56000 μ^(1−θ). The power on μ cannot be reduced uniformly. All positive integers under the shortcut map. No verification floor. θ=H₂(log₃2), μ=max(1,k).",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3535,7 +3564,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "On the preceding union the sum of x^(−θ) is at most 56000 μ^(1−θ). The power on μ cannot be reduced uniformly. All positive integers under the shortcut map. No verification floor. θ=H₂(log₃2), μ=max(1,k)."
+            "text": "On the union of a forward invariant T-injective set S and k finite lists of consecutive trajectory states, counting each distinct state once, the sum of x^(−θ) is at most 56000 μ^(1−θ). The power on μ cannot be reduced uniformly. All positive integers under the shortcut map. No verification floor. θ=H₂(log₃2), μ=max(1,k)."
           }
         },
         "provenance": {
@@ -4204,7 +4233,7 @@
     },
     {
       "id": "c-relay",
-      "statement": "Of the proposed additional T^13 q_i visits before meeting, only the two overlap masks 447,6591 modulo 8192 survive. Both hit selected sites with age shift twelve. Nontrivial least lap. No floor for the relay itself. Use synchronized unit minima q_i of 3^d x, d the excess odd departures before meeting the parallel cycle. J counts switches, m_i the first adjacent meeting age, K_h the number with m_i>h. V is the transient set of the union of the selected paths to first cycle entry.",
+      "statement": "If m_i>13 and T^13 q_i overlaps a selected or earlier reserved site, only q_i≡447 or 6591 modulo 8192 survives the tests. In both cases T^13 q_i=q_(i+13) and there is a second (3,7) switch at i+12. Nontrivial least lap. No floor for the relay itself. Use synchronized unit minima q_i of 3^d x, d the excess odd departures before meeting the parallel cycle. J counts switches, m_i the first adjacent meeting age, K_h the number with m_i>h. V is the transient set of the union of the selected paths to first cycle entry.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4227,7 +4256,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Of the proposed additional T^13 q_i visits before meeting, only the two overlap masks 447,6591 modulo 8192 survive. Both hit selected sites with age shift twelve. Nontrivial least lap. No floor for the relay itself. Use synchronized unit minima q_i of 3^d x, d the excess odd departures before meeting the parallel cycle. J counts switches, m_i the first adjacent meeting age, K_h the number with m_i>h. V is the transient set of the union of the selected paths to first cycle entry."
+            "text": "If m_i>13 and T^13 q_i overlaps a selected or earlier reserved site, only q_i≡447 or 6591 modulo 8192 survives the tests. In both cases T^13 q_i=q_(i+13) and there is a second (3,7) switch at i+12. Nontrivial least lap. No floor for the relay itself. Use synchronized unit minima q_i of 3^d x, d the excess odd departures before meeting the parallel cycle. J counts switches, m_i the first adjacent meeting age, K_h the number with m_i>h. V is the transient set of the union of the selected paths to first cycle entry."
           }
         },
         "provenance": {
@@ -4429,7 +4458,7 @@
     },
     {
       "id": "c-jointprice",
-      "statement": "The signed prices first give 14533200271 and 22908799161 at the last two Q. A joint age dual increases the floors to 14535803090 and 22957113441. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ.",
+      "statement": "The signed prices first give 14533200271 and 22908799161 at Q=858102365222 and 930159797213 respectively. A joint age dual increases the floors to 14535803090 and 22957113441. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4452,7 +4481,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The signed prices first give 14533200271 and 22908799161 at the last two Q. A joint age dual increases the floors to 14535803090 and 22957113441. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ."
+            "text": "The signed prices first give 14533200271 and 22908799161 at Q=858102365222 and 930159797213 respectively. A joint age dual increases the floors to 14535803090 and 22957113441. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ."
           }
         },
         "provenance": {
@@ -4520,7 +4549,7 @@
     },
     {
       "id": "c-partner",
-      "statement": "In the u=2 credit the partner ratio can safely be raised to at least 3/16. Coupling 20 early mask pairs and one tail column gives floors 23001198632,23016419611,23017165209 in modes zero through two at Q=930159797213. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ.",
+      "statement": "In the u=2 credit use the conservative upper cap max(f,3/16), with f the minimum nominal ratio on the partner word. Coupling 20 early mask pairs and one tail column gives floors 23001198632,23016419611,23017165209 in modes zero through two at Q=930159797213. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4543,7 +4572,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "In the u=2 credit the partner ratio can safely be raised to at least 3/16. Coupling 20 early mask pairs and one tail column gives floors 23001198632,23016419611,23017165209 in modes zero through two at Q=930159797213. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ."
+            "text": "In the u=2 credit use the conservative upper cap max(f,3/16), with f the minimum nominal ratio on the partner word. Coupling 20 early mask pairs and one tail column gives floors 23001198632,23016419611,23017165209 in modes zero through two at Q=930159797213. Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles of least period P, Q odd inputs, arbitrary width. Δ=P ln2−Q ln3. Use the selected forest V, the earlier 49 input pairs, winner cylinders, cut capacities and clean totals. X=3FΔ."
           }
         },
         "provenance": {
@@ -5111,7 +5140,7 @@
     },
     {
       "id": "c-branchlabels",
-      "statement": "The depth-one and depth-two guaranteed external starts from the preceding sum have mutually distinct synchronized labels. In particular with B maximal even blocks there are at least (P−Q−B)/2 distinct labels with external starts. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
+      "statement": "The external starts w_(d,r) at r=1,2 with r≤a, 1≤d≤b and 2·3^(r−1) dividing d have mutually distinct synchronized labels. In particular with B maximal even blocks there are at least (P−Q−B)/2 distinct labels with external starts. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5134,7 +5163,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The depth-one and depth-two guaranteed external starts from the preceding sum have mutually distinct synchronized labels. In particular with B maximal even blocks there are at least (P−Q−B)/2 distinct labels with external starts. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+            "text": "The external starts w_(d,r) at r=1,2 with r≤a, 1≤d≤b and 2·3^(r−1) dividing d have mutually distinct synchronized labels. In particular with B maximal even blocks there are at least (P−Q−B)/2 distinct labels with external starts. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
           }
         },
         "provenance": {
@@ -5201,7 +5230,7 @@
     },
     {
       "id": "c-five",
-      "statement": "For a=277 through 281 followed by 162 even steps the visitors have ratio below .135,.203,.304,.456,.683 respectively. Each such occurrence on a real cycle forces at least 121 distinct external integers. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
+      "statement": "For a=277 through 281 followed by b=162 even steps the depth-five visitor w_(162,5) has w_(162,5)/x below .135,.203,.304,.456,.683 respectively. Each such occurrence on a real cycle forces at least 121 distinct external integers. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5224,7 +5253,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For a=277 through 281 followed by 162 even steps the visitors have ratio below .135,.203,.304,.456,.683 respectively. Each such occurrence on a real cycle forces at least 121 distinct external integers. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+            "text": "For a=277 through 281 followed by b=162 even steps the depth-five visitor w_(162,5) has w_(162,5)/x below .135,.203,.304,.456,.683 respectively. Each such occurrence on a real cycle forces at least 121 distinct external integers. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
           }
         },
         "provenance": {
@@ -5245,8 +5274,98 @@
       }
     },
     {
+      "id": "c-second",
+      "statement": "If b≥2 then v=(x−1)/2 from the beginning x of the run meets y₂ at T^(a+1)v via O^(a−1)EO. One E alone does not force the same merger. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-second"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut departures with Q odd. For cycle bounds P is least. A unit is prime to three.",
+              "Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Second even endpoint"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "If b≥2 then v=(x−1)/2 from the beginning x of the run meets y₂ at T^(a+1)v via O^(a−1)EO. One E alone does not force the same merger. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-second"
+          ],
+          "source_ids": [
+            "s-runs"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Second even endpoint",
+            "inputs": [
+              "Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-extend",
+      "statement": "On a least lap, add a external states for every block with b≥2 to Σ_runs Σ_{r=1}^a floor(b/(2·3^(r−1))). The additions and the guaranteed r=1,2 starts have distinct phase labels. For a=277,…,281 with b=162 this gives at least 398,…,402 external states per occurrence, counting all guaranteed depths. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-extend"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut departures with Q odd. For cycle bounds P is least. A unit is prime to three.",
+              "Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Additional distinct states"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "On a least lap, add a external states for every block with b≥2 to Σ_runs Σ_{r=1}^a floor(b/(2·3^(r−1))). The additions and the guaranteed r=1,2 starts have distinct phase labels. For a=277,…,281 with b=162 this gives at least 398,…,402 external states per occurrence, counting all guaranteed depths. Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-extend"
+          ],
+          "source_ids": [
+            "s-runs"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Additional distinct states",
+            "inputs": [
+              "Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+            ]
+          }
+        }
+      }
+    },
+    {
       "id": "c-arbitrary",
-      "statement": "For r≥3 take d=2·3^(r−1) and the least a with λ≥1. These give arbitrarily long non-descending prefixes with visitors of ratio below (2/3)^(r−1). Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
+      "statement": "For r≥3 take d=2·3^(r−1) and the least a with λ=(3/2)^a 2^−d≥1. These give arbitrarily long non-descending prefixes with visitors of ratio below (2/3)^(r−1). Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5269,7 +5388,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For r≥3 take d=2·3^(r−1) and the least a with λ≥1. These give arbitrarily long non-descending prefixes with visitors of ratio below (2/3)^(r−1). Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
+            "text": "For r≥3 take d=2·3^(r−1) and the least a with λ=(3/2)^a 2^−d≥1. These give arbitrarily long non-descending prefixes with visitors of ratio below (2/3)^(r−1). Ordinary positive shortcut map, no verification or width assumptions. O and E are odd and even shortcut departures. For cycle statements use a least lap and maximal cyclic O^a E^b runs."
           }
         },
         "provenance": {
@@ -5336,7 +5455,7 @@
     },
     {
       "id": "c-pendingruns",
-      "statement": "The incoming run bundle reports that the cap 100332641928 on odd departures in long runs holds already at length 76 at Q=930159797213 under F. Incoming team reports identified by related.json. These statements describe supplied results only, pending separate review. No use as premises in the accepted arithmetic above.",
+      "statement": "The incoming run bundle reports that the cap 100332641928 on odd departures in long runs holds already at length 76 at Q=930159797213 assuming convergence below F=2075 times 2^60. Incoming team reports identified by related.json. These statements describe supplied results only, pending separate review. No use as premises in the accepted arithmetic above.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5359,7 +5478,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The incoming run bundle reports that the cap 100332641928 on odd departures in long runs holds already at length 76 at Q=930159797213 under F. Incoming team reports identified by related.json. These statements describe supplied results only, pending separate review. No use as premises in the accepted arithmetic above."
+            "text": "The incoming run bundle reports that the cap 100332641928 on odd departures in long runs holds already at length 76 at Q=930159797213 assuming convergence below F=2075 times 2^60. Incoming team reports identified by related.json. These statements describe supplied results only, pending separate review. No use as premises in the accepted arithmetic above."
           }
         },
         "provenance": {
@@ -7046,10 +7165,10 @@
     {
       "id": "r-127",
       "from": "c-forest2",
-      "to": "c-later",
+      "to": "c-jointprice",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Second-partner rule.",
+      "reason": "Earlier joint age certificate for the same row.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-forest2"
@@ -7057,18 +7176,6 @@
     },
     {
       "id": "r-128",
-      "from": "c-forest2",
-      "to": "c-fees",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Filtered ceilings.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-forest2"
-      ]
-    },
-    {
-      "id": "r-129",
       "from": "c-forest3",
       "to": "c-later",
       "type": "dependency",
@@ -7080,7 +7187,7 @@
       ]
     },
     {
-      "id": "r-130",
+      "id": "r-129",
       "from": "c-forest3",
       "to": "c-fees",
       "type": "dependency",
@@ -7092,7 +7199,7 @@
       ]
     },
     {
-      "id": "r-131",
+      "id": "r-130",
       "from": "c-forest3",
       "to": "C-f9e6c908564c5c1d8090088423349337",
       "type": "coupling",
@@ -7104,7 +7211,7 @@
       ]
     },
     {
-      "id": "r-132",
+      "id": "r-131",
       "from": "c-entry",
       "to": "C-839243fa16855aefb76c6b4150cef048",
       "type": "coupling",
@@ -7116,7 +7223,7 @@
       ]
     },
     {
-      "id": "r-133",
+      "id": "r-132",
       "from": "c-fork",
       "to": "C-b3ab135415c55c46ac995afbee32e47a",
       "type": "coupling",
@@ -7128,7 +7235,7 @@
       ]
     },
     {
-      "id": "r-134",
+      "id": "r-133",
       "from": "c-extra",
       "to": "c-fork",
       "type": "dependency",
@@ -7140,7 +7247,7 @@
       ]
     },
     {
-      "id": "r-135",
+      "id": "r-134",
       "from": "c-extra",
       "to": "c-entry",
       "type": "dependency",
@@ -7152,7 +7259,7 @@
       ]
     },
     {
-      "id": "r-136",
+      "id": "r-135",
       "from": "c-extra",
       "to": "C-b3ab135415c55c46ac995afbee32e47a",
       "type": "dependency",
@@ -7164,7 +7271,7 @@
       ]
     },
     {
-      "id": "r-137",
+      "id": "r-136",
       "from": "c-extra",
       "to": "c-d00cd94d18018753426c430278d44a3a",
       "type": "coupling",
@@ -7176,7 +7283,7 @@
       ]
     },
     {
-      "id": "r-138",
+      "id": "r-137",
       "from": "c-shadows",
       "to": "c-fork",
       "type": "dependency",
@@ -7188,7 +7295,7 @@
       ]
     },
     {
-      "id": "r-139",
+      "id": "r-138",
       "from": "c-shadows",
       "to": "C-b3ab135415c55c46ac995afbee32e47a",
       "type": "dependency",
@@ -7200,7 +7307,7 @@
       ]
     },
     {
-      "id": "r-140",
+      "id": "r-139",
       "from": "c-suffix",
       "to": "c-shadows",
       "type": "dependency",
@@ -7212,7 +7319,7 @@
       ]
     },
     {
-      "id": "r-141",
+      "id": "r-140",
       "from": "c-suffix",
       "to": "c-extra",
       "type": "dependency",
@@ -7224,7 +7331,7 @@
       ]
     },
     {
-      "id": "r-142",
+      "id": "r-141",
       "from": "c-suffix",
       "to": "C-108bee0964f051e9b2a1c56bd563e063",
       "type": "dependency",
@@ -7236,7 +7343,7 @@
       ]
     },
     {
-      "id": "r-143",
+      "id": "r-142",
       "from": "c-branches",
       "to": "c-valuation",
       "type": "dependency",
@@ -7248,7 +7355,7 @@
       ]
     },
     {
-      "id": "r-144",
+      "id": "r-143",
       "from": "c-branchlabels",
       "to": "c-branches",
       "type": "dependency",
@@ -7260,7 +7367,7 @@
       ]
     },
     {
-      "id": "r-145",
+      "id": "r-144",
       "from": "c-branchlabels",
       "to": "c-translated",
       "type": "coupling",
@@ -7272,7 +7379,7 @@
       ]
     },
     {
-      "id": "r-146",
+      "id": "r-145",
       "from": "c-transfer",
       "to": "c-valuation",
       "type": "dependency",
@@ -7284,7 +7391,7 @@
       ]
     },
     {
-      "id": "r-147",
+      "id": "r-146",
       "from": "c-five",
       "to": "c-branches",
       "type": "dependency",
@@ -7296,7 +7403,7 @@
       ]
     },
     {
-      "id": "r-148",
+      "id": "r-147",
       "from": "c-five",
       "to": "c-transfer",
       "type": "dependency",
@@ -7308,7 +7415,79 @@
       ]
     },
     {
+      "id": "r-148",
+      "from": "c-second",
+      "to": "c-fork",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Earlier neighbor mechanism.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-second"
+      ]
+    },
+    {
       "id": "r-149",
+      "from": "c-second",
+      "to": "c-five",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Shorter visitor comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-second"
+      ]
+    },
+    {
+      "id": "r-150",
+      "from": "c-extend",
+      "to": "c-second",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Longer path.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-extend"
+      ]
+    },
+    {
+      "id": "r-151",
+      "from": "c-extend",
+      "to": "c-branches",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Earlier external count.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-extend"
+      ]
+    },
+    {
+      "id": "r-152",
+      "from": "c-extend",
+      "to": "c-branchlabels",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Distinct offsets of the two layers.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-extend"
+      ]
+    },
+    {
+      "id": "r-153",
+      "from": "c-extend",
+      "to": "c-translated",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Packing for distinct labels.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-extend"
+      ]
+    },
+    {
+      "id": "r-154",
       "from": "c-arbitrary",
       "to": "c-transfer",
       "type": "dependency",
@@ -7320,7 +7499,7 @@
       ]
     },
     {
-      "id": "r-150",
+      "id": "r-155",
       "from": "c-pendingenergy",
       "to": "c-refined",
       "type": "coupling",
@@ -7332,7 +7511,7 @@
       ]
     },
     {
-      "id": "r-151",
+      "id": "r-156",
       "from": "c-pendingruns",
       "to": "c-forest3",
       "type": "coupling",
@@ -7344,7 +7523,7 @@
       ]
     },
     {
-      "id": "r-152",
+      "id": "r-157",
       "from": "c-pendingfaq",
       "to": "c-suffix",
       "type": "coupling",
@@ -7356,7 +7535,7 @@
       ]
     },
     {
-      "id": "r-153",
+      "id": "r-158",
       "from": "c-pendingformal",
       "to": "c-transfer",
       "type": "coupling",
@@ -7368,7 +7547,7 @@
       ]
     },
     {
-      "id": "r-154",
+      "id": "r-159",
       "from": "c-pendingformal",
       "to": "c-five",
       "type": "coupling",
@@ -7380,7 +7559,7 @@
       ]
     },
     {
-      "id": "r-155",
+      "id": "r-160",
       "from": "c-open",
       "to": "c-q12",
       "type": "dependency",
@@ -7392,7 +7571,7 @@
       ]
     },
     {
-      "id": "r-156",
+      "id": "r-161",
       "from": "c-open",
       "to": "c-forest3",
       "type": "coupling",
@@ -7404,7 +7583,7 @@
       ]
     },
     {
-      "id": "r-157",
+      "id": "r-162",
       "from": "c-open",
       "to": "c-branchlabels",
       "type": "coupling",
@@ -7416,7 +7595,7 @@
       ]
     },
     {
-      "id": "r-158",
+      "id": "r-163",
       "from": "c-open",
       "to": "c-translated",
       "type": "coupling",
@@ -7428,7 +7607,7 @@
       ]
     },
     {
-      "id": "r-159",
+      "id": "r-164",
       "from": "c-open",
       "to": "c-922f736ff0c6c0c43109a4b978a8660d",
       "type": "coupling",
@@ -7457,6 +7636,7 @@
         "c-forest3",
         "c-suffix",
         "c-branches",
+        "c-extend",
         "c-open"
       ]
     }
@@ -10267,9 +10447,9 @@
       "replan.py": "from pathlib import Path\nimport json\nfrom milfoil import agent\nm=json.loads(Path(__file__).with_name('plan.json').read_text())\nfor name,item in m['models'].items():\n    assert agent.run(item['request'])==item['response']\n    print(name,item['response']['result']['ranking'][0]['test'])\n",
       "replay": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\nexport LC_ALL=C\npython3 -B runs.py | diff -u runs.log -\npython3 -B check.py | diff -u check.log -\npython3 -B tails.py | diff -u tails.log -\npython3 -B price.py | diff -u price.log -\npython3 -B table.py | diff -u periods.csv -\npython3 -B table.py first | diff -u first.log -\npython3 -B audit.py | diff -u audit.log -\nbash critical/replay\nbash adaptive/replay\npython3 -B relay/replay.py\n(cd joint;python3 -B control.py|diff -u control.json -; python3 -B strength.py|diff -u strength.json -)\nfor task in \"$@\"; do\n case \"$task\" in\n  full)\n   (cd joint;python3 -B joint.py|diff -u walk.log -)\n   python3 -B relay/replay.py --full ;;\n  milfoil)\n   \"$PY\" -B replan.py\n   \"$PY\" -B native.py ;;\n  *) exit 2 ;;\n esac\ndone\necho 'verified replay'\n",
       "rivals.py": "from functools import lru_cache\nfrom fractions import Fraction as R\nF=2075<<60\n@lru_cache(None)\ndef gain(d,r):\n    g=R(1)\n    if d:\n        for i in range(1,(3**d).bit_length()):\n            x=(r<<i)-1\n            if x%3==0:\n                g=max(g,R(3,1<<i)*gain(d-1,(x//3)%(3**(d-1))))\n    return g\ndef active_classes(d):\n    out={r:gain(d,r)*F-5 for r in range(3**d) if r%9 in (2,8)}\n    assert all(v.denominator==1 for v in out.values())\n    return {r:int(v) for r,v in out.items()}\n\n",
-      "runs.log": "prefix controls 140 877\n277 135 121\n278 203 121\n279 304 121\n280 456 121\n281 683 121\nextra depth at equality control\n",
-      "runs.md": "# Distinct external paths forced by a cyclic run\n\nWrite O for an odd shortcut, E for an even one. The incoming matched-family calculation in **related.json** suggested checking every even date on the same lap. We derive the statements below directly. In this section the basin means **all** positive starts reaching the cycle, allowing multiples of three.\n\nSuppose a least lap contains $O^a E^b$ with $a,b\\ge1$. Write $x=2^a u-1$ and\n$$\n y_d=T^{a+d}x=(3^a u-1)/2^d,\\qquad 1\\le d\\le b .\n$$\nHere u is odd because the run turns even. Thus\n$$\n \\min(a,v_3(y_d+1))=\\min(a,v_3(2^d-1)).\n$$\nThe right hand side is zero for odd d and $\\min(a,1+v_3(d/2))$ for even d. Indeed $4=1+3$ and cubing an integer congruent to 1 modulo 3 adds one to the valuation of its difference from 1, by factorization. Raising to a power prime to three leaves that valuation unchanged. The truncation at a is essential. For example $21\\to32\\to16\\to8$ has $a=1,d=2,v_3(9)=2$.\n\nFor every $1\\le r\\le\\min(a,v_3(2^d-1))$ the integer\n$$\n w_{d,r}=2^r (y_d+1)/3^r-1\n$$\nis positive and odd, and $T w_{d,r}=w_{d,r-1}$ with $w_{d,0}=y_d$. The last step into $y_d$ is odd while its predecessor on the cycle is even. Each of these integers is therefore **off** the cycle, with first entry exactly at depth r. If any earlier point on the path were on the cycle, the last predecessor would be as well. A first-entry pair (target, depth) is unique. Counting at every even date over the disjoint maximal runs of a least lap yields distinct external integers in the basin numbering at least\n$$\n \\sum_{(a,b)}\\sum_{r=1}^a \\left\\lfloor b/(2\\cdot3^{r-1})\\right\\rfloor .\n$$\nThis is a count in the full basin. It cannot be added to the transient forest in **relay/proof.md** without proving selection and non-overlap. At r=1 and r=2 together the guaranteed labels are themselves distinct. The shifted offsets $d-1$ and $d-2$ respectively have opposite parity, are distinct within each list, and lie inside the respective E blocks. The latter starts at offset 0. For r=2 a guaranteed date is at least 6. Thus these two levels also satisfy **translated.md**. For higher r a label can be reused.\n\nFor each eligible r put $\\tau=(2/3)^r$ and $\\lambda=(3/2)^a 2^{-d}$. Then\n$$ w_{d,r}=\\tau\\lambda x+\\tau\\lambda-1+\\tau(1-2^{-d}). $$\nIf $\\tau\\lambda\\le1-\\tau$, this forces $w_{d,r}<\\tau\\lambda x$ and in particular $x>A/(\\tau\\lambda)$ for the basin minimum A. For $a=277,\\ldots,281$ and $d=b=162$, choose $r=5$. The respective ratios are strictly below .135, .203, .304, .456 and .683. Although these words have no descent through the junction since $\\lambda>1$, none can begin at a least basin source. Each such occurrence on a real cycle forces at least 121 distinct external integers from those 162 even dates. **runs.py** checks all five inequalities and the count and 140 finite prefix examples, without assuming these patterns occur on a cycle.\n\nIn general take $r\\ge3$, $d=2\\cdot3^{r-1}$, and the least a with $\\lambda\\ge1$. Then $a\\ge r$ and $1\\le\\lambda<3/2$, so $\\tau\\lambda< (2/3)^{r-1}\\le1-\\tau$. Such finite words are realized by infinitely many integer starts via $u=3^{-a}\\bmod 2^d$ and positive lifts. These are families of arbitrarily long non-descending prefixes with arbitrarily small merging ratios. The obstruction is that the schedule need not occur. For example, all b equal to one give a zero right hand side in the external count, which alone cannot rule out those schedules.\n\nIf B counts maximal E blocks in one lap, even just the r=1 terms force at least $(P-Q-B)/2$ distinct external predecessors with distinct labels, since $\\lfloor b/2\\rfloor\\ge(b-1)/2$. The alternative with all $b=1$ lies precisely at the zero end of this bound. This implication uses no floor.\n",
-      "runs.py": "from fractions import Fraction as R\nfrom pathlib import Path\nimport json\ndef T(x):return (3*x+1)//2 if x%2 else x//2\ndef nu(n,p):\n    k=0\n    while n%p==0:n//=p;k+=1\n    return k\nrows=branches=0\nfor a in range(1,8):\n for b in range(1,21):\n    u=pow(3**a,-1,1<<b)\n    x=(u<<a)-1\n    y=x\n    for _ in range(a):assert y%2;y=T(y)\n    assert y==u*3**a-1\n    k=0\n    for d in range(1,b+1):\n        assert y%2==0;y=T(y)\n        j=0 if d%2 else min(a,1+nu(d//2,3))\n        assert min(a,nu(y+1,3))==j\n        z=y\n        for r in range(1,j+1):\n            w=((y+1)<<r)//3**r-1\n            assert 0<w<z and w%2 and T(w)==z\n            z=w;k+=1\n    assert k==sum(b//(2*3**r)for r in range(a))\n    rows+=1;branches+=k\nprint('prefix controls',rows,branches)\nfor a,cap in zip(range(277,282),[135,203,304,456,683]):\n    g=R(3,2)**(a-5)/2**162\n    assert 1<g*R(3,2)**5 and g<R(cap,1000) and g+R(2,3)**5<1\n    assert sum(162//(2*3**r)for r in range(a))==121\n    print(a,cap,121)\nprint('extra depth at equality control')\n# The guaranteed depth is truncated at a, not the actual maximum.\nassert T(T(T(21)))==8 and nu(9,3)==2 and nu(3,3)==1\n",
+      "runs.log": "prefix controls 140 877\n277 135 121 398\n278 203 121 399\n279 304 121 400\n280 456 121 401\n281 683 121 402\nextra depth at equality control\n",
+      "runs.md": "# Distinct external paths forced by a cyclic run\n\nWrite O for an odd shortcut, E for an even one. The incoming matched-family calculation in **related.json** suggested checking every even date on the same lap. We derive the statements below directly. In this section the basin means **all** positive starts reaching the cycle, allowing multiples of three.\n\nSuppose a least lap contains $O^a E^b$ with $a,b\\ge1$. Write $x=2^a u-1$ and\n$$\n y_d=T^{a+d}x=(3^a u-1)/2^d,\\qquad 1\\le d\\le b .\n$$\nHere u is odd because the run turns even. Thus\n$$\n \\min(a,v_3(y_d+1))=\\min(a,v_3(2^d-1)).\n$$\nThe right hand side is zero for odd d and $\\min(a,1+v_3(d/2))$ for even d. Indeed $4=1+3$ and cubing an integer congruent to 1 modulo 3 adds one to the valuation of its difference from 1, by factorization. Raising to a power prime to three leaves that valuation unchanged. The truncation at a is essential. For example $21\\to32\\to16\\to8$ has $a=1,d=2,v_3(9)=2$.\n\nFor every $1\\le r\\le\\min(a,v_3(2^d-1))$ the integer\n$$\n w_{d,r}=2^r (y_d+1)/3^r-1\n$$\nis positive and odd, and $T w_{d,r}=w_{d,r-1}$ with $w_{d,0}=y_d$. The last step into $y_d$ is odd while its predecessor on the cycle is even. Each of these integers is therefore **off** the cycle, with first entry exactly at depth r. If any earlier point on the path were on the cycle, the last predecessor would be as well. A first-entry pair (target, depth) is unique. Counting at every even date over the disjoint maximal runs of a least lap yields distinct external integers in the basin numbering at least\n$$\n \\sum_{(a,b)}\\sum_{r=1}^a \\left\\lfloor b/(2\\cdot3^{r-1})\\right\\rfloor .\n$$\nThis is a count in the full basin. It cannot be added to the transient forest in **relay/proof.md** without proving selection and non-overlap. At r=1 and r=2 together the guaranteed labels are themselves distinct. The shifted offsets $d-1$ and $d-2$ respectively have opposite parity, are distinct within each list, and lie inside the respective E blocks. The latter starts at offset 0. For r=2 a guaranteed date is at least 6. Thus these two levels also satisfy **translated.md**. For higher r a label can be reused.\n\nFor each eligible r put $\\tau=(2/3)^r$ and $\\lambda=(3/2)^a 2^{-d}$. Then\n$$ w_{d,r}=\\tau\\lambda x+\\tau\\lambda-1+\\tau(1-2^{-d}). $$\nIf $\\tau\\lambda\\le1-\\tau$, this forces $w_{d,r}<\\tau\\lambda x$ and in particular $x>A/(\\tau\\lambda)$ for the basin minimum A. For $a=277,\\ldots,281$ and $d=b=162$, choose $r=5$. The respective ratios are strictly below .135, .203, .304, .456 and .683. Although these words have no descent through the junction since $\\lambda>1$, none can begin at a least basin source. Each such occurrence on a real cycle forces at least 121 distinct external integers from those 162 even dates. **runs.py** checks all five inequalities and the count and 140 finite prefix examples, without assuming these patterns occur on a cycle.\n\nIn general take $r\\ge3$, $d=2\\cdot3^{r-1}$, and the least a with $\\lambda\\ge1$. Then $a\\ge r$ and $1\\le\\lambda<3/2$, so $\\tau\\lambda< (2/3)^{r-1}\\le1-\\tau$. Such finite words are realized by infinitely many integer starts via $u=3^{-a}\\bmod 2^d$ and positive lifts. These are families of arbitrarily long non-descending prefixes with arbitrarily small merging ratios. The obstruction is that the schedule need not occur. For example, all b equal to one give a zero right hand side in the external count, which alone cannot rule out those schedules.\n\nIf B counts maximal E blocks in one lap, even just the r=1 terms force at least $(P-Q-B)/2$ distinct external predecessors with distinct labels, since $\\lfloor b/2\\rfloor\\ge(b-1)/2$. The alternative with all $b=1$ lies precisely at the zero end of this bound. This implication uses no floor.\n\n## A longer path into the second even endpoint\n\nThe earlier three-neighbor argument in **joint/proof.md** also gives the following scope correction. For every $b\\ge2$, put $v=(x-1)/2$ and $z=3^{a-1}u$. Then $z\\equiv3\\bmod4$, and\n$$\n T^{a-1}v=z-1,\\qquad T^a v=(z-1)/2=w_{2,1},\\qquad T^{a+1}v=y_2.\n$$\nIndeed $3z\\equiv1\\bmod4$ and the middle value $(z-1)/2$ is odd. The prefix from v is $O^{a-1}EO$. This already excludes the five families as least basin sources. The advantage of the five-step source is its short length, with a better ratio for a from 277 through 280. For a=281 the half-size source is smaller. One E alone does not force the congruence, as $x=9$ gives $z=5$, $v=4$, $Tv=2$, $T^2v=1$ while $T^2x=7$.\n\nSince $w_{2,1}$ first enters at $y_2$, every preceding state on this true path is external too. They have distinct depths 2 through $a+1$ into $y_2$. The original count at $d=2$ used only depth one. All other targets belong to different dates of the least lap. Thus for **each** block with $b\\ge2$ add a to the original external count. This gives\n$$\n \\sum_{(a,b)}\\left(a\\,\\mathbf{1}_{b\\ge2}+\\sum_{r=1}^a\\left\\lfloor\\frac{b}{2\\cdot3^{r-1}}\\right\\rfloor\\right)\n$$\nas a lower bound. In particular the five examples force **398 through 402** external states per occurrence. Counting just these additions and the original r=1,2 terms gives mutually distinct phase labels as well. In offsets measured from x, the additions use 1 through a. The original first two layers use $a+d-r\\ge a+1$ and at most $a+b-1$. All offsets therefore lie in disjoint block interiors. This count can still vanish if every even run is a singleton. The smaller chosen forest in **relay/proof.md** requires separate membership checks.\n",
+      "runs.py": "from fractions import Fraction as R\nfrom pathlib import Path\nimport json\ndef T(x):return (3*x+1)//2 if x%2 else x//2\ndef nu(n,p):\n    k=0\n    while n%p==0:n//=p;k+=1\n    return k\nrows=branches=0\nfor a in range(1,8):\n for b in range(1,21):\n    u=pow(3**a,-1,1<<b)\n    x=(u<<a)-1\n    y=x\n    for _ in range(a):assert y%2;y=T(y)\n    assert y==u*3**a-1\n    k=0\n    for d in range(1,b+1):\n        assert y%2==0;y=T(y)\n        j=0 if d%2 else min(a,1+nu(d//2,3))\n        assert min(a,nu(y+1,3))==j\n        if d==2:\n            v=(x-1)//2\n            assert v>0\n            for bit in '1'*(a-1)+'01':\n                assert v%2==int(bit)\n                v=T(v)\n            assert v==y and k==0\n        z=y\n        for r in range(1,j+1):\n            w=((y+1)<<r)//3**r-1\n            assert 0<w<z and w%2 and T(w)==z\n            z=w;k+=1\n    assert k==sum(b//(2*3**r)for r in range(a))\n    rows+=1;branches+=k\nprint('prefix controls',rows,branches)\nfor a,cap in zip(range(277,282),[135,203,304,456,683]):\n    g=R(3,2)**(a-5)/2**162\n    assert 1<g*R(3,2)**5 and g<R(cap,1000) and g+R(2,3)**5<1\n    assert sum(162//(2*3**r)for r in range(a))==121\n    assert (g-R(1,2))*(2**a-1)+g-1+R(2,3)**5*(1-R(1,2**162))+R(1,2) > 0 if a==281 else R(cap,1000)<R(1,2)-R(1,2**a)\n    print(a,cap,121,121+a)\nprint('extra depth at equality control')\n# The guaranteed depth is truncated at a, not the actual maximum.\nassert T(T(T(21)))==8 and nu(9,3)==2 and nu(3,3)==1\n",
       "table.py": "from arith import *\nfrom pathlib import Path\nlines=[l.split() for l in Path('price.log').read_text().splitlines()]\nold_G=R('.011977298860')\nnew_G=R('.011973906017')\nassert int(lines[-1][-1])==11973906016509672 and lines[-1][0]=='cut5'\nassert ceil(R(int(lines[-1][-1]),10**6))==new_G*10**12\nassert active[0]==M*old_G\ngaps=[R(int(lines[1][-1]),10**18),R(int(lines[-1][-2]),10**18),new_G]\ndef survivors(n,g):\n    z=dict(active);z[0]=g*M\n    return count(n,z)\ndef writeout():\n    print('exponent,draft,previous,tail_only,prices_only_18,new,gain')\n    for row in csv.DictReader(open('inputs/endpoints.csv')):\n        i,d,o,c,b=map(int,row.values());n=10**i\n        assert count(n,active)==c\n        x,y,z=[survivors(n,g)for g in gaps]\n        assert c>=x>=y>=z\n        print(i,d,c,x,y,z,c-z,sep=',')\ndef direct(n):\n    p=n*v//u+1\n    assert (p-1)*(u+1)<n*v and n*(v+1)<p*u\n    lo=R(p*u-n*(v+1),S)\n    hi=R(p*(u+1)-n*v,S)\n    return p,lo,hi\ndef first():\n    def loss(n):return count(n,active)-survivors(n,new_G)\n    l,r=LOW,HIGH\n    assert loss(l)==0 and loss(r)>0\n    while r-l>1:\n        m=(l+r)//2\n        if loss(m):r=m\n        else:l=m\n    assert loss(l)==0 and loss(r)==1\n    p,lo,hi=direct(r)\n    assert new_G<lo<=hi<old_G and all(hi*M<a*r+b for a,b in active.items())\n    print('first',r,p,int(lo*10**24),ceil(hi*10**24))\n    print('before through Q-1',count(l,active),'after through Q',survivors(r,new_G))\n    print('cap terms trillionths',old_G*10**12,new_G*10**12)\n    for eta in [R('.9442'),R('.94336'),R('.9425'),R('.93638'),R('.936164248')]:\n        mu=R('4.116201')\n        z=mu/(1+(1+mu)*eta)\n        assert 1-z<z*eta\n        print('eta,interval,ratios,multiplicity,peak',eta,*[ceil(x*10**10) for x in [eta*z,eta/(1+eta),mu*eta,1/eta]])\nif __name__=='__main__':\n    import sys\n    if len(sys.argv)>1:first()\n    else:writeout()\n\n",
       "tails.log": "465822030\n30722965\n29109377\n",
       "tails.py": "from fractions import Fraction as R\nfrom functools import lru_cache\nfrom math import comb\nfrom arith import S,u,v,M\np0=R(63092,100000)\nrho=R(483,500)\nassert u-S/R(M)>p0*(v+1) and 2*rho**20>1\n# elementary certificate (2.7 / 1.7^p0)^20 < 2^19\nassert 27**500000<(1<<475000)*17**315460*10**184540\n@lru_cache(None)\ndef layer(j):\n    h=p0*j\n    t=int(h)-5\n    k=comb(j,t+1)\n    cnt=w=0\n    for i in range(t+1,j+1):\n        cnt+=k\n        w+=i*k\n        k=k*(j-i)//(i+1)\n    def bound(t,cnt,w):return (w-t*cnt)/(h-t)\n    best=bound(t,cnt,w)\n    for i in range(t+1,int(h)+1):\n        if i>=h:break\n        z=comb(j,i)\n        cnt-=z;w-=z*i\n        best=min(best,bound(i,cnt,w))\n    return min(best//1,(rho**j*(1<<j))//1)\n@lru_cache(None)\ndef tail(n):\n    j0=n.bit_length()\n    f=R(2)*layer(j0)*(R(1,n)-R(1,1<<j0))\n    return f+sum(R(2*layer(j),1<<j)for j in range(j0+1,1153))+2*rho**1153/(1-rho)\nold_tail=4*rho**759/(1-rho)\nif __name__=='__main__':\n    for t in (old_tail,tail(81<<752),tail(243<<752)):\n        print(-(-t*10**18//1))\n\n",
@@ -10358,9 +10538,9 @@
       "replan.py": "5f10bd87ab864fa3e2b4146d3e3fdbdbbf081463202a4c0869f701d3df60b81b",
       "replay": "814f941bbd17e2b6915bb51d56d3a41fb75c6474b19beb3a313f6e3302c05f92",
       "rivals.py": "3f61c6e34879dabbc47025b27975a40ffd29b30b7dc5dea4999bb91bd14a9a58",
-      "runs.log": "641830a1e5ffe67eea675b61b56b6d0b3ddd7a6867fc60d8eae1ab0cc8e65aac",
-      "runs.md": "68042c5471d14fcef84bd2d4dc92bb44e5db5c9bb191b722d5b53b9eb87c8c3c",
-      "runs.py": "afbede079eccedf9e1cf5b7fbff8ae055da8d9490931c81c8aa7d7e843306625",
+      "runs.log": "a25ec00a17d852e1282f77700b4dc725d901f4df04978bca932f5c3fff21015a",
+      "runs.md": "1d86193ea723df471a40f40f21fbd25239cad2611048f1c70f8c8e1336011c35",
+      "runs.py": "03e88b6f3476020daac6c1ba10046532c557ee231106da8683f630aefa8152ed",
       "table.py": "d19904282c82b465c860e08a6ff769afc66ab267ebe1900d975cbb08954f84ef",
       "tails.log": "7b90387ca0364bee984b57495c4c4b23aaf700f562f043d02dc5c58addce5bf1",
       "tails.py": "7b5d644cf5d1b96f29d93c8b009df80ed3fde3547faacd672c7a19e8412a5365",
