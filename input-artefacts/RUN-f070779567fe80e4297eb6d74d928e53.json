@@ -134,7 +134,7 @@
       "title": "Period comparison",
       "uri": null,
       "date": null,
-      "locator": "method_metadata.replay, table.py, arith.py, table.log, interim.log, inputs/{prior.csv,prior.json,pairs.csv}, README.md",
+      "locator": "method_metadata.replay, table.py, arith.py, table.log, interim.log, through11.log, inputs/{prior.csv,prior.json,pairs.csv}, README.md",
       "excerpt": "Directed floors and reference populations.",
       "access": "inspected"
     },
@@ -476,7 +476,9 @@
       ],
       "premise_claim_ids": [
         "c-delta",
-        "C-97b5f0f9b7d6509b9220f8cf2939ca3a"
+        "C-7b05588725e05d7f8d56aa2a939ae481",
+        "C-2c3668fa3de95b8d95575a22740e9784",
+        "C-5f2f0bf919bf5100b228794fcb1fb11b"
       ]
     },
     {
@@ -657,6 +659,7 @@
       ],
       "premise_claim_ids": [
         "c-extend",
+        "C-0150d718c3105c0e8d031ec4ea20b391",
         "C-0d8633850c525fc0a2acbbfcc166172d",
         "c-c40ee649ae8b5cf6380f03477c0732da"
       ]
@@ -862,9 +865,9 @@
         "Numerical cycle bounds assume the inherited verification floor. Structural arguments only use the hypotheses given in each claim. No new proof-kernel verification, literature ranking or universal exclusion. Each solver control concerns just its encoded premises. Historical numerical comparisons use the frozen project inputs."
       ],
       "premise_claim_ids": [
-        "C-5269c5d4ffb7541c9da11cd8337ff46f",
-        "C-9fea1cbd9a97532eb8768e176e9c24bd",
-        "C-2c3668fa3de95b8d95575a22740e9784"
+        "C-2c3668fa3de95b8d95575a22740e9784",
+        "C-7b05588725e05d7f8d56aa2a939ae481",
+        "C-5f2f0bf919bf5100b228794fcb1fb11b"
       ]
     },
     {
@@ -880,8 +883,8 @@
       ],
       "premise_claim_ids": [
         "c-collide",
-        "C-0d8633850c525fc0a2acbbfcc166172d",
-        "C-4b98dafbe39f5a37914ef9b806321c5b"
+        "C-0150d718c3105c0e8d031ec4ea20b391",
+        "C-0d8633850c525fc0a2acbbfcc166172d"
       ]
     },
     {
@@ -912,8 +915,8 @@
       ],
       "premise_claim_ids": [
         "c-twelve",
-        "C-0d8633850c525fc0a2acbbfcc166172d",
-        "C-5269c5d4ffb7541c9da11cd8337ff46f"
+        "C-0150d718c3105c0e8d031ec4ea20b391",
+        "C-0d8633850c525fc0a2acbbfcc166172d"
       ]
     },
     {
@@ -929,6 +932,7 @@
         "Numerical cycle bounds assume the inherited verification floor. Structural arguments only use the hypotheses given in each claim. No new proof-kernel verification, literature ranking or universal exclusion. Each solver control concerns just its encoded premises. Historical numerical comparisons use the frozen project inputs."
       ],
       "premise_claim_ids": [
+        "C-0150d718c3105c0e8d031ec4ea20b391",
         "C-0d8633850c525fc0a2acbbfcc166172d",
         "C-2c3668fa3de95b8d95575a22740e9784"
       ]
@@ -1329,8 +1333,7 @@
       "premise_claim_ids": [
         "c-break",
         "C-3509aa4e81e55eb6a4b0481dc4d6c7bb",
-        "C-73b77cf8b7a75f068ed0a6ed9eca2ff3",
-        "C-57b9863a36c255b183127c3a7b34afb3"
+        "C-73b77cf8b7a75f068ed0a6ed9eca2ff3"
       ]
     },
     {
@@ -8067,10 +8070,10 @@
     {
       "id": "r-14",
       "from": "c-local",
-      "to": "C-97b5f0f9b7d6509b9220f8cf2939ca3a",
+      "to": "C-7b05588725e05d7f8d56aa2a939ae481",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Switch law.",
+      "reason": "Winner inequalities.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-local"
@@ -8078,6 +8081,30 @@
     },
     {
       "id": "r-15",
+      "from": "c-local",
+      "to": "C-2c3668fa3de95b8d95575a22740e9784",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "First meeting change.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-local"
+      ]
+    },
+    {
+      "id": "r-16",
+      "from": "c-local",
+      "to": "C-5f2f0bf919bf5100b228794fcb1fb11b",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Selected exponents.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-local"
+      ]
+    },
+    {
+      "id": "r-17",
       "from": "c-terminal",
       "to": "c-local",
       "type": "dependency",
@@ -8089,7 +8116,7 @@
       ]
     },
     {
-      "id": "r-16",
+      "id": "r-18",
       "from": "c-fee",
       "to": "c-terminal",
       "type": "dependency",
@@ -8101,7 +8128,7 @@
       ]
     },
     {
-      "id": "r-17",
+      "id": "r-19",
       "from": "c-fee",
       "to": "c-local",
       "type": "dependency",
@@ -8113,7 +8140,7 @@
       ]
     },
     {
-      "id": "r-18",
+      "id": "r-20",
       "from": "c-fee",
       "to": "C-f7f2dc0bb50a529a88aa47bf6fa155b9",
       "type": "dependency",
@@ -8125,7 +8152,7 @@
       ]
     },
     {
-      "id": "r-19",
+      "id": "r-21",
       "from": "c-fee",
       "to": "C-04d3b29615d05d34950a823f38266b62",
       "type": "dependency",
@@ -8137,7 +8164,7 @@
       ]
     },
     {
-      "id": "r-20",
+      "id": "r-22",
       "from": "c-fee",
       "to": "C-00434bc700865d61b77f19fff80003f1",
       "type": "dependency",
@@ -8149,7 +8176,7 @@
       ]
     },
     {
-      "id": "r-21",
+      "id": "r-23",
       "from": "c-fee",
       "to": "C-1b255daa1e475e8cb55319545ca386ee",
       "type": "dependency",
@@ -8161,7 +8188,7 @@
       ]
     },
     {
-      "id": "r-22",
+      "id": "r-24",
       "from": "c-omitted",
       "to": "c-fee",
       "type": "dependency",
@@ -8173,36 +8200,12 @@
       ]
     },
     {
-      "id": "r-23",
+      "id": "r-25",
       "from": "c-rough7",
       "to": "c-terminal",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Terminal bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-rough7"
-      ]
-    },
-    {
-      "id": "r-24",
-      "from": "c-rough7",
-      "to": "c-local",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Log correction.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-rough7"
-      ]
-    },
-    {
-      "id": "r-25",
-      "from": "c-rough7",
-      "to": "c-fee",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Segment recurrence.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-rough7"
@@ -8210,35 +8213,35 @@
     },
     {
       "id": "r-26",
-      "from": "c-rough8",
-      "to": "c-terminal",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Terminal bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-rough8"
-      ]
-    },
-    {
-      "id": "r-27",
-      "from": "c-rough8",
+      "from": "c-rough7",
       "to": "c-local",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Log correction.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-rough8"
+        "e-rough7"
+      ]
+    },
+    {
+      "id": "r-27",
+      "from": "c-rough7",
+      "to": "c-fee",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Segment recurrence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rough7"
       ]
     },
     {
       "id": "r-28",
       "from": "c-rough8",
-      "to": "c-fee",
+      "to": "c-terminal",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Segment recurrence.",
+      "reason": "Terminal bound.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-rough8"
@@ -8246,35 +8249,35 @@
     },
     {
       "id": "r-29",
-      "from": "c-rough9",
-      "to": "c-terminal",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Terminal bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-rough9"
-      ]
-    },
-    {
-      "id": "r-30",
-      "from": "c-rough9",
+      "from": "c-rough8",
       "to": "c-local",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Log correction.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-rough9"
+        "e-rough8"
+      ]
+    },
+    {
+      "id": "r-30",
+      "from": "c-rough8",
+      "to": "c-fee",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Segment recurrence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rough8"
       ]
     },
     {
       "id": "r-31",
       "from": "c-rough9",
-      "to": "c-fee",
+      "to": "c-terminal",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Segment recurrence.",
+      "reason": "Terminal bound.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-rough9"
@@ -8282,35 +8285,35 @@
     },
     {
       "id": "r-32",
-      "from": "c-rough10",
-      "to": "c-terminal",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Terminal bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-rough10"
-      ]
-    },
-    {
-      "id": "r-33",
-      "from": "c-rough10",
+      "from": "c-rough9",
       "to": "c-local",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Log correction.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-rough10"
+        "e-rough9"
+      ]
+    },
+    {
+      "id": "r-33",
+      "from": "c-rough9",
+      "to": "c-fee",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Segment recurrence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rough9"
       ]
     },
     {
       "id": "r-34",
       "from": "c-rough10",
-      "to": "c-fee",
+      "to": "c-terminal",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Segment recurrence.",
+      "reason": "Terminal bound.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-rough10"
@@ -8318,6 +8321,30 @@
     },
     {
       "id": "r-35",
+      "from": "c-rough10",
+      "to": "c-local",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Log correction.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rough10"
+      ]
+    },
+    {
+      "id": "r-36",
+      "from": "c-rough10",
+      "to": "c-fee",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Segment recurrence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rough10"
+      ]
+    },
+    {
+      "id": "r-37",
       "from": "c-rough11",
       "to": "c-terminal",
       "type": "dependency",
@@ -8329,7 +8356,7 @@
       ]
     },
     {
-      "id": "r-36",
+      "id": "r-38",
       "from": "c-rough11",
       "to": "c-local",
       "type": "dependency",
@@ -8341,7 +8368,7 @@
       ]
     },
     {
-      "id": "r-37",
+      "id": "r-39",
       "from": "c-rough11",
       "to": "c-fee",
       "type": "dependency",
@@ -8353,7 +8380,7 @@
       ]
     },
     {
-      "id": "r-38",
+      "id": "r-40",
       "from": "c-bound",
       "to": "c-break",
       "type": "dependency",
@@ -8365,7 +8392,7 @@
       ]
     },
     {
-      "id": "r-39",
+      "id": "r-41",
       "from": "c-bound",
       "to": "c-fee",
       "type": "dependency",
@@ -8377,7 +8404,7 @@
       ]
     },
     {
-      "id": "r-40",
+      "id": "r-42",
       "from": "c-bound",
       "to": "C-011a380a347a5cc1a996fcda002c170d",
       "type": "dependency",
@@ -8389,7 +8416,7 @@
       ]
     },
     {
-      "id": "r-41",
+      "id": "r-43",
       "from": "c-bound",
       "to": "C-91907a4ba2e85f58841f7db30e385407",
       "type": "dependency",
@@ -8401,7 +8428,7 @@
       ]
     },
     {
-      "id": "r-42",
+      "id": "r-44",
       "from": "c-bound",
       "to": "C-ba0a94dd4f82583e9311bd3228d0b31c",
       "type": "coupling",
@@ -8413,7 +8440,7 @@
       ]
     },
     {
-      "id": "r-43",
+      "id": "r-45",
       "from": "c-bound",
       "to": "c-f80de69ca47e6c8f9b88c320b6e77f8f",
       "type": "coupling",
@@ -8425,7 +8452,7 @@
       ]
     },
     {
-      "id": "r-44",
+      "id": "r-46",
       "from": "c-newrule",
       "to": "c-extend",
       "type": "dependency",
@@ -8437,9 +8464,9 @@
       ]
     },
     {
-      "id": "r-45",
+      "id": "r-47",
       "from": "c-newrule",
-      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
+      "to": "C-0150d718c3105c0e8d031ec4ea20b391",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Change table.",
@@ -8449,7 +8476,19 @@
       ]
     },
     {
-      "id": "r-46",
+      "id": "r-48",
+      "from": "c-newrule",
+      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Orientation.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-newrule"
+      ]
+    },
+    {
+      "id": "r-49",
       "from": "c-newrule",
       "to": "c-c40ee649ae8b5cf6380f03477c0732da",
       "type": "dependency",
@@ -8461,7 +8500,7 @@
       ]
     },
     {
-      "id": "r-47",
+      "id": "r-50",
       "from": "c-newrule",
       "to": "C-016b53a8348b53108a963d4708255741",
       "type": "coupling",
@@ -8473,7 +8512,7 @@
       ]
     },
     {
-      "id": "r-48",
+      "id": "r-51",
       "from": "c-reset",
       "to": "c-newrule",
       "type": "dependency",
@@ -8485,7 +8524,7 @@
       ]
     },
     {
-      "id": "r-49",
+      "id": "r-52",
       "from": "c-reset",
       "to": "C-566b1f0e4d425b8a9fa6660b942c9f05",
       "type": "dependency",
@@ -8497,7 +8536,7 @@
       ]
     },
     {
-      "id": "r-50",
+      "id": "r-53",
       "from": "c-reset",
       "to": "C-91907a4ba2e85f58841f7db30e385407",
       "type": "dependency",
@@ -8509,7 +8548,7 @@
       ]
     },
     {
-      "id": "r-51",
+      "id": "r-54",
       "from": "c-reset",
       "to": "C-4f1ad507c2b85ed6bdcc55f7f226e3ee",
       "type": "dependency",
@@ -8521,7 +8560,7 @@
       ]
     },
     {
-      "id": "r-52",
+      "id": "r-55",
       "from": "c-states",
       "to": "c-newrule",
       "type": "dependency",
@@ -8533,7 +8572,7 @@
       ]
     },
     {
-      "id": "r-53",
+      "id": "r-56",
       "from": "c-direct",
       "to": "c-reset",
       "type": "dependency",
@@ -8545,7 +8584,7 @@
       ]
     },
     {
-      "id": "r-54",
+      "id": "r-57",
       "from": "c-pilot",
       "to": "c-reset",
       "type": "dependency",
@@ -8557,7 +8596,7 @@
       ]
     },
     {
-      "id": "r-55",
+      "id": "r-58",
       "from": "c-rule7",
       "to": "c-bound",
       "type": "dependency",
@@ -8569,7 +8608,7 @@
       ]
     },
     {
-      "id": "r-56",
+      "id": "r-59",
       "from": "c-rule7",
       "to": "c-omitted",
       "type": "dependency",
@@ -8581,7 +8620,7 @@
       ]
     },
     {
-      "id": "r-57",
+      "id": "r-60",
       "from": "c-rule7",
       "to": "C-47b995f1f79f53589f0d72a4a5feb3d1",
       "type": "dependency",
@@ -8593,7 +8632,7 @@
       ]
     },
     {
-      "id": "r-58",
+      "id": "r-61",
       "from": "c-rule7",
       "to": "c-rough7",
       "type": "coupling",
@@ -8605,7 +8644,7 @@
       ]
     },
     {
-      "id": "r-59",
+      "id": "r-62",
       "from": "c-rule8",
       "to": "c-bound",
       "type": "dependency",
@@ -8617,7 +8656,7 @@
       ]
     },
     {
-      "id": "r-60",
+      "id": "r-63",
       "from": "c-rule8",
       "to": "c-omitted",
       "type": "dependency",
@@ -8629,7 +8668,7 @@
       ]
     },
     {
-      "id": "r-61",
+      "id": "r-64",
       "from": "c-rule8",
       "to": "C-958d5dcd72ce52bea7a86f61e78b0db4",
       "type": "dependency",
@@ -8641,7 +8680,7 @@
       ]
     },
     {
-      "id": "r-62",
+      "id": "r-65",
       "from": "c-rule8",
       "to": "c-rough8",
       "type": "coupling",
@@ -8653,7 +8692,7 @@
       ]
     },
     {
-      "id": "r-63",
+      "id": "r-66",
       "from": "c-rule9",
       "to": "c-bound",
       "type": "dependency",
@@ -8665,7 +8704,7 @@
       ]
     },
     {
-      "id": "r-64",
+      "id": "r-67",
       "from": "c-rule9",
       "to": "c-omitted",
       "type": "dependency",
@@ -8677,7 +8716,7 @@
       ]
     },
     {
-      "id": "r-65",
+      "id": "r-68",
       "from": "c-rule9",
       "to": "C-59f9dc84895f5f6eaed75d2ca7d59086",
       "type": "dependency",
@@ -8689,7 +8728,7 @@
       ]
     },
     {
-      "id": "r-66",
+      "id": "r-69",
       "from": "c-rule9",
       "to": "c-rough9",
       "type": "coupling",
@@ -8701,7 +8740,7 @@
       ]
     },
     {
-      "id": "r-67",
+      "id": "r-70",
       "from": "c-rule10",
       "to": "c-bound",
       "type": "dependency",
@@ -8713,7 +8752,7 @@
       ]
     },
     {
-      "id": "r-68",
+      "id": "r-71",
       "from": "c-rule10",
       "to": "c-omitted",
       "type": "dependency",
@@ -8725,7 +8764,7 @@
       ]
     },
     {
-      "id": "r-69",
+      "id": "r-72",
       "from": "c-rule10",
       "to": "C-473f1ec5f16e5f53a9f3c8bdc6303069",
       "type": "dependency",
@@ -8737,7 +8776,7 @@
       ]
     },
     {
-      "id": "r-70",
+      "id": "r-73",
       "from": "c-rule10",
       "to": "c-rough10",
       "type": "coupling",
@@ -8749,7 +8788,7 @@
       ]
     },
     {
-      "id": "r-71",
+      "id": "r-74",
       "from": "c-rule11",
       "to": "c-bound",
       "type": "dependency",
@@ -8761,7 +8800,7 @@
       ]
     },
     {
-      "id": "r-72",
+      "id": "r-75",
       "from": "c-rule11",
       "to": "c-omitted",
       "type": "dependency",
@@ -8773,7 +8812,7 @@
       ]
     },
     {
-      "id": "r-73",
+      "id": "r-76",
       "from": "c-rule11",
       "to": "c-reset",
       "type": "dependency",
@@ -8785,7 +8824,7 @@
       ]
     },
     {
-      "id": "r-74",
+      "id": "r-77",
       "from": "c-rule11",
       "to": "c-direct",
       "type": "dependency",
@@ -8797,7 +8836,7 @@
       ]
     },
     {
-      "id": "r-75",
+      "id": "r-78",
       "from": "c-rule11",
       "to": "c-states",
       "type": "dependency",
@@ -8809,7 +8848,7 @@
       ]
     },
     {
-      "id": "r-76",
+      "id": "r-79",
       "from": "c-rule11",
       "to": "c-rough11",
       "type": "coupling",
@@ -8821,7 +8860,7 @@
       ]
     },
     {
-      "id": "r-77",
+      "id": "r-80",
       "from": "c-rule12",
       "to": "c-bound",
       "type": "dependency",
@@ -8833,7 +8872,7 @@
       ]
     },
     {
-      "id": "r-78",
+      "id": "r-81",
       "from": "c-rule12",
       "to": "c-omitted",
       "type": "dependency",
@@ -8845,7 +8884,7 @@
       ]
     },
     {
-      "id": "r-79",
+      "id": "r-82",
       "from": "c-rule12",
       "to": "c-reset",
       "type": "dependency",
@@ -8857,7 +8896,7 @@
       ]
     },
     {
-      "id": "r-80",
+      "id": "r-83",
       "from": "c-rule12",
       "to": "c-direct",
       "type": "dependency",
@@ -8869,7 +8908,7 @@
       ]
     },
     {
-      "id": "r-81",
+      "id": "r-84",
       "from": "c-rule12",
       "to": "c-states",
       "type": "dependency",
@@ -8881,31 +8920,7 @@
       ]
     },
     {
-      "id": "r-82",
-      "from": "c-collide",
-      "to": "C-5269c5d4ffb7541c9da11cd8337ff46f",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Early collisions.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-collide"
-      ]
-    },
-    {
-      "id": "r-83",
-      "from": "c-collide",
-      "to": "C-9fea1cbd9a97532eb8768e176e9c24bd",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Common-end identities.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-collide"
-      ]
-    },
-    {
-      "id": "r-84",
+      "id": "r-85",
       "from": "c-collide",
       "to": "C-2c3668fa3de95b8d95575a22740e9784",
       "type": "dependency",
@@ -8917,7 +8932,55 @@
       ]
     },
     {
-      "id": "r-85",
+      "id": "r-86",
+      "from": "c-collide",
+      "to": "C-7b05588725e05d7f8d56aa2a939ae481",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Winner errors.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-collide"
+      ]
+    },
+    {
+      "id": "r-87",
+      "from": "c-collide",
+      "to": "C-5f2f0bf919bf5100b228794fcb1fb11b",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Selected exponent law.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-collide"
+      ]
+    },
+    {
+      "id": "r-88",
+      "from": "c-collide",
+      "to": "C-5269c5d4ffb7541c9da11cd8337ff46f",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Historical six-step control.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-collide"
+      ]
+    },
+    {
+      "id": "r-89",
+      "from": "c-collide",
+      "to": "C-9fea1cbd9a97532eb8768e176e9c24bd",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Independently derived identities.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-collide"
+      ]
+    },
+    {
+      "id": "r-90",
       "from": "c-twelve",
       "to": "c-collide",
       "type": "dependency",
@@ -8929,9 +8992,9 @@
       ]
     },
     {
-      "id": "r-86",
+      "id": "r-91",
       "from": "c-twelve",
-      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
+      "to": "C-0150d718c3105c0e8d031ec4ea20b391",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "First six actual steps.",
@@ -8941,19 +9004,31 @@
       ]
     },
     {
-      "id": "r-87",
+      "id": "r-92",
       "from": "c-twelve",
-      "to": "C-4b98dafbe39f5a37914ef9b806321c5b",
+      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Unit doubling.",
+      "reason": "Orientation.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-twelve"
       ]
     },
     {
-      "id": "r-88",
+      "id": "r-93",
+      "from": "c-twelve",
+      "to": "C-4b98dafbe39f5a37914ef9b806321c5b",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Earlier doubling test under shortest links.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-twelve"
+      ]
+    },
+    {
+      "id": "r-94",
       "from": "c-fail",
       "to": "c-twelve",
       "type": "dependency",
@@ -8965,7 +9040,7 @@
       ]
     },
     {
-      "id": "r-89",
+      "id": "r-95",
       "from": "c-reserve",
       "to": "c-twelve",
       "type": "dependency",
@@ -8977,9 +9052,9 @@
       ]
     },
     {
-      "id": "r-90",
+      "id": "r-96",
       "from": "c-reserve",
-      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
+      "to": "C-0150d718c3105c0e8d031ec4ea20b391",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Earliest switch age.",
@@ -8989,19 +9064,31 @@
       ]
     },
     {
-      "id": "r-91",
+      "id": "r-97",
       "from": "c-reserve",
-      "to": "C-5269c5d4ffb7541c9da11cd8337ff46f",
+      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Phase count.",
+      "reason": "Orientation.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-reserve"
       ]
     },
     {
-      "id": "r-92",
+      "id": "r-98",
+      "from": "c-reserve",
+      "to": "C-5269c5d4ffb7541c9da11cd8337ff46f",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Prior count with floor.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-reserve"
+      ]
+    },
+    {
+      "id": "r-99",
       "from": "c-reserve",
       "to": "c-fail",
       "type": "coupling",
@@ -9013,7 +9100,7 @@
       ]
     },
     {
-      "id": "r-93",
+      "id": "r-100",
       "from": "c-reserve",
       "to": "c-fccb8d8abd468f449a940200919bdfdc",
       "type": "coupling",
@@ -9025,9 +9112,9 @@
       ]
     },
     {
-      "id": "r-94",
+      "id": "r-101",
       "from": "c-next",
-      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
+      "to": "C-0150d718c3105c0e8d031ec4ea20b391",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Masks.",
@@ -9037,7 +9124,19 @@
       ]
     },
     {
-      "id": "r-95",
+      "id": "r-102",
+      "from": "c-next",
+      "to": "C-0d8633850c525fc0a2acbbfcc166172d",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Orientation.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-next"
+      ]
+    },
+    {
+      "id": "r-103",
       "from": "c-next",
       "to": "C-2c3668fa3de95b8d95575a22740e9784",
       "type": "dependency",
@@ -9049,7 +9148,7 @@
       ]
     },
     {
-      "id": "r-96",
+      "id": "r-104",
       "from": "c-partners",
       "to": "c-next",
       "type": "dependency",
@@ -9061,7 +9160,7 @@
       ]
     },
     {
-      "id": "r-97",
+      "id": "r-105",
       "from": "c-partners",
       "to": "C-d3e25336b5c0573bb69feeb72d7a3b7a",
       "type": "dependency",
@@ -9073,7 +9172,7 @@
       ]
     },
     {
-      "id": "r-98",
+      "id": "r-106",
       "from": "c-partners",
       "to": "C-b9df05e3af6c5244b4cc0c5ff49dac8c",
       "type": "dependency",
@@ -9085,7 +9184,7 @@
       ]
     },
     {
-      "id": "r-99",
+      "id": "r-107",
       "from": "c-priced",
       "to": "c-partners",
       "type": "dependency",
@@ -9097,7 +9196,7 @@
       ]
     },
     {
-      "id": "r-100",
+      "id": "r-108",
       "from": "c-priced",
       "to": "C-b9df05e3af6c5244b4cc0c5ff49dac8c",
       "type": "dependency",
@@ -9109,7 +9208,7 @@
       ]
     },
     {
-      "id": "r-101",
+      "id": "r-109",
       "from": "c-priced",
       "to": "C-e51495536f6e55cfaafcc6a8eb57d292",
       "type": "dependency",
@@ -9121,7 +9220,7 @@
       ]
     },
     {
-      "id": "r-102",
+      "id": "r-110",
       "from": "c-priced",
       "to": "C-cada7a3dd82753a9ade17d3966a5de18",
       "type": "dependency",
@@ -9133,7 +9232,7 @@
       ]
     },
     {
-      "id": "r-103",
+      "id": "r-111",
       "from": "c-combine",
       "to": "c-priced",
       "type": "dependency",
@@ -9145,7 +9244,7 @@
       ]
     },
     {
-      "id": "r-104",
+      "id": "r-112",
       "from": "c-combine",
       "to": "c-reserve",
       "type": "dependency",
@@ -9157,7 +9256,7 @@
       ]
     },
     {
-      "id": "r-105",
+      "id": "r-113",
       "from": "c-combine",
       "to": "C-66580c0fa4c25cb5914e79fa2fd52180",
       "type": "coupling",
@@ -9169,7 +9268,7 @@
       ]
     },
     {
-      "id": "r-106",
+      "id": "r-114",
       "from": "c-arrival",
       "to": "C-97b5f0f9b7d6509b9220f8cf2939ca3a",
       "type": "dependency",
@@ -9181,7 +9280,7 @@
       ]
     },
     {
-      "id": "r-107",
+      "id": "r-115",
       "from": "c-arrival",
       "to": "C-bd5a4d7ca33b5c5297cc43be651bbaca",
       "type": "dependency",
@@ -9193,7 +9292,7 @@
       ]
     },
     {
-      "id": "r-108",
+      "id": "r-116",
       "from": "c-arrival",
       "to": "C-6ada530e74a85b269194b2517ad55018",
       "type": "coupling",
@@ -9205,7 +9304,7 @@
       ]
     },
     {
-      "id": "r-109",
+      "id": "r-117",
       "from": "c-runs",
       "to": "c-arrival",
       "type": "dependency",
@@ -9217,7 +9316,7 @@
       ]
     },
     {
-      "id": "r-110",
+      "id": "r-118",
       "from": "c-runs",
       "to": "C-9a124a04e4cf53b0905b019ef5b5bfc1",
       "type": "dependency",
@@ -9229,7 +9328,7 @@
       ]
     },
     {
-      "id": "r-111",
+      "id": "r-119",
       "from": "c-width",
       "to": "c-runs",
       "type": "dependency",
@@ -9241,7 +9340,7 @@
       ]
     },
     {
-      "id": "r-112",
+      "id": "r-120",
       "from": "c-twosides",
       "to": "c-width",
       "type": "dependency",
@@ -9253,7 +9352,7 @@
       ]
     },
     {
-      "id": "r-113",
+      "id": "r-121",
       "from": "c-multi",
       "to": "C-0150d718c3105c0e8d031ec4ea20b391",
       "type": "dependency",
@@ -9265,7 +9364,7 @@
       ]
     },
     {
-      "id": "r-114",
+      "id": "r-122",
       "from": "c-multi",
       "to": "C-0d8633850c525fc0a2acbbfcc166172d",
       "type": "dependency",
@@ -9277,7 +9376,7 @@
       ]
     },
     {
-      "id": "r-115",
+      "id": "r-123",
       "from": "c-blocked",
       "to": "c-multi",
       "type": "dependency",
@@ -9289,7 +9388,7 @@
       ]
     },
     {
-      "id": "r-116",
+      "id": "r-124",
       "from": "c-blocked",
       "to": "C-bd5a4d7ca33b5c5297cc43be651bbaca",
       "type": "dependency",
@@ -9301,7 +9400,7 @@
       ]
     },
     {
-      "id": "r-117",
+      "id": "r-125",
       "from": "c-blocked",
       "to": "C-2c3668fa3de95b8d95575a22740e9784",
       "type": "dependency",
@@ -9313,7 +9412,7 @@
       ]
     },
     {
-      "id": "r-118",
+      "id": "r-126",
       "from": "c-blocks19",
       "to": "c-blocked",
       "type": "dependency",
@@ -9325,7 +9424,7 @@
       ]
     },
     {
-      "id": "r-119",
+      "id": "r-127",
       "from": "c-blocks20",
       "to": "c-blocked",
       "type": "dependency",
@@ -9337,7 +9436,7 @@
       ]
     },
     {
-      "id": "r-120",
+      "id": "r-128",
       "from": "c-blocks21",
       "to": "c-blocked",
       "type": "dependency",
@@ -9349,7 +9448,7 @@
       ]
     },
     {
-      "id": "r-121",
+      "id": "r-129",
       "from": "c-blocks22",
       "to": "c-blocked",
       "type": "dependency",
@@ -9361,7 +9460,7 @@
       ]
     },
     {
-      "id": "r-122",
+      "id": "r-130",
       "from": "c-blocks23",
       "to": "c-blocked",
       "type": "dependency",
@@ -9373,7 +9472,7 @@
       ]
     },
     {
-      "id": "r-123",
+      "id": "r-131",
       "from": "c-blocks29",
       "to": "c-blocked",
       "type": "dependency",
@@ -9385,7 +9484,7 @@
       ]
     },
     {
-      "id": "r-124",
+      "id": "r-132",
       "from": "c-blocks30",
       "to": "c-blocked",
       "type": "dependency",
@@ -9397,7 +9496,7 @@
       ]
     },
     {
-      "id": "r-125",
+      "id": "r-133",
       "from": "c-blocks31",
       "to": "c-blocked",
       "type": "dependency",
@@ -9409,7 +9508,7 @@
       ]
     },
     {
-      "id": "r-126",
+      "id": "r-134",
       "from": "c-blocks32",
       "to": "c-blocked",
       "type": "dependency",
@@ -9421,7 +9520,7 @@
       ]
     },
     {
-      "id": "r-127",
+      "id": "r-135",
       "from": "c-doubles",
       "to": "c-blocks19",
       "type": "dependency",
@@ -9433,7 +9532,7 @@
       ]
     },
     {
-      "id": "r-128",
+      "id": "r-136",
       "from": "c-doubles",
       "to": "c-ff9b34e240a7421961500659c355b554",
       "type": "dependency",
@@ -9445,7 +9544,7 @@
       ]
     },
     {
-      "id": "r-129",
+      "id": "r-137",
       "from": "c-doubles",
       "to": "C-280c8e596cc4595cb8e3f5be7738c7fb",
       "type": "coupling",
@@ -9457,7 +9556,7 @@
       ]
     },
     {
-      "id": "r-130",
+      "id": "r-138",
       "from": "c-exception",
       "to": "c-blocks20",
       "type": "dependency",
@@ -9469,7 +9568,7 @@
       ]
     },
     {
-      "id": "r-131",
+      "id": "r-139",
       "from": "c-exception",
       "to": "c-blocked",
       "type": "dependency",
@@ -9481,7 +9580,7 @@
       ]
     },
     {
-      "id": "r-132",
+      "id": "r-140",
       "from": "c-triples",
       "to": "c-blocks31",
       "type": "dependency",
@@ -9493,7 +9592,7 @@
       ]
     },
     {
-      "id": "r-133",
+      "id": "r-141",
       "from": "c-triples",
       "to": "c-ca91e1d17fd96a04cb6237e29b523e1c",
       "type": "dependency",
@@ -9505,7 +9604,7 @@
       ]
     },
     {
-      "id": "r-134",
+      "id": "r-142",
       "from": "c-triples",
       "to": "c-multi",
       "type": "dependency",
@@ -9517,7 +9616,7 @@
       ]
     },
     {
-      "id": "r-135",
+      "id": "r-143",
       "from": "c-reused",
       "to": "c-blocks32",
       "type": "dependency",
@@ -9529,7 +9628,7 @@
       ]
     },
     {
-      "id": "r-136",
+      "id": "r-144",
       "from": "c-reused",
       "to": "c-ca91e1d17fd96a04cb6237e29b523e1c",
       "type": "dependency",
@@ -9541,7 +9640,7 @@
       ]
     },
     {
-      "id": "r-137",
+      "id": "r-145",
       "from": "c-reused",
       "to": "c-multi",
       "type": "dependency",
@@ -9553,7 +9652,7 @@
       ]
     },
     {
-      "id": "r-138",
+      "id": "r-146",
       "from": "c-inverse",
       "to": "c-exception",
       "type": "dependency",
@@ -9565,7 +9664,7 @@
       ]
     },
     {
-      "id": "r-139",
+      "id": "r-147",
       "from": "c-inverse",
       "to": "c-reused",
       "type": "dependency",
@@ -9577,7 +9676,7 @@
       ]
     },
     {
-      "id": "r-140",
+      "id": "r-148",
       "from": "c-cancel",
       "to": "c-delta",
       "type": "dependency",
@@ -9589,7 +9688,7 @@
       ]
     },
     {
-      "id": "r-141",
+      "id": "r-149",
       "from": "c-cancel",
       "to": "C-bd5a4d7ca33b5c5297cc43be651bbaca",
       "type": "dependency",
@@ -9601,7 +9700,7 @@
       ]
     },
     {
-      "id": "r-142",
+      "id": "r-150",
       "from": "c-clean",
       "to": "c-break",
       "type": "dependency",
@@ -9613,7 +9712,7 @@
       ]
     },
     {
-      "id": "r-143",
+      "id": "r-151",
       "from": "c-clean",
       "to": "C-3509aa4e81e55eb6a4b0481dc4d6c7bb",
       "type": "dependency",
@@ -9625,31 +9724,31 @@
       ]
     },
     {
-      "id": "r-144",
+      "id": "r-152",
       "from": "c-clean",
       "to": "C-73b77cf8b7a75f068ed0a6ed9eca2ff3",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Eligibility.",
+      "reason": "Absolute clean cap.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-clean"
       ]
     },
     {
-      "id": "r-145",
+      "id": "r-153",
       "from": "c-clean",
       "to": "C-57b9863a36c255b183127c3a7b34afb3",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute cap.",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Weaker profile comparisons.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-clean"
       ]
     },
     {
-      "id": "r-146",
+      "id": "r-154",
       "from": "c-firstprice",
       "to": "c-delta",
       "type": "dependency",
@@ -9661,7 +9760,7 @@
       ]
     },
     {
-      "id": "r-147",
+      "id": "r-155",
       "from": "c-firstprice",
       "to": "C-566b1f0e4d425b8a9fa6660b942c9f05",
       "type": "dependency",
@@ -9673,7 +9772,7 @@
       ]
     },
     {
-      "id": "r-148",
+      "id": "r-156",
       "from": "c-abs",
       "to": "c-clean",
       "type": "dependency",
@@ -9685,7 +9784,7 @@
       ]
     },
     {
-      "id": "r-149",
+      "id": "r-157",
       "from": "c-abs",
       "to": "c-cancel",
       "type": "dependency",
@@ -9697,7 +9796,7 @@
       ]
     },
     {
-      "id": "r-150",
+      "id": "r-158",
       "from": "c-abs",
       "to": "c-firstprice",
       "type": "dependency",
@@ -9709,7 +9808,7 @@
       ]
     },
     {
-      "id": "r-151",
+      "id": "r-159",
       "from": "c-abs",
       "to": "C-d8a0772d3af553f084a8050f4a6e9815",
       "type": "dependency",
@@ -9721,7 +9820,7 @@
       ]
     },
     {
-      "id": "r-152",
+      "id": "r-160",
       "from": "c-split",
       "to": "c-abs",
       "type": "dependency",
@@ -9733,7 +9832,7 @@
       ]
     },
     {
-      "id": "r-153",
+      "id": "r-161",
       "from": "c-heights",
       "to": "c-abs",
       "type": "dependency",
@@ -9745,7 +9844,7 @@
       ]
     },
     {
-      "id": "r-154",
+      "id": "r-162",
       "from": "c-heights",
       "to": "c-delta",
       "type": "dependency",
@@ -9757,7 +9856,7 @@
       ]
     },
     {
-      "id": "r-155",
+      "id": "r-163",
       "from": "c-heights",
       "to": "C-d8a0772d3af553f084a8050f4a6e9815",
       "type": "dependency",
@@ -9769,7 +9868,7 @@
       ]
     },
     {
-      "id": "r-156",
+      "id": "r-164",
       "from": "c-cleancount",
       "to": "c-break",
       "type": "dependency",
@@ -9781,7 +9880,7 @@
       ]
     },
     {
-      "id": "r-157",
+      "id": "r-165",
       "from": "c-cleancount",
       "to": "C-78a531ba3bd951acafd3b5e82f526e2e",
       "type": "dependency",
@@ -9793,7 +9892,7 @@
       ]
     },
     {
-      "id": "r-158",
+      "id": "r-166",
       "from": "c-cleancount",
       "to": "C-f4a2fc688f4552909b634acd1e64c62b",
       "type": "dependency",
@@ -9805,7 +9904,7 @@
       ]
     },
     {
-      "id": "r-159",
+      "id": "r-167",
       "from": "c-raw",
       "to": "c-cancel",
       "type": "dependency",
@@ -9817,7 +9916,7 @@
       ]
     },
     {
-      "id": "r-160",
+      "id": "r-168",
       "from": "c-raw",
       "to": "c-cleancount",
       "type": "dependency",
@@ -9829,7 +9928,7 @@
       ]
     },
     {
-      "id": "r-161",
+      "id": "r-169",
       "from": "c-integral",
       "to": "c-cancel",
       "type": "dependency",
@@ -9841,7 +9940,7 @@
       ]
     },
     {
-      "id": "r-162",
+      "id": "r-170",
       "from": "c-integral",
       "to": "c-cleancount",
       "type": "dependency",
@@ -9853,7 +9952,7 @@
       ]
     },
     {
-      "id": "r-163",
+      "id": "r-171",
       "from": "c-integral",
       "to": "c-raw",
       "type": "coupling",
@@ -9865,7 +9964,7 @@
       ]
     },
     {
-      "id": "r-164",
+      "id": "r-172",
       "from": "c-subtotal",
       "to": "c-raw",
       "type": "dependency",
@@ -9877,7 +9976,7 @@
       ]
     },
     {
-      "id": "r-165",
+      "id": "r-173",
       "from": "c-subtotal",
       "to": "c-integral",
       "type": "dependency",
@@ -9889,7 +9988,7 @@
       ]
     },
     {
-      "id": "r-166",
+      "id": "r-174",
       "from": "c-jump",
       "to": "c-delta",
       "type": "dependency",
@@ -9901,7 +10000,7 @@
       ]
     },
     {
-      "id": "r-167",
+      "id": "r-175",
       "from": "c-jump",
       "to": "c-d6a825a618a43697fde79cbbd2e91200",
       "type": "dependency",
@@ -9913,7 +10012,7 @@
       ]
     },
     {
-      "id": "r-168",
+      "id": "r-176",
       "from": "c-badjump",
       "to": "c-jump",
       "type": "dependency",
@@ -9925,7 +10024,7 @@
       ]
     },
     {
-      "id": "r-169",
+      "id": "r-177",
       "from": "c-badjump",
       "to": "c-0a6a731f3080fb34892fc5d8a7c70acc",
       "type": "dependency",
@@ -9937,115 +10036,115 @@
       ]
     },
     {
-      "id": "r-170",
-      "from": "c-sum34",
-      "to": "c-jump",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Correct symbol count.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum34"
-      ]
-    },
-    {
-      "id": "r-171",
-      "from": "c-sum34",
-      "to": "c-badjump",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Negative term.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum34"
-      ]
-    },
-    {
-      "id": "r-172",
-      "from": "c-sum34",
-      "to": "c-cleancount",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Run bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum34"
-      ]
-    },
-    {
-      "id": "r-173",
-      "from": "c-sum34",
-      "to": "c-heights",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "High break bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum34"
-      ]
-    },
-    {
-      "id": "r-174",
-      "from": "c-sum26",
-      "to": "c-jump",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Correct symbol count.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum26"
-      ]
-    },
-    {
-      "id": "r-175",
-      "from": "c-sum26",
-      "to": "c-badjump",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Negative term.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum26"
-      ]
-    },
-    {
-      "id": "r-176",
-      "from": "c-sum26",
-      "to": "c-cleancount",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Run bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum26"
-      ]
-    },
-    {
-      "id": "r-177",
-      "from": "c-sum26",
-      "to": "c-heights",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "High break bound.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-sum26"
-      ]
-    },
-    {
       "id": "r-178",
-      "from": "c-sum28",
+      "from": "c-sum34",
       "to": "c-jump",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Correct symbol count.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-sum28"
+        "e-sum34"
       ]
     },
     {
       "id": "r-179",
+      "from": "c-sum34",
+      "to": "c-badjump",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Negative term.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum34"
+      ]
+    },
+    {
+      "id": "r-180",
+      "from": "c-sum34",
+      "to": "c-cleancount",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Run bound.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum34"
+      ]
+    },
+    {
+      "id": "r-181",
+      "from": "c-sum34",
+      "to": "c-heights",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "High break bound.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum34"
+      ]
+    },
+    {
+      "id": "r-182",
+      "from": "c-sum26",
+      "to": "c-jump",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Correct symbol count.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum26"
+      ]
+    },
+    {
+      "id": "r-183",
+      "from": "c-sum26",
+      "to": "c-badjump",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Negative term.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum26"
+      ]
+    },
+    {
+      "id": "r-184",
+      "from": "c-sum26",
+      "to": "c-cleancount",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Run bound.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum26"
+      ]
+    },
+    {
+      "id": "r-185",
+      "from": "c-sum26",
+      "to": "c-heights",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "High break bound.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum26"
+      ]
+    },
+    {
+      "id": "r-186",
+      "from": "c-sum28",
+      "to": "c-jump",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Correct symbol count.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sum28"
+      ]
+    },
+    {
+      "id": "r-187",
       "from": "c-sum28",
       "to": "c-badjump",
       "type": "dependency",
@@ -10057,7 +10156,7 @@
       ]
     },
     {
-      "id": "r-180",
+      "id": "r-188",
       "from": "c-sum28",
       "to": "c-cleancount",
       "type": "dependency",
@@ -10069,7 +10168,7 @@
       ]
     },
     {
-      "id": "r-181",
+      "id": "r-189",
       "from": "c-sum28",
       "to": "c-heights",
       "type": "dependency",
@@ -10081,7 +10180,7 @@
       ]
     },
     {
-      "id": "r-182",
+      "id": "r-190",
       "from": "c-sum30",
       "to": "c-jump",
       "type": "dependency",
@@ -10093,7 +10192,7 @@
       ]
     },
     {
-      "id": "r-183",
+      "id": "r-191",
       "from": "c-sum30",
       "to": "c-badjump",
       "type": "dependency",
@@ -10105,7 +10204,7 @@
       ]
     },
     {
-      "id": "r-184",
+      "id": "r-192",
       "from": "c-sum30",
       "to": "c-cleancount",
       "type": "dependency",
@@ -10117,7 +10216,7 @@
       ]
     },
     {
-      "id": "r-185",
+      "id": "r-193",
       "from": "c-sum30",
       "to": "c-heights",
       "type": "dependency",
@@ -10129,7 +10228,7 @@
       ]
     },
     {
-      "id": "r-186",
+      "id": "r-194",
       "from": "c-sparse",
       "to": "c-sum26",
       "type": "dependency",
@@ -10141,7 +10240,7 @@
       ]
     },
     {
-      "id": "r-187",
+      "id": "r-195",
       "from": "c-sparse",
       "to": "c-706278e97155669120f36d19f28e3c05",
       "type": "dependency",
@@ -10153,7 +10252,7 @@
       ]
     },
     {
-      "id": "r-188",
+      "id": "r-196",
       "from": "c-unconditional",
       "to": "c-raw",
       "type": "dependency",
@@ -10165,7 +10264,7 @@
       ]
     },
     {
-      "id": "r-189",
+      "id": "r-197",
       "from": "c-unconditional",
       "to": "c-integral",
       "type": "dependency",
@@ -10177,7 +10276,7 @@
       ]
     },
     {
-      "id": "r-190",
+      "id": "r-198",
       "from": "c-unconditional",
       "to": "c-subtotal",
       "type": "dependency",
@@ -10189,7 +10288,7 @@
       ]
     },
     {
-      "id": "r-191",
+      "id": "r-199",
       "from": "c-unconditional",
       "to": "c-sum26",
       "type": "dependency",
@@ -10201,7 +10300,7 @@
       ]
     },
     {
-      "id": "r-192",
+      "id": "r-200",
       "from": "c-unconditional",
       "to": "c-sum28",
       "type": "dependency",
@@ -10213,7 +10312,7 @@
       ]
     },
     {
-      "id": "r-193",
+      "id": "r-201",
       "from": "c-unconditional",
       "to": "c-sum30",
       "type": "dependency",
@@ -10225,7 +10324,7 @@
       ]
     },
     {
-      "id": "r-194",
+      "id": "r-202",
       "from": "c-unconditional",
       "to": "c-sum34",
       "type": "dependency",
@@ -10237,7 +10336,7 @@
       ]
     },
     {
-      "id": "r-195",
+      "id": "r-203",
       "from": "c-unconditional",
       "to": "c-sparse",
       "type": "dependency",
@@ -10249,7 +10348,7 @@
       ]
     },
     {
-      "id": "r-196",
+      "id": "r-204",
       "from": "c-method",
       "to": "C-551cc3310167542aab587f7f1f117be9",
       "type": "dependency",
@@ -10261,7 +10360,7 @@
       ]
     },
     {
-      "id": "r-197",
+      "id": "r-205",
       "from": "c-method",
       "to": "c-bound",
       "type": "dependency",
@@ -10273,7 +10372,7 @@
       ]
     },
     {
-      "id": "r-198",
+      "id": "r-206",
       "from": "c-method",
       "to": "c-split",
       "type": "dependency",
@@ -10285,7 +10384,7 @@
       ]
     },
     {
-      "id": "r-199",
+      "id": "r-207",
       "from": "c-method",
       "to": "C-ba0a94dd4f82583e9311bd3228d0b31c",
       "type": "coupling",
@@ -10297,7 +10396,7 @@
       ]
     },
     {
-      "id": "r-200",
+      "id": "r-208",
       "from": "c-min7858102365222",
       "to": "c-method",
       "type": "dependency",
@@ -10309,7 +10408,7 @@
       ]
     },
     {
-      "id": "r-201",
+      "id": "r-209",
       "from": "c-min7858102365222",
       "to": "c-rule7",
       "type": "dependency",
@@ -10321,7 +10420,7 @@
       ]
     },
     {
-      "id": "r-202",
+      "id": "r-210",
       "from": "c-min7858102365222",
       "to": "c-rule8",
       "type": "dependency",
@@ -10333,7 +10432,7 @@
       ]
     },
     {
-      "id": "r-203",
+      "id": "r-211",
       "from": "c-min7858102365222",
       "to": "c-rule9",
       "type": "dependency",
@@ -10345,7 +10444,7 @@
       ]
     },
     {
-      "id": "r-204",
+      "id": "r-212",
       "from": "c-min7858102365222",
       "to": "c-rule10",
       "type": "dependency",
@@ -10357,7 +10456,7 @@
       ]
     },
     {
-      "id": "r-205",
+      "id": "r-213",
       "from": "c-min7858102365222",
       "to": "c-rule11",
       "type": "dependency",
@@ -10369,7 +10468,7 @@
       ]
     },
     {
-      "id": "r-206",
+      "id": "r-214",
       "from": "c-min7858102365222",
       "to": "c-rule12",
       "type": "dependency",
@@ -10381,7 +10480,7 @@
       ]
     },
     {
-      "id": "r-207",
+      "id": "r-215",
       "from": "c-forest858102365222",
       "to": "c-combine",
       "type": "dependency",
@@ -10393,7 +10492,7 @@
       ]
     },
     {
-      "id": "r-208",
+      "id": "r-216",
       "from": "c-forest858102365222",
       "to": "c-method",
       "type": "dependency",
@@ -10405,7 +10504,7 @@
       ]
     },
     {
-      "id": "r-209",
+      "id": "r-217",
       "from": "c-forest858102365222",
       "to": "c-min7858102365222",
       "type": "dependency",
@@ -10417,7 +10516,7 @@
       ]
     },
     {
-      "id": "r-210",
+      "id": "r-218",
       "from": "c-forest858102365222",
       "to": "C-66580c0fa4c25cb5914e79fa2fd52180",
       "type": "coupling",
@@ -10429,7 +10528,7 @@
       ]
     },
     {
-      "id": "r-211",
+      "id": "r-219",
       "from": "c-min7930159797213",
       "to": "c-method",
       "type": "dependency",
@@ -10441,7 +10540,7 @@
       ]
     },
     {
-      "id": "r-212",
+      "id": "r-220",
       "from": "c-min7930159797213",
       "to": "c-rule7",
       "type": "dependency",
@@ -10453,115 +10552,115 @@
       ]
     },
     {
-      "id": "r-213",
-      "from": "c-min7930159797213",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Individual price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min7930159797213"
-      ]
-    },
-    {
-      "id": "r-214",
-      "from": "c-min7930159797213",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Individual price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min7930159797213"
-      ]
-    },
-    {
-      "id": "r-215",
-      "from": "c-min7930159797213",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Individual price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min7930159797213"
-      ]
-    },
-    {
-      "id": "r-216",
-      "from": "c-min7930159797213",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Individual price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min7930159797213"
-      ]
-    },
-    {
-      "id": "r-217",
-      "from": "c-min7930159797213",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Individual price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min7930159797213"
-      ]
-    },
-    {
-      "id": "r-218",
-      "from": "c-min8930159797213",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Nested requirements.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min8930159797213"
-      ]
-    },
-    {
-      "id": "r-219",
-      "from": "c-min8930159797213",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Individual price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min8930159797213"
-      ]
-    },
-    {
-      "id": "r-220",
-      "from": "c-min8930159797213",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Individual price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-min8930159797213"
-      ]
-    },
-    {
       "id": "r-221",
-      "from": "c-min8930159797213",
-      "to": "c-rule10",
+      "from": "c-min7930159797213",
+      "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Individual price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-min8930159797213"
+        "e-min7930159797213"
       ]
     },
     {
       "id": "r-222",
+      "from": "c-min7930159797213",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Individual price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min7930159797213"
+      ]
+    },
+    {
+      "id": "r-223",
+      "from": "c-min7930159797213",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Individual price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min7930159797213"
+      ]
+    },
+    {
+      "id": "r-224",
+      "from": "c-min7930159797213",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Individual price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min7930159797213"
+      ]
+    },
+    {
+      "id": "r-225",
+      "from": "c-min7930159797213",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Individual price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min7930159797213"
+      ]
+    },
+    {
+      "id": "r-226",
+      "from": "c-min8930159797213",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Nested requirements.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min8930159797213"
+      ]
+    },
+    {
+      "id": "r-227",
+      "from": "c-min8930159797213",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Individual price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min8930159797213"
+      ]
+    },
+    {
+      "id": "r-228",
+      "from": "c-min8930159797213",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Individual price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min8930159797213"
+      ]
+    },
+    {
+      "id": "r-229",
+      "from": "c-min8930159797213",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Individual price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-min8930159797213"
+      ]
+    },
+    {
+      "id": "r-230",
       "from": "c-min8930159797213",
       "to": "c-rule11",
       "type": "dependency",
@@ -10573,7 +10672,7 @@
       ]
     },
     {
-      "id": "r-223",
+      "id": "r-231",
       "from": "c-min8930159797213",
       "to": "c-rule12",
       "type": "dependency",
@@ -10585,7 +10684,7 @@
       ]
     },
     {
-      "id": "r-224",
+      "id": "r-232",
       "from": "c-min9930159797213",
       "to": "c-method",
       "type": "dependency",
@@ -10597,7 +10696,7 @@
       ]
     },
     {
-      "id": "r-225",
+      "id": "r-233",
       "from": "c-min9930159797213",
       "to": "c-rule9",
       "type": "dependency",
@@ -10609,7 +10708,7 @@
       ]
     },
     {
-      "id": "r-226",
+      "id": "r-234",
       "from": "c-min9930159797213",
       "to": "c-rule10",
       "type": "dependency",
@@ -10621,7 +10720,7 @@
       ]
     },
     {
-      "id": "r-227",
+      "id": "r-235",
       "from": "c-min9930159797213",
       "to": "c-rule11",
       "type": "dependency",
@@ -10633,7 +10732,7 @@
       ]
     },
     {
-      "id": "r-228",
+      "id": "r-236",
       "from": "c-min9930159797213",
       "to": "c-rule12",
       "type": "dependency",
@@ -10645,7 +10744,7 @@
       ]
     },
     {
-      "id": "r-229",
+      "id": "r-237",
       "from": "c-min10930159797213",
       "to": "c-method",
       "type": "dependency",
@@ -10657,7 +10756,7 @@
       ]
     },
     {
-      "id": "r-230",
+      "id": "r-238",
       "from": "c-min10930159797213",
       "to": "c-rule10",
       "type": "dependency",
@@ -10669,7 +10768,7 @@
       ]
     },
     {
-      "id": "r-231",
+      "id": "r-239",
       "from": "c-min10930159797213",
       "to": "c-rule11",
       "type": "dependency",
@@ -10681,7 +10780,7 @@
       ]
     },
     {
-      "id": "r-232",
+      "id": "r-240",
       "from": "c-min10930159797213",
       "to": "c-rule12",
       "type": "dependency",
@@ -10693,7 +10792,7 @@
       ]
     },
     {
-      "id": "r-233",
+      "id": "r-241",
       "from": "c-min10930159797213",
       "to": "c-259c7a007f8e7b3b2a9c84c0cb213c24",
       "type": "coupling",
@@ -10705,7 +10804,7 @@
       ]
     },
     {
-      "id": "r-234",
+      "id": "r-242",
       "from": "c-min11930159797213",
       "to": "c-method",
       "type": "dependency",
@@ -10717,7 +10816,7 @@
       ]
     },
     {
-      "id": "r-235",
+      "id": "r-243",
       "from": "c-min11930159797213",
       "to": "c-rule11",
       "type": "dependency",
@@ -10729,7 +10828,7 @@
       ]
     },
     {
-      "id": "r-236",
+      "id": "r-244",
       "from": "c-min11930159797213",
       "to": "c-rule12",
       "type": "dependency",
@@ -10741,7 +10840,7 @@
       ]
     },
     {
-      "id": "r-237",
+      "id": "r-245",
       "from": "c-min12930159797213",
       "to": "c-method",
       "type": "dependency",
@@ -10753,7 +10852,7 @@
       ]
     },
     {
-      "id": "r-238",
+      "id": "r-246",
       "from": "c-min12930159797213",
       "to": "c-rule12",
       "type": "dependency",
@@ -10765,7 +10864,7 @@
       ]
     },
     {
-      "id": "r-239",
+      "id": "r-247",
       "from": "c-forest930159797213",
       "to": "c-combine",
       "type": "dependency",
@@ -10777,7 +10876,7 @@
       ]
     },
     {
-      "id": "r-240",
+      "id": "r-248",
       "from": "c-forest930159797213",
       "to": "c-method",
       "type": "dependency",
@@ -10789,7 +10888,7 @@
       ]
     },
     {
-      "id": "r-241",
+      "id": "r-249",
       "from": "c-forest930159797213",
       "to": "c-min7930159797213",
       "type": "dependency",
@@ -10801,7 +10900,7 @@
       ]
     },
     {
-      "id": "r-242",
+      "id": "r-250",
       "from": "c-forest930159797213",
       "to": "c-min8930159797213",
       "type": "dependency",
@@ -10813,7 +10912,7 @@
       ]
     },
     {
-      "id": "r-243",
+      "id": "r-251",
       "from": "c-forest930159797213",
       "to": "c-min9930159797213",
       "type": "dependency",
@@ -10825,7 +10924,7 @@
       ]
     },
     {
-      "id": "r-244",
+      "id": "r-252",
       "from": "c-forest930159797213",
       "to": "c-min10930159797213",
       "type": "dependency",
@@ -10837,7 +10936,7 @@
       ]
     },
     {
-      "id": "r-245",
+      "id": "r-253",
       "from": "c-forest930159797213",
       "to": "c-min11930159797213",
       "type": "dependency",
@@ -10849,7 +10948,7 @@
       ]
     },
     {
-      "id": "r-246",
+      "id": "r-254",
       "from": "c-forest930159797213",
       "to": "c-min12930159797213",
       "type": "dependency",
@@ -10861,7 +10960,7 @@
       ]
     },
     {
-      "id": "r-247",
+      "id": "r-255",
       "from": "c-forest930159797213",
       "to": "C-66580c0fa4c25cb5914e79fa2fd52180",
       "type": "coupling",
@@ -10873,7 +10972,7 @@
       ]
     },
     {
-      "id": "r-248",
+      "id": "r-256",
       "from": "c-interim",
       "to": "c-rule10",
       "type": "dependency",
@@ -10885,7 +10984,7 @@
       ]
     },
     {
-      "id": "r-249",
+      "id": "r-257",
       "from": "c-interim",
       "to": "c-rule11",
       "type": "dependency",
@@ -10897,7 +10996,7 @@
       ]
     },
     {
-      "id": "r-250",
+      "id": "r-258",
       "from": "c-interim",
       "to": "c-combine",
       "type": "dependency",
@@ -10909,7 +11008,7 @@
       ]
     },
     {
-      "id": "r-251",
+      "id": "r-259",
       "from": "c-interim",
       "to": "c-method",
       "type": "dependency",
@@ -10921,7 +11020,7 @@
       ]
     },
     {
-      "id": "r-252",
+      "id": "r-260",
       "from": "c-interim",
       "to": "c-259c7a007f8e7b3b2a9c84c0cb213c24",
       "type": "dependency",
@@ -10933,7 +11032,7 @@
       ]
     },
     {
-      "id": "r-253",
+      "id": "r-261",
       "from": "c-physical",
       "to": "c-min12930159797213",
       "type": "dependency",
@@ -10945,7 +11044,7 @@
       ]
     },
     {
-      "id": "r-254",
+      "id": "r-262",
       "from": "c-physical",
       "to": "C-915809187c6855b591e6b8a4055c639a",
       "type": "dependency",
@@ -10957,7 +11056,7 @@
       ]
     },
     {
-      "id": "r-255",
+      "id": "r-263",
       "from": "c-physical",
       "to": "C-321331f59c6259e7aa1daa319f95e460",
       "type": "coupling",
@@ -10969,187 +11068,187 @@
       ]
     },
     {
-      "id": "r-256",
-      "from": "c-count12",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
-      "id": "r-257",
-      "from": "c-count12",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
-      "id": "r-258",
-      "from": "c-count12",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
-      "id": "r-259",
-      "from": "c-count12",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
-      "id": "r-260",
-      "from": "c-count12",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
-      "id": "r-261",
-      "from": "c-count12",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
-      "id": "r-262",
-      "from": "c-count12",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
-      "id": "r-263",
-      "from": "c-count12",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count12"
-      ]
-    },
-    {
       "id": "r-264",
-      "from": "c-count13",
+      "from": "c-count12",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count13"
+        "e-count12"
       ]
     },
     {
       "id": "r-265",
-      "from": "c-count13",
+      "from": "c-count12",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count13"
+        "e-count12"
       ]
     },
     {
       "id": "r-266",
-      "from": "c-count13",
+      "from": "c-count12",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count13"
+        "e-count12"
       ]
     },
     {
       "id": "r-267",
-      "from": "c-count13",
+      "from": "c-count12",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count13"
+        "e-count12"
       ]
     },
     {
       "id": "r-268",
-      "from": "c-count13",
+      "from": "c-count12",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count13"
+        "e-count12"
       ]
     },
     {
       "id": "r-269",
-      "from": "c-count13",
+      "from": "c-count12",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count13"
+        "e-count12"
       ]
     },
     {
       "id": "r-270",
-      "from": "c-count13",
+      "from": "c-count12",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count13"
+        "e-count12"
       ]
     },
     {
       "id": "r-271",
+      "from": "c-count12",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count12"
+      ]
+    },
+    {
+      "id": "r-272",
+      "from": "c-count13",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count13"
+      ]
+    },
+    {
+      "id": "r-273",
+      "from": "c-count13",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count13"
+      ]
+    },
+    {
+      "id": "r-274",
+      "from": "c-count13",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count13"
+      ]
+    },
+    {
+      "id": "r-275",
+      "from": "c-count13",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count13"
+      ]
+    },
+    {
+      "id": "r-276",
+      "from": "c-count13",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count13"
+      ]
+    },
+    {
+      "id": "r-277",
+      "from": "c-count13",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count13"
+      ]
+    },
+    {
+      "id": "r-278",
+      "from": "c-count13",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count13"
+      ]
+    },
+    {
+      "id": "r-279",
       "from": "c-count13",
       "to": "c-rule12",
       "type": "dependency",
@@ -11161,187 +11260,187 @@
       ]
     },
     {
-      "id": "r-272",
-      "from": "c-count14",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
-      "id": "r-273",
-      "from": "c-count14",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
-      "id": "r-274",
-      "from": "c-count14",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
-      "id": "r-275",
-      "from": "c-count14",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
-      "id": "r-276",
-      "from": "c-count14",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
-      "id": "r-277",
-      "from": "c-count14",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
-      "id": "r-278",
-      "from": "c-count14",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
-      "id": "r-279",
-      "from": "c-count14",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count14"
-      ]
-    },
-    {
       "id": "r-280",
-      "from": "c-count15",
+      "from": "c-count14",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count15"
+        "e-count14"
       ]
     },
     {
       "id": "r-281",
-      "from": "c-count15",
+      "from": "c-count14",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count15"
+        "e-count14"
       ]
     },
     {
       "id": "r-282",
-      "from": "c-count15",
+      "from": "c-count14",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count15"
+        "e-count14"
       ]
     },
     {
       "id": "r-283",
-      "from": "c-count15",
+      "from": "c-count14",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count15"
+        "e-count14"
       ]
     },
     {
       "id": "r-284",
-      "from": "c-count15",
+      "from": "c-count14",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count15"
+        "e-count14"
       ]
     },
     {
       "id": "r-285",
-      "from": "c-count15",
+      "from": "c-count14",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count15"
+        "e-count14"
       ]
     },
     {
       "id": "r-286",
-      "from": "c-count15",
+      "from": "c-count14",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count15"
+        "e-count14"
       ]
     },
     {
       "id": "r-287",
+      "from": "c-count14",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count14"
+      ]
+    },
+    {
+      "id": "r-288",
+      "from": "c-count15",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count15"
+      ]
+    },
+    {
+      "id": "r-289",
+      "from": "c-count15",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count15"
+      ]
+    },
+    {
+      "id": "r-290",
+      "from": "c-count15",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count15"
+      ]
+    },
+    {
+      "id": "r-291",
+      "from": "c-count15",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count15"
+      ]
+    },
+    {
+      "id": "r-292",
+      "from": "c-count15",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count15"
+      ]
+    },
+    {
+      "id": "r-293",
+      "from": "c-count15",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count15"
+      ]
+    },
+    {
+      "id": "r-294",
+      "from": "c-count15",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count15"
+      ]
+    },
+    {
+      "id": "r-295",
       "from": "c-count15",
       "to": "c-rule12",
       "type": "dependency",
@@ -11353,187 +11452,187 @@
       ]
     },
     {
-      "id": "r-288",
-      "from": "c-count16",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
-      "id": "r-289",
-      "from": "c-count16",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
-      "id": "r-290",
-      "from": "c-count16",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
-      "id": "r-291",
-      "from": "c-count16",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
-      "id": "r-292",
-      "from": "c-count16",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
-      "id": "r-293",
-      "from": "c-count16",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
-      "id": "r-294",
-      "from": "c-count16",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
-      "id": "r-295",
-      "from": "c-count16",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count16"
-      ]
-    },
-    {
       "id": "r-296",
-      "from": "c-count17",
+      "from": "c-count16",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count17"
+        "e-count16"
       ]
     },
     {
       "id": "r-297",
-      "from": "c-count17",
+      "from": "c-count16",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count17"
+        "e-count16"
       ]
     },
     {
       "id": "r-298",
-      "from": "c-count17",
+      "from": "c-count16",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count17"
+        "e-count16"
       ]
     },
     {
       "id": "r-299",
-      "from": "c-count17",
+      "from": "c-count16",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count17"
+        "e-count16"
       ]
     },
     {
       "id": "r-300",
-      "from": "c-count17",
+      "from": "c-count16",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count17"
+        "e-count16"
       ]
     },
     {
       "id": "r-301",
-      "from": "c-count17",
+      "from": "c-count16",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count17"
+        "e-count16"
       ]
     },
     {
       "id": "r-302",
-      "from": "c-count17",
+      "from": "c-count16",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count17"
+        "e-count16"
       ]
     },
     {
       "id": "r-303",
+      "from": "c-count16",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count16"
+      ]
+    },
+    {
+      "id": "r-304",
+      "from": "c-count17",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count17"
+      ]
+    },
+    {
+      "id": "r-305",
+      "from": "c-count17",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count17"
+      ]
+    },
+    {
+      "id": "r-306",
+      "from": "c-count17",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count17"
+      ]
+    },
+    {
+      "id": "r-307",
+      "from": "c-count17",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count17"
+      ]
+    },
+    {
+      "id": "r-308",
+      "from": "c-count17",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count17"
+      ]
+    },
+    {
+      "id": "r-309",
+      "from": "c-count17",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count17"
+      ]
+    },
+    {
+      "id": "r-310",
+      "from": "c-count17",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count17"
+      ]
+    },
+    {
+      "id": "r-311",
       "from": "c-count17",
       "to": "c-rule12",
       "type": "dependency",
@@ -11545,187 +11644,187 @@
       ]
     },
     {
-      "id": "r-304",
-      "from": "c-count18",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
-      "id": "r-305",
-      "from": "c-count18",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
-      "id": "r-306",
-      "from": "c-count18",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
-      "id": "r-307",
-      "from": "c-count18",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
-      "id": "r-308",
-      "from": "c-count18",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
-      "id": "r-309",
-      "from": "c-count18",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
-      "id": "r-310",
-      "from": "c-count18",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
-      "id": "r-311",
-      "from": "c-count18",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count18"
-      ]
-    },
-    {
       "id": "r-312",
-      "from": "c-count19",
+      "from": "c-count18",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count19"
+        "e-count18"
       ]
     },
     {
       "id": "r-313",
-      "from": "c-count19",
+      "from": "c-count18",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count19"
+        "e-count18"
       ]
     },
     {
       "id": "r-314",
-      "from": "c-count19",
+      "from": "c-count18",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count19"
+        "e-count18"
       ]
     },
     {
       "id": "r-315",
-      "from": "c-count19",
+      "from": "c-count18",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count19"
+        "e-count18"
       ]
     },
     {
       "id": "r-316",
-      "from": "c-count19",
+      "from": "c-count18",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count19"
+        "e-count18"
       ]
     },
     {
       "id": "r-317",
-      "from": "c-count19",
+      "from": "c-count18",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count19"
+        "e-count18"
       ]
     },
     {
       "id": "r-318",
-      "from": "c-count19",
+      "from": "c-count18",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count19"
+        "e-count18"
       ]
     },
     {
       "id": "r-319",
+      "from": "c-count18",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count18"
+      ]
+    },
+    {
+      "id": "r-320",
+      "from": "c-count19",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count19"
+      ]
+    },
+    {
+      "id": "r-321",
+      "from": "c-count19",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count19"
+      ]
+    },
+    {
+      "id": "r-322",
+      "from": "c-count19",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count19"
+      ]
+    },
+    {
+      "id": "r-323",
+      "from": "c-count19",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count19"
+      ]
+    },
+    {
+      "id": "r-324",
+      "from": "c-count19",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count19"
+      ]
+    },
+    {
+      "id": "r-325",
+      "from": "c-count19",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count19"
+      ]
+    },
+    {
+      "id": "r-326",
+      "from": "c-count19",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count19"
+      ]
+    },
+    {
+      "id": "r-327",
       "from": "c-count19",
       "to": "c-rule12",
       "type": "dependency",
@@ -11737,187 +11836,187 @@
       ]
     },
     {
-      "id": "r-320",
-      "from": "c-count20",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
-      "id": "r-321",
-      "from": "c-count20",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
-      "id": "r-322",
-      "from": "c-count20",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
-      "id": "r-323",
-      "from": "c-count20",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
-      "id": "r-324",
-      "from": "c-count20",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
-      "id": "r-325",
-      "from": "c-count20",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
-      "id": "r-326",
-      "from": "c-count20",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
-      "id": "r-327",
-      "from": "c-count20",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count20"
-      ]
-    },
-    {
       "id": "r-328",
-      "from": "c-count21",
+      "from": "c-count20",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count21"
+        "e-count20"
       ]
     },
     {
       "id": "r-329",
-      "from": "c-count21",
+      "from": "c-count20",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count21"
+        "e-count20"
       ]
     },
     {
       "id": "r-330",
-      "from": "c-count21",
+      "from": "c-count20",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count21"
+        "e-count20"
       ]
     },
     {
       "id": "r-331",
-      "from": "c-count21",
+      "from": "c-count20",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count21"
+        "e-count20"
       ]
     },
     {
       "id": "r-332",
-      "from": "c-count21",
+      "from": "c-count20",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count21"
+        "e-count20"
       ]
     },
     {
       "id": "r-333",
-      "from": "c-count21",
+      "from": "c-count20",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count21"
+        "e-count20"
       ]
     },
     {
       "id": "r-334",
-      "from": "c-count21",
+      "from": "c-count20",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count21"
+        "e-count20"
       ]
     },
     {
       "id": "r-335",
+      "from": "c-count20",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count20"
+      ]
+    },
+    {
+      "id": "r-336",
+      "from": "c-count21",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count21"
+      ]
+    },
+    {
+      "id": "r-337",
+      "from": "c-count21",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count21"
+      ]
+    },
+    {
+      "id": "r-338",
+      "from": "c-count21",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count21"
+      ]
+    },
+    {
+      "id": "r-339",
+      "from": "c-count21",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count21"
+      ]
+    },
+    {
+      "id": "r-340",
+      "from": "c-count21",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count21"
+      ]
+    },
+    {
+      "id": "r-341",
+      "from": "c-count21",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count21"
+      ]
+    },
+    {
+      "id": "r-342",
+      "from": "c-count21",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count21"
+      ]
+    },
+    {
+      "id": "r-343",
       "from": "c-count21",
       "to": "c-rule12",
       "type": "dependency",
@@ -11929,187 +12028,187 @@
       ]
     },
     {
-      "id": "r-336",
-      "from": "c-count22",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
-      "id": "r-337",
-      "from": "c-count22",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
-      "id": "r-338",
-      "from": "c-count22",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
-      "id": "r-339",
-      "from": "c-count22",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
-      "id": "r-340",
-      "from": "c-count22",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
-      "id": "r-341",
-      "from": "c-count22",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
-      "id": "r-342",
-      "from": "c-count22",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
-      "id": "r-343",
-      "from": "c-count22",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count22"
-      ]
-    },
-    {
       "id": "r-344",
-      "from": "c-count23",
+      "from": "c-count22",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count23"
+        "e-count22"
       ]
     },
     {
       "id": "r-345",
-      "from": "c-count23",
+      "from": "c-count22",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count23"
+        "e-count22"
       ]
     },
     {
       "id": "r-346",
-      "from": "c-count23",
+      "from": "c-count22",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count23"
+        "e-count22"
       ]
     },
     {
       "id": "r-347",
-      "from": "c-count23",
+      "from": "c-count22",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count23"
+        "e-count22"
       ]
     },
     {
       "id": "r-348",
-      "from": "c-count23",
+      "from": "c-count22",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count23"
+        "e-count22"
       ]
     },
     {
       "id": "r-349",
-      "from": "c-count23",
+      "from": "c-count22",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count23"
+        "e-count22"
       ]
     },
     {
       "id": "r-350",
-      "from": "c-count23",
+      "from": "c-count22",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count23"
+        "e-count22"
       ]
     },
     {
       "id": "r-351",
+      "from": "c-count22",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count22"
+      ]
+    },
+    {
+      "id": "r-352",
+      "from": "c-count23",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count23"
+      ]
+    },
+    {
+      "id": "r-353",
+      "from": "c-count23",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count23"
+      ]
+    },
+    {
+      "id": "r-354",
+      "from": "c-count23",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count23"
+      ]
+    },
+    {
+      "id": "r-355",
+      "from": "c-count23",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count23"
+      ]
+    },
+    {
+      "id": "r-356",
+      "from": "c-count23",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count23"
+      ]
+    },
+    {
+      "id": "r-357",
+      "from": "c-count23",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count23"
+      ]
+    },
+    {
+      "id": "r-358",
+      "from": "c-count23",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count23"
+      ]
+    },
+    {
+      "id": "r-359",
       "from": "c-count23",
       "to": "c-rule12",
       "type": "dependency",
@@ -12121,187 +12220,187 @@
       ]
     },
     {
-      "id": "r-352",
-      "from": "c-count24",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
-      "id": "r-353",
-      "from": "c-count24",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
-      "id": "r-354",
-      "from": "c-count24",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
-      "id": "r-355",
-      "from": "c-count24",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
-      "id": "r-356",
-      "from": "c-count24",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
-      "id": "r-357",
-      "from": "c-count24",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
-      "id": "r-358",
-      "from": "c-count24",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
-      "id": "r-359",
-      "from": "c-count24",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count24"
-      ]
-    },
-    {
       "id": "r-360",
-      "from": "c-count25",
+      "from": "c-count24",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count25"
+        "e-count24"
       ]
     },
     {
       "id": "r-361",
-      "from": "c-count25",
+      "from": "c-count24",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count25"
+        "e-count24"
       ]
     },
     {
       "id": "r-362",
-      "from": "c-count25",
+      "from": "c-count24",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count25"
+        "e-count24"
       ]
     },
     {
       "id": "r-363",
-      "from": "c-count25",
+      "from": "c-count24",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count25"
+        "e-count24"
       ]
     },
     {
       "id": "r-364",
-      "from": "c-count25",
+      "from": "c-count24",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count25"
+        "e-count24"
       ]
     },
     {
       "id": "r-365",
-      "from": "c-count25",
+      "from": "c-count24",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count25"
+        "e-count24"
       ]
     },
     {
       "id": "r-366",
-      "from": "c-count25",
+      "from": "c-count24",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count25"
+        "e-count24"
       ]
     },
     {
       "id": "r-367",
+      "from": "c-count24",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count24"
+      ]
+    },
+    {
+      "id": "r-368",
+      "from": "c-count25",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count25"
+      ]
+    },
+    {
+      "id": "r-369",
+      "from": "c-count25",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count25"
+      ]
+    },
+    {
+      "id": "r-370",
+      "from": "c-count25",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count25"
+      ]
+    },
+    {
+      "id": "r-371",
+      "from": "c-count25",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count25"
+      ]
+    },
+    {
+      "id": "r-372",
+      "from": "c-count25",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count25"
+      ]
+    },
+    {
+      "id": "r-373",
+      "from": "c-count25",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count25"
+      ]
+    },
+    {
+      "id": "r-374",
+      "from": "c-count25",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count25"
+      ]
+    },
+    {
+      "id": "r-375",
       "from": "c-count25",
       "to": "c-rule12",
       "type": "dependency",
@@ -12313,187 +12412,187 @@
       ]
     },
     {
-      "id": "r-368",
-      "from": "c-count26",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
-      "id": "r-369",
-      "from": "c-count26",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
-      "id": "r-370",
-      "from": "c-count26",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
-      "id": "r-371",
-      "from": "c-count26",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
-      "id": "r-372",
-      "from": "c-count26",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
-      "id": "r-373",
-      "from": "c-count26",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
-      "id": "r-374",
-      "from": "c-count26",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
-      "id": "r-375",
-      "from": "c-count26",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count26"
-      ]
-    },
-    {
       "id": "r-376",
-      "from": "c-count27",
+      "from": "c-count26",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count27"
+        "e-count26"
       ]
     },
     {
       "id": "r-377",
-      "from": "c-count27",
+      "from": "c-count26",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Absolute price.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count27"
+        "e-count26"
       ]
     },
     {
       "id": "r-378",
-      "from": "c-count27",
+      "from": "c-count26",
       "to": "c-rule7",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 7.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count27"
+        "e-count26"
       ]
     },
     {
       "id": "r-379",
-      "from": "c-count27",
+      "from": "c-count26",
       "to": "c-rule8",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 8.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count27"
+        "e-count26"
       ]
     },
     {
       "id": "r-380",
-      "from": "c-count27",
+      "from": "c-count26",
       "to": "c-rule9",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 9.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count27"
+        "e-count26"
       ]
     },
     {
       "id": "r-381",
-      "from": "c-count27",
+      "from": "c-count26",
       "to": "c-rule10",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 10.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count27"
+        "e-count26"
       ]
     },
     {
       "id": "r-382",
-      "from": "c-count27",
+      "from": "c-count26",
       "to": "c-rule11",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Duration 11.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count27"
+        "e-count26"
       ]
     },
     {
       "id": "r-383",
+      "from": "c-count26",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count26"
+      ]
+    },
+    {
+      "id": "r-384",
+      "from": "c-count27",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count27"
+      ]
+    },
+    {
+      "id": "r-385",
+      "from": "c-count27",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count27"
+      ]
+    },
+    {
+      "id": "r-386",
+      "from": "c-count27",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count27"
+      ]
+    },
+    {
+      "id": "r-387",
+      "from": "c-count27",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count27"
+      ]
+    },
+    {
+      "id": "r-388",
+      "from": "c-count27",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count27"
+      ]
+    },
+    {
+      "id": "r-389",
+      "from": "c-count27",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count27"
+      ]
+    },
+    {
+      "id": "r-390",
+      "from": "c-count27",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count27"
+      ]
+    },
+    {
+      "id": "r-391",
       "from": "c-count27",
       "to": "c-rule12",
       "type": "dependency",
@@ -12505,115 +12604,115 @@
       ]
     },
     {
-      "id": "r-384",
-      "from": "c-count28",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Frozen envelope.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
-      "id": "r-385",
-      "from": "c-count28",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Absolute price.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
-      "id": "r-386",
-      "from": "c-count28",
-      "to": "c-rule7",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 7.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
-      "id": "r-387",
-      "from": "c-count28",
-      "to": "c-rule8",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 8.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
-      "id": "r-388",
-      "from": "c-count28",
-      "to": "c-rule9",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 9.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
-      "id": "r-389",
-      "from": "c-count28",
-      "to": "c-rule10",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 10.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
-      "id": "r-390",
-      "from": "c-count28",
-      "to": "c-rule11",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 11.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
-      "id": "r-391",
-      "from": "c-count28",
-      "to": "c-rule12",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Duration 12.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-count28"
-      ]
-    },
-    {
       "id": "r-392",
-      "from": "c-count29",
+      "from": "c-count28",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Frozen envelope.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-count29"
+        "e-count28"
       ]
     },
     {
       "id": "r-393",
+      "from": "c-count28",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Absolute price.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count28"
+      ]
+    },
+    {
+      "id": "r-394",
+      "from": "c-count28",
+      "to": "c-rule7",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 7.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count28"
+      ]
+    },
+    {
+      "id": "r-395",
+      "from": "c-count28",
+      "to": "c-rule8",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 8.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count28"
+      ]
+    },
+    {
+      "id": "r-396",
+      "from": "c-count28",
+      "to": "c-rule9",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 9.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count28"
+      ]
+    },
+    {
+      "id": "r-397",
+      "from": "c-count28",
+      "to": "c-rule10",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 10.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count28"
+      ]
+    },
+    {
+      "id": "r-398",
+      "from": "c-count28",
+      "to": "c-rule11",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 11.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count28"
+      ]
+    },
+    {
+      "id": "r-399",
+      "from": "c-count28",
+      "to": "c-rule12",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Duration 12.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count28"
+      ]
+    },
+    {
+      "id": "r-400",
+      "from": "c-count29",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Frozen envelope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count29"
+      ]
+    },
+    {
+      "id": "r-401",
       "from": "c-count29",
       "to": "c-split",
       "type": "dependency",
@@ -12625,7 +12724,7 @@
       ]
     },
     {
-      "id": "r-394",
+      "id": "r-402",
       "from": "c-count29",
       "to": "c-rule7",
       "type": "dependency",
@@ -12637,7 +12736,7 @@
       ]
     },
     {
-      "id": "r-395",
+      "id": "r-403",
       "from": "c-count29",
       "to": "c-rule8",
       "type": "dependency",
@@ -12649,7 +12748,7 @@
       ]
     },
     {
-      "id": "r-396",
+      "id": "r-404",
       "from": "c-count29",
       "to": "c-rule9",
       "type": "dependency",
@@ -12661,7 +12760,7 @@
       ]
     },
     {
-      "id": "r-397",
+      "id": "r-405",
       "from": "c-count29",
       "to": "c-rule10",
       "type": "dependency",
@@ -12673,7 +12772,7 @@
       ]
     },
     {
-      "id": "r-398",
+      "id": "r-406",
       "from": "c-count29",
       "to": "c-rule11",
       "type": "dependency",
@@ -12685,7 +12784,7 @@
       ]
     },
     {
-      "id": "r-399",
+      "id": "r-407",
       "from": "c-count29",
       "to": "c-rule12",
       "type": "dependency",
@@ -12697,127 +12796,127 @@
       ]
     },
     {
-      "id": "r-400",
-      "from": "c-shellall0",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Directed counts.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall0"
-      ]
-    },
-    {
-      "id": "r-401",
-      "from": "c-shellall0",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price per break.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall0"
-      ]
-    },
-    {
-      "id": "r-402",
-      "from": "c-shellall1000000000",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Directed counts.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall1000000000"
-      ]
-    },
-    {
-      "id": "r-403",
-      "from": "c-shellall1000000000",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price per break.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall1000000000"
-      ]
-    },
-    {
-      "id": "r-404",
-      "from": "c-shellall100000000000000000",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Directed counts.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall100000000000000000"
-      ]
-    },
-    {
-      "id": "r-405",
-      "from": "c-shellall100000000000000000",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price per break.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall100000000000000000"
-      ]
-    },
-    {
-      "id": "r-406",
-      "from": "c-shellall500000000000000000",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Directed counts.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall500000000000000000"
-      ]
-    },
-    {
-      "id": "r-407",
-      "from": "c-shellall500000000000000000",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price per break.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellall500000000000000000"
-      ]
-    },
-    {
       "id": "r-408",
-      "from": "c-shellunder1000",
+      "from": "c-shellall0",
       "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Directed counts.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-shellunder1000"
+        "e-shellall0"
       ]
     },
     {
       "id": "r-409",
-      "from": "c-shellunder1000",
+      "from": "c-shellall0",
       "to": "c-split",
       "type": "dependency",
       "spec": "structural:strong:inward",
       "reason": "Price per break.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-shellunder1000"
+        "e-shellall0"
       ]
     },
     {
       "id": "r-410",
+      "from": "c-shellall1000000000",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Directed counts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellall1000000000"
+      ]
+    },
+    {
+      "id": "r-411",
+      "from": "c-shellall1000000000",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price per break.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellall1000000000"
+      ]
+    },
+    {
+      "id": "r-412",
+      "from": "c-shellall100000000000000000",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Directed counts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellall100000000000000000"
+      ]
+    },
+    {
+      "id": "r-413",
+      "from": "c-shellall100000000000000000",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price per break.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellall100000000000000000"
+      ]
+    },
+    {
+      "id": "r-414",
+      "from": "c-shellall500000000000000000",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Directed counts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellall500000000000000000"
+      ]
+    },
+    {
+      "id": "r-415",
+      "from": "c-shellall500000000000000000",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price per break.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellall500000000000000000"
+      ]
+    },
+    {
+      "id": "r-416",
+      "from": "c-shellunder1000",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Directed counts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder1000"
+      ]
+    },
+    {
+      "id": "r-417",
+      "from": "c-shellunder1000",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price per break.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder1000"
+      ]
+    },
+    {
+      "id": "r-418",
       "from": "c-shellunder1000",
       "to": "c-heights",
       "type": "dependency",
@@ -12829,115 +12928,115 @@
       ]
     },
     {
-      "id": "r-411",
-      "from": "c-shellunder1001000000000",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Directed counts.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder1001000000000"
-      ]
-    },
-    {
-      "id": "r-412",
-      "from": "c-shellunder1001000000000",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price per break.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder1001000000000"
-      ]
-    },
-    {
-      "id": "r-413",
-      "from": "c-shellunder1001000000000",
-      "to": "c-heights",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price above cutoff.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder1001000000000"
-      ]
-    },
-    {
-      "id": "r-414",
-      "from": "c-shellunder100100000000000000000",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Directed counts.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder100100000000000000000"
-      ]
-    },
-    {
-      "id": "r-415",
-      "from": "c-shellunder100100000000000000000",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price per break.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder100100000000000000000"
-      ]
-    },
-    {
-      "id": "r-416",
-      "from": "c-shellunder100100000000000000000",
-      "to": "c-heights",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price above cutoff.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder100100000000000000000"
-      ]
-    },
-    {
-      "id": "r-417",
-      "from": "c-shellunder100500000000000000000",
-      "to": "c-method",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Directed counts.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder100500000000000000000"
-      ]
-    },
-    {
-      "id": "r-418",
-      "from": "c-shellunder100500000000000000000",
-      "to": "c-split",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price per break.",
-      "uncertainty": "medium",
-      "evidence_ids": [
-        "e-shellunder100500000000000000000"
-      ]
-    },
-    {
       "id": "r-419",
-      "from": "c-shellunder100500000000000000000",
-      "to": "c-heights",
+      "from": "c-shellunder1001000000000",
+      "to": "c-method",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Price above cutoff.",
+      "reason": "Directed counts.",
       "uncertainty": "medium",
       "evidence_ids": [
-        "e-shellunder100500000000000000000"
+        "e-shellunder1001000000000"
       ]
     },
     {
       "id": "r-420",
+      "from": "c-shellunder1001000000000",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price per break.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder1001000000000"
+      ]
+    },
+    {
+      "id": "r-421",
+      "from": "c-shellunder1001000000000",
+      "to": "c-heights",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price above cutoff.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder1001000000000"
+      ]
+    },
+    {
+      "id": "r-422",
+      "from": "c-shellunder100100000000000000000",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Directed counts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder100100000000000000000"
+      ]
+    },
+    {
+      "id": "r-423",
+      "from": "c-shellunder100100000000000000000",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price per break.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder100100000000000000000"
+      ]
+    },
+    {
+      "id": "r-424",
+      "from": "c-shellunder100100000000000000000",
+      "to": "c-heights",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price above cutoff.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder100100000000000000000"
+      ]
+    },
+    {
+      "id": "r-425",
+      "from": "c-shellunder100500000000000000000",
+      "to": "c-method",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Directed counts.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder100500000000000000000"
+      ]
+    },
+    {
+      "id": "r-426",
+      "from": "c-shellunder100500000000000000000",
+      "to": "c-split",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price per break.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder100500000000000000000"
+      ]
+    },
+    {
+      "id": "r-427",
+      "from": "c-shellunder100500000000000000000",
+      "to": "c-heights",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Price above cutoff.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-shellunder100500000000000000000"
+      ]
+    },
+    {
+      "id": "r-428",
       "from": "c-limit",
       "to": "c-count12",
       "type": "dependency",
@@ -12949,7 +13048,7 @@
       ]
     },
     {
-      "id": "r-421",
+      "id": "r-429",
       "from": "c-limit",
       "to": "c-count29",
       "type": "dependency",
@@ -12961,7 +13060,7 @@
       ]
     },
     {
-      "id": "r-422",
+      "id": "r-430",
       "from": "c-limit",
       "to": "C-ac95de9d35cb55ed827ed25f4aeb9c93",
       "type": "dependency",
@@ -12973,7 +13072,7 @@
       ]
     },
     {
-      "id": "r-423",
+      "id": "r-431",
       "from": "c-limit",
       "to": "c-forest930159797213",
       "type": "dependency",
@@ -12985,7 +13084,7 @@
       ]
     },
     {
-      "id": "r-424",
+      "id": "r-432",
       "from": "c-limit",
       "to": "C-c5c59df0dad75efba30bc153f679d3d9",
       "type": "coupling",
@@ -12997,7 +13096,7 @@
       ]
     },
     {
-      "id": "r-425",
+      "id": "r-433",
       "from": "c-limit",
       "to": "c-integral",
       "type": "coupling",
@@ -13009,7 +13108,7 @@
       ]
     },
     {
-      "id": "r-426",
+      "id": "r-434",
       "from": "c-limit",
       "to": "c-reused",
       "type": "coupling",
@@ -13021,7 +13120,7 @@
       ]
     },
     {
-      "id": "r-427",
+      "id": "r-435",
       "from": "c-limit",
       "to": "c-width",
       "type": "coupling",
@@ -13033,7 +13132,7 @@
       ]
     },
     {
-      "id": "r-428",
+      "id": "r-436",
       "from": "c-limit",
       "to": "c-f80de69ca47e6c8f9b88c320b6e77f8f",
       "type": "coupling",
@@ -16500,7 +16599,7 @@
       "prices/split.log": "58 5307147484 19906666667 32565402082\n59 5307147484 20240000000 32898735416\n60 5307147484 20573333334 33232068749\n61 5307147484 20915000000 33573735416\n62 5307147484 21248333334 33907068749\n63 5307147484 21310000000 33968735416\n64 4576693486 21310000000 33238281418\n65 3877376094 21310000000 32538964026\n66 3697517551 21310000000 32359105483\n67 2756188285 21310000000 31417776217\n68 1448559671 21310000000 30110147603\n69 733828447 21318338960 29403755339\nmax 33968735416\n",
       "prices/split.py": "\"\"\"Optional price by number of genuine dates assigned to one break.\"\"\"\nfrom costs import *\ncfg=json.loads((src/'saved7-2.json').read_text())\nV={(j,r,w):R(a,10**8)for j,r,w,a in cfg['vals']}\nG={}\nfor r in range(D):\n    if not r%3:continue\n    for w in range(64):\n        h=1;a=R(1);c=0;y=r\n        for t in range(5):\n            c+=a*sum(V.get((l,y,(w>>t)&3),0)for l in range(t+1,6))\n            h=max(h,a*R(floor_gain(5,y),4**5))\n            bit=(w>>t)&1\n            a*=R(2,3**bit)\n            y=(3**bit*y+bit)*122%D\n        G[h]=max(c,G.get(h,0))\ndef boundary_at(b):\n    return g*max(c/max(h,R(D<<(b+1),F))for h,c in G.items())\ndef short(l,b):\n    if not l:return 0\n    k=max([0]+[k for k in range(l+1) if 3**k*max(D<<(b+1),F)<9*F*2**(l-1)])\n    return min(k,R(535*k+5400,1000))\nextra=R(7351587932,10**9)\nprices=[]\nfor b in range(58,70):\n    m=max(18,b+1)\n    upper=min(max(short(l,n-1)+R(n-18-l,3)for l in range(n-17))+R(F,D<<n)-(R(F,D<<m)if b<69 else 0)for n in range(18,m+1))\n    p=boundary_at(b)+upper+extra\n    prices.append(p)\n    print(b,ceil(boundary_at(b)*10**9),ceil(upper*10**9),ceil(p*10**9))\nassert boundary_at(58)==boundary_at(0)\nassert max(prices)<35\nprint('max',ceil(max(prices)*10**9))\n",
       "pricing.py": "\"\"\"Integer ceiling bounds for a last break after at most 95 clean transitions.\"\"\"\nfrom fractions import Fraction as R\nfrom functools import lru_cache\nfrom math import ceil\nF=2075<<60\ng=R(10**18+1,10**18)\nassert (3*F+1)**120*g.denominator<(3*F)**120*g.numerator\nscale=10**9\ndef up(x):\n    return ceil(scale*x)\n@lru_cache(None)\ndef whole(n):\n    if n>86:return n*scale\n    j=54 if n<=51 else 61.5 if n<=61 else 78 if n<=68 else 100\n    return min(n*scale,535000000*n+int(100000000*j))\n@lru_cache(None)\ndef terminal(t):\n    # t=min(0,U). z >= 2*3^(-U)*F/g if U<=0. 1 extra for all U>=1.\n    end=min(1,g*R(3)**t/2)\n    return [0]+[up(min(1,g*end*R(3,2)**i)) for i in range(1,96)]\n@lru_cache(None)\ndef price(c,t):\n    # At most 95 prior departures. At fixed odd count n the 95-step bound dominates.\n    last=terminal(t)\n    best=(0,0)\n    for n in range(1,96):\n        v=0\n        for j in range(1,n+1):\n            v=min(whole(j),v+min(last[n+1-j],up(R(2**(95-n+j-1),3**(j-1)))))\n        best=max(best,(v-c*10**6*n,n))\n    return best\n@lru_cache(None)\ndef words(h):\n    rows=[]\n    for w in range(2**(h-1)):\n        C=0;b=0;z=R(1,2)\n        for t in range(h-1):\n            if w>>t&1:\n                b+=1; C=3*C+2**t\n            z=min(z,R(3**b,2**(t+2)))\n        rows.append((w,b,R(C,3**b),z))\n    return rows\ndef caps(h,c):\n    # For B, z*3^u*g bounds F/q_i by every prefix. Keep best C per z.\n    # A has at least one odd, and C_A/3^a >= 1-(2/3)^a.\n    L=h-1\n    best=(-10**18,)\n    coarse=(-10**18,)\n    for u in range(2,L+2):\n        m=3**u\n        table={}\n        for w,b,K,z in words(h):\n            if not (w&((1<<(2 if u<=3 else 4))-1)): continue\n            f=min(R(1),z*m*g)\n            table[b,f]=max(table.get((b,f),(-1,)),(K,w))\n        for (b,f),(K,w) in table.items():\n            for a in range(1,L+1):\n                U=u+b-a\n                r=3*(R(m//3-2,m)+2*K/m-1+R(2,3)**a)\n                corr=up(max(0,r*f))\n                fee=corr-c*10**6*U\n                x,n=price(c,min(U,1))\n                best=max(best,(x+fee,u,a,b,U,w,n,corr,x))\n                coarse=max(coarse,(fee,u,a,b,U,w))\n    # For u>=L+2 the switch part is <=epsilon(x), subtracted back.\n    # 3F E_B <= 3*2^h/3^u by C_B/3^b <2^L, and U>=2.\n    tail=up(R(3*2**h,3**(L+2)))-2*c*10**6\n    assert tail+price(c,1)[0]<=best[0] and tail<=coarse[0]\n    return best,coarse\nif __name__=='__main__':\n    for h in [7,8,9,10,11]:\n        c=454 if h==7 else 460\n        x,y=caps(h,c)\n        print(h,c,*x,'loose',*y,'standalone',*price(c,1),flush=True)\n",
-      "proof.md": "# Distinct long switches in a single Collatz basin\n\n## 1. Scope and translated trajectories\n\nLet T be ordinary shortcut Collatz on positive integers. It halves even inputs and takes $(3x+1)/2$ on odd inputs. Take a nontrivial cycle with least period P, sites $y_i$, bits $v_i$, odd count Q, $\\Delta=P\\ln2-Q\\ln3$, $F=2075\\cdot2^{60}$ and $X=3F\\Delta$. There is no width bound. For numerical results assume convergence below F. The endpoint halves and all ancestors of our cycle exceed F. We do not need that floor for the structural arguments.\n\nUse the zero-shift construction of **inlet/proof.md** §§1–4 (PR37) and the graph in **grove/return/proof.md** (PR36). For a unit p (prime to three) eventually synchronized with $y_i$, let $r(p)$ be the physical odd count less p's odd count up to a common date. This is independent of how long we wait after synchronization. In each phase choose the unique minimizing unit $q_i$ for $3^{-r(p)}p$. Write $u_i=v_i+r(q_{i+1})-r(q_i)$. Then\n$$\n 2q_{i+1}=3^{u_i}q_i+e_i,\\quad\n m_i=\\min\\{d\\ge1:T^d q_i=T^{d-1}q_{i+1}\\}.\n$$\nAt a switch $m_i>1$, $q_i$ is odd, $u_i\\ge2$ and $e_i$ is an odd unit strictly between 0 and $3^{u_i-1}$. On other steps $u_i=e_i$ is the actual bit. Let $J$ count switches, $K_h=\\#\\{i:m_i>h\\}$ and $L_h=\\#\\{i:q_i\\text{ first enters at age at least }h\\}$. Every prefix from a selected minimum wins among all unit arrivals of the same duration at its endpoint, maximizing the additive constant C in $2^d T^d p=3^s p+C$, for s odd inputs. Let $b_d$ denote the last bit of that winner. We use **grid/marks.log** from PR38, the 510 disjoint changes through 18. Up to age six the last bit is odd exactly at active targets $2,8\\bmod 9$. Each changed cylinder requires even instead from its change date through 18.\n\nFix $h\\ge2$, put $l=h-1$, $t=i+l$, and translate the whole list\n$$\n z_t=T^l q_i,\\quad a_i=\\#\\text{ odd steps from }q_i\\text{ in length }l,\\quad\n w_t=u_i+a_{i+1}-a_i,\\qquad \\delta_t=\\ln(2z_{t+1}/(3^{w_t}z_t)).\n$$\nThe $z_t$ are different even across distinct cycles, by phase and deterministic eventual cycle. The sums of $w_t$ and $\\delta_t$ are Q and $\\Delta$ respectively by telescoping. There is a break $Tz_t\\ne z_{t+1}$ exactly when $m_i>h$. At every unbroken step $w_t$ is the true parity, by counting to the common end at age h, and this equals $b_h(z_{t+1})$. At a break neither the sign of the log increment nor the sign of the exponent is assumed. The identity\n$$\n \\delta_t=\\ln(2q_{i+1}/(3^{u_i}q_i))+E(q_{i+1},l)-E(q_i,l)\n$$\nuses $E(p,l)$, the sum of $\\ln(1+1/(3x))$ over odd inputs on that prefix. If $K_h=0$, the translated list itself is periodic and eventually synchronous with the cycle, so it equals the cycle. This says nothing by itself about the number of breaks if $L_h$ is large.\n\n## 2. A finite price for one break\n\nOn a translated lap use the signed score $3F\\delta_t-c w_t$. Its sum is $X-cQ$. We bound any interval of at most 95 consecutive unbroken departures followed by one break. The values c are .454 for h=7 and .460 for h=8 through 12. All estimates use the floor. Put $g=1+10^{-18}$. The product correction over any 120 true steps above F, including a possible first selected switch whose relative correction is no larger, is below g by **pricing.py**.\n\nAt the break write $x=q_i$, $u=u_i$, $e=e_i$, and let $A,B$ be the true length-l words of $x$ and $q_{i+1}$. Let $a,b$ count their odds and $V=C_A/3^a,\\ R=C_B/3^b$. Then\n$$\n U=w_t=u+b-a,\\quad D=e/3^u+2R/3^u-V,\\quad\n 3F\\delta_t=3F\\ln(1+D/(x+V))\\le 3[D]_+ F/x .\n$$\nFor a word with s odds before step j put $f=\\min_j 3^s/2^j$ including the beginning and endpoint. The lower bound F at every true visit gives $F/x\\le\\min(1,g f_A,g3^u f_B/2)$. In addition\n$$\n z_t>2\\cdot3^{-U}F/g.\n$$\nIndeed $z_{t+1}>F$ and $\\exp(\\delta_t)<g$ from the correction identity. These inequalities retain information when the exponent is negative.\n\nFor the preceding at most 95 unbroken steps let n count odd inputs. At odd number j, indexed from one, $F/z$ at that input is bounded by both\n$$\n 2^{95-n+j-1}/3^{j-1},\\qquad\n g(3/2)^{n-j+1}\\min(1,g3^U/2).\n$$\nUse the starting floor in the first estimate and the terminal lower bound and maximal remaining growth in the second. Start a running bound at zero, add the smaller of one and these quantities, and cap the result at each j by $\\min(j,.535j+d_j)$ with $d_j=5.4,6.15,7.8,10$ through 51,61,68,86 odds respectively. Above 86 keep only j. These are the unit segment results used in **wake/proof.md** §2, which apply to true unit ancestral paths including cycle portions. Subtract cn and maximize over $0\\le n\\le95$. Call this bound $G_c(U)$. Positive U can all use U=1. The computation rounds individual nonintegral upper bounds up to billionths.\n\nFor $2\\le u\\le6$ **exact.py** enumerates x odd modulo $2^h$ and both unit trits. Any retained representative determines the length-l affine data and next bit. Only the trit test depends on which representative with that bit string is used. Enumerate every permitted e. The second starting value is determined modulo $9\\cdot2^l$ by $x\\bmod 2^h$ and e since $9\\mid3^u$. The first six steps of both words must avoid even arrivals at active targets. Discard an exact meeting when U equals the next bit v and $3^{u+b}D=v2^l$. This follows by clearing the affine formulas for $2z_{t+1}=3^v z_t+v$. These are necessary tests, with no assertion that the maximizing records occur.\n\nFor $7\\le u\\le l+1$ allow any B, any $1\\le a\\le l$, use $e\\le 3^{u-1}-2$ and $V\\ge1-(2/3)^a$ by placing all odds first. In an initial run **before.log** the refined test omitted $u=l+1$. Including it raised the secondary maximum at seven but left all overall prices unchanged. The tail uses $U\\ge2$, cancellation $e/3^u\\le V$ and $R<2^l$, giving $3F\\delta_t\\le3\\cdot2^h/3^{l+2}$. Add $G_c(U)-cU$ to the log bound. See **exact.log**. The simpler **pricing.py** relaxes the first six steps, keeps the known bound of two or four to the next odd minimum, groups B by b and the initial floor bound, and gives weaker prices in **fees.log**.\n\n## 3. Paying by distinct switches\n\nLet $T_h$ bound the positive clean charges of **wake/proof.md** §§2–3,5 and let $p_h$ be the break bound in **exact.log**, column three divided by $10^9$. For any finite nonempty collection of distinct cycles,\n$$\n \\sum X<c\\sum Q+T_h+p_h\\sum K_h . \\tag{1}\n$$\nOn any positive-score translated lap take the future minimum of partial scores as in that proof. These minima exist and their nonnegative increments sum to the lap score. A positive increment is bounded by every prefix sum of scores from that start, since the current partial score must be the current future minimum. If the next 96 steps starting there contain a break, assign the increment to the first one. Lift dates to integers, equivariantly under a shift of one period. The increments assigned to a fixed break sum to at most the actual score from the earliest such start through the break, by telescoping the minima. This costs at most $p_h$ by §2. Otherwise all 96 steps are true, obey $b_h$, and the positive increment starts at an odd unit strictly below $F/c$. The distinct z starts are therefore eligible for the clean calculation with scores $F/z-c$ on odd steps. The true log score is strictly smaller on the first step and no greater on any subsequent step. No cycle assumption on those 96 steps entered the clean count. If all positive increments are assigned to breaks, the strict bound still follows from the positive $T_h$.\n\nFor h=7,8,9,10 this transfers the same clean totals from PR38, directly recomputed from **inputs**. For 11 and 12 there is an extra constraint. At offset j in a clean window, every incoming duration from h to $h+j$ must agree with the true last bit. For $0\\le b\\le j$ the trajectory of the minimum giving the translated vertex b steps earlier continues on the same physical path to this endpoint. Its prefix wins at duration $h+b$. Thus an active target in a changed cylinder at date d with $h<d\\le h+j$ is forbidden. When the prefix algorithm starting with one trit has k known target trits, $k\\le j+2$. The reset at step 46 only discards information. Every later cylinder through 18 satisfies $d-h\\le k_d-2$ with $k_d$ its trit count. Thus a fully recognized later change is always forbidden. With unresolved active prefixes allow even only when a cylinder at or before h remains possible. Always allow odd on an ambiguous active prefix. This last distinction removes a source of excess in the PR38 joint pilot. Neither this rule nor this new clean totals for 11 and 12 is asserted for the original physical disagreement counts.\n\nThe grid follows **wake/proof.md** §3. Cell $[2075+48i,2123+48i)$ in units $2^{60}$, scale 2000, floor depth seven, odd charge 920, ancestor multipliers rounded down on the $4^7$ grid. An initial word of length 46 and one trit fixes starts modulo $3\\cdot2^{46}$. At the split after s odds the heights form a progression of $2^{18}$ terms with step $3^{s+1}$. After the reset to at most two trits a 35-bit suffix with r odds and constant C has address $-C3^{-(s+r+1)}$ modulo $2^{35}$ up to one common translation depending on the prefix. This follows by requiring the affine numerator to be divisible by $2^{35}$. Its start index must be in a common interval of $2^{18}$ positions, covered by 17 cyclic buckets of width $2^{14}$. Different suffixes have different addresses by deterministic parity lifting. For each integer ticket of a possible positive increment the suffix must admit that ticket on every prefix balance including the least residual needed for the final 15 steps. Group continuations with identical successors retaining all incoming ticket multiplicities. Bound by the smaller of $2^{18}$ and the greatest total eligible suffix count in 17 successive buckets. Integer ceilings on individual odd scores and the viability test using the multiplicative upper correction $1+2^{-54}$ are unchanged. The total number of prefixes with a forced first odd and two possible initial residues modulo three is at most $2^{46}$. All address computations use unsigned low bits. The guards on suffix count and 128-bit sums are unchanged. **grid/audit10.py** enumerates 152 small examples directly. A separate cylinder containment test in **grid/verify.py** checks transitions for 8,554 and 8,622 graph states. The pilot logs compare other splits, subdivisions and charges for a single cell, without extrapolating them to a bound.\n\n## 4. Distinct vertices through twelve steps\n\nLet V consist of all transient vertices of the true trajectories from the selected minima until first entry. Adjoin the physical lap. There are P selected vertices, so exactly $|V|$ vertices outside that list, including any unselected physical sites. Reserve\n$$\n T^a q_i,\\qquad 1\\le a\\le12,\\quad a<m_i.\n$$\nThey avoid every selected vertex and are pairwise distinct. In particular\n$$\n |V|\\ \\ge\\ 6J+K_7+K_8+K_9+K_{10}+K_{11}+K_{12}. \\tag{2}\n$$\nThe extra terms can be added because they pay for different vertices. This would not follow from adding the physical disagreement counts.\n\nHere is the finite proof. Equal ages in an overlap force equal initial phases. Otherwise suppose $T^a q_i=T^b q_{i+a-b}$, $0\\le b<a$, where the later origin is odd if $b>0$. Include $b=0$ to detect visits to the selected list. Take actual words X,Y with counts A,B and the intervening selected word W of duration $d=a-b$ and exponent sum U. Necessarily\n$$\n A=U+B,\\qquad C_X=3^B C_W+2^d C_Y\n$$\nby synchronized ranks and the affine identity. **search.py** uses the PR36 relaxed enumeration. In reverse order a last exponent u fixes e modulo $3^u$ by the constant, leaving at most one allowed error. The initial switch erases the initial residue modulo nine, so the even selected steps in W can be tested for forbidden active targets. Through age six no matches survive. For ages 7 to 11 all 3, 12, 38, 109, 287 matches respectively have no additional switch inside W. Thus the whole true path starting at the first switch successor reaches the common target by age a. This contradicts $m_i>a$.\n\nAt 12 just four of 726 tuples have more than one switch. **ages.py** tests the original switch directly. The word X specifies a residue x modulo $2^a$. Simulate from x and $(3^u x+e)/2$. At any age j, equality with equal counts including the initial u transfers to every lift since the affine slopes coincide. This removes three more. The sole remaining tuple has $b=9$ and $Y=100000001$. Four consecutive even steps among positions two through five would have to land at inactive targets by the rule for true prefixes through six. On units successive halvings modulo nine cannot avoid both 2 and 8 for four steps. This removes the tuple. **cut.py** also checks all true prefixes from intermediate selected points at the trit precision available. The necessary test leaves matches beginning at 13. Its counts at 13 to 15 are controls only. This argument uses no large verification floor.\n\n## 5. Price at short meetings\n\nWe retain a further restriction from the same words. Use the PR36 cut capacities $T=10128379669.629$, $M=7.6,7.8,\\ldots,10$, $B_M$ from **inputs/cut*.log** and $c=.436$. Put\n$$\n g_7=3c-9F/(64F-7)-3F/(16F-1),\\quad g_8=.815812,\\quad g_9=.651749,\\quad g_* =1193/2250.\n$$\nThen\n$$\n Z=X-cQ-T-B_M < (M-g_7)J+(g_7-g_8)K_7+\n (g_8-g_9)K_8+(g_9-g_*)K_{12}. \\tag{3}\n$$\nUse the actual odd minima with normal weights $F/q-c$ and zero weights at switches and evens. The lower comparison with $X-cQ$ adds at least $cu-(e/3^{u-1})F/q$ per switch and hence at least $g_*$ by **choose/mass/proof.md**. For $7\\le m_i\\le12$ the winner cylinders in **grid/marks.log** specify both true words at the meeting. The only type with $u\\ne2$ here has age 12 and $(u,e)=(3,5)$, already giving more than $g_9$.\n\nIn the other cases $u=2,e=1$ and the word from the successor begins 01. Hence $x'=q_{i+2}=Tq_{i+1}=(9q_i+1)/4$ is odd. On its known true prefix the smallest nominal height ratio $3^s/2^j$ is at most $r=3/16,9/32,3/8$ at ages 7,8,9 through 12 respectively. These are checked in **table.py**. Thus $F/x'\\le gr$ and $F/q_i\\le (9/4)gr/(1-1/F)$ by the floor. If $x'$ is normal, set its negative weight to zero, gaining at least $c-gr$. This preserves the PR36 cut bound $T+B_M+MJ$ on the modified total. Indeed every unmarked tested prefix starts at a positive weight and cannot include a changed site, since the preceding two dates are the marked switch and an even input. This is the same prefix argument as **grove/return/proof.md** §6.\n\nIf $x'$ is another switch it does not meet through age 12. Its true word begins 10 while all winners at a change through 12 begin 11. Its charge beyond $g_*$ is at least $c-gr$, using the smaller of $2c-gr/3,3c-gr,4c-gr$ and subtracting $g_*$. All partners are distinct and none is charged as an early switch. In either case the initial charge plus the gain is at least\n$$2c-\\frac{3gr}{4(1-1/F)}+c-gr.$$\nRounding down gives the two displayed decimal prices. At seven use the sharper exact bound. The word from the successor is 010001, so $T^4 x'=(3x'+1)/16>F$, giving $F/x'<3F/(16F-1)$ and $F/q_i<27F/(64F-7)$. The same partner test with this sharper bound gives the stated $g_7$. Expanding by age gives (3).\n\nMultiply (3) by $6/(M-g_7)$ and combine with (2). The coefficients on $K_7,K_8,K_{12}$ in the resulting lower bound are $1-6(g_7-g_8)/(M-g_7)$ and its analogues. They are positive. All other coefficients on K remain one. Take the maximum of the individual directed floors for all tested durations at least h when pricing K_h, since the sets of switch origins are nested. Use zero if none gives a positive result. The same proof allows nesting with $K_{19}\\ge J-k$ from **records/proof.md**, where k is the number of binary vertices. The reported count uses the nested floors without assuming any bound on k. The unrestricted period comparison is unchanged.\n\n## 6. Period comparisons\n\nOver the 49 unrestricted pairs through one trillion the nonzero floors from the translated tests are as follows. The least period is measured on the shortcut clock and Q counts odd departures. Counts are for adjacent switches, even when their first meetings have the same target.\n\n| Q | P | h | Minimum $K_h$ |\n|---:|---:|---:|---:|\n|858102365222|1360060070657|7|397535171|\n|930159797213|1474268398261|7|1013502145|\n|930159797213|1474268398261|8|386682384|\n|930159797213|1474268398261|9|98444392|\n|930159797213|1474268398261|10|92294066|\n|930159797213|1474268398261|11|92294066|\n|930159797213|1474268398261|12|50553503|\n\nAt the latter Q, $X-.460Q$ is between 13,640,465,027.054 and 13,640,465,027.055. The eleven-step charge is 12,533,805,839.034 with break price 11.990577954. The twelve-step charge is 13,007,647,518.3675 with price 12.517777780. The first-entrance maximum identity in PR38 implies an adjacent first meeting on the physical orbit at age at least **13**. In the previous test the age guaranteed there was eleven. The 50,553,503 first meetings need not all be physical. They need not be at different integers.\n\nThe earlier and new transient minima are 14,161,225,786 and 14,503,017,665 for the first Q above and 21,277,931,187 and **22,804,202,251** for the second. For the latter, using durations through ten gives 22,594,410,315. Through eleven this rises to 22,759,053,580. See **interim.log**, **through11.log** and **table.log**. The first ten-step test alone forces 19,944,867 long switches. The eleven-step test is stronger even at ten because of nesting. The two other nonzero earlier forest floors for the first trillion are unchanged.\n\nApply the same directed log enclosures and rational floor sums as in PR38, reproduced in **arith.py** and **table.py**. Count $137500000000<Q\\le10^r$ for r from 12 to 29 inclusive. The unconditioned counts from **inputs/prior.csv** all agree. For $K_h=0$ intersect the old lines with (1) at duration h and, separately, with those at all available durations from h through 12. At 18 use **prices/proof.md** §2, charging 33.968735416. When restricting only the breaks below translated height $2^{100}F$, add $.000000000034\\cdot1.585Q$ to the cap, using $P<1.585Q$ by the floor. All absolute caps use the stated non-strict inequality. The directed upper and lower lattice counts agree. This method tests necessary conditions and does not rule out any further period without an additional restriction.\n\n",
+      "proof.md": "# Distinct long switches in a single Collatz basin\n\n## 1. Scope and translated trajectories\n\nLet T be ordinary shortcut Collatz on positive integers. It halves even inputs and takes $(3x+1)/2$ on odd inputs. Take a nontrivial cycle with least period P, sites $y_i$, bits $v_i$, odd count Q, $\\Delta=P\\ln2-Q\\ln3$, $F=2075\\cdot2^{60}$ and $X=3F\\Delta$. There is no width bound. For numerical results assume convergence below F. The endpoint halves and all ancestors of our cycle exceed F. We do not need that floor for the structural arguments.\n\nUse the zero-shift construction of **inlet/proof.md** §§1–4 (PR37) and the graph in **grove/return/proof.md** (PR36). For a unit p (prime to three) eventually synchronized with $y_i$, let $r(p)$ be the physical odd count less p's odd count up to a common date. This is independent of how long we wait after synchronization. In each phase choose the unique minimizing unit $q_i$ for $3^{-r(p)}p$. Write $u_i=v_i+r(q_{i+1})-r(q_i)$. Then\n$$\n 2q_{i+1}=3^{u_i}q_i+e_i,\\quad\n m_i=\\min\\{d\\ge1:T^d q_i=T^{d-1}q_{i+1}\\}.\n$$\nAt a switch $m_i>1$, $q_i$ is odd, $u_i\\ge2$ and $e_i$ is an odd unit strictly between 0 and $3^{u_i-1}$. On other steps $u_i=e_i$ is the actual bit. Let $J$ count switches, $K_h=\\#\\{i:m_i>h\\}$ and $L_h=\\#\\{i:q_i\\text{ first enters at age at least }h\\}$. Every prefix from a selected minimum wins among all unit arrivals of the same duration at its endpoint, maximizing the additive constant C in $2^d T^d p=3^s p+C$, for s odd inputs. Let $b_d$ denote the last bit of that winner. We use **grid/marks.log** from PR38, the 510 disjoint changes through 18. Up to age six the last bit is odd exactly at active targets $2,8\\bmod 9$. Each changed cylinder requires even instead from its change date through 18.\n\nFix $h\\ge2$, put $l=h-1$, $t=i+l$, and translate the whole list\n$$\n z_t=T^l q_i,\\quad a_i=\\#\\text{ odd steps from }q_i\\text{ in length }l,\\quad\n w_t=u_i+a_{i+1}-a_i,\\qquad \\delta_t=\\ln(2z_{t+1}/(3^{w_t}z_t)).\n$$\nThe $z_t$ are different even across distinct cycles, by phase and deterministic eventual cycle. The sums of $w_t$ and $\\delta_t$ are Q and $\\Delta$ respectively by telescoping. There is a break $Tz_t\\ne z_{t+1}$ exactly when $m_i>h$. At every unbroken step $w_t$ is the true parity, by counting to the common end at age h, and this equals $b_h(z_{t+1})$. At a break neither the sign of the log increment nor the sign of the exponent is assumed. The identity\n$$\n \\delta_t=\\ln(2q_{i+1}/(3^{u_i}q_i))+E(q_{i+1},l)-E(q_i,l)\n$$\nuses $E(p,l)$, the sum of $\\ln(1+1/(3x))$ over odd inputs on that prefix. If $K_h=0$, the translated list itself is periodic and eventually synchronous with the cycle, so it equals the cycle. This says nothing by itself about the number of breaks if $L_h$ is large.\n\n## 2. A finite price for one break\n\nOn a translated lap use the signed score $3F\\delta_t-c w_t$. Its sum is $X-cQ$. We bound any interval of at most 95 consecutive unbroken departures followed by one break. The values c are .454 for h=7 and .460 for h=8 through 12. All estimates use the floor. Put $g=1+10^{-18}$. The product correction over any 120 true steps above F, including a possible first selected switch whose relative correction is no larger, is below g by **pricing.py**.\n\nAt the break write $x=q_i$, $u=u_i$, $e=e_i$, and let $A,B$ be the true length-l words of $x$ and $q_{i+1}$. Let $a,b$ count their odds and $V=C_A/3^a,\\ R=C_B/3^b$. Then\n$$\n U=w_t=u+b-a,\\quad D=e/3^u+2R/3^u-V,\\quad\n 3F\\delta_t=3F\\ln(1+D/(x+V))\\le 3[D]_+ F/x .\n$$\nFor a word with s odds before step j put $f=\\min_j 3^s/2^j$ including the beginning and endpoint. The lower bound F at every true visit gives $F/x\\le\\min(1,g f_A,g3^u f_B/2)$. In addition\n$$\n z_t>2\\cdot3^{-U}F/g.\n$$\nIndeed $z_{t+1}>F$ and $\\exp(\\delta_t)<g$ from the correction identity. These inequalities retain information when the exponent is negative.\n\nFor the preceding at most 95 unbroken steps let n count odd inputs. At odd number j, indexed from one, $F/z$ at that input is bounded by both\n$$\n 2^{95-n+j-1}/3^{j-1},\\qquad\n g(3/2)^{n-j+1}\\min(1,g3^U/2).\n$$\nUse the starting floor in the first estimate and the terminal lower bound and maximal remaining growth in the second. Start a running bound at zero, add the smaller of one and these quantities, and cap the result at each j by $\\min(j,.535j+d_j)$ with $d_j=5.4,6.15,7.8,10$ through 51,61,68,86 odds respectively. Above 86 keep only j. These are the unit segment results used in **wake/proof.md** §2, which apply to true unit ancestral paths including cycle portions. Subtract cn and maximize over $0\\le n\\le95$. Call this bound $G_c(U)$. Positive U can all use U=1. The computation rounds individual nonintegral upper bounds up to billionths.\n\nFor $2\\le u\\le6$ **exact.py** enumerates x odd modulo $2^h$ and both unit trits. Any retained representative determines the length-l affine data and next bit. Only the trit test depends on which representative with that bit string is used. Enumerate every permitted e. The second starting value is determined modulo $9\\cdot2^l$ by $x\\bmod 2^h$ and e since $9\\mid3^u$. The first six steps of both words must avoid even arrivals at active targets. Discard an exact meeting when U equals the next bit v and $3^{u+b}D=v2^l$. This follows by clearing the affine formulas for $2z_{t+1}=3^v z_t+v$. These are necessary tests, with no assertion that the maximizing records occur.\n\nFor $7\\le u\\le l+1$ allow any B, any $1\\le a\\le l$, use $e\\le 3^{u-1}-2$ and $V\\ge1-(2/3)^a$ by placing all odds first. In an initial run **before.log** the refined test omitted $u=l+1$. Including it raised the secondary maximum at seven but left all overall prices unchanged. The tail uses $U\\ge2$, cancellation $e/3^u\\le V$ and $R<2^l$, giving $3F\\delta_t\\le3\\cdot2^h/3^{l+2}$. Add $G_c(U)-cU$ to the log bound. See **exact.log**. The simpler **pricing.py** relaxes the first six steps, keeps the known bound of two or four to the next odd minimum, groups B by b and the initial floor bound, and gives weaker prices in **fees.log**.\n\n## 3. Paying by distinct switches\n\nLet $T_h$ bound the positive clean charges of **wake/proof.md** §§2–3,5 and let $p_h$ be the break bound in **exact.log**, column three divided by $10^9$. For any finite nonempty collection of distinct cycles,\n$$\n \\sum X<c\\sum Q+T_h+p_h\\sum K_h . \\tag{1}\n$$\nOn any positive-score translated lap take the future minimum of partial scores as in that proof. These minima exist and their nonnegative increments sum to the lap score. A positive increment is bounded by every prefix sum of scores from that start, since the current partial score must be the current future minimum. If the next 96 steps starting there contain a break, assign the increment to the first one. Lift dates to integers, equivariantly under a shift of one period. The increments assigned to a fixed break sum to at most the actual score from the earliest such start through the break, by telescoping the minima. This costs at most $p_h$ by §2. Otherwise all 96 steps are true, obey $b_h$, and the positive increment starts at an odd unit strictly below $F/c$. The distinct z starts are therefore eligible for the clean calculation with scores $F/z-c$ on odd steps. The true log score is strictly smaller on the first step and no greater on any subsequent step. No cycle assumption on those 96 steps entered the clean count. If all positive increments are assigned to breaks, the strict bound still follows from the positive $T_h$.\n\nFor h=7,8,9,10 this transfers the same clean totals from PR38, directly recomputed from **inputs**. For 11 and 12 there is an extra constraint. At offset j in a clean window, every incoming duration from h to $h+j$ must agree with the true last bit. For $0\\le b\\le j$ the trajectory of the minimum giving the translated vertex b steps earlier continues on the same physical path to this endpoint. Its prefix wins at duration $h+b$. Thus an active target in a changed cylinder at date d with $h<d\\le h+j$ is forbidden. When the prefix algorithm starting with one trit has k known target trits, $k\\le j+2$. The reset at step 46 only discards information. Every later cylinder through 18 satisfies $d-h\\le k_d-2$ with $k_d$ its trit count. Thus a fully recognized later change is always forbidden. With unresolved active prefixes allow even only when a cylinder at or before h remains possible. Always allow odd on an ambiguous active prefix. This last distinction removes a source of excess in the PR38 joint pilot. Neither this rule nor this new clean totals for 11 and 12 is asserted for the original physical disagreement counts.\n\nThe grid follows **wake/proof.md** §3. Cell $[2075+48i,2123+48i)$ in units $2^{60}$, scale 2000, floor depth seven, odd charge 920, ancestor multipliers rounded down on the $4^7$ grid. An initial word of length 46 and one trit fixes starts modulo $3\\cdot2^{46}$. At the split after s odds the heights form a progression of $2^{18}$ terms with step $3^{s+1}$. After the reset to at most two trits a 35-bit suffix with r odds and constant C has address $-C3^{-(s+r+1)}$ modulo $2^{35}$ up to one common translation depending on the prefix. This follows by requiring the affine numerator to be divisible by $2^{35}$. Its start index must be in a common interval of $2^{18}$ positions, covered by 17 cyclic buckets of width $2^{14}$. Different suffixes have different addresses by deterministic parity lifting. For each integer ticket of a possible positive increment the suffix must admit that ticket on every prefix balance including the least residual needed for the final 15 steps. Group continuations with identical successors retaining all incoming ticket multiplicities. Bound by the smaller of $2^{18}$ and the greatest total eligible suffix count in 17 successive buckets. Integer ceilings on individual odd scores and the viability test using the multiplicative upper correction $1+2^{-54}$ are unchanged. The total number of prefixes with a forced first odd and two possible initial residues modulo three is at most $2^{46}$. All address computations use unsigned low bits. The guards on suffix count and 128-bit sums are unchanged. **grid/audit10.py** enumerates 152 small examples directly. A separate cylinder containment test in **grid/verify.py** checks transitions for 8,554 and 8,622 graph states. The pilot logs compare other splits, subdivisions and charges for a single cell, without extrapolating them to a bound.\n\n## 4. Distinct vertices through twelve steps\n\nLet V consist of all transient vertices of the true trajectories from the selected minima until first entry. Adjoin the physical lap. There are P selected vertices, so exactly $|V|$ vertices outside that list, including any unselected physical sites. Reserve\n$$\n T^a q_i,\\qquad 1\\le a\\le12,\\quad a<m_i.\n$$\nThey avoid every selected vertex and are pairwise distinct. In particular\n$$\n |V|\\ \\ge\\ 6J+K_7+K_8+K_9+K_{10}+K_{11}+K_{12}. \\tag{2}\n$$\nThe extra terms can be added because they pay for different vertices. This would not follow from adding the physical disagreement counts.\n\nHere is the finite proof. Equal ages in an overlap force equal initial phases. Otherwise suppose $T^a q_i=T^b q_{i+a-b}$, $0\\le b<a$, where the later origin is odd if $b>0$. Include $b=0$ to detect visits to the selected list. Take actual words X,Y with counts A,B and the intervening selected word W of duration $d=a-b$ and exponent sum U. Necessarily\n$$\n A=U+B,\\qquad C_X=3^B C_W+2^d C_Y\n$$\nwithout using a height floor. Indeed for any synchronized start p at date j, $r(Tp)=r(p)+(p\\bmod2)-v_j$. Telescope along X and along W followed by Y to the common endpoint. The same physical counts cancel. Substituting $2^d q_{i+d}=3^U q_i+C_W$ into the endpoint expression along Y then gives the constant identity. **search.py** uses the PR36 relaxed enumeration. In reverse order a last exponent u fixes e modulo $3^u$ by the constant, leaving at most one allowed error. The initial switch erases the initial residue modulo nine, so the even selected steps in W can be tested for forbidden active targets. Through age six no matches survive. For ages 7 to 11 all 3, 12, 38, 109, 287 matches respectively have no additional switch inside W. Thus the whole true path starting at the first switch successor reaches the common target by age a. This contradicts $m_i>a$.\n\nAt 12 just four of 726 tuples have more than one switch. **ages.py** tests the original switch directly. The word X specifies a residue x modulo $2^a$. Simulate from x and $(3^u x+e)/2$. At any age j, equality with equal counts including the initial u transfers to every lift since the affine slopes coincide. This removes three more. The sole remaining tuple has $b=9$ and $Y=100000001$. Four consecutive even steps among positions two through five would have to land at inactive targets by the rule for true prefixes through six. On units successive halvings modulo nine cannot avoid both 2 and 8 for four steps. This removes the tuple. **cut.py** also checks all true prefixes from intermediate selected points at the trit precision available. The necessary test leaves matches beginning at 13. Its counts at 13 to 15 are controls only. This argument uses no large verification floor.\n\n## 5. Price at short meetings\n\nWe retain a further restriction from the same words. Use the PR36 cut capacities $T=10128379669.629$, $M=7.6,7.8,\\ldots,10$, $B_M$ from **inputs/cut*.log** and $c=.436$. Put\n$$\n g_7=3c-9F/(64F-7)-3F/(16F-1),\\quad g_8=.815812,\\quad g_9=.651749,\\quad g_* =1193/2250.\n$$\nThen\n$$\n Z=X-cQ-T-B_M < (M-g_7)J+(g_7-g_8)K_7+\n (g_8-g_9)K_8+(g_9-g_*)K_{12}. \\tag{3}\n$$\nUse the actual odd minima with normal weights $F/q-c$ and zero weights at switches and evens. The lower comparison with $X-cQ$ adds at least $cu-(e/3^{u-1})F/q$ per switch and hence at least $g_*$ by **choose/mass/proof.md**. For $7\\le m_i\\le12$ the winner cylinders in **grid/marks.log** specify both true words at the meeting. The only type with $u\\ne2$ here has age 12 and $(u,e)=(3,5)$, already giving more than $g_9$.\n\nIn the other cases $u=2,e=1$ and the word from the successor begins 01. Hence $x'=q_{i+2}=Tq_{i+1}=(9q_i+1)/4$ is odd. On its known true prefix the smallest nominal height ratio $3^s/2^j$ is at most $r=3/16,9/32,3/8$ at ages 7,8,9 through 12 respectively. These are checked in **table.py**. Thus $F/x'\\le gr$ and $F/q_i\\le (9/4)gr/(1-1/F)$ by the floor. If $x'$ is normal, set its negative weight to zero, gaining at least $c-gr$. This preserves the PR36 cut bound $T+B_M+MJ$ on the modified total. Indeed every unmarked tested prefix starts at a positive weight and cannot include a changed site, since the preceding two dates are the marked switch and an even input. This is the same prefix argument as **grove/return/proof.md** §6.\n\nIf $x'$ is another switch it does not meet through age 12. Its true word begins 10 while all winners at a change through 12 begin 11. Its charge beyond $g_*$ is at least $c-gr$, using the smaller of $2c-gr/3,3c-gr,4c-gr$ and subtracting $g_*$. All partners are distinct and none is charged as an early switch. In either case the initial charge plus the gain is at least\n$$2c-\\frac{3gr}{4(1-1/F)}+c-gr.$$\nRounding down gives the two displayed decimal prices. At seven use the sharper exact bound. The word from the successor is 010001, so $T^4 x'=(3x'+1)/16>F$, giving $F/x'<3F/(16F-1)$ and $F/q_i<27F/(64F-7)$. The same partner test with this sharper bound gives the stated $g_7$. Expanding by age gives (3).\n\nMultiply (3) by $6/(M-g_7)$ and combine with (2). The coefficients on $K_7,K_8,K_{12}$ in the resulting lower bound are $1-6(g_7-g_8)/(M-g_7)$ and its analogues. They are positive. All other coefficients on K remain one. Take the maximum of the individual directed floors for all tested durations at least h when pricing K_h, since the sets of switch origins are nested. Use zero if none gives a positive result. The same proof allows nesting with $K_{19}\\ge J-k$ from **records/proof.md**, where k is the number of binary vertices. The reported count uses the nested floors without assuming any bound on k. The unrestricted period comparison is unchanged.\n\n## 6. Period comparisons\n\nOver the 49 unrestricted pairs through one trillion the nonzero floors from the translated tests are as follows. The least period is measured on the shortcut clock and Q counts odd departures. Counts are for adjacent switches, even when their first meetings have the same target.\n\n| Q | P | h | Minimum $K_h$ |\n|---:|---:|---:|---:|\n|858102365222|1360060070657|7|397535171|\n|930159797213|1474268398261|7|1013502145|\n|930159797213|1474268398261|8|386682384|\n|930159797213|1474268398261|9|98444392|\n|930159797213|1474268398261|10|92294066|\n|930159797213|1474268398261|11|92294066|\n|930159797213|1474268398261|12|50553503|\n\nAt the latter Q, $X-.460Q$ is between 13,640,465,027.054 and 13,640,465,027.055. The eleven-step charge is 12,533,805,839.034 with break price 11.990577954. The twelve-step charge is 13,007,647,518.3675 with price 12.517777780. The first-entrance maximum identity in PR38 implies an adjacent first meeting on the physical orbit at age at least **13**. In the previous test the age guaranteed there was eleven. The 50,553,503 first meetings need not all be physical. They need not be at different integers.\n\nThe earlier and new transient minima are 14,161,225,786 and 14,503,017,665 for the first Q above and 21,277,931,187 and **22,804,202,251** for the second. For the latter, using durations through ten gives 22,594,410,315. Through eleven this rises to 22,759,053,580. See **interim.log**, **through11.log** and **table.log**. The first ten-step test alone forces 19,944,867 long switches. The eleven-step test is stronger even at ten because of nesting. The two other nonzero earlier forest floors for the first trillion are unchanged.\n\nApply the same directed log enclosures and rational floor sums as in PR38, reproduced in **arith.py** and **table.py**. Count $137500000000<Q\\le10^r$ for r from 12 to 29 inclusive. The unconditioned counts from **inputs/prior.csv** all agree. For $K_h=0$ intersect the old lines with (1) at duration h and, separately, with those at all available durations from h through 12. At 18 use **prices/proof.md** §2, charging 33.968735416. When restricting only the breaks below translated height $2^{100}F$, add $.000000000034\\cdot1.585Q$ to the cap, using $P<1.585Q$ by the floor. All absolute caps use the stated non-strict inequality. The directed upper and lower lattice counts agree. This method tests necessary conditions and does not rule out any further period without an additional restriction.\n\n",
       "records/charge.log": "early 521516 19 13 reserve 4 1 124211 12 change 7 possible False\nearly 1584398 19 13 reserve 4 1 478505 12 change 7 possible False\nearly 946046 19 13 reserve 2 1 198512 12 change 16 possible False\nearly 1477487 19 13 reserve 2 1 375659 12 change 16 possible False\n19 4 4 Counter({False: 4}) [((2, 1, False), 2), ((4, 1, False), 2)]\nreused (20, 449669, 13, 7, 108, 17, 20, 1039633, 214380)\nreused (20, 1512551, 13, 7, 108, 17, 20, 1039633, 214380)\n20 18 16 Counter({False: 16}) [((2, 1, False), 6), ((3, 5, False), 2), ((4, 1, False), 6), ((5, 5, False), 2)]\nreused (20, 449669, 13, 7, 108, 17, 20, 1039633, 214380)\nreused (20, 1512551, 13, 7, 108, 17, 20, 1039633, 214380)\nreused (21, 61841, 14, 7, 108, 17, 21, 2080017, 429420)\nreused (21, 3250487, 14, 7, 108, 17, 21, 2080017, 429420)\nreused (21, 95375, 13, 7, 108, 17, 21, 1563921, 738668)\nreused (21, 626816, 13, 7, 108, 17, 21, 1563921, 738668)\nreused (21, 2468117, 14, 8, 220, 37, 21, 2079269, 428764)\nreused (21, 4062440, 14, 8, 220, 37, 21, 2079269, 428764)\n21 60 52 Counter({False: 52}) [((2, 1, False), 16), ((3, 5, False), 6), ((4, 1, False), 18), ((4, 13, False), 2), ((5, 5, False), 6), ((6, 13, False), 2), ((6, 17, False), 2)]\nreused (20, 449669, 13, 7, 108, 17, 20, 1039633, 214380)\nreused (20, 1512551, 13, 7, 108, 17, 20, 1039633, 214380)\nreused (21, 61841, 14, 7, 108, 17, 21, 2080017, 429420)\nreused (21, 3250487, 14, 7, 108, 17, 21, 2080017, 429420)\nreused (21, 95375, 13, 7, 108, 17, 21, 1563921, 738668)\nreused (21, 626816, 13, 7, 108, 17, 21, 1563921, 738668)\nreused (21, 2468117, 14, 8, 220, 37, 21, 2079269, 428764)\nreused (21, 4062440, 14, 8, 220, 37, 21, 2079269, 428764)\nreused (22, 88139, 14, 9, 428, 81, 22, 4158545, 857516)\nreused (22, 1682462, 14, 9, 428, 81, 22, 4158545, 857516)\nreused (22, 1124723, 14, 7, 108, 17, 22, 3128593, 1477996)\nreused (22, 2719046, 14, 7, 108, 17, 22, 3128593, 1477996)\nreused (22, 2668745, 15, 7, 108, 17, 22, 4160785, 859500)\nreused (22, 12234683, 15, 7, 108, 17, 22, 4160785, 859500)\nreused (22, 1171379, 14, 7, 108, 17, 22, 4119825, 1159532)\nreused (22, 2765702, 14, 7, 108, 17, 22, 4119825, 1159532)\nreused (22, 1276355, 14, 7, 108, 17, 22, 3923217, 738668)\nreused (22, 2870678, 14, 7, 108, 17, 22, 3923217, 738668)\nreused (22, 3126557, 14, 7, 108, 17, 22, 4054289, 1262956)\nreused (22, 4720880, 14, 7, 108, 17, 22, 4054289, 1262956)\nreused (22, 2431820, 14, 7, 108, 17, 22, 4176913, 901484)\nreused (22, 4026143, 14, 7, 108, 17, 22, 4176913, 901484)\nreused (22, 712820, 15, 9, 444, 77, 22, 4158541, 857532)\nreused (22, 5495789, 15, 9, 444, 77, 22, 4158541, 857532)\nreused (22, 342353, 14, 8, 220, 37, 22, 3127845, 1477340)\nreused (22, 1936676, 14, 8, 220, 37, 22, 3127845, 1477340)\nreused (22, 1886375, 15, 8, 220, 37, 22, 4160037, 858844)\nreused (22, 6669344, 15, 8, 220, 37, 22, 4160037, 858844)\n22 168 140 Counter({False: 140}) [((2, 1, False), 42), ((3, 5, False), 16), ((4, 1, False), 40), ((4, 13, False), 6), ((5, 5, False), 18), ((5, 29, False), 2), ((6, 13, False), 6), ((6, 17, False), 6), ((7, 29, False), 2), ((7, 37, False), 2)]\nreused (20, 449669, 13, 7, 108, 17, 20, 1039633, 214380)\nreused (20, 1512551, 13, 7, 108, 17, 20, 1039633, 214380)\nreused (21, 61841, 14, 7, 108, 17, 21, 2080017, 429420)\nreused (21, 3250487, 14, 7, 108, 17, 21, 2080017, 429420)\nreused (21, 95375, 13, 7, 108, 17, 21, 1563921, 738668)\nreused (21, 626816, 13, 7, 108, 17, 21, 1563921, 738668)\nreused (21, 2468117, 14, 8, 220, 37, 21, 2079269, 428764)\nreused (21, 4062440, 14, 8, 220, 37, 21, 2079269, 428764)\nreused (22, 88139, 14, 9, 428, 81, 22, 4158545, 857516)\nreused (22, 1682462, 14, 9, 428, 81, 22, 4158545, 857516)\nreused (22, 1124723, 14, 7, 108, 17, 22, 3128593, 1477996)\nreused (22, 2719046, 14, 7, 108, 17, 22, 3128593, 1477996)\nreused (22, 2668745, 15, 7, 108, 17, 22, 4160785, 859500)\nreused (22, 12234683, 15, 7, 108, 17, 22, 4160785, 859500)\nreused (22, 1171379, 14, 7, 108, 17, 22, 4119825, 1159532)\nreused (22, 2765702, 14, 7, 108, 17, 22, 4119825, 1159532)\nreused (22, 1276355, 14, 7, 108, 17, 22, 3923217, 738668)\nreused (22, 2870678, 14, 7, 108, 17, 22, 3923217, 738668)\nreused (22, 3126557, 14, 7, 108, 17, 22, 4054289, 1262956)\nreused (22, 4720880, 14, 7, 108, 17, 22, 4054289, 1262956)\nreused (22, 2431820, 14, 7, 108, 17, 22, 4176913, 901484)\nreused (22, 4026143, 14, 7, 108, 17, 22, 4176913, 901484)\nreused (22, 712820, 15, 9, 444, 77, 22, 4158541, 857532)\nreused (22, 5495789, 15, 9, 444, 77, 22, 4158541, 857532)\nreused (22, 342353, 14, 8, 220, 37, 22, 3127845, 1477340)\nreused (22, 1936676, 14, 8, 220, 37, 22, 3127845, 1477340)\nreused (22, 1886375, 15, 8, 220, 37, 22, 4160037, 858844)\nreused (22, 6669344, 15, 8, 220, 37, 22, 4160037, 858844)\nreused (23, 1391591, 15, 9, 428, 81, 23, 8320081, 1717676)\nreused (23, 10957529, 15, 9, 428, 81, 23, 8320081, 1717676)\nreused (23, 619580, 14, 9, 428, 81, 23, 6255697, 2954668)\nreused (23, 3808226, 14, 9, 428, 81, 23, 6255697, 2954668)\npossibly occupied (23, 1745993, 15, 7, 108, 17, 23, 8318529, 1715684)\npossibly occupied (23, 6528962, 15, 7, 108, 17, 23, 8318529, 1715684)\npossibly occupied (23, 15426893, 16, 7, 108, 17, 23, 8320705, 1718244)\npossibly occupied (23, 29775800, 16, 7, 108, 17, 23, 8320705, 1718244)\nreused (23, 3832229, 15, 7, 108, 17, 23, 8354833, 1803628)\nreused (23, 8615198, 15, 7, 108, 17, 23, 8354833, 1803628)\nreused (23, 2482850, 15, 7, 108, 17, 23, 8109329, 2526572)\nreused (23, 12048788, 15, 7, 108, 17, 23, 8109329, 2526572)\nreused (23, 9273485, 15, 7, 108, 17, 23, 7847185, 1477996)\nreused (23, 14056454, 15, 7, 108, 17, 23, 7847185, 1477996)\nreused (23, 9116021, 15, 7, 108, 17, 23, 8240401, 2319724)\nreused (23, 13898990, 15, 7, 108, 17, 23, 8240401, 2319724)\nreused (23, 1796132, 16, 7, 108, 17, 23, 8322321, 1719660)\nreused (23, 16145039, 16, 7, 108, 17, 23, 8322321, 1719660)\nreused (23, 9046037, 15, 7, 108, 17, 23, 6257937, 2956652)\nreused (23, 13829006, 15, 7, 108, 17, 23, 6257937, 2956652)\nreused (23, 108497, 14, 7, 108, 17, 23, 6216977, 1159532)\nreused (23, 1702820, 14, 7, 108, 17, 23, 6216977, 1159532)\nreused (23, 213473, 14, 7, 108, 17, 23, 6020369, 2835820)\nreused (23, 1807796, 14, 7, 108, 17, 23, 6020369, 2835820)\nreused (23, 2063675, 14, 7, 108, 17, 23, 6151441, 1262956)\nreused (23, 3657998, 14, 7, 108, 17, 23, 6151441, 1262956)\nreused (23, 1368938, 14, 7, 108, 17, 23, 6274065, 2998636)\nreused (23, 2963261, 14, 7, 108, 17, 23, 6274065, 2998636)\nreused (23, 2307143, 15, 9, 444, 77, 23, 6255693, 2954684)\nreused (23, 11873081, 15, 9, 444, 77, 23, 6255693, 2954684)\nreused (23, 4623176, 16, 9, 444, 77, 23, 8320077, 1717692)\nreused (23, 18972083, 16, 9, 444, 77, 23, 8320077, 1717692)\nreused (23, 24386204, 16, 10, 892, 157, 23, 8317085, 1715068)\nreused (23, 38735111, 16, 10, 892, 157, 23, 8317085, 1715068)\nreused (23, 1925822, 15, 10, 860, 165, 23, 8317093, 1715036)\nreused (23, 11491760, 15, 10, 860, 165, 23, 8317093, 1715036)\nreused (23, 3550682, 15, 8, 220, 37, 23, 8239653, 2319068)\nreused (23, 13116620, 15, 8, 220, 37, 23, 8239653, 2319068)\nreused (23, 1700480, 15, 8, 220, 37, 23, 8108581, 2525916)\nreused (23, 6483449, 15, 8, 220, 37, 23, 8108581, 2525916)\nreused (23, 3708146, 15, 8, 220, 37, 23, 7846437, 1477340)\nreused (23, 13274084, 15, 8, 220, 37, 23, 7846437, 1477340)\nreused (23, 20145638, 16, 8, 220, 37, 23, 8321573, 1719004)\nreused (23, 34494545, 16, 8, 220, 37, 23, 8321573, 1719004)\nreused (23, 3480698, 15, 8, 220, 37, 23, 6257189, 2955996)\nreused (23, 13046636, 15, 8, 220, 37, 23, 6257189, 2955996)\nreused (23, 7832828, 15, 8, 220, 37, 23, 8353829, 1802972)\nreused (23, 12615797, 15, 8, 220, 37, 23, 8353829, 1802972)\n23 406 334 Counter({False: 330, True: 4}) [((2, 1, False), 80), ((3, 4, True), 4), ((3, 5, False), 42), ((4, 1, False), 90), ((4, 13, False), 16), ((5, 5, False), 40), ((5, 29, False), 6), ((6, 13, False), 18), ((6, 17, False), 18), ((6, 61, False), 2), ((7, 29, False), 6), ((7, 37, False), 6), ((8, 61, False), 2), ((8, 77, False), 2), ((8, 81, False), 2)]\nrejected hypothesis at 24 (19, 521516, 13, 7, 108, 17, 19, 519873, 107244) witness (4, 1, 124211, 12)\n29 8 8 Counter({False: 8}) [((3, 4, False), 8)]\n30 42 42 Counter({False: 42}) [((2, 1, False), 4), ((3, 4, False), 26), ((4, 1, False), 4), ((4, 12, False), 8)]\n31 178 178 Counter({False: 178}) [((2, 1, False), 28), ((3, 4, False), 72), ((3, 5, False), 4), ((4, 1, False), 22), ((4, 12, False), 26), ((5, 5, False), 4), ((5, 12, False), 8), ((5, 28, False), 8), ((6, 44, False), 2), ((8, 108, False), 2), ((10, 364, False), 2)]\nreused (32, 1430557400, 21, 7, 108, 17, 20, 1039633, 214380, 32, 4259005804, 878697745)\nreused (32, 8404126202, 21, 7, 108, 17, 20, 1039633, 214380, 32, 4259005804, 878697745)\n32 614 612 Counter({False: 612}) [((2, 0, False), 6), ((2, 1, False), 108), ((3, 4, False), 172), ((3, 5, False), 28), ((4, 1, False), 94), ((4, 12, False), 72), ((4, 13, False), 4), ((5, 5, False), 22), ((5, 12, False), 26), ((5, 28, False), 26), ((6, 13, False), 4), ((6, 17, False), 4), ((6, 28, False), 8), ((6, 44, False), 4), ((6, 60, False), 8), ((7, 92, False), 2), ((8, 108, False), 10), ((9, 220, False), 2), ((10, 364, False), 8), ((11, 732, False), 2), ((11, 1388, False), 2)]\n",
       "records/charge.py": "from split import *\ndef winners(z,h,k):\n best=[(-1,0)]*(h+1)\n def f(t,x,c,s,m):\n  assert s<k\n  b,n=best[t]\n  if b==c:assert n==m\n  if b<c:best[t]=(c,m)\n  if t==h:return\n  f(t+1,2*x,2*c,s,m)\n  if x%3==2:\n   assert k>=s+2\n   if x%9 in (2,8):f(t+1,(2*x-1)//3,2*c+3**s,s+1,m+2**t)\n f(0,z,0,0,0)\n return [v for c,v in best]\ndef test(H):\n direct=2 if H<=24 else 3\n tab=defaultdict(list)\n targets=[]\n for row in rows:\n  h,z,k,*x=row\n  assert len(x) in (6,9)\n  if h>H:continue\n  if len(x)==6:\n   assert k>=10\n   tab[z%3**10].append((z,k))\n  if len(x)==3*direct:targets.append(row)\n used=[];out=Counter();tot=Counter()\n for row in targets:\n  h,z,k,*x=row\n  wz=winners(z,h,k)\n  assert [(i,wz[i],wz[i-1]) for i in range(2,h+1) if (wz[i]^wz[i-1])&1]==list(zip(x[::3],x[1::3],x[2::3]))\n  ws=splits(row)\n  if not ws:\n   print('reused',row)\n   continue\n  r,b,y,l=ws[0]\n  assert l>=10\n  if any((y-v)%3**min(l,j)==0 for v,j in tab[y%3**10]):\n   assert H==24\n   print('rejected hypothesis at 24',row,'witness',ws[0])\n   return\n  wy=winners(y,h-r,l)\n  d,=[i for i in range(2,h-r+1) if (wy[i]^wy[i-1])&1]\n  assert not wy[d]&1\n  ok=all(wz[t+r]==(wy[t]<<r)+b for t in (d,d-1))\n  out[(r,b,ok)]+=1\n  tot[ok]+=1\n  if ok:print('possibly occupied',row)\n  assert H in (23,24) or not ok\n  if H==19:print('early',z,h,k,'reserve',r,b,y,l,'change',d,'possible',ok)\n  for R,B,Y,L in used:\n   if r==R:continue\n   if b>>max(0,r-R)==B>>max(0,R-r) and not (y-Y)%3**min(l,L):\n    assert H==24, (r,b,y,l,R,B,Y,L)\n  used.append((r,b,y,l))\n print(H,len(targets),len(used),tot,sorted(out.items()))\nrows=[]\nfor name in sys.argv[1:]:\n rows += [tuple(map(int,t.split())) for t in open(name)]\nfor h in (19,20,21,22,23,24,29,30,31,32):test(h)\n",
       "records/gap.py": "# For first contact into selected switch successor x, enumerate all genuine words\n# from an older switch to x. C(d−1,w) is bounded using only known trits.\nfrom functools import lru_cache\nfrom collections import Counter\n@lru_cache(maxsize=400000)\ndef cap(w,k,n):\n if not n:return 0\n if k==1:return 0\n a=cap(2*w%3**k,k,n-1)\n if w%9 in (2,8):\n  b=3*cap(((2*w-1)//3)%3**(k-1),k-1,n-1)+2**(n-1)\n  a=max(a,b)\n return a\ndef visit(n,s,c,m):\n if n>1:\n  w=3**(s+1)\n  for t in (1,2):\n   x=(c+t*3**s)*iv[n,s]%w\n   if x%3==0:continue\n   for u in range(2,s+1):\n    e=2*x%3**u\n    if not(e%2 and e<3**(u-1)):continue\n    y=(2*x-e)//3**u%3**(s+1-u)\n    if not y%3:continue\n    if c<=2**(n-1)*e+3**u*cap(y,s+1-u,n-1):continue\n    if c<cap(x,s+1,n):continue\n    tot[n][u,e]+=1\n    first.setdefault((u,e),(n,m,x,y,s,c))\n if n<N:\n  visit(n+1,s,c,m)\n  visit(n+1,s+1,3*c+2**n,m+2**n)\nif __name__=='__main__':\n import sys\n N=int(sys.argv[1])\n tot=[Counter()for i in range(N+1)]\n iv={(n,s):pow(2**n,-1,3**(s+1)) for n in range(1,N+1) for s in range(n+1)}\n first={}\n visit(1,1,1,1)\n for n,t in enumerate(tot):print(n,sum(t.values()),t.most_common(10))\n print(sorted(first.items(),key=lambda i:i[1])[:20])\n",
@@ -16611,7 +16710,7 @@
       "prices/split.log": "4370ba6f5eff7f764c2f133158d2ca1e9b964a70d872f86aba02c8e49c14224c",
       "prices/split.py": "be7d762f0fe2d7b1adbfd0f910f81f49bb77d5a070c94a35180eaca90f80c784",
       "pricing.py": "721421704203560ebfdaa8cfd28eed4d358177419d21f2558f860b3fd8185764",
-      "proof.md": "83de39e9943e0ab7e3004edfb64654fcfbedecda15aacc5fc7f7074a2e8b4cb1",
+      "proof.md": "1c10815e181e226ba45d444bfb63ecf80988d544778d1de7133aa1efdbf50fde",
       "records/charge.log": "096b72b8778c0ef21d10b6e52e34e075f49ba6f623c9a86d0b13b65e265e7ffa",
       "records/charge.py": "069e116891d41f2e52c6c2a4741926fcbb383a05e59ff97aad1954a7721b41ab",
       "records/gap.py": "a0b4e2b91ef21156f1dedc420e58fafca05b2a9da079d0ba796f5f226738b7e3",
