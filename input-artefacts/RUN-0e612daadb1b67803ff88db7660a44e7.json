@@ -1168,7 +1168,7 @@
     {
       "id": "e-fixed",
       "kind": "derivation",
-      "summary": "Add 8000 to the final payment to cover larger sources up to 2^12000. For farther sources use y≥2^11248 and y/x<2^450, then the cycle-point count for a tail below 2^−90.",
+      "summary": "Apply the finite append-and-subtract argument to the logarithmic departure weight, telescoping directly. Use the independent depth-18 parity and harmonic computation in calc.py forward reverse with 14163 intervals and 18 pivots. Add 8000 to the final payment to cover larger sources up to 2^12000. For farther sources use y≥2^11248 and y/x<2^450, then the cycle-point count for a tail below 2^−90.",
       "source_ids": [
         "s-phase",
         "s-grid"
@@ -1178,10 +1178,7 @@
         "Mathematical arguments and integer checks under the inherited external convergence floor. No new proof-kernel verification, literature ranking or universal exclusion. Each solver control concerns just its encoded premises. Historical numerical comparisons use the frozen project inputs."
       ],
       "premise_claim_ids": [
-        "c-rival",
-        "c-initial",
-        "c-log",
-        "c-harmonic"
+        "c-rival"
       ]
     },
     {
@@ -3018,7 +3015,7 @@
           "asserted": {
             "conditions": [
               "Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2 on odds. Nontrivial cycles have least shortcut period P with Q odd departures. Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary width. A unit here means coprime to three.",
-              "Two stipulated nine-outcome hypothesis models, six choices."
+              "Two stipulated nine-hypothesis models with six choices."
             ]
           },
           "observed": {}
@@ -3044,7 +3041,7 @@
             "kind": "calculated",
             "method": "Round selection",
             "inputs": [
-              "Two stipulated nine-outcome hypothesis models, six choices."
+              "Two stipulated nine-hypothesis models with six choices."
             ]
           }
         }
@@ -4672,7 +4669,7 @@
     },
     {
       "id": "c-contact",
-      "statement": "For e_i=min_(a≥i) g_a, the nonnegative increments sum to 3Δ. At any positive increment there is a source x of that phase simultaneously paying for every prefix rival of length strictly shorter than its prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
+      "statement": "For e_i=min_(a≥i) g_a, the nonnegative increments sum to 3Δ over one full lap. At any positive increment there is a minimizing unit source x of that phase simultaneously paying for every unit prefix rival of length strictly shorter than its prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4695,7 +4692,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For e_i=min_(a≥i) g_a, the nonnegative increments sum to 3Δ. At any positive increment there is a source x of that phase simultaneously paying for every prefix rival of length strictly shorter than its prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
+            "text": "For e_i=min_(a≥i) g_a, the nonnegative increments sum to 3Δ over one full lap. At any positive increment there is a minimizing unit source x of that phase simultaneously paying for every unit prefix rival of length strictly shorter than its prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
           }
         },
         "provenance": {
@@ -4717,7 +4714,7 @@
     },
     {
       "id": "c-equal",
-      "statement": "Rivals of equal length must have score no larger than the chosen prefix, but the phase inequality alone need not pay the positive increment in this comparison. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
+      "statement": "At a positive contact on a lap, unit rivals of equal length must have path weight no larger than the chosen prefix, but the phase inequality alone need not pay the positive increment in this comparison. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4740,7 +4737,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "Rivals of equal length must have score no larger than the chosen prefix, but the phase inequality alone need not pay the positive increment in this comparison. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
+            "text": "At a positive contact on a lap, unit rivals of equal length must have path weight no larger than the chosen prefix, but the phase inequality alone need not pay the positive increment in this comparison. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
           }
         },
         "provenance": {
@@ -4852,7 +4849,7 @@
     },
     {
       "id": "c-nmin",
-      "statement": "If n_i is the least positive integer of phase i, then T^a n_i=T^b p implies p≥n_(i+a−b). A smaller p is impossible at a≡b modulo P. For unit minima p must also be a unit. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
+      "statement": "If n_i is the least positive integer of phase i, then T^a n_i=T^b p implies p≥n_(i+a−b). A smaller p is impossible at a≡b modulo P. The corresponding comparison for unit minima assumes p is a unit. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4875,7 +4872,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "If n_i is the least positive integer of phase i, then T^a n_i=T^b p implies p≥n_(i+a−b). A smaller p is impossible at a≡b modulo P. For unit minima p must also be a unit. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
+            "text": "If n_i is the least positive integer of phase i, then T^a n_i=T^b p implies p≥n_(i+a−b). A smaller p is impossible at a≡b modulo P. The corresponding comparison for unit minima assumes p is a unit. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
           }
         },
         "provenance": {
@@ -4988,7 +4985,7 @@
     },
     {
       "id": "c-cap",
-      "statement": "At positive contact x only odd classes 2 and 8 modulo nine can pay. The increment is at most c_j/(x−5)≤6/x with c_j as in (3) and any admissible rival at each prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
+      "statement": "Among the minimizing unit sources x at positive increments on one full lap, only odd classes 2 and 8 modulo nine can pay. The increment is at most c_j/(x−5)≤6/x with c_j as in (3) and any strictly shorter unit rival at each prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -5011,7 +5008,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "At positive contact x only odd classes 2 and 8 modulo nine can pay. The increment is at most c_j/(x−5)≤6/x with c_j as in (3) and any admissible rival at each prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
+            "text": "Among the minimizing unit sources x at positive increments on one full lap, only odd classes 2 and 8 modulo nine can pay. The increment is at most c_j/(x−5)≤6/x with c_j as in (3) and any strictly shorter unit rival at each prefix. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary width."
           }
         },
         "provenance": {
@@ -10769,7 +10766,7 @@
       "to": "c-rival",
       "type": "dependency",
       "spec": "structural:strong:inward",
-      "reason": "Finite path comparison.",
+      "reason": "Finite path comparison under the logarithmic weights.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-fixed"
@@ -10779,9 +10776,9 @@
       "id": "r-117",
       "from": "c-fixed",
       "to": "c-initial",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Layer inputs.",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Same intervals in the synchronized calculation.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-fixed"
@@ -10791,9 +10788,9 @@
       "id": "r-118",
       "from": "c-fixed",
       "to": "c-log",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Potential.",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Same identity as for the phase potential.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-fixed"
@@ -10803,9 +10800,9 @@
       "id": "r-119",
       "from": "c-fixed",
       "to": "c-harmonic",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Price sum.",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Common arithmetic, different tail.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-fixed"

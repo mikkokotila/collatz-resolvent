@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-0e612daadb1b67803ff88db7660a44e7
 submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
 input_method: source_material
-submission_sha256: dd9a3e0dce03f5417cdafbd82209a0326dd0dc8239c3fcd2e94ef9b40c6b346a
-completed_at: '2026-12-22T02:46:06.863142Z'
+submission_sha256: ef1211c73ee5e0748d7164a24ac66a3b6621be7fc96f0c45e9d74b777590b278
+completed_at: '2026-12-22T02:48:23.830132Z'
 claim_dispositions:
 - candidate_id: c-ea352bdbfd804775d4645cc5797009f0
   disposition: created
@@ -327,9 +327,11 @@ claim_dispositions:
 - candidate_id: c-fixed
   disposition: created
   claim_id: C-1dd0f7f3494d53baa8af108ab22add3d
-  reason: Add 8000 to the final payment to cover larger sources up to 2^12000. For
-    farther sources use y≥2^11248 and y/x<2^450, then the cycle-point count for a
-    tail below 2^−90.
+  reason: Apply the finite append-and-subtract argument to the logarithmic departure
+    weight, telescoping directly. Use the independent depth-18 parity and harmonic
+    computation in calc.py forward reverse with 14163 intervals and 18 pivots. Add
+    8000 to the final payment to cover larger sources up to 2^12000. For farther sources
+    use y≥2^11248 and y/x<2^450, then the cycle-point count for a tail below 2^−90.
 - candidate_id: c-sync
   disposition: created
   claim_id: C-34c61a24e80e563cbe4370de0ae271b2
@@ -993,7 +995,6 @@ created:
   - evidence/E-26798d1381665546af64ea7b88dcb353.yaml
   - evidence/E-270b3f093e845d9c8a007dbfd941e831.yaml
   - evidence/E-2720d97061af5d15a56e3f26cd2dd5b8.yaml
-  - evidence/E-2989b4f0fdb350059973af3920b92e96.yaml
   - evidence/E-298c2e397cb35883a7be4c7d214ecd0b.yaml
   - evidence/E-29dc61bcb6b250c9b88ad64b4103e801.yaml
   - evidence/E-2a54e34f116956f3ade44e9922871a3b.yaml
@@ -1097,6 +1098,7 @@ created:
   - evidence/E-cdf0581679b850848e4fb3aa11cade38.yaml
   - evidence/E-ce2900647b91524cbb14d8582f393753.yaml
   - evidence/E-cfe61802b42153cbb2c75efa3d56e3ff.yaml
+  - evidence/E-d12721f69b5d57818d0f3483b07bf4ab.yaml
   - evidence/E-d185eeddd115592c8de4ca56403dbfe3.yaml
   - evidence/E-d2a9571a1bf45167a5574fcb4bdac23d.yaml
   - evidence/E-d3443fb08d8558cf919bed5110b8929e.yaml
@@ -1670,7 +1672,6 @@ touched_files:
 - evidence/E-26798d1381665546af64ea7b88dcb353.yaml
 - evidence/E-270b3f093e845d9c8a007dbfd941e831.yaml
 - evidence/E-2720d97061af5d15a56e3f26cd2dd5b8.yaml
-- evidence/E-2989b4f0fdb350059973af3920b92e96.yaml
 - evidence/E-298c2e397cb35883a7be4c7d214ecd0b.yaml
 - evidence/E-29dc61bcb6b250c9b88ad64b4103e801.yaml
 - evidence/E-2a54e34f116956f3ade44e9922871a3b.yaml
@@ -1774,6 +1775,7 @@ touched_files:
 - evidence/E-cdf0581679b850848e4fb3aa11cade38.yaml
 - evidence/E-ce2900647b91524cbb14d8582f393753.yaml
 - evidence/E-cfe61802b42153cbb2c75efa3d56e3ff.yaml
+- evidence/E-d12721f69b5d57818d0f3483b07bf4ab.yaml
 - evidence/E-d185eeddd115592c8de4ca56403dbfe3.yaml
 - evidence/E-d2a9571a1bf45167a5574fcb4bdac23d.yaml
 - evidence/E-d3443fb08d8558cf919bed5110b8929e.yaml
@@ -2447,8 +2449,9 @@ connection_review:
   - C-af79e601232850b5a6da004841501f44
   - C-134d2ae4ff7c5b4298a0778d0eea192c
   outcome: linked
-  reason: Finite path comparison. Layer inputs. Potential. Price sum. Alternative
-    without very distant entries.
+  reason: Finite path comparison under the logarithmic weights. Same intervals in
+    the synchronized calculation. Same identity as for the phase potential. Common
+    arithmetic, different tail. Alternative without very distant entries.
   candidate_id: c-fixed
 - considered_claim_ids:
   - C-776b5fb0811859a091078d4cc1af5c0e
@@ -3141,7 +3144,7 @@ counts:
   released_claims: 0
 model_operations: []
 model_base_sha256: eb97087c18ef258d756097c9a507cfd041df82f8bd41348d4220f17fe65af1cc
-model_decisions_sha256: 51f30ee93c375db7aeb0910e638be8ecd098af8f3925a7617d9a1361e28fd262
+model_decisions_sha256: 741a59c9cdbaa01bed3f12f79570e65beb390220dbd77a1020287458e36a4e2e
 admission_decisions:
   claims:
     c-ea352bdbfd804775d4645cc5797009f0:
@@ -3404,9 +3407,12 @@ admission_decisions:
         This is a finite null result.
     c-fixed:
       action: accept
-      reason: Add 8000 to the final payment to cover larger sources up to 2^12000.
-        For farther sources use y≥2^11248 and y/x<2^450, then the cycle-point count
-        for a tail below 2^−90.
+      reason: Apply the finite append-and-subtract argument to the logarithmic departure
+        weight, telescoping directly. Use the independent depth-18 parity and harmonic
+        computation in calc.py forward reverse with 14163 intervals and 18 pivots.
+        Add 8000 to the final payment to cover larger sources up to 2^12000. For farther
+        sources use y≥2^11248 and y/x<2^450, then the cycle-point count for a tail
+        below 2^−90.
     c-sync:
       action: accept
       reason: Forward and backward integration on the 32768 grid, including the phase-minimum
@@ -4203,8 +4209,9 @@ admission_decisions:
       - c-harmonic
       - c-bound
       outcome: linked
-      reason: Finite path comparison. Layer inputs. Potential. Price sum. Alternative
-        without very distant entries.
+      reason: Finite path comparison under the logarithmic weights. Same intervals
+        in the synchronized calculation. Same identity as for the phase potential.
+        Common arithmetic, different tail. Alternative without very distant entries.
     c-sync:
       considered_claim_ids:
       - c-initial

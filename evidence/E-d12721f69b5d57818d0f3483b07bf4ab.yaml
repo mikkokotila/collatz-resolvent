@@ -1,8 +1,10 @@
-id: E-2989b4f0fdb350059973af3920b92e96
+id: E-d12721f69b5d57818d0f3483b07bf4ab
 kind: derivation
-summary: Add 8000 to the final payment to cover larger sources up to 2^12000. For
-  farther sources use y≥2^11248 and y/x<2^450, then the cycle-point count for a tail
-  below 2^−90.
+summary: Apply the finite append-and-subtract argument to the logarithmic departure
+  weight, telescoping directly. Use the independent depth-18 parity and harmonic computation
+  in calc.py forward reverse with 14163 intervals and 18 pivots. Add 8000 to the final
+  payment to cover larger sources up to 2^12000. For farther sources use y≥2^11248
+  and y/x<2^450, then the cycle-point count for a tail below 2^−90.
 source_ids:
 - S-b820658b13a354eca4c5a253db56eaf9
 - S-007a6c3624ab5857bd0195192c6eaf20
@@ -14,8 +16,5 @@ limitations:
   use the frozen project inputs.
 premise_claim_ids:
 - C-00fccd5fdb865213961fd291b61ee73b
-- C-d1b111235b795e418dfe3a8f9a23fd85
-- C-22cacb75351a5994b119ef9ffda5b4ab
-- C-af79e601232850b5a6da004841501f44
 claim_ids:
 - C-1dd0f7f3494d53baa8af108ab22add3d
