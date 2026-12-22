@@ -1,0 +1,19 @@
+id: E-09c1f1da0c0659b488b3c8d132133a67
+kind: derivation
+summary: Use the current rank at even physical exits. At odd exits take the next artificial
+  rank and at least half the following one. Reserve the other half when needed by
+  the real switch target. At u=2 use the switch loss.
+source_ids:
+- S-e8c55069e0e9552d9e9d449b4ec64501
+independent: false
+limitations:
+- Mathematical arguments and integer checks under the inherited external convergence
+  floor. No new proof-kernel verification, literature ranking or universal exclusion.
+  Each solver control concerns just its encoded premises. Historical numerical comparisons
+  use the frozen project inputs.
+premise_claim_ids:
+- C-4d53b2036e3950429cfe0bdd7483d2e2
+- C-cdff9b573c75516a9385ba749f0719fa
+- C-778e7a7822605b198271a2aa2fe72958
+claim_ids:
+- C-e85062fd929d5ee9adeb83f37c7268a2
