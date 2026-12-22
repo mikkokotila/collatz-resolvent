@@ -1,0 +1,51 @@
+id: C-ee5cf15f15f65ded98b9112d8a4fb0d6
+statement: With MΔ≥cQ, some (M/B)2^j, 1≤j=O(log Q), B=max_i x_i/G_i, has Ω(Q/log Q)
+  best-gain crossings each way. They persist in this order at a sufficiently small
+  tolerance proportional to 1/log Q and at the state threshold M2^j.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9978f5b60835568998a1ad175722fa95
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites x_i, odd minimum M,
+        Δ=P ln2−Q ln3. G is maximum 3^r/2^h over positive paths with r odd departures
+        in h steps, including the empty path. No width limit. For each integer 0<k<Q
+        and integer l, m(k,l) counts k-letter totals differing from l and s(k) individual
+        mismatches of a_i=v2(3x_i+1) under rotation k. In finite applications V=72057431991
+        and U=114208327604.
+      - Growing distinct least integer cycles. Use the archived logarithm estimate
+        and the stated image bound. No numerical floor. Assume MΔ≥cQ for fixed c>0
+        when counting global crossings. Use neighboring rank shift UQ−VP=gcd(P,Q),
+        0<V<Q/gcd(P,Q).
+    observed: {}
+  outcome:
+    name: Improved growing estimate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With MΔ≥cQ, some (M/B)2^j, 1≤j=O(log Q), B=max_i x_i/G_i, has Ω(Q/log
+        Q) best-gain crossings each way. They persist in this order at a sufficiently
+        small tolerance proportional to 1/log Q and at the state threshold M2^j.
+  provenance:
+    evidence_ids:
+    - E-9978f5b60835568998a1ad175722fa95
+    source_ids:
+    - S-a99f73f246fb599c947469b6ecd2f6d6
+    - S-15fe355352c956469f1537e2109bcd36
+    derivation:
+      kind: calculated
+      method: Improved growing estimate
+      inputs:
+      - Growing distinct least integer cycles. Use the archived logarithm estimate
+        and the stated image bound. No numerical floor. Assume MΔ≥cQ for fixed c>0
+        when counting global crossings. Use neighboring rank shift UQ−VP=gcd(P,Q),
+        0<V<Q/gcd(P,Q).
+edition:
+  submission_id: RUN-ec0baafc254eb7aa929c343e5af48b24
+  number: 1

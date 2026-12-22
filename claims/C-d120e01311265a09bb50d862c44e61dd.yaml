@@ -1,0 +1,50 @@
+id: C-d120e01311265a09bb50d862c44e61dd
+statement: For matched comparisons on the smaller side use D_i+1 as upper numerator
+  in the gap ratio divided by 3F. This increases the two cross.py overheads in units
+  of 10^−14 from 995927323396 and 756750378438 to 995927323580 and 756750378577. The
+  final integer lower bounds agree. For (P,Q)=(1474268398261,930159797213) and convergence
+  below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6850f1fd056e51b48644d0a48ba936ac
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites x_i, odd minimum M,
+        Δ=P ln2−Q ln3. G is maximum 3^r/2^h over positive paths with r odd departures
+        in h steps, including the empty path. No width limit. For each integer 0<k<Q
+        and integer l, m(k,l) counts k-letter totals differing from l and s(k) individual
+        mismatches of a_i=v2(3x_i+1) under rotation k. In finite applications V=72057431991
+        and U=114208327604.
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+    observed: {}
+  outcome:
+    name: Smaller endpoint correction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For matched comparisons on the smaller side use D_i+1 as upper numerator
+        in the gap ratio divided by 3F. This increases the two cross.py overheads
+        in units of 10^−14 from 995927323396 and 756750378438 to 995927323580 and
+        756750378577. The final integer lower bounds agree. For (P,Q)=(1474268398261,930159797213)
+        and convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-6850f1fd056e51b48644d0a48ba936ac
+    source_ids:
+    - S-15fe355352c956469f1537e2109bcd36
+    - S-b16b94f6b949530ea1c1f1a3510394b8
+    - S-efa0c61ea7cb58778ce23d84219079ff
+    derivation:
+      kind: calculated
+      method: Smaller endpoint correction
+      inputs:
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+edition:
+  submission_id: RUN-ec0baafc254eb7aa929c343e5af48b24
+  number: 1
