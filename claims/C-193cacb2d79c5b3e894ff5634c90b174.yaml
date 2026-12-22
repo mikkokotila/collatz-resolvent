@@ -1,0 +1,44 @@
+id: C-193cacb2d79c5b3e894ff5634c90b174
+statement: For a fixed prefix, residual and suffix length the nine 2,048-wide buckets
+  equal the five 4,096-wide buckets less one half bucket, including wraparound. Thus
+  the refined cover cannot increase the scheduled charge at a fixed plan. The check
+  covered 106,496 alignments. Finite controls on the 440 plan, H=96 and J=50. No convergence
+  assumption.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5c054c5037f15a5499ca8f727ebc2150
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+    observed: {}
+  outcome:
+    name: Split arithmetic for nest44
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a fixed prefix, residual and suffix length the nine 2,048-wide buckets
+        equal the five 4,096-wide buckets less one half bucket, including wraparound.
+        Thus the refined cover cannot increase the scheduled charge at a fixed plan.
+        The check covered 106,496 alignments. Finite controls on the 440 plan, H=96
+        and J=50. No convergence assumption.
+  provenance:
+    evidence_ids:
+    - E-5c054c5037f15a5499ca8f727ebc2150
+    source_ids:
+    - S-c91b007f70e4546d8eb77a03b515b105
+    - S-83c9088630235e73afe42ce1e2aeb082
+    derivation:
+      kind: calculated
+      method: Split arithmetic for nest44
+      inputs:
+      - Finite controls on the 440 plan, H=96 and J=50. No convergence assumption.
+edition:
+  submission_id: RUN-a27603561d9a823140add220369fef4d
+  number: 1
