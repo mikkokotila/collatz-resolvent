@@ -1,0 +1,42 @@
+id: C-f6395784fd62535e82e7ecb5bc5923b6
+statement: The local list 23,104,52,26,13,20 rejoins T after five steps but 52→26
+  violates the unit predecessor test. This persists at arbitrarily large lifts. Finite
+  paths only, no assertion of global minimality or closure.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c1e9eb1e769d5fed8b39413f191f998c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Finite paths only, no assertion of global minimality or closure.
+    observed: {}
+  outcome:
+    name: Local rejoining can fail
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The local list 23,104,52,26,13,20 rejoins T after five steps but 52→26
+        violates the unit predecessor test. This persists at arbitrarily large lifts.
+        Finite paths only, no assertion of global minimality or closure.
+  provenance:
+    evidence_ids:
+    - E-c1e9eb1e769d5fed8b39413f191f998c
+    source_ids:
+    - S-875f71abd56f59c38435a58d5abc6acd
+    - S-93edd0d4f5b759c79e5a244d9d6fd3a7
+    derivation:
+      kind: calculated
+      method: Local rejoining can fail
+      inputs:
+      - Finite paths only, no assertion of global minimality or closure.
+edition:
+  submission_id: RUN-61a795c2f69edadc39c9b096a13c6a21
+  number: 1
