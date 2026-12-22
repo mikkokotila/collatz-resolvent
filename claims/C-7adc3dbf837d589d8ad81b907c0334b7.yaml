@@ -1,0 +1,76 @@
+id: C-7adc3dbf837d589d8ad81b907c0334b7
+statement: At a transient binary vertex at most (k_p+k_q)ceil(W/13) adjacent first
+  meetings occur in a block of W ages, using its two parent trees. Nontrivial positive
+  ordinary shortcut cycles, least lap, arbitrary width. No numerical verification
+  floor needed. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the
+  excess odd departures before first cycle entry over the parallel cycle segment.
+  Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2
+  and E is Q less the number of odd minima. A switch has adjacent meeting age m_i>1,
+  the least positive age at which the true orbit from q_i meets that from q_(i+1)
+  started one date later. K_h counts switches with m_i>h. V is the transient set of
+  all paths from these minima to the cycle. Adjoin the physical lap and let k count
+  vertices with two parents, equivalently transient leaves.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-220c6afbe3b656fa8b9ddf2912e7ca79
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Nontrivial positive ordinary shortcut cycles, least lap, arbitrary width.
+        No numerical verification floor needed. Use synchronized zero-shift unit minima
+        q_i of 3^d(p)p with d the excess odd departures before first cycle entry over
+        the parallel cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle
+        parity v_i. J counts switches u≥2 and E is Q less the number of odd minima.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+    observed: {}
+  outcome:
+    name: Transient junction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At a transient binary vertex at most (k_p+k_q)ceil(W/13) adjacent first
+        meetings occur in a block of W ages, using its two parent trees. Nontrivial
+        positive ordinary shortcut cycles, least lap, arbitrary width. No numerical
+        verification floor needed. Use synchronized zero-shift unit minima q_i of
+        3^d(p)p with d the excess odd departures before first cycle entry over the
+        parallel cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity
+        v_i. J counts switches u≥2 and E is Q less the number of odd minima. A switch
+        has adjacent meeting age m_i>1, the least positive age at which the true orbit
+        from q_i meets that from q_(i+1) started one date later. K_h counts switches
+        with m_i>h. V is the transient set of all paths from these minima to the cycle.
+        Adjoin the physical lap and let k count vertices with two parents, equivalently
+        transient leaves.
+  provenance:
+    evidence_ids:
+    - E-220c6afbe3b656fa8b9ddf2912e7ca79
+    source_ids:
+    - S-2a4c04280408599da9f378fc469ad96e
+    derivation:
+      kind: calculated
+      method: Transient junction
+      inputs:
+      - Nontrivial positive ordinary shortcut cycles, least lap, arbitrary width.
+        No numerical verification floor needed. Use synchronized zero-shift unit minima
+        q_i of 3^d(p)p with d the excess odd departures before first cycle entry over
+        the parallel cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle
+        parity v_i. J counts switches u≥2 and E is Q less the number of odd minima.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+edition:
+  submission_id: RUN-f070779567fe80e4297eb6d74d928e53
+  number: 1

@@ -1,0 +1,79 @@
+id: C-3e8abd4ec3045c2c92cf19354f797c15
+statement: For 7≤h≤12 cap each j-odd running reciprocal sum additionally at .535j
+  plus 5.4,6.15,7.8,10 on consecutive ranges ending at 51,61,68,86. Maximize the joint
+  cost through the last break, allowing a negative exponent and zero preceding steps.
+  Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+  odd departures before first cycle entry over the parallel cycle segment. Let r_i=−d(q_i),
+  u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2 and E is Q less
+  the number of odd minima. A switch has adjacent meeting age m_i>1, the least positive
+  age at which the true orbit from q_i meets that from q_(i+1) started one date later.
+  K_h counts switches with m_i>h. V is the transient set of all paths from these minima
+  to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+  equivalently transient leaves.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-691123c3757057d38c6d4923b567c3c8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2
+        and E is Q less the number of odd minima. A switch has adjacent meeting age
+        m_i>1, the least positive age at which the true orbit from q_i meets that
+        from q_(i+1) started one date later. K_h counts switches with m_i>h. V is
+        the transient set of all paths from these minima to the cycle. Adjoin the
+        physical lap and let k count vertices with two parents, equivalently transient
+        leaves.
+    observed: {}
+  outcome:
+    name: Finite segment cost
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 7≤h≤12 cap each j-odd running reciprocal sum additionally at .535j
+        plus 5.4,6.15,7.8,10 on consecutive ranges ending at 51,61,68,86. Maximize
+        the joint cost through the last break, allowing a negative exponent and zero
+        preceding steps. Assume convergence below F=2075×2^60. Nontrivial positive
+        cycles, with arbitrary width. Use synchronized zero-shift unit minima q_i
+        of 3^d(p)p with d the excess odd departures before first cycle entry over
+        the parallel cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle
+        parity v_i. J counts switches u≥2 and E is Q less the number of odd minima.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+  provenance:
+    evidence_ids:
+    - E-691123c3757057d38c6d4923b567c3c8
+    source_ids:
+    - S-d6dc05d951c958cc8175804606c664aa
+    - S-ef703a13b7fa595692b2f83f293e911d
+    derivation:
+      kind: calculated
+      method: Finite segment cost
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2
+        and E is Q less the number of odd minima. A switch has adjacent meeting age
+        m_i>1, the least positive age at which the true orbit from q_i meets that
+        from q_(i+1) started one date later. K_h counts switches with m_i>h. V is
+        the transient set of all paths from these minima to the cycle. Adjoin the
+        physical lap and let k count vertices with two parents, equivalently transient
+        leaves.
+edition:
+  submission_id: RUN-f070779567fe80e4297eb6d74d928e53
+  number: 1
