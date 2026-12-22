@@ -1,0 +1,45 @@
+id: C-08b33accd7f953f383afe5c15b99363f
+statement: An interval with 42 disjoint translates forces 79466184 odd inputs ≥4.49M
+  and no positive bound at 4.5M. Assume convergence below F=2075×2^60. Nontrivial
+  positive cycles, with arbitrary width. The conditional target has Q=930159797213,
+  P=1474268398261.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6c4805d3ef5358cb9f33be790d1b93cd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. The conditional target has Q=930159797213, P=1474268398261.
+    observed: {}
+  outcome:
+    name: Disjoint rank test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An interval with 42 disjoint translates forces 79466184 odd inputs ≥4.49M
+        and no positive bound at 4.5M. Assume convergence below F=2075×2^60. Nontrivial
+        positive cycles, with arbitrary width. The conditional target has Q=930159797213,
+        P=1474268398261.
+  provenance:
+    evidence_ids:
+    - E-6c4805d3ef5358cb9f33be790d1b93cd
+    source_ids:
+    - S-4c77492f1cb156e7b626683cfe675f5b
+    derivation:
+      kind: calculated
+      method: Disjoint rank test
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. The conditional target has Q=930159797213, P=1474268398261.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

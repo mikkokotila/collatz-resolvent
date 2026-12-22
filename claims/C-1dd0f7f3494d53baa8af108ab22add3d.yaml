@@ -1,0 +1,46 @@
+id: C-1dd0f7f3494d53baa8af108ab22add3d
+statement: With finite horizon 752, h=18 and no infinite phase minimum, the two aggregate
+  gap bounds rounded upward at 18 decimals are 0.013879094557921398 and 0.013879027013912503.
+  Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d12721f69b5d57818d0f3483b07bf4ab
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Separate distant-tail check
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With finite horizon 752, h=18 and no infinite phase minimum, the two aggregate
+        gap bounds rounded upward at 18 decimals are 0.013879094557921398 and 0.013879027013912503.
+        Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+  provenance:
+    evidence_ids:
+    - E-d12721f69b5d57818d0f3483b07bf4ab
+    source_ids:
+    - S-b820658b13a354eca4c5a253db56eaf9
+    - S-007a6c3624ab5857bd0195192c6eaf20
+    derivation:
+      kind: calculated
+      method: Separate distant-tail check
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

@@ -1,0 +1,44 @@
+id: C-34c61a24e80e563cbe4370de0ae271b2
+statement: At h=18 the two phase-based upper roundings for ΣΔ are 0.013876946797475259
+  and 0.013876943421836606. Assume convergence below F=2075×2^60. Nontrivial positive
+  cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-06432adb1a30571d94907743fd29d82a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Synchronized eighteen-step bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At h=18 the two phase-based upper roundings for ΣΔ are 0.013876946797475259
+        and 0.013876943421836606. Assume convergence below F=2075×2^60. Nontrivial
+        positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-06432adb1a30571d94907743fd29d82a
+    source_ids:
+    - S-b820658b13a354eca4c5a253db56eaf9
+    - S-007a6c3624ab5857bd0195192c6eaf20
+    derivation:
+      kind: calculated
+      method: Synchronized eighteen-step bound
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

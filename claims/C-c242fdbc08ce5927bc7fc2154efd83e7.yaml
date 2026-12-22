@@ -1,0 +1,46 @@
+id: C-c242fdbc08ce5927bc7fc2154efd83e7
+statement: At date h each positive interval has density 3^(−s_h) in V. Thereafter
+  V follows equal-weight branches V/2 or 3(V+1)/2 above residue barriers. Upward rounding
+  preserves an upper estimate. Assume convergence below F=2075×2^60. Nontrivial positive
+  cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-31a25d3317255932ad98fa142ce75324
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Layer recurrence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At date h each positive interval has density 3^(−s_h) in V. Thereafter
+        V follows equal-weight branches V/2 or 3(V+1)/2 above residue barriers. Upward
+        rounding preserves an upper estimate. Assume convergence below F=2075×2^60.
+        Nontrivial positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-31a25d3317255932ad98fa142ce75324
+    source_ids:
+    - S-b820658b13a354eca4c5a253db56eaf9
+    - S-007a6c3624ab5857bd0195192c6eaf20
+    derivation:
+      kind: calculated
+      method: Layer recurrence
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

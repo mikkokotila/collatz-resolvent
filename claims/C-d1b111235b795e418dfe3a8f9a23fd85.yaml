@@ -1,0 +1,46 @@
+id: C-d1b111235b795e418dfe3a8f9a23fd85
+statement: At h=18 there are 14163 surviving intervals with mean cap 8071429579/34828517376.
+  All sorted interval lists match between implementations at h=1 through 18. Empty
+  rivals alone leave 18276 at h=18. Assume convergence below F=2075×2^60. Nontrivial
+  positive cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2a54e34f116956f3ade44e9922871a3b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Eighteen steps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At h=18 there are 14163 surviving intervals with mean cap 8071429579/34828517376.
+        All sorted interval lists match between implementations at h=1 through 18.
+        Empty rivals alone leave 18276 at h=18. Assume convergence below F=2075×2^60.
+        Nontrivial positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-2a54e34f116956f3ade44e9922871a3b
+    source_ids:
+    - S-b820658b13a354eca4c5a253db56eaf9
+    - S-007a6c3624ab5857bd0195192c6eaf20
+    derivation:
+      kind: calculated
+      method: Eighteen steps
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

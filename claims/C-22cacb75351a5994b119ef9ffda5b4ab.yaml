@@ -1,0 +1,44 @@
+id: C-22cacb75351a5994b119ef9ffda5b4ab
+statement: Using b=13 on 2 and 8 modulo 9 and 23/3 otherwise, transport D from b by
+  D/2 or 3(D+1)/2. A path into z weighs 3 ln((3z−b(z))/(3z−D)). Assume convergence
+  below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0c9be32638405179ae08c4f46e2f760f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Competing logarithmic entries
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Using b=13 on 2 and 8 modulo 9 and 23/3 otherwise, transport D from b
+        by D/2 or 3(D+1)/2. A path into z weighs 3 ln((3z−b(z))/(3z−D)). Assume convergence
+        below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-0c9be32638405179ae08c4f46e2f760f
+    source_ids:
+    - S-b820658b13a354eca4c5a253db56eaf9
+    - S-007a6c3624ab5857bd0195192c6eaf20
+    derivation:
+      kind: calculated
+      method: Competing logarithmic entries
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1
