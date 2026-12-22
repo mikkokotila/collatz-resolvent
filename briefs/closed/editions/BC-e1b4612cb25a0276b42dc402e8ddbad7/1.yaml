@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-e1b4612cb25a0276b42dc402e8ddbad7
 submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
 input_method: source_material
-submission_sha256: cdb87e8717efc2689e343e02fe5ad067a490685817a0cf40aafbca9a2454a394
-completed_at: '2026-12-22T03:23:41.391684Z'
+submission_sha256: 36aecc54a7103e89688fb1c2daf65c60eb94f6fda7535e0f54c6e4aefa0bd28d
+completed_at: '2026-12-22T03:29:05.199654Z'
 claim_dispositions:
 - candidate_id: c-6c6540e4f918c795e91d4e05848f9559
   disposition: created
@@ -174,6 +174,11 @@ claim_dispositions:
   claim_id: C-17681d96071c5c83a901a15ab81ab66b
   reason: Each inverse arrival of length t and s odds increases by 2^t 3^(33−s)n,
     preserving source classes and the corrected weight.
+- candidate_id: c-nonunits
+  disposition: created
+  claim_id: C-4aa9656749025f96a5c07fc55c0b65e6
+  reason: Extend the inverse odd branch to every endpoint two modulo three, including
+    sources divisible by three. Verify the extra rival by direct iteration.
 - candidate_id: c-jump
   disposition: created
   claim_id: C-a91b797851965061923c7c20474b583e
@@ -783,6 +788,7 @@ created:
   - claims/C-466c89f4ddf35f6d82fb62b8175799c0.yaml
   - claims/C-47394c50d0d45c429afb089137f83fc2.yaml
   - claims/C-475721764c055bb584cbd629fec9cde2.yaml
+  - claims/C-4aa9656749025f96a5c07fc55c0b65e6.yaml
   - claims/C-4eb73ce064d359c882c78c61a13fbc35.yaml
   - claims/C-4f652d4eb852519db5ebb02884f810af.yaml
   - claims/C-4f8b18723e155191ab397471a3c6c11e.yaml
@@ -972,6 +978,7 @@ created:
   - evidence/E-9764d7fddbd056ca8b04482d6d47ea22.yaml
   - evidence/E-a08b570ca4425af584ff54e4fc8597b2.yaml
   - evidence/E-a5785501bfa7580cb62127d071603002.yaml
+  - evidence/E-a651128ea1d5551eb47d315e9c639c66.yaml
   - evidence/E-a9a019c3684d561baa753c2a8e1e0496.yaml
   - evidence/E-a9c390c9baf351fdb6dd059efa255345.yaml
   - evidence/E-aaef45298fa95bb8ab8d8c568472a6a3.yaml
@@ -1167,6 +1174,7 @@ created:
   - graph/R-62eafec96d04532bb1c2f57eed6d7a70.yaml
   - graph/R-6406c41f0a6a5efda24ee47d68c24cf0.yaml
   - graph/R-66f22423631f56229868f5b03cba76cb.yaml
+  - graph/R-670ed6c9d94a51b6ad3857bef29586a1.yaml
   - graph/R-677787b286b15018aa6348ef6824a3bf.yaml
   - graph/R-67c4962e763057eaa8e69d74811aebcc.yaml
   - graph/R-67f2790579fa5ad0a806d038f6ebb804.yaml
@@ -1429,6 +1437,7 @@ touched_files:
 - claims/C-466c89f4ddf35f6d82fb62b8175799c0.yaml
 - claims/C-47394c50d0d45c429afb089137f83fc2.yaml
 - claims/C-475721764c055bb584cbd629fec9cde2.yaml
+- claims/C-4aa9656749025f96a5c07fc55c0b65e6.yaml
 - claims/C-4eb73ce064d359c882c78c61a13fbc35.yaml
 - claims/C-4f652d4eb852519db5ebb02884f810af.yaml
 - claims/C-4f8b18723e155191ab397471a3c6c11e.yaml
@@ -1617,6 +1626,7 @@ touched_files:
 - evidence/E-9764d7fddbd056ca8b04482d6d47ea22.yaml
 - evidence/E-a08b570ca4425af584ff54e4fc8597b2.yaml
 - evidence/E-a5785501bfa7580cb62127d071603002.yaml
+- evidence/E-a651128ea1d5551eb47d315e9c639c66.yaml
 - evidence/E-a9a019c3684d561baa753c2a8e1e0496.yaml
 - evidence/E-a9c390c9baf351fdb6dd059efa255345.yaml
 - evidence/E-aaef45298fa95bb8ab8d8c568472a6a3.yaml
@@ -1793,6 +1803,7 @@ touched_files:
 - graph/R-62eafec96d04532bb1c2f57eed6d7a70.yaml
 - graph/R-6406c41f0a6a5efda24ee47d68c24cf0.yaml
 - graph/R-66f22423631f56229868f5b03cba76cb.yaml
+- graph/R-670ed6c9d94a51b6ad3857bef29586a1.yaml
 - graph/R-677787b286b15018aa6348ef6824a3bf.yaml
 - graph/R-67c4962e763057eaa8e69d74811aebcc.yaml
 - graph/R-67f2790579fa5ad0a806d038f6ebb804.yaml
@@ -2431,6 +2442,11 @@ connection_review:
   reason: H bounds. Smaller-unit test.
   candidate_id: c-near
 - considered_claim_ids:
+  - C-4f652d4eb852519db5ebb02884f810af
+  outcome: linked
+  reason: The unit-only counts and maximum differ.
+  candidate_id: c-nonunits
+- considered_claim_ids:
   - C-475721764c055bb584cbd629fec9cde2
   - C-e5397238840a5f92b10134fbf4946fa8
   - C-bf4b667492405d0aa30f339adb8dfb8f
@@ -2937,17 +2953,17 @@ connection_review:
   candidate_id: c-unique
 follow_up_gaps: []
 counts:
-  created_claims: 145
+  created_claims: 146
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 323
+  created_connectors: 324
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: d5da8e2c17f36a5f91c0c930ab0c77db3f96cc933ef366467c1d2b42437d0a74
-model_decisions_sha256: 2191ed173a4edf6fd6fbbf287b31c8cb9855ac35b95521bc622c1d0b7c02e939
+model_decisions_sha256: f5eaf91d996c7680bc749efac4610ff5b5ce74332cc7da1210ebf313296e0b0b
 admission_decisions:
   claims:
     c-6c6540e4f918c795e91d4e05848f9559:
@@ -3086,6 +3102,10 @@ admission_decisions:
       action: accept
       reason: Each inverse arrival of length t and s odds increases by 2^t 3^(33−s)n,
         preserving source classes and the corrected weight.
+    c-nonunits:
+      action: accept
+      reason: Extend the inverse odd branch to every endpoint two modulo three, including
+        sources divisible by three. Verify the extra rival by direct iteration.
     c-jump:
       action: accept
       reason: Use the even inverse and, at active successors, the smaller odd unit
@@ -3757,6 +3777,11 @@ admission_decisions:
       - c-margin
       outcome: linked
       reason: Tree and weights. The extra hypothesis matters.
+    c-nonunits:
+      considered_claim_ids:
+      - c-local
+      outcome: linked
+      reason: The unit-only counts and maximum differ.
     c-jump:
       considered_claim_ids:
       - C-0a888bc182505614b93eb534803c12d1
