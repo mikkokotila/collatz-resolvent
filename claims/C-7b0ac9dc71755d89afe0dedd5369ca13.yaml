@@ -1,7 +1,8 @@
 id: C-7b0ac9dc71755d89afe0dedd5369ca13
-statement: The earlier fully folded rational control at this pair has minimum above
-  1.519F and all allowed arrival prices above 2430·2^60, so it cannot realize the
-  specified short contacts.
+statement: The earlier zero-label rational cycle at Q=930159797213 and P=1474268398261
+  has minimum above 1.519F and all arrival prices above 2430·2^60 for up to 150 million
+  odd steps before contact with arbitrary cycle continuation, so it cannot realize
+  the specified short contacts.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
@@ -11,11 +12,11 @@ envelope:
   scope:
     asserted:
       conditions:
-      - Positive odd rational comparison with denominators coprime to six. F=2075
-        times 2^60 is the scale. P=1474268398261, Q=930159797213. At most 1500000
-        odd departures before first contact, then arbitrary cycle steps. No claim
-        for unrestricted depth or integer realization.
-      - Comparison at the fixed pair, x_i the odd cycle states of the four-label construction.
+      - Older zero-label positive rational cycle at (1474268398261,930159797213),
+        F=2075 times 2^60. No integer realization claim.
+      - Earlier zero-label folded rational cycle at the fixed pair. Its allowed inverse
+        paths use at most 150 million odd steps before cycle entry, followed by arbitrary
+        cycle steps.
     observed: {}
   outcome:
     name: Earlier control misses the contacts
@@ -23,9 +24,10 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: The earlier fully folded rational control at this pair has minimum above
-        1.519F and all allowed arrival prices above 2430·2^60, so it cannot realize
-        the specified short contacts.
+      text: The earlier zero-label rational cycle at Q=930159797213 and P=1474268398261
+        has minimum above 1.519F and all arrival prices above 2430·2^60 for up to
+        150 million odd steps before contact with arbitrary cycle continuation, so
+        it cannot realize the specified short contacts.
   provenance:
     evidence_ids:
     - E-bfdf2ca81c395883b83b36e9b44a77bf
@@ -35,7 +37,9 @@ envelope:
       kind: calculated
       method: Earlier control misses the contacts
       inputs:
-      - Comparison at the fixed pair, x_i the odd cycle states of the four-label construction.
+      - Earlier zero-label folded rational cycle at the fixed pair. Its allowed inverse
+        paths use at most 150 million odd steps before cycle entry, followed by arbitrary
+        cycle steps.
 edition:
   submission_id: RUN-4bb0513b295bafb7b509f9655e4a9b59
   number: 1

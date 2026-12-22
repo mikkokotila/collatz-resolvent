@@ -2034,7 +2034,7 @@
     },
     {
       "id": "c-tail",
-      "statement": "On either clock of length n at most Dm sites admit a qualifying arrival with age below m on that clock. For n=aD+b with 0≤b<D the sum of minimum ages is at least Da(a−1)/2+ab.",
+      "statement": "On either clock of length n for any integer m≥0 at most Dm sites admit a qualifying arrival with age below m on that clock. For n=aD+b with 0≤b<D the sum of minimum ages is at least Da(a−1)/2+ab.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2057,7 +2057,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "On either clock of length n at most Dm sites admit a qualifying arrival with age below m on that clock. For n=aD+b with 0≤b<D the sum of minimum ages is at least Da(a−1)/2+ab."
+            "text": "On either clock of length n for any integer m≥0 at most Dm sites admit a qualifying arrival with age below m on that clock. For n=aD+b with 0≤b<D the sum of minimum ages is at least Da(a−1)/2+ab."
           }
         },
         "provenance": {
@@ -3407,7 +3407,7 @@
     },
     {
       "id": "c-diam",
-      "statement": "All qualifying first contacts of at most H odd departures, including all ties, start in at most vP−uQ integer intervals of diameter at most (1+ε)H/3 each.",
+      "statement": "For coprime positive u,v with 0≤ε<α=v ln3−u ln2 and v(ε+α)<ln2, integer 0≤H<v, all qualifying first contacts of at most H odd departures, including all ties, start in at most vP−uQ integer intervals of diameter at most (1+ε)H/3 each.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3418,7 +3418,7 @@
           "asserted": {
             "conditions": [
               "Nontrivial positive integer shortcut cycles, T halves evens and takes odds to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is maximum 3^k/2^h over positive paths with k odd departures in h steps, including the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013 unless varied. D=vP−uQ. Short trial contacts may be empty.",
-              "Adjacent log lower error α=v ln3−u ln2>ε, u and v coprime, v(ε+α)<ln2 and odd threshold H<v."
+              "Coprime positive u,v with α=v ln3−u ln2, 0≤ε<α, v(ε+α)<ln2 and integer odd threshold 0≤H<v."
             ]
           },
           "observed": {}
@@ -3430,7 +3430,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "All qualifying first contacts of at most H odd departures, including all ties, start in at most vP−uQ integer intervals of diameter at most (1+ε)H/3 each."
+            "text": "For coprime positive u,v with 0≤ε<α=v ln3−u ln2 and v(ε+α)<ln2, integer 0≤H<v, all qualifying first contacts of at most H odd departures, including all ties, start in at most vP−uQ integer intervals of diameter at most (1+ε)H/3 each."
           }
         },
         "provenance": {
@@ -3444,7 +3444,7 @@
             "kind": "calculated",
             "method": "Start diameter",
             "inputs": [
-              "Adjacent log lower error α=v ln3−u ln2>ε, u and v coprime, v(ε+α)<ln2 and odd threshold H<v."
+              "Coprime positive u,v with α=v ln3−u ln2, 0≤ε<α, v(ε+α)<ln2 and integer odd threshold 0≤H<v."
             ]
           }
         }
@@ -3767,7 +3767,7 @@
     },
     {
       "id": "c-old",
-      "statement": "The earlier fully folded rational control at this pair has minimum above 1.519F and all allowed arrival prices above 2430·2^60, so it cannot realize the specified short contacts.",
+      "statement": "The earlier zero-label rational cycle at Q=930159797213 and P=1474268398261 has minimum above 1.519F and all arrival prices above 2430·2^60 for up to 150 million odd steps before contact with arbitrary cycle continuation, so it cannot realize the specified short contacts.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3777,8 +3777,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Positive odd rational comparison with denominators coprime to six. F=2075 times 2^60 is the scale. P=1474268398261, Q=930159797213. At most 1500000 odd departures before first contact, then arbitrary cycle steps. No claim for unrestricted depth or integer realization.",
-              "Comparison at the fixed pair, x_i the odd cycle states of the four-label construction."
+              "Older zero-label positive rational cycle at (1474268398261,930159797213), F=2075 times 2^60. No integer realization claim.",
+              "Earlier zero-label folded rational cycle at the fixed pair. Its allowed inverse paths use at most 150 million odd steps before cycle entry, followed by arbitrary cycle steps."
             ]
           },
           "observed": {}
@@ -3790,7 +3790,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The earlier fully folded rational control at this pair has minimum above 1.519F and all allowed arrival prices above 2430·2^60, so it cannot realize the specified short contacts."
+            "text": "The earlier zero-label rational cycle at Q=930159797213 and P=1474268398261 has minimum above 1.519F and all arrival prices above 2430·2^60 for up to 150 million odd steps before contact with arbitrary cycle continuation, so it cannot realize the specified short contacts."
           }
         },
         "provenance": {
@@ -3804,7 +3804,7 @@
             "kind": "calculated",
             "method": "Earlier control misses the contacts",
             "inputs": [
-              "Comparison at the fixed pair, x_i the odd cycle states of the four-label construction."
+              "Earlier zero-label folded rational cycle at the fixed pair. Its allowed inverse paths use at most 150 million odd steps before cycle entry, followed by arbitrary cycle steps."
             ]
           }
         }
@@ -4718,7 +4718,7 @@
     },
     {
       "id": "c-joint0",
-      "statement": "One interval of at least 68764022656 consecutive odd sites requiring ≥3293409335 odd steps at tolerance 4.61×10^−12 throughout has ≥29201072 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>1047426252, and ≥61618665 V-window exceptions to U starting inside. For general totals the lower bound is 30750362 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
+      "statement": "One interval of at least 68764022656 consecutive odd sites requiring ≥3293409335 odd steps at tolerance 4.61×10^−12 throughout has ≥29201072 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>1047426252, and ≥61618665 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 30750362 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4729,7 +4729,7 @@
           "asserted": {
             "conditions": [
               "Nontrivial positive integer shortcut cycles, T halves evens and takes odds to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is maximum 3^k/2^h over positive paths with k odd departures in h steps, including the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013 unless varied. D=vP−uQ. Short trial contacts may be empty.",
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           },
           "observed": {}
@@ -4741,7 +4741,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "One interval of at least 68764022656 consecutive odd sites requiring ≥3293409335 odd steps at tolerance 4.61×10^−12 throughout has ≥29201072 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>1047426252, and ≥61618665 V-window exceptions to U starting inside. For general totals the lower bound is 30750362 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
+            "text": "One interval of at least 68764022656 consecutive odd sites requiring ≥3293409335 odd steps at tolerance 4.61×10^−12 throughout has ≥29201072 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>1047426252, and ≥61618665 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 30750362 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -4757,7 +4757,7 @@
             "kind": "calculated",
             "method": "Joint integer restriction 1",
             "inputs": [
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           }
         }
@@ -4765,7 +4765,7 @@
     },
     {
       "id": "c-joint1",
-      "statement": "One interval of at least 65470613321 consecutive odd sites requiring ≥6586818670 odd steps at tolerance 4.61×10^−12 throughout has ≥14178088 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>508560128, and ≥29917902 V-window exceptions to U starting inside. For general totals the lower bound is 14930318 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
+      "statement": "One interval of at least 65470613321 consecutive odd sites requiring ≥6586818670 odd steps at tolerance 4.61×10^−12 throughout has ≥14178088 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>508560128, and ≥29917902 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 14930318 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4776,7 +4776,7 @@
           "asserted": {
             "conditions": [
               "Nontrivial positive integer shortcut cycles, T halves evens and takes odds to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is maximum 3^k/2^h over positive paths with k odd departures in h steps, including the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013 unless varied. D=vP−uQ. Short trial contacts may be empty.",
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           },
           "observed": {}
@@ -4788,7 +4788,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "One interval of at least 65470613321 consecutive odd sites requiring ≥6586818670 odd steps at tolerance 4.61×10^−12 throughout has ≥14178088 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>508560128, and ≥29917902 V-window exceptions to U starting inside. For general totals the lower bound is 14930318 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
+            "text": "One interval of at least 65470613321 consecutive odd sites requiring ≥6586818670 odd steps at tolerance 4.61×10^−12 throughout has ≥14178088 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>508560128, and ≥29917902 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 14930318 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -4804,7 +4804,7 @@
             "kind": "calculated",
             "method": "Joint integer restriction 2",
             "inputs": [
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           }
         }
@@ -4812,7 +4812,7 @@
     },
     {
       "id": "c-joint2",
-      "statement": "One interval of at least 63057431991 consecutive odd sites requiring ≥9000000000 odd steps at tolerance 4.61×10^−12 throughout has ≥3170289 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>113716507, and ≥6689787 V-window exceptions to U starting inside. For general totals the lower bound is 3338491 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
+      "statement": "One interval of at least 63057431991 consecutive odd sites requiring ≥9000000000 odd steps at tolerance 4.61×10^−12 throughout has ≥3170289 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>113716507, and ≥6689787 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 3338491 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4823,7 +4823,7 @@
           "asserted": {
             "conditions": [
               "Nontrivial positive integer shortcut cycles, T halves evens and takes odds to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is maximum 3^k/2^h over positive paths with k odd departures in h steps, including the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013 unless varied. D=vP−uQ. Short trial contacts may be empty.",
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           },
           "observed": {}
@@ -4835,7 +4835,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "One interval of at least 63057431991 consecutive odd sites requiring ≥9000000000 odd steps at tolerance 4.61×10^−12 throughout has ≥3170289 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>113716507, and ≥6689787 V-window exceptions to U starting inside. For general totals the lower bound is 3338491 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
+            "text": "One interval of at least 63057431991 consecutive odd sites requiring ≥9000000000 odd steps at tolerance 4.61×10^−12 throughout has ≥3170289 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>113716507, and ≥6689787 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 3338491 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -4851,7 +4851,7 @@
             "kind": "calculated",
             "method": "Joint integer restriction 3",
             "inputs": [
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           }
         }
@@ -4859,7 +4859,7 @@
     },
     {
       "id": "c-joint3",
-      "statement": "One interval of at least 62457431991 consecutive odd sites requiring ≥9600000000 odd steps at tolerance 4.61×10^−12 throughout has ≥433372 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>15544782, and ≥914478 V-window exceptions to U starting inside. For general totals the lower bound is 456364 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
+      "statement": "One interval of at least 62457431991 consecutive odd sites requiring ≥9600000000 odd steps at tolerance 4.61×10^−12 throughout has ≥433372 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>15544782, and ≥914478 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 456364 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4870,7 +4870,7 @@
           "asserted": {
             "conditions": [
               "Nontrivial positive integer shortcut cycles, T halves evens and takes odds to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is maximum 3^k/2^h over positive paths with k odd departures in h steps, including the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013 unless varied. D=vP−uQ. Short trial contacts may be empty.",
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           },
           "observed": {}
@@ -4882,7 +4882,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "One interval of at least 62457431991 consecutive odd sites requiring ≥9600000000 odd steps at tolerance 4.61×10^−12 throughout has ≥433372 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>15544782, and ≥914478 V-window exceptions to U starting inside. For general totals the lower bound is 456364 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
+            "text": "One interval of at least 62457431991 consecutive odd sites requiring ≥9600000000 odd steps at tolerance 4.61×10^−12 throughout has ≥433372 short losing contacts at price 2430·2^60 with loss >1.00025, reciprocal sum Σ F/x>15544782, and ≥914478 V-window exceptions to U starting inside. For 0<k<Q and any integer target l the lower bound is 456364 starting inside if l ln2≥k ln3, ending inside otherwise. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -4898,7 +4898,7 @@
             "kind": "calculated",
             "method": "Joint integer restriction 4",
             "inputs": [
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths. For the arbitrary window total comparison use an integer length 0<k<Q and an integer target l."
             ]
           }
         }
