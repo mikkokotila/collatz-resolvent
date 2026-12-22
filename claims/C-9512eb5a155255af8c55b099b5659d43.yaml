@@ -1,0 +1,48 @@
+id: C-9512eb5a155255af8c55b099b5659d43
+statement: If each smaller track has an input below 2^128 then it pays the extra divisions
+  at both nonreversing terminals. The reversing discrepancy exceeds .6956L, K>.0962L
+  and H>.0319L. Conditional on s(L)=6 at Q=2L=137528045312j, P=217976794617j, 1≤j≤7
+  and convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-bd96a7f901a25aa6b5600b7e4a85cb3b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz dynamics 2^a_i z_(i+1)=3z_i+1. For a cycle use
+        nontrivial least odd period Q, shortcut period P=sum a_i, Δ=P ln2−Q ln3, M=min
+        z_i, g=log₂3−1, α=1+g. s(k) counts unequal individual letters a_i and a_(i+k)
+        in a full lap. No width restriction. In local claims X<Y denote distinct odd
+        states. In the separate many-copy cost argument X denotes 3FΔ as specified
+        there.
+      - Conditional on s(L)=6 at Q=2L=137528045312j, P=217976794617j, 1≤j≤7 and convergence
+        below F=2075 times 2^60, all widths.
+    observed: {}
+  outcome:
+    name: All three blocks reach low
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If each smaller track has an input below 2^128 then it pays the extra
+        divisions at both nonreversing terminals. The reversing discrepancy exceeds
+        .6956L, K>.0962L and H>.0319L. Conditional on s(L)=6 at Q=2L=137528045312j,
+        P=217976794617j, 1≤j≤7 and convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-bd96a7f901a25aa6b5600b7e4a85cb3b
+    source_ids:
+    - S-b169c70ddce55b2aaa76cdf62568d3b4
+    - S-f3fab881c6a45041b4a3b4b7fb1f343d
+    derivation:
+      kind: calculated
+      method: All three blocks reach low
+      inputs:
+      - Conditional on s(L)=6 at Q=2L=137528045312j, P=217976794617j, 1≤j≤7 and convergence
+        below F=2075 times 2^60, all widths.
+edition:
+  submission_id: RUN-3d0224da481847c686a461d1a7465a21
+  number: 1

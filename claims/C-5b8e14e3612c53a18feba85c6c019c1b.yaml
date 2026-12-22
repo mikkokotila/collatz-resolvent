@@ -1,0 +1,45 @@
+id: C-5b8e14e3612c53a18feba85c6c019c1b
+statement: If two odd trajectories agree in n−1 incoming letters and differ at the
+  terminal one, producing X<Y with incoming count for X minus that for Y equal to
+  D, then Y≡2^D X modulo 3^n and Y≠2^D X. In fact v₃(Y−2^D X)=n+v₃(Y₋−X₋) for the
+  corresponding earlier inputs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3d526b6589755ace88115e2f93104729
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz dynamics 2^a_i z_(i+1)=3z_i+1. For a cycle use
+        nontrivial least odd period Q, shortcut period P=sum a_i, Δ=P ln2−Q ln3, M=min
+        z_i, g=log₂3−1, α=1+g. s(k) counts unequal individual letters a_i and a_(i+k)
+        in a full lap. No width restriction. In local claims X<Y denote distinct odd
+        states. In the separate many-copy cost argument X denotes 3FΔ as specified
+        there.
+      - Only the stated local hypotheses. No verification floor or bound on period.
+    observed: {}
+  outcome:
+    name: Input from a shared block
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If two odd trajectories agree in n−1 incoming letters and differ at the
+        terminal one, producing X<Y with incoming count for X minus that for Y equal
+        to D, then Y≡2^D X modulo 3^n and Y≠2^D X. In fact v₃(Y−2^D X)=n+v₃(Y₋−X₋)
+        for the corresponding earlier inputs.
+  provenance:
+    evidence_ids:
+    - E-3d526b6589755ace88115e2f93104729
+    source_ids:
+    - S-f3fab881c6a45041b4a3b4b7fb1f343d
+    derivation:
+      kind: calculated
+      method: Input from a shared block
+      inputs:
+      - Only the stated local hypotheses. No verification floor or bound on period.
+edition:
+  submission_id: RUN-3d0224da481847c686a461d1a7465a21
+  number: 1

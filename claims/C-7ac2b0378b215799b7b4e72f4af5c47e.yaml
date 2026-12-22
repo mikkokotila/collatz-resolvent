@@ -1,0 +1,47 @@
+id: C-7ac2b0378b215799b7b4e72f4af5c47e
+statement: In an unmarked run of t common dates with total excess E followed by one
+  mark, the smallest copy costs at most σE/g+B+3 in reciprocal mass including the
+  marked input.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-175626fdb1e154a282011348f5880efc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz dynamics 2^a_i z_(i+1)=3z_i+1. For a cycle use
+        nontrivial least odd period Q, shortcut period P=sum a_i, Δ=P ln2−Q ln3, M=min
+        z_i, g=log₂3−1, α=1+g. s(k) counts unequal individual letters a_i and a_(i+k)
+        in a full lap. No width restriction. In local claims X<Y denote distinct odd
+        states. In the separate many-copy cost argument X denotes 3FΔ as specified
+        there.
+      - Any nontrivial positive integer cycle. Choose 1≤F≤M, X=3FΔ, and let the interval
+        estimate be ΣF/z_i≤σn+B with 0<σ≤1, B≥0. For one track also assume X<σQ. e_i=a_i−1.
+        Use r distinct translates including zero.
+    observed: {}
+  outcome:
+    name: Cost of the smallest copy
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In an unmarked run of t common dates with total excess E followed by one
+        mark, the smallest copy costs at most σE/g+B+3 in reciprocal mass including
+        the marked input.
+  provenance:
+    evidence_ids:
+    - E-175626fdb1e154a282011348f5880efc
+    source_ids:
+    - S-37c7535447795a27b739b0bab82c59ff
+    derivation:
+      kind: calculated
+      method: Cost of the smallest copy
+      inputs:
+      - Any nontrivial positive integer cycle. Choose 1≤F≤M, X=3FΔ, and let the interval
+        estimate be ΣF/z_i≤σn+B with 0<σ≤1, B≥0. For one track also assume X<σQ. e_i=a_i−1.
+        Use r distinct translates including zero.
+edition:
+  submission_id: RUN-3d0224da481847c686a461d1a7465a21
+  number: 1

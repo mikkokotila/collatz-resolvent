@@ -1,0 +1,44 @@
+id: C-4451992bfcd5535f8389e97a6c434e98
+statement: At every integer proxy scale from 1024 through 4096 all 219 original boxes
+  fail the integer test. The 188 enclosing scale intervals use 41172 tests, 25378
+  zero, 15793 sign and one power.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4bea3db591325739a2793d2708de429e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz dynamics 2^a_i z_(i+1)=3z_i+1. For a cycle use
+        nontrivial least odd period Q, shortcut period P=sum a_i, Δ=P ln2−Q ln3, M=min
+        z_i, g=log₂3−1, α=1+g. s(k) counts unequal individual letters a_i and a_(i+k)
+        in a full lap. No width restriction. In local claims X<Y denote distinct odd
+        states. In the separate many-copy cost argument X denotes 3FΔ as specified
+        there.
+      - Only the stated local hypotheses. No verification floor or bound on period.
+    observed: {}
+  outcome:
+    name: Profile proxy intervals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At every integer proxy scale from 1024 through 4096 all 219 original boxes
+        fail the integer test. The 188 enclosing scale intervals use 41172 tests,
+        25378 zero, 15793 sign and one power.
+  provenance:
+    evidence_ids:
+    - E-4bea3db591325739a2793d2708de429e
+    source_ids:
+    - S-a7e0afea8f415c0dafe8d70d55d1dfac
+    - S-0df6992535c5578a9dc2735e53677087
+    derivation:
+      kind: calculated
+      method: Profile proxy intervals
+      inputs:
+      - Only the stated local hypotheses. No verification floor or bound on period.
+edition:
+  submission_id: RUN-3d0224da481847c686a461d1a7465a21
+  number: 1
