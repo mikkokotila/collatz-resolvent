@@ -1,0 +1,49 @@
+id: C-8d88b3aaa5f85d48b2fe59858c137944
+statement: For a shortest path segment of minimum duration among its defeated subpaths,
+  the rival has an excess s≥2 of odd inputs, and the two starts satisfy x=3^s u+d
+  with rival u odd, d a unit and 0<d<3^(s−1). Genuine positive unit paths. An incoming
+  path is shortest when no even arrival is at 2 or 8 mod 9. A defeat means a strictly
+  higher constant C in the common-endpoint affine identity.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-690e8028f6df58f1a8217d6cfde12802
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Genuine positive unit paths. An incoming path is shortest when no even arrival
+        is at 2 or 8 mod 9. A defeat means a strictly higher constant C in the common-endpoint
+        affine identity.
+    observed: {}
+  outcome:
+    name: Minimal local defeat
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a shortest path segment of minimum duration among its defeated subpaths,
+        the rival has an excess s≥2 of odd inputs, and the two starts satisfy x=3^s
+        u+d with rival u odd, d a unit and 0<d<3^(s−1). Genuine positive unit paths.
+        An incoming path is shortest when no even arrival is at 2 or 8 mod 9. A defeat
+        means a strictly higher constant C in the common-endpoint affine identity.
+  provenance:
+    evidence_ids:
+    - E-690e8028f6df58f1a8217d6cfde12802
+    source_ids:
+    - S-0b2cbb9323135f52bd9f1139d876632a
+    derivation:
+      kind: calculated
+      method: Minimal local defeat
+      inputs:
+      - Genuine positive unit paths. An incoming path is shortest when no even arrival
+        is at 2 or 8 mod 9. A defeat means a strictly higher constant C in the common-endpoint
+        affine identity.
+edition:
+  submission_id: RUN-3bff276c0d2c4101495a0be89780423a
+  number: 1

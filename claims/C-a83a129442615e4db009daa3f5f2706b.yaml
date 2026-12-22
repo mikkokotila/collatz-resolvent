@@ -1,0 +1,79 @@
+id: C-a83a129442615e4db009daa3f5f2706b
+statement: Use open intervals (a_t,t) with a_t=t−18 at bad markers and t−h otherwise.
+  Keep strict suffix minima of left ends. Trimming to start no earlier than the previous
+  retained marker partitions the union covering all unshared sites with τ<18. Nontrivial
+  positive integer cycles of arbitrary width. No numerical floor used in this argument.
+  Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess odd departures
+  before first cycle entry over the parallel cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i
+  for cycle parity v_i. J counts switches u≥2 and E is Q less the number of odd minima.
+  D counts physical odd links whose length exceeds the shortest unit choice. N counts
+  negative-r odd minima whose preceding odd-minimum link is normal. Sharing means
+  q_i=y_i. m_i is the first h≥1 with T^h q_i=T^(h−1)q_(i+1). τ_i is the first physical
+  entry age from q_i. S_o counts shared odd sites. L counts phases of entry age at
+  least 18.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9f45966a5aab582bb79ea9312b9c6ca4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Nontrivial positive integer cycles of arbitrary width. No numerical floor
+        used in this argument. Use synchronized zero-shift unit minima q_i of 3^d(p)p
+        with d the excess odd departures before first cycle entry over the parallel
+        cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i.
+        J counts switches u≥2 and E is Q less the number of odd minima. D counts physical
+        odd links whose length exceeds the shortest unit choice. N counts negative-r
+        odd minima whose preceding odd-minimum link is normal. Sharing means q_i=y_i.
+        m_i is the first h≥1 with T^h q_i=T^(h−1)q_(i+1). τ_i is the first physical
+        entry age from q_i. S_o counts shared odd sites. L counts phases of entry
+        age at least 18.
+    observed: {}
+  outcome:
+    name: Trimming intervals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use open intervals (a_t,t) with a_t=t−18 at bad markers and t−h otherwise.
+        Keep strict suffix minima of left ends. Trimming to start no earlier than
+        the previous retained marker partitions the union covering all unshared sites
+        with τ<18. Nontrivial positive integer cycles of arbitrary width. No numerical
+        floor used in this argument. Use synchronized zero-shift unit minima q_i of
+        3^d(p)p with d the excess odd departures before first cycle entry over the
+        parallel cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity
+        v_i. J counts switches u≥2 and E is Q less the number of odd minima. D counts
+        physical odd links whose length exceeds the shortest unit choice. N counts
+        negative-r odd minima whose preceding odd-minimum link is normal. Sharing
+        means q_i=y_i. m_i is the first h≥1 with T^h q_i=T^(h−1)q_(i+1). τ_i is the
+        first physical entry age from q_i. S_o counts shared odd sites. L counts phases
+        of entry age at least 18.
+  provenance:
+    evidence_ids:
+    - E-9f45966a5aab582bb79ea9312b9c6ca4
+    source_ids:
+    - S-b36d66207df6562a8e423df69a074531
+    - S-5486fee62c36529481d92f211f39a7be
+    derivation:
+      kind: calculated
+      method: Trimming intervals
+      inputs:
+      - Nontrivial positive integer cycles of arbitrary width. No numerical floor
+        used in this argument. Use synchronized zero-shift unit minima q_i of 3^d(p)p
+        with d the excess odd departures before first cycle entry over the parallel
+        cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i.
+        J counts switches u≥2 and E is Q less the number of odd minima. D counts physical
+        odd links whose length exceeds the shortest unit choice. N counts negative-r
+        odd minima whose preceding odd-minimum link is normal. Sharing means q_i=y_i.
+        m_i is the first h≥1 with T^h q_i=T^(h−1)q_(i+1). τ_i is the first physical
+        entry age from q_i. S_o counts shared odd sites. L counts phases of entry
+        age at least 18.
+edition:
+  submission_id: RUN-3bff276c0d2c4101495a0be89780423a
+  number: 1
