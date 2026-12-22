@@ -1,0 +1,50 @@
+id: C-8821791dd2035d0394820eae4e224662
+statement: Exact arithmetic on pinned dates.json, data.json, survival.json and ledger.json,
+  indexed from date 22. Use N=4096, S=2^46, M=2^60. Group values at depth r use scale
+  N/2^r. Summing the sparse group recurrences reproduces the admitted 955-group fees.
+  Combining with the unchanged survival fees reproduces the exact R54 finite fraction
+  and ceiling 11888199504216298 in units of 10^−18.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d16e6827ec58542db9d3f964b6823f4d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision b32d620e of the positive shortcut Collatz model.
+      - Exact arithmetic on pinned dates.json, data.json, survival.json and ledger.json,
+        indexed from date 22.
+      - Use N=4096, S=2^46, M=2^60. Group values at depth r use scale N/2^r.
+      - This replays a price calculation only. Upstream mass and harmonic estimates
+        are inputs.
+    observed: {}
+  outcome:
+    name: Projected charges on the original lower prices (two-replay)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Exact arithmetic on pinned dates.json, data.json, survival.json and ledger.json,
+        indexed from date 22. Use N=4096, S=2^46, M=2^60. Group values at depth r
+        use scale N/2^r. Summing the sparse group recurrences reproduces the admitted
+        955-group fees. Combining with the unchanged survival fees reproduces the
+        exact R54 finite fraction and ceiling 11888199504216298 in units of 10^−18.
+  provenance:
+    evidence_ids:
+    - E-d16e6827ec58542db9d3f964b6823f4d
+    source_ids:
+    - S-e0b2097ba32355e68551a58a461209ec
+    derivation:
+      kind: calculated
+      method: Projected charges on the original lower prices (two-replay)
+      inputs:
+      - Exact arithmetic on pinned dates.json, data.json, survival.json and ledger.json,
+        indexed from date 22.
+      - Use N=4096, S=2^46, M=2^60. Group values at depth r use scale N/2^r.
+      - This replays a price calculation only. Upstream mass and harmonic estimates
+        are inputs.
+edition:
+  submission_id: RUN-aeef1a9abc7a2ab8d637849e3d4808d6
+  number: 1

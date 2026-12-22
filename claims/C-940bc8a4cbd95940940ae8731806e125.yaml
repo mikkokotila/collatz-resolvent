@@ -1,0 +1,66 @@
+id: C-940bc8a4cbd95940940ae8731806e125
+statement: Problema study 1243 reports the following. The grade counts odd departures.
+  When used, binary Haar means uniform residues modulo all powers of two, λ=log₂3
+  and κ=1−λ/2 in the grid argument. A miss means a positive integer failing to reach
+  one. For D consecutive starts A+i, 0≤i<D and A binary Haar, put k=floor(log₂D).
+  Let S_t count odd inputs before time t and σ(x) be the first t with t−(log₂3)S_t(x)≥k.
+  First contraction here means reaching this k-bit threshold. Let J_D=max σ(A+i) and
+  W_t=max S_t−min S_t across the block. With k=floor(log₂D) the study now reports
+  convergence of J_D/k to 28.8887439648… and W_(64k)/k to 3.6514663747… also in L¹.
+  It includes the proposed count of starts awaiting a first contraction.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-2fdd6cdb3e3a59828808ddc5ba3fc9fc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Paired derivations and companion reports on ordinary positive Collatz. T halves
+        even inputs and maps odd x to (3x+1)/2. Any other sign, domain or sampling
+        is explicitly a comparison.
+      - Study scope — Problema study 1243
+      - The grade counts odd departures. When used, binary Haar means uniform residues
+        modulo all powers of two, λ=log₂3 and κ=1−λ/2 in the grid argument. A miss
+        means a positive integer failing to reach one. For D consecutive starts A+i,
+        0≤i<D and A binary Haar, put k=floor(log₂D). Let S_t count odd inputs before
+        time t and σ(x) be the first t with t−(log₂3)S_t(x)≥k. First contraction here
+        means reaching this k-bit threshold. Let J_D=max σ(A+i) and W_t=max S_t−min
+        S_t across the block.
+    observed: {}
+  outcome:
+    name: Reported range manuscript and stronger convergence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Problema study 1243 reports the following. The grade counts odd departures.
+        When used, binary Haar means uniform residues modulo all powers of two, λ=log₂3
+        and κ=1−λ/2 in the grid argument. A miss means a positive integer failing
+        to reach one. For D consecutive starts A+i, 0≤i<D and A binary Haar, put k=floor(log₂D).
+        Let S_t count odd inputs before time t and σ(x) be the first t with t−(log₂3)S_t(x)≥k.
+        First contraction here means reaching this k-bit threshold. Let J_D=max σ(A+i)
+        and W_t=max S_t−min S_t across the block. With k=floor(log₂D) the study now
+        reports convergence of J_D/k to 28.8887439648… and W_(64k)/k to 3.6514663747…
+        also in L¹. It includes the proposed count of starts awaiting a first contraction.
+  provenance:
+    evidence_ids:
+    - E-2fdd6cdb3e3a59828808ddc5ba3fc9fc
+    source_ids:
+    - S-fa87e2a6640550ba9c44fc7f069090e8
+    derivation:
+      kind: calculated
+      method: Reported range manuscript and stronger convergence
+      inputs:
+      - Study scope — Problema study 1243
+      - The grade counts odd departures. When used, binary Haar means uniform residues
+        modulo all powers of two, λ=log₂3 and κ=1−λ/2 in the grid argument. A miss
+        means a positive integer failing to reach one. For D consecutive starts A+i,
+        0≤i<D and A binary Haar, put k=floor(log₂D). Let S_t count odd inputs before
+        time t and σ(x) be the first t with t−(log₂3)S_t(x)≥k. First contraction here
+        means reaching this k-bit threshold. Let J_D=max σ(A+i) and W_t=max S_t−min
+        S_t across the block.
+edition:
+  submission_id: RUN-aeef1a9abc7a2ab8d637849e3d4808d6
+  number: 1
