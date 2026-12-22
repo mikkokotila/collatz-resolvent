@@ -1,0 +1,52 @@
+id: C-fbc7182f06075a80a25a24c7b236bc45
+statement: For (c,J)=(462,45) or (456,46), at each positive increment, the number
+  of tickets accepted by the residual recursion dominates the increment even when
+  that increment is fractional. Partial suffix tests can use any feasible completion.
+  Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles
+  of least period P and Q odd departures, unrestricted width. Y=3000F(P ln2−Q ln3),
+  m=Y/(1000Q).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-57057ed9d27b5048a4294aaf2744c9b1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles
+        of least period P and Q odd departures, unrestricted width. Y=3000F(P ln2−Q
+        ln3), m=Y/(1000Q).
+    observed: {}
+  outcome:
+    name: Integer ticket majorant
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For (c,J)=(462,45) or (456,46), at each positive increment, the number
+        of tickets accepted by the residual recursion dominates the increment even
+        when that increment is fractional. Partial suffix tests can use any feasible
+        completion. Assume convergence below F=2075 times 2^60. Nontrivial positive
+        shortcut cycles of least period P and Q odd departures, unrestricted width.
+        Y=3000F(P ln2−Q ln3), m=Y/(1000Q).
+  provenance:
+    evidence_ids:
+    - E-57057ed9d27b5048a4294aaf2744c9b1
+    source_ids:
+    - S-1ef46a0a546b509fb8662e18890d7ed4
+    - S-1c1df8bdc60552e490fe22a92eba20b6
+    - S-1ebf1b0f45655ec18f5b879a9247053e
+    - S-e0c84743e75254338289d560773286ba
+    derivation:
+      kind: calculated
+      method: Integer ticket majorant
+      inputs:
+      - Assume convergence below F=2075 times 2^60. Nontrivial positive shortcut cycles
+        of least period P and Q odd departures, unrestricted width. Y=3000F(P ln2−Q
+        ln3), m=Y/(1000Q).
+edition:
+  submission_id: RUN-0e3c27e268702c6cc3f29cea870091b0
+  number: 1
