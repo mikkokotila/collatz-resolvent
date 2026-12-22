@@ -1,0 +1,53 @@
+id: C-39895e022ae25924ba13a612dcd835e7
+statement: The two displayed signed transfers at (h,a)=(2,7) and (3,11), with parameters
+  r,s from 1 to 32. The four constant blocks in the first transfer are retested for
+  each r. Exact integer arithmetic on the specified state lists. The replay checks
+  affine coefficients on every computed edge and matches both slope and offset by
+  direct composition in all 192 block checks covering 22 distinct selected edges.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-db77b467e97f59f39c0c3e55fb46ac47
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision bf69cd50 of the positive shortcut Collatz model.
+      - The two displayed signed transfers at (h,a)=(2,7) and (3,11), with parameters
+        r,s from 1 to 32. The four constant blocks in the first transfer are retested
+        for each r.
+      - Exact integer arithmetic on the specified state lists.
+      - The finite checks repeat shared inputs and do not establish the analytic arguments
+        on arbitrary lengths.
+    observed: {}
+  outcome:
+    name: Changes of closed division words (one-18)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The two displayed signed transfers at (h,a)=(2,7) and (3,11), with parameters
+        r,s from 1 to 32. The four constant blocks in the first transfer are retested
+        for each r. Exact integer arithmetic on the specified state lists. The replay
+        checks affine coefficients on every computed edge and matches both slope and
+        offset by direct composition in all 192 block checks covering 22 distinct
+        selected edges.
+  provenance:
+    evidence_ids:
+    - E-db77b467e97f59f39c0c3e55fb46ac47
+    source_ids:
+    - S-8926f1e12e655d9aad0e4691dc4face5
+    derivation:
+      kind: calculated
+      method: Changes of closed division words (one-18)
+      inputs:
+      - The two displayed signed transfers at (h,a)=(2,7) and (3,11), with parameters
+        r,s from 1 to 32. The four constant blocks in the first transfer are retested
+        for each r.
+      - Exact integer arithmetic on the specified state lists.
+      - The finite checks repeat shared inputs and do not establish the analytic arguments
+        on arbitrary lengths.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1

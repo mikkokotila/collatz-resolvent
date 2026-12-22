@@ -1,0 +1,51 @@
+id: C-278b7e33bfb95d4f841200922d5cdda3
+statement: Ordinary positive shortcut Collatz. T halves even inputs and maps odd x
+  to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width restriction.
+  A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B on the
+  specified parity word. A seam is a chosen block boundary. No floor or external logarithm
+  bound. The sum of affine intercepts B over all p-bit parity words of grade q is
+  Σ_(i<q) binom(p,i)(1−3^i/2^p), strictly less than 2^p.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-80318fe3c1f554b499e7a21f1a80d603
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. T halves even inputs and maps odd x to
+        (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width
+        restriction.
+      - A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B
+        on the specified parity word. A seam is a chosen block boundary. No floor
+        or external logarithm bound.
+    observed: {}
+  outcome:
+    name: Sum of affine intercepts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. T halves even inputs and maps odd
+        x to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No
+        width restriction. A block of p shortcuts containing q odd departures sends
+        x to 3^q 2^(−p)x+B on the specified parity word. A seam is a chosen block
+        boundary. No floor or external logarithm bound. The sum of affine intercepts
+        B over all p-bit parity words of grade q is Σ_(i<q) binom(p,i)(1−3^i/2^p),
+        strictly less than 2^p.
+  provenance:
+    evidence_ids:
+    - E-80318fe3c1f554b499e7a21f1a80d603
+    source_ids:
+    - S-08e0f147c9a05126b177221050479b1d
+    derivation:
+      kind: calculated
+      method: Sum of affine intercepts
+      inputs:
+      - A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B
+        on the specified parity word. A seam is a chosen block boundary. No floor
+        or external logarithm bound.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1

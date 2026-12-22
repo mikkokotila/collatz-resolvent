@@ -1,0 +1,55 @@
+id: C-e4e80c44c561591bb1fcc3e889c9ae17
+statement: Ordinary positive shortcut Collatz. T halves even inputs and maps odd x
+  to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width restriction.
+  Use positive division exponents v of sum P and length Q, Δ>0, P<2Q. For a closure
+  test, P,Q are nominal clocks and the true least clocks may be smaller. For a least
+  cycle, a nonconstant binary change with support S passes the tests precisely when
+  S advances from each included index of exponent one and 2^P−3^Q divides the sum
+  of its b_i. A retained change represents a rotation by k indices exactly when it
+  is the vector of k-window sums minus their minimum. In that case the sums take two
+  consecutive values and the size of S is kP modulo Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a5eb7d2b0fd85db684487ce4d89981c3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. T halves even inputs and maps odd x to
+        (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width
+        restriction.
+      - Use positive division exponents v of sum P and length Q, Δ>0, P<2Q. For a
+        closure test, P,Q are nominal clocks and the true least clocks may be smaller.
+    observed: {}
+  outcome:
+    name: Which binary changes can be rotations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. T halves even inputs and maps odd
+        x to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No
+        width restriction. Use positive division exponents v of sum P and length Q,
+        Δ>0, P<2Q. For a closure test, P,Q are nominal clocks and the true least clocks
+        may be smaller. For a least cycle, a nonconstant binary change with support
+        S passes the tests precisely when S advances from each included index of exponent
+        one and 2^P−3^Q divides the sum of its b_i. A retained change represents a
+        rotation by k indices exactly when it is the vector of k-window sums minus
+        their minimum. In that case the sums take two consecutive values and the size
+        of S is kP modulo Q.
+  provenance:
+    evidence_ids:
+    - E-a5eb7d2b0fd85db684487ce4d89981c3
+    source_ids:
+    - S-49fcaa2141085719b992706a4a06cff6
+    derivation:
+      kind: calculated
+      method: Which binary changes can be rotations
+      inputs:
+      - Use positive division exponents v of sum P and length Q, Δ>0, P<2Q. For a
+        closure test, P,Q are nominal clocks and the true least clocks may be smaller.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1

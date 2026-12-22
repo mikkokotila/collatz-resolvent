@@ -1,0 +1,53 @@
+id: C-b0a4884bc2055029a993a1f40955fe58
+statement: Problema study 407–409 reports the following. P counts shortcuts and Q
+  counts odd departures in a least cycle. Take H(1)=1, H(2n)=2H(n), e(n)=H(n+1)−H(n),
+  e(8n+4)=0 for n≥0 and initially 3e(4n+1)=4e(3n+1) for n≥1. Replace the derivative
+  coefficient 3 by b in [3,4]. The proposed recurrence for K=x−H at odd x is K(3x+1)=bK(x)−[(b−3)x+(4−b)2^floor(log₂x)−1].
+  For b>3 a nonnegative K is claimed to exist exactly when b exceeds β, the maximum
+  2^(P/Q) among nontrivial cycles, or 3 if none.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-1598d42a3ade520ba3c0fe6a339c73c4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Paired derivations and companion reports on ordinary positive Collatz. T halves
+        even inputs and maps odd x to (3x+1)/2. Any other sign, domain or sampling
+        is explicitly a comparison.
+      - Study scope — Problema study 407–409
+      - P counts shortcuts and Q counts odd departures in a least cycle. Take H(1)=1,
+        H(2n)=2H(n), e(n)=H(n+1)−H(n), e(8n+4)=0 for n≥0 and initially 3e(4n+1)=4e(3n+1)
+        for n≥1.
+    observed: {}
+  outcome:
+    name: A parameterized obstruction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Problema study 407–409 reports the following. P counts shortcuts and Q
+        counts odd departures in a least cycle. Take H(1)=1, H(2n)=2H(n), e(n)=H(n+1)−H(n),
+        e(8n+4)=0 for n≥0 and initially 3e(4n+1)=4e(3n+1) for n≥1. Replace the derivative
+        coefficient 3 by b in [3,4]. The proposed recurrence for K=x−H at odd x is
+        K(3x+1)=bK(x)−[(b−3)x+(4−b)2^floor(log₂x)−1]. For b>3 a nonnegative K is claimed
+        to exist exactly when b exceeds β, the maximum 2^(P/Q) among nontrivial cycles,
+        or 3 if none.
+  provenance:
+    evidence_ids:
+    - E-1598d42a3ade520ba3c0fe6a339c73c4
+    source_ids:
+    - S-2262ca26e7bb55ebad5217c49af25d2b
+    derivation:
+      kind: calculated
+      method: A parameterized obstruction
+      inputs:
+      - Study scope — Problema study 407–409
+      - P counts shortcuts and Q counts odd departures in a least cycle. Take H(1)=1,
+        H(2n)=2H(n), e(n)=H(n+1)−H(n), e(8n+4)=0 for n≥0 and initially 3e(4n+1)=4e(3n+1)
+        for n≥1.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1
