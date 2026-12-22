@@ -1,0 +1,54 @@
+id: C-818945e3d98758a5aa1c70580459695f
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+  N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i the prior
+  divisions and S_j=Σ_{i<j}2^V_i/3^(i+1). If S_Q−S_h≤2^(−16k−6), then M/9≤A≤(h+1)M
+  and the proposed gap screen with this A fits at most one clock.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-30f56950d28d5606ab640c53c2a1906b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+        N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i
+        the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1).
+    observed: {}
+  outcome:
+    name: One retained clock per opening integer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40),
+        M=2^(24k), N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3),
+        V_i the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1). If S_Q−S_h≤2^(−16k−6),
+        then M/9≤A≤(h+1)M and the proposed gap screen with this A fits at most one
+        clock.
+  provenance:
+    evidence_ids:
+    - E-30f56950d28d5606ab640c53c2a1906b
+    source_ids:
+    - S-57e1cfd2c6af51be8b04735e13b1b96e
+    derivation:
+      kind: calculated
+      method: One retained clock per opening integer
+      inputs:
+      - For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+        N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i
+        the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1).
+edition:
+  submission_id: RUN-8d09baec8f5dd74710d61b4f8b230fa6
+  number: 1

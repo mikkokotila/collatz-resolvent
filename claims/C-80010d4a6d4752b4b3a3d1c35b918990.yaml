@@ -1,0 +1,55 @@
+id: C-80010d4a6d4752b4b3a3d1c35b918990
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+  N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i the prior
+  divisions and S_j=Σ_{i<j}2^V_i/3^(i+1). The interval contains N/(M ln 2)+O(1) such
+  clocks, of order N^(2/5). Each passes the inherited individual numerical comparison
+  for sufficiently large N.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-38c8c32057f351fcafa42a66f46f1370
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+        N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i
+        the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1).
+    observed: {}
+  outcome:
+    name: Number of clocks under consideration
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40),
+        M=2^(24k), N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3),
+        V_i the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1). The interval contains
+        N/(M ln 2)+O(1) such clocks, of order N^(2/5). Each passes the inherited individual
+        numerical comparison for sufficiently large N.
+  provenance:
+    evidence_ids:
+    - E-38c8c32057f351fcafa42a66f46f1370
+    source_ids:
+    - S-57e1cfd2c6af51be8b04735e13b1b96e
+    derivation:
+      kind: calculated
+      method: Number of clocks under consideration
+      inputs:
+      - For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+        N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i
+        the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1).
+edition:
+  submission_id: RUN-8d09baec8f5dd74710d61b4f8b230fa6
+  number: 1

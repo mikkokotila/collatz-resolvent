@@ -1,0 +1,58 @@
+id: C-0eab455aa0de53ff8aa67e3f2d037c21
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+  N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i the prior
+  divisions and S_j=Σ_{i<j}2^V_i/3^(i+1). If S_Q−S_h≤2^(−16k−6) and at most 3k of
+  the first 24k shortcut inputs are even, at most O((log N)N^.327) clocks can pass
+  the explicit prefix test. Under the same tail bound S_Q−S_h≤2^(−16k−6), if each
+  of the first 3k blocks has exactly six 1s and one 2, the bound is O((log N)N^.211).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ddef9278c08b5c8b81ec9640559706f5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+        N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i
+        the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1).
+    observed: {}
+  outcome:
+    name: Exponent bound for an arbitrary arrangement
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40),
+        M=2^(24k), N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3),
+        V_i the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1). If S_Q−S_h≤2^(−16k−6)
+        and at most 3k of the first 24k shortcut inputs are even, at most O((log N)N^.327)
+        clocks can pass the explicit prefix test. Under the same tail bound S_Q−S_h≤2^(−16k−6),
+        if each of the first 3k blocks has exactly six 1s and one 2, the bound is
+        O((log N)N^.211).
+  provenance:
+    evidence_ids:
+    - E-ddef9278c08b5c8b81ec9640559706f5
+    source_ids:
+    - S-57e1cfd2c6af51be8b04735e13b1b96e
+    derivation:
+      kind: calculated
+      method: Exponent bound for an arbitrary arrangement
+      inputs:
+      - For a large convergent denominator N of λ=log₂3 set k=ceil(log₂(N)/40), M=2^(24k),
+        N≤Q<2N and 1/M≤Δ≤2/M. No gcd cut. Start at the minimum. Set h=7(6k+3), V_i
+        the prior divisions and S_j=Σ_{i<j}2^V_i/3^(i+1).
+edition:
+  submission_id: RUN-8d09baec8f5dd74710d61b4f8b230fa6
+  number: 1

@@ -1,0 +1,54 @@
+id: C-62923bb0f7c25fb4807081feb0c876e9
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  Positive integer cycle from its minimum A. Let V_i count divisions before odd index
+  i, R_i=2^V_i/3^i, S_h=Σ_{i<h} R_i/3, τ=exp(Δ)−1. No convergence assumption. Then
+  S_Q=Aτ and R_i≤exp Δ. For h<Q let c=3^h, d=2^V_h, B=c S_h, M=floor(1/τ). If (S_Q−S_h)/R_h≤K
+  then MB<cA<(M+1)(B+Kd) with cA≡d−B mod 2d.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-713187d2ca185f77ac83eeddac7161da
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - Positive integer cycle from its minimum A. Let V_i count divisions before
+        odd index i, R_i=2^V_i/3^i, S_h=Σ_{i<h} R_i/3, τ=exp(Δ)−1. No convergence
+        assumption.
+    observed: {}
+  outcome:
+    name: One minimum and two endpoint tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. Positive integer cycle from its minimum A. Let V_i count
+        divisions before odd index i, R_i=2^V_i/3^i, S_h=Σ_{i<h} R_i/3, τ=exp(Δ)−1.
+        No convergence assumption. Then S_Q=Aτ and R_i≤exp Δ. For h<Q let c=3^h, d=2^V_h,
+        B=c S_h, M=floor(1/τ). If (S_Q−S_h)/R_h≤K then MB<cA<(M+1)(B+Kd) with cA≡d−B
+        mod 2d.
+  provenance:
+    evidence_ids:
+    - E-713187d2ca185f77ac83eeddac7161da
+    source_ids:
+    - S-57e1cfd2c6af51be8b04735e13b1b96e
+    derivation:
+      kind: calculated
+      method: One minimum and two endpoint tests
+      inputs:
+      - Positive integer cycle from its minimum A. Let V_i count divisions before
+        odd index i, R_i=2^V_i/3^i, S_h=Σ_{i<h} R_i/3, τ=exp(Δ)−1. No convergence
+        assumption.
+edition:
+  submission_id: RUN-8d09baec8f5dd74710d61b4f8b230fa6
+  number: 1
