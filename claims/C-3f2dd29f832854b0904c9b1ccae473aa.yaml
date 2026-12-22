@@ -1,0 +1,47 @@
+id: C-3f2dd29f832854b0904c9b1ccae473aa
+statement: The alternative rise formula in width/proof.md §2 matches all 47 base bounds.
+  Dropping rounding on the number of blocks with protected spans fails to improve
+  four at the first half-turn. Restricted to the 49 candidate pairs through Q=10^12
+  under convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ab351df3db70526da30fb68990c681af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Different two-copy count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The alternative rise formula in width/proof.md §2 matches all 47 base
+        bounds. Dropping rounding on the number of blocks with protected spans fails
+        to improve four at the first half-turn. Restricted to the 49 candidate pairs
+        through Q=10^12 under convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-ab351df3db70526da30fb68990c681af
+    source_ids:
+    - S-f6420908fd3a56b3b6e63aca0f9674b5
+    - S-ba01859832685aedbfd6079df20cc1bb
+    derivation:
+      kind: calculated
+      method: Different two-copy count
+      inputs:
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

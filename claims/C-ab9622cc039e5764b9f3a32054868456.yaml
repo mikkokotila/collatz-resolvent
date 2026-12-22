@@ -1,0 +1,40 @@
+id: C-ab9622cc039e5764b9f3a32054868456
+statement: For half.py with either tested span requirement, zero is feasible as an
+  upper cap on the second or third largest adjustment. The pilot initialized zero
+  without a feasibility check.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-87483e6562535d8ab8c22d4498f07a14
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Normalized real linear models only, with the constraints in pressure.md. No
+        assertion of integer realizability or a verified witness cycle.
+      - Integer-cycle feasibility is not tested by a feasible real point.
+    observed: {}
+  outcome:
+    name: Endpoint correction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For half.py with either tested span requirement, zero is feasible as an
+        upper cap on the second or third largest adjustment. The pilot initialized
+        zero without a feasibility check.
+  provenance:
+    evidence_ids:
+    - E-87483e6562535d8ab8c22d4498f07a14
+    source_ids:
+    - S-9277946d10315353a81304fa31648267
+    - S-830b317714ad54e99244aab7a76c80d1
+    derivation:
+      kind: calculated
+      method: Endpoint correction
+      inputs:
+      - Integer-cycle feasibility is not tested by a feasible real point.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

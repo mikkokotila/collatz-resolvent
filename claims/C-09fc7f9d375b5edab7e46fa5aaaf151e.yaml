@@ -1,0 +1,38 @@
+id: C-09fc7f9d375b5edab7e46fa5aaaf151e
+statement: For R=floor(s/2) the L-th smallest odd state Y has log₂(Y+1)≥αL/max₀≤ⱼ≤ᴿ[(R−j)b(1+jg/α)+j(j+1)]−g.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-888aebabc9035772912c83b1751aca1d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Height at the critical fraction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For R=floor(s/2) the L-th smallest odd state Y has log₂(Y+1)≥αL/max₀≤ⱼ≤ᴿ[(R−j)b(1+jg/α)+j(j+1)]−g.
+  provenance:
+    evidence_ids:
+    - E-888aebabc9035772912c83b1751aca1d
+    source_ids:
+    - S-f6420908fd3a56b3b6e63aca0f9674b5
+    derivation:
+      kind: calculated
+      method: Height at the critical fraction
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

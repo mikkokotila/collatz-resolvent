@@ -1,0 +1,46 @@
+id: C-8142ce43203854b0bafbb9f2c948a195
+statement: On all tested small-order groups one has 3F/2^100>Δ, contrary to an earlier
+  auxiliary check. The required 3FΔ>QF/2^100 holds throughout. Restricted to the 49
+  candidate pairs through Q=10^12 under convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-37c36246152b592b9fc727505aeccc3a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Cutoff comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On all tested small-order groups one has 3F/2^100>Δ, contrary to an earlier
+        auxiliary check. The required 3FΔ>QF/2^100 holds throughout. Restricted to
+        the 49 candidate pairs through Q=10^12 under convergence below F=2075 times
+        2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-37c36246152b592b9fc727505aeccc3a
+    source_ids:
+    - S-6390caf3136955ee831c3f872da0898d
+    - S-ba01859832685aedbfd6079df20cc1bb
+    derivation:
+      kind: calculated
+      method: Cutoff comparison
+      inputs:
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

@@ -1,0 +1,37 @@
+id: C-9853b339b7865b57a0fb27c868e1d94a
+statement: At the local inputs (17,11,19) the next odd states (13,17,29) have only
+  one pair sharing a difference divisible by 12, and it omits 13.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-12beee49e65b5423b32a8d0ec3eab3f9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Isolated ordinary odd inputs and their next odd states. No common cycle or
+        floor assumed.
+      - One step for each member in the given order.
+    observed: {}
+  outcome:
+    name: Pair need not include minimum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At the local inputs (17,11,19) the next odd states (13,17,29) have only
+        one pair sharing a difference divisible by 12, and it omits 13.
+  provenance:
+    evidence_ids:
+    - E-12beee49e65b5423b32a8d0ec3eab3f9
+    source_ids:
+    - S-6390caf3136955ee831c3f872da0898d
+    derivation:
+      kind: calculated
+      method: Pair need not include minimum
+      inputs:
+      - One step for each member in the given order.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

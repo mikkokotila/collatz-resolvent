@@ -1,0 +1,40 @@
+id: C-69f48e57c8605038b0436428faff272f
+statement: For fixed b≥2 and fixed A>0, at least Q/b odd states ≤Q^A force s=Ω_b,A(√(Q/log
+  Q)). If only n≥L−d with 0≤d≤L/2, then L/2≤O_b(s²C)+s(g/α)d/2 in the same notation.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-790ac205875955728fae27753c6c83dd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Growing periods at a fixed order
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For fixed b≥2 and fixed A>0, at least Q/b odd states ≤Q^A force s=Ω_b,A(√(Q/log
+        Q)). If only n≥L−d with 0≤d≤L/2, then L/2≤O_b(s²C)+s(g/α)d/2 in the same notation.
+  provenance:
+    evidence_ids:
+    - E-790ac205875955728fae27753c6c83dd
+    source_ids:
+    - S-f6420908fd3a56b3b6e63aca0f9674b5
+    derivation:
+      kind: calculated
+      method: Growing periods at a fixed order
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

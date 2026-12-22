@@ -1,0 +1,48 @@
+id: C-069f30c7f2ca55909c3fc307b3d80255
+statement: For the seven half-turns at Q=j·137528045312 with 1≤j≤7, any six-change
+  comparison has J>.339 L, hence at least 23311003681, and the sum of three absolute
+  differences counted once per opposite pair exceeds .597 L. Restricted to the 49
+  candidate pairs through Q=10^12 under convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-69332d0ced145528bdbabf40cc7881f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: A single exceptionally large difference
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the seven half-turns at Q=j·137528045312 with 1≤j≤7, any six-change
+        comparison has J>.339 L, hence at least 23311003681, and the sum of three
+        absolute differences counted once per opposite pair exceeds .597 L. Restricted
+        to the 49 candidate pairs through Q=10^12 under convergence below F=2075 times
+        2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-69332d0ced145528bdbabf40cc7881f8
+    source_ids:
+    - S-830b317714ad54e99244aab7a76c80d1
+    - S-ba01859832685aedbfd6079df20cc1bb
+    derivation:
+      kind: calculated
+      method: A single exceptionally large difference
+      inputs:
+      - Numerical results are restricted to the 49 candidate pairs in group.json through
+        Q=10^12 with convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

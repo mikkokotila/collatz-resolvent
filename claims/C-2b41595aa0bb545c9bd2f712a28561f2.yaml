@@ -1,0 +1,40 @@
+id: C-2b41595aa0bb545c9bd2f712a28561f2
+statement: If Σ_lap F/x>X and each interval of length n costs at most σn+B₀ with σ>0
+  and B₀≥0, then α(X−QF2^(−h)−B₀s)/σ≤s(h+g)+s(W+δ)/4 for h≥0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-728193f3bf5057ca8ae1361dc97981e9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Low prefix weights
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If Σ_lap F/x>X and each interval of length n costs at most σn+B₀ with
+        σ>0 and B₀≥0, then α(X−QF2^(−h)−B₀s)/σ≤s(h+g)+s(W+δ)/4 for h≥0.
+  provenance:
+    evidence_ids:
+    - E-728193f3bf5057ca8ae1361dc97981e9
+    source_ids:
+    - S-79c84c55ed615649a7f1f417ce2de765
+    derivation:
+      kind: calculated
+      method: Low prefix weights
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1
