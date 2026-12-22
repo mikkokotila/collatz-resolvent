@@ -1,0 +1,41 @@
+id: C-ec3e3903afb05802a5176d0dfbd71223
+statement: FAQE study 193–197 reports the following. For x=a+3^L t, a>0, 0≤t<W, L=O(log
+  W), m=ceil(log₂ W), n=m+floor(m/3.12032), v=log₃ 1.47827, the proposed bound is
+  O(W^.938786) for the sum of (T^n(x)/x)^v. At most O(W^.97437) terms exceed the size
+  threshold x W^−.1.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-2b9213eb73715aa08d922fb32e654dd1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Reported work on ordinary positive Collatz. T halves even inputs and maps
+        odd x to (3x+1)/2. Any other sign, domain or sampling is explicitly a comparison.
+      - Study scope — FAQE study 193–197
+    observed: {}
+  outcome:
+    name: True size moment
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: FAQE study 193–197 reports the following. For x=a+3^L t, a>0, 0≤t<W, L=O(log
+        W), m=ceil(log₂ W), n=m+floor(m/3.12032), v=log₃ 1.47827, the proposed bound
+        is O(W^.938786) for the sum of (T^n(x)/x)^v. At most O(W^.97437) terms exceed
+        the size threshold x W^−.1.
+  provenance:
+    evidence_ids:
+    - E-2b9213eb73715aa08d922fb32e654dd1
+    source_ids:
+    - S-3cd8e48795875095b4aac0e3647a236b
+    derivation:
+      kind: calculated
+      method: True size moment
+      inputs:
+      - Study scope — FAQE study 193–197
+edition:
+  submission_id: RUN-fa6ef0e898ef1806a0aecd5cab874eb7
+  number: 1

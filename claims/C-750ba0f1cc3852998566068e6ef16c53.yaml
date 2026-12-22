@@ -1,0 +1,49 @@
+id: C-750ba0f1cc3852998566068e6ef16c53
+statement: Period study first-departure correction reports the following. Reported
+  integer upper ceilings at 429, 420, 400 are 7148518659009, 5121218525057071 and
+  15031302438723034 respectively. The 429 change removes Q=202187018637288 and 410072763647156,
+  with 518289680931525 lost to 400 in the strip above .429.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-de07140cd6575d5893f56ff2534539ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Reported work on ordinary positive Collatz. T halves even inputs and maps
+        odd x to (3x+1)/2. Any other sign, domain or sampling is explicitly a comparison.
+      - Study scope — Period study first-departure correction
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+    observed: {}
+  outcome:
+    name: Revised caps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Period study first-departure correction reports the following. Reported
+        integer upper ceilings at 429, 420, 400 are 7148518659009, 5121218525057071
+        and 15031302438723034 respectively. The 429 change removes Q=202187018637288
+        and 410072763647156, with 518289680931525 lost to 400 in the strip above .429.
+  provenance:
+    evidence_ids:
+    - E-de07140cd6575d5893f56ff2534539ee
+    source_ids:
+    - S-6eb8a5972174527bb77e51956c16c425
+    derivation:
+      kind: calculated
+      method: Revised caps
+      inputs:
+      - Study scope — Period study first-departure correction
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+edition:
+  submission_id: RUN-fa6ef0e898ef1806a0aecd5cab874eb7
+  number: 1

@@ -1,0 +1,47 @@
+id: C-dc726e0aa7fd57c78a18b3599d5cad36
+statement: Period study seventh pilot reports the following. With normalized addresses
+  A,B retained modulo 2^64 set d=B−A and i=d mod 2^L. For i<4096 the endpoint residue
+  equals −floor(d/2^L)3^(s+m+1) mod 2^(64−L).
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-6517c32ebd8e5c03a6c6c2af4f3064e5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Reported work on ordinary positive Collatz. T halves even inputs and maps
+        odd x to (3x+1)/2. Any other sign, domain or sampling is explicitly a comparison.
+      - Study scope — Period study seventh pilot
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+    observed: {}
+  outcome:
+    name: High-bit lift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Period study seventh pilot reports the following. With normalized addresses
+        A,B retained modulo 2^64 set d=B−A and i=d mod 2^L. For i<4096 the endpoint
+        residue equals −floor(d/2^L)3^(s+m+1) mod 2^(64−L).
+  provenance:
+    evidence_ids:
+    - E-6517c32ebd8e5c03a6c6c2af4f3064e5
+    source_ids:
+    - S-5a3300cb0c515f28a172cbb91344c157
+    derivation:
+      kind: calculated
+      method: High-bit lift
+      inputs:
+      - Study scope — Period study seventh pilot
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+edition:
+  submission_id: RUN-fa6ef0e898ef1806a0aecd5cab874eb7
+  number: 1
