@@ -1,0 +1,57 @@
+id: C-ea1aa8190aa35accac55a9beda3f7cb0
+statement: Period study endpoint correction after round 49 reports the following.
+  Under the floor hypothesis a nontrivial cycle state below 4F/3 must be odd with
+  odd shortcut successor and must equal 1 mod 3 or have a smaller positive predecessor
+  below F. Thus it is 7 mod 12. The study notes low differences are multiples of 12.
+  If one endpoint is at least 4F/3 and the two are close the smaller exceeds 5F/4,
+  so the coefficient for the log cost is at most 2400 instead of 3000.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-f4d20c3c2a6055d88f998370f62b4c10
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Paired derivations and companion reports on ordinary positive Collatz. T halves
+        even inputs and maps odd x to (3x+1)/2. Any other sign, domain or sampling
+        is explicitly a comparison.
+      - Study scope — Period study endpoint correction after round 49
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). A 43-pair list through Q≤10^12 assumes the stated
+        price 416 bound. A record means a strict new maximum of t ln 2 minus ln 3
+        times the cumulative odd departures.
+    observed: {}
+  outcome:
+    name: Proposed correction to relaxed widths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Period study endpoint correction after round 49 reports the following.
+        Under the floor hypothesis a nontrivial cycle state below 4F/3 must be odd
+        with odd shortcut successor and must equal 1 mod 3 or have a smaller positive
+        predecessor below F. Thus it is 7 mod 12. The study notes low differences
+        are multiples of 12. If one endpoint is at least 4F/3 and the two are close
+        the smaller exceeds 5F/4, so the coefficient for the log cost is at most 2400
+        instead of 3000.
+  provenance:
+    evidence_ids:
+    - E-f4d20c3c2a6055d88f998370f62b4c10
+    source_ids:
+    - S-5edbe4970065531cb30f80d4f33b50ae
+    derivation:
+      kind: calculated
+      method: Proposed correction to relaxed widths
+      inputs:
+      - Study scope — Period study endpoint correction after round 49
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). A 43-pair list through Q≤10^12 assumes the stated
+        price 416 bound. A record means a strict new maximum of t ln 2 minus ln 3
+        times the cumulative odd departures.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1

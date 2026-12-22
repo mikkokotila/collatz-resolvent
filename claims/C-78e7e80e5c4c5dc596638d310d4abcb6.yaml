@@ -1,0 +1,54 @@
+id: C-78e7e80e5c4c5dc596638d310d4abcb6
+statement: Each phrase is a literal bit or a contiguous copy beginning at an earlier
+  index. Overlap and a different lag at every phrase are allowed. Every nonempty prefix
+  of a copied word and every nonempty suffix are valid copies at their corresponding
+  start dates. Longest-copy decoding minimizes phrase count. The corrected substring
+  dynamic program agrees on 4094 words through length 11, including 3498 chosen overlapping
+  parses.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e424225c41da5a48aea1ccd1aef9623d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 40a00939 of the positive shortcut Collatz model.
+      - Each phrase is a literal bit or a contiguous copy beginning at an earlier
+        index. Overlap and a different lag at every phrase are allowed.
+      - Every nonempty prefix of a copied word and every nonempty suffix are valid
+        copies at their corresponding start dates.
+      - The general conclusion uses the trimming argument. Finite tests alone would
+        not prove it.
+    observed: {}
+  outcome:
+    name: Variable parity copies (one-17)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Each phrase is a literal bit or a contiguous copy beginning at an earlier
+        index. Overlap and a different lag at every phrase are allowed. Every nonempty
+        prefix of a copied word and every nonempty suffix are valid copies at their
+        corresponding start dates. Longest-copy decoding minimizes phrase count. The
+        corrected substring dynamic program agrees on 4094 words through length 11,
+        including 3498 chosen overlapping parses.
+  provenance:
+    evidence_ids:
+    - E-e424225c41da5a48aea1ccd1aef9623d
+    source_ids:
+    - S-2dd90c3b6a80540fb75b28b4b4f0825d
+    derivation:
+      kind: calculated
+      method: Variable parity copies (one-17)
+      inputs:
+      - Each phrase is a literal bit or a contiguous copy beginning at an earlier
+        index. Overlap and a different lag at every phrase are allowed.
+      - Every nonempty prefix of a copied word and every nonempty suffix are valid
+        copies at their corresponding start dates.
+      - The general conclusion uses the trimming argument. Finite tests alone would
+        not prove it.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1

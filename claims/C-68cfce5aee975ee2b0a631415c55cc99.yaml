@@ -1,0 +1,66 @@
+id: C-68cfce5aee975ee2b0a631415c55cc99
+statement: Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A
+  is the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q ln
+  3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal bit
+  or a contiguous copy beginning at an earlier index. Overlap and a different lag
+  at every phrase are allowed. For a least lap start at its minimum A and measure
+  dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases within that
+  parse. Direct proof. No verification floor or external gap input. Per clipped phrase
+  at most H=max(1,floor(log₂(A(exp(Δ)2^b−1)))) dates are literals or copied from positions
+  with both source and current h≤b, for b≥0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a1b91750af445514845565b67f38bbe0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 40a00939 of the positive shortcut Collatz model.
+      - Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A is
+        the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. For a least lap start at its minimum A and
+        measure dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases
+        within that parse.
+      - Direct proof. No verification floor or external gap input.
+      - A low visit copied from a high one need not contribute.
+    observed: {}
+  outcome:
+    name: Variable parity copies (one-05)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A
+        is the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. For a least lap start at its minimum A and
+        measure dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases
+        within that parse. Direct proof. No verification floor or external gap input.
+        Per clipped phrase at most H=max(1,floor(log₂(A(exp(Δ)2^b−1)))) dates are
+        literals or copied from positions with both source and current h≤b, for b≥0.
+  provenance:
+    evidence_ids:
+    - E-a1b91750af445514845565b67f38bbe0
+    source_ids:
+    - S-2dd90c3b6a80540fb75b28b4b4f0825d
+    derivation:
+      kind: calculated
+      method: Variable parity copies (one-05)
+      inputs:
+      - Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A is
+        the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. For a least lap start at its minimum A and
+        measure dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases
+        within that parse.
+      - Direct proof. No verification floor or external gap input.
+      - A low visit copied from a high one need not contribute.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1

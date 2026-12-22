@@ -1,0 +1,75 @@
+id: C-20ddb6becfd350a489dabcf07fc445f7
+statement: Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A
+  is the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q ln
+  3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal bit
+  or a contiguous copy beginning at an earlier index. Overlap and a different lag
+  at every phrase are allowed. For a least lap start at its minimum A and measure
+  dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases within that
+  parse. Additional Lagarias-derived least-pair assumption Δ>Q^(−13.3)/484 and A<(484/3)Q^14.3
+  only for a hypothetical actual least positive integer cycle. No application to a
+  proper arc or rational closure. Every such least lap requires r≥log_λ(1+βP/log₂(1+(484/3)Q^14.3))
+  ≥ log_λ Q−log_λ log₂ Q−O(1) total phrases.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-994b9a7595275c84a4ad7409881c8561
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 40a00939 of the positive shortcut Collatz model.
+      - Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A is
+        the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. For a least lap start at its minimum A and
+        measure dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases
+        within that parse.
+      - Additional Lagarias-derived least-pair assumption Δ>Q^(−13.3)/484 and A<(484/3)Q^14.3
+        only for a hypothetical actual least positive integer cycle. No application
+        to a proper arc or rational closure.
+      - The asymptotic is for a whole least lap. A first contraction shorter than
+        P uses its actual length in the finite formula.
+    observed: {}
+  outcome:
+    name: Variable parity copies (one-03)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A
+        is the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. For a least lap start at its minimum A and
+        measure dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases
+        within that parse. Additional Lagarias-derived least-pair assumption Δ>Q^(−13.3)/484
+        and A<(484/3)Q^14.3 only for a hypothetical actual least positive integer
+        cycle. No application to a proper arc or rational closure. Every such least
+        lap requires r≥log_λ(1+βP/log₂(1+(484/3)Q^14.3)) ≥ log_λ Q−log_λ log₂ Q−O(1)
+        total phrases.
+  provenance:
+    evidence_ids:
+    - E-994b9a7595275c84a4ad7409881c8561
+    source_ids:
+    - S-2dd90c3b6a80540fb75b28b4b4f0825d
+    derivation:
+      kind: calculated
+      method: Variable parity copies (one-03)
+      inputs:
+      - Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A is
+        the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. For a least lap start at its minimum A and
+        measure dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases
+        within that parse.
+      - Additional Lagarias-derived least-pair assumption Δ>Q^(−13.3)/484 and A<(484/3)Q^14.3
+        only for a hypothetical actual least positive integer cycle. No application
+        to a proper arc or rational closure.
+      - The asymptotic is for a whole least lap. A first contraction shorter than
+        P uses its actual length in the finite formula.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1

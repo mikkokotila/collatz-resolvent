@@ -1,0 +1,62 @@
+id: C-774e5af57511563fbceb6697eacca2cf
+statement: FAQE study 394 reports the following. For the clock studies the two counts
+  are shortcut ticks and odd departures. Different multiplier cores are separated
+  modulo powers of 2 and 3. L denotes log₂ of the sample width or scale as specified,
+  and g=1−(log₂3)/2. For rotations, ℓ=log₂3. For hitting 1, p denotes the proposed
+  limiting proportion that reach 1. The study withdraws the fixed-offset argument
+  of 391 since doubling a rounded point introduces dependence on the low bits of y.
+  It proposes starts floor(3^r a_i (y+ξ)/2^l_r) with l_r=floor(ℓ(K₀+r))−floor(ℓK₀),
+  using the same fractional part ξ. Condition on y modulo 2^l_max and give each arm
+  l_max−l_r preliminary steps.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-98aabcb1bd23508fbd85fa20087f1e02
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Paired derivations and companion reports on ordinary positive Collatz. T halves
+        even inputs and maps odd x to (3x+1)/2. Any other sign, domain or sampling
+        is explicitly a comparison.
+      - Study scope — FAQE study 394
+      - For the clock studies the two counts are shortcut ticks and odd departures.
+        Different multiplier cores are separated modulo powers of 2 and 3. L denotes
+        log₂ of the sample width or scale as specified, and g=1−(log₂3)/2. For rotations,
+        ℓ=log₂3. For hitting 1, p denotes the proposed limiting proportion that reach
+        1.
+    observed: {}
+  outcome:
+    name: Dependence of rounded offsets
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: FAQE study 394 reports the following. For the clock studies the two counts
+        are shortcut ticks and odd departures. Different multiplier cores are separated
+        modulo powers of 2 and 3. L denotes log₂ of the sample width or scale as specified,
+        and g=1−(log₂3)/2. For rotations, ℓ=log₂3. For hitting 1, p denotes the proposed
+        limiting proportion that reach 1. The study withdraws the fixed-offset argument
+        of 391 since doubling a rounded point introduces dependence on the low bits
+        of y. It proposes starts floor(3^r a_i (y+ξ)/2^l_r) with l_r=floor(ℓ(K₀+r))−floor(ℓK₀),
+        using the same fractional part ξ. Condition on y modulo 2^l_max and give each
+        arm l_max−l_r preliminary steps.
+  provenance:
+    evidence_ids:
+    - E-98aabcb1bd23508fbd85fa20087f1e02
+    source_ids:
+    - S-6d3e5d25cfd55cd9be734acc101df2dc
+    derivation:
+      kind: calculated
+      method: Dependence of rounded offsets
+      inputs:
+      - Study scope — FAQE study 394
+      - For the clock studies the two counts are shortcut ticks and odd departures.
+        Different multiplier cores are separated modulo powers of 2 and 3. L denotes
+        log₂ of the sample width or scale as specified, and g=1−(log₂3)/2. For rotations,
+        ℓ=log₂3. For hitting 1, p denotes the proposed limiting proportion that reach
+        1.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1
