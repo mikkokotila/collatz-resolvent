@@ -1,0 +1,48 @@
+id: C-6a94bdd3b5fa57a2bbc3c5504769cae7
+statement: At trits-scale-length 11-2048-21, 1711948608 finite pairs reduce to 48542720
+  stored states including death and overflow. At scale 10^18 forward and reverse aggregate
+  uppers are 11991642936059655 and 11991635987604545. Assume convergence below F=2075×2^60.
+  Nontrivial positive cycles, with arbitrary width. Use shifted unit scores with b=13
+  on 2 and 8 modulo 9, b=23/3 otherwise.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-d73a1201c5c0571cba3e3ab127f7c8be
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+    observed: {}
+  outcome:
+    name: Grid 11-2048-21
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At trits-scale-length 11-2048-21, 1711948608 finite pairs reduce to 48542720
+        stored states including death and overflow. At scale 10^18 forward and reverse
+        aggregate uppers are 11991642936059655 and 11991635987604545. Assume convergence
+        below F=2075×2^60. Nontrivial positive cycles, with arbitrary width. Use shifted
+        unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+  provenance:
+    evidence_ids:
+    - E-d73a1201c5c0571cba3e3ab127f7c8be
+    source_ids:
+    - S-83f3184262bc5d0ea82de38eed4b7d3e
+    - S-b5aeb929e8e95eb6b65860fc2dd50a4f
+    derivation:
+      kind: calculated
+      method: Grid 11-2048-21
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+edition:
+  submission_id: RUN-2c7ec5564c590d8d9ef2484c5beb0dec
+  number: 1

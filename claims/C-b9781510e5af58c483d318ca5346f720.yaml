@@ -1,0 +1,48 @@
+id: C-b9781510e5af58c483d318ca5346f720
+statement: At trits-scale-length 9-1024-17, 102876480 finite pairs reduce to 4854250
+  stored states including death and overflow. At scale 10^18 forward and reverse aggregate
+  uppers are 12264946520717457 and 12264945618327413. Assume convergence below F=2075×2^60.
+  Nontrivial positive cycles, with arbitrary width. Use shifted unit scores with b=13
+  on 2 and 8 modulo 9, b=23/3 otherwise.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-c3b9e644785a5c70907448f56204c030
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+    observed: {}
+  outcome:
+    name: Grid 9-1024-17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At trits-scale-length 9-1024-17, 102876480 finite pairs reduce to 4854250
+        stored states including death and overflow. At scale 10^18 forward and reverse
+        aggregate uppers are 12264946520717457 and 12264945618327413. Assume convergence
+        below F=2075×2^60. Nontrivial positive cycles, with arbitrary width. Use shifted
+        unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+  provenance:
+    evidence_ids:
+    - E-c3b9e644785a5c70907448f56204c030
+    source_ids:
+    - S-83f3184262bc5d0ea82de38eed4b7d3e
+    - S-b5aeb929e8e95eb6b65860fc2dd50a4f
+    derivation:
+      kind: calculated
+      method: Grid 9-1024-17
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use shifted unit scores with b=13 on 2 and 8 modulo 9, b=23/3 otherwise.
+edition:
+  submission_id: RUN-2c7ec5564c590d8d9ef2484c5beb0dec
+  number: 1
