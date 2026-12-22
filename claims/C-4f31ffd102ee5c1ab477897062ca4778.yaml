@@ -1,0 +1,43 @@
+id: C-4f31ffd102ee5c1ab477897062ca4778
+statement: At ε=4.61×10^−12 at most 82200 first contacts with ≤1499999 odd steps qualify,
+  including ties. At most 12 qualifying empty contacts occur. For (P,Q)=(1474268398261,930159797213)
+  and convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-be0d23c5b34756c9ac0c8920acb6c775
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is
+        maximum 3^k/2^h over positive paths with k odd departures in h steps, including
+        the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical
+        reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013
+        unless varied. D=vP−uQ. Short trial contacts may be empty.
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+    observed: {}
+  outcome:
+    name: Counting every short tied path
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At ε=4.61×10^−12 at most 82200 first contacts with ≤1499999 odd steps
+        qualify, including ties. At most 12 qualifying empty contacts occur. For (P,Q)=(1474268398261,930159797213)
+        and convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-be0d23c5b34756c9ac0c8920acb6c775
+    source_ids:
+    - S-db04d02511cb56ca93d431d78f27cdbb
+    derivation:
+      kind: calculated
+      method: Counting every short tied path
+      inputs:
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+edition:
+  submission_id: RUN-4bb0513b295bafb7b509f9655e4a9b59
+  number: 1
