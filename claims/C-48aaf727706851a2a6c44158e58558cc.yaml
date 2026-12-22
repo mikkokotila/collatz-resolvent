@@ -1,0 +1,42 @@
+id: C-48aaf727706851a2a6c44158e58558cc
+statement: In a block with n−1 constant columns followed by one nonconstant column,
+  any two copies at offset 0≤t<n differ by at least 2^n(3/2)^t. Their order stays
+  fixed through the last input.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9eaf93601358538c8f9d5d2381caeb65
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Joint divisor at each offset
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In a block with n−1 constant columns followed by one nonconstant column,
+        any two copies at offset 0≤t<n differ by at least 2^n(3/2)^t. Their order
+        stays fixed through the last input.
+  provenance:
+    evidence_ids:
+    - E-9eaf93601358538c8f9d5d2381caeb65
+    source_ids:
+    - S-1efd1009c6b75b68993f6bcbade22778
+    derivation:
+      kind: calculated
+      method: Joint divisor at each offset
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

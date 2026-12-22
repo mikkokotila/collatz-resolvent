@@ -1,0 +1,42 @@
+id: C-473badc1f32f54cb88c97ec21f03a45c
+statement: At Q=930159797213 and B/M≤256 the new lower bound on s is 27922645272.
+  At w=64,256,1024,65536 in the table the old unrestricted 15460400629 is stronger.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-18379cf10dc1513b8f292897123c2e53
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Use the same 49 candidate pairs and convergence below F=2075 times 2^60. Impose
+        B/M≤2^w when specified.
+    observed: {}
+  outcome:
+    name: Selected width comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q=930159797213 and B/M≤256 the new lower bound on s is 27922645272.
+        At w=64,256,1024,65536 in the table the old unrestricted 15460400629 is stronger.
+  provenance:
+    evidence_ids:
+    - E-18379cf10dc1513b8f292897123c2e53
+    source_ids:
+    - S-976f200c001553dfae587360ebd4a577
+    derivation:
+      kind: calculated
+      method: Selected width comparison
+      inputs:
+      - Use the same 49 candidate pairs and convergence below F=2075 times 2^60. Impose
+        B/M≤2^w when specified.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

@@ -1,0 +1,38 @@
+id: C-c4d508f1f2c85c2684182ea17be96676
+statement: If b=2, s=4 and log M+δ<(1−αg)L/(1+α), then J≥α(2−α)L−(1+α)log M−αδ.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-60f177747a9956dbb76b4e5887a6646a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Four changes at a half-turn
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If b=2, s=4 and log M+δ<(1−αg)L/(1+α), then J≥α(2−α)L−(1+α)log M−αδ.
+  provenance:
+    evidence_ids:
+    - E-60f177747a9956dbb76b4e5887a6646a
+    source_ids:
+    - S-6390caf3136955ee831c3f872da0898d
+    derivation:
+      kind: calculated
+      method: Four changes at a half-turn
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

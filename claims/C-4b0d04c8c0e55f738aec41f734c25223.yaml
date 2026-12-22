@@ -1,0 +1,43 @@
+id: C-4b0d04c8c0e55f738aec41f734c25223
+statement: On the 49 periods every arc of L dates rises in log by at most g(L−c)+58e+1
+  with c as in charge-proof.md §1. Conditional on convergence below F=2075 times 2^60,
+  all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f586ed280e9d50bfa807b6ea5259f691
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Growth over one column period
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On the 49 periods every arc of L dates rises in log by at most g(L−c)+58e+1
+        with c as in charge-proof.md §1. Conditional on convergence below F=2075 times
+        2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-f586ed280e9d50bfa807b6ea5259f691
+    source_ids:
+    - S-1efd1009c6b75b68993f6bcbade22778
+    - S-ba01859832685aedbfd6079df20cc1bb
+    derivation:
+      kind: calculated
+      method: Growth over one column period
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

@@ -1,0 +1,43 @@
+id: C-90de1e82fdd350c2b8df7c7b32200697
+statement: If max(a_i−1)≤Q^(1−η) for fixed 0<η≤1 then s(k)≥η log_α Q−O(log log Q)
+  for every proper shift. For max(a_i−1)=o(Q) the bounds also give qualitative divergence.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2cd2f14f1a935731b3c0abd3e8dc7dd2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Growing distinct least cycles with inherited M=O(Q^5.116201) and Δ=O(M^(−.0558)).
+        No fixed numerical verification premise.
+    observed: {}
+  outcome:
+    name: Without the mass hypothesis
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If max(a_i−1)≤Q^(1−η) for fixed 0<η≤1 then s(k)≥η log_α Q−O(log log Q)
+        for every proper shift. For max(a_i−1)=o(Q) the bounds also give qualitative
+        divergence.
+  provenance:
+    evidence_ids:
+    - E-2cd2f14f1a935731b3c0abd3e8dc7dd2
+    source_ids:
+    - S-79c84c55ed615649a7f1f417ce2de765
+    derivation:
+      kind: calculated
+      method: Without the mass hypothesis
+      inputs:
+      - Growing distinct least cycles with inherited M=O(Q^5.116201) and Δ=O(M^(−.0558)).
+        No fixed numerical verification premise.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

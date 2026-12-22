@@ -1,0 +1,43 @@
+id: C-d2b67765138259b8b3127be5b68e7806
+statement: At Q=412584135936 or 825168271872, an order-three rotation with exactly
+  seven changes must have J>Q/3. No corresponding conclusion is drawn here at order
+  23. Conditional on convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1c4573d66b285f1c90a37574e9d064d8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Numerical results use convergence below F=2075 times 2^60.
+    observed: {}
+  outcome:
+    name: Three copies at seven changes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q=412584135936 or 825168271872, an order-three rotation with exactly
+        seven changes must have J>Q/3. No corresponding conclusion is drawn here at
+        order 23. Conditional on convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-1c4573d66b285f1c90a37574e9d064d8
+    source_ids:
+    - S-830b317714ad54e99244aab7a76c80d1
+    - S-ba01859832685aedbfd6079df20cc1bb
+    derivation:
+      kind: calculated
+      method: Three copies at seven changes
+      inputs:
+      - Numerical results use convergence below F=2075 times 2^60.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

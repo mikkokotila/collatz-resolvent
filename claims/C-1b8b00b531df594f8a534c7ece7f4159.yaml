@@ -1,0 +1,38 @@
+id: C-1b8b00b531df594f8a534c7ece7f4159
+statement: With B₀=log₂ M+δ one has W+δ≥2[gQα^(−s)−B₀(1−α^(−s))]/(1−α^(−s/2)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-67ec69af198a58bdb06b82bef3c9def1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Geometric growth over one lap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With B₀=log₂ M+δ one has W+δ≥2[gQα^(−s)−B₀(1−α^(−s))]/(1−α^(−s/2)).
+  provenance:
+    evidence_ids:
+    - E-67ec69af198a58bdb06b82bef3c9def1
+    source_ids:
+    - S-79c84c55ed615649a7f1f417ce2de765
+    derivation:
+      kind: calculated
+      method: Geometric growth over one lap
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

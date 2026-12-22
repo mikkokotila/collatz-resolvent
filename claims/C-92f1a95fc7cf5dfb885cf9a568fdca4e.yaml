@@ -1,0 +1,40 @@
+id: C-92f1a95fc7cf5dfb885cf9a568fdca4e
+statement: In width/proof.md §1 with r=e, ρ=g/α and h blocks longer than C=log₂(Y+1),
+  the count n of odd states ≤Y satisfies n≤[(r−h)b(1+hρ)+h(h+1)](C+g)/α+hρ(L−n).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-a12e35e657345ca1bc2a56e8c699dd63
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Distribution at a given height
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In width/proof.md §1 with r=e, ρ=g/α and h blocks longer than C=log₂(Y+1),
+        the count n of odd states ≤Y satisfies n≤[(r−h)b(1+hρ)+h(h+1)](C+g)/α+hρ(L−n).
+  provenance:
+    evidence_ids:
+    - E-a12e35e657345ca1bc2a56e8c699dd63
+    source_ids:
+    - S-f6420908fd3a56b3b6e63aca0f9674b5
+    derivation:
+      kind: calculated
+      method: Distribution at a given height
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

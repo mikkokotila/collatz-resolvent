@@ -1,0 +1,40 @@
+id: C-e8b521cf73315e8f81a48a1711317dbf
+statement: For blocks of length t_i and sum t_i+e_i using the minimum terminal letter,
+  write h_i for the least starting log and R₀=gL−Σe_i+δ. Then t_i+e_i≤h_i+R₀.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2ba7cc0577a5557e86df181b1bd721a5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - No width, mass or verification assumption.
+    observed: {}
+  outcome:
+    name: Two translations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For blocks of length t_i and sum t_i+e_i using the minimum terminal letter,
+        write h_i for the least starting log and R₀=gL−Σe_i+δ. Then t_i+e_i≤h_i+R₀.
+  provenance:
+    evidence_ids:
+    - E-2ba7cc0577a5557e86df181b1bd721a5
+    source_ids:
+    - S-6390caf3136955ee831c3f872da0898d
+    derivation:
+      kind: calculated
+      method: Two translations
+      inputs:
+      - No width, mass or verification assumption.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

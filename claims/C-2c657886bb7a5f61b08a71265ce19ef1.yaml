@@ -1,0 +1,42 @@
+id: C-2c657886bb7a5f61b08a71265ce19ef1
+statement: At Q=137528045312 substituting either prior peak bit cap 73475057010 or
+  73396847331 in the elementary run length estimate gives only three changes.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-7080a8a5d7b758a0be92b470809ed32d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Use the same 49 candidate pairs and convergence below F=2075 times 2^60. Impose
+        B/M≤2^w when specified.
+    observed: {}
+  outcome:
+    name: Upper heights insufficient
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At Q=137528045312 substituting either prior peak bit cap 73475057010 or
+        73396847331 in the elementary run length estimate gives only three changes.
+  provenance:
+    evidence_ids:
+    - E-7080a8a5d7b758a0be92b470809ed32d
+    source_ids:
+    - S-976f200c001553dfae587360ebd4a577
+    derivation:
+      kind: calculated
+      method: Upper heights insufficient
+      inputs:
+      - Use the same 49 candidate pairs and convergence below F=2075 times 2^60. Impose
+        B/M≤2^w when specified.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1

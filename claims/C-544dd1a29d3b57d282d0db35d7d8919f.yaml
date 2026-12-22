@@ -1,0 +1,40 @@
+id: C-544dd1a29d3b57d282d0db35d7d8919f
+statement: If MΔ≥cQ for fixed c>0 then s(k)≫_c√(Q/J) at every nonzero rotation.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-95533d51e3c45306a68b2d35da479c2e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer Collatz cycles of least odd period Q with distinct
+        odd states x_i and 2^a_i x_(i+1)=3x_i+1. Shortcut period P=sum a_i, M=min
+        x_i, B=max x_i. Logs binary, α=log₂3, g=α−1, Δ=P ln2−Q ln3, δ=Δ/ln2. For 0<k<Q
+        put L=gcd(k,Q), b=Q/L, s=s(k) the number of differing individual letters a_i
+        and a_(i+k), J=max |a_i−a_(i+k)|. No width bound except as specified.
+      - Growing distinct least cycles with inherited M=O(Q^5.116201) and Δ=O(M^(−.0558)).
+        No fixed numerical verification premise.
+    observed: {}
+  outcome:
+    name: Large differences at positive mass
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If MΔ≥cQ for fixed c>0 then s(k)≫_c√(Q/J) at every nonzero rotation.
+  provenance:
+    evidence_ids:
+    - E-95533d51e3c45306a68b2d35da479c2e
+    source_ids:
+    - S-79c84c55ed615649a7f1f417ce2de765
+    derivation:
+      kind: calculated
+      method: Large differences at positive mass
+      inputs:
+      - Growing distinct least cycles with inherited M=O(Q^5.116201) and Δ=O(M^(−.0558)).
+        No fixed numerical verification premise.
+edition:
+  submission_id: RUN-3a493ce4571fe959e4249d352f0b8167
+  number: 1
