@@ -1,0 +1,43 @@
+id: C-0484232c3dca528ebcda28900963308e
+statement: For V>v and UQ>VP, retain tails of at least S odd sites after dropping
+  K≥1 groups at the beginning of each implied interval, K+S≤V. For n retained intervals
+  at most nK+(D−n)max(K,V−v) odd sites are discarded and n≥1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-87d488f20148518fa560ca570fbb23a2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is
+        maximum 3^k/2^h over positive paths with k odd departures in h steps, including
+        the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical
+        reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013
+        unless varied. D=vP−uQ. Short trial contacts may be empty.
+      - Adjacent positive u/v<log₂3<U/V, vU−uV=1, 0≤ε<v ln3−u ln2. D=vP−uQ.
+    observed: {}
+  outcome:
+    name: Short gaps
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For V>v and UQ>VP, retain tails of at least S odd sites after dropping
+        K≥1 groups at the beginning of each implied interval, K+S≤V. For n retained
+        intervals at most nK+(D−n)max(K,V−v) odd sites are discarded and n≥1.
+  provenance:
+    evidence_ids:
+    - E-87d488f20148518fa560ca570fbb23a2
+    source_ids:
+    - S-fe6a7d6199e75075b566710643de7ab4
+    derivation:
+      kind: calculated
+      method: Short gaps
+      inputs:
+      - Adjacent positive u/v<log₂3<U/V, vU−uV=1, 0≤ε<v ln3−u ln2. D=vP−uQ.
+edition:
+  submission_id: RUN-4bb0513b295bafb7b509f9655e4a9b59
+  number: 1

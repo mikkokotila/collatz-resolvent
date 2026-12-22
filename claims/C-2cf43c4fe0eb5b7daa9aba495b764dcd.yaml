@@ -1,0 +1,45 @@
+id: C-2cf43c4fe0eb5b7daa9aba495b764dcd
+statement: Upper D_96 totals on blocks of 96+h shortcut dates at price 2430·2^60 for
+  h=0,1,6,7,8,9,10 respectively are 20.664384,20.836912,21.701121,21.713402,22.219914,22.450225,22.559930.
+  For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60,
+  all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-54fa165d888b5d508803353ceacb10dc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is
+        maximum 3^k/2^h over positive paths with k odd departures in h steps, including
+        the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical
+        reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013
+        unless varied. D=vP−uQ. Short trial contacts may be empty.
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+    observed: {}
+  outcome:
+    name: Charging longer blocks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Upper D_96 totals on blocks of 96+h shortcut dates at price 2430·2^60
+        for h=0,1,6,7,8,9,10 respectively are 20.664384,20.836912,21.701121,21.713402,22.219914,22.450225,22.559930.
+        For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times
+        2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-54fa165d888b5d508803353ceacb10dc
+    source_ids:
+    - S-db04d02511cb56ca93d431d78f27cdbb
+    derivation:
+      kind: calculated
+      method: Charging longer blocks
+      inputs:
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+edition:
+  submission_id: RUN-4bb0513b295bafb7b509f9655e4a9b59
+  number: 1

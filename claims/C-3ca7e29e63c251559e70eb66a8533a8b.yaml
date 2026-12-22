@@ -1,0 +1,43 @@
+id: C-3ca7e29e63c251559e70eb66a8533a8b
+statement: At most D half-open intervals cover the lap disjointly. Every qualifying
+  path to each vertex uses at least the elapsed number of odd and shortcut steps on
+  its interval, simultaneously.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-37d7540cdd96534283a55208144bb9dd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is
+        maximum 3^k/2^h over positive paths with k odd departures in h steps, including
+        the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical
+        reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013
+        unless varied. D=vP−uQ. Short trial contacts may be empty.
+      - Adjacent positive u/v<log₂3<U/V, vU−uV=1, 0≤ε<v ln3−u ln2. D=vP−uQ.
+    observed: {}
+  outcome:
+    name: Both clocks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At most D half-open intervals cover the lap disjointly. Every qualifying
+        path to each vertex uses at least the elapsed number of odd and shortcut steps
+        on its interval, simultaneously.
+  provenance:
+    evidence_ids:
+    - E-37d7540cdd96534283a55208144bb9dd
+    source_ids:
+    - S-fe6a7d6199e75075b566710643de7ab4
+    derivation:
+      kind: calculated
+      method: Both clocks
+      inputs:
+      - Adjacent positive u/v<log₂3<U/V, vU−uV=1, 0≤ε<v ln3−u ln2. D=vP−uQ.
+edition:
+  submission_id: RUN-4bb0513b295bafb7b509f9655e4a9b59
+  number: 1

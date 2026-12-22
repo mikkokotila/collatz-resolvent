@@ -1,0 +1,45 @@
+id: C-b3eecb0dec775d2396bff0588fca90f1
+statement: For cumulative divisions S_i, the levels S_i−floor(iP/Q) change at least
+  25973667985 times when sorted cyclically by iP modulo Q. For (P,Q)=(1474268398261,930159797213)
+  and convergence below F=2075 times 2^60, all widths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e8f055e05c7e5113b8b182be6cbdfc77
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is
+        maximum 3^k/2^h over positive paths with k odd departures in h steps, including
+        the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical
+        reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013
+        unless varied. D=vP−uQ. Short trial contacts may be empty.
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+    observed: {}
+  outcome:
+    name: Phase order
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For cumulative divisions S_i, the levels S_i−floor(iP/Q) change at least
+        25973667985 times when sorted cyclically by iP modulo Q. For (P,Q)=(1474268398261,930159797213)
+        and convergence below F=2075 times 2^60, all widths.
+  provenance:
+    evidence_ids:
+    - E-e8f055e05c7e5113b8b182be6cbdfc77
+    source_ids:
+    - S-7913eb6c66db5cb884a3b5b2ec677690
+    - S-a9a38162bda851088dad38e9e5efdd6c
+    - S-8f47ae96f2935d63b674ce530e6afad8
+    derivation:
+      kind: calculated
+      method: Phase order
+      inputs:
+      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+edition:
+  submission_id: RUN-4bb0513b295bafb7b509f9655e4a9b59
+  number: 1

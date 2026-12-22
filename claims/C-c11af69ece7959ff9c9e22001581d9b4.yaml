@@ -1,0 +1,43 @@
+id: C-c11af69ece7959ff9c9e22001581d9b4
+statement: On either clock of length n for any integer m≥0 at most Dm sites admit
+  a qualifying arrival with age below m on that clock. For n=aD+b with 0≤b<D the sum
+  of minimum ages is at least Da(a−1)/2+ab.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-80b7ec9a382a543f85a1382f860857c6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
+        to (3x+1)/2. Least shortcut period P with Q odd sites, Δ=P ln2−Q ln3. G is
+        maximum 3^k/2^h over positive paths with k odd departures in h steps, including
+        the empty path. Qualifying gain is at least G/(1+ε). No width limit. For numerical
+        reference windows V=72057431991, U=114208327604, and v=65470613321, u=103768467013
+        unless varied. D=vP−uQ. Short trial contacts may be empty.
+      - Adjacent positive u/v<log₂3<U/V, vU−uV=1, 0≤ε<v ln3−u ln2. D=vP−uQ.
+    observed: {}
+  outcome:
+    name: All thresholds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On either clock of length n for any integer m≥0 at most Dm sites admit
+        a qualifying arrival with age below m on that clock. For n=aD+b with 0≤b<D
+        the sum of minimum ages is at least Da(a−1)/2+ab.
+  provenance:
+    evidence_ids:
+    - E-80b7ec9a382a543f85a1382f860857c6
+    source_ids:
+    - S-fe6a7d6199e75075b566710643de7ab4
+    derivation:
+      kind: calculated
+      method: All thresholds
+      inputs:
+      - Adjacent positive u/v<log₂3<U/V, vU−uV=1, 0≤ε<v ln3−u ln2. D=vP−uQ.
+edition:
+  submission_id: RUN-4bb0513b295bafb7b509f9655e4a9b59
+  number: 1
