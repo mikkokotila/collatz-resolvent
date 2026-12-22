@@ -1,0 +1,44 @@
+id: C-7858c94c4a2555468233f09902aa4470
+statement: At any unequal boundary of two odd trajectories with incoming mismatch
+  D, outgoing smaller cost V and incoming length n, the local exclusion also applies
+  to the pair divided by its gcd.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-968fad42eee45be9a84a2f18e80304a8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz dynamics 2^a_i z_(i+1)=3z_i+1. For a cycle use
+        nontrivial least odd period Q, shortcut period P=sum a_i, Δ=P ln2−Q ln3, M=min
+        z_i, g=log₂3−1, α=1+g. s(k) counts unequal individual letters a_i and a_(i+k)
+        in a full lap. No width restriction. In local claims X<Y denote distinct odd
+        states. In the separate many-copy cost argument X denotes 3FΔ as specified
+        there.
+      - Only the stated local hypotheses. No verification floor or bound on period.
+    observed: {}
+  outcome:
+    name: Use at arbitrary periods
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At any unequal boundary of two odd trajectories with incoming mismatch
+        D, outgoing smaller cost V and incoming length n, the local exclusion also
+        applies to the pair divided by its gcd.
+  provenance:
+    evidence_ids:
+    - E-968fad42eee45be9a84a2f18e80304a8
+    source_ids:
+    - S-a7e0afea8f415c0dafe8d70d55d1dfac
+    - S-0df6992535c5578a9dc2735e53677087
+    derivation:
+      kind: calculated
+      method: Use at arbitrary periods
+      inputs:
+      - Only the stated local hypotheses. No verification floor or bound on period.
+edition:
+  submission_id: RUN-3d0224da481847c686a461d1a7465a21
+  number: 1

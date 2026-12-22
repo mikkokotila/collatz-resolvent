@@ -1,0 +1,17 @@
+id: E-44a1e6eb84bd52019428913d9b646ff2
+kind: derivation
+summary: The final solver handles both signs and uses strict positivity. It uses separately
+  named rational log endpoints. A prior integer display error was also removed. These
+  failed calculations do not supply bounds.
+source_ids:
+- S-fa1ad9a9eda25458b76537a9f6c0a3b0
+- S-a4d682d095dc5ce88f59cbf49dba5007
+independent: false
+limitations:
+- Mathematical arguments and exact rational or integer checks. The external floor
+  and earlier prefix estimates are inherited when used. No new proof-kernel verification.
+  No inference from finite proxy scales to the actual period sizes, no additional
+  period loss or universal exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-ef55b050856a5840b8a18cd4d8c518c3

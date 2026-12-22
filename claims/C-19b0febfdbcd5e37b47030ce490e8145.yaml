@@ -1,0 +1,47 @@
+id: C-19b0febfdbcd5e37b47030ce490e8145
+statement: In the preceding M case put Z=Σ min(e_i,K)/g. If rX≥Z+[3+(r−1)K](r−1)u,
+  at most r−2 proper rotations have s(k)≤u and every such rotation has order less
+  than r.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-80d72f41b625520591d5f48317f4e6b7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive odd Collatz dynamics 2^a_i z_(i+1)=3z_i+1. For a cycle use
+        nontrivial least odd period Q, shortcut period P=sum a_i, Δ=P ln2−Q ln3, M=min
+        z_i, g=log₂3−1, α=1+g. s(k) counts unequal individual letters a_i and a_(i+k)
+        in a full lap. No width restriction. In local claims X<Y denote distinct odd
+        states. In the separate many-copy cost argument X denotes 3FΔ as specified
+        there.
+      - Any nontrivial positive integer cycle. Choose 1≤F≤M, X=3FΔ, and let the interval
+        estimate be ΣF/z_i≤σn+B with 0<σ≤1, B≥0. For one track also assume X<σQ. e_i=a_i−1.
+        Use r distinct translates including zero.
+    observed: {}
+  outcome:
+    name: Small distances and order
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the preceding M case put Z=Σ min(e_i,K)/g. If rX≥Z+[3+(r−1)K](r−1)u,
+        at most r−2 proper rotations have s(k)≤u and every such rotation has order
+        less than r.
+  provenance:
+    evidence_ids:
+    - E-80d72f41b625520591d5f48317f4e6b7
+    source_ids:
+    - S-37c7535447795a27b739b0bab82c59ff
+    derivation:
+      kind: calculated
+      method: Small distances and order
+      inputs:
+      - Any nontrivial positive integer cycle. Choose 1≤F≤M, X=3FΔ, and let the interval
+        estimate be ΣF/z_i≤σn+B with 0<σ≤1, B≥0. For one track also assume X<σQ. e_i=a_i−1.
+        Use r distinct translates including zero.
+edition:
+  submission_id: RUN-3d0224da481847c686a461d1a7465a21
+  number: 1
