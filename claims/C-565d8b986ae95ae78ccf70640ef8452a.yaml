@@ -1,0 +1,54 @@
+id: C-565d8b986ae95ae78ccf70640ef8452a
+statement: Positive integer shortcut cycle, least shortcut period P, Q odd departures,
+  Δ=P ln2−Q ln3, arbitrary width. Also positive rational affine closures with Δ>0.
+  Direct proof. No verification floor or logarithmic bound. For any stride 1≤q≤Q and
+  orbit I=s+qℤ modulo Q, let V_i be prior cumulative divisions, D_i=V_i−iP/Q and H
+  its range on I. Then Z_i=2^D_i y_i for odd state y_i has common q-link multiplier
+  exp(−qΔ/Q) and max_I y≤2^H((3/2)^q−1)/(1−exp(−qΔ/Q)). On all odd indices Z lies
+  between 2^minD and 2^maxD divided by 3(exp(Δ/Q)−1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-23414f91c3ac5b47aade3622d29527ad
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision bf69cd50 of the positive shortcut Collatz model.
+      - Positive integer shortcut cycle, least shortcut period P, Q odd departures,
+        Δ=P ln2−Q ln3, arbitrary width. Also positive rational affine closures with
+        Δ>0.
+      - Direct proof. No verification floor or logarithmic bound.
+      - The range factor matters.
+    observed: {}
+  outcome:
+    name: Cyclic spacing on arbitrary strides (two-seam)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Positive integer shortcut cycle, least shortcut period P, Q odd departures,
+        Δ=P ln2−Q ln3, arbitrary width. Also positive rational affine closures with
+        Δ>0. Direct proof. No verification floor or logarithmic bound. For any stride
+        1≤q≤Q and orbit I=s+qℤ modulo Q, let V_i be prior cumulative divisions, D_i=V_i−iP/Q
+        and H its range on I. Then Z_i=2^D_i y_i for odd state y_i has common q-link
+        multiplier exp(−qΔ/Q) and max_I y≤2^H((3/2)^q−1)/(1−exp(−qΔ/Q)). On all odd
+        indices Z lies between 2^minD and 2^maxD divided by 3(exp(Δ/Q)−1).
+  provenance:
+    evidence_ids:
+    - E-23414f91c3ac5b47aade3622d29527ad
+    source_ids:
+    - S-858f79f8c87b5ec881e918a8a30bafd4
+    derivation:
+      kind: calculated
+      method: Cyclic spacing on arbitrary strides (two-seam)
+      inputs:
+      - Positive integer shortcut cycle, least shortcut period P, Q odd departures,
+        Δ=P ln2−Q ln3, arbitrary width. Also positive rational affine closures with
+        Δ>0.
+      - Direct proof. No verification floor or logarithmic bound.
+      - The range factor matters.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1

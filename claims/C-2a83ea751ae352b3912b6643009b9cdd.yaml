@@ -1,0 +1,54 @@
+id: C-2a83ea751ae352b3912b6643009b9cdd
+statement: States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include
+  1≤a≤h and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1. Require h·2^d>a at the
+  chosen seam. Direct integer and rational arithmetic only. The scan covers 33 nonnegative
+  and 78 signed parameter pairs. It finds 15 signed seam and parameter choices with
+  both a simple return of length ≤6 growing on every nonempty prefix and one contracting
+  on every nonempty suffix.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-17b9becfc7815da1bf5784ba278e26c9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision bf69cd50 of the positive shortcut Collatz model.
+      - States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include 1≤a≤h
+        and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1. Require h·2^d>a at the
+        chosen seam.
+      - Direct integer and rational arithmetic only.
+      - This screen alone does not prove descent or coverage. Parameterizations need
+        not be distinct transformations.
+    observed: {}
+  outcome:
+    name: Changes of closed division words (one-05)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include
+        1≤a≤h and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1. Require h·2^d>a
+        at the chosen seam. Direct integer and rational arithmetic only. The scan
+        covers 33 nonnegative and 78 signed parameter pairs. It finds 15 signed seam
+        and parameter choices with both a simple return of length ≤6 growing on every
+        nonempty prefix and one contracting on every nonempty suffix.
+  provenance:
+    evidence_ids:
+    - E-17b9becfc7815da1bf5784ba278e26c9
+    source_ids:
+    - S-8926f1e12e655d9aad0e4691dc4face5
+    derivation:
+      kind: calculated
+      method: Changes of closed division words (one-05)
+      inputs:
+      - States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include 1≤a≤h
+        and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1. Require h·2^d>a at the
+        chosen seam.
+      - Direct integer and rational arithmetic only.
+      - This screen alone does not prove descent or coverage. Parameterizations need
+        not be distinct transformations.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1

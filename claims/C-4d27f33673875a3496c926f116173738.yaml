@@ -1,0 +1,55 @@
+id: C-4d27f33673875a3496c926f116173738
+statement: Ordinary positive shortcut Collatz. T halves even inputs and maps odd x
+  to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width restriction.
+  A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B on the
+  specified parity word. A seam is a chosen block boundary. No floor or external logarithm
+  bound. On a closed list of distinct odd seams joined by individually contracting
+  blocks, each with q≥1 odd steps, all blocks have different division words. The range
+  of seam values is below 2^(1+ceil(q log₂3)), with no bound on block count. For common
+  division total p the range is below 2^p.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9f5e603838ac5297ba344fe3bebef161
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. T halves even inputs and maps odd x to
+        (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width
+        restriction.
+      - A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B
+        on the specified parity word. A seam is a chosen block boundary. No floor
+        or external logarithm bound.
+    observed: {}
+  outcome:
+    name: No repeat in a contracting partition of equal odd lengths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. T halves even inputs and maps odd
+        x to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No
+        width restriction. A block of p shortcuts containing q odd departures sends
+        x to 3^q 2^(−p)x+B on the specified parity word. A seam is a chosen block
+        boundary. No floor or external logarithm bound. On a closed list of distinct
+        odd seams joined by individually contracting blocks, each with q≥1 odd steps,
+        all blocks have different division words. The range of seam values is below
+        2^(1+ceil(q log₂3)), with no bound on block count. For common division total
+        p the range is below 2^p.
+  provenance:
+    evidence_ids:
+    - E-9f5e603838ac5297ba344fe3bebef161
+    source_ids:
+    - S-08e0f147c9a05126b177221050479b1d
+    derivation:
+      kind: calculated
+      method: No repeat in a contracting partition of equal odd lengths
+      inputs:
+      - A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B
+        on the specified parity word. A seam is a chosen block boundary. No floor
+        or external logarithm bound.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1

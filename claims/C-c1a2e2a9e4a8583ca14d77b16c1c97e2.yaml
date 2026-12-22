@@ -1,0 +1,53 @@
+id: C-c1a2e2a9e4a8583ca14d77b16c1c97e2
+statement: Ordinary positive shortcut Collatz. T halves even inputs and maps odd x
+  to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width restriction.
+  A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B on the
+  specified parity word. A seam is a chosen block boundary. No floor or external logarithm
+  bound. On each periodic orbit of first multiplicative contractions with maximum
+  wait L, the seam range is below both 2^L/6 and 2L·2^(19L/20). All s-bit parity prefixes
+  at the seams are distinct if 2^s is at least either upper bound.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ba4d84012d685a64be6013ef317a9509
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. T halves even inputs and maps odd x to
+        (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No width
+        restriction.
+      - A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B
+        on the specified parity word. A seam is a chosen block boundary. No floor
+        or external logarithm bound.
+    observed: {}
+  outcome:
+    name: Distinct parity prefixes on first contractions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. T halves even inputs and maps odd
+        x to (3x+1)/2. P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3. No
+        width restriction. A block of p shortcuts containing q odd departures sends
+        x to 3^q 2^(−p)x+B on the specified parity word. A seam is a chosen block
+        boundary. No floor or external logarithm bound. On each periodic orbit of
+        first multiplicative contractions with maximum wait L, the seam range is below
+        both 2^L/6 and 2L·2^(19L/20). All s-bit parity prefixes at the seams are distinct
+        if 2^s is at least either upper bound.
+  provenance:
+    evidence_ids:
+    - E-ba4d84012d685a64be6013ef317a9509
+    source_ids:
+    - S-08e0f147c9a05126b177221050479b1d
+    derivation:
+      kind: calculated
+      method: Distinct parity prefixes on first contractions
+      inputs:
+      - A block of p shortcuts containing q odd departures sends x to 3^q 2^(−p)x+B
+        on the specified parity word. A seam is a chosen block boundary. No floor
+        or external logarithm bound.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1

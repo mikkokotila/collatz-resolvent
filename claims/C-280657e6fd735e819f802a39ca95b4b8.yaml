@@ -1,0 +1,46 @@
+id: C-280657e6fd735e819f802a39ca95b4b8
+statement: States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include
+  1≤a≤h and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1. Direct integer and rational
+  arithmetic only. A shortest input with no path from any state in the (h,a)=(2,7)
+  graph is 233321, and one for (3,11) is 3323.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-49413301703f5d669616fb3dcdb852f5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision bf69cd50 of the positive shortcut Collatz model.
+      - States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include 1≤a≤h
+        and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1.
+      - Direct integer and rational arithmetic only.
+      - Counterexample to full coverage. This tests the two named bounded graphs only.
+    observed: {}
+  outcome:
+    name: Changes of closed division words (one-13)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include
+        1≤a≤h and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1. Direct integer
+        and rational arithmetic only. A shortest input with no path from any state
+        in the (h,a)=(2,7) graph is 233321, and one for (3,11) is 3323.
+  provenance:
+    evidence_ids:
+    - E-49413301703f5d669616fb3dcdb852f5
+    source_ids:
+    - S-8926f1e12e655d9aad0e4691dc4face5
+    derivation:
+      kind: calculated
+      method: Changes of closed division words (one-13)
+      inputs:
+      - States 0≤d≤3, |b|≤64, v in {1,2,3}, V≥1, h in {1,2,3,4,6,8,9}. Include 1≤a≤h
+        and the signed sensitivity h<a<8h, a≤32, gcd(a,h)=1.
+      - Direct integer and rational arithmetic only.
+      - Counterexample to full coverage. This tests the two named bounded graphs only.
+edition:
+  submission_id: RUN-ec6c6b9ccb17cd2aa1960bd931000ae7
+  number: 1
