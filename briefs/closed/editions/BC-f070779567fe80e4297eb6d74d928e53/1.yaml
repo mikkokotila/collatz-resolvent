@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-f070779567fe80e4297eb6d74d928e53
 submission_id: RUN-f070779567fe80e4297eb6d74d928e53
 input_method: source_material
-submission_sha256: a2c93e64d8a497cd4d89a06644df88cd14f8f4eddbac7b9e37135a65ea50432f
-completed_at: '2026-12-22T08:23:34.986754Z'
+submission_sha256: b684dc8a3bfc1fc4e7533940c59099886e039948faaac01ffd649fdcf1ada696
+completed_at: '2026-12-22T08:25:08.298489Z'
 claim_dispositions:
 - candidate_id: c-d6a825a618a43697fde79cbbd2e91200
   disposition: created
@@ -456,6 +456,17 @@ claim_dispositions:
     supplies every lower height used in the proofs. At most F cycles are omitted because
     each such ancestor has a unique eventual cycle. A finite set of finite terms preserves
     convergence.
+- candidate_id: c-windowage
+  disposition: created
+  claim_id: C-ccb8ff687c5c55fc91c472bf2c6d0521
+  reason: The exponent equals the odd count difference on the two remaining genuine
+    paths to the common endpoint, of lengths m_i−17 and m_i−18.
+- candidate_id: c-sublog
+  disposition: created
+  claim_id: C-6b324caf17555435866d7ad838054bbc
+  reason: At every break |w_t|≤u_i+17. For any sufficiently small η>0 the full-lap
+    cost is eventually bounded by η log₂ Z. Only finitely many cycles can have Z bounded
+    since the translated starts are distinct.
 - candidate_id: c-method
   disposition: created
   claim_id: C-a33ff6f76a105cf582ffea8f00b95183
@@ -706,6 +717,7 @@ created:
   - claims/C-662c4dbf3183577382a6d0f7ffc99635.yaml
   - claims/C-677ff0f2e9415265b3bdc36e6b804e67.yaml
   - claims/C-6a75acc7c374532eb90d0ff16c28608e.yaml
+  - claims/C-6b324caf17555435866d7ad838054bbc.yaml
   - claims/C-713fd4bf33e25f3eab63f893ebb55c06.yaml
   - claims/C-73e77ba1661950289185d47c215b8bb0.yaml
   - claims/C-7549c7d8732d54ffa98cc3168cf08f0f.yaml
@@ -752,6 +764,7 @@ created:
   - claims/C-c6ebc38b4a5250daa9d4c956e5f9e4ba.yaml
   - claims/C-c9123de90a175801a0074237d8bb5409.yaml
   - claims/C-c9907532a387515a98bcb0ba9247ad46.yaml
+  - claims/C-ccb8ff687c5c55fc91c472bf2c6d0521.yaml
   - claims/C-cd4e80de9476541db2bc65bb9fef337a.yaml
   - claims/C-ce9176dd9e8f5333a35ecb2f31130f4b.yaml
   - claims/C-cf55accf1994569392b2e78c418bedb5.yaml
@@ -784,6 +797,7 @@ created:
   - evidence/E-07df2f3f3564555da8cdc4e941dedb69.yaml
   - evidence/E-08a9887c4da25e94ab1a07ecdbf0db96.yaml
   - evidence/E-08b8648ff3295fa88dfb3a2b2c3083d7.yaml
+  - evidence/E-09aca48ea9625c92affda69368f5c791.yaml
   - evidence/E-0bbe0ebeaae15f00af70e2c508f2b8a4.yaml
   - evidence/E-0c2f026eda2f5d9e9a2ddce44eb85bb0.yaml
   - evidence/E-1003c548c8005d8785e1747cb72699db.yaml
@@ -820,6 +834,7 @@ created:
   - evidence/E-5778a0a322f6566db0fd5fe4e09de569.yaml
   - evidence/E-5d61acc0b9e9573f85c9c673e9dd9629.yaml
   - evidence/E-5f1080fa8e4b500c982699c6787b9ee4.yaml
+  - evidence/E-6255b3042e875ca3bf4f9aec9dc5e845.yaml
   - evidence/E-637cfdb6ce3952719c4c96058b4414d7.yaml
   - evidence/E-64f809ea2dfd5b5e8caea28914110baf.yaml
   - evidence/E-68ba795753215bd695e0c3c0752b6410.yaml
@@ -870,7 +885,6 @@ created:
   - evidence/E-c495928f398c5bc096c9d85b3d83662e.yaml
   - evidence/E-c5deb4583b9f5305a4ac87cff1d77ee1.yaml
   - evidence/E-c82337b12a4051d18716b4b0ac456b6f.yaml
-  - evidence/E-c82712b0794650c39b3fcf592f982281.yaml
   - evidence/E-c9ee195b82ed54928cb8cb331ecb3464.yaml
   - evidence/E-ca32b613061d5c4eb33ba37676f91ddd.yaml
   - evidence/E-cc252912e6b9507fa3926799a117990e.yaml
@@ -883,6 +897,7 @@ created:
   - evidence/E-dcebe804c46d5ee1afd9bfe817a35271.yaml
   - evidence/E-dcf3bba66cbb597192b43dfaf5ba28f4.yaml
   - evidence/E-df20a2ba955651e189a92d7ad1eaa4ed.yaml
+  - evidence/E-e2f79105c1e45ca9a69ae00f0f03f112.yaml
   - evidence/E-e33dab3eb1e85cdd9828f72f49630ec1.yaml
   - evidence/E-e5447970bc245d4da30848ed56609b07.yaml
   - evidence/E-e62bca8765f55250b9940ee642b88f2c.yaml
@@ -930,6 +945,7 @@ created:
   - graph/R-062af0dee31b55a6adf47dc665e0e4a0.yaml
   - graph/R-0639514b354053c593791af0778a6463.yaml
   - graph/R-0704b8d975ee5a09a1017d91dc4c396f.yaml
+  - graph/R-0938179296ce5a37883d0c9777e56083.yaml
   - graph/R-096e9d43e6715450b6df48be0b9c81f3.yaml
   - graph/R-09c7e3b84a6253fd9623cda77779f687.yaml
   - graph/R-0a700d5a23a25aab9b3fefbd2276edea.yaml
@@ -939,6 +955,7 @@ created:
   - graph/R-0fa5a3122056514e8ef5df79eef7e687.yaml
   - graph/R-10b354374a875342a619419a115c8bbc.yaml
   - graph/R-10ce416ea1a7553184c3ee901a53c9cd.yaml
+  - graph/R-1131ff17c74f5f9098b2c1071da1b527.yaml
   - graph/R-12bc55f14beb54b184be117c5fa6aa2b.yaml
   - graph/R-12da7eef532d57ffb8bbe5cf8fc2e941.yaml
   - graph/R-139f6929ce53532e93bf3259954a54a2.yaml
@@ -987,12 +1004,14 @@ created:
   - graph/R-2dc67a3d24e2524aaf65c5f770dd84b0.yaml
   - graph/R-2f06ed121a655950af55fecfd9e6680e.yaml
   - graph/R-2f25e73974c05d909a8a8fb389c511ab.yaml
+  - graph/R-2f899c1ec86754738772c8c17c735f53.yaml
   - graph/R-30234523faa152688d50a75c9ae85274.yaml
   - graph/R-30280e31230558668712ba2b4db492db.yaml
   - graph/R-30accbb29f9a595db655ca6f1ad4eca8.yaml
   - graph/R-31ae1bde2cb55d7b88c7bce2d5fb785d.yaml
   - graph/R-31b47bd5d60259faba33a9d62713edff.yaml
   - graph/R-34ad6bdf3893523d8500d0e9d199179b.yaml
+  - graph/R-354294bde1ba51cba2fca2c5e0fd3b20.yaml
   - graph/R-354922196a8f56a5ad364a84e145f80e.yaml
   - graph/R-35a17473dc0c5fc4a4043676df7fdb5a.yaml
   - graph/R-36cd808b7e965d0f8b9b22fd1dc5480b.yaml
@@ -1027,6 +1046,7 @@ created:
   - graph/R-47bcbf386af651d594eb254491e56d2e.yaml
   - graph/R-488994dced055ff4b40a356953426c48.yaml
   - graph/R-4953accacd14588aa5006072a2df6e99.yaml
+  - graph/R-4974b65de9cf50818f50b3ea580858ab.yaml
   - graph/R-4a6fd40b54c25fc6bd2e6a90442c8364.yaml
   - graph/R-4b227b39e0b95c28b545a2698e78f498.yaml
   - graph/R-4bc23c253fc45b57970fb450a70f56d2.yaml
@@ -1051,6 +1071,7 @@ created:
   - graph/R-5540da89780251d2bc6d5fb064a20f4d.yaml
   - graph/R-55ffcee747a15460911b9ccf0bdd8e39.yaml
   - graph/R-5a5525c067e4518785d9378500748374.yaml
+  - graph/R-5a688afc28e85bbeaf2181b770a5c2c2.yaml
   - graph/R-5c5928510fa5548f8f738959fbabc6b3.yaml
   - graph/R-5d7dffe9ac2b55c4b169e6af87ba8d4b.yaml
   - graph/R-5daee4385eff5067b5292658a4107443.yaml
@@ -1154,6 +1175,7 @@ created:
   - graph/R-901b08a4e6755b02a63cff94d02c4858.yaml
   - graph/R-9046249238aa546fbbb77c6ab56fafc9.yaml
   - graph/R-906c78da92045e93856d20304ae90765.yaml
+  - graph/R-9072cba688e3579d8e3308a97d477719.yaml
   - graph/R-90950cc7c620568aaf580635f3f04f29.yaml
   - graph/R-91d08eeb3e9f580e8fbac1a8b80a3c61.yaml
   - graph/R-924d699427475a80a3299368072afba2.yaml
@@ -1217,6 +1239,7 @@ created:
   - graph/R-b48299078e1a5ce295896e6f943416b3.yaml
   - graph/R-b50b114f133f583cb6dd282e67acf4e0.yaml
   - graph/R-b5483f1fd15e5ed0847ec39e1a708597.yaml
+  - graph/R-b5d6313211af58e6a0b7be7618ff13f9.yaml
   - graph/R-b6bb68dc8c43594db7a2cfad56463de5.yaml
   - graph/R-b7194045a2f15cf693706ce1bf964e38.yaml
   - graph/R-b7e6e30b31145b32b54614ec5f9acfb3.yaml
@@ -1305,6 +1328,7 @@ created:
   - graph/R-dc5d3f1bf3475590a26cb5857f9de21e.yaml
   - graph/R-dc6932ddc14355dcab143fdef6e4814d.yaml
   - graph/R-dc7757f3d3f95fb7bf1f783a0ebe429f.yaml
+  - graph/R-dca9aa9926ce534f8accb8c7c0c4a5d8.yaml
   - graph/R-dd1314cc0c3a5b8fbe8933643fa0c1a6.yaml
   - graph/R-dd4b7653c6db5d368b2ed2d559d88e00.yaml
   - graph/R-ddb03317931659e1aad4381968c41af4.yaml
@@ -1424,6 +1448,7 @@ touched_files:
 - claims/C-662c4dbf3183577382a6d0f7ffc99635.yaml
 - claims/C-677ff0f2e9415265b3bdc36e6b804e67.yaml
 - claims/C-6a75acc7c374532eb90d0ff16c28608e.yaml
+- claims/C-6b324caf17555435866d7ad838054bbc.yaml
 - claims/C-713fd4bf33e25f3eab63f893ebb55c06.yaml
 - claims/C-73e77ba1661950289185d47c215b8bb0.yaml
 - claims/C-7549c7d8732d54ffa98cc3168cf08f0f.yaml
@@ -1470,6 +1495,7 @@ touched_files:
 - claims/C-c6ebc38b4a5250daa9d4c956e5f9e4ba.yaml
 - claims/C-c9123de90a175801a0074237d8bb5409.yaml
 - claims/C-c9907532a387515a98bcb0ba9247ad46.yaml
+- claims/C-ccb8ff687c5c55fc91c472bf2c6d0521.yaml
 - claims/C-cd4e80de9476541db2bc65bb9fef337a.yaml
 - claims/C-ce9176dd9e8f5333a35ecb2f31130f4b.yaml
 - claims/C-cf55accf1994569392b2e78c418bedb5.yaml
@@ -1501,6 +1527,7 @@ touched_files:
 - evidence/E-07df2f3f3564555da8cdc4e941dedb69.yaml
 - evidence/E-08a9887c4da25e94ab1a07ecdbf0db96.yaml
 - evidence/E-08b8648ff3295fa88dfb3a2b2c3083d7.yaml
+- evidence/E-09aca48ea9625c92affda69368f5c791.yaml
 - evidence/E-0bbe0ebeaae15f00af70e2c508f2b8a4.yaml
 - evidence/E-0c2f026eda2f5d9e9a2ddce44eb85bb0.yaml
 - evidence/E-1003c548c8005d8785e1747cb72699db.yaml
@@ -1537,6 +1564,7 @@ touched_files:
 - evidence/E-5778a0a322f6566db0fd5fe4e09de569.yaml
 - evidence/E-5d61acc0b9e9573f85c9c673e9dd9629.yaml
 - evidence/E-5f1080fa8e4b500c982699c6787b9ee4.yaml
+- evidence/E-6255b3042e875ca3bf4f9aec9dc5e845.yaml
 - evidence/E-637cfdb6ce3952719c4c96058b4414d7.yaml
 - evidence/E-64f809ea2dfd5b5e8caea28914110baf.yaml
 - evidence/E-68ba795753215bd695e0c3c0752b6410.yaml
@@ -1587,7 +1615,6 @@ touched_files:
 - evidence/E-c495928f398c5bc096c9d85b3d83662e.yaml
 - evidence/E-c5deb4583b9f5305a4ac87cff1d77ee1.yaml
 - evidence/E-c82337b12a4051d18716b4b0ac456b6f.yaml
-- evidence/E-c82712b0794650c39b3fcf592f982281.yaml
 - evidence/E-c9ee195b82ed54928cb8cb331ecb3464.yaml
 - evidence/E-ca32b613061d5c4eb33ba37676f91ddd.yaml
 - evidence/E-cc252912e6b9507fa3926799a117990e.yaml
@@ -1600,6 +1627,7 @@ touched_files:
 - evidence/E-dcebe804c46d5ee1afd9bfe817a35271.yaml
 - evidence/E-dcf3bba66cbb597192b43dfaf5ba28f4.yaml
 - evidence/E-df20a2ba955651e189a92d7ad1eaa4ed.yaml
+- evidence/E-e2f79105c1e45ca9a69ae00f0f03f112.yaml
 - evidence/E-e33dab3eb1e85cdd9828f72f49630ec1.yaml
 - evidence/E-e5447970bc245d4da30848ed56609b07.yaml
 - evidence/E-e62bca8765f55250b9940ee642b88f2c.yaml
@@ -1624,6 +1652,7 @@ touched_files:
 - graph/R-062af0dee31b55a6adf47dc665e0e4a0.yaml
 - graph/R-0639514b354053c593791af0778a6463.yaml
 - graph/R-0704b8d975ee5a09a1017d91dc4c396f.yaml
+- graph/R-0938179296ce5a37883d0c9777e56083.yaml
 - graph/R-096e9d43e6715450b6df48be0b9c81f3.yaml
 - graph/R-09c7e3b84a6253fd9623cda77779f687.yaml
 - graph/R-0a700d5a23a25aab9b3fefbd2276edea.yaml
@@ -1633,6 +1662,7 @@ touched_files:
 - graph/R-0fa5a3122056514e8ef5df79eef7e687.yaml
 - graph/R-10b354374a875342a619419a115c8bbc.yaml
 - graph/R-10ce416ea1a7553184c3ee901a53c9cd.yaml
+- graph/R-1131ff17c74f5f9098b2c1071da1b527.yaml
 - graph/R-12bc55f14beb54b184be117c5fa6aa2b.yaml
 - graph/R-12da7eef532d57ffb8bbe5cf8fc2e941.yaml
 - graph/R-139f6929ce53532e93bf3259954a54a2.yaml
@@ -1681,12 +1711,14 @@ touched_files:
 - graph/R-2dc67a3d24e2524aaf65c5f770dd84b0.yaml
 - graph/R-2f06ed121a655950af55fecfd9e6680e.yaml
 - graph/R-2f25e73974c05d909a8a8fb389c511ab.yaml
+- graph/R-2f899c1ec86754738772c8c17c735f53.yaml
 - graph/R-30234523faa152688d50a75c9ae85274.yaml
 - graph/R-30280e31230558668712ba2b4db492db.yaml
 - graph/R-30accbb29f9a595db655ca6f1ad4eca8.yaml
 - graph/R-31ae1bde2cb55d7b88c7bce2d5fb785d.yaml
 - graph/R-31b47bd5d60259faba33a9d62713edff.yaml
 - graph/R-34ad6bdf3893523d8500d0e9d199179b.yaml
+- graph/R-354294bde1ba51cba2fca2c5e0fd3b20.yaml
 - graph/R-354922196a8f56a5ad364a84e145f80e.yaml
 - graph/R-35a17473dc0c5fc4a4043676df7fdb5a.yaml
 - graph/R-36cd808b7e965d0f8b9b22fd1dc5480b.yaml
@@ -1721,6 +1753,7 @@ touched_files:
 - graph/R-47bcbf386af651d594eb254491e56d2e.yaml
 - graph/R-488994dced055ff4b40a356953426c48.yaml
 - graph/R-4953accacd14588aa5006072a2df6e99.yaml
+- graph/R-4974b65de9cf50818f50b3ea580858ab.yaml
 - graph/R-4a6fd40b54c25fc6bd2e6a90442c8364.yaml
 - graph/R-4b227b39e0b95c28b545a2698e78f498.yaml
 - graph/R-4bc23c253fc45b57970fb450a70f56d2.yaml
@@ -1745,6 +1778,7 @@ touched_files:
 - graph/R-5540da89780251d2bc6d5fb064a20f4d.yaml
 - graph/R-55ffcee747a15460911b9ccf0bdd8e39.yaml
 - graph/R-5a5525c067e4518785d9378500748374.yaml
+- graph/R-5a688afc28e85bbeaf2181b770a5c2c2.yaml
 - graph/R-5c5928510fa5548f8f738959fbabc6b3.yaml
 - graph/R-5d7dffe9ac2b55c4b169e6af87ba8d4b.yaml
 - graph/R-5daee4385eff5067b5292658a4107443.yaml
@@ -1848,6 +1882,7 @@ touched_files:
 - graph/R-901b08a4e6755b02a63cff94d02c4858.yaml
 - graph/R-9046249238aa546fbbb77c6ab56fafc9.yaml
 - graph/R-906c78da92045e93856d20304ae90765.yaml
+- graph/R-9072cba688e3579d8e3308a97d477719.yaml
 - graph/R-90950cc7c620568aaf580635f3f04f29.yaml
 - graph/R-91d08eeb3e9f580e8fbac1a8b80a3c61.yaml
 - graph/R-924d699427475a80a3299368072afba2.yaml
@@ -1911,6 +1946,7 @@ touched_files:
 - graph/R-b48299078e1a5ce295896e6f943416b3.yaml
 - graph/R-b50b114f133f583cb6dd282e67acf4e0.yaml
 - graph/R-b5483f1fd15e5ed0847ec39e1a708597.yaml
+- graph/R-b5d6313211af58e6a0b7be7618ff13f9.yaml
 - graph/R-b6bb68dc8c43594db7a2cfad56463de5.yaml
 - graph/R-b7194045a2f15cf693706ce1bf964e38.yaml
 - graph/R-b7e6e30b31145b32b54614ec5f9acfb3.yaml
@@ -1999,6 +2035,7 @@ touched_files:
 - graph/R-dc5d3f1bf3475590a26cb5857f9de21e.yaml
 - graph/R-dc6932ddc14355dcab143fdef6e4814d.yaml
 - graph/R-dc7757f3d3f95fb7bf1f783a0ebe429f.yaml
+- graph/R-dca9aa9926ce534f8accb8c7c0c4a5d8.yaml
 - graph/R-dd1314cc0c3a5b8fbe8933643fa0c1a6.yaml
 - graph/R-dd4b7653c6db5d368b2ed2d559d88e00.yaml
 - graph/R-ddb03317931659e1aad4381968c41af4.yaml
@@ -2590,13 +2627,17 @@ connection_review:
   reason: Signed elimination. Tilted count. Untilted price.
   candidate_id: c-integral
 - considered_claim_ids:
+  - C-f926fc9a4c285e37a469bd606842ed32
+  - C-ade1decab6605416b4b42ff79557e8d2
+  - C-e4c8b459a9d2526394380c3864acebe6
   - C-812f2a65667c55079bd2a9a19ba34a2e
   - C-ef9643c92963519f9b592a66dd4e31e0
   - C-af2fa591aa195a259be52265777b98c6
   - C-a33ff6f76a105cf582ffea8f00b95183
   - C-199b35ce620657f79949cc60c4f18923
   outcome: linked
-  reason: First test. Second test. Forest prices. Nesting. Directed excess.
+  reason: First age. Second age. Third age. Fourth age. Fifth age. Forest prices.
+    Nesting. Directed excess.
   candidate_id: c-interim
 - considered_claim_ids:
   - C-cd4e80de9476541db2bc65bb9fef337a
@@ -2960,6 +3001,13 @@ connection_review:
   reason: Eligibility.
   candidate_id: c-states
 - considered_claim_ids:
+  - C-b14c5f8f643e59cfbef89191c54f0d5a
+  - C-148e9469a2dc589389764c7d4a4f178a
+  - C-cf55accf1994569392b2e78c418bedb5
+  outcome: linked
+  reason: Discounted sum. Removal of the external floor. Distinctness.
+  candidate_id: c-sublog
+- considered_claim_ids:
   - C-c9123de90a175801a0074237d8bb5409
   - C-c31607edaa6a56d588e66501a36db5fc
   outcome: linked
@@ -3048,23 +3096,30 @@ connection_review:
   reason: Runs of transient ages.
   candidate_id: c-width
 - considered_claim_ids:
+  - C-cf55accf1994569392b2e78c418bedb5
+  - C-2c3668fa3de95b8d95575a22740e9784
+  - C-bc8b9b491a1d598ca7af3490d3f6081e
+  outcome: linked
+  reason: Signed powers. Actual first meeting. Application.
+  candidate_id: c-windowage
+- considered_claim_ids:
   - C-6a75acc7c374532eb90d0ff16c28608e
   outcome: linked
   reason: Genuine steps.
   candidate_id: c-zero
 follow_up_gaps: []
 counts:
-  created_claims: 122
+  created_claims: 124
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 437
+  created_connectors: 446
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: d51608a5b60e01622c445a0f6f0cf1fef5287bf13614034a9d92dcd28d7898ae
-model_decisions_sha256: d86362695d408c1f76cdd60a701d1bd28743a8c5e073d3fa0fbbc051fba1f6ce
+model_decisions_sha256: bb67ea5d51c54eff2e660444585dbcc9e9136fc01a50889124ea734604ca47af
 admission_decisions:
   claims:
     c-d6a825a618a43697fde79cbbd2e91200:
@@ -3439,6 +3494,15 @@ admission_decisions:
         supplies every lower height used in the proofs. At most F cycles are omitted
         because each such ancestor has a unique eventual cycle. A finite set of finite
         terms preserves convergence.
+    c-windowage:
+      action: accept
+      reason: The exponent equals the odd count difference on the two remaining genuine
+        paths to the common endpoint, of lengths m_i−17 and m_i−18.
+    c-sublog:
+      action: accept
+      reason: At every break |w_t|≤u_i+17. For any sufficiently small η>0 the full-lap
+        cost is eventually bounded by η log₂ Z. Only finitely many cycles can have
+        Z bounded since the translated starts are distinct.
     c-method:
       action: accept
       reason: Use K_j≤K_h at j≥h from the same m_i. Directed logarithmic endpoints
@@ -4181,6 +4245,20 @@ admission_decisions:
       outcome: linked
       reason: Initial series. Sharper excess. Signed subtotal. Signed series. Signed
         series. Signed series. Signed series. Example.
+    c-windowage:
+      considered_claim_ids:
+      - c-translate
+      - C-2c3668fa3de95b8d95575a22740e9784
+      - c-sparse
+      outcome: linked
+      reason: Signed powers. Actual first meeting. Application.
+    c-sublog:
+      considered_claim_ids:
+      - c-sum34
+      - c-unconditional
+      - c-translate
+      outcome: linked
+      reason: Discounted sum. Removal of the external floor. Distinctness.
     c-method:
       considered_claim_ids:
       - C-551cc3310167542aab587f7f1f117be9
@@ -4283,13 +4361,17 @@ admission_decisions:
         Distinct switch count. Earlier theorem.
     c-interim:
       considered_claim_ids:
+      - c-rule7
+      - c-rule8
+      - c-rule9
       - c-rule10
       - c-rule11
       - c-combine
       - c-method
       - c-259c7a007f8e7b3b2a9c84c0cb213c24
       outcome: linked
-      reason: First test. Second test. Forest prices. Nesting. Directed excess.
+      reason: First age. Second age. Third age. Fourth age. Fifth age. Forest prices.
+        Nesting. Directed excess.
     c-physical:
       considered_claim_ids:
       - c-min12930159797213
