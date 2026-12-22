@@ -1,0 +1,44 @@
+id: C-c184f210ea605eef820fe195adbe69bb
+statement: The split leaves 65,536 lifts. A 32-bit prefix slot storing bits 14 through
+  45 retains all 24 bucket bits needed through suffix length 38. The interval beginning
+  at z_* times 3^(-s-1) is covered by five consecutive circular buckets of width 16,384.
+  Splitting at d=max(14,L-15) preserves bucket-index addition. Finite controls on
+  the 450 plan, H=96 and J=48. No convergence assumption.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-43d5e24e6844593386992c59cd7b3206
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Finite controls on the 450 plan, H=96 and J=48. No convergence assumption.
+    observed: {}
+  outcome:
+    name: Split arithmetic for coordinate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The split leaves 65,536 lifts. A 32-bit prefix slot storing bits 14 through
+        45 retains all 24 bucket bits needed through suffix length 38. The interval
+        beginning at z_* times 3^(-s-1) is covered by five consecutive circular buckets
+        of width 16,384. Splitting at d=max(14,L-15) preserves bucket-index addition.
+        Finite controls on the 450 plan, H=96 and J=48. No convergence assumption.
+  provenance:
+    evidence_ids:
+    - E-43d5e24e6844593386992c59cd7b3206
+    source_ids:
+    - S-fd77d11da7e4536d849f728cd17bc1e6
+    - S-e607f373c50f5142a30a5cbc99005f7b
+    derivation:
+      kind: calculated
+      method: Split arithmetic for coordinate
+      inputs:
+      - Finite controls on the 450 plan, H=96 and J=48. No convergence assumption.
+edition:
+  submission_id: RUN-91a29e49388fc50c6c2003ac569e53f0
+  number: 1
