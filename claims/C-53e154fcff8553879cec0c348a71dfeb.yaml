@@ -1,0 +1,45 @@
+id: C-53e154fcff8553879cec0c348a71dfeb
+statement: At u=0 the residual is 2 and k is 1 modulo six. At u=1 it is respectively
+  14,16,2,10,8,4 for k=0,1,2,3,4,5 modulo six. At k=u=1 the next source is T x with
+  full one-step increment. Assume convergence below F=2075×2^60. Nontrivial positive
+  cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3f3e2c6fd10057a4b40358be0bb26f72
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Zero and unit counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At u=0 the residual is 2 and k is 1 modulo six. At u=1 it is respectively
+        14,16,2,10,8,4 for k=0,1,2,3,4,5 modulo six. At k=u=1 the next source is T
+        x with full one-step increment. Assume convergence below F=2075×2^60. Nontrivial
+        positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-3f3e2c6fd10057a4b40358be0bb26f72
+    source_ids:
+    - S-254b74c7139058998791df4cffc8dcfc
+    derivation:
+      kind: calculated
+      method: Zero and unit counts
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

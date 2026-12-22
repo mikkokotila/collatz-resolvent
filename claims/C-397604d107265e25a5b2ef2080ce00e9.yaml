@@ -1,0 +1,55 @@
+id: C-397604d107265e25a5b2ef2080ce00e9
+statement: If paying x is 17 or 26 modulo 27, z=(2x−1)/3 is active and the preceding
+  increment is at least w(z)>0. If also x≤27F/4−11/2, z itself pays exactly w(z).
+  A zero preceding increment instead forces the inactive predecessor to minimize uniquely.
+  Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width. Use the corrected phase minimum g_i, future minimum e_i, δ_i=e_(i+1)−e_i
+  and source displacement d equal to the transient odd count minus the parallel cycle
+  count. Paying means δ_i>0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-5f66ab0338815f90aa003ffb16850984
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use the corrected phase minimum g_i, future minimum e_i, δ_i=e_(i+1)−e_i
+        and source displacement d equal to the transient odd count minus the parallel
+        cycle count. Paying means δ_i>0.
+    observed: {}
+  outcome:
+    name: Preceding phase forced to pay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If paying x is 17 or 26 modulo 27, z=(2x−1)/3 is active and the preceding
+        increment is at least w(z)>0. If also x≤27F/4−11/2, z itself pays exactly
+        w(z). A zero preceding increment instead forces the inactive predecessor to
+        minimize uniquely. Assume convergence below F=2075×2^60. Nontrivial positive
+        cycles, with arbitrary width. Use the corrected phase minimum g_i, future
+        minimum e_i, δ_i=e_(i+1)−e_i and source displacement d equal to the transient
+        odd count minus the parallel cycle count. Paying means δ_i>0.
+  provenance:
+    evidence_ids:
+    - E-5f66ab0338815f90aa003ffb16850984
+    source_ids:
+    - S-88c17fdce1955edd81494665fd90dbca
+    derivation:
+      kind: calculated
+      method: Preceding phase forced to pay
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use the corrected phase minimum g_i, future minimum e_i, δ_i=e_(i+1)−e_i
+        and source displacement d equal to the transient odd count minus the parallel
+        cycle count. Paying means δ_i>0.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

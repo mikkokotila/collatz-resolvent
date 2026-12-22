@@ -1,0 +1,49 @@
+id: C-6176c5191134558ea025d6fa675d1ff5
+statement: Universal exclusion remains open. The aggregate bound improves the large-period
+  comparison but the first 49 still pass. The signed schedule, path union and ordering
+  constraints have yet to exclude the test pair. Assume convergence below F=2075×2^60.
+  Nontrivial positive cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-93f818ab461855d69c401dd1924aa462
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Remaining obstruction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Universal exclusion remains open. The aggregate bound improves the large-period
+        comparison but the first 49 still pass. The signed schedule, path union and
+        ordering constraints have yet to exclude the test pair. Assume convergence
+        below F=2075×2^60. Nontrivial positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-93f818ab461855d69c401dd1924aa462
+    source_ids:
+    - S-254b74c7139058998791df4cffc8dcfc
+    - S-88c17fdce1955edd81494665fd90dbca
+    - S-4dc39343cd505a4f801ec08c323bf83d
+    - S-1d5cf8ec318c59a3aa391f9a47825b09
+    - S-bbc98a1c61b15e2c9b76b9ea8db0dbf8
+    derivation:
+      kind: calculated
+      method: Remaining obstruction
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

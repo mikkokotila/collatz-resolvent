@@ -1,0 +1,49 @@
+id: C-58016865903a5dbeac906669216d6cec
+statement: At least 12684745934 upward crossings of 4M are necessary. Among block
+  lengths 1 through 192 the best tested length is 159 with maximizing remainder 20.
+  Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width. The conditional target has Q=930159797213, P=1474268398261. H(RM) counts
+  odd dates at or above R times the cycle minimum.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-318f3cce1896558eaaf2152eab68e5a9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. The conditional target has Q=930159797213, P=1474268398261. H(RM) counts
+        odd dates at or above R times the cycle minimum.
+    observed: {}
+  outcome:
+    name: Ranked crossing requirement
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At least 12684745934 upward crossings of 4M are necessary. Among block
+        lengths 1 through 192 the best tested length is 159 with maximizing remainder
+        20. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with
+        arbitrary width. The conditional target has Q=930159797213, P=1474268398261.
+        H(RM) counts odd dates at or above R times the cycle minimum.
+  provenance:
+    evidence_ids:
+    - E-318f3cce1896558eaaf2152eab68e5a9
+    source_ids:
+    - S-1d5cf8ec318c59a3aa391f9a47825b09
+    derivation:
+      kind: calculated
+      method: Ranked crossing requirement
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. The conditional target has Q=930159797213, P=1474268398261. H(RM) counts
+        odd dates at or above R times the cycle minimum.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

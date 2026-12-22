@@ -1,0 +1,45 @@
+id: C-4636c2501fed5024b36c5d920fc77b18
+statement: For q odd dates and H at or above four times the base, (k+t)H≥tq−Σ N_j
+  over j=0,…,t−1, where N_j counts low starts with at most j highs before the kth
+  next low. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with
+  arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cbf4220dc96658949fea58486574c109
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Low return inequality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For q odd dates and H at or above four times the base, (k+t)H≥tq−Σ N_j
+        over j=0,…,t−1, where N_j counts low starts with at most j highs before the
+        kth next low. Assume convergence below F=2075×2^60. Nontrivial positive cycles,
+        with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-cbf4220dc96658949fea58486574c109
+    source_ids:
+    - S-4dc39343cd505a4f801ec08c323bf83d
+    derivation:
+      kind: calculated
+      method: Low return inequality
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

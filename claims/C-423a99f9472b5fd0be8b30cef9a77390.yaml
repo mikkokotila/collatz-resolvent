@@ -1,0 +1,43 @@
+id: C-423a99f9472b5fd0be8b30cef9a77390
+statement: Every signed count u between consecutive positive increments is at least
+  −1. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-86ea971cf768534ebf9cf5aed2f28259
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Lower limit on signed counts
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every signed count u between consecutive positive increments is at least
+        −1. Assume convergence below F=2075×2^60. Nontrivial positive cycles, with
+        arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-86ea971cf768534ebf9cf5aed2f28259
+    source_ids:
+    - S-254b74c7139058998791df4cffc8dcfc
+    derivation:
+      kind: calculated
+      method: Lower limit on signed counts
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1

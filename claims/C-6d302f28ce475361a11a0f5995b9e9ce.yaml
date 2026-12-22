@@ -1,0 +1,55 @@
+id: C-6d302f28ce475361a11a0f5995b9e9ce
+statement: Unite nonempty transient paths from any set of paying sources on one lap.
+  Partition their departures into k disjoint lists by continuing one incoming path
+  at each nonleaf. For lengths L, terminals R and indegrees n, ΔΣ floor(L/P)+Σ_R(−H_i)+Σ_(n≥2)(n−1)Z
+  < .014483260831−Δ+k(366/F+B). Assume convergence below F=2075×2^60. Nontrivial positive
+  cycles, with arbitrary width. Use the corrected phase minimum g_i, future minimum
+  e_i, δ_i=e_(i+1)−e_i and source displacement d equal to the transient odd count
+  minus the parallel cycle count. Paying means δ_i>0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e215d1ef0ec659718b2d89dd572f03f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use the corrected phase minimum g_i, future minimum e_i, δ_i=e_(i+1)−e_i
+        and source displacement d equal to the transient odd count minus the parallel
+        cycle count. Paying means δ_i>0.
+    observed: {}
+  outcome:
+    name: Disjoint paths share one allowance
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Unite nonempty transient paths from any set of paying sources on one lap.
+        Partition their departures into k disjoint lists by continuing one incoming
+        path at each nonleaf. For lengths L, terminals R and indegrees n, ΔΣ floor(L/P)+Σ_R(−H_i)+Σ_(n≥2)(n−1)Z
+        < .014483260831−Δ+k(366/F+B). Assume convergence below F=2075×2^60. Nontrivial
+        positive cycles, with arbitrary width. Use the corrected phase minimum g_i,
+        future minimum e_i, δ_i=e_(i+1)−e_i and source displacement d equal to the
+        transient odd count minus the parallel cycle count. Paying means δ_i>0.
+  provenance:
+    evidence_ids:
+    - E-e215d1ef0ec659718b2d89dd572f03f8
+    source_ids:
+    - S-88c17fdce1955edd81494665fd90dbca
+    derivation:
+      kind: calculated
+      method: Disjoint paths share one allowance
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use the corrected phase minimum g_i, future minimum e_i, δ_i=e_(i+1)−e_i
+        and source displacement d equal to the transient odd count minus the parallel
+        cycle count. Paying means δ_i>0.
+edition:
+  submission_id: RUN-e1b4612cb25a0276b42dc402e8ddbad7
+  number: 1
