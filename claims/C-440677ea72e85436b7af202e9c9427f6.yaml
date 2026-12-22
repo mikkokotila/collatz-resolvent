@@ -1,0 +1,50 @@
+id: C-440677ea72e85436b7af202e9c9427f6
+statement: Fixed R47 inputs and the same rational tail. Exact integer and directed
+  rational arithmetic on data.json at price scale 2^46 and mass scale 2^60. For the
+  second control use i=j−1 and low fraction one. Zero boosts recover .011972034533645968.
+  Keeping the same positive boosts but charging the entire previous mass without spacing
+  gives .012891909662454881.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-643ef6addec550ae80f51cb5340abd6b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 5d7af713 of the positive shortcut Collatz model.
+      - Fixed R47 inputs and the same rational tail.
+      - Exact integer and directed rational arithmetic on data.json at price scale
+        2^46 and mass scale 2^60. For the second control use i=j−1 and low fraction
+        one.
+      - The control bounds do not predict the best alternative schedule.
+    observed: {}
+  outcome:
+    name: Two harmonic progressions with conditional binary lifts (two-relax)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fixed R47 inputs and the same rational tail. Exact integer and directed
+        rational arithmetic on data.json at price scale 2^46 and mass scale 2^60.
+        For the second control use i=j−1 and low fraction one. Zero boosts recover
+        .011972034533645968. Keeping the same positive boosts but charging the entire
+        previous mass without spacing gives .012891909662454881.
+  provenance:
+    evidence_ids:
+    - E-643ef6addec550ae80f51cb5340abd6b
+    source_ids:
+    - S-14976605cf9253ccaad0816cf6c5767a
+    derivation:
+      kind: calculated
+      method: Two harmonic progressions with conditional binary lifts (two-relax)
+      inputs:
+      - Fixed R47 inputs and the same rational tail.
+      - Exact integer and directed rational arithmetic on data.json at price scale
+        2^46 and mass scale 2^60. For the second control use i=j−1 and low fraction
+        one.
+      - The control bounds do not predict the best alternative schedule.
+edition:
+  submission_id: RUN-b52853c0f5417374a79476243750bbbf
+  number: 1

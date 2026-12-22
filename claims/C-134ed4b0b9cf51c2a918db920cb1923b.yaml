@@ -1,0 +1,59 @@
+id: C-134ed4b0b9cf51c2a918db920cb1923b
+statement: Pinned Collatz-seventh.zip with price 398, H=116, J=52, 4096 lifts, rule
+  zero, drop=1 and A=0. Complete grid and plan, correct C++20 with assertions, declared
+  32, 64 and 128 bit widths, sufficient resources, default PASS=55000000, baseline
+  false. Ledger uses BITS=6. Both archived kernels match a single-step oracle on 1344
+  synthetic joins each, with 810 paying and 198 terminal rejects within admissible
+  distance. The extra bin is needed on 254 constructed lanes. Equal endpoints, split
+  tails and no gain slack are covered by finite arithmetic controls.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-1127d1223c21521087390e796726a53f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 5d7af713 of the positive shortcut Collatz model.
+      - Pinned Collatz-seventh.zip with price 398, H=116, J=52, 4096 lifts, rule zero,
+        drop=1 and A=0.
+      - Complete grid and plan, correct C++20 with assertions, declared 32, 64 and
+        128 bit widths, sufficient resources, default PASS=55000000, baseline false.
+        Ledger uses BITS=6.
+      - The first harness swapped gain and need in a synthetic initializer and failed.
+        Corrected to (2,7,20). No production source changed.
+    observed: {}
+  outcome:
+    name: The conditional raw price 398 cover (one-15)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pinned Collatz-seventh.zip with price 398, H=116, J=52, 4096 lifts, rule
+        zero, drop=1 and A=0. Complete grid and plan, correct C++20 with assertions,
+        declared 32, 64 and 128 bit widths, sufficient resources, default PASS=55000000,
+        baseline false. Ledger uses BITS=6. Both archived kernels match a single-step
+        oracle on 1344 synthetic joins each, with 810 paying and 198 terminal rejects
+        within admissible distance. The extra bin is needed on 254 constructed lanes.
+        Equal endpoints, split tails and no gain slack are covered by finite arithmetic
+        controls.
+  provenance:
+    evidence_ids:
+    - E-1127d1223c21521087390e796726a53f
+    source_ids:
+    - S-cfb58aea9f3257dbb587a52ef971617a
+    derivation:
+      kind: calculated
+      method: The conditional raw price 398 cover (one-15)
+      inputs:
+      - Pinned Collatz-seventh.zip with price 398, H=116, J=52, 4096 lifts, rule zero,
+        drop=1 and A=0.
+      - Complete grid and plan, correct C++20 with assertions, declared 32, 64 and
+        128 bit widths, sufficient resources, default PASS=55000000, baseline false.
+        Ledger uses BITS=6.
+      - The first harness swapped gain and need in a synthetic initializer and failed.
+        Corrected to (2,7,20). No production source changed.
+edition:
+  submission_id: RUN-b52853c0f5417374a79476243750bbbf
+  number: 1
