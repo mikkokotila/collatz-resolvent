@@ -1,0 +1,43 @@
+id: C-b083216e00405183a5f54fb5998974ae
+statement: For each key the sum of subcell scores minus all singleton internal scores
+  majorizes every one of the subcell scores. Assume convergence below F=2075×2^60.
+  Nontrivial positive cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dd617cb9b7d556e6a86b2e8c9c63eff7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Internal boundaries
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each key the sum of subcell scores minus all singleton internal scores
+        majorizes every one of the subcell scores. Assume convergence below F=2075×2^60.
+        Nontrivial positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-dd617cb9b7d556e6a86b2e8c9c63eff7
+    source_ids:
+    - S-d3de7d69a0a05bb69c2c338abc359711
+    derivation:
+      kind: calculated
+      method: Internal boundaries
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

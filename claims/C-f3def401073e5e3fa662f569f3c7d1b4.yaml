@@ -1,0 +1,45 @@
+id: C-f3def401073e5e3fa662f569f3c7d1b4
+statement: For w=F/x−c on odd departures and zero on evens, V_h(y) the greatest sum
+  on a positive unit path of at most h shortcuts into y satisfies V_H(Ty)≥V_(H−1)(y)+w(y).
+  Summing gives X−cQ<Σ(V_H−V_(H−1)) on a lap. Assume convergence below F=2075×2^60.
+  Nontrivial positive cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0db507f5e6365785ab553bda55f4f0c7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Maximum over bounded arrivals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For w=F/x−c on odd departures and zero on evens, V_h(y) the greatest sum
+        on a positive unit path of at most h shortcuts into y satisfies V_H(Ty)≥V_(H−1)(y)+w(y).
+        Summing gives X−cQ<Σ(V_H−V_(H−1)) on a lap. Assume convergence below F=2075×2^60.
+        Nontrivial positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-0db507f5e6365785ab553bda55f4f0c7
+    source_ids:
+    - S-d3de7d69a0a05bb69c2c338abc359711
+    derivation:
+      kind: calculated
+      method: Maximum over bounded arrivals
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

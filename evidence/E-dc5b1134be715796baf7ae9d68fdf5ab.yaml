@@ -1,0 +1,22 @@
+id: E-dc5b1134be715796baf7ae9d68fdf5ab
+kind: derivation
+summary: The two grid integrations use opposite propagation directions. Use the larger
+  bound and round upward. The bound is uniform over finite collections, with slack
+  before the last rounding.
+source_ids:
+- S-b820658b13a354eca4c5a253db56eaf9
+- S-007a6c3624ab5857bd0195192c6eaf20
+independent: false
+limitations:
+- Mathematical arguments and integer checks under the inherited external convergence
+  floor. No new proof-kernel verification, literature ranking or universal exclusion.
+  Each solver control concerns just its encoded premises. Historical numerical comparisons
+  use the frozen project inputs.
+premise_claim_ids:
+- C-10672b3825d458539b8339cb6646baf8
+- C-146f4302e4f4514bb473e2e6eacd2892
+- C-c242fdbc08ce5927bc7fc2154efd83e7
+- C-134d2ae4ff7c5b4298a0778d0eea192c
+- C-af79e601232850b5a6da004841501f44
+claim_ids:
+- C-e3c050f9e606562ea301c3c26754b07c

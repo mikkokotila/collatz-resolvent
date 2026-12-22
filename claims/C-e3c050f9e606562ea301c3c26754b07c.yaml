@@ -1,0 +1,46 @@
+id: C-e3c050f9e606562ea301c3c26754b07c
+statement: The sum of P ln2−Q ln3 over all distinct nontrivial cycles is less than
+  0.013673973948. At h=22 the two upper roundings are 0.013673973947647570 and 0.013673970570098881.
+  Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-dc5b1134be715796baf7ae9d68fdf5ab
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Total gap over all cycles
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The sum of P ln2−Q ln3 over all distinct nontrivial cycles is less than
+        0.013673973948. At h=22 the two upper roundings are 0.013673973947647570 and
+        0.013673970570098881. Assume convergence below F=2075×2^60. Nontrivial positive
+        cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-dc5b1134be715796baf7ae9d68fdf5ab
+    source_ids:
+    - S-b820658b13a354eca4c5a253db56eaf9
+    - S-007a6c3624ab5857bd0195192c6eaf20
+    derivation:
+      kind: calculated
+      method: Total gap over all cycles
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1

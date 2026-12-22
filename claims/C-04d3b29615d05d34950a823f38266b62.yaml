@@ -1,0 +1,43 @@
+id: C-04d3b29615d05d34950a823f38266b62
+statement: On any interval of at most 61 odd departures of a unit entry path ending
+  on the cycle, Σ(F/x−.535)≤6150/1000. Assume convergence below F=2075×2^60. Nontrivial
+  positive cycles, with arbitrary width.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-025123faf5425a4fbb03602ae5487d3c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, M the cycle minimum. Use F=2075 times 2^60 and arbitrary
+        width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+    observed: {}
+  outcome:
+    name: Odd arc limit short2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On any interval of at most 61 odd departures of a unit entry path ending
+        on the cycle, Σ(F/x−.535)≤6150/1000. Assume convergence below F=2075×2^60.
+        Nontrivial positive cycles, with arbitrary width.
+  provenance:
+    evidence_ids:
+    - E-025123faf5425a4fbb03602ae5487d3c
+    source_ids:
+    - S-66b545c1dc7d55659178dc94ac13db48
+    derivation:
+      kind: calculated
+      method: Odd arc limit short2
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width.
+edition:
+  submission_id: RUN-0e612daadb1b67803ff88db7660a44e7
+  number: 1
