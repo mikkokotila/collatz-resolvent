@@ -1,0 +1,44 @@
+id: C-13bf953692735b34b41b329b387639b4
+statement: All 251,909 grid triples, 3,286 sampled native prefix slots including 265
+  overflowing numerators, and 144,584 lift and suffix-length tests passed. A reversed
+  endpoint sign missed 140,240 tests. Keeping the earlier 16-bit shift on the prefix
+  alone missed 139,152. Finite controls on the 450 plan, H=96 and J=48. No convergence
+  assumption.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-05060982cd385e14b689885ad76ab7cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers, T(x)=x/2 on even inputs and (3x+1)/2 on odd inputs. P shortcut
+        departures with Q odd. For cycle bounds P is least. A unit is prime to three.
+      - Finite controls on the 450 plan, H=96 and J=48. No convergence assumption.
+    observed: {}
+  outcome:
+    name: Split arithmetic for coordinates-test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 251,909 grid triples, 3,286 sampled native prefix slots including
+        265 overflowing numerators, and 144,584 lift and suffix-length tests passed.
+        A reversed endpoint sign missed 140,240 tests. Keeping the earlier 16-bit
+        shift on the prefix alone missed 139,152. Finite controls on the 450 plan,
+        H=96 and J=48. No convergence assumption.
+  provenance:
+    evidence_ids:
+    - E-05060982cd385e14b689885ad76ab7cc
+    source_ids:
+    - S-fd77d11da7e4536d849f728cd17bc1e6
+    - S-e607f373c50f5142a30a5cbc99005f7b
+    derivation:
+      kind: calculated
+      method: Split arithmetic for coordinates-test
+      inputs:
+      - Finite controls on the 450 plan, H=96 and J=48. No convergence assumption.
+edition:
+  submission_id: RUN-91a29e49388fc50c6c2003ac569e53f0
+  number: 1
