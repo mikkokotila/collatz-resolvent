@@ -1343,6 +1343,20 @@
       "premise_claim_ids": []
     },
     {
+      "id": "e-basis",
+      "kind": "derivation",
+      "summary": "The slopes are all different, heights are 2^k, and the sole smaller factor is |2^k|₂. This counterexample to dropping a hypothesis corrects the compressed claim statement. The proof uses full bases throughout.",
+      "source_ids": [
+        "s-scale",
+        "s-padic"
+      ],
+      "independent": false,
+      "limitations": [
+        "Mathematical arguments and exact rational or integer checks. The external floor and earlier prefix estimates are inherited when used. No new proof-kernel verification. No inference from finite proxy scales to the actual period sizes, no additional period loss or universal exclusion."
+      ],
+      "premise_claim_ids": []
+    },
+    {
       "id": "e-polynomial",
       "kind": "derivation",
       "summary": "Use the powers occurring in p. No fixed nonzero linear relation occurs infinitely often. Replace one form at three by p. One monomial is immediate.",
@@ -4568,7 +4582,7 @@
     },
     {
       "id": "c-forms",
-      "statement": "For integer vectors of height bounded above by 2^O(T) escaping every fixed proper rational subspace, a product over infinity, two and three of absolute values of fixed independent rational forms at each place has log₂ bounded below by −o(T).",
+      "statement": "For a sequence of nonzero vectors in ℤ^n of fixed dimension n≥2 and height ≤2^O(T) with T→∞ eventually outside each fixed proper rational subspace, take a fixed basis of n rational linear forms at each of infinity, two and three. The product of all 3n corresponding absolute values has log₂ bounded below by −o(T).",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4591,7 +4605,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For integer vectors of height bounded above by 2^O(T) escaping every fixed proper rational subspace, a product over infinity, two and three of absolute values of fixed independent rational forms at each place has log₂ bounded below by −o(T)."
+            "text": "For a sequence of nonzero vectors in ℤ^n of fixed dimension n≥2 and height ≤2^O(T) with T→∞ eventually outside each fixed proper rational subspace, take a fixed basis of n rational linear forms at each of infinity, two and three. The product of all 3n corresponding absolute values has log₂ bounded below by −o(T)."
           }
         },
         "provenance": {
@@ -4605,6 +4619,52 @@
           "derivation": {
             "kind": "calculated",
             "method": "Fixed forms",
+            "inputs": [
+              "Only the stated local hypotheses. No verification floor or bound on period."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-basis",
+      "statement": "The product estimate need not hold for shorter independent lists. With T=k the vectors (1,2^k) escape every fixed rational line. The singleton lists X₁ at infinity, X₂ at two and X₁ at three give product 2^(−k).",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-basis"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary positive odd Collatz dynamics 2^a_i z_(i+1)=3z_i+1. For a cycle use nontrivial least odd period Q, shortcut period P=sum a_i, Δ=P ln2−Q ln3, M=min z_i, g=log₂3−1, α=1+g. s(k) counts unequal individual letters a_i and a_(i+k) in a full lap. No width restriction. In local claims X<Y denote distinct odd states. In the separate many-copy cost argument X denotes 3FΔ as specified there.",
+              "Only the stated local hypotheses. No verification floor or bound on period."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Missing-form counterexample"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The product estimate need not hold for shorter independent lists. With T=k the vectors (1,2^k) escape every fixed rational line. The singleton lists X₁ at infinity, X₂ at two and X₁ at three give product 2^(−k)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-basis"
+          ],
+          "source_ids": [
+            "s-scale",
+            "s-padic"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Missing-form counterexample",
             "inputs": [
               "Only the stated local hypotheses. No verification floor or bound on period."
             ]
@@ -4660,7 +4720,7 @@
     },
     {
       "id": "c-escape",
-      "statement": "For reduced odd A<B prime to three, T=log₂B+|D|, |D|→∞ of fixed sign, w=v₃(B−2^D A)≥εT for fixed ε>0, the vectors (q^i A,q^i B) for 0≤i<r, q=2^|D|, escape every fixed proper rational subspace for fixed r.",
+      "statement": "For reduced odd 0<A<B prime to three, T=log₂B+|D|, |D|→∞ of fixed sign, w=v₃(B−2^D A)≥εT for fixed ε>0, the vectors (q^i A,q^i B) for 0≤i<r, q=2^|D|, escape every fixed proper rational subspace for fixed r.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4683,7 +4743,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For reduced odd A<B prime to three, T=log₂B+|D|, |D|→∞ of fixed sign, w=v₃(B−2^D A)≥εT for fixed ε>0, the vectors (q^i A,q^i B) for 0≤i<r, q=2^|D|, escape every fixed proper rational subspace for fixed r."
+            "text": "For reduced odd 0<A<B prime to three, T=log₂B+|D|, |D|→∞ of fixed sign, w=v₃(B−2^D A)≥εT for fixed ε>0, the vectors (q^i A,q^i B) for 0≤i<r, q=2^|D|, escape every fixed proper rational subspace for fixed r."
           }
         },
         "provenance": {
@@ -4706,7 +4766,7 @@
     },
     {
       "id": "c-reduced",
-      "statement": "For odd coprime A<B prime to three, nonzero signed D, V=v₂(B−A), w=v₃(B−2^D A) and T=log₂B+|D|→∞, V+αw≤log₂(AB)+o(T) uniformly.",
+      "statement": "For odd coprime 0<A<B prime to three, nonzero signed integer D, V=v₂(B−A), w=v₃(B−2^D A) and T=log₂B+|D|→∞, V+αw≤log₂(AB)+o(T) uniformly.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -4729,7 +4789,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For odd coprime A<B prime to three, nonzero signed D, V=v₂(B−A), w=v₃(B−2^D A) and T=log₂B+|D|→∞, V+αw≤log₂(AB)+o(T) uniformly."
+            "text": "For odd coprime 0<A<B prime to three, nonzero signed integer D, V=v₂(B−A), w=v₃(B−2^D A) and T=log₂B+|D|→∞, V+αw≤log₂(AB)+o(T) uniformly."
           }
         },
         "provenance": {
@@ -6954,6 +7014,18 @@
     },
     {
       "id": "r-160",
+      "from": "c-basis",
+      "to": "c-forms",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Necessary basis hypothesis.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-basis"
+      ]
+    },
+    {
+      "id": "r-161",
       "from": "c-polynomial",
       "to": "c-forms",
       "type": "dependency",
@@ -6965,7 +7037,7 @@
       ]
     },
     {
-      "id": "r-161",
+      "id": "r-162",
       "from": "c-escape",
       "to": "c-polynomial",
       "type": "dependency",
@@ -6977,7 +7049,7 @@
       ]
     },
     {
-      "id": "r-162",
+      "id": "r-163",
       "from": "c-reduced",
       "to": "c-forms",
       "type": "dependency",
@@ -6989,7 +7061,7 @@
       ]
     },
     {
-      "id": "r-163",
+      "id": "r-164",
       "from": "c-reduced",
       "to": "c-escape",
       "type": "dependency",
@@ -7001,7 +7073,7 @@
       ]
     },
     {
-      "id": "r-164",
+      "id": "r-165",
       "from": "c-reduced",
       "to": "C-2db5d0ebb5575a03938cad661bac5cee",
       "type": "coupling",
@@ -7013,7 +7085,7 @@
       ]
     },
     {
-      "id": "r-165",
+      "id": "r-166",
       "from": "c-finite",
       "to": "c-reduced",
       "type": "dependency",
@@ -7025,7 +7097,7 @@
       ]
     },
     {
-      "id": "r-166",
+      "id": "r-167",
       "from": "c-finite",
       "to": "c-sweep",
       "type": "coupling",
@@ -7037,7 +7109,7 @@
       ]
     },
     {
-      "id": "r-167",
+      "id": "r-168",
       "from": "c-profiles",
       "to": "c-reduced",
       "type": "dependency",
@@ -7049,7 +7121,7 @@
       ]
     },
     {
-      "id": "r-168",
+      "id": "r-169",
       "from": "c-profiles",
       "to": "c-past",
       "type": "dependency",
@@ -7061,7 +7133,7 @@
       ]
     },
     {
-      "id": "r-169",
+      "id": "r-170",
       "from": "c-profiles",
       "to": "c-future",
       "type": "dependency",
@@ -7073,7 +7145,7 @@
       ]
     },
     {
-      "id": "r-170",
+      "id": "r-171",
       "from": "c-profiles",
       "to": "c-margins",
       "type": "coupling",
@@ -7085,7 +7157,7 @@
       ]
     },
     {
-      "id": "r-171",
+      "id": "r-172",
       "from": "c-profiles",
       "to": "C-b7b7dddbf01c5432b117714622ee99d2",
       "type": "coupling",
@@ -7097,7 +7169,7 @@
       ]
     },
     {
-      "id": "r-172",
+      "id": "r-173",
       "from": "c-diagnostic",
       "to": "c-zero",
       "type": "coupling",
@@ -7109,7 +7181,7 @@
       ]
     },
     {
-      "id": "r-173",
+      "id": "r-174",
       "from": "c-diagnostic",
       "to": "c-sum",
       "type": "coupling",
@@ -7121,7 +7193,7 @@
       ]
     },
     {
-      "id": "r-174",
+      "id": "r-175",
       "from": "c-corr",
       "to": "c-constants",
       "type": "coupling",
@@ -7133,7 +7205,7 @@
       ]
     },
     {
-      "id": "r-175",
+      "id": "r-176",
       "from": "c-corr",
       "to": "c-many",
       "type": "coupling",
@@ -7145,7 +7217,7 @@
       ]
     },
     {
-      "id": "r-176",
+      "id": "r-177",
       "from": "c-experiments",
       "to": "c-cover",
       "type": "coupling",
@@ -7157,7 +7229,7 @@
       ]
     },
     {
-      "id": "r-177",
+      "id": "r-178",
       "from": "c-experiments",
       "to": "c-qpass",
       "type": "coupling",
@@ -7169,7 +7241,7 @@
       ]
     },
     {
-      "id": "r-178",
+      "id": "r-179",
       "from": "c-open",
       "to": "c-target",
       "type": "dependency",
@@ -7181,7 +7253,7 @@
       ]
     },
     {
-      "id": "r-179",
+      "id": "r-180",
       "from": "c-open",
       "to": "c-finite",
       "type": "dependency",
@@ -7193,7 +7265,7 @@
       ]
     },
     {
-      "id": "r-180",
+      "id": "r-181",
       "from": "c-open",
       "to": "c-weak",
       "type": "dependency",
@@ -7205,7 +7277,7 @@
       ]
     },
     {
-      "id": "r-181",
+      "id": "r-182",
       "from": "c-open",
       "to": "c-qpass",
       "type": "dependency",
@@ -7217,7 +7289,7 @@
       ]
     },
     {
-      "id": "r-182",
+      "id": "r-183",
       "from": "c-open",
       "to": "c-uniform",
       "type": "dependency",
@@ -7229,7 +7301,7 @@
       ]
     },
     {
-      "id": "r-183",
+      "id": "r-184",
       "from": "c-open",
       "to": "c-baseline",
       "type": "coupling",
@@ -7241,7 +7313,7 @@
       ]
     },
     {
-      "id": "r-184",
+      "id": "r-185",
       "from": "c-open",
       "to": "c-starts",
       "type": "coupling",
@@ -7253,7 +7325,7 @@
       ]
     },
     {
-      "id": "r-185",
+      "id": "r-186",
       "from": "c-open",
       "to": "C-1417726fcd335f92901e4eebf6b4949e",
       "type": "coupling",

@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-3d0224da481847c686a461d1a7465a21
 submission_id: RUN-3d0224da481847c686a461d1a7465a21
 input_method: source_material
-submission_sha256: 4f2aabe422ee993fab3257db9b322d9cffaf0ed7f4e7c1c0014f8efb079cbc3f
-completed_at: '2026-12-22T02:02:17.787666Z'
+submission_sha256: c0ef444c5688f170ae0face454cbb71a75e855e56e101723961aca9e7e0896c5
+completed_at: '2026-12-22T02:06:50.889549Z'
 claim_dispositions:
 - candidate_id: c-9de783113dac979203c36efd03ff7e32
   disposition: created
@@ -357,6 +357,12 @@ claim_dispositions:
   claim_id: C-31694142bf1a588e861b7ba6770f746c
   reason: An infinite sequence of fixed exponential savings would meet the negative
     height exponent in Theorem 11.1.2 and hence lie in a finite union of proper subspaces.
+- candidate_id: c-basis
+  disposition: created
+  claim_id: C-67d86038b2ca54c393716fc05835073c
+  reason: The slopes are all different, heights are 2^k, and the sole smaller factor
+    is |2^k|₂. This counterexample to dropping a hypothesis corrects the compressed
+    claim statement. The proof uses full bases throughout.
 - candidate_id: c-polynomial
   disposition: created
   claim_id: C-f1eb5e29731253d092036623986811cb
@@ -435,6 +441,7 @@ created:
   - claims/C-5b8e14e3612c53a18feba85c6c019c1b.yaml
   - claims/C-5cdad45be2785ae5978ba73b612247ba.yaml
   - claims/C-60f3f94543a250ce8c5451785e5454af.yaml
+  - claims/C-67d86038b2ca54c393716fc05835073c.yaml
   - claims/C-6d06c6f660855b1cb1c68ec2d90e43f5.yaml
   - claims/C-7498a64bf0c254509e5aadefa6ad5058.yaml
   - claims/C-76f658aecba2580babe6da0df8f2a14d.yaml
@@ -509,6 +516,7 @@ created:
   - evidence/E-486828602c6a5d34aad41efa6cb5e076.yaml
   - evidence/E-49540d69bd3152ada782f298ffb478ab.yaml
   - evidence/E-4bea3db591325739a2793d2708de429e.yaml
+  - evidence/E-4c980f1a28ca58aea02b4c1d67e35a30.yaml
   - evidence/E-4df3965451be5b29895041dea41d7699.yaml
   - evidence/E-4f8e25df6e2f52a2b0452627a650ae2c.yaml
   - evidence/E-50ca5f7fd6555cbe8d35d1cd13fc9bb3.yaml
@@ -766,6 +774,7 @@ created:
   - graph/R-e591a811294050fcb5f62e33af98c554.yaml
   - graph/R-ebd8a4afbb0f5718b571ceb788abcfdd.yaml
   - graph/R-ed412d52deb85e348d1e662743d50f67.yaml
+  - graph/R-f5b5daa43d0351eb96d0550e5d4680a1.yaml
   - graph/R-f6ade4306a56533bbf26d18ce6b34577.yaml
   - graph/R-f7bb76d2dec95d03b712d52dde78ca49.yaml
   - graph/R-f9c0eb2336b45646b40660064a1b4eb1.yaml
@@ -814,6 +823,7 @@ touched_files:
 - claims/C-5b8e14e3612c53a18feba85c6c019c1b.yaml
 - claims/C-5cdad45be2785ae5978ba73b612247ba.yaml
 - claims/C-60f3f94543a250ce8c5451785e5454af.yaml
+- claims/C-67d86038b2ca54c393716fc05835073c.yaml
 - claims/C-6d06c6f660855b1cb1c68ec2d90e43f5.yaml
 - claims/C-7498a64bf0c254509e5aadefa6ad5058.yaml
 - claims/C-76f658aecba2580babe6da0df8f2a14d.yaml
@@ -887,6 +897,7 @@ touched_files:
 - evidence/E-486828602c6a5d34aad41efa6cb5e076.yaml
 - evidence/E-49540d69bd3152ada782f298ffb478ab.yaml
 - evidence/E-4bea3db591325739a2793d2708de429e.yaml
+- evidence/E-4c980f1a28ca58aea02b4c1d67e35a30.yaml
 - evidence/E-4df3965451be5b29895041dea41d7699.yaml
 - evidence/E-4f8e25df6e2f52a2b0452627a650ae2c.yaml
 - evidence/E-50ca5f7fd6555cbe8d35d1cd13fc9bb3.yaml
@@ -1121,6 +1132,7 @@ touched_files:
 - graph/R-e591a811294050fcb5f62e33af98c554.yaml
 - graph/R-ebd8a4afbb0f5718b571ceb788abcfdd.yaml
 - graph/R-ed412d52deb85e348d1e662743d50f67.yaml
+- graph/R-f5b5daa43d0351eb96d0550e5d4680a1.yaml
 - graph/R-f6ade4306a56533bbf26d18ce6b34577.yaml
 - graph/R-f7bb76d2dec95d03b712d52dde78ca49.yaml
 - graph/R-f9c0eb2336b45646b40660064a1b4eb1.yaml
@@ -1194,6 +1206,11 @@ connection_review:
   reason: Exact last counts. First three endpoints. Intermediate percentage. Prior
     band comparison. Cross-check on percentage.
   candidate_id: c-baseline
+- considered_claim_ids:
+  - C-31694142bf1a588e861b7ba6770f746c
+  outcome: linked
+  reason: Necessary basis hypothesis.
+  candidate_id: c-basis
 - considered_claim_ids: []
   outcome: no_justified_connection
   reason: The logical scope is limited to the exact linear premises supplied to this
@@ -1672,17 +1689,17 @@ connection_review:
   candidate_id: c-zero
 follow_up_gaps: []
 counts:
-  created_claims: 78
+  created_claims: 79
   merged_claims: 0
   rejected_claims: 0
   deferred_claims: 0
-  created_connectors: 186
+  created_connectors: 187
   updated_claims: 0
   withdrawn_claims: 0
   released_claims: 0
 model_operations: []
 model_base_sha256: 2b23d1d212b759067dda9ff2498e1272e35d4aa364a88ee894f03e19e7ebc2cc
-model_decisions_sha256: b749b6002d93e25f2928bdba9a84db3f0bf120c524b1b8932d06956715467bd8
+model_decisions_sha256: e990705f954f0ccfb9424df7bd0f5e131cde7afc54913a537f760c7fdea681a1
 admission_decisions:
   claims:
     c-9de783113dac979203c36efd03ff7e32:
@@ -1972,6 +1989,11 @@ admission_decisions:
       reason: An infinite sequence of fixed exponential savings would meet the negative
         height exponent in Theorem 11.1.2 and hence lie in a finite union of proper
         subspaces.
+    c-basis:
+      action: accept
+      reason: The slopes are all different, heights are 2^k, and the sole smaller
+        factor is |2^k|₂. This counterexample to dropping a hypothesis corrects the
+        compressed claim statement. The proof uses full bases throughout.
     c-polynomial:
       action: accept
       reason: Use the powers occurring in p. No fixed nonzero linear relation occurs
@@ -2470,6 +2492,11 @@ admission_decisions:
       - C-2db5d0ebb5575a03938cad661bac5cee
       outcome: linked
       reason: Related use on chains.
+    c-basis:
+      considered_claim_ids:
+      - c-forms
+      outcome: linked
+      reason: Necessary basis hypothesis.
     c-polynomial:
       considered_claim_ids:
       - c-forms
