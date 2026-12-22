@@ -1,0 +1,60 @@
+id: C-8245c7ebf2e95c88810ad54bc6445b03
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+  L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at odd dates
+  outside the union of length-L shortcut windows beginning at marks. Take M=2^k, Y=kM/2
+  and 1/M≤Δ≤2/M. The arithmetic band has Θ(N/M) pairs. All cycles with E(Y)≤1/(8N)
+  in it have their pairs on a computable list of size and bit cost ≤N^(.951+o(1)).
+  For w/(8N), 1≤w≤N integer, multiply the upper bounds by O(1+w).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cede74b0ec395b4a9767a93b3221bd24
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+        Take M=2^k, Y=kM/2 and 1/M≤Δ≤2/M.
+    observed: {}
+  outcome:
+    name: Explicit list with an increasing threshold
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. For N a large convergent denominator for λ=log₂3 set K=floor(log₂N),
+        k=floor(√K), L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y))
+        at odd dates outside the union of length-L shortcut windows beginning at marks.
+        Take M=2^k, Y=kM/2 and 1/M≤Δ≤2/M. The arithmetic band has Θ(N/M) pairs. All
+        cycles with E(Y)≤1/(8N) in it have their pairs on a computable list of size
+        and bit cost ≤N^(.951+o(1)). For w/(8N), 1≤w≤N integer, multiply the upper
+        bounds by O(1+w).
+  provenance:
+    evidence_ids:
+    - E-cede74b0ec395b4a9767a93b3221bd24
+    source_ids:
+    - S-61dbda0c382d5bbcb03b1a58f02cc6d6
+    derivation:
+      kind: calculated
+      method: Explicit list with an increasing threshold
+      inputs:
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+        Take M=2^k, Y=kM/2 and 1/M≤Δ≤2/M.
+edition:
+  submission_id: RUN-5565ea6db3fe087839af5ca9a2e6e549
+  number: 1

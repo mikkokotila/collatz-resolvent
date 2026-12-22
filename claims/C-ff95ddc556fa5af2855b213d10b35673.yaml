@@ -1,0 +1,62 @@
+id: C-ff95ddc556fa5af2855b213d10b35673
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+  L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at odd dates
+  outside the union of length-L shortcut windows beginning at marks. Take integer
+  1≤w≤N and error w/(8N). Use either Y=floor(K^(21/20)) or Y=k·2^k/2 with 2^(−k)≤Δ≤2^(1−k),
+  on the respective lists of returns.md. Off its list a cycle must have an odd state
+  Y<y<16N²/(3w) with no mark on that date or the L−1 preceding dates.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-457733a23ab157daa16994b40904e53d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+        Take integer 1≤w≤N and error w/(8N). Use either Y=floor(K^(21/20)) or Y=k·2^k/2
+        with 2^(−k)≤Δ≤2^(1−k), on the respective lists of returns.md.
+    observed: {}
+  outcome:
+    name: An isolated contribution required outside the list
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. For N a large convergent denominator for λ=log₂3 set K=floor(log₂N),
+        k=floor(√K), L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y))
+        at odd dates outside the union of length-L shortcut windows beginning at marks.
+        Take integer 1≤w≤N and error w/(8N). Use either Y=floor(K^(21/20)) or Y=k·2^k/2
+        with 2^(−k)≤Δ≤2^(1−k), on the respective lists of returns.md. Off its list
+        a cycle must have an odd state Y<y<16N²/(3w) with no mark on that date or
+        the L−1 preceding dates.
+  provenance:
+    evidence_ids:
+    - E-457733a23ab157daa16994b40904e53d
+    source_ids:
+    - S-61dbda0c382d5bbcb03b1a58f02cc6d6
+    derivation:
+      kind: calculated
+      method: An isolated contribution required outside the list
+      inputs:
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+        Take integer 1≤w≤N and error w/(8N). Use either Y=floor(K^(21/20)) or Y=k·2^k/2
+        with 2^(−k)≤Δ≤2^(1−k), on the respective lists of returns.md.
+edition:
+  submission_id: RUN-5565ea6db3fe087839af5ca9a2e6e549
+  number: 1

@@ -1,0 +1,64 @@
+id: C-59055f72d54f5ba0bb1f591aed0d7445
+statement: Ordinary positive shortcut T, halving evens and sending odd x to (3x+1)/2.
+  Least nontrivial laps exclude 1→2→1. P counts shortcuts, Q odd departures and Δ=P
+  ln2−Q ln3, without width restriction. (Q,P)=(1752190149218482586763461,2777155680644301964114340),
+  M=floor(1/(exp Δ−1))=5061728509019866545272497. Odd x in [1,8M] with at most eight
+  even inputs anywhere in the 112 ticks starting at x.  Direct iteration from each
+  listed x with an 8192-tick cap. No verification floor or external gap input. Every
+  listed start reaches a value strictly below itself within 745 ticks, the maximum
+  observed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2f488ec1a3fd5d6a8444e54aef280a4f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 9be439dc of the positive shortcut Collatz model.
+      - 'Ordinary positive shortcut T, halving evens and sending odd x to (3x+1)/2.
+        Least nontrivial laps exclude 1→2→1. P counts shortcuts, Q odd departures
+        and Δ=P ln2−Q ln3, without width restriction. (Q,P)=(1752190149218482586763461,2777155680644301964114340),
+        M=floor(1/(exp Δ−1))=5061728509019866545272497. Odd x in [1,8M] with at most
+        eight even inputs anywhere in the 112 ticks starting at x. '
+      - Direct iteration from each listed x with an 8192-tick cap. No verification
+        floor or external gap input.
+      - Dropping below x alone does not exclude x later on a cycle with a smaller
+        minimum.
+    observed: {}
+  outcome:
+    name: A fixed clock with two short rises (two-own)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut T, halving evens and sending odd x to (3x+1)/2.
+        Least nontrivial laps exclude 1→2→1. P counts shortcuts, Q odd departures
+        and Δ=P ln2−Q ln3, without width restriction. (Q,P)=(1752190149218482586763461,2777155680644301964114340),
+        M=floor(1/(exp Δ−1))=5061728509019866545272497. Odd x in [1,8M] with at most
+        eight even inputs anywhere in the 112 ticks starting at x.  Direct iteration
+        from each listed x with an 8192-tick cap. No verification floor or external
+        gap input. Every listed start reaches a value strictly below itself within
+        745 ticks, the maximum observed.
+  provenance:
+    evidence_ids:
+    - E-2f488ec1a3fd5d6a8444e54aef280a4f
+    source_ids:
+    - S-e58032e55f7e518c8cdf79fe7add0d51
+    derivation:
+      kind: calculated
+      method: A fixed clock with two short rises (two-own)
+      inputs:
+      - 'Ordinary positive shortcut T, halving evens and sending odd x to (3x+1)/2.
+        Least nontrivial laps exclude 1→2→1. P counts shortcuts, Q odd departures
+        and Δ=P ln2−Q ln3, without width restriction. (Q,P)=(1752190149218482586763461,2777155680644301964114340),
+        M=floor(1/(exp Δ−1))=5061728509019866545272497. Odd x in [1,8M] with at most
+        eight even inputs anywhere in the 112 ticks starting at x. '
+      - Direct iteration from each listed x with an 8192-tick cap. No verification
+        floor or external gap input.
+      - Dropping below x alone does not exclude x later on a cycle with a smaller
+        minimum.
+edition:
+  submission_id: RUN-5565ea6db3fe087839af5ca9a2e6e549
+  number: 1

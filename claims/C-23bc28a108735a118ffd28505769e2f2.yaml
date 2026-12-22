@@ -1,0 +1,58 @@
+id: C-23bc28a108735a118ffd28505769e2f2
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+  L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at odd dates
+  outside the union of length-L shortcut windows beginning at marks. For any exact
+  covered log payment c with 0≤Δ−c≤w/(8N), 1≤w≤N integer, one can emit O(1+w) pairs
+  containing the correct (Q,P) from c to sufficient precision and the convergent numerator.
+  Simulation through N^o(1) ticks from Y=N^o(1) costs N^o(1) bit operations per input.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ec966d298fc4546b8c18200a2e8ba042
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+    observed: {}
+  outcome:
+    name: Locating the nearby clocks from a sum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. For N a large convergent denominator for λ=log₂3 set K=floor(log₂N),
+        k=floor(√K), L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y))
+        at odd dates outside the union of length-L shortcut windows beginning at marks.
+        For any exact covered log payment c with 0≤Δ−c≤w/(8N), 1≤w≤N integer, one
+        can emit O(1+w) pairs containing the correct (Q,P) from c to sufficient precision
+        and the convergent numerator. Simulation through N^o(1) ticks from Y=N^o(1)
+        costs N^o(1) bit operations per input.
+  provenance:
+    evidence_ids:
+    - E-ec966d298fc4546b8c18200a2e8ba042
+    source_ids:
+    - S-61dbda0c382d5bbcb03b1a58f02cc6d6
+    derivation:
+      kind: calculated
+      method: Locating the nearby clocks from a sum
+      inputs:
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+edition:
+  submission_id: RUN-5565ea6db3fe087839af5ca9a2e6e549
+  number: 1

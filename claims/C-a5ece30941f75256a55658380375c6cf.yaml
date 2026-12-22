@@ -1,0 +1,54 @@
+id: C-a5ece30941f75256a55658380375c6cf
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  Count t shortcut inputs beginning at odd x, including x. Set H₁=40493828072158932362179977
+  and H₂=2^178. No convergence floor or tail assumption. At a minimum of any cycle,
+  the first 112 inputs include at least nine even ones through Q=11571718688838. The
+  first 212 inputs include at least nine even ones through Q=1392889568149001509753081989.
+  There is no restriction on later returns.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f09190361c5154ccbe47d27097fa950d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - Count t shortcut inputs beginning at odd x, including x. Set H₁=40493828072158932362179977
+        and H₂=2^178. No convergence floor or tail assumption.
+    observed: {}
+  outcome:
+    name: At least nine even ticks at a minimum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. Count t shortcut inputs beginning at odd x, including x.
+        Set H₁=40493828072158932362179977 and H₂=2^178. No convergence floor or tail
+        assumption. At a minimum of any cycle, the first 112 inputs include at least
+        nine even ones through Q=11571718688838. The first 212 inputs include at least
+        nine even ones through Q=1392889568149001509753081989. There is no restriction
+        on later returns.
+  provenance:
+    evidence_ids:
+    - E-f09190361c5154ccbe47d27097fa950d
+    source_ids:
+    - S-feb5fbdfad77561a8936d0f9d2ec8080
+    derivation:
+      kind: calculated
+      method: At least nine even ticks at a minimum
+      inputs:
+      - Count t shortcut inputs beginning at odd x, including x. Set H₁=40493828072158932362179977
+        and H₂=2^178. No convergence floor or tail assumption.
+edition:
+  submission_id: RUN-5565ea6db3fe087839af5ca9a2e6e549
+  number: 1

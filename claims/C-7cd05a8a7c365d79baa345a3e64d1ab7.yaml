@@ -1,0 +1,58 @@
+id: C-7cd05a8a7c365d79baa345a3e64d1ab7
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+  L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at odd dates
+  outside the union of length-L shortcut windows beginning at marks. Put Y=floor(K^(21/20)).
+  An explicit list of size and bit cost N^o(1) contains every such pair with E(Y)≤1/(8N).
+  For w/(8N), 1≤w≤N integer, multiply the bounds by O(1+w).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fc99fd1753f955bebd76df640078704a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+        Put Y=floor(K^(21/20)).
+    observed: {}
+  outcome:
+    name: An explicit small list for the full band
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. For N a large convergent denominator for λ=log₂3 set K=floor(log₂N),
+        k=floor(√K), L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y))
+        at odd dates outside the union of length-L shortcut windows beginning at marks.
+        Put Y=floor(K^(21/20)). An explicit list of size and bit cost N^o(1) contains
+        every such pair with E(Y)≤1/(8N). For w/(8N), 1≤w≤N integer, multiply the
+        bounds by O(1+w).
+  provenance:
+    evidence_ids:
+    - E-fc99fd1753f955bebd76df640078704a
+    source_ids:
+    - S-61dbda0c382d5bbcb03b1a58f02cc6d6
+    derivation:
+      kind: calculated
+      method: An explicit small list for the full band
+      inputs:
+      - For N a large convergent denominator for λ=log₂3 set K=floor(log₂N), k=floor(√K),
+        L=2^k, N≤Q<2N. Mark all odd inputs ≤Y. E(Y) is the sum of ln(1+1/(3y)) at
+        odd dates outside the union of length-L shortcut windows beginning at marks.
+        Put Y=floor(K^(21/20)).
+edition:
+  submission_id: RUN-5565ea6db3fe087839af5ca9a2e6e549
+  number: 1

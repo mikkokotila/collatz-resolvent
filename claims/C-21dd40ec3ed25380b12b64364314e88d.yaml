@@ -1,0 +1,47 @@
+id: C-21dd40ec3ed25380b12b64364314e88d
+statement: Integer clocks with no gcd restriction. N a large convergent denominator
+  for λ=log₂3, k=ceil(log₂(N)/32), M=2^(11k), N≤Q<2N and 1/M≤Δ≤2/M. Consecutive convergents
+  and their determinant. The number of scalar clocks is N/(M ln 2)+O(1)=Θ(2^(21k)).
+  Distinct gaps in this Q interval are separated by more than (ln 2)/(2N).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-09c27e1204f75663b3613bedfc789fb4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 9be439dc of the positive shortcut Collatz model.
+      - Integer clocks with no gcd restriction.
+      - N a large convergent denominator for λ=log₂3, k=ceil(log₂(N)/32), M=2^(11k),
+        N≤Q<2N and 1/M≤Δ≤2/M. Consecutive convergents and their determinant.
+      - The mesh counts possibilities regardless of cycles.
+    observed: {}
+  outcome:
+    name: Shared logarithmic correction on two windows (one-04)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Integer clocks with no gcd restriction. N a large convergent denominator
+        for λ=log₂3, k=ceil(log₂(N)/32), M=2^(11k), N≤Q<2N and 1/M≤Δ≤2/M. Consecutive
+        convergents and their determinant. The number of scalar clocks is N/(M ln
+        2)+O(1)=Θ(2^(21k)). Distinct gaps in this Q interval are separated by more
+        than (ln 2)/(2N).
+  provenance:
+    evidence_ids:
+    - E-09c27e1204f75663b3613bedfc789fb4
+    source_ids:
+    - S-e5cd4e352d5e58bc9673483a01df8625
+    derivation:
+      kind: calculated
+      method: Shared logarithmic correction on two windows (one-04)
+      inputs:
+      - Integer clocks with no gcd restriction.
+      - N a large convergent denominator for λ=log₂3, k=ceil(log₂(N)/32), M=2^(11k),
+        N≤Q<2N and 1/M≤Δ≤2/M. Consecutive convergents and their determinant.
+      - The mesh counts possibilities regardless of cycles.
+edition:
+  submission_id: RUN-5565ea6db3fe087839af5ca9a2e6e549
+  number: 1
