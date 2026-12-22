@@ -1,24 +1,20 @@
 id: C-3140525389675e53a9401b5d69ce4865
-statement: The quarter threshold is sharp for an isolated scaled triple. Both an entrance
-  from zero and a positive-to-negative transition are possible locally. For (P,Q)=(1474268398261,930159797213)
-  and convergence below F=2075 times 2^60, all widths.
+statement: The isolated triple (7,31,17) with labels (1,1/4,1/2) realizes an entrance
+  from zero to positive curvature at the quarter threshold. The triple (43,11,23)
+  with labels (1/4,1,1/2) realizes a positive-to-negative transition.
 class: derived_inference
 uncertainty: medium
 evidence_ids:
-- E-f14e3ea6fe4c5142b68b852a29412b61
+- E-b0ca04b1832259ca88b8d314d0825e57
 state: active
 envelope:
   scope:
     asserted:
       conditions:
-      - Nontrivial positive integer shortcut cycles, T halves evens and takes odds
-        to (3x+1)/2. Least shortcut period P with Q odd sites x_i, odd minimum M,
-        Δ=P ln2−Q ln3. G is maximum 3^r/2^h over positive paths with r odd departures
-        in h steps, including the empty path. No width limit. For each integer 0<k<Q
-        and integer l, m(k,l) counts k-letter totals differing from l and s(k) individual
-        mismatches of a_i=v2(3x_i+1) under rotation k. In finite applications V=72057431991
-        and U=114208327604.
-      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+      - Local triples of positive odd inputs and dyadic labels c. For each input x
+        use Z=cx and the one-step scaled value (3Z+c)/2. No verification floor or
+        common cycle is assumed.
+      - Use the second difference of the three scaled coordinates in the given order.
     observed: {}
   outcome:
     name: Local polarity controls
@@ -26,20 +22,19 @@ envelope:
     relation: descriptive
     value:
       type: qualitative
-      text: The quarter threshold is sharp for an isolated scaled triple. Both an
-        entrance from zero and a positive-to-negative transition are possible locally.
-        For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times
-        2^60, all widths.
+      text: The isolated triple (7,31,17) with labels (1,1/4,1/2) realizes an entrance
+        from zero to positive curvature at the quarter threshold. The triple (43,11,23)
+        with labels (1/4,1,1/2) realizes a positive-to-negative transition.
   provenance:
     evidence_ids:
-    - E-f14e3ea6fe4c5142b68b852a29412b61
+    - E-b0ca04b1832259ca88b8d314d0825e57
     source_ids:
     - S-0072a8c7bfbb53b9a25fd11b37ce3b24
     derivation:
       kind: calculated
       method: Local polarity controls
       inputs:
-      - Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths.
+      - Use the second difference of the three scaled coordinates in the given order.
 edition:
   submission_id: RUN-ec0baafc254eb7aa929c343e5af48b24
   number: 1

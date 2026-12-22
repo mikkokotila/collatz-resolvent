@@ -857,7 +857,7 @@
     {
       "id": "e-split",
       "kind": "derivation",
-      "summary": "At a split, divide by the dyadic part of the gap. The integer progression has odd difference and its labels alternate in size. One of the two interior negative forcing terms works.",
+      "summary": "At a split, divide by the dyadic part of the gap. The integer progression has odd difference and its labels alternate in size. Exactly one interior label is high. It forces one of the two curvatures negative on the next step.",
       "source_ids": [
         "s-curve"
       ],
@@ -912,9 +912,7 @@
       "limitations": [
         "Mathematical arguments and exact numerical replays on shared premises. Finite cycle bounds use the stated external verification premise. Asymptotic statements retain their hypotheses. No proof-kernel certification, new period loss, priority assertion or universal exclusion."
       ],
-      "premise_claim_ids": [
-        "c-quarter"
-      ]
+      "premise_claim_ids": []
     },
     {
       "id": "e-gain",
@@ -2603,7 +2601,7 @@
     },
     {
       "id": "c-bundle",
-      "statement": "For r≤256 as above, rX<.535Q+C_r(r−1)s(k), with r−1 replaceable by b/2 at r=b. Here X=3FΔ and group.json gives the 255 upper caps C_r. Conditional on convergence below F=2075 times 2^60, all widths.",
+      "statement": "For a rotation by k of order b=Q/gcd(k,Q) and 2≤r≤min(256,b), rX<.535Q+C_r(r−1)s(k), with r−1 replaceable by b/2 at r=b. Here X=3FΔ and group.json gives the 255 upper caps C_r. Conditional on convergence below F=2075 times 2^60, all widths.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -2626,7 +2624,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "For r≤256 as above, rX<.535Q+C_r(r−1)s(k), with r−1 replaceable by b/2 at r=b. Here X=3FΔ and group.json gives the 255 upper caps C_r. Conditional on convergence below F=2075 times 2^60, all widths."
+            "text": "For a rotation by k of order b=Q/gcd(k,Q) and 2≤r≤min(256,b), rX<.535Q+C_r(r−1)s(k), with r−1 replaceable by b/2 at r=b. Here X=3FΔ and group.json gives the 255 upper caps C_r. Conditional on convergence below F=2075 times 2^60, all widths."
           }
         },
         "provenance": {
@@ -3239,7 +3237,7 @@
     },
     {
       "id": "c-local",
-      "statement": "The quarter threshold is sharp for an isolated scaled triple. Both an entrance from zero and a positive-to-negative transition are possible locally. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths.",
+      "statement": "The isolated triple (7,31,17) with labels (1,1/4,1/2) realizes an entrance from zero to positive curvature at the quarter threshold. The triple (43,11,23) with labels (1/4,1,1/2) realizes a positive-to-negative transition.",
       "class": "derived_inference",
       "uncertainty": "medium",
       "evidence_ids": [
@@ -3249,8 +3247,8 @@
         "scope": {
           "asserted": {
             "conditions": [
-              "Nontrivial positive integer shortcut cycles, T halves evens and takes odds to (3x+1)/2. Least shortcut period P with Q odd sites x_i, odd minimum M, Δ=P ln2−Q ln3. G is maximum 3^r/2^h over positive paths with r odd departures in h steps, including the empty path. No width limit. For each integer 0<k<Q and integer l, m(k,l) counts k-letter totals differing from l and s(k) individual mismatches of a_i=v2(3x_i+1) under rotation k. In finite applications V=72057431991 and U=114208327604.",
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Local triples of positive odd inputs and dyadic labels c. For each input x use Z=cx and the one-step scaled value (3Z+c)/2. No verification floor or common cycle is assumed.",
+              "Use the second difference of the three scaled coordinates in the given order."
             ]
           },
           "observed": {}
@@ -3262,7 +3260,7 @@
           "relation": "descriptive",
           "value": {
             "type": "qualitative",
-            "text": "The quarter threshold is sharp for an isolated scaled triple. Both an entrance from zero and a positive-to-negative transition are possible locally. For (P,Q)=(1474268398261,930159797213) and convergence below F=2075 times 2^60, all widths."
+            "text": "The isolated triple (7,31,17) with labels (1,1/4,1/2) realizes an entrance from zero to positive curvature at the quarter threshold. The triple (43,11,23) with labels (1/4,1,1/2) realizes a positive-to-negative transition."
           }
         },
         "provenance": {
@@ -3276,7 +3274,7 @@
             "kind": "calculated",
             "method": "Local polarity controls",
             "inputs": [
-              "Fixed pair (P,Q)=(1474268398261,930159797213), F=2075 times 2^60, all widths."
+              "Use the second difference of the three scaled coordinates in the given order."
             ]
           }
         }
@@ -5104,9 +5102,9 @@
       "id": "r-82",
       "from": "c-local",
       "to": "c-quarter",
-      "type": "dependency",
-      "spec": "structural:strong:inward",
-      "reason": "Threshold.",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Local test of the threshold.",
       "uncertainty": "medium",
       "evidence_ids": [
         "e-local"

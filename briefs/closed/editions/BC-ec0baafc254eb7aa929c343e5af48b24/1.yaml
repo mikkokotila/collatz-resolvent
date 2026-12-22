@@ -2,8 +2,8 @@ schema_version: '1.3'
 id: BC-ec0baafc254eb7aa929c343e5af48b24
 submission_id: RUN-ec0baafc254eb7aa929c343e5af48b24
 input_method: source_material
-submission_sha256: af88326767cdccefd97cde76961ca8427a4e80df076eca953afb8507d434bb91
-completed_at: '2026-12-22T00:48:09.378152Z'
+submission_sha256: 245fa7fe5ac8591d3d2123694afd965c190a54a61757b069be4a10df7a58b9a3
+completed_at: '2026-12-22T00:51:56.012111Z'
 claim_dispositions:
 - candidate_id: c-2d7dfb96992784f1e0ec2911ecafdefc
   disposition: created
@@ -231,8 +231,8 @@ claim_dispositions:
   disposition: created
   claim_id: C-c7afa329de6258818d6aeaf5dd34f3ce
   reason: At a split, divide by the dyadic part of the gap. The integer progression
-    has odd difference and its labels alternate in size. One of the two interior negative
-    forcing terms works.
+    has odd difference and its labels alternate in size. Exactly one interior label
+    is high. It forces one of the two curvatures negative on the next step.
 - candidate_id: c-trade
   disposition: created
   claim_id: C-a941894d4eac5562ae47644311a6ef3b
@@ -457,6 +457,7 @@ created:
   - evidence/E-a6d7f0f1c3ca5b4786ca8525e0671c32.yaml
   - evidence/E-aaec41d14e435f7d8b3e0e7e14d0cf0a.yaml
   - evidence/E-ab06d55edf545a9eac973b7df45d5de3.yaml
+  - evidence/E-b0ca04b1832259ca88b8d314d0825e57.yaml
   - evidence/E-b38c70ad840d548a933dde766e9af409.yaml
   - evidence/E-b5784ba9ab2f52b999a6e4926b978dea.yaml
   - evidence/E-b6f6342130b8556fa8b96cdca69d786e.yaml
@@ -469,12 +470,11 @@ created:
   - evidence/E-d009e3ebebb35b28b439db0172c1d170.yaml
   - evidence/E-df956038dbde5b79b43cc632c5ed42b1.yaml
   - evidence/E-e7df12f2a81d51c7bff040ae9aa4221f.yaml
-  - evidence/E-f005149c642a5979ab9d90626228c5aa.yaml
   - evidence/E-f06eb7b9299a53aca2791f8a6f3dbd11.yaml
-  - evidence/E-f14e3ea6fe4c5142b68b852a29412b61.yaml
   - evidence/E-f27a68d1a7e559129510bb9a86acd032.yaml
   - evidence/E-f7a54d419fa6598d973a11ca397d47d2.yaml
   - evidence/E-f875a0f8ad66549fb599bb4a3a9d6639.yaml
+  - evidence/E-f9eb183a6c775ddf9149de6ffb76a105.yaml
   - evidence/E-fa77a4a45e62573393f37a964f6c0d88.yaml
   - evidence/E-fc21b6de730b55a5b106c60a3ba7d510.yaml
   sources:
@@ -751,6 +751,7 @@ touched_files:
 - evidence/E-a6d7f0f1c3ca5b4786ca8525e0671c32.yaml
 - evidence/E-aaec41d14e435f7d8b3e0e7e14d0cf0a.yaml
 - evidence/E-ab06d55edf545a9eac973b7df45d5de3.yaml
+- evidence/E-b0ca04b1832259ca88b8d314d0825e57.yaml
 - evidence/E-b38c70ad840d548a933dde766e9af409.yaml
 - evidence/E-b5784ba9ab2f52b999a6e4926b978dea.yaml
 - evidence/E-b6f6342130b8556fa8b96cdca69d786e.yaml
@@ -763,12 +764,11 @@ touched_files:
 - evidence/E-d009e3ebebb35b28b439db0172c1d170.yaml
 - evidence/E-df956038dbde5b79b43cc632c5ed42b1.yaml
 - evidence/E-e7df12f2a81d51c7bff040ae9aa4221f.yaml
-- evidence/E-f005149c642a5979ab9d90626228c5aa.yaml
 - evidence/E-f06eb7b9299a53aca2791f8a6f3dbd11.yaml
-- evidence/E-f14e3ea6fe4c5142b68b852a29412b61.yaml
 - evidence/E-f27a68d1a7e559129510bb9a86acd032.yaml
 - evidence/E-f7a54d419fa6598d973a11ca397d47d2.yaml
 - evidence/E-f875a0f8ad66549fb599bb4a3a9d6639.yaml
+- evidence/E-f9eb183a6c775ddf9149de6ffb76a105.yaml
 - evidence/E-fa77a4a45e62573393f37a964f6c0d88.yaml
 - evidence/E-fc21b6de730b55a5b106c60a3ba7d510.yaml
 - graph/R-025b03c12ea851d3a80372daacfcfeff.yaml
@@ -1119,7 +1119,7 @@ connection_review:
 - considered_claim_ids:
   - C-877958c3e9bc514186daa6b9c24e0a4a
   outcome: linked
-  reason: Threshold.
+  reason: Local test of the threshold.
   candidate_id: c-local
 - considered_claim_ids:
   - C-ae392925c4de5d9cb8234dcc699310d7
@@ -1338,7 +1338,7 @@ counts:
   released_claims: 0
 model_operations: []
 model_base_sha256: e1b9a4d0a9a51b1193359e70a2a9faa9f8eb4a1aaa846fa2dfdc79dd010df581
-model_decisions_sha256: f3b7eeb189ceeb3aa796a740f535863bff716ab36015ec45f8d4b7581456e3e7
+model_decisions_sha256: 37275734b9b42584341c39984aff715d180c350f89131569f4867b3428ca7c62
 admission_decisions:
   claims:
     c-2d7dfb96992784f1e0ec2911ecafdefc:
@@ -1531,8 +1531,8 @@ admission_decisions:
     c-split:
       action: accept
       reason: At a split, divide by the dyadic part of the gap. The integer progression
-        has odd difference and its labels alternate in size. One of the two interior
-        negative forcing terms works.
+        has odd difference and its labels alternate in size. Exactly one interior
+        label is high. It forces one of the two curvatures negative on the next step.
     c-trade:
       action: accept
       reason: Charge at most two regular runs per split transition using a folded
@@ -1900,7 +1900,7 @@ admission_decisions:
       considered_claim_ids:
       - c-quarter
       outcome: linked
-      reason: Threshold.
+      reason: Local test of the threshold.
     c-gain:
       considered_claim_ids:
       - c-ordered
