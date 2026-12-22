@@ -1,0 +1,75 @@
+id: C-0a00d7a564fe5443b074d82df06c38cf
+statement: Use 7≤h≤12. At a break set x=q_i, u=u_i, e=2q_(i+1)−3^u x. Let A,B be the
+  two true words of length h−1 with a,b odds and constants C_A,C_B. Put D=e/3^u+2C_B/3^(u+b)−C_A/3^a.
+  Then 3Fδ_t≤3 max(0,D) F/x and z_t>2·3^(−w_t)F/(1+10^−18). Assume convergence below
+  F=2075×2^60. Nontrivial positive cycles, with arbitrary width. Use synchronized
+  zero-shift unit minima q_i of 3^d(p)p with d the excess odd departures before first
+  cycle entry over the parallel cycle segment. Let r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i
+  for cycle parity v_i. J counts switches u≥2. A switch has adjacent meeting age m_i>1,
+  the least positive age at which the true orbit from q_i meets that from q_(i+1)
+  started one date later. K_h counts switches with m_i>h. V is the transient set of
+  all paths from these minima to the cycle. Adjoin the physical lap and let k count
+  vertices with two parents, equivalently transient leaves.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-fccc64552d705d9f9a507b58d062a70a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+    observed: {}
+  outcome:
+    name: Exact break formula
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use 7≤h≤12. At a break set x=q_i, u=u_i, e=2q_(i+1)−3^u x. Let A,B be
+        the two true words of length h−1 with a,b odds and constants C_A,C_B. Put
+        D=e/3^u+2C_B/3^(u+b)−C_A/3^a. Then 3Fδ_t≤3 max(0,D) F/x and z_t>2·3^(−w_t)F/(1+10^−18).
+        Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+  provenance:
+    evidence_ids:
+    - E-fccc64552d705d9f9a507b58d062a70a
+    source_ids:
+    - S-d6dc05d951c958cc8175804606c664aa
+    - S-ef703a13b7fa595692b2f83f293e911d
+    derivation:
+      kind: calculated
+      method: Exact break formula
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+edition:
+  submission_id: RUN-f070779567fe80e4297eb6d74d928e53
+  number: 1

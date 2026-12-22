@@ -1,0 +1,19 @@
+id: E-08b8648ff3295fa88dfb3a2b2c3083d7
+kind: derivation
+summary: For each longer or equal horizon take the floor of (X−cQ−T_h)/p_h plus one
+  and use the largest, with lower bound zero.
+source_ids:
+- S-03e06c22b5b853e69f8d624e05bdc0c7
+independent: false
+limitations:
+- Numerical cycle bounds assume the inherited verification floor. Structural arguments
+  only use the hypotheses given in each claim. No new proof-kernel verification, literature
+  ranking or universal exclusion. Each solver control concerns just its encoded premises.
+  Historical numerical comparisons use the frozen project inputs.
+premise_claim_ids:
+- C-a33ff6f76a105cf582ffea8f00b95183
+- C-812f2a65667c55079bd2a9a19ba34a2e
+- C-ef9643c92963519f9b592a66dd4e31e0
+- C-a4659b7d04b8502aa5f8d46645447548
+claim_ids:
+- C-7549c7d8732d54ffa98cc3168cf08f0f

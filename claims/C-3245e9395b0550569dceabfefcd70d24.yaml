@@ -1,0 +1,73 @@
+id: C-3245e9395b0550569dceabfefcd70d24
+statement: For M=7.6,7.8,…,10, c=.436 and the inherited T₀ and cut costs B_M, X−cQ−T₀−B_M<(M−g₇)J+(g₇−g₈)K_7+(g₈−g₉)K_8+(g₉−g_*)K_12.
+  The prices g₇,g₈,g₉,g_* are 3c−9F/(64F−7)−3F/(16F−1), .815812, .651749, 1193/2250.
+  Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+  width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+  odd departures before first cycle entry over the parallel cycle segment. Let r_i=−d(q_i),
+  u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2. A switch has adjacent
+  meeting age m_i>1, the least positive age at which the true orbit from q_i meets
+  that from q_(i+1) started one date later. K_h counts switches with m_i>h. V is the
+  transient set of all paths from these minima to the cycle. Adjoin the physical lap
+  and let k count vertices with two parents, equivalently transient leaves.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9b9c274f29ba51f08e6e038d422f65f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+    observed: {}
+  outcome:
+    name: Age-specific inequality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For M=7.6,7.8,…,10, c=.436 and the inherited T₀ and cut costs B_M, X−cQ−T₀−B_M<(M−g₇)J+(g₇−g₈)K_7+(g₈−g₉)K_8+(g₉−g_*)K_12.
+        The prices g₇,g₈,g₉,g_* are 3c−9F/(64F−7)−3F/(16F−1), .815812, .651749, 1193/2250.
+        Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+  provenance:
+    evidence_ids:
+    - E-9b9c274f29ba51f08e6e038d422f65f8
+    source_ids:
+    - S-e927463c72b351d8aace2ef260a30cd7
+    - S-ce9b8550123a5adfbebbfb4a3a92c77b
+    derivation:
+      kind: calculated
+      method: Age-specific inequality
+      inputs:
+      - Assume convergence below F=2075×2^60. Nontrivial positive cycles, with arbitrary
+        width. Use synchronized zero-shift unit minima q_i of 3^d(p)p with d the excess
+        odd departures before first cycle entry over the parallel cycle segment. Let
+        r_i=−d(q_i), u_i=v_i+r_(i+1)−r_i for cycle parity v_i. J counts switches u≥2.
+        A switch has adjacent meeting age m_i>1, the least positive age at which the
+        true orbit from q_i meets that from q_(i+1) started one date later. K_h counts
+        switches with m_i>h. V is the transient set of all paths from these minima
+        to the cycle. Adjoin the physical lap and let k count vertices with two parents,
+        equivalently transient leaves.
+edition:
+  submission_id: RUN-f070779567fe80e4297eb6d74d928e53
+  number: 1
