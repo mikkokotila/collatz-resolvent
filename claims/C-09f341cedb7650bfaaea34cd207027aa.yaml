@@ -1,0 +1,49 @@
+id: C-09f341cedb7650bfaaea34cd207027aa
+statement: Pinned Collatz-sixth.zip raw price 416, 61 cells, H=104, J=55, A=0 and
+  512 lifts per prefix. Finite arithmetic on the supplied data and code only. Dropping
+  the carry between the two normalized prefix pieces loses 441 literal matches. A
+  residual histogram can stay unchanged while moving a matched address from distance
+  511 to 512. Omitting the preceding lane can lose a match across zero.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-73b8a2362c905653b7b5a8559f2b0dd9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision c2199650 of the positive shortcut Collatz model.
+      - Pinned Collatz-sixth.zip raw price 416, 61 cells, H=104, J=55, A=0 and 512
+        lifts per prefix.
+      - Finite arithmetic on the supplied data and code only.
+      - Counterexamples to simplified implementations only.
+    observed: {}
+  outcome:
+    name: Raw price 416 coverage (one-17)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pinned Collatz-sixth.zip raw price 416, 61 cells, H=104, J=55, A=0 and
+        512 lifts per prefix. Finite arithmetic on the supplied data and code only.
+        Dropping the carry between the two normalized prefix pieces loses 441 literal
+        matches. A residual histogram can stay unchanged while moving a matched address
+        from distance 511 to 512. Omitting the preceding lane can lose a match across
+        zero.
+  provenance:
+    evidence_ids:
+    - E-73b8a2362c905653b7b5a8559f2b0dd9
+    source_ids:
+    - S-e55b5db9c93f53c19567b41bedeefcef
+    derivation:
+      kind: calculated
+      method: Raw price 416 coverage (one-17)
+      inputs:
+      - Pinned Collatz-sixth.zip raw price 416, 61 cells, H=104, J=55, A=0 and 512
+        lifts per prefix.
+      - Finite arithmetic on the supplied data and code only.
+      - Counterexamples to simplified implementations only.
+edition:
+  submission_id: RUN-029bff31bed7c9fc46d4d96ffc11f6c1
+  number: 1
