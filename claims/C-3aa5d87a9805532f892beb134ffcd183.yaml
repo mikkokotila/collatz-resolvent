@@ -1,0 +1,54 @@
+id: C-3aa5d87a9805532f892beb134ffcd183
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  Q≥2. For 0<h<Q, let m count h-odd windows with division sum different from the integer
+  l. Write R=hP−lQ. For odd extrema A and B let λ=log₂3, b=P/Q−1. Assume Q≥2^36 and
+  Δ>Q^(−13.3)/484 only for the least pair. For each 0<abs(R)≤√Q and also for R=0 with
+  gcd(h,Q)≤√Q one needs m>.99√Q. For 0<abs(R)≤7 one needs m>1.64√Q.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-972eb616b314525ca805686a2161949a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - Q≥2. For 0<h<Q, let m count h-odd windows with division sum different from
+        the integer l. Write R=hP−lQ. For odd extrema A and B let λ=log₂3, b=P/Q−1.
+        Assume Q≥2^36 and Δ>Q^(−13.3)/484 only for the least pair.
+    observed: {}
+  outcome:
+    name: Exceptions forced on every nearly aligned shift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. Q≥2. For 0<h<Q, let m count h-odd windows with division
+        sum different from the integer l. Write R=hP−lQ. For odd extrema A and B let
+        λ=log₂3, b=P/Q−1. Assume Q≥2^36 and Δ>Q^(−13.3)/484 only for the least pair.
+        For each 0<abs(R)≤√Q and also for R=0 with gcd(h,Q)≤√Q one needs m>.99√Q.
+        For 0<abs(R)≤7 one needs m>1.64√Q.
+  provenance:
+    evidence_ids:
+    - E-972eb616b314525ca805686a2161949a
+    source_ids:
+    - S-1a8ec1239c665debb9441d87749723e9
+    derivation:
+      kind: calculated
+      method: Exceptions forced on every nearly aligned shift
+      inputs:
+      - Q≥2. For 0<h<Q, let m count h-odd windows with division sum different from
+        the integer l. Write R=hP−lQ. For odd extrema A and B let λ=log₂3, b=P/Q−1.
+        Assume Q≥2^36 and Δ>Q^(−13.3)/484 only for the least pair.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1

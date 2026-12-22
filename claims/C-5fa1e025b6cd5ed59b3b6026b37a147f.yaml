@@ -1,0 +1,49 @@
+id: C-5fa1e025b6cd5ed59b3b6026b37a147f
+statement: Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd
+  departures, Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width. Direct argument,
+  no verification floor or external gap input. At position j starting from zero in
+  a run of t matches S_i=l, the nonzero difference y_{i+h}−y_i is divisible by D_i=2^{1+p_j}3^j≥2^{t−j}3^j.
+  Here p_j sums the remaining t−1−j common valuations.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-38ce354ba2fc55b69dbf92892af5e19e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 40a00939 of the positive shortcut Collatz model.
+      - Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd departures,
+        Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width.
+      - Direct argument, no verification floor or external gap input.
+      - Integer sizes are essential.
+    observed: {}
+  outcome:
+    name: Costs of low returns (two-divisibility)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd
+        departures, Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width. Direct
+        argument, no verification floor or external gap input. At position j starting
+        from zero in a run of t matches S_i=l, the nonzero difference y_{i+h}−y_i
+        is divisible by D_i=2^{1+p_j}3^j≥2^{t−j}3^j. Here p_j sums the remaining t−1−j
+        common valuations.
+  provenance:
+    evidence_ids:
+    - E-38ce354ba2fc55b69dbf92892af5e19e
+    source_ids:
+    - S-e64322427f495b05a8dd0341097b2850
+    derivation:
+      kind: calculated
+      method: Costs of low returns (two-divisibility)
+      inputs:
+      - Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd departures,
+        Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width.
+      - Direct argument, no verification floor or external gap input.
+      - Integer sizes are essential.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1

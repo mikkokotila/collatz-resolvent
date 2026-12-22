@@ -1,0 +1,70 @@
+id: C-9e9b62bd8b34509b8f05f01005310d74
+statement: Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A
+  is the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q ln
+  3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal bit
+  or a contiguous copy beginning at an earlier index. Overlap and a different lag
+  at every phrase are allowed. Also for any distinct positive integer departure segment
+  starting at x. For a least lap start at its minimum A and measure dates t, earlier
+  ones s_t and h_t=λs_t−t from that origin. Clip phrases within that parse. Direct
+  proof. No verification floor or external gap input. For any prefix of length n parsed
+  into r phrases, n ≤ log₂(x+1)(λ^r−1)/β. This includes a least lap and every first
+  contraction from its minimum x=A.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-4f157341d2065ead9b3c2757a18afaed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 40a00939 of the positive shortcut Collatz model.
+      - Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A is
+        the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. Also for any distinct positive integer departure
+        segment starting at x. For a least lap start at its minimum A and measure
+        dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases within
+        that parse.
+      - Direct proof. No verification floor or external gap input.
+      - No uniform logarithmic growth in Q is inferred from this formula alone.
+    observed: {}
+  outcome:
+    name: Variable parity copies (one-02)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A
+        is the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. Also for any distinct positive integer departure
+        segment starting at x. For a least lap start at its minimum A and measure
+        dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases within
+        that parse. Direct proof. No verification floor or external gap input. For
+        any prefix of length n parsed into r phrases, n ≤ log₂(x+1)(λ^r−1)/β. This
+        includes a least lap and every first contraction from its minimum x=A.
+  provenance:
+    evidence_ids:
+    - E-4f157341d2065ead9b3c2757a18afaed
+    source_ids:
+    - S-2dd90c3b6a80540fb75b28b4b4f0825d
+    derivation:
+      kind: calculated
+      method: Variable parity copies (one-02)
+      inputs:
+      - Positive integer shortcut Collatz, excluding the trivial 1→2→1 loop. A is
+        the minimum, P the least shortcut period, Q odd departures and Δ=P ln 2−Q
+        ln 3. No width or gcd restriction. λ=log₂3 and β=λ−1. Each phrase is a literal
+        bit or a contiguous copy beginning at an earlier index. Overlap and a different
+        lag at every phrase are allowed. Also for any distinct positive integer departure
+        segment starting at x. For a least lap start at its minimum A and measure
+        dates t, earlier ones s_t and h_t=λs_t−t from that origin. Clip phrases within
+        that parse.
+      - Direct proof. No verification floor or external gap input.
+      - No uniform logarithmic growth in Q is inferred from this formula alone.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1

@@ -1,0 +1,48 @@
+id: C-a4820f75e5f35c41b4863a448f7d18bc
+statement: Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd
+  departures, Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width. Direct argument,
+  no verification floor or external gap input. For every gap and gcd, put a=r ln 2/Q,
+  b=max(0,hΔ/Q−a), u=a+(1−h/Q)Δ and w_i=|1−exp(−γ_i)|. Then W=Σw_i≤Q(1−exp(−a))+2(Q−h)(exp(b)−1),
+  Ω=max w_i≤max(1−exp(−u),exp(b)−1).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-17dd44ac2dee5dd0a780c467d3cd008d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision 40a00939 of the positive shortcut Collatz model.
+      - Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd departures,
+        Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width.
+      - Direct argument, no verification floor or external gap input.
+      - These are upper bounds for each individual shift.
+    observed: {}
+  outcome:
+    name: Costs of low returns (two-absolute)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd
+        departures, Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width. Direct
+        argument, no verification floor or external gap input. For every gap and gcd,
+        put a=r ln 2/Q, b=max(0,hΔ/Q−a), u=a+(1−h/Q)Δ and w_i=|1−exp(−γ_i)|. Then
+        W=Σw_i≤Q(1−exp(−a))+2(Q−h)(exp(b)−1), Ω=max w_i≤max(1−exp(−u),exp(b)−1).
+  provenance:
+    evidence_ids:
+    - E-17dd44ac2dee5dd0a780c467d3cd008d
+    source_ids:
+    - S-e64322427f495b05a8dd0341097b2850
+    derivation:
+      kind: calculated
+      method: Costs of low returns (two-absolute)
+      inputs:
+      - Positive integer shortcut cycle excluding 1→2→1. Least period P, Q odd departures,
+        Δ=P ln 2−Q ln 3, 0<h<Q, hP=lQ+r, 0≤r<Q. Arbitrary width.
+      - Direct argument, no verification floor or external gap input.
+      - These are upper bounds for each individual shift.
+edition:
+  submission_id: RUN-ade91735c0a51635cf453963d3e3bb8a
+  number: 1
