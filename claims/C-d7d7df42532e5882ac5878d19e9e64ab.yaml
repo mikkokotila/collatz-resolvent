@@ -1,0 +1,56 @@
+id: C-d7d7df42532e5882ac5878d19e9e64ab
+statement: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+  cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2. P counts
+  shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No width restriction.
+  Match all R53 assumptions including both sets of execution bounds and all earlier
+  lines as in manager/proof.md. Count Q once with upper endpoints included. Use F=2075·2^60
+  and the comparison Δ≤.011946462380558195. Against R53 the counts through 10^12 and
+  10^15 stay 40 and 40002681. The first open pair remains Q=137528045312 and P=217976794617.
+  Through 10^16 the count drops from 3909478295 to 3909478294. No Q reopens.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-68a0c1fb9d7e564d843feb0a8b38cf01
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction.
+      - Match all R53 assumptions including both sets of execution bounds and all
+        earlier lines as in manager/proof.md. Count Q once with upper endpoints included.
+        Use F=2075·2^60 and the comparison Δ≤.011946462380558195.
+    observed: {}
+  outcome:
+    name: Unchanged short counts and one finite loss
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ordinary positive shortcut Collatz. Cycle consequences concern only nontrivial
+        cycles, excluding 1→2→1. T halves even inputs and maps odd x to (3x+1)/2.
+        P counts shortcuts, Q odd departures and Δ=P ln2−Q ln3 for a least lap. No
+        width restriction. Match all R53 assumptions including both sets of execution
+        bounds and all earlier lines as in manager/proof.md. Count Q once with upper
+        endpoints included. Use F=2075·2^60 and the comparison Δ≤.011946462380558195.
+        Against R53 the counts through 10^12 and 10^15 stay 40 and 40002681. The first
+        open pair remains Q=137528045312 and P=217976794617. Through 10^16 the count
+        drops from 3909478295 to 3909478294. No Q reopens.
+  provenance:
+    evidence_ids:
+    - E-68a0c1fb9d7e564d843feb0a8b38cf01
+    source_ids:
+    - S-1d98a77e9ac1584197d1c8a1226a891d
+    derivation:
+      kind: calculated
+      method: Unchanged short counts and one finite loss
+      inputs:
+      - Match all R53 assumptions including both sets of execution bounds and all
+        earlier lines as in manager/proof.md. Count Q once with upper endpoints included.
+        Use F=2075·2^60 and the comparison Δ≤.011946462380558195.
+edition:
+  submission_id: RUN-c9b77cdeb8158db2a4c33ace7c15b5a3
+  number: 1

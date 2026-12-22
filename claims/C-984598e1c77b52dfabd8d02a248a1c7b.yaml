@@ -1,0 +1,55 @@
+id: C-984598e1c77b52dfabd8d02a248a1c7b
+statement: 2048 phase cells, direct 16-term harmonic lower estimate, clipped quantile
+  multipliers 1 through 4 at the pinned forward masses. Exact arithmetic on data.json,
+  dates.json and early.json with prices scaled by S=2^46, fees by an additional N=4096,
+  masses by 2^60. Apply the two-child recurrence with every entrance charge through
+  date 66. The four alternative common-grid schedules have joint ceilings 11951473580153906,11989671972569359,12105052195529072,12319939231981235
+  at scale 10^18.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-997422f106205cf583578aba0fdb300e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision cde46bdc of the positive shortcut Collatz model.
+      - 2048 phase cells, direct 16-term harmonic lower estimate, clipped quantile
+        multipliers 1 through 4 at the pinned forward masses.
+      - Exact arithmetic on data.json, dates.json and early.json with prices scaled
+        by S=2^46, fees by an additional N=4096, masses by 2^60. Apply the two-child
+        recurrence with every entrance charge through date 66.
+      - This is a finite negative result for these schedules only.
+    observed: {}
+  outcome:
+    name: Shared stopping costs in the late harmonic estimate (two-grid)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 2048 phase cells, direct 16-term harmonic lower estimate, clipped quantile
+        multipliers 1 through 4 at the pinned forward masses. Exact arithmetic on
+        data.json, dates.json and early.json with prices scaled by S=2^46, fees by
+        an additional N=4096, masses by 2^60. Apply the two-child recurrence with
+        every entrance charge through date 66. The four alternative common-grid schedules
+        have joint ceilings 11951473580153906,11989671972569359,12105052195529072,12319939231981235
+        at scale 10^18.
+  provenance:
+    evidence_ids:
+    - E-997422f106205cf583578aba0fdb300e
+    source_ids:
+    - S-2916109c27cd5788b4f504c9d7a2e5a1
+    derivation:
+      kind: calculated
+      method: Shared stopping costs in the late harmonic estimate (two-grid)
+      inputs:
+      - 2048 phase cells, direct 16-term harmonic lower estimate, clipped quantile
+        multipliers 1 through 4 at the pinned forward masses.
+      - Exact arithmetic on data.json, dates.json and early.json with prices scaled
+        by S=2^46, fees by an additional N=4096, masses by 2^60. Apply the two-child
+        recurrence with every entrance charge through date 66.
+      - This is a finite negative result for these schedules only.
+edition:
+  submission_id: RUN-c9b77cdeb8158db2a4c33ace7c15b5a3
+  number: 1
