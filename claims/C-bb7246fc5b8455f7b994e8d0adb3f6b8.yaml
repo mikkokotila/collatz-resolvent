@@ -1,0 +1,54 @@
+id: C-bb7246fc5b8455f7b994e8d0adb3f6b8
+statement: For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+  and L_n=max(10^10,(3^(n+2)/484)^(10/143)). Scalar inequalities (4) and (5) only,
+  including all J. Here n=floor(log₃ A)−1, (4) is Q−(8+n/(J+1))H≤T(n,J) and (5) is
+  3^(n+1)≤A<(484/3)Q^14.3 and Q>L_n. At n=432, A=3^433+4, Q=2·10^14 and H=892857142857,
+  all the scalar bounds (4) and (5) hold, yet 224H=Q−32. These bounds alone cannot
+  force H/Q≥1/224.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3e2cf0421d0b51159633cc7ec785f8af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision e3123adb of the positive shortcut Collatz model.
+      - For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+        and L_n=max(10^10,(3^(n+2)/484)^(10/143)).
+      - Scalar inequalities (4) and (5) only, including all J. Here n=floor(log₃ A)−1,
+        (4) is Q−(8+n/(J+1))H≤T(n,J) and (5) is 3^(n+1)≤A<(484/3)Q^14.3 and Q>L_n.
+      - Exact arithmetic only. No cycle realization or independent verification of
+        mathematical inputs.
+    observed: {}
+  outcome:
+    name: A uniform high-source bound at zero price (one-11)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+        and L_n=max(10^10,(3^(n+2)/484)^(10/143)). Scalar inequalities (4) and (5)
+        only, including all J. Here n=floor(log₃ A)−1, (4) is Q−(8+n/(J+1))H≤T(n,J)
+        and (5) is 3^(n+1)≤A<(484/3)Q^14.3 and Q>L_n. At n=432, A=3^433+4, Q=2·10^14
+        and H=892857142857, all the scalar bounds (4) and (5) hold, yet 224H=Q−32.
+        These bounds alone cannot force H/Q≥1/224.
+  provenance:
+    evidence_ids:
+    - E-3e2cf0421d0b51159633cc7ec785f8af
+    source_ids:
+    - S-20c6374b499a57219b4ab8be47cf719c
+    derivation:
+      kind: calculated
+      method: A uniform high-source bound at zero price (one-11)
+      inputs:
+      - For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+        and L_n=max(10^10,(3^(n+2)/484)^(10/143)).
+      - Scalar inequalities (4) and (5) only, including all J. Here n=floor(log₃ A)−1,
+        (4) is Q−(8+n/(J+1))H≤T(n,J) and (5) is 3^(n+1)≤A<(484/3)Q^14.3 and Q>L_n.
+      - Exact arithmetic only. No cycle realization or independent verification of
+        mathematical inputs.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1

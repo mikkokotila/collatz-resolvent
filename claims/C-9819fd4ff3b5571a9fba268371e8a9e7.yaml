@@ -1,0 +1,45 @@
+id: C-9819fd4ff3b5571a9fba268371e8a9e7
+statement: At the pinned round 44 comparison, the 45 distinct entries in sources.csv
+  through Q=10^12 have least Q=137528045312. This is the first remaining entry under
+  that comparison.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3f1d3b57aa7b5678acec339bc1372c37
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive integers. T(x)=x/2 on even x and (3x+1)/2 on odd x. Nontrivial cycles
+        of least shortcut period P with Q odd departures. Arbitrary width. Separate
+        the possibility of escape.
+      - For the round 44 comparison assume convergence below F=2075·2^60 and all inherited
+        finite and analytical inputs of RUN-a27603561d9a823140add220369fef4d. Inclusive
+        endpoints. Count individually eligible Q under those tests.
+    observed: {}
+  outcome:
+    name: Least listed survivor control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At the pinned round 44 comparison, the 45 distinct entries in sources.csv
+        through Q=10^12 have least Q=137528045312. This is the first remaining entry
+        under that comparison.
+  provenance:
+    evidence_ids:
+    - E-3f1d3b57aa7b5678acec339bc1372c37
+    source_ids:
+    - S-475b1c1949015762b6832dbbdab53cb8
+    derivation:
+      kind: calculated
+      method: Read the Q column of the selected-source table and compare its distinct
+        cardinality to the cumulative count.
+      inputs:
+      - For the round 44 comparison assume convergence below F=2075·2^60 and all inherited
+        finite and analytical inputs of RUN-a27603561d9a823140add220369fef4d. Inclusive
+        endpoints. Count individually eligible Q under those tests.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1

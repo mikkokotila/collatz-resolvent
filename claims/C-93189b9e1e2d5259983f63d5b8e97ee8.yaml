@@ -1,0 +1,50 @@
+id: C-93189b9e1e2d5259983f63d5b8e97ee8
+statement: For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+  and L_n=max(10^10,(3^(n+2)/484)^(10/143)). Exact positive integer comparisons after
+  taking 143rd powers. On n=43…433,434…614,615…819 choose J=1,2,3 respectively. All
+  777 ratios 225(J+1)T(n,J)/((217(J+1)−n)L_n) are below one. Their respective rounded-up
+  maxima are 0.115809, 0.926532 and 0.256579.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9a9194dbce0c516e8cc9c1c02f9e94a2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision e3123adb of the positive shortcut Collatz model.
+      - For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+        and L_n=max(10^10,(3^(n+2)/484)^(10/143)).
+      - Exact positive integer comparisons after taking 143rd powers.
+      - Exact arithmetic only. No cycle realization or independent verification of
+        mathematical inputs.
+    observed: {}
+  outcome:
+    name: A uniform high-source bound at zero price (one-05)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+        and L_n=max(10^10,(3^(n+2)/484)^(10/143)). Exact positive integer comparisons
+        after taking 143rd powers. On n=43…433,434…614,615…819 choose J=1,2,3 respectively.
+        All 777 ratios 225(J+1)T(n,J)/((217(J+1)−n)L_n) are below one. Their respective
+        rounded-up maxima are 0.115809, 0.926532 and 0.256579.
+  provenance:
+    evidence_ids:
+    - E-9a9194dbce0c516e8cc9c1c02f9e94a2
+    source_ids:
+    - S-20c6374b499a57219b4ab8be47cf719c
+    derivation:
+      kind: calculated
+      method: A uniform high-source bound at zero price (one-05)
+      inputs:
+      - For integers n≥43 and 0≤J≤n define T(n,J)=8(n+2)∑_{h=0}^J binom(n,h)456^h
+        and L_n=max(10^10,(3^(n+2)/484)^(10/143)).
+      - Exact positive integer comparisons after taking 143rd powers.
+      - Exact arithmetic only. No cycle realization or independent verification of
+        mathematical inputs.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1

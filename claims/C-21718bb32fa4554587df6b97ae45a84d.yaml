@@ -1,0 +1,73 @@
+id: C-21718bb32fa4554587df6b97ae45a84d
+statement: Any nontrivial positive shortcut cycle, least shortcut period P with Q
+  odd departures, Δ=P ln2−Q ln3, arbitrary width and no period cutoff. Fix one minimizing
+  odd unit source per strictly paying phase at price zero. A is the least of the N
+  chosen sources, H counts those at least 2A, and E=Q−N. Sources may be transient.
+  Assume convergence below F=2075·2^60. The positive increments total 3000FΔ and each
+  is <1000F/x at its chosen source x. Consecutive sources including the wrap satisfy
+  2^k y=3^d x+C, d≥1 with Σd=Q, and 1≤C≤3^(d−1). Additionally assume Δ>Q^(−13.3)/484
+  as in C-45d7469ff867583aa645e314bfb9d907, citing the proof of Lagarias Lemma 2.2.
+  With n=floor(log₃ A)−1≥43, A<(484/3)Q^14.3 and Q>max(10^10,(3^(n+2)/484)^(10/143)).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-51930289fb2751cd9e85f4037b7b64eb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Shared pilot on revision e3123adb of the positive shortcut Collatz model.
+      - Any nontrivial positive shortcut cycle, least shortcut period P with Q odd
+        departures, Δ=P ln2−Q ln3, arbitrary width and no period cutoff. Fix one minimizing
+        odd unit source per strictly paying phase at price zero. A is the least of
+        the N chosen sources, H counts those at least 2A, and E=Q−N. Sources may be
+        transient.
+      - Assume convergence below F=2075·2^60. The positive increments total 3000FΔ
+        and each is <1000F/x at its chosen source x. Consecutive sources including
+        the wrap satisfy 2^k y=3^d x+C, d≥1 with Σd=Q, and 1≤C≤3^(d−1). Additionally
+        assume Δ>Q^(−13.3)/484 as in C-45d7469ff867583aa645e314bfb9d907, citing the
+        proof of Lagarias Lemma 2.2.
+      - Uses the imported gap hypothesis. No inference on the number of high physical
+        cycle members or exclusion of all cycles.
+    observed: {}
+  outcome:
+    name: A uniform high-source bound at zero price (one-04)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Any nontrivial positive shortcut cycle, least shortcut period P with Q
+        odd departures, Δ=P ln2−Q ln3, arbitrary width and no period cutoff. Fix one
+        minimizing odd unit source per strictly paying phase at price zero. A is the
+        least of the N chosen sources, H counts those at least 2A, and E=Q−N. Sources
+        may be transient. Assume convergence below F=2075·2^60. The positive increments
+        total 3000FΔ and each is <1000F/x at its chosen source x. Consecutive sources
+        including the wrap satisfy 2^k y=3^d x+C, d≥1 with Σd=Q, and 1≤C≤3^(d−1).
+        Additionally assume Δ>Q^(−13.3)/484 as in C-45d7469ff867583aa645e314bfb9d907,
+        citing the proof of Lagarias Lemma 2.2. With n=floor(log₃ A)−1≥43, A<(484/3)Q^14.3
+        and Q>max(10^10,(3^(n+2)/484)^(10/143)).
+  provenance:
+    evidence_ids:
+    - E-51930289fb2751cd9e85f4037b7b64eb
+    source_ids:
+    - S-20c6374b499a57219b4ab8be47cf719c
+    derivation:
+      kind: calculated
+      method: A uniform high-source bound at zero price (one-04)
+      inputs:
+      - Any nontrivial positive shortcut cycle, least shortcut period P with Q odd
+        departures, Δ=P ln2−Q ln3, arbitrary width and no period cutoff. Fix one minimizing
+        odd unit source per strictly paying phase at price zero. A is the least of
+        the N chosen sources, H counts those at least 2A, and E=Q−N. Sources may be
+        transient.
+      - Assume convergence below F=2075·2^60. The positive increments total 3000FΔ
+        and each is <1000F/x at its chosen source x. Consecutive sources including
+        the wrap satisfy 2^k y=3^d x+C, d≥1 with Σd=Q, and 1≤C≤3^(d−1). Additionally
+        assume Δ>Q^(−13.3)/484 as in C-45d7469ff867583aa645e314bfb9d907, citing the
+        proof of Lagarias Lemma 2.2.
+      - Uses the imported gap hypothesis. No inference on the number of high physical
+        cycle members or exclusion of all cycles.
+edition:
+  submission_id: RUN-0d2871511f3b24342cc5daf8c9f7f3ac
+  number: 1
