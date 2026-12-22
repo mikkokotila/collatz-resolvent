@@ -1,0 +1,49 @@
+id: C-9e584bc954d85a9a9a232213b187911c
+statement: Period study truncated loss histograms reports the following. At 100F,
+  47 slots, scale 1024 and threshold 5196, the reported sum of positive shortfalls
+  is at most 277395395200044. The weakest case Q=890638885193 needs ≥71841943 actual
+  odds below 100F or ≥104623560 with six exit positions.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-8854e2add86657a2963f7b0912f1dd6c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Reported work on ordinary positive Collatz. T halves even inputs and maps
+        odd x to (3x+1)/2. Any other sign, domain or sampling is explicitly a comparison.
+      - Study scope — Period study truncated loss histograms
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+    observed: {}
+  outcome:
+    name: Truncated histogram
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Period study truncated loss histograms reports the following. At 100F,
+        47 slots, scale 1024 and threshold 5196, the reported sum of positive shortfalls
+        is at most 277395395200044. The weakest case Q=890638885193 needs ≥71841943
+        actual odds below 100F or ≥104623560 with six exit positions.
+  provenance:
+    evidence_ids:
+    - E-8854e2add86657a2963f7b0912f1dd6c
+    source_ids:
+    - S-747d5b7acd685fcc949060e3e3a6b608
+    derivation:
+      kind: calculated
+      method: Truncated histogram
+      inputs:
+      - Study scope — Period study truncated loss histograms
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+edition:
+  submission_id: RUN-fa6ef0e898ef1806a0aecd5cab874eb7
+  number: 1

@@ -1,0 +1,49 @@
+id: C-339bbb2e925d5730877b928f9416c1bb
+statement: Period study first-departure correction reports the following. For eight
+  subcells the proposed multipliers are max(0,a_i)/ceil(a_i) on positive weights and
+  zero otherwise. Integrate the interval bound over multiplier thresholds after minimizing
+  over supersets of selected cells.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-05fe72310d795906b2d880596145efeb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Reported work on ordinary positive Collatz. T halves even inputs and maps
+        odd x to (3x+1)/2. Any other sign, domain or sampling is explicitly a comparison.
+      - Study scope — Period study first-departure correction
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+    observed: {}
+  outcome:
+    name: Reusing the discount
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Period study first-departure correction reports the following. For eight
+        subcells the proposed multipliers are max(0,a_i)/ceil(a_i) on positive weights
+        and zero otherwise. Integrate the interval bound over multiplier thresholds
+        after minimizing over supersets of selected cells.
+  provenance:
+    evidence_ids:
+    - E-05fe72310d795906b2d880596145efeb
+    source_ids:
+    - S-6eb8a5972174527bb77e51956c16c425
+    derivation:
+      kind: calculated
+      method: Reusing the discount
+      inputs:
+      - Study scope — Period study first-departure correction
+      - For reported period comparisons assume convergence below F=2075·2^60. P is
+        the least shortcut period and Q counts odd departures. No width restriction.
+        Y=3000F(P ln 2−Q ln 3). The provisional list of 44 pairs (original candidate
+        indices 6–49) through Q≤10^12 depends on the fifth count.
+edition:
+  submission_id: RUN-fa6ef0e898ef1806a0aecd5cab874eb7
+  number: 1
