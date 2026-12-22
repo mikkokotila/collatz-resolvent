@@ -1,0 +1,44 @@
+id: C-24f646a3ffac592f8468b5a8b8efa660
+statement: The first four cells returned 2556061414.133 and 2055759693.414 at splits
+  49+29 and 47+31, respectively. Neither trial covers all cells. Pilot calculations
+  for the ordinary positive cycle test at F=2075×2^60. No cycle realization assumed.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-aca05fa099ad59e0ac6ca48e90c6d0ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary positive integer Collatz. T halves even inputs and takes (3x+1)/2
+        on odds. Nontrivial cycles have least shortcut period P with Q odd departures.
+        Δ=P ln2−Q ln3, X=3FΔ, all clocks measured on a least lap. Use F=2075 times
+        2^60 and arbitrary width. A unit here means coprime to three.
+      - Pilot calculations for the ordinary positive cycle test at F=2075×2^60. No
+        cycle realization assumed.
+    observed: {}
+  outcome:
+    name: Partial clean tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first four cells returned 2556061414.133 and 2055759693.414 at splits
+        49+29 and 47+31, respectively. Neither trial covers all cells. Pilot calculations
+        for the ordinary positive cycle test at F=2075×2^60. No cycle realization
+        assumed.
+  provenance:
+    evidence_ids:
+    - E-aca05fa099ad59e0ac6ca48e90c6d0ee
+    source_ids:
+    - S-39af6b8d104d5692b1c9c99a578dc210
+    derivation:
+      kind: calculated
+      method: Partial clean tests
+      inputs:
+      - Pilot calculations for the ordinary positive cycle test at F=2075×2^60. No
+        cycle realization assumed.
+edition:
+  submission_id: RUN-400ed9eb6a40ab15988d03699ada07fc
+  number: 1
