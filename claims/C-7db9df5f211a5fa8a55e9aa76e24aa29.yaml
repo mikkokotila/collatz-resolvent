@@ -1,0 +1,54 @@
+id: C-7db9df5f211a5fa8a55e9aa76e24aa29
+statement: Historical turn 18, “Discarding 1/29 hides a Collatz level crossing”. The
+  recorded test reports the following. For positive odd seeds {7,29}, the exact updates
+  22 = 2×11, 88 = 8×11 and 34 = 2×17 give the common path through 11 at depth 1 and
+  17 at depth 2. At target 17 both current masses are zero. The retained seed 7 contributes
+  1/7 < 1/6, whereas the full next mass 1/7 + 1/29 exceeds 1/6. No other target receives
+  next-step mass. The reduced level is therefore uncovered and the full level covered.
+  At 1/5 both are uncovered. Z3 also supported the two sufficient safety implications
+  using nonnegative omitted mass and a strict bound on restored next mass.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-11caaccc67a75db1aa12b981ea220964
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. Earlier studies are attributed to
+        the archived inquiry at their original scope, including artificial maps and
+        conditional arguments.
+      - Discarding 1/29 hides a Collatz level crossing
+      - Original test 0
+    observed: {}
+  outcome:
+    name: Recorded control 18.1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Historical turn 18, “Discarding 1/29 hides a Collatz level crossing”.
+        The recorded test reports the following. For positive odd seeds {7,29}, the
+        exact updates 22 = 2×11, 88 = 8×11 and 34 = 2×17 give the common path through
+        11 at depth 1 and 17 at depth 2. At target 17 both current masses are zero.
+        The retained seed 7 contributes 1/7 < 1/6, whereas the full next mass 1/7
+        + 1/29 exceeds 1/6. No other target receives next-step mass. The reduced level
+        is therefore uncovered and the full level covered. At 1/5 both are uncovered.
+        Z3 also supported the two sufficient safety implications using nonnegative
+        omitted mass and a strict bound on restored next mass.
+  provenance:
+    evidence_ids:
+    - E-11caaccc67a75db1aa12b981ea220964
+    source_ids:
+    - S-95abc074d84652728d885c0d3651c95f
+    derivation:
+      kind: calculated
+      method: Recorded control 18.1
+      inputs:
+      - Discarding 1/29 hides a Collatz level crossing
+      - Original test 0
+edition:
+  submission_id: RUN-0d6b1f1306e2a2438e9dfa03a022b536
+  number: 1
