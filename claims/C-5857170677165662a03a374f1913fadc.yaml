@@ -1,0 +1,64 @@
+id: C-5857170677165662a03a374f1913fadc
+statement: 'In “How much of a path can be covered by moving negative stems?” the archived
+  study reports the following. The bounded ancestor calculation tests matches from
+  a least start. Here the start can change, as can the target. No minimality is required.
+  The tradeoff is that the conclusion is asymptotic and uses the Subspace Theorem.
+  Use U(x)=\operatorname{oddpart}(3x+1) and V(t)=\operatorname{oddpart}(3t-1) on positive
+  odd integers. Write x_{i+1}=U(x_i) , h_i=\log_2(x_i+1) , \lambda=\log_2 3 , \gamma=\lambda-1
+  . Consider N distinct departures x_0,\dots,x_{N-1} with h_0=o(N) . This includes
+  prefixes of any one escaping orbit. Fix \epsilon>0 and F(n)\ge1 with \log F(n)=o(\log
+  n) . Select every interval of odd departures [b,e)\subseteq[0,N) such that u=e-b\ge\epsilon
+  h_b,\qquad 3^u\mid x_e+c,\qquad 1\le c\le F(x_e),\quad c\text{ odd}. Each choice
+  of c counts as an available witness. By reversing the same counts from -c , this
+  interval follows the same counts as a positive V path t_b,\dots,t_e=c . There is
+  no assumption that t_b is small. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-fa948cf78406567bafb60ed110f99070
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-movingstems.html
+      - Archive 086
+    observed: {}
+  outcome:
+    name: How much of a path can be covered by moving negative stems?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How much of a path can be covered by moving negative stems?” the
+        archived study reports the following. The bounded ancestor calculation tests
+        matches from a least start. Here the start can change, as can the target.
+        No minimality is required. The tradeoff is that the conclusion is asymptotic
+        and uses the Subspace Theorem. Use U(x)=\operatorname{oddpart}(3x+1) and V(t)=\operatorname{oddpart}(3t-1)
+        on positive odd integers. Write x_{i+1}=U(x_i) , h_i=\log_2(x_i+1) , \lambda=\log_2
+        3 , \gamma=\lambda-1 . Consider N distinct departures x_0,\dots,x_{N-1} with
+        h_0=o(N) . This includes prefixes of any one escaping orbit. Fix \epsilon>0
+        and F(n)\ge1 with \log F(n)=o(\log n) . Select every interval of odd departures
+        [b,e)\subseteq[0,N) such that u=e-b\ge\epsilon h_b,\qquad 3^u\mid x_e+c,\qquad
+        1\le c\le F(x_e),\quad c\text{ odd}. Each choice of c counts as an available
+        witness. By reversing the same counts from -c , this interval follows the
+        same counts as a positive V path t_b,\dots,t_e=c . There is no assumption
+        that t_b is small. '
+  provenance:
+    evidence_ids:
+    - E-fa948cf78406567bafb60ed110f99070
+    source_ids:
+    - S-fca7cfa6f91758b2bcc348c86204489f
+    derivation:
+      kind: calculated
+      method: How much of a path can be covered by moving negative stems?
+      inputs:
+      - Collatz-movingstems.html
+      - Archive 086
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

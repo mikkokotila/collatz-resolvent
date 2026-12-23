@@ -1,0 +1,54 @@
+id: C-bc0230b9e84d554b907ee531c4ade09f
+statement: 'In “When a Collatz return is real” the archived study reports the following.
+  For an odd positive start x take u odd Collatz steps to y , then one more to z .
+  Compare y and z modulo 3^u . A match always occurs after the path has reached 1.
+  When can a match occur before that? Proposed classification. For every integer u\ge3
+  among all odd 0<x<32\cdot 2^u , exactly ten starts give a match with y\ne1 . They
+  are x=q\,2^{u+2}-1\quad(1\le q\le8), \qquad x=q\,2^{u+4}-3\quad(1\le q\le2).\tag{1}
+  (1) All ten matches happen while the orbit is rising. In particular below 2^{u+2}-1
+  the test is exact. That last threshold holds for u=1,2 as well. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-a95c1fa0ad9f5849ab848cebdce038dd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-matches.html
+      - Archive 085
+    observed: {}
+  outcome:
+    name: When a Collatz return is real
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “When a Collatz return is real” the archived study reports the following.
+        For an odd positive start x take u odd Collatz steps to y , then one more
+        to z . Compare y and z modulo 3^u . A match always occurs after the path has
+        reached 1. When can a match occur before that? Proposed classification. For
+        every integer u\ge3 among all odd 0<x<32\cdot 2^u , exactly ten starts give
+        a match with y\ne1 . They are x=q\,2^{u+2}-1\quad(1\le q\le8), \qquad x=q\,2^{u+4}-3\quad(1\le
+        q\le2).\tag{1} (1) All ten matches happen while the orbit is rising. In particular
+        below 2^{u+2}-1 the test is exact. That last threshold holds for u=1,2 as
+        well. '
+  provenance:
+    evidence_ids:
+    - E-a95c1fa0ad9f5849ab848cebdce038dd
+    source_ids:
+    - S-5196b515d02b5f66b59cce347c003c9a
+    derivation:
+      kind: calculated
+      method: When a Collatz return is real
+      inputs:
+      - Collatz-matches.html
+      - Archive 085
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

@@ -1,0 +1,56 @@
+id: C-9d639b5cd717503aac0981b3eabb692a
+statement: In “Which Collatz paths can return to nearly the same value?” the archived
+  study reports the following. A direct test. The growing construction gives starts
+  with arbitrarily many successful climbs. In its case k=5 with parameter one, the
+  42,358-bit start is x_{16386} , where x_s=2^s(3^s-10)-1,\qquad s\ge6. I followed
+  this integer all the way to 1. Its maximum has 51,945 bits at ordinary step 32,801.
+  It first drops below its start at step 101,468 and first reaches 1 at step 405,374.
+  It never revisits the displayed family on the way. All nine tested starts reached
+  1 without a revisit. The replay counts 3x+1 and halving separately. This coefficient
+  was superseded by the phases analysis and must not be used as current evidence.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-ce8a211b778a57108bc480e7e32d2481
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-restarts.html
+      - Archive 089, 094
+    observed: {}
+  outcome:
+    name: Which Collatz paths can return to nearly the same value?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In “Which Collatz paths can return to nearly the same value?” the archived
+        study reports the following. A direct test. The growing construction gives
+        starts with arbitrarily many successful climbs. In its case k=5 with parameter
+        one, the 42,358-bit start is x_{16386} , where x_s=2^s(3^s-10)-1,\qquad s\ge6.
+        I followed this integer all the way to 1. Its maximum has 51,945 bits at ordinary
+        step 32,801. It first drops below its start at step 101,468 and first reaches
+        1 at step 405,374. It never revisits the displayed family on the way. All
+        nine tested starts reached 1 without a revisit. The replay counts 3x+1 and
+        halving separately. This coefficient was superseded by the phases analysis
+        and must not be used as current evidence.
+  provenance:
+    evidence_ids:
+    - E-ce8a211b778a57108bc480e7e32d2481
+    source_ids:
+    - S-dde0b3a1aeca5539a55fe1515ba0576f
+    derivation:
+      kind: calculated
+      method: Which Collatz paths can return to nearly the same value?
+      inputs:
+      - Collatz-restarts.html
+      - Archive 089, 094
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

@@ -1,0 +1,58 @@
+id: C-3b766142090d50908bfc166514d8709a
+statement: 'In “How many values can one Collatz orbit visit?” the archived study reports
+  the following. Proposed bound. Take any positive starting integer, however large.
+  Along its entire Collatz orbit the number of distinct values at most X is O(X^{0.9425})
+  , uniformly in the start. In particular, if an orbit escapes, the sum of reciprocals
+  of its terms above X is O(X^{-0.0575}) . The argument below concerns actual integer
+  trajectories. I use the shortcut map T(x)=x/2 for even inputs and T(x)=(3x+1)/2
+  for odd inputs. Inserting the skipped even values costs at most a factor of two
+  in the count. All estimates are asymptotic with ineffective constants. They admit
+  a sparse infinite orbit and a nontrivial cycle. Collatz remains open. This is a
+  research argument for independent review. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-7cecc19b3e1d5d9bbeef2a45ac0b4c64
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-critical.html
+      - Archive 023
+    observed: {}
+  outcome:
+    name: How many values can one Collatz orbit visit?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How many values can one Collatz orbit visit?” the archived study
+        reports the following. Proposed bound. Take any positive starting integer,
+        however large. Along its entire Collatz orbit the number of distinct values
+        at most X is O(X^{0.9425}) , uniformly in the start. In particular, if an
+        orbit escapes, the sum of reciprocals of its terms above X is O(X^{-0.0575})
+        . The argument below concerns actual integer trajectories. I use the shortcut
+        map T(x)=x/2 for even inputs and T(x)=(3x+1)/2 for odd inputs. Inserting the
+        skipped even values costs at most a factor of two in the count. All estimates
+        are asymptotic with ineffective constants. They admit a sparse infinite orbit
+        and a nontrivial cycle. Collatz remains open. This is a research argument
+        for independent review. '
+  provenance:
+    evidence_ids:
+    - E-7cecc19b3e1d5d9bbeef2a45ac0b4c64
+    source_ids:
+    - S-d8dc1fb9819a582f8bb920a60fa287e2
+    derivation:
+      kind: calculated
+      method: How many values can one Collatz orbit visit?
+      inputs:
+      - Collatz-critical.html
+      - Archive 023
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

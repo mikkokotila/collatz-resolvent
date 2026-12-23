@@ -1,0 +1,54 @@
+id: C-433deea133c25af8a814fc4d765943e6
+statement: 'In “How expensive is a shift in a Collatz record?” the archived study
+  reports the following. Take the first N parity bits of a Collatz orbit and the next
+  copy of the record starting d steps later, also of length N . Deleting the first
+  d bits and appending the last d costs 2d edits. Can a different alignment do better?
+  On an escaping orbit, eventually no. For any fixed C , I obtain an exact edit distance
+  of 2d simultaneously for 1\le d\le C\log_2 N . It holds for both the shortcut parity
+  bits and the counts of divisions after odd steps. Every optimal alignment must reach
+  the same orbit index in the two records. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-d4dfd06f23ee543c84099013961e637b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-lag.html
+      - Archive 073
+    observed: {}
+  outcome:
+    name: How expensive is a shift in a Collatz record?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How expensive is a shift in a Collatz record?” the archived study
+        reports the following. Take the first N parity bits of a Collatz orbit and
+        the next copy of the record starting d steps later, also of length N . Deleting
+        the first d bits and appending the last d costs 2d edits. Can a different
+        alignment do better? On an escaping orbit, eventually no. For any fixed C
+        , I obtain an exact edit distance of 2d simultaneously for 1\le d\le C\log_2
+        N . It holds for both the shortcut parity bits and the counts of divisions
+        after odd steps. Every optimal alignment must reach the same orbit index in
+        the two records. '
+  provenance:
+    evidence_ids:
+    - E-d4dfd06f23ee543c84099013961e637b
+    source_ids:
+    - S-9c6713e5b07356a49ab6b896a4d69f1a
+    derivation:
+      kind: calculated
+      method: How expensive is a shift in a Collatz record?
+      inputs:
+      - Collatz-lag.html
+      - Archive 073
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

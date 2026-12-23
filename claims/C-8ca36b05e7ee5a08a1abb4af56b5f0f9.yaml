@@ -1,0 +1,73 @@
+id: C-8ca36b05e7ee5a08a1abb4af56b5f0f9
+statement: 'In “Can the factor left after a Collatz climb regenerate by an affine
+  rule?” the archived study reports the following. For a positive odd x , let U(x)
+  be the odd part of 3x+1 . A block ends at the first odd step with at least two halvings.
+  Write x_0=x , x_i for the landing after i complete blocks, and X_i=x_i+1=2^{m_i}3^{e_i}C_i,\qquad
+  \gcd(C_i,6)=1. Write X=X_0 , C=C_0 , C''=C_r for r\ge1 . The factor C is unchanged
+  throughout the one-halving steps. We tried to regenerate a climb using a small update
+  of that factor. A construction. Arbitrarily many growing blocks are possible with
+  only two rational polynomial rules, C\longmapsto (C^2+10C+1)/8,\qquad C\longmapsto
+  (9C+1)/8. After the first rule one may prescribe any positive number of successive
+  uses of the second, then two transition counts and any finite count word. The seed
+  changes. Section 1 shows what prevents the same construction from restarting immediately.
+  Proposed obstruction. For any fixed r , every integer relation C''=AC+B with A\ne0
+  has C\le(1+|B|)X^{o(1)},\qquad G=\max(1,|A|,|B|)\ge X^{1/3-o(1)} . \tag{1} (1) The
+  slope can vary arbitrarily. If e_0=o(\log X) , the second exponent improves to \lambda/(\lambda+2)=0.4421\ldots
+  where \lambda=\log_2 3 . Both exponents are sharp. This also excludes generation
+  by nonconstant integer polynomials of bounded degree with coefficients X^{o(1)}
+  on any unbounded sequence of starts. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-45a1e77dec02529da0ab2b0202f80a88
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-renewals.html
+      - Archive 089
+    observed: {}
+  outcome:
+    name: Can the factor left after a Collatz climb regenerate by an affine rule?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “Can the factor left after a Collatz climb regenerate by an affine
+        rule?” the archived study reports the following. For a positive odd x , let
+        U(x) be the odd part of 3x+1 . A block ends at the first odd step with at
+        least two halvings. Write x_0=x , x_i for the landing after i complete blocks,
+        and X_i=x_i+1=2^{m_i}3^{e_i}C_i,\qquad \gcd(C_i,6)=1. Write X=X_0 , C=C_0
+        , C''=C_r for r\ge1 . The factor C is unchanged throughout the one-halving
+        steps. We tried to regenerate a climb using a small update of that factor.
+        A construction. Arbitrarily many growing blocks are possible with only two
+        rational polynomial rules, C\longmapsto (C^2+10C+1)/8,\qquad C\longmapsto
+        (9C+1)/8. After the first rule one may prescribe any positive number of successive
+        uses of the second, then two transition counts and any finite count word.
+        The seed changes. Section 1 shows what prevents the same construction from
+        restarting immediately. Proposed obstruction. For any fixed r , every integer
+        relation C''=AC+B with A\ne0 has C\le(1+|B|)X^{o(1)},\qquad G=\max(1,|A|,|B|)\ge
+        X^{1/3-o(1)} . \tag{1} (1) The slope can vary arbitrarily. If e_0=o(\log X)
+        , the second exponent improves to \lambda/(\lambda+2)=0.4421\ldots where \lambda=\log_2
+        3 . Both exponents are sharp. This also excludes generation by nonconstant
+        integer polynomials of bounded degree with coefficients X^{o(1)} on any unbounded
+        sequence of starts. '
+  provenance:
+    evidence_ids:
+    - E-45a1e77dec02529da0ab2b0202f80a88
+    source_ids:
+    - S-5270e51167c45664bc54f413b30afbb3
+    derivation:
+      kind: calculated
+      method: Can the factor left after a Collatz climb regenerate by an affine rule?
+      inputs:
+      - Collatz-renewals.html
+      - Archive 089
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

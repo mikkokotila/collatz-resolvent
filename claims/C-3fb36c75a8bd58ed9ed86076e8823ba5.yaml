@@ -1,0 +1,64 @@
+id: C-3fb36c75a8bd58ed9ed86076e8823ba5
+statement: 'In “How often a Collatz path must climb” the archived study reports the
+  following. For a positive odd integer let U(x)=(3x+1)/2^{v_2(3x+1)} . Count only
+  odd states. Throughout this note M is a lower bound and L=\log_2 M . Explicit result
+  proposed for review. Start at any odd M\ge2^{71} . Within \lceil34L M^{0.631}\rceil
+  odd steps, at least one of the following must occur. The path drops below M . It
+  passes 5.1M . An odd state repeats. This takes at most \lceil M^{0.79}\rceil steps.
+  Moreover, among any N\ge50L M^{0.633} consecutive distinct odd states all at least
+  M , more than one in 40,000 exceed 5.1M . No upper bound on the other values is
+  needed. Asymptotic improvement. For all sufficiently large M the respective deadlines
+  become \lceil M^{0.49937}\rceil and \lceil M^{0.49978}\rceil . This second argument
+  uses a finiteness theorem and gives no numerical threshold. For a hypothetical escaping
+  path one may start at arbitrarily high future minima. There the first and third
+  alternatives are both impossible. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-ead9db4bbb4c51959e8c4e0e9a3b51e9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-five.html
+      - Archive 029
+    observed: {}
+  outcome:
+    name: How often a Collatz path must climb
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How often a Collatz path must climb” the archived study reports the
+        following. For a positive odd integer let U(x)=(3x+1)/2^{v_2(3x+1)} . Count
+        only odd states. Throughout this note M is a lower bound and L=\log_2 M .
+        Explicit result proposed for review. Start at any odd M\ge2^{71} . Within
+        \lceil34L M^{0.631}\rceil odd steps, at least one of the following must occur.
+        The path drops below M . It passes 5.1M . An odd state repeats. This takes
+        at most \lceil M^{0.79}\rceil steps. Moreover, among any N\ge50L M^{0.633}
+        consecutive distinct odd states all at least M , more than one in 40,000 exceed
+        5.1M . No upper bound on the other values is needed. Asymptotic improvement.
+        For all sufficiently large M the respective deadlines become \lceil M^{0.49937}\rceil
+        and \lceil M^{0.49978}\rceil . This second argument uses a finiteness theorem
+        and gives no numerical threshold. For a hypothetical escaping path one may
+        start at arbitrarily high future minima. There the first and third alternatives
+        are both impossible. '
+  provenance:
+    evidence_ids:
+    - E-ead9db4bbb4c51959e8c4e0e9a3b51e9
+    source_ids:
+    - S-d6236818883c5329bd7577b1dcb74acd
+    derivation:
+      kind: calculated
+      method: How often a Collatz path must climb
+      inputs:
+      - Collatz-five.html
+      - Archive 029
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

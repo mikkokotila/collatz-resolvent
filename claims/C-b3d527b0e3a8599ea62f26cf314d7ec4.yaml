@@ -1,0 +1,54 @@
+id: C-b3d527b0e3a8599ea62f26cf314d7ec4
+statement: 'In “How often a Collatz orbit has to climb” the archived study reports
+  the following. Use the odd map U(x)=(3x+1)/2^{v_2(3x+1)} on positive odd integers.
+  All logs except \ln are base two. Proposed result for review. On any nontrivial
+  cycle, more than 3.6368% of the odd values must exceed twice its minimum M . More
+  than 847 per million must exceed 2.3M . The same bounds hold for any N consecutive
+  distinct odd values all at least an integer M\ge2^{71} , provided N\ge2^{20}(1+\log
+  M)M^{2/15}. Section 8 gives nine thresholds. In particular these bounds would apply
+  from each sufficiently high minimum of the remaining tail of an escaping path. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-b87713b2c8f0570a9930f7e3e71ff354
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-weighted.html
+      - Archive 038
+    observed: {}
+  outcome:
+    name: How often a Collatz orbit has to climb
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How often a Collatz orbit has to climb” the archived study reports
+        the following. Use the odd map U(x)=(3x+1)/2^{v_2(3x+1)} on positive odd integers.
+        All logs except \ln are base two. Proposed result for review. On any nontrivial
+        cycle, more than 3.6368% of the odd values must exceed twice its minimum M
+        . More than 847 per million must exceed 2.3M . The same bounds hold for any
+        N consecutive distinct odd values all at least an integer M\ge2^{71} , provided
+        N\ge2^{20}(1+\log M)M^{2/15}. Section 8 gives nine thresholds. In particular
+        these bounds would apply from each sufficiently high minimum of the remaining
+        tail of an escaping path. '
+  provenance:
+    evidence_ids:
+    - E-b87713b2c8f0570a9930f7e3e71ff354
+    source_ids:
+    - S-a8bb7989075f5bb681d2e10a194c6103
+    derivation:
+      kind: calculated
+      method: How often a Collatz orbit has to climb
+      inputs:
+      - Collatz-weighted.html
+      - Archive 038
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

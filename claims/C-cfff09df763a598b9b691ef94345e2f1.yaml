@@ -1,0 +1,71 @@
+id: C-cfff09df763a598b9b691ef94345e2f1
+statement: 'In “How much of a Collatz path can repeat at one distance?” the archived
+  study reports the following. Write one bit for the parity of each input to the Collatz
+  shortcut. It sends even x to x/2 and odd x to (3x+1)/2 . The new step here is to
+  compare two positions on the same orbit by subtracting their states. A long common
+  word then disappears from the additive part of the update. One alignment. On an
+  escaping orbit, fix a record of N steps and choose any distance d>0 and count a
+  . Mark any bounded number of disjoint stretches where the word repeats from d steps
+  earlier and the intervening d steps have a odd inputs. All the quantities, including
+  d,a , may depend on N . The proposed bound on the total marked length is \frac{\log_2(3/2)}{\log_2
+  3}N+o(N) =0.36907\ldots N+o(N). It applies even if some marked stretches overlap
+  their earlier copies. A version for hypothetical cycles is in §3. Several alignments.
+  Suppose a hypothetical escape produces too few distinct blocks for the linear bound
+  proposed in the previous study. Then every single alignment misses a positive fraction
+  of the repeat starts. In addition, signed combinations of the actual copy distances
+  and counts must approximate a specific irrational slope. I obtain this second restriction
+  by comparing the timings of several climbs simultaneously. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-9d64967def7b54f0af4d1e01aa5fa081
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-spans.html
+      - Archive 058
+    observed: {}
+  outcome:
+    name: How much of a Collatz path can repeat at one distance?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How much of a Collatz path can repeat at one distance?” the archived
+        study reports the following. Write one bit for the parity of each input to
+        the Collatz shortcut. It sends even x to x/2 and odd x to (3x+1)/2 . The new
+        step here is to compare two positions on the same orbit by subtracting their
+        states. A long common word then disappears from the additive part of the update.
+        One alignment. On an escaping orbit, fix a record of N steps and choose any
+        distance d>0 and count a . Mark any bounded number of disjoint stretches where
+        the word repeats from d steps earlier and the intervening d steps have a odd
+        inputs. All the quantities, including d,a , may depend on N . The proposed
+        bound on the total marked length is \frac{\log_2(3/2)}{\log_2 3}N+o(N) =0.36907\ldots
+        N+o(N). It applies even if some marked stretches overlap their earlier copies.
+        A version for hypothetical cycles is in §3. Several alignments. Suppose a
+        hypothetical escape produces too few distinct blocks for the linear bound
+        proposed in the previous study. Then every single alignment misses a positive
+        fraction of the repeat starts. In addition, signed combinations of the actual
+        copy distances and counts must approximate a specific irrational slope. I
+        obtain this second restriction by comparing the timings of several climbs
+        simultaneously. '
+  provenance:
+    evidence_ids:
+    - E-9d64967def7b54f0af4d1e01aa5fa081
+    source_ids:
+    - S-e88ac5345e0258978d1d55fca22bb932
+    derivation:
+      kind: calculated
+      method: How much of a Collatz path can repeat at one distance?
+      inputs:
+      - Collatz-spans.html
+      - Archive 058
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

@@ -1,0 +1,60 @@
+id: C-180d893c786d52f19bb0004f08bfd862
+statement: 'In “How uneven must a Collatz cycle be?” the archived study reports the
+  following. Every odd step multiplies by a little more than three before dividing
+  by powers of two. Add these small excesses on a logarithmic scale. A hypothetical
+  cycle fixes their mean exactly. How often could the running total be close to the
+  line of that mean? I get a power bound for every vertical translate of the line,
+  even with coprime period counts and no restriction on the ratio of the largest state
+  to the smallest. The two rankings in §9 give one way to read this. Sort the dates
+  by their accumulated excess above the mean. Then remove powers of two from each
+  value to put it in [1,2) and sort by that quantity. The lowest half of the first
+  list must contain a quarter of the whole cycle from the highest half of the second,
+  up to a sublinear error. There is also a version for a single finite path. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-bb10189204f259699b32041145a32882
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-drift.html
+      - Archive 069
+    observed: {}
+  outcome:
+    name: How uneven must a Collatz cycle be?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How uneven must a Collatz cycle be?” the archived study reports the
+        following. Every odd step multiplies by a little more than three before dividing
+        by powers of two. Add these small excesses on a logarithmic scale. A hypothetical
+        cycle fixes their mean exactly. How often could the running total be close
+        to the line of that mean? I get a power bound for every vertical translate
+        of the line, even with coprime period counts and no restriction on the ratio
+        of the largest state to the smallest. The two rankings in §9 give one way
+        to read this. Sort the dates by their accumulated excess above the mean. Then
+        remove powers of two from each value to put it in [1,2) and sort by that quantity.
+        The lowest half of the first list must contain a quarter of the whole cycle
+        from the highest half of the second, up to a sublinear error. There is also
+        a version for a single finite path. '
+  provenance:
+    evidence_ids:
+    - E-bb10189204f259699b32041145a32882
+    source_ids:
+    - S-1fb9f5e7b1075cf6ab69ef7665242f3f
+    derivation:
+      kind: calculated
+      method: How uneven must a Collatz cycle be?
+      inputs:
+      - Collatz-drift.html
+      - Archive 069
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1
