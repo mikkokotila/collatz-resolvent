@@ -1,0 +1,42 @@
+id: C-f3f8c97e53a25f1491435f1d69762b9b
+statement: Problema 1416, separate negative control reports the following. For uniform
+  1≤x≤128 at t=35, the mean of 2S_t−t is reported as +0.28125, with S_t the number
+  of odd inputs before time t. A nonpositive mean on every initial dyadic interval
+  therefore fails in this test.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-6c70a0e6aa885ddd9ea4ce0d73f307ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. Retain the sign, clock, range and
+        sampling specified by each report.
+      - Problema 1416, separate negative control
+    observed: {}
+  outcome:
+    name: Failure of proposed dyadic sign
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Problema 1416, separate negative control reports the following. For uniform
+        1≤x≤128 at t=35, the mean of 2S_t−t is reported as +0.28125, with S_t the
+        number of odd inputs before time t. A nonpositive mean on every initial dyadic
+        interval therefore fails in this test.
+  provenance:
+    evidence_ids:
+    - E-6c70a0e6aa885ddd9ea4ce0d73f307ee
+    source_ids:
+    - S-29f0ac320f9c5eecbc68a8cdad68b4d1
+    derivation:
+      kind: calculated
+      method: Failure of proposed dyadic sign
+      inputs:
+      - Problema 1416, separate negative control
+edition:
+  submission_id: RUN-6aedb84f17a091d9fa147145a23604d8
+  number: 1

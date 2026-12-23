@@ -1,0 +1,54 @@
+id: C-ec0fe794a9c05754b5b01eb292ee0772
+statement: Round 56 restored denominators report, provisional. Exact arithmetic on
+  the inherited 32768 early bins and 8192 late bins, with all 27 late copies retained
+  at 78–86, fee order 22 through 752. Read m from data.json upper_m with scale 2^60,
+  μ at scale 2^46 and prefactor 2/27. Using all 731 selected fees and the same forward
+  masses gives the exact finite subtotal 6502649850009039663316113123193/547625059298595101446575784722432.
+  The R55 forward reduction is 40328731827886181268260185/1095250118597190202893151569444864.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-0c1b56b85f345c0aab946832706b441c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. Retain separate comparisons with
+        round 55. No change to its accepted numerical hypotheses.
+      - Exact arithmetic on the inherited 32768 early bins and 8192 late bins, with
+        all 27 late copies retained at 78–86, fee order 22 through 752.
+      - Read m from data.json upper_m with scale 2^60, μ at scale 2^46 and prefactor
+        2/27.
+      - This arithmetic does not validate the upstream computation.
+    observed: {}
+  outcome:
+    name: Restored denominators (two-fee-arithmetic)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Round 56 restored denominators report, provisional. Exact arithmetic on
+        the inherited 32768 early bins and 8192 late bins, with all 27 late copies
+        retained at 78–86, fee order 22 through 752. Read m from data.json upper_m
+        with scale 2^60, μ at scale 2^46 and prefactor 2/27. Using all 731 selected
+        fees and the same forward masses gives the exact finite subtotal 6502649850009039663316113123193/547625059298595101446575784722432.
+        The R55 forward reduction is 40328731827886181268260185/1095250118597190202893151569444864.
+  provenance:
+    evidence_ids:
+    - E-0c1b56b85f345c0aab946832706b441c
+    source_ids:
+    - S-c8a2445437615c86a97a2bbb0cd1830e
+    derivation:
+      kind: calculated
+      method: Restored denominators (two-fee-arithmetic)
+      inputs:
+      - Exact arithmetic on the inherited 32768 early bins and 8192 late bins, with
+        all 27 late copies retained at 78–86, fee order 22 through 752.
+      - Read m from data.json upper_m with scale 2^60, μ at scale 2^46 and prefactor
+        2/27.
+      - This arithmetic does not validate the upstream computation.
+edition:
+  submission_id: RUN-5a827a426ca503c828f7d45a67b9040a
+  number: 1

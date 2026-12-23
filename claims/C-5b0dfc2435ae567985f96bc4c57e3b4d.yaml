@@ -1,0 +1,42 @@
+id: C-5b0dfc2435ae567985f96bc4c57e3b4d
+statement: FAQE 646, interior estimate reports the following. With g scale bits left,
+  h seed bits modulo dilation and relative differencing scale 2^−a, the proposed bookkeeping
+  gives g′=g+a and h′≤2h+g−a. Thus g′+h′≤2(g+h) before errors while the logarithmic
+  amplitude cost doubles.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-e032a46b2ea85842bd2e8eaa60c38194
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. Retain the sign, clock, range and
+        sampling specified by each report.
+      - FAQE 646, interior estimate
+    observed: {}
+  outcome:
+    name: Limit of a differencing count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: FAQE 646, interior estimate reports the following. With g scale bits left,
+        h seed bits modulo dilation and relative differencing scale 2^−a, the proposed
+        bookkeeping gives g′=g+a and h′≤2h+g−a. Thus g′+h′≤2(g+h) before errors while
+        the logarithmic amplitude cost doubles.
+  provenance:
+    evidence_ids:
+    - E-e032a46b2ea85842bd2e8eaa60c38194
+    source_ids:
+    - S-97021f7d2b5151ac8f9a320ceed27dee
+    derivation:
+      kind: calculated
+      method: Limit of a differencing count
+      inputs:
+      - FAQE 646, interior estimate
+edition:
+  submission_id: RUN-6aedb84f17a091d9fa147145a23604d8
+  number: 1

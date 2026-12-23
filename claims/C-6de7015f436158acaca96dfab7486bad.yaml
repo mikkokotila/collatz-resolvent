@@ -1,0 +1,50 @@
+id: C-6de7015f436158acaca96dfab7486bad
+statement: FAQE study 637 reports the following. Write ℓ=log₂3. The odd transition
+  sends x to (3x+1)/2^g for g=v₂(3x+1). A gap above two is equivalent to x≡5 mod 8.
+  In any translated W-term interval the study reports O(W^.49533) positive odd values
+  in total with at least ceil(25 log₂ W) preceding odd steps having gaps one or two.
+  In particular the sum of 1/√x over the union of odd values on cycles avoiding 5
+  modulo 8 converges.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-79f50d8f23aa5b3c9acff36a8cd3aebd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. Retain the sign, clock, range and
+        sampling specified by each report.
+      - FAQE study 637
+      - Write ℓ=log₂3. The odd transition sends x to (3x+1)/2^g for g=v₂(3x+1). A
+        gap above two is equivalent to x≡5 mod 8.
+    observed: {}
+  outcome:
+    name: Reported joint endpoint bound for restricted predecessors
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: FAQE study 637 reports the following. Write ℓ=log₂3. The odd transition
+        sends x to (3x+1)/2^g for g=v₂(3x+1). A gap above two is equivalent to x≡5
+        mod 8. In any translated W-term interval the study reports O(W^.49533) positive
+        odd values in total with at least ceil(25 log₂ W) preceding odd steps having
+        gaps one or two. In particular the sum of 1/√x over the union of odd values
+        on cycles avoiding 5 modulo 8 converges.
+  provenance:
+    evidence_ids:
+    - E-79f50d8f23aa5b3c9acff36a8cd3aebd
+    source_ids:
+    - S-6171884e21265132b067e6702bcd1ce6
+    derivation:
+      kind: calculated
+      method: Reported joint endpoint bound for restricted predecessors
+      inputs:
+      - FAQE study 637
+      - Write ℓ=log₂3. The odd transition sends x to (3x+1)/2^g for g=v₂(3x+1). A
+        gap above two is equivalent to x≡5 mod 8.
+edition:
+  submission_id: RUN-6aedb84f17a091d9fa147145a23604d8
+  number: 1
