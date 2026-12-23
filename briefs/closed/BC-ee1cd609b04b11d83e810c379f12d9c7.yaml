@@ -1,0 +1,688 @@
+schema_version: '1.3'
+id: BC-ee1cd609b04b11d83e810c379f12d9c7
+submission_id: RUN-ee1cd609b04b11d83e810c379f12d9c7
+input_method: source_material
+submission_sha256: d6aacacd692de6e6d189e5b3834fa42906af25edae778df989d321512b632f28
+completed_at: '2026-12-23T18:52:44.687326Z'
+claim_dispositions:
+- candidate_id: c-cost
+  disposition: created
+  claim_id: C-c413a1fb2ff95f79b5ea261c8a0847bf
+  reason: Inverse.finite_iff and odd_iff lift each equation down one power of three
+    and preserve the terminal unit.
+- candidate_id: c-limit
+  disposition: created
+  claim_id: C-b7435828ead75301a220752afde4590b
+  reason: Inverse.limit_exists, lower_cost and height_lower use the counting inequality,
+    arbitrary repetitions and bounded padding to remove the finite error.
+- candidate_id: c-blocks
+  disposition: created
+  claim_id: C-b2976bbc8d955728badd927566749c59
+  reason: Inverse.exact_reduction uses a bounded sign reset in each direction and
+    repeats a finite block before padding.
+- candidate_id: c-supply
+  disposition: created
+  claim_id: C-90568f553dc9589fa4ec41534e8d28e3
+  reason: Inverse.supply bounds a binomial mode. comps_count and regular_count build
+    the words starting with gap two.
+- candidate_id: c-correction
+  disposition: created
+  claim_id: C-feba3896f1735d00bc04e4bde212e664
+  reason: HiddenPower.correction, Inverse.adjust_twice, hitWalk and coverage combine
+    powers of four with the exact finite congruence, including intermediate legality.
+- candidate_id: c-inject
+  disposition: created
+  claim_id: C-370d3b14cb5a50cc8ee640714269e9cd
+  reason: Inverse.num_inj peels the last gap using oddness. num_small and distinguish
+    turn congruence into equality.
+- candidate_id: c-law
+  disposition: created
+  claim_id: C-e338f31eead75b31b357528d6606a0e5
+  reason: Inverse.cylinder, one_word, law_sum and density_floor give periodicity,
+    the one-preimage sum and positivity by induction.
+- candidate_id: c-mixture
+  disposition: created
+  claim_id: C-630fe8e2ba4b50f885da31967055ea49
+  reason: Inverse.expansion, posterior_law, route, mixture and conditional_law carry
+    a change of input through each legal word. Multiplication by a power of two is
+    a permutation on the suffix.
+- candidate_id: c-rare
+  disposition: created
+  claim_id: C-39c4e96b14bf5afdb6ae3f92742c3494
+  reason: Inverse.rare_mix and rare_extension sum a threshold test over each permutation.
+- candidate_id: c-entropy
+  disposition: created
+  claim_id: C-52348cd06242567a80dbc0a473d8b0ee
+  reason: Inverse.extend_floor repeats a depth witness. atom_bound and conditional_budget
+    control every individual posterior mass and hence entropy.
+- candidate_id: c-gain
+  disposition: created
+  claim_id: C-e485b104f5a158a1be758ccfb8c0efa4
+  reason: HiddenCyclic.uniform_gain proves strictness by a generating shift then compactness.
+    finite_bound sums the quantitative estimate over weighted kernels.
+- candidate_id: c-flow
+  disposition: created
+  claim_id: C-ae9518c03daf52d5905351786a51b0bd
+  reason: HiddenFlow.solve, rows, uniform and margin use the averaged partial sums
+    around a cycle.
+- candidate_id: c-variance
+  disposition: created
+  claim_id: C-e1a141b1b16a5d1685065d35f1102f93
+  reason: HiddenVariance.projection, stable and HiddenCyclic.signal supply finite
+    components of the proposed replacement for the information limit.
+- candidate_id: c-gibbs
+  disposition: created
+  claim_id: C-81a04a2b868e5a3db2384a3099831ab2
+  reason: HiddenGibbs.variational, attained, budget, forced and finite_max compare
+    a sampled loss to its maximum and charge the information gain to a logarithmic
+    partition defect.
+- candidate_id: c-defect
+  disposition: created
+  claim_id: C-7fef2ecc4ea05456b0382e7fd7cb9ff5
+  reason: Inverse.moment_step uses the actual permutation mixture. Normalization gives
+    Z_n≥1. HiddenGibbs.defect_limit and Inverse.concrete_defect work even if one side
+    stays bounded.
+- candidate_id: c-mesh
+  disposition: created
+  claim_id: C-70b4ca8db2ac58b48a2bf41cbb95bc65
+  reason: HiddenRate.continuation uses finite steps in log ρ. Inverse.tilt and extract
+    descend an exponential mass bound to a single actual legal branch. block_of_gap
+    produces the shared block.
+- candidate_id: c-counter
+  disposition: created
+  claim_id: C-610466389d8353239570d3b819084fe5
+  reason: Inverse.obstruction takes the contrapositive of the explicit continuation
+    and extraction argument and uses the finite class test.
+- candidate_id: c-windows
+  disposition: created
+  claim_id: C-e8b2eb6cedaa537e80e546efc4be752c
+  reason: Inverse.assemble constructs the marginal and prefix identities of Split.
+    data_of_windows supplies the moment error and size budget. HiddenGibbs.close_gap,
+    continuation and the finite extraction finish the conditional implication.
+- candidate_id: c-boundary
+  disposition: created
+  claim_id: C-75ca2f6b4ba257fb94847db40d904ab0
+  reason: The separate internal assessment identified finite_data as missing. Subsequent
+    arithmetic, posterior and defect proofs reduce the missing construction to the
+    window fields in Windows.lean. Printing the theorem type distinguishes an explicit
+    premise from an additional axiom.
+- candidate_id: c-replay
+  disposition: created
+  claim_id: C-6756fa8562d552c18e2de1da1a9765db
+  reason: The build uses warnings as errors, a dedicated clean directory, and an export
+    rooted at every explicit theorem and lemma. Nanoda rejects axioms outside the
+    three standard foundations.
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-08eb6ae51c785173993c679aa5c1a1c5
+  reason: Two investigative runs retained with the hypothetical cost and likelihood
+    inputs.
+created:
+  claims:
+  - claims/C-08eb6ae51c785173993c679aa5c1a1c5.yaml
+  - claims/C-370d3b14cb5a50cc8ee640714269e9cd.yaml
+  - claims/C-39c4e96b14bf5afdb6ae3f92742c3494.yaml
+  - claims/C-52348cd06242567a80dbc0a473d8b0ee.yaml
+  - claims/C-610466389d8353239570d3b819084fe5.yaml
+  - claims/C-630fe8e2ba4b50f885da31967055ea49.yaml
+  - claims/C-6756fa8562d552c18e2de1da1a9765db.yaml
+  - claims/C-70b4ca8db2ac58b48a2bf41cbb95bc65.yaml
+  - claims/C-75ca2f6b4ba257fb94847db40d904ab0.yaml
+  - claims/C-7fef2ecc4ea05456b0382e7fd7cb9ff5.yaml
+  - claims/C-81a04a2b868e5a3db2384a3099831ab2.yaml
+  - claims/C-90568f553dc9589fa4ec41534e8d28e3.yaml
+  - claims/C-ae9518c03daf52d5905351786a51b0bd.yaml
+  - claims/C-b2976bbc8d955728badd927566749c59.yaml
+  - claims/C-b7435828ead75301a220752afde4590b.yaml
+  - claims/C-c413a1fb2ff95f79b5ea261c8a0847bf.yaml
+  - claims/C-e1a141b1b16a5d1685065d35f1102f93.yaml
+  - claims/C-e338f31eead75b31b357528d6606a0e5.yaml
+  - claims/C-e485b104f5a158a1be758ccfb8c0efa4.yaml
+  - claims/C-e8b2eb6cedaa537e80e546efc4be752c.yaml
+  - claims/C-feba3896f1735d00bc04e4bde212e664.yaml
+  evidence:
+  - evidence/E-03472b5370c55ad58f57d595b1fa5c3a.yaml
+  - evidence/E-03e2abef64005027a21602f733fc1978.yaml
+  - evidence/E-0d66060ecb5d57008ff5e100df1d0434.yaml
+  - evidence/E-130e90e54a805897806408b72a0dc929.yaml
+  - evidence/E-3a9c1b26dae357e6821db2355ce1f505.yaml
+  - evidence/E-445c55f960365907aae9ba3ec361e74c.yaml
+  - evidence/E-4cee9ac9fc985b45b7bc0f83a22f19ab.yaml
+  - evidence/E-5779b3a28a4954dfb98714aa765612dd.yaml
+  - evidence/E-7dfaedf3a9b25c84aea193496bb6597e.yaml
+  - evidence/E-95781b4ecfdb537fa708fc1a662030e9.yaml
+  - evidence/E-959118b1862255e9b969a6c47fcdb1ff.yaml
+  - evidence/E-9c527f89dc945bb3a810307afc5b03e4.yaml
+  - evidence/E-a3630f5ba3cb589d81b9c268db7129d1.yaml
+  - evidence/E-ae54445b06e35c6da8ced3242f7242a5.yaml
+  - evidence/E-bac6f80db5e155008013f126809cc586.yaml
+  - evidence/E-ce3ed200fe5052b09ba94e3fb32be4bf.yaml
+  - evidence/E-d31e6400b1f55e5e960f5f36134c16aa.yaml
+  - evidence/E-d7a8c11ac90f54b1be2f60b4ccf73ca0.yaml
+  - evidence/E-d8cf7f07b16752b0b38d468906bcde3a.yaml
+  - evidence/E-fb1745b61e6953549954359589ad2136.yaml
+  - evidence/E-fb24b3370247510b806e5bb6dea88d2a.yaml
+  sources:
+  - sources/S-68a0ce442e2a598985fe6b51abd9326e.yaml
+  - sources/S-6b379e965e5256bba89b6d1f51f147ad.yaml
+  - sources/S-a5b3e6c5daee5d1da261b3cc410787dc.yaml
+  - sources/S-d3ecacd05fb45804b50e4ce8cee88eca.yaml
+  graph:
+  - graph/R-0be53e7eb2d65bcdbd27e3f8a4669f36.yaml
+  - graph/R-124e5e427f025691afb1dd97736ec6b3.yaml
+  - graph/R-1a8b438c85065909abb92919253242b8.yaml
+  - graph/R-1cea81550d8a5aebac8d37f855151706.yaml
+  - graph/R-21dee6699d945c218562d946f8a8e7ce.yaml
+  - graph/R-227c572ee76f5558a09f3f908737230c.yaml
+  - graph/R-2414a7a1388659e5ba3273419be2555b.yaml
+  - graph/R-316351ac7e4c53f8a91230fc9d080ec3.yaml
+  - graph/R-355bb535490654a4a32f7c9b2d542915.yaml
+  - graph/R-37bc6896dd4152a0851d723aee19a53e.yaml
+  - graph/R-4fce4459b0375821a39048745df13e4a.yaml
+  - graph/R-58f771f64771574b801e30b47a93d98e.yaml
+  - graph/R-5b5270a060215a42a9cfa5b3a09089b6.yaml
+  - graph/R-64726bbb71c55325bb6d35e3f3536f92.yaml
+  - graph/R-6d3dcac0c70b5758be20a0da7679edab.yaml
+  - graph/R-7841e45ca826539da2f2061271aa6833.yaml
+  - graph/R-8238cbdc80125298afa5ff1e2a9ffa8f.yaml
+  - graph/R-85721e48b76a59fd956067dfac353fb2.yaml
+  - graph/R-924a1d950c9b5093ab9fa5a825c6ddbb.yaml
+  - graph/R-979d5c2953c35cf78b619cf177ee56f4.yaml
+  - graph/R-9d9e98bc1b6150d8b3b038d47f23384e.yaml
+  - graph/R-a24d79ee57c354dd8e067447032eb8f1.yaml
+  - graph/R-a6649f2c2f895131ad61d99320b4e743.yaml
+  - graph/R-b22c1bbde8eb5207902d4d921c50d307.yaml
+  - graph/R-c0471f8e26b45054815ed8b19a0c76df.yaml
+  - graph/R-c066638f776b5ade99202c0d7f15c90f.yaml
+  - graph/R-c36bd9bab14d5cecbef85efd406c8d2c.yaml
+  - graph/R-c5c662fb528f5156b1bc7add44c524a6.yaml
+  - graph/R-cae3dcc370cc5b3aa844c262e331c1f4.yaml
+  - graph/R-cb31ce6be9075774986a4bbf235fc560.yaml
+  - graph/R-cdd82e6ad0ad5447bb0406f63e51b045.yaml
+  - graph/R-d449eb9e49c9569d97f6a491b50849fc.yaml
+  - graph/R-df663a87a56454128e43cbf50a193fda.yaml
+  - graph/R-fd3ffe87aa4e5b90bfd3463f0a430bfc.yaml
+  - graph/R-fddff13224935bde955598aec1a7afca.yaml
+  questions:
+  - questions/Q-37e9526a85875439b34c821c332f9359.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-08eb6ae51c785173993c679aa5c1a1c5.yaml
+- claims/C-370d3b14cb5a50cc8ee640714269e9cd.yaml
+- claims/C-39c4e96b14bf5afdb6ae3f92742c3494.yaml
+- claims/C-52348cd06242567a80dbc0a473d8b0ee.yaml
+- claims/C-610466389d8353239570d3b819084fe5.yaml
+- claims/C-630fe8e2ba4b50f885da31967055ea49.yaml
+- claims/C-6756fa8562d552c18e2de1da1a9765db.yaml
+- claims/C-70b4ca8db2ac58b48a2bf41cbb95bc65.yaml
+- claims/C-75ca2f6b4ba257fb94847db40d904ab0.yaml
+- claims/C-7fef2ecc4ea05456b0382e7fd7cb9ff5.yaml
+- claims/C-81a04a2b868e5a3db2384a3099831ab2.yaml
+- claims/C-90568f553dc9589fa4ec41534e8d28e3.yaml
+- claims/C-ae9518c03daf52d5905351786a51b0bd.yaml
+- claims/C-b2976bbc8d955728badd927566749c59.yaml
+- claims/C-b7435828ead75301a220752afde4590b.yaml
+- claims/C-c413a1fb2ff95f79b5ea261c8a0847bf.yaml
+- claims/C-e1a141b1b16a5d1685065d35f1102f93.yaml
+- claims/C-e338f31eead75b31b357528d6606a0e5.yaml
+- claims/C-e485b104f5a158a1be758ccfb8c0efa4.yaml
+- claims/C-e8b2eb6cedaa537e80e546efc4be752c.yaml
+- claims/C-feba3896f1735d00bc04e4bde212e664.yaml
+- evidence/E-03472b5370c55ad58f57d595b1fa5c3a.yaml
+- evidence/E-03e2abef64005027a21602f733fc1978.yaml
+- evidence/E-0d66060ecb5d57008ff5e100df1d0434.yaml
+- evidence/E-130e90e54a805897806408b72a0dc929.yaml
+- evidence/E-3a9c1b26dae357e6821db2355ce1f505.yaml
+- evidence/E-445c55f960365907aae9ba3ec361e74c.yaml
+- evidence/E-4cee9ac9fc985b45b7bc0f83a22f19ab.yaml
+- evidence/E-5779b3a28a4954dfb98714aa765612dd.yaml
+- evidence/E-7dfaedf3a9b25c84aea193496bb6597e.yaml
+- evidence/E-95781b4ecfdb537fa708fc1a662030e9.yaml
+- evidence/E-959118b1862255e9b969a6c47fcdb1ff.yaml
+- evidence/E-9c527f89dc945bb3a810307afc5b03e4.yaml
+- evidence/E-a3630f5ba3cb589d81b9c268db7129d1.yaml
+- evidence/E-ae54445b06e35c6da8ced3242f7242a5.yaml
+- evidence/E-bac6f80db5e155008013f126809cc586.yaml
+- evidence/E-ce3ed200fe5052b09ba94e3fb32be4bf.yaml
+- evidence/E-d31e6400b1f55e5e960f5f36134c16aa.yaml
+- evidence/E-d7a8c11ac90f54b1be2f60b4ccf73ca0.yaml
+- evidence/E-d8cf7f07b16752b0b38d468906bcde3a.yaml
+- evidence/E-fb1745b61e6953549954359589ad2136.yaml
+- evidence/E-fb24b3370247510b806e5bb6dea88d2a.yaml
+- graph/R-0be53e7eb2d65bcdbd27e3f8a4669f36.yaml
+- graph/R-124e5e427f025691afb1dd97736ec6b3.yaml
+- graph/R-1a8b438c85065909abb92919253242b8.yaml
+- graph/R-1cea81550d8a5aebac8d37f855151706.yaml
+- graph/R-21dee6699d945c218562d946f8a8e7ce.yaml
+- graph/R-227c572ee76f5558a09f3f908737230c.yaml
+- graph/R-2414a7a1388659e5ba3273419be2555b.yaml
+- graph/R-316351ac7e4c53f8a91230fc9d080ec3.yaml
+- graph/R-355bb535490654a4a32f7c9b2d542915.yaml
+- graph/R-37bc6896dd4152a0851d723aee19a53e.yaml
+- graph/R-4fce4459b0375821a39048745df13e4a.yaml
+- graph/R-58f771f64771574b801e30b47a93d98e.yaml
+- graph/R-5b5270a060215a42a9cfa5b3a09089b6.yaml
+- graph/R-64726bbb71c55325bb6d35e3f3536f92.yaml
+- graph/R-6d3dcac0c70b5758be20a0da7679edab.yaml
+- graph/R-7841e45ca826539da2f2061271aa6833.yaml
+- graph/R-8238cbdc80125298afa5ff1e2a9ffa8f.yaml
+- graph/R-85721e48b76a59fd956067dfac353fb2.yaml
+- graph/R-924a1d950c9b5093ab9fa5a825c6ddbb.yaml
+- graph/R-979d5c2953c35cf78b619cf177ee56f4.yaml
+- graph/R-9d9e98bc1b6150d8b3b038d47f23384e.yaml
+- graph/R-a24d79ee57c354dd8e067447032eb8f1.yaml
+- graph/R-a6649f2c2f895131ad61d99320b4e743.yaml
+- graph/R-b22c1bbde8eb5207902d4d921c50d307.yaml
+- graph/R-c0471f8e26b45054815ed8b19a0c76df.yaml
+- graph/R-c066638f776b5ade99202c0d7f15c90f.yaml
+- graph/R-c36bd9bab14d5cecbef85efd406c8d2c.yaml
+- graph/R-c5c662fb528f5156b1bc7add44c524a6.yaml
+- graph/R-cae3dcc370cc5b3aa844c262e331c1f4.yaml
+- graph/R-cb31ce6be9075774986a4bbf235fc560.yaml
+- graph/R-cdd82e6ad0ad5447bb0406f63e51b045.yaml
+- graph/R-d449eb9e49c9569d97f6a491b50849fc.yaml
+- graph/R-df663a87a56454128e43cbf50a193fda.yaml
+- graph/R-fd3ffe87aa4e5b90bfd3463f0a430bfc.yaml
+- graph/R-fddff13224935bde955598aec1a7afca.yaml
+- questions/Q-37e9526a85875439b34c821c332f9359.yaml
+- sources/S-68a0ce442e2a598985fe6b51abd9326e.yaml
+- sources/S-6b379e965e5256bba89b6d1f51f147ad.yaml
+- sources/S-a5b3e6c5daee5d1da261b3cc410787dc.yaml
+- sources/S-d3ecacd05fb45804b50e4ce8cee88eca.yaml
+connection_review:
+- considered_claim_ids:
+  - C-b7435828ead75301a220752afde4590b
+  outcome: linked
+  reason: The lower side and a subadditive criterion turn a supply of blocks into
+    equality.
+  candidate_id: c-blocks
+- considered_claim_ids:
+  - C-e8b2eb6cedaa537e80e546efc4be752c
+  - C-52348cd06242567a80dbc0a473d8b0ee
+  - C-39c4e96b14bf5afdb6ae3f92742c3494
+  - C-370d3b14cb5a50cc8ee640714269e9cd
+  - C-ae9518c03daf52d5905351786a51b0bd
+  - C-e1a141b1b16a5d1685065d35f1102f93
+  - C-92385551a61f561a9910b73e8aa3edb0
+  - C-f84fdbf3749d5448854edaf7f72c6e6b
+  - C-1b800dccd5025db597964da7ebd94786
+  outcome: linked
+  reason: The final Lean theorem explicitly names the premise. Posterior entropy must
+    still be converted to trit activity. Uniform rarity requires a typical estimate.
+    List separation alone does not give the needed window bounds. The local correction
+    requires a convergence proof. The finite projection does not instantiate the stationary
+    process. Updates the previous coverage audit. The written uniformity argument
+    remains relevant to the open premise. The maximal-speed implication does not formalize
+    the stronger multiplicity statement.
+  candidate_id: c-boundary
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-correction
+- considered_claim_ids:
+  - C-feafa37f18285dabb57b543c2ed24031
+  outcome: linked
+  reason: These are the finite quantifiers of the previously reviewed target.
+  candidate_id: c-cost
+- considered_claim_ids:
+  - C-70b4ca8db2ac58b48a2bf41cbb95bc65
+  - C-90568f553dc9589fa4ec41534e8d28e3
+  - C-e338f31eead75b31b357528d6606a0e5
+  outcome: linked
+  reason: A common gap would suffice to extract a block. There are arbitrarily large
+    choices near the cost threshold. The density is the concrete law on all cylinder
+    representatives.
+  candidate_id: c-counter
+- considered_claim_ids:
+  - C-630fe8e2ba4b50f885da31967055ea49
+  - C-e338f31eead75b31b357528d6606a0e5
+  outcome: linked
+  reason: The suffix transition has the permutation structure required for the moment
+    comparison. Total mass gives the lower bound for Z.
+  candidate_id: c-defect
+- considered_claim_ids:
+  - C-75ca2f6b4ba257fb94847db40d904ab0
+  outcome: linked
+  reason: Motivated checking both the theorem type and the analytic obligations.
+  candidate_id: c-design
+- considered_claim_ids:
+  - C-630fe8e2ba4b50f885da31967055ea49
+  outcome: linked
+  reason: The explicit list posterior supplies the relevant law.
+  candidate_id: c-entropy
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-flow
+- considered_claim_ids:
+  - C-0251f967fcd75ec0a774b97241cbd685
+  outcome: linked
+  reason: The earlier strict finite gain is developed into a uniform statement.
+  candidate_id: c-gain
+- considered_claim_ids:
+  - C-e485b104f5a158a1be758ccfb8c0efa4
+  outcome: linked
+  reason: The quantitative lower bound controls the gain at active windows.
+  candidate_id: c-gibbs
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-inject
+- considered_claim_ids:
+  - C-feba3896f1735d00bc04e4bde212e664
+  - C-90568f553dc9589fa4ec41534e8d28e3
+  - C-f84fdbf3749d5448854edaf7f72c6e6b
+  outcome: linked
+  reason: The exact correction row supplies the uniform positive floor. Counting establishes
+    the nonempty ordinary row at admissible indices. This only proves finite normalization
+    and a coarse floor.
+  candidate_id: c-law
+- considered_claim_ids:
+  - C-c413a1fb2ff95f79b5ea261c8a0847bf
+  - C-feafa37f18285dabb57b543c2ed24031
+  outcome: linked
+  reason: The same endpoint and start conditions define c(n). This proves existence
+    and the lower direction separately from sharp attainment.
+  candidate_id: c-limit
+- considered_claim_ids:
+  - C-b2976bbc8d955728badd927566749c59
+  outcome: linked
+  reason: The output is the finite block used by the exact criterion.
+  candidate_id: c-mesh
+- considered_claim_ids:
+  - C-e338f31eead75b31b357528d6606a0e5
+  outcome: linked
+  reason: Positivity justifies division by prefix density.
+  candidate_id: c-mixture
+- considered_claim_ids:
+  - C-630fe8e2ba4b50f885da31967055ea49
+  outcome: linked
+  reason: Every term preserves the size of the exceptional set.
+  candidate_id: c-rare
+- considered_claim_ids:
+  - C-92385551a61f561a9910b73e8aa3edb0
+  outcome: linked
+  reason: The previous 60 roots have 27 in common with this run.
+  candidate_id: c-replay
+- considered_claim_ids:
+  - C-1b800dccd5025db597964da7ebd94786
+  outcome: linked
+  reason: This is a supply estimate before allocation to a root.
+  candidate_id: c-supply
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-variance
+- considered_claim_ids:
+  - C-81a04a2b868e5a3db2384a3099831ab2
+  - C-7fef2ecc4ea05456b0382e7fd7cb9ff5
+  - C-70b4ca8db2ac58b48a2bf41cbb95bc65
+  - C-90568f553dc9589fa4ec41534e8d28e3
+  - C-feafa37f18285dabb57b543c2ed24031
+  outcome: linked
+  reason: The finite loss estimate supplies the improvement step. The concrete logarithmic
+    defect pays for the window comparison. A uniform improvement gives path extraction.
+    The ordinary group parameters approach the target. This checks an implication
+    toward the reviewed equality, without assuming that equality.
+  candidate_id: c-windows
+follow_up_gaps: []
+counts:
+  created_claims: 21
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 35
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 18c6f809b5fa2914eff8daf75c6851aa2f09e2df5f45256728798b64d4297f25
+model_decisions_sha256: 04121aba9b68fa2a67b6cadb3a720c8d5f8c6adf8aa7f27fce0ee4e168c94fdc
+admission_decisions:
+  claims:
+    c-cost:
+      action: accept
+      reason: Inverse.finite_iff and odd_iff lift each equation down one power of
+        three and preserve the terminal unit.
+    c-limit:
+      action: accept
+      reason: Inverse.limit_exists, lower_cost and height_lower use the counting inequality,
+        arbitrary repetitions and bounded padding to remove the finite error.
+    c-blocks:
+      action: accept
+      reason: Inverse.exact_reduction uses a bounded sign reset in each direction
+        and repeats a finite block before padding.
+    c-supply:
+      action: accept
+      reason: Inverse.supply bounds a binomial mode. comps_count and regular_count
+        build the words starting with gap two.
+    c-correction:
+      action: accept
+      reason: HiddenPower.correction, Inverse.adjust_twice, hitWalk and coverage combine
+        powers of four with the exact finite congruence, including intermediate legality.
+    c-inject:
+      action: accept
+      reason: Inverse.num_inj peels the last gap using oddness. num_small and distinguish
+        turn congruence into equality.
+    c-law:
+      action: accept
+      reason: Inverse.cylinder, one_word, law_sum and density_floor give periodicity,
+        the one-preimage sum and positivity by induction.
+    c-mixture:
+      action: accept
+      reason: Inverse.expansion, posterior_law, route, mixture and conditional_law
+        carry a change of input through each legal word. Multiplication by a power
+        of two is a permutation on the suffix.
+    c-rare:
+      action: accept
+      reason: Inverse.rare_mix and rare_extension sum a threshold test over each permutation.
+    c-entropy:
+      action: accept
+      reason: Inverse.extend_floor repeats a depth witness. atom_bound and conditional_budget
+        control every individual posterior mass and hence entropy.
+    c-gain:
+      action: accept
+      reason: HiddenCyclic.uniform_gain proves strictness by a generating shift then
+        compactness. finite_bound sums the quantitative estimate over weighted kernels.
+    c-flow:
+      action: accept
+      reason: HiddenFlow.solve, rows, uniform and margin use the averaged partial
+        sums around a cycle.
+    c-variance:
+      action: accept
+      reason: HiddenVariance.projection, stable and HiddenCyclic.signal supply finite
+        components of the proposed replacement for the information limit.
+    c-gibbs:
+      action: accept
+      reason: HiddenGibbs.variational, attained, budget, forced and finite_max compare
+        a sampled loss to its maximum and charge the information gain to a logarithmic
+        partition defect.
+    c-defect:
+      action: accept
+      reason: Inverse.moment_step uses the actual permutation mixture. Normalization
+        gives Z_n≥1. HiddenGibbs.defect_limit and Inverse.concrete_defect work even
+        if one side stays bounded.
+    c-mesh:
+      action: accept
+      reason: HiddenRate.continuation uses finite steps in log ρ. Inverse.tilt and
+        extract descend an exponential mass bound to a single actual legal branch.
+        block_of_gap produces the shared block.
+    c-counter:
+      action: accept
+      reason: Inverse.obstruction takes the contrapositive of the explicit continuation
+        and extraction argument and uses the finite class test.
+    c-windows:
+      action: accept
+      reason: Inverse.assemble constructs the marginal and prefix identities of Split.
+        data_of_windows supplies the moment error and size budget. HiddenGibbs.close_gap,
+        continuation and the finite extraction finish the conditional implication.
+    c-boundary:
+      action: accept
+      reason: The separate internal assessment identified finite_data as missing.
+        Subsequent arithmetic, posterior and defect proofs reduce the missing construction
+        to the window fields in Windows.lean. Printing the theorem type distinguishes
+        an explicit premise from an additional axiom.
+    c-replay:
+      action: accept
+      reason: The build uses warnings as errors, a dedicated clean directory, and
+        an export rooted at every explicit theorem and lemma. Nanoda rejects axioms
+        outside the three standard foundations.
+    c-design:
+      action: accept
+      reason: Two investigative runs retained with the hypothetical cost and likelihood
+        inputs.
+  connection_review:
+    c-cost:
+      considered_claim_ids:
+      - C-feafa37f18285dabb57b543c2ed24031
+      outcome: linked
+      reason: These are the finite quantifiers of the previously reviewed target.
+    c-limit:
+      considered_claim_ids:
+      - c-cost
+      - C-feafa37f18285dabb57b543c2ed24031
+      outcome: linked
+      reason: The same endpoint and start conditions define c(n). This proves existence
+        and the lower direction separately from sharp attainment.
+    c-blocks:
+      considered_claim_ids:
+      - c-limit
+      outcome: linked
+      reason: The lower side and a subadditive criterion turn a supply of blocks into
+        equality.
+    c-supply:
+      considered_claim_ids:
+      - C-1b800dccd5025db597964da7ebd94786
+      outcome: linked
+      reason: This is a supply estimate before allocation to a root.
+    c-correction:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-inject:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-law:
+      considered_claim_ids:
+      - c-correction
+      - c-supply
+      - C-f84fdbf3749d5448854edaf7f72c6e6b
+      outcome: linked
+      reason: The exact correction row supplies the uniform positive floor. Counting
+        establishes the nonempty ordinary row at admissible indices. This only proves
+        finite normalization and a coarse floor.
+    c-mixture:
+      considered_claim_ids:
+      - c-law
+      outcome: linked
+      reason: Positivity justifies division by prefix density.
+    c-rare:
+      considered_claim_ids:
+      - c-mixture
+      outcome: linked
+      reason: Every term preserves the size of the exceptional set.
+    c-entropy:
+      considered_claim_ids:
+      - c-mixture
+      outcome: linked
+      reason: The explicit list posterior supplies the relevant law.
+    c-gain:
+      considered_claim_ids:
+      - C-0251f967fcd75ec0a774b97241cbd685
+      outcome: linked
+      reason: The earlier strict finite gain is developed into a uniform statement.
+    c-flow:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-variance:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-gibbs:
+      considered_claim_ids:
+      - c-gain
+      outcome: linked
+      reason: The quantitative lower bound controls the gain at active windows.
+    c-defect:
+      considered_claim_ids:
+      - c-mixture
+      - c-law
+      outcome: linked
+      reason: The suffix transition has the permutation structure required for the
+        moment comparison. Total mass gives the lower bound for Z.
+    c-mesh:
+      considered_claim_ids:
+      - c-blocks
+      outcome: linked
+      reason: The output is the finite block used by the exact criterion.
+    c-counter:
+      considered_claim_ids:
+      - c-mesh
+      - c-supply
+      - c-law
+      outcome: linked
+      reason: A common gap would suffice to extract a block. There are arbitrarily
+        large choices near the cost threshold. The density is the concrete law on
+        all cylinder representatives.
+    c-windows:
+      considered_claim_ids:
+      - c-gibbs
+      - c-defect
+      - c-mesh
+      - c-supply
+      - C-feafa37f18285dabb57b543c2ed24031
+      outcome: linked
+      reason: The finite loss estimate supplies the improvement step. The concrete
+        logarithmic defect pays for the window comparison. A uniform improvement gives
+        path extraction. The ordinary group parameters approach the target. This checks
+        an implication toward the reviewed equality, without assuming that equality.
+    c-boundary:
+      considered_claim_ids:
+      - c-windows
+      - c-entropy
+      - c-rare
+      - c-inject
+      - c-flow
+      - c-variance
+      - C-92385551a61f561a9910b73e8aa3edb0
+      - C-f84fdbf3749d5448854edaf7f72c6e6b
+      - C-1b800dccd5025db597964da7ebd94786
+      outcome: linked
+      reason: The final Lean theorem explicitly names the premise. Posterior entropy
+        must still be converted to trit activity. Uniform rarity requires a typical
+        estimate. List separation alone does not give the needed window bounds. The
+        local correction requires a convergence proof. The finite projection does
+        not instantiate the stationary process. Updates the previous coverage audit.
+        The written uniformity argument remains relevant to the open premise. The
+        maximal-speed implication does not formalize the stronger multiplicity statement.
+    c-replay:
+      considered_claim_ids:
+      - C-92385551a61f561a9910b73e8aa3edb0
+      outcome: linked
+      reason: The previous 60 roots have 27 in common with this run.
+    c-design:
+      considered_claim_ids:
+      - c-boundary
+      outcome: linked
+      reason: Motivated checking both the theorem type and the analytic obligations.
+  follow_up_gaps: []
+edition: 1
