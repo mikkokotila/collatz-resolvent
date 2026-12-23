@@ -1,0 +1,58 @@
+id: C-ae2811b898bb53a4a940e64981ec2b5c
+statement: 'In “How many parity blocks must an escaping orbit produce?” the archived
+  study reports the following. Proposed finite test. Let r be sufficiently large.
+  Start at any positive integer below 2^r . Use the Collatz shortcut, halving even
+  inputs and sending odd inputs to (3x+1)/2 . If the first 60r states are all different,
+  then more than 10r different blocks of r consecutive parities begin at those states.
+  This takes 61r-1 parity readings. The test allows the trajectory to climb and fall
+  any number of times. For a fixed escaping start the deadline improves to 57r starting
+  positions. In both statements the argument supplies no numerical onset for “sufficiently
+  large”. Low complexity forces a repeated state, hence a cycle whose identity has
+  to be checked. High complexity is inconclusive. I have no proof of Collatz. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-feda22b3d3065d51aaa3230d20b5745d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-crest.html
+      - Archive 057
+    observed: {}
+  outcome:
+    name: How many parity blocks must an escaping orbit produce?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How many parity blocks must an escaping orbit produce?” the archived
+        study reports the following. Proposed finite test. Let r be sufficiently large.
+        Start at any positive integer below 2^r . Use the Collatz shortcut, halving
+        even inputs and sending odd inputs to (3x+1)/2 . If the first 60r states are
+        all different, then more than 10r different blocks of r consecutive parities
+        begin at those states. This takes 61r-1 parity readings. The test allows the
+        trajectory to climb and fall any number of times. For a fixed escaping start
+        the deadline improves to 57r starting positions. In both statements the argument
+        supplies no numerical onset for “sufficiently large”. Low complexity forces
+        a repeated state, hence a cycle whose identity has to be checked. High complexity
+        is inconclusive. I have no proof of Collatz. '
+  provenance:
+    evidence_ids:
+    - E-feda22b3d3065d51aaa3230d20b5745d
+    source_ids:
+    - S-de8b8aeb5e33542296e0d7e2ba78e298
+    derivation:
+      kind: calculated
+      method: How many parity blocks must an escaping orbit produce?
+      inputs:
+      - Collatz-crest.html
+      - Archive 057
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

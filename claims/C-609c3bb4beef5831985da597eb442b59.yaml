@@ -1,0 +1,62 @@
+id: C-609c3bb4beef5831985da597eb442b59
+statement: 'In “How often can Collatz states resemble small numbers?” the archived
+  study reports the following. Consider an escaping orbit. Take its first n odd states.
+  At each state x we may choose a new rational number a/b\ne x with a small numerator
+  and denominator. Ask how much of the nonzero integer bx-a is made of powers of a
+  fixed finite set of primes. At least 63.09% of the odd states must resist every
+  such choice in the limit. With nonnegative alternatives the lower bound is 73.04%.
+  The allowed prime set can be arbitrarily large but must be fixed. Both bounds also
+  hold along any sequence of nontrivial cycles with increasing least odd periods.
+  Here “resist” means that the part supported on those primes is smaller than x^\epsilon
+  , for any fixed \epsilon>0 . The permitted numerator and denominator sizes are x^{o(1)}
+  . The bound is uniform over the alternative chosen at each date. It does not assert
+  a uniform onset in the prime set, \epsilon or the size allowance. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-437d35a307765781bb65a2d0138bc739
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-shadows.html
+      - Archive 071
+    observed: {}
+  outcome:
+    name: How often can Collatz states resemble small numbers?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How often can Collatz states resemble small numbers?” the archived
+        study reports the following. Consider an escaping orbit. Take its first n
+        odd states. At each state x we may choose a new rational number a/b\ne x with
+        a small numerator and denominator. Ask how much of the nonzero integer bx-a
+        is made of powers of a fixed finite set of primes. At least 63.09% of the
+        odd states must resist every such choice in the limit. With nonnegative alternatives
+        the lower bound is 73.04%. The allowed prime set can be arbitrarily large
+        but must be fixed. Both bounds also hold along any sequence of nontrivial
+        cycles with increasing least odd periods. Here “resist” means that the part
+        supported on those primes is smaller than x^\epsilon , for any fixed \epsilon>0
+        . The permitted numerator and denominator sizes are x^{o(1)} . The bound is
+        uniform over the alternative chosen at each date. It does not assert a uniform
+        onset in the prime set, \epsilon or the size allowance. '
+  provenance:
+    evidence_ids:
+    - E-437d35a307765781bb65a2d0138bc739
+    source_ids:
+    - S-f9f3017152dd5b6199c3dcf5d9998f20
+    derivation:
+      kind: calculated
+      method: How often can Collatz states resemble small numbers?
+      inputs:
+      - Collatz-shadows.html
+      - Archive 071
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

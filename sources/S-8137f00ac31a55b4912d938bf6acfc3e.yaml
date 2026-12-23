@@ -1,0 +1,17 @@
+id: S-8137f00ac31a55b4912d938bf6acfc3e
+kind: reasoning
+title: When the division record forces descent
+uri: null
+date: null
+locator: Collatz-hankel.html | opening findings | world/reports.json record 31
+excerpt: Let U(x)=(3x+1)/2^{v_2(3x+1)} on positive odd integers. Write x_0=M , x_i=U^i(M)
+  , L=\lfloor\log_2 M\rfloor . Put H_0=1 and multiply by 2^{a_i-1} after every step
+  with a_i=v_2(3x_i+1) . These powers of two record the cumulative number of divisions
+  beyond the first one per odd step. Form the square matrix with entries H_{i+j} for
+  0\le i,j<L . Each row moves the observation window one step to the right. Let R
+  be its rank over the rational numbers. This only uses the first 2L-2 odd steps.
+  Proposed descent test. If L\ge71 and R\le L/5 , the orbit drops strictly below M
+  by step \lfloor0.65L\rfloor . For L\ge512 the test allows R\le L/4 , with deadline
+  \lfloor0.70L\rfloor . For L\ge2048 it allows R\le0.26L , with deadline \lfloor0.71L\rfloor
+  .
+access: inspected

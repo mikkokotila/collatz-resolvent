@@ -1,0 +1,48 @@
+id: C-f207d336a47f50fe9908e39e7fcd60f0
+statement: Historical turn 19, “Only hhaddr passes, exactly for x ≡ 4 (mod 24)”. The
+  recorded test reports the following. For hhaddr at x=4+12t, all seven affine values
+  are positive integers with residues in {1,2,4,5} modulo 6, and the endpoint is x+1.
+  The a3 input has residue 1 for even t and 4 for odd t. The r6 output has residue
+  5 in both cases. Every ordinary comparison is justified exactly for even t.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-b4146339be9058ec997d231a8d336375
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. Earlier studies are attributed to
+        the archived inquiry at their original scope, including artificial maps and
+        conditional arguments.
+      - Only hhaddr passes, exactly for x ≡ 4 (mod 24)
+      - Original test 0
+    observed: {}
+  outcome:
+    name: Recorded control 19.1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Historical turn 19, “Only hhaddr passes, exactly for x ≡ 4 (mod 24)”.
+        The recorded test reports the following. For hhaddr at x=4+12t, all seven
+        affine values are positive integers with residues in {1,2,4,5} modulo 6, and
+        the endpoint is x+1. The a3 input has residue 1 for even t and 4 for odd t.
+        The r6 output has residue 5 in both cases. Every ordinary comparison is justified
+        exactly for even t.
+  provenance:
+    evidence_ids:
+    - E-b4146339be9058ec997d231a8d336375
+    source_ids:
+    - S-9dee126839f950c59388f0d9e9984f6b
+    derivation:
+      kind: calculated
+      method: Recorded control 19.1
+      inputs:
+      - Only hhaddr passes, exactly for x ≡ 4 (mod 24)
+      - Original test 0
+edition:
+  submission_id: RUN-0d6b1f1306e2a2438e9dfa03a022b536
+  number: 1

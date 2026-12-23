@@ -1,0 +1,58 @@
+id: C-fbf466d0de15591495237bd2db273880
+statement: 'In “How many Collatz outputs are odd?” the archived study reports the
+  following. For every k\ge1 , take all the positive integers below 2^k . Use the
+  same clock for every start. Take m to be the smallest even integer with 4^{m/2}\
+  \ge\ 2^k 3^{m/2}. Halve even inputs and send odd inputs to (3x+1)/2 . Do this exactly
+  m times, including after any arrival at 1. Let p_k be the fraction of outputs that
+  are odd. Proposed reduction for review. Under the mixing estimate in §2, either
+  every start reaches 1 and p_k\to 1/2 , or \liminf_{k\to\infty}p_k>1/2.\tag{1} (1)
+  In particular an upper bound p_k\le1/2+o(1) along any unbounded sequence of widths
+  would settle both cycles and escape. I have not proved this upper bound. The argument
+  depends on earlier work and has not been independently reviewed. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-f1750d0ee9c85767a250f138b00bee39
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-bell.html
+      - Archive 048
+    observed: {}
+  outcome:
+    name: How many Collatz outputs are odd?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How many Collatz outputs are odd?” the archived study reports the
+        following. For every k\ge1 , take all the positive integers below 2^k . Use
+        the same clock for every start. Take m to be the smallest even integer with
+        4^{m/2}\ \ge\ 2^k 3^{m/2}. Halve even inputs and send odd inputs to (3x+1)/2
+        . Do this exactly m times, including after any arrival at 1. Let p_k be the
+        fraction of outputs that are odd. Proposed reduction for review. Under the
+        mixing estimate in §2, either every start reaches 1 and p_k\to 1/2 , or \liminf_{k\to\infty}p_k>1/2.\tag{1}
+        (1) In particular an upper bound p_k\le1/2+o(1) along any unbounded sequence
+        of widths would settle both cycles and escape. I have not proved this upper
+        bound. The argument depends on earlier work and has not been independently
+        reviewed. '
+  provenance:
+    evidence_ids:
+    - E-f1750d0ee9c85767a250f138b00bee39
+    source_ids:
+    - S-17ca0ce05eae50a2aa472d38de9cdac1
+    derivation:
+      kind: calculated
+      method: How many Collatz outputs are odd?
+      inputs:
+      - Collatz-bell.html
+      - Archive 048
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

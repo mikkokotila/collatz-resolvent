@@ -1,0 +1,52 @@
+id: C-7752488a5b3e5089ad8f1c4982d2b505
+statement: 'In “Which nearby odd starts can stay together?” the archived study reports
+  the following. Consider the odd Collatz map T(x)=(3x+1)/2^{v_2(3x+1)} . Start at
+  distinct odd integers x<y with y-x\le2^{31} . Ask how long both trajectories can
+  stay in the same interval [M,4M) , with M\ge 2^{80} . A window of L steps includes
+  its two endpoints. Candidate theorem. If both trajectories stay for 35,000 odd steps,
+  their initial difference must be one of the following 25 integers. 2, 4, 6, 8, 32,
+  36, 44, 46, 48, 50, 52, 54, 62, 64, 66, 70, 72, 74, 78, 88, 92, 96, 100, 104, 108 '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-ae4dc70e609256ebb98ac18df80ff629
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-nearby-pairs.html
+      - Archive 011
+    observed: {}
+  outcome:
+    name: Which nearby odd starts can stay together?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “Which nearby odd starts can stay together?” the archived study reports
+        the following. Consider the odd Collatz map T(x)=(3x+1)/2^{v_2(3x+1)} . Start
+        at distinct odd integers x<y with y-x\le2^{31} . Ask how long both trajectories
+        can stay in the same interval [M,4M) , with M\ge 2^{80} . A window of L steps
+        includes its two endpoints. Candidate theorem. If both trajectories stay for
+        35,000 odd steps, their initial difference must be one of the following 25
+        integers. 2, 4, 6, 8, 32, 36, 44, 46, 48, 50, 52, 54, 62, 64, 66, 70, 72,
+        74, 78, 88, 92, 96, 100, 104, 108 '
+  provenance:
+    evidence_ids:
+    - E-ae4dc70e609256ebb98ac18df80ff629
+    source_ids:
+    - S-2429eba56cc3503a991895d7b8781f08
+    derivation:
+      kind: calculated
+      method: Which nearby odd starts can stay together?
+      inputs:
+      - Collatz-nearby-pairs.html
+      - Archive 011
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

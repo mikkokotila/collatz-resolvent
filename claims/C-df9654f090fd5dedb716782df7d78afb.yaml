@@ -1,0 +1,60 @@
+id: C-df9654f090fd5dedb716782df7d78afb
+statement: The archived rotation report gives the following additional restriction.
+  Consider a positive integer Collatz cycle with every state plus one at least M=2^{42357}
+  . Use its least period. The question is whether one can close a word at the 22 ordinary
+  times left by the estimate in Which Collatz paths can return to nearly the same
+  value? These are h(P+Q) for 1\le h\le22 , where P,Q are the coprime integers in
+  pair.json. A candidate has hQ odd steps and hP divisions by two. A shortcut groups
+  an odd step with its first halving and keeps every other halving as its own step.
+  Group the corrections by rotation rank, adding their powers of two over the h laps.
+  No constant pattern, proper periodic pattern, or pattern of at most 2^{10584} equal-width
+  constant intervals starting at rank zero can work. There is also an obstruction
+  to products of cyclotomic polynomials, with the precise content bound in §3.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-c90a508a1d5b505c90f833d57359fe7c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-rotation.html
+    observed: {}
+  outcome:
+    name: The 22 candidate cycle lengths and a test for deviations from rotation ·
+      restriction 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archived rotation report gives the following additional restriction.
+        Consider a positive integer Collatz cycle with every state plus one at least
+        M=2^{42357} . Use its least period. The question is whether one can close
+        a word at the 22 ordinary times left by the estimate in Which Collatz paths
+        can return to nearly the same value? These are h(P+Q) for 1\le h\le22 , where
+        P,Q are the coprime integers in pair.json. A candidate has hQ odd steps and
+        hP divisions by two. A shortcut groups an odd step with its first halving
+        and keeps every other halving as its own step. Group the corrections by rotation
+        rank, adding their powers of two over the h laps. No constant pattern, proper
+        periodic pattern, or pattern of at most 2^{10584} equal-width constant intervals
+        starting at rank zero can work. There is also an obstruction to products of
+        cyclotomic polynomials, with the precise content bound in §3.
+  provenance:
+    evidence_ids:
+    - E-c90a508a1d5b505c90f833d57359fe7c
+    source_ids:
+    - S-e54211b8301959109ac85e0453825c90
+    derivation:
+      kind: calculated
+      method: The 22 candidate cycle lengths and a test for deviations from rotation
+        · restriction 3
+      inputs:
+      - Collatz-rotation.html
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

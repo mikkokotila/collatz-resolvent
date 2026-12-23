@@ -1,0 +1,47 @@
+id: C-fd97a25938d650019042f4d3f08414ef
+statement: Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part
+  of 3y+1 when both are in range and ignore direction. Remove the component of 1.
+  Let G be the size of the largest remaining component, zero if none. At M=33554431
+  the record gives G=5804, the least vertex of this group 31911 and exactly 192934910
+  ordered pairs in the same detached group among 2^48 ordered pairs.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-8a61b875cc2b5b5fad949c024e353fe0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The supplied draft and its follow-up
+        use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated
+        without imposing a parity restriction. Records concern the archived calculations
+        only.
+      - Cutoff 33554431
+    observed: {}
+  outcome:
+    name: Detached pairs at the largest saved cutoff
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part
+        of 3y+1 when both are in range and ignore direction. Remove the component
+        of 1. Let G be the size of the largest remaining component, zero if none.
+        At M=33554431 the record gives G=5804, the least vertex of this group 31911
+        and exactly 192934910 ordered pairs in the same detached group among 2^48
+        ordered pairs.
+  provenance:
+    evidence_ids:
+    - E-8a61b875cc2b5b5fad949c024e353fe0
+    source_ids:
+    - S-961769988b3d59239af7f368d838bd9a
+    derivation:
+      kind: calculated
+      method: Detached pairs at the largest saved cutoff
+      inputs:
+      - Cutoff 33554431
+edition:
+  submission_id: RUN-5ec5003871974873eb72f5716e767794
+  number: 1

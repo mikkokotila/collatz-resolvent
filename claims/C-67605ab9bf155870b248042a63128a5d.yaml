@@ -1,0 +1,59 @@
+id: C-67605ab9bf155870b248042a63128a5d
+statement: 'In “When the division record forces descent” the archived study reports
+  the following. Let U(x)=(3x+1)/2^{v_2(3x+1)} on positive odd integers. Write x_0=M
+  , x_i=U^i(M) , L=\lfloor\log_2 M\rfloor . Put H_0=1 and multiply by 2^{a_i-1} after
+  every step with a_i=v_2(3x_i+1) . These powers of two record the cumulative number
+  of divisions beyond the first one per odd step. Form the square matrix with entries
+  H_{i+j} for 0\le i,j<L . Each row moves the observation window one step to the right.
+  Let R be its rank over the rational numbers. This only uses the first 2L-2 odd steps.
+  Proposed descent test. If L\ge71 and R\le L/5 , the orbit drops strictly below M
+  by step \lfloor0.65L\rfloor . For L\ge512 the test allows R\le L/4 , with deadline
+  \lfloor0.70L\rfloor . For L\ge2048 it allows R\le0.26L , with deadline \lfloor0.71L\rfloor
+  . '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-d790aba801fb57909779ea317846baad
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-hankel.html
+      - Archive 030
+    observed: {}
+  outcome:
+    name: When the division record forces descent
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “When the division record forces descent” the archived study reports
+        the following. Let U(x)=(3x+1)/2^{v_2(3x+1)} on positive odd integers. Write
+        x_0=M , x_i=U^i(M) , L=\lfloor\log_2 M\rfloor . Put H_0=1 and multiply by
+        2^{a_i-1} after every step with a_i=v_2(3x_i+1) . These powers of two record
+        the cumulative number of divisions beyond the first one per odd step. Form
+        the square matrix with entries H_{i+j} for 0\le i,j<L . Each row moves the
+        observation window one step to the right. Let R be its rank over the rational
+        numbers. This only uses the first 2L-2 odd steps. Proposed descent test. If
+        L\ge71 and R\le L/5 , the orbit drops strictly below M by step \lfloor0.65L\rfloor
+        . For L\ge512 the test allows R\le L/4 , with deadline \lfloor0.70L\rfloor
+        . For L\ge2048 it allows R\le0.26L , with deadline \lfloor0.71L\rfloor . '
+  provenance:
+    evidence_ids:
+    - E-d790aba801fb57909779ea317846baad
+    source_ids:
+    - S-8137f00ac31a55b4912d938bf6acfc3e
+    derivation:
+      kind: calculated
+      method: When the division record forces descent
+      inputs:
+      - Collatz-hankel.html
+      - Archive 030
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

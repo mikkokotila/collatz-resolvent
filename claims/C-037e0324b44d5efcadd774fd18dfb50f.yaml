@@ -1,0 +1,52 @@
+id: C-037e0324b44d5efcadd774fd18dfb50f
+statement: 'In “How cheaply can a Collatz path repeat a residue?” the archived study
+  reports the following. Write down the number of halvings after each odd step. Compare
+  the odd value after u steps with the value another h steps later, modulo 3^u . A
+  string of single halvings can give an immediate match. Here the delay of h steps
+  must include at least one extra halving. An exact search produced the two columns
+  below. The budget B counts all halvings in the delay and all extra halvings before
+  the delay. The entries are the largest possible comparison depths u . '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-f6c5d30c98fe5fedb86f704bffcf0217
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-returncost.html
+      - Archive 087
+    observed: {}
+  outcome:
+    name: How cheaply can a Collatz path repeat a residue?
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How cheaply can a Collatz path repeat a residue?” the archived study
+        reports the following. Write down the number of halvings after each odd step.
+        Compare the odd value after u steps with the value another h steps later,
+        modulo 3^u . A string of single halvings can give an immediate match. Here
+        the delay of h steps must include at least one extra halving. An exact search
+        produced the two columns below. The budget B counts all halvings in the delay
+        and all extra halvings before the delay. The entries are the largest possible
+        comparison depths u . '
+  provenance:
+    evidence_ids:
+    - E-f6c5d30c98fe5fedb86f704bffcf0217
+    source_ids:
+    - S-0c0c5a0c9b0a555a80ef70435aa84e07
+    derivation:
+      kind: calculated
+      method: How cheaply can a Collatz path repeat a residue?
+      inputs:
+      - Collatz-returncost.html
+      - Archive 087
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

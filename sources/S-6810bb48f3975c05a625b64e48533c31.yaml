@@ -1,0 +1,22 @@
+id: S-6810bb48f3975c05a625b64e48533c31
+kind: reasoning
+title: Can a late Collatz neighbor recover?
+uri: null
+date: null
+locator: Collatz-variation.html | opening findings | world/reports.json record 51
+excerpt: Collatz remains open in this analysis. I propose several ways to detect a
+  single missed start by averages. The recovery test in §8 uses neighbors x,x+1 .
+  Under the hypotheses in §§2 and 8, if there is even one missed start, almost none
+  of the late neighbors selected by the following rule can ever recover as the input
+  width grows. In the main sample every one recovered. Take x uniformly from [2^k,2^{k+1})
+  . Halve even inputs and send odd inputs to (3x+1)/2 . Continue even after reaching
+  1. Take the smallest even m with 4^{m/2}\ge 2^k3^{m/2} . The signed count is twice
+  the number of odd inputs so far minus the number of steps. Compare the signed counts
+  at E=m-\lfloor m^{3/4}\rfloor . Require a gap of at least \sqrt m/2 . Keep the pair
+  if the higher-count trajectory is at 1 or 2 at time m . Call the lower-count trajectory
+  late if it is still outside this cycle at m . Among 32,492 selected pairs, 505 lower
+  arms were late. All reached 1 within 424 extra steps. A proof that a positive fraction
+  of late arms recover along any unbounded sequence of widths would suffice. The missing
+  step is a lower bound that persists at increasing widths. Section 9 also removes
+  the minimum gap and gives a different test based on how often neighbors meet.
+access: inspected

@@ -1,0 +1,22 @@
+id: S-1c68b5c237905e879a9dce5697ed8480
+kind: reasoning
+title: How high can a start climb before meeting a smaller orbit?
+uri: null
+date: null
+locator: Collatz-before-meeting.html | opening findings | world/reports.json record
+  35
+excerpt: A possible induction proof of Collatz would send every start above 1 to an
+  orbit starting lower. Let the smaller orbit have unlimited time. This note gives
+  a proposed asymptotic count of how many starts can multiply their value by a large
+  factor before that proof works for them. Candidate theorem. Use the shortcut map
+  T(x)=x/2 for even inputs and T(x)=(3x+1)/2 for odd inputs. Define H(x)=\inf\{i\ge0:T^i
+  x=T^j y\text{ for some }1\le y<x,\ j\ge0\}. Allow H(x)=\infty . Count a start when
+  some i<H(x) has T^i x\ge R x . For X=2^k , as R\to\infty with R\le X^{0.05} , \boxed{\#\{X\le
+  x<2X:\ \exists\,i<H(x),\ T^i x\ge R x\} \ \sim\ C\,X/R,\qquad 0.011<C<0.146624.}\tag{1}
+  (1) The limit is along every such sequence. Among starts making these climbs, the
+  fraction of odd inputs before crossing concentrates at 3/4 , with about 5.299\log_2
+  R shortcut steps to the threshold. The proof of this range uses elementary counts
+  and the classical renewal theorem. Section 8 gives an extension through R\le X^{0.06214}
+  using my earlier interval argument, which has a separate proof obligation. Neither
+  range assumes that every orbit terminates.
+access: inspected

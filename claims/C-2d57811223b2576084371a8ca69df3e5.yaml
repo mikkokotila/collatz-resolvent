@@ -1,0 +1,83 @@
+id: C-2d57811223b2576084371a8ca69df3e5
+statement: 'In “How repetition in an integer limits repetition in its Collatz path”
+  the archived study reports the following. Write a positive integer X in base three.
+  Separately, record whether each successive Collatz input is odd or even, dividing
+  by two immediately after an odd step. The two records cannot both consist mainly
+  of long repetitions. The bound below applies to every sufficiently large integer.
+  It also gives a descent condition far beyond the length of the initial binary input.
+  Use base-two logarithms, L=\lfloor\log X\rfloor and \lambda=\log 3 . In either record,
+  choose a width at least a fixed positive fraction of its length. Color every occurrence
+  of a block of this width that has an earlier copy. Color the entire later occurrence,
+  allow overlaps and count each colored site once. Let F_3 and F be the numbers of
+  uncolored sites in the ternary digits and in the first L parity bits, respectively.
+  The two widths need not agree. Read the ternary digits from least significant to
+  most significant. Proposed result for all starts. As X grows, \boxed{F_3+F\ \ge\
+  L/\lambda-o(L).}\tag{1} (1) There is no assumption on where the orbit goes. The
+  count on the right is asymptotically the length of the ternary record. For X=3^k
+  , 3^k\pm2 or (3^{k+1}-1)/2 , the input has only a bounded number of uncolored sites
+  at widths around one fifth of its length. The same holds for any fixed fraction
+  strictly between zero and one. Consequently at least 63% of the parity sites stay
+  uncolored for all sufficiently large k . Conversely X=2^k-1 starts with k odd shortcut
+  inputs. Almost its entire ternary record must be uncolored. Since a single repeat
+  of the specified width would color a positive fraction, eventually all ternary blocks
+  of that width are different in this example. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-bd8fa1b3a37f54caacc39e44e1bcf95b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-renewal.html
+      - Archive 031
+    observed: {}
+  outcome:
+    name: How repetition in an integer limits repetition in its Collatz path
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “How repetition in an integer limits repetition in its Collatz path”
+        the archived study reports the following. Write a positive integer X in base
+        three. Separately, record whether each successive Collatz input is odd or
+        even, dividing by two immediately after an odd step. The two records cannot
+        both consist mainly of long repetitions. The bound below applies to every
+        sufficiently large integer. It also gives a descent condition far beyond the
+        length of the initial binary input. Use base-two logarithms, L=\lfloor\log
+        X\rfloor and \lambda=\log 3 . In either record, choose a width at least a
+        fixed positive fraction of its length. Color every occurrence of a block of
+        this width that has an earlier copy. Color the entire later occurrence, allow
+        overlaps and count each colored site once. Let F_3 and F be the numbers of
+        uncolored sites in the ternary digits and in the first L parity bits, respectively.
+        The two widths need not agree. Read the ternary digits from least significant
+        to most significant. Proposed result for all starts. As X grows, \boxed{F_3+F\
+        \ge\ L/\lambda-o(L).}\tag{1} (1) There is no assumption on where the orbit
+        goes. The count on the right is asymptotically the length of the ternary record.
+        For X=3^k , 3^k\pm2 or (3^{k+1}-1)/2 , the input has only a bounded number
+        of uncolored sites at widths around one fifth of its length. The same holds
+        for any fixed fraction strictly between zero and one. Consequently at least
+        63% of the parity sites stay uncolored for all sufficiently large k . Conversely
+        X=2^k-1 starts with k odd shortcut inputs. Almost its entire ternary record
+        must be uncolored. Since a single repeat of the specified width would color
+        a positive fraction, eventually all ternary blocks of that width are different
+        in this example. '
+  provenance:
+    evidence_ids:
+    - E-bd8fa1b3a37f54caacc39e44e1bcf95b
+    source_ids:
+    - S-a7d73fdc27d250e783cb7009876c0c8d
+    derivation:
+      kind: calculated
+      method: How repetition in an integer limits repetition in its Collatz path
+      inputs:
+      - Collatz-renewal.html
+      - Archive 031
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

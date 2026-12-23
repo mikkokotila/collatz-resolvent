@@ -1,0 +1,54 @@
+id: C-941de0237dab5df8b2d97ca66aaad379
+statement: Round 56 restored denominators report, provisional. Exact arithmetic on
+  the inherited 32768 early bins and 8192 late bins, with all 27 late copies retained
+  at 78–86, fee order 22 through 752. Use the stored fees above 22 comparing the restored
+  and suppressed prices. The two transitions pass 8192 and 16384 admissible endpoint
+  tests per wrap across 27 wraps at 77 and 86. Over 78–86 there are 2255 positive
+  immediate additions and 1854 increases of the propagated value. At 84–86 neither
+  occurs.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-e090c4c89a8754f489ac90cc1778310e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. Retain separate comparisons with
+        round 55. No change to its accepted numerical hypotheses.
+      - Exact arithmetic on the inherited 32768 early bins and 8192 late bins, with
+        all 27 late copies retained at 78–86, fee order 22 through 752.
+      - Use the stored fees above 22 comparing the restored and suppressed prices.
+      - Immediate price differences and changes in propagated values need not coincide.
+    observed: {}
+  outcome:
+    name: Restored denominators (two-audit)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Round 56 restored denominators report, provisional. Exact arithmetic on
+        the inherited 32768 early bins and 8192 late bins, with all 27 late copies
+        retained at 78–86, fee order 22 through 752. Use the stored fees above 22
+        comparing the restored and suppressed prices. The two transitions pass 8192
+        and 16384 admissible endpoint tests per wrap across 27 wraps at 77 and 86.
+        Over 78–86 there are 2255 positive immediate additions and 1854 increases
+        of the propagated value. At 84–86 neither occurs.
+  provenance:
+    evidence_ids:
+    - E-e090c4c89a8754f489ac90cc1778310e
+    source_ids:
+    - S-c8a2445437615c86a97a2bbb0cd1830e
+    derivation:
+      kind: calculated
+      method: Restored denominators (two-audit)
+      inputs:
+      - Exact arithmetic on the inherited 32768 early bins and 8192 late bins, with
+        all 27 late copies retained at 78–86, fee order 22 through 752.
+      - Use the stored fees above 22 comparing the restored and suppressed prices.
+      - Immediate price differences and changes in propagated values need not coincide.
+edition:
+  submission_id: RUN-5a827a426ca503c828f7d45a67b9040a
+  number: 1

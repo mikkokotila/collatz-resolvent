@@ -1,0 +1,57 @@
+id: C-79c872ed42095db5a0730b15af9869e3
+statement: 'In “A cycle would have to reach nearly four times its minimum” the archived
+  study reports the following. Use the odd Collatz map U(x)=(3x+1)/2^{v_2(3x+1)} on
+  positive odd integers. Write M for the minimum of a cycle, B for its maximum and
+  u for its least odd period. Proposed result for review. For all sufficiently large
+  u , \boxed{\quad B\le 4M\left(1-\frac{16384}{\log_2 u}\right)\quad\Longrightarrow\quad
+  M>u^{3.0065}.\quad} \tag{1} (1) This part has an elementary argument. The key is
+  to read the same integers forward and backward. Order in the forward direction gives
+  a small list of possible third differences. Reading backward in base three, six
+  steps allow at most eight choices once the third differences are specified in the
+  manner below. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-03385f03dbd75a8a88b5ca2bb85026f9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-ternary.html
+      - Archive 034
+    observed: {}
+  outcome:
+    name: A cycle would have to reach nearly four times its minimum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “A cycle would have to reach nearly four times its minimum” the archived
+        study reports the following. Use the odd Collatz map U(x)=(3x+1)/2^{v_2(3x+1)}
+        on positive odd integers. Write M for the minimum of a cycle, B for its maximum
+        and u for its least odd period. Proposed result for review. For all sufficiently
+        large u , \boxed{\quad B\le 4M\left(1-\frac{16384}{\log_2 u}\right)\quad\Longrightarrow\quad
+        M>u^{3.0065}.\quad} \tag{1} (1) This part has an elementary argument. The
+        key is to read the same integers forward and backward. Order in the forward
+        direction gives a small list of possible third differences. Reading backward
+        in base three, six steps allow at most eight choices once the third differences
+        are specified in the manner below. '
+  provenance:
+    evidence_ids:
+    - E-03385f03dbd75a8a88b5ca2bb85026f9
+    source_ids:
+    - S-5229f6daf1f0584a84b663fa439672df
+    derivation:
+      kind: calculated
+      method: A cycle would have to reach nearly four times its minimum
+      inputs:
+      - Collatz-ternary.html
+      - Archive 034
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

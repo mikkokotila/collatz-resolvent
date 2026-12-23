@@ -1,0 +1,21 @@
+id: S-de63828985f954188914288f555751a1
+kind: reasoning
+title: A fixed seed for many simultaneous Collatz climbs
+uri: null
+date: null
+locator: Collatz-regeneration.html | opening findings | world/reports.json record
+  84
+excerpt: Appendix B gives a lower bound on any permanent seed near the growth threshold.
+  For u=50000 and k=79248 , such a seed would need more than 24.7 billion bits. Construction
+  under test. Let U(x) be the odd part of 3x+1 , on positive odd integers. Fix k\ge
+  u\ge2 and set P=3^u . Starting from one positive odd integer q , iterate q_0=q,\qquad
+  a_i=v_2(Pq_i+1),\qquad q_{i+1}=(Pq_i+1)/2^{a_i}. Seek an orbit that stays forever
+  in the single residue class q_i\equiv-P^{-1}\pmod {2^k},\quad\text{equivalently}\quad
+  a_i\ge k. \tag{1} (1) This allows different numbers of halvings at every return.
+  One success would give \binom{k-1}{u-1} simultaneous positive counterexamples to
+  ordinary Collatz. No positive seed survived indefinitely in these trials. Every
+  finite permitted schedule occurs. Section 2 shows how far actual integers in four
+  ranges get. Section 3 rules out generating even a positive proportion of the states
+  of an escaping seed with a bounded collection of integer polynomial updates. This
+  covers arbitrary switching between updates.
+access: inspected

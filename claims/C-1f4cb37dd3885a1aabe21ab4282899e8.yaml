@@ -1,0 +1,55 @@
+id: C-1f4cb37dd3885a1aabe21ab4282899e8
+statement: 'In “One parity bit and the full Collatz question” the archived study reports
+  the following. Use the shortcut T(x)=x/2 for even inputs and T(x)=(3x+1)/2 for odd
+  inputs. Write f(y)=1 when y is odd and -1 when it is even. Form the finite number
+  W_n=\sum_{x=1}^{2^n-1}\frac{f(T^n x)}x. Proposed theorem for review. Every positive
+  integer reaches 1 if and only if \liminf_{n\to\infty}W_n/n\le0.\tag{1} (1) In the
+  convergence case W_n/n\to0 . Either a nontrivial cycle or an escaping trajectory
+  would force a strictly positive lower limit. Only the parity at the end of the specified
+  number of steps is read. There is no test for whether the input reached 1 along
+  the way. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-95a5623dd022584e80dd6b9e9041f05c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-bias.html
+      - Archive 042
+    observed: {}
+  outcome:
+    name: One parity bit and the full Collatz question
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “One parity bit and the full Collatz question” the archived study
+        reports the following. Use the shortcut T(x)=x/2 for even inputs and T(x)=(3x+1)/2
+        for odd inputs. Write f(y)=1 when y is odd and -1 when it is even. Form the
+        finite number W_n=\sum_{x=1}^{2^n-1}\frac{f(T^n x)}x. Proposed theorem for
+        review. Every positive integer reaches 1 if and only if \liminf_{n\to\infty}W_n/n\le0.\tag{1}
+        (1) In the convergence case W_n/n\to0 . Either a nontrivial cycle or an escaping
+        trajectory would force a strictly positive lower limit. Only the parity at
+        the end of the specified number of steps is read. There is no test for whether
+        the input reached 1 along the way. '
+  provenance:
+    evidence_ids:
+    - E-95a5623dd022584e80dd6b9e9041f05c
+    source_ids:
+    - S-c38c223a97f253789832ba2053dc3021
+    derivation:
+      kind: calculated
+      method: One parity bit and the full Collatz question
+      inputs:
+      - Collatz-bias.html
+      - Archive 042
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

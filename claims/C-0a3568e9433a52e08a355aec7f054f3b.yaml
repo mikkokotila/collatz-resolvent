@@ -1,0 +1,59 @@
+id: C-0a3568e9433a52e08a355aec7f054f3b
+statement: 'In “A forced imbalance between two Collatz residue classes” the archived
+  study reports the following. Proposed result for review. If even one positive start
+  never reaches 1, two finite counts must eventually differ by more than 3.3% of the
+  second count. This argument uses elementary sums and a finite integer certificate.
+  It needs no assumption about the density of predecessors, parity mixing or the average
+  time to reach 1. Take the usual shortcut T : halve an even input, and replace an
+  odd input by (3x+1)/2 . At each size k , count integer pairs n\ge0,\quad m\ge1,\qquad
+  (9n+8)^8 m^7\le 2^{8k}. \tag{1} (1) In the first count A_k , keep a pair if 6n+3
+  has yet to hit 1 by step 6k . In the second count B_k , apply the same rule to 6n+5
+  . The second coordinate m simply gives each pair of starts a multiplicity. Everything
+  is finite. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-2656e7f858f05893aebc85ec18aa7368
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-imbalance.html
+      - Archive 051
+    observed: {}
+  outcome:
+    name: A forced imbalance between two Collatz residue classes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “A forced imbalance between two Collatz residue classes” the archived
+        study reports the following. Proposed result for review. If even one positive
+        start never reaches 1, two finite counts must eventually differ by more than
+        3.3% of the second count. This argument uses elementary sums and a finite
+        integer certificate. It needs no assumption about the density of predecessors,
+        parity mixing or the average time to reach 1. Take the usual shortcut T :
+        halve an even input, and replace an odd input by (3x+1)/2 . At each size k
+        , count integer pairs n\ge0,\quad m\ge1,\qquad (9n+8)^8 m^7\le 2^{8k}. \tag{1}
+        (1) In the first count A_k , keep a pair if 6n+3 has yet to hit 1 by step
+        6k . In the second count B_k , apply the same rule to 6n+5 . The second coordinate
+        m simply gives each pair of starts a multiplicity. Everything is finite. '
+  provenance:
+    evidence_ids:
+    - E-2656e7f858f05893aebc85ec18aa7368
+    source_ids:
+    - S-f0c71b682ede55b3825db0bed4f68de1
+    derivation:
+      kind: calculated
+      method: A forced imbalance between two Collatz residue classes
+      inputs:
+      - Collatz-imbalance.html
+      - Archive 051
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1

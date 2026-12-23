@@ -1,0 +1,58 @@
+id: C-9ac714337a3554dda46f53f65d121f17
+statement: 'In “A Collatz orbit must leave a wider interval” the archived study reports
+  the following. For an odd positive integer put U(x)=(3x+1)/2^{v_2(3x+1)} . Proposed
+  result for a single path. Start at any odd M\ge 2^{1024} . If the orbit never repeats,
+  then within \lceil 2^{104}\sqrt M\,\lceil\log_2 M\rceil\rceil odd steps it goes
+  below M or exceeds 27M/8 . The threshold is 3.375 times the start. In particular
+  every sufficiently high minimum of an escaping tail has to be followed by such a
+  climb within that deadline. There is a faster estimate just below the threshold
+  and a separate restriction on cycles. These are candidate proofs for independent
+  review. Collatz remains unresolved. A path can keep making the required climbs.
+  A wider cycle can also pass these tests. '
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-e0ad931a818356cc8c300b7e03b82bc6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The historical reports use several
+        clocks. Each reported result uses the clock and original assumptions of the
+        cited study. Historical comparisons are frozen at that point.
+      - Collatz-window.html
+      - Archive 027
+    observed: {}
+  outcome:
+    name: A Collatz orbit must leave a wider interval
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In “A Collatz orbit must leave a wider interval” the archived study reports
+        the following. For an odd positive integer put U(x)=(3x+1)/2^{v_2(3x+1)} .
+        Proposed result for a single path. Start at any odd M\ge 2^{1024} . If the
+        orbit never repeats, then within \lceil 2^{104}\sqrt M\,\lceil\log_2 M\rceil\rceil
+        odd steps it goes below M or exceeds 27M/8 . The threshold is 3.375 times
+        the start. In particular every sufficiently high minimum of an escaping tail
+        has to be followed by such a climb within that deadline. There is a faster
+        estimate just below the threshold and a separate restriction on cycles. These
+        are candidate proofs for independent review. Collatz remains unresolved. A
+        path can keep making the required climbs. A wider cycle can also pass these
+        tests. '
+  provenance:
+    evidence_ids:
+    - E-e0ad931a818356cc8c300b7e03b82bc6
+    source_ids:
+    - S-6e68c33198b45cc7a3026ab4731c263e
+    derivation:
+      kind: calculated
+      method: A Collatz orbit must leave a wider interval
+      inputs:
+      - Collatz-window.html
+      - Archive 027
+edition:
+  submission_id: RUN-385322a3105e03377a5b2529e342d83e
+  number: 1
