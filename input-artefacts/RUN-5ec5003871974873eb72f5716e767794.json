@@ -1,0 +1,1070 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-5ec5003871974873eb72f5716e767794",
+  "edition": {
+    "number": 1,
+    "replaces_sha256": null
+  },
+  "input_method": "source_material",
+  "created_at": "2026-12-23T11:50:48.172315+00:00",
+  "researcher": "Codex",
+  "title": "Ordinary Collatz | Pannu0 arithmetic controls and the detached-component comparison",
+  "scope": "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+  "origin": {
+    "mode": "retrospective",
+    "coverage": "partial",
+    "limitations": [
+      "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "Separate the four typed residual tests and the three unresolved baseline queries from the statements about ordinary dynamics. Connect the exact binary slack and detached-component controls to their source records.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-legacy",
+      "kind": "reasoning",
+      "title": "Original projection attempts",
+      "uri": null,
+      "date": null,
+      "locator": "pannu/relations.json | all six examples and pannu/typed.json | unchanged_model_outcomes",
+      "excerpt": "The six stored outcomes are found, unknown, unknown, found, unknown and found, in order. All three unknown replies cite missing projection witnesses.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-typed0",
+      "kind": "reasoning",
+      "title": "Arithmetic residual S(4k+1)−4S(k)",
+      "uri": null,
+      "date": null,
+      "locator": "pannu/typed.json | typed[0] and transfer.md §5",
+      "excerpt": "Theory type Step(x:real,y:real)=y=3*x+1; A,B:Step; k:natural; A.x=4*k+1; B.x=k; find A.y-4*B.y Reported residual 0.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-typed1",
+      "kind": "reasoning",
+      "title": "Arithmetic residual S(S(4k))−4S(3k)",
+      "uri": null,
+      "date": null,
+      "locator": "pannu/typed.json | typed[1] and transfer.md §5",
+      "excerpt": "Theory type Step(x:real,y:real)=y=3*x+1; A,B,C:Step; k:natural; A.x=4*k; B.x=3*k; C.x=A.y; find C.y-4*B.y Reported residual 0.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-typed2",
+      "kind": "reasoning",
+      "title": "Arithmetic residual S(S(4k))−4S(3k+1)",
+      "uri": null,
+      "date": null,
+      "locator": "pannu/typed.json | typed[2] and transfer.md §5",
+      "excerpt": "Theory type Step(x:real,y:real)=y=3*x+1; A,B,C:Step; k:natural; A.x=4*k; B.x=3*k+1; C.x=A.y; find C.y-4*B.y Reported residual -12.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-typed3",
+      "kind": "reasoning",
+      "title": "Arithmetic residual S(S(4k+1))−4S(3k)",
+      "uri": null,
+      "date": null,
+      "locator": "pannu/typed.json | typed[3] and transfer.md §5",
+      "excerpt": "Theory type Step(x:real,y:real)=y=3*x+1; A,B,C:Step; k:natural; A.x=4*k+1; B.x=3*k; C.x=A.y; find C.y-4*B.y Reported residual 9.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-slack",
+      "kind": "reasoning",
+      "title": "Exact binary slack",
+      "uri": null,
+      "date": null,
+      "locator": "pannu/projection.json | question and answer, Slack.lean",
+      "excerpt": "Image (x-y)^2+(y-z)^2-(x-z)^2 given x^2=x, y^2=y, z^2=z The recorded image is {0,2}.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-caps",
+      "kind": "reasoning",
+      "title": "Cutoff component sizes and collisions",
+      "uri": null,
+      "date": null,
+      "locator": "continuation/insets.md | component test and two-sample comparison, continuation/caps.csv",
+      "excerpt": "Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part of 3y+1 when both are in range and ignore direction. Remove the component of 1. Let G be the size of the largest remaining component, zero if none. The record contains 22 cap rows. The last gives 5804 vertices in the largest detached group and 192934910 ordered pairs.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-baseline",
+      "kind": "derivation",
+      "summary": "The six ordered queries, with answers and reasons, are in method_metadata.baseline. The old and later study records were compared without running a new solver.",
+      "source_ids": [
+        "s-legacy"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-typed0",
+      "kind": "derivation",
+      "summary": "The report records successful native and Lean checks of the expanded arithmetic. The chosen shift is part of the test.",
+      "source_ids": [
+        "s-typed0"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-typed1",
+      "kind": "derivation",
+      "summary": "The report records successful native and Lean checks of the expanded arithmetic. The chosen shift is part of the test.",
+      "source_ids": [
+        "s-typed1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-typed2",
+      "kind": "derivation",
+      "summary": "The report records successful native and Lean checks of the expanded arithmetic. The chosen shift is part of the test.",
+      "source_ids": [
+        "s-typed2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-typed3",
+      "kind": "derivation",
+      "summary": "The report records successful native and Lean checks of the expanded arithmetic. The chosen shift is part of the test.",
+      "source_ids": [
+        "s-typed3"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-slack",
+      "kind": "derivation",
+      "summary": "The finite slack test says nothing about the frequency of these label patterns on an orbit.",
+      "source_ids": [
+        "s-slack"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-pairtest",
+      "kind": "derivation",
+      "summary": "The report uses the largest squared mass for the lower bound and replaces one factor in every squared mass by G/N for the upper bound. Vanishing has not been established.",
+      "source_ids": [
+        "s-caps"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-paircount",
+      "kind": "derivation",
+      "summary": "All 22 cutoff records are retained in method_metadata.cutoffs. The counts come from the same historical experiment.",
+      "source_ids": [
+        "s-caps"
+      ],
+      "independent": false,
+      "limitations": [
+        "Retrospective attribution. Each statement preserves the source’s assumptions and level of support. No independent certification of an analytical argument, a computation or a universal conclusion. An affine certificate checks a supplied equality, with no conclusion that the required parity is realized. The cutoff counts support no asymptotic estimate."
+      ],
+      "premise_claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-baseline",
+      "statement": "Across the six supplied affine queries, Nietslov dc82002 reports residuals 0, unknown, unknown, 0, unknown and 9 in order. Revision 2e46982 on the same six queries retains each answer and reason. The three unknowns attributed to missing projection witnesses say nothing about whether an identity holds.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-baseline"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Pannu0 source review §13 and transfer §5"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "The unchanged projection queries"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Across the six supplied affine queries, Nietslov dc82002 reports residuals 0, unknown, unknown, 0, unknown and 9 in order. Revision 2e46982 on the same six queries retains each answer and reason. The three unknowns attributed to missing projection witnesses say nothing about whether an identity holds."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-baseline"
+          ],
+          "source_ids": [
+            "s-legacy"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "The unchanged projection queries",
+            "inputs": [
+              "Pannu0 source review §13 and transfer §5"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-typed0",
+      "statement": "For S(x)=3x+1 and natural k, the typed control records S(4k+1)−4S(k)=0 at 2e46982. The stored baseline on this formulation returned unknown.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-typed0"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Pannu0 review §13.2",
+              "Typed query 0"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Arithmetic residual S(4k+1)−4S(k)"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For S(x)=3x+1 and natural k, the typed control records S(4k+1)−4S(k)=0 at 2e46982. The stored baseline on this formulation returned unknown."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-typed0"
+          ],
+          "source_ids": [
+            "s-typed0"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Arithmetic residual S(4k+1)−4S(k)",
+            "inputs": [
+              "Pannu0 review §13.2",
+              "Typed query 0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-typed1",
+      "statement": "For S(x)=3x+1 and natural k, the typed control records S(S(4k))−4S(3k)=0 at 2e46982. The stored baseline on this formulation returned unknown.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-typed1"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Pannu0 review §13.2",
+              "Typed query 1"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Arithmetic residual S(S(4k))−4S(3k)"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For S(x)=3x+1 and natural k, the typed control records S(S(4k))−4S(3k)=0 at 2e46982. The stored baseline on this formulation returned unknown."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-typed1"
+          ],
+          "source_ids": [
+            "s-typed1"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Arithmetic residual S(S(4k))−4S(3k)",
+            "inputs": [
+              "Pannu0 review §13.2",
+              "Typed query 1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-typed2",
+      "statement": "For S(x)=3x+1 and natural k, the typed control records S(S(4k))−4S(3k+1)=−12 at 2e46982. The stored baseline on this formulation returned unknown.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-typed2"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Pannu0 review §13.2",
+              "Typed query 2"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Arithmetic residual S(S(4k))−4S(3k+1)"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For S(x)=3x+1 and natural k, the typed control records S(S(4k))−4S(3k+1)=−12 at 2e46982. The stored baseline on this formulation returned unknown."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-typed2"
+          ],
+          "source_ids": [
+            "s-typed2"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Arithmetic residual S(S(4k))−4S(3k+1)",
+            "inputs": [
+              "Pannu0 review §13.2",
+              "Typed query 2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-typed3",
+      "statement": "For S(x)=3x+1 and natural k, the typed control records S(S(4k+1))−4S(3k)=9 at 2e46982. The stored baseline on this formulation returned unknown.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-typed3"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Pannu0 review §13.2",
+              "Typed query 3"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Arithmetic residual S(S(4k+1))−4S(3k)"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For S(x)=3x+1 and natural k, the typed control records S(S(4k+1))−4S(3k)=9 at 2e46982. The stored baseline on this formulation returned unknown."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-typed3"
+          ],
+          "source_ids": [
+            "s-typed3"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Arithmetic residual S(S(4k+1))−4S(3k)",
+            "inputs": [
+              "Pannu0 review §13.2",
+              "Typed query 3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-slack",
+      "statement": "For binary x,y,z the historical projection of (x−y)²+(y−z)²−(x−z)² is exactly {0,2}. The recorded witnesses are (0,0,0) and (0,1,0) respectively.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-slack"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Binary label comparison"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Two possible slack values"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For binary x,y,z the historical projection of (x−y)²+(y−z)²−(x−z)² is exactly {0,2}. The recorded witnesses are (0,0,0) and (0,1,0) respectively."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-slack"
+          ],
+          "source_ids": [
+            "s-slack"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Two possible slack values",
+            "inputs": [
+              "Binary label comparison"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-pairtest",
+      "statement": "Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part of 3y+1 when both are in range and ignore direction. Remove the component of 1. Let G be the size of the largest remaining component, zero if none. For two independent uniform draws with replacement before removal, the probability P that both belong to the same remaining component satisfies (G/N)²≤P≤G/N. Thus vanishing of P along a subsequence would suffice under the cited detached-component criterion.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-pairtest"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Two samples with replacement"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "A two-sample criterion"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part of 3y+1 when both are in range and ignore direction. Remove the component of 1. Let G be the size of the largest remaining component, zero if none. For two independent uniform draws with replacement before removal, the probability P that both belong to the same remaining component satisfies (G/N)²≤P≤G/N. Thus vanishing of P along a subsequence would suffice under the cited detached-component criterion."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-pairtest"
+          ],
+          "source_ids": [
+            "s-caps"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "A two-sample criterion",
+            "inputs": [
+              "Two samples with replacement"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-paircount",
+      "statement": "Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part of 3y+1 when both are in range and ignore direction. Remove the component of 1. Let G be the size of the largest remaining component, zero if none. At M=33554431 the record gives G=5804, the least vertex of this group 31911 and exactly 192934910 ordered pairs in the same detached group among 2^48 ordered pairs.",
+      "class": "derived_inference",
+      "uncertainty": "high",
+      "evidence_ids": [
+        "e-paircount"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap g counts divisions to the next odd state. The supplied draft and its follow-up use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated without imposing a parity restriction. Records concern the archived calculations only.",
+              "Cutoff 33554431"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Detached pairs at the largest saved cutoff"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part of 3y+1 when both are in range and ignore direction. Remove the component of 1. Let G be the size of the largest remaining component, zero if none. At M=33554431 the record gives G=5804, the least vertex of this group 31911 and exactly 192934910 ordered pairs in the same detached group among 2^48 ordered pairs."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-paircount"
+          ],
+          "source_ids": [
+            "s-caps"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Detached pairs at the largest saved cutoff",
+            "inputs": [
+              "Cutoff 33554431"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "r-0",
+      "from": "c-baseline",
+      "to": "C-38207e6b3df45f6c9808cd916c2e2f02",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The ordinary relations are the motivation for the separate finite checks.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-baseline"
+      ]
+    },
+    {
+      "id": "r-1",
+      "from": "c-typed0",
+      "to": "c-baseline",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Different formulation of the same affine comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed0"
+      ]
+    },
+    {
+      "id": "r-2",
+      "from": "c-typed0",
+      "to": "C-38207e6b3df45f6c9808cd916c2e2f02",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The first two controls concern the stated ordinary scalings. The last two test displaced indices.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed0"
+      ]
+    },
+    {
+      "id": "r-3",
+      "from": "c-typed1",
+      "to": "c-baseline",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Different formulation of the same affine comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed1"
+      ]
+    },
+    {
+      "id": "r-4",
+      "from": "c-typed1",
+      "to": "C-38207e6b3df45f6c9808cd916c2e2f02",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The first two controls concern the stated ordinary scalings. The last two test displaced indices.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed1"
+      ]
+    },
+    {
+      "id": "r-5",
+      "from": "c-typed2",
+      "to": "c-baseline",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Different formulation of the same affine comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed2"
+      ]
+    },
+    {
+      "id": "r-6",
+      "from": "c-typed2",
+      "to": "C-38207e6b3df45f6c9808cd916c2e2f02",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The first two controls concern the stated ordinary scalings. The last two test displaced indices.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed2"
+      ]
+    },
+    {
+      "id": "r-7",
+      "from": "c-typed3",
+      "to": "c-baseline",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Different formulation of the same affine comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed3"
+      ]
+    },
+    {
+      "id": "r-8",
+      "from": "c-typed3",
+      "to": "C-38207e6b3df45f6c9808cd916c2e2f02",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The first two controls concern the stated ordinary scalings. The last two test displaced indices.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typed3"
+      ]
+    },
+    {
+      "id": "r-9",
+      "from": "c-slack",
+      "to": "C-67bef324cea15bf09a3cbdb71641149a",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Related composition of successive neighbor changes.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-slack"
+      ]
+    },
+    {
+      "id": "r-10",
+      "from": "c-pairtest",
+      "to": "C-75f102b817b053b493ec7eb92777da8e",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The earlier obstruction uses the same component sizes.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-pairtest"
+      ]
+    },
+    {
+      "id": "r-11",
+      "from": "c-paircount",
+      "to": "c-pairtest",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The endpoint row is a finite instance of this statistic.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-paircount"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "Which parts of the ordinary reduction still require hypotheses beyond the finite controls?",
+      "claim_ids": [
+        "c-baseline",
+        "c-slack",
+        "c-pairtest"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "Separate the four typed residual tests and the three unresolved baseline queries from the statements about ordinary dynamics. Connect the exact binary slack and detached-component controls to their source records.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Which parts of the ordinary reduction still require hypotheses beyond the finite controls?"
+    ]
+  },
+  "method_metadata": {
+    "base": "5641536a3f84d55d9a33129ee2c7f371f96fd6df",
+    "files": {
+      "pannu/README.md": "28f84eeef3871f8e4d02d84843126058939b70a43db753ef9fac8d6ae658c237",
+      "pannu/Scaling0.lean": "dfc7e2f20497723bfeeb429bf5d648691c081f0d043793721ace5139d2b8df07",
+      "pannu/Scaling3.lean": "c4107fa5b48e4b3878e5c99d439dc01f9924f4571d452efabde68f9ab5b38998",
+      "pannu/Scaling5.lean": "be240db9965a0f799f17d90a5d572759164201a6147cd98e4430aef778aad5aa",
+      "pannu/Slack.lean": "1401a9808e74c4fcd12094ca18acc8cf8eb2498cef61ddc276aec9411fb83b44",
+      "pannu/Typed0.lean": "8680ef8ae56fa5b948c3918c0a61e1557baa90eadcc60f55778a9cd83012f817",
+      "pannu/Typed1.lean": "c36d6173a945f44163316392eb6eac0596f07702345157c660206a60f24a6a4d",
+      "pannu/Typed2.lean": "c0696790c5f6b84c3ac6e703c2a5c861c86ec2b0731dc03b29056b2c2ab2d918",
+      "pannu/Typed3.lean": "8f1b17681d319864197357cf344ae92de533d4f5898dd3c2b736e562b02e1765",
+      "pannu/Walk0.lean": "4cd7ec7d464dd0921d375f6b613ffefb4f9654aecf2c12fa7644aa1e7f88d7a6",
+      "pannu/Walk1.lean": "7b4a9d90864d74b76f677727f665a34ab62c95b726ab3098a7636dcdede18e46",
+      "pannu/answer.md": "20a34a777d62ca0b1625f10105d754c181c1fce1ac55673617789abfa4d5d31b",
+      "pannu/balance.json": "afe607fd90700674668c550d2c0a0f8d895bf2a7f58640ce6c008f79dc8e1e33",
+      "pannu/balance.py": "9e5c5c1f80e92323c33b0081a7f912f0e49a174c7695f44f90eb0f19115b7184",
+      "pannu/certificate.txt": "78537bbd6630b67c2c1839ff20239a87d893c58d333d5789deb9a9076a568658",
+      "pannu/check.json": "d74611095344b9ea8a09e508ab7861481b2c1552f3271363acc2741466400b64",
+      "pannu/check.py": "e9f59e2cca504ab88b0c8af65db2d6b09f2b45eddead3957da8d0b449fd01ac9",
+      "pannu/join-review.json": "71f46ae06d34c8e3e7d941e91954634665b8467d14475d2d8e96918968fcc4e4",
+      "pannu/join-review.md": "4d4c3c6a33d18deadb39387f42cd327d1e9dc5d978c3cfd9861e70e9a44170c7",
+      "pannu/join-review.py": "c320b82a035df5886192385f9ae7939d71f849f4933a2047c15b74116106dedb",
+      "pannu/projection.json": "a84fbebb3fb46889632b525be98a10b75699aac75cb8b17b5f6516305b465672",
+      "pannu/projection.py": "c72db324cf8d109e285752f5a6a42b10e43f2edd065cb7be7896a91dc7b39d58",
+      "pannu/receipt.py": "72bad3a83a2a7f4cae32d7894e2e8d6599c9441574452056694cad59129b8d48",
+      "pannu/relations.json": "94ee1d4fe78ea849b1f0604c9177cc9b67ee70c592d3074ab94c5984246dcc63",
+      "pannu/relations.py": "345c47c0a8113fc90fe871f2b0a67bdbc4031334428cfc97a4ac00777a327d19",
+      "pannu/relaxed_collatz_certificate.py": "bd31533db5ffae4df55b93e20cafb4d411c3bec884f17a17df309c34fc1c2fdc",
+      "pannu/report.md": "15988f8b758fdcc3b245b993f5d91cc23a5f44dea43f0e71082fefe9503380f1",
+      "pannu/space.json": "e74a1301fe393dae27f1788451cf5a72a49ff2c649174071781547fc1b13906a",
+      "pannu/space.py": "72e1f295f20a4c3afd2451d974d383f79b14462482c0a0a2f05281a69f94dc9c",
+      "pannu/space_receipt.py": "ca935ae0f2c949babc8dac845f945b6fc0e0ccd999419b709a09c2db65f92ecf",
+      "pannu/transfer.md": "3183b515084e7ae13fbfade852ad1b5e34228789d4b1f6b66dc8c68d1ac9d243",
+      "pannu/typed.json": "8f2b1114ff1a9a11a9d5ccc7ba376665e88d6e48ebeb48cd1fd71b6332e7128f",
+      "pannu/typed.py": "7d5f3de10f9df616e4ca8b86d33c5ad200c279b55b0ceace7ff9f8a796919d1d",
+      "pannu/words.json": "5242362debe8b55855d7b9e6f72669caab8ff3154f445b0d18ea0a85abb2bc7a",
+      "pannu/words_check.py": "2e0d63d492cd73b08798ddf0df93cd9dff8cd93bb9d5c2c11e967c551ca1cee7",
+      "followup.md": "5c7d401e6b7ef526f250a9d17bee05f6a4b4b41ec15044de49ff36b7c9e6ca16",
+      "continuation/insets.md": "40347d805155188afc91e0cda62627aa6fab16c5230fb19ed5235d57e880c586",
+      "continuation/caps.csv": "66bd050e1edf9cc761bdf57aa9b3035652b5dcf7e54748cc763204445ea74f04",
+      "continuation/caps.cpp": "a2c9b64a221283f408a148d7275724460cb5c417c440413d7d5986a8acc290d3",
+      "continuation/check_caps.py": "ed42fde6230c772ae3d95e22423a03e292b770612ce88353521d74e80e74fd13"
+    },
+    "previous": "RUN-aeef1a9abc7a2ab8d637849e3d4808d6",
+    "source_policy": "Retrospective attribution only. File checks cover identity and readability. Reported tests and proposed proofs retain their own assumptions and limits. Duplicate deliveries provide no new evidence. No research or independent replication performed for admission.",
+    "review_files": 35,
+    "related_inputs": [
+      "RUN-152785ccac9461fe487811467a76b60d",
+      "RUN-0d6b1f1306e2a2438e9dfa03a022b536"
+    ],
+    "correspondence": {
+      "affine": "pannu/typed.json and pannu/relations.json copied as finite records in the Pannu0 study. The generator and the seven corresponding Lean files are pinned here.",
+      "labels": "pannu/projection.json, pannu/space.json and turns 21–22",
+      "detached": "continuation/insets.md and turn 32",
+      "crossing": "followup.md and turn 18"
+    },
+    "baseline": [
+      {
+        "query": "Model rel step(x,y)=y=3*x+1; natural k,x,y; step(4*k+1,x); step(k,y); find x-4*y",
+        "status": "found",
+        "answer": {
+          "kind": "determined",
+          "value": "0",
+          "example": {
+            "k": "0",
+            "x": "4",
+            "y": "1"
+          }
+        },
+        "reason": null
+      },
+      {
+        "query": "Model rel step(x,y)=y=3*x+1; natural k,x,y,z; step(4*k,x); step(3*k,y); step(x,z); find z-4*y",
+        "status": "unknown",
+        "answer": null,
+        "reason": "missing projection witness"
+      },
+      {
+        "query": "Model rel step(x,y)=y=3*x+1; natural k,x,y,z; step(4*k,x); step(3*k+1,y); step(x,z); find z-4*y",
+        "status": "unknown",
+        "answer": null,
+        "reason": "missing projection witness"
+      },
+      {
+        "query": "Model rel step(x,y)=y=3*x+1; natural k,x,y; step(4*k,x); step(3*k,y); find 3*x+1-4*y",
+        "status": "found",
+        "answer": {
+          "kind": "determined",
+          "value": "0",
+          "example": {
+            "k": "0",
+            "x": "1",
+            "y": "1"
+          }
+        },
+        "reason": null
+      },
+      {
+        "query": "Model rel step(x,y)=y=3*x+1; natural k,x,y; step(4*k,x); step(3*k+1,y); find 3*x+1-4*y",
+        "status": "unknown",
+        "answer": null,
+        "reason": "missing projection witness"
+      },
+      {
+        "query": "Model rel step(x,y)=y=3*x+1; natural k,x,y; step(4*k+1,x); step(3*k,y); find 3*x+1-4*y",
+        "status": "found",
+        "answer": {
+          "kind": "determined",
+          "value": "9",
+          "example": {
+            "k": "0",
+            "x": "4",
+            "y": "1"
+          }
+        },
+        "reason": null
+      }
+    ],
+    "typed": [
+      {
+        "query": "Theory type Step(x:real,y:real)=y=3*x+1; A,B:Step; k:natural; A.x=4*k+1; B.x=k; find A.y-4*B.y",
+        "status": "found",
+        "residual": "0",
+        "prior": "unknown",
+        "artifact": "pannu/Typed0.lean"
+      },
+      {
+        "query": "Theory type Step(x:real,y:real)=y=3*x+1; A,B,C:Step; k:natural; A.x=4*k; B.x=3*k; C.x=A.y; find C.y-4*B.y",
+        "status": "found",
+        "residual": "0",
+        "prior": "unknown",
+        "artifact": "pannu/Typed1.lean"
+      },
+      {
+        "query": "Theory type Step(x:real,y:real)=y=3*x+1; A,B,C:Step; k:natural; A.x=4*k; B.x=3*k+1; C.x=A.y; find C.y-4*B.y",
+        "status": "found",
+        "residual": "-12",
+        "prior": "unknown",
+        "artifact": "pannu/Typed2.lean"
+      },
+      {
+        "query": "Theory type Step(x:real,y:real)=y=3*x+1; A,B,C:Step; k:natural; A.x=4*k+1; B.x=3*k; C.x=A.y; find C.y-4*B.y",
+        "status": "found",
+        "residual": "9",
+        "prior": "unknown",
+        "artifact": "pannu/Typed3.lean"
+      }
+    ],
+    "cutoffs": [
+      {
+        "cap": "15",
+        "root": "4",
+        "largest": "3",
+        "least": "7",
+        "exit": "11",
+        "count_pairs": "10"
+      },
+      {
+        "cap": "31",
+        "root": "12",
+        "largest": "2",
+        "least": "15",
+        "exit": "23",
+        "count_pairs": "6"
+      },
+      {
+        "cap": "63",
+        "root": "21",
+        "largest": "4",
+        "least": "27",
+        "exit": "47",
+        "count_pairs": "27"
+      },
+      {
+        "cap": "127",
+        "root": "38",
+        "largest": "12",
+        "least": "27",
+        "exit": "107",
+        "count_pairs": "168"
+      },
+      {
+        "cap": "255",
+        "root": "63",
+        "largest": "27",
+        "least": "27",
+        "exit": "175",
+        "count_pairs": "829"
+      },
+      {
+        "cap": "511",
+        "root": "110",
+        "largest": "64",
+        "least": "27",
+        "exit": "395",
+        "count_pairs": "4382"
+      },
+      {
+        "cap": "1023",
+        "root": "202",
+        "largest": "129",
+        "least": "27",
+        "exit": "719",
+        "count_pairs": "17450"
+      },
+      {
+        "cap": "2047",
+        "root": "408",
+        "largest": "251",
+        "least": "27",
+        "exit": "1619",
+        "count_pairs": "64628"
+      },
+      {
+        "cap": "4095",
+        "root": "1282",
+        "largest": "22",
+        "least": "667",
+        "exit": "2855",
+        "count_pairs": "3966"
+      },
+      {
+        "cap": "8191",
+        "root": "2501",
+        "largest": "54",
+        "least": "447",
+        "exit": "5831",
+        "count_pairs": "11549"
+      },
+      {
+        "cap": "16383",
+        "root": "4927",
+        "largest": "75",
+        "least": "703",
+        "exit": "15227",
+        "count_pairs": "29593"
+      },
+      {
+        "cap": "32767",
+        "root": "9794",
+        "largest": "178",
+        "least": "703",
+        "exit": "21991",
+        "count_pairs": "85966"
+      },
+      {
+        "cap": "65535",
+        "root": "19321",
+        "largest": "348",
+        "least": "703",
+        "exit": "55667",
+        "count_pairs": "258549"
+      },
+      {
+        "cap": "131071",
+        "root": "39000",
+        "largest": "279",
+        "least": "1819",
+        "exit": "112103",
+        "count_pairs": "352036"
+      },
+      {
+        "cap": "262143",
+        "root": "77909",
+        "largest": "549",
+        "least": "1819",
+        "exit": "189175",
+        "count_pairs": "943145"
+      },
+      {
+        "cap": "524287",
+        "root": "156696",
+        "largest": "435",
+        "least": "4255",
+        "exit": "472391",
+        "count_pairs": "1395412"
+      },
+      {
+        "cap": "1048575",
+        "root": "312238",
+        "largest": "847",
+        "least": "4255",
+        "exit": "708587",
+        "count_pairs": "3634290"
+      },
+      {
+        "cap": "2097151",
+        "root": "622844",
+        "largest": "1618",
+        "least": "4255",
+        "exit": "1513363",
+        "count_pairs": "10139344"
+      },
+      {
+        "cap": "4194303",
+        "root": "1247706",
+        "largest": "730",
+        "least": "9663",
+        "exit": "4016951",
+        "count_pairs": "12853710"
+      },
+      {
+        "cap": "8388607",
+        "root": "2489096",
+        "largest": "1443",
+        "least": "9663",
+        "exit": "6025427",
+        "count_pairs": "34938186"
+      },
+      {
+        "cap": "16777215",
+        "root": "4979584",
+        "largest": "2847",
+        "least": "31911",
+        "exit": "11951887",
+        "count_pairs": "73056060"
+      },
+      {
+        "cap": "33554431",
+        "root": "9945414",
+        "largest": "5804",
+        "least": "31911",
+        "exit": "26891747",
+        "count_pairs": "192934910"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+id: C-eaedbf2bb0fe5873b891f0e623cf4a89
+statement: For binary x,y,z the historical projection of (x−y)²+(y−z)²−(x−z)² is exactly
+  {0,2}. The recorded witnesses are (0,0,0) and (0,1,0) respectively.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-ecb186293f485aaa8be6f01895c15302
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The supplied draft and its follow-up
+        use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated
+        without imposing a parity restriction. Records concern the archived calculations
+        only.
+      - Binary label comparison
+    observed: {}
+  outcome:
+    name: Two possible slack values
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For binary x,y,z the historical projection of (x−y)²+(y−z)²−(x−z)² is
+        exactly {0,2}. The recorded witnesses are (0,0,0) and (0,1,0) respectively.
+  provenance:
+    evidence_ids:
+    - E-ecb186293f485aaa8be6f01895c15302
+    source_ids:
+    - S-736c2ace3c6650dcb33c6617e58d4854
+    derivation:
+      kind: calculated
+      method: Two possible slack values
+      inputs:
+      - Binary label comparison
+edition:
+  submission_id: RUN-5ec5003871974873eb72f5716e767794
+  number: 1

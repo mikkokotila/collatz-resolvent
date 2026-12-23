@@ -1,0 +1,49 @@
+id: C-523b5ea4d4ee5855ad9363dae5636087
+statement: Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part
+  of 3y+1 when both are in range and ignore direction. Remove the component of 1.
+  Let G be the size of the largest remaining component, zero if none. For two independent
+  uniform draws with replacement before removal, the probability P that both belong
+  to the same remaining component satisfies (G/N)²≤P≤G/N. Thus vanishing of P along
+  a subsequence would suffice under the cited detached-component criterion.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-cfc6eade21725ae59c9122e7142791da
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The supplied draft and its follow-up
+        use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated
+        without imposing a parity restriction. Records concern the archived calculations
+        only.
+      - Two samples with replacement
+    observed: {}
+  outcome:
+    name: A two-sample criterion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among the N=⌈M/2⌉ positive odd integers up to M, join y to the odd part
+        of 3y+1 when both are in range and ignore direction. Remove the component
+        of 1. Let G be the size of the largest remaining component, zero if none.
+        For two independent uniform draws with replacement before removal, the probability
+        P that both belong to the same remaining component satisfies (G/N)²≤P≤G/N.
+        Thus vanishing of P along a subsequence would suffice under the cited detached-component
+        criterion.
+  provenance:
+    evidence_ids:
+    - E-cfc6eade21725ae59c9122e7142791da
+    source_ids:
+    - S-961769988b3d59239af7f368d838bd9a
+    derivation:
+      kind: calculated
+      method: A two-sample criterion
+      inputs:
+      - Two samples with replacement
+edition:
+  submission_id: RUN-5ec5003871974873eb72f5716e767794
+  number: 1

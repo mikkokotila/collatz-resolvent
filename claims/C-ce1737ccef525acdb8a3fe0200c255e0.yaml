@@ -1,0 +1,42 @@
+id: C-ce1737ccef525acdb8a3fe0200c255e0
+statement: For S(x)=3x+1 and natural k, the typed control records S(S(4k))−4S(3k+1)=−12
+  at 2e46982. The stored baseline on this formulation returned unknown.
+class: derived_inference
+uncertainty: high
+evidence_ids:
+- E-ffc4c0d5c457538aaa03a1f54a2da1c7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The shortcut T halves even inputs and sends odd x to (3x+1)/2. An odd gap
+        g counts divisions to the next odd state. The supplied draft and its follow-up
+        use ordinary Collatz. The affine polynomial S(x)=3x+1 in the control is evaluated
+        without imposing a parity restriction. Records concern the archived calculations
+        only.
+      - Pannu0 review §13.2
+      - Typed query 2
+    observed: {}
+  outcome:
+    name: Arithmetic residual S(S(4k))−4S(3k+1)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For S(x)=3x+1 and natural k, the typed control records S(S(4k))−4S(3k+1)=−12
+        at 2e46982. The stored baseline on this formulation returned unknown.
+  provenance:
+    evidence_ids:
+    - E-ffc4c0d5c457538aaa03a1f54a2da1c7
+    source_ids:
+    - S-bcb3933eaa39594bb53c6b2fbdf77e1f
+    derivation:
+      kind: calculated
+      method: Arithmetic residual S(S(4k))−4S(3k+1)
+      inputs:
+      - Pannu0 review §13.2
+      - Typed query 2
+edition:
+  submission_id: RUN-5ec5003871974873eb72f5716e767794
+  number: 1
