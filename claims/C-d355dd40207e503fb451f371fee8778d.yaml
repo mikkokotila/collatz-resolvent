@@ -1,0 +1,57 @@
+id: C-d355dd40207e503fb451f371fee8778d
+class: derived_inference
+statement: Milfoil solver evaluation under When the transcript likelihood loss is
+  small, every hidden word retains at least half the branching margin., At least b/4
+  log3 units of digits remain active after removing two losses from a b/2 information
+  margin., The lower entropy gain exceeds the boundary cost., A rare alphabet is negligible
+  if its prior cost dominates the normalized trit count., A prescribed weight lower
+  bound plus an individual upper bound forces an exponential number of inverse words.
+  reported posterior z3=supported, active z3=supported, gain z3=supported, rare z3=supported,
+  multiplicity z3=supported.
+uncertainty: medium
+evidence_ids:
+- E-787928c925d15f98a9869fb7b3bac90a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - When the transcript likelihood loss is small, every hidden word retains at
+        least half the branching margin.
+      - At least b/4 log3 units of digits remain active after removing two losses
+        from a b/2 information margin.
+      - The lower entropy gain exceeds the boundary cost.
+      - A rare alphabet is negligible if its prior cost dominates the normalized trit
+        count.
+      - A prescribed weight lower bound plus an individual upper bound forces an exponential
+        number of inverse words.
+    observed: {}
+  outcome:
+    name: Milfoil solver evaluation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: posterior z3=supported, active z3=supported, gain z3=supported, rare z3=supported,
+        multiplicity z3=supported
+  provenance:
+    evidence_ids:
+    - E-787928c925d15f98a9869fb7b3bac90a
+    source_ids:
+    - S-a8e84a6af59b59f2be4c9bcfb241c8aa
+    derivation:
+      kind: calculated
+      method: Milfoil solver evaluation
+      inputs:
+      - posterior = When the transcript likelihood loss is small, every hidden word
+        retains at least half the branching margin.
+      - active = At least b/4 log3 units of digits remain active after removing two
+        losses from a b/2 information margin.
+      - gain = The lower entropy gain exceeds the boundary cost.
+      - rare = A rare alphabet is negligible if its prior cost dominates the normalized
+        trit count.
+      - multiplicity = A prescribed weight lower bound plus an individual upper bound
+        forces an exponential number of inverse words.
+edition:
+  submission_id: RUN-65b9df0f97120670c9ecf142072e80a9
+  number: 1

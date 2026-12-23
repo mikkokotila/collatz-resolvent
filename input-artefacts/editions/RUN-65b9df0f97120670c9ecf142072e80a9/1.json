@@ -1,0 +1,2770 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-65b9df0f97120670c9ecf142072e80a9",
+  "edition": {
+    "number": 1,
+    "replaces_sha256": null
+  },
+  "input_method": "source_material",
+  "created_at": "2026-12-23T12:42:40.623688+00:00",
+  "researcher": "Codex",
+  "title": "Ordinary Collatz | Sharp guaranteed inverse speed, proof audit",
+  "scope": "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The paper argument survived reconstruction. The extremal entropy comparison can keep the entire conditional sample, with an exponentially small in square root exceptional probability. The counted paths still permit growth in the inverse direction.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-hidden",
+      "kind": "reasoning",
+      "title": "Problema, Hidden",
+      "uri": null,
+      "date": null,
+      "locator": "Hidden.md §§1–5, source hash in method metadata",
+      "excerpt": "Fixed-duration alphabets, a state-dependent public carry, typical cylinders, the extremal entropy contradiction, and the final counting argument.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Reconstruction of the inverse-speed proof",
+      "uri": null,
+      "date": null,
+      "locator": "Audit §§1–5, conclusions and derivations below",
+      "excerpt": "Single-reviewer reconstruction. In §4 keep the unconditioned list and charge a rare exceptional event to the upper bound for output entropy.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-speed",
+      "kind": "reasoning",
+      "title": "Problema, Speed",
+      "uri": null,
+      "date": null,
+      "locator": "Speed.md §§1–3",
+      "excerpt": "Inverse lists from 5, bounded additional odd depth using the two congruences, and the fixed binary prefix reduction.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-tests",
+      "kind": "simulation",
+      "title": "Small finite stress tests",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.finite_check and results",
+      "excerpt": "Exact rational finite carry and cylinder tests. Root approximation in the separate decimal cross-check uses 72-digit arithmetic.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-replay",
+      "kind": "reasoning",
+      "title": "Original inverse and speed archives",
+      "uri": null,
+      "date": null,
+      "locator": "Hidden-replay.zip and Speed-replay.zip at the listed digests",
+      "excerpt": "Replayed original commands against the pinned source. Scalar calculations have separate receipts.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-plan",
+      "kind": "simulation",
+      "title": "Prior sensitivity of the audit design",
+      "uri": null,
+      "date": null,
+      "locator": "design and planning in method metadata",
+      "excerpt": "Two Milfoil investigate requests used hypothetical likelihoods. The same four checks were retained in both orderings.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-mean",
+      "kind": "publication",
+      "title": "D. Romik, MATH 235B, Probability Theory",
+      "uri": "https://www.math.ucdavis.edu/~romik/data/uploads/notes/lecturenotes235b.pdf#page=68",
+      "date": null,
+      "locator": "Chapter 7, Theorem 7.1",
+      "excerpt": "Cesàro averages of a unitary shift converge in Hilbert norm to the projection on its invariant subspace.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-1d61c1414c4a147ab095fc0fe31110c1",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:1d61c1414c4a147ab095fc0fe31110c14195766387e9ea646632eea104b8f139",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"posterior\",\"question\":\"mathematical_possibility\",\"statement\":\"When the transcript likelihood loss is small, every hidden word retains at least half the branching margin.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"posterior\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]},{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"active\",\"question\":\"mathematical_possibility\",\"statement\":\"At least b/4 log3 units of digits remain active after removing two losses from a b/2 information margin.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"active\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]},{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"gain\",\"question\":\"mathematical_possibility\",\"statement\":\"The lower entropy gain exceeds the boundary cost.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"gain\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]},{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"rare\",\"question\":\"mathematical_possibility\",\"statement\":\"A rare alphabet is negligible if its prior cost dominates the normalized trit count.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"rare\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]},{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"multiplicity\",\"question\":\"mathematical_possibility\",\"statement\":\"A prescribed weight lower bound plus an individual upper bound forces an exponential number of inverse words.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"multiplicity\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-9cc89238c131714a3dafe647a4ea330e",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:9cc89238c131714a3dafe647a4ea330ed0a84483e0e1d927faf558a2d168166c",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"sum\",\"question\":\"mathematical_possibility\",\"statement\":\"With b equal to B times the sum of letter square-root masses the scaled low-information cost is at most 32b.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"sum\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]},{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"select\",\"question\":\"mathematical_possibility\",\"statement\":\"Losing one tenth of a positive length interval still leaves a usable conductor.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"select\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    },
+    {
+      "id": "s-7a1d78321ad00c3918dd141a2ac757b2",
+      "kind": "reasoning",
+      "title": "Milfoil solver evaluation",
+      "uri": null,
+      "date": null,
+      "locator": "sha256:7a1d78321ad00c3918dd141a2ac757b29c6159b60774e79e83633f4f6ca56d01",
+      "excerpt": "{\"ok\":true,\"result\":{\"profiles\":{\"empirical_validity\":[],\"logical_possibility\":[],\"mathematical_possibility\":[{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"bound\",\"question\":\"mathematical_possibility\",\"statement\":\"A word inverse to 5 at slope cost at most r binary digits starts below 5 times 2^r.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"bound\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]},{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"ordinary\",\"question\":\"mathematical_possibility\",\"statement\":\"The ordinary duration adds one tick per odd departure.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"ordinary\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]},{\"claim\":{\"assumptions\":[],\"domain\":{},\"id\":\"uniform\",\"question\":\"mathematical_possibility\",\"statement\":\"A complete stage leaves the predicted count exponent after multiplying by the number of retained targets.\",\"units\":{}},\"evidence\":[{\"claim_id\":\"uniform\",\"counterexample\":null,\"details\":{\"assumptions\":\"sat\",\"negated_target\":\"unsat\"},\"kind\":\"constraint\",\"limitations\":[\"Checks only the explicitly bound arithmetic, assumptions, and sorts.\"],\"solver\":\"z3\",\"status\":\"supported\"}]}],\"physical_feasibility\":[],\"practical_feasibility\":[]}},\"version\":\"milfoil/v1\"}",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-1d61c1414c4a147ab095fc0fe31110c1",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under When the transcript likelihood loss is small, every hidden word retains at least half the branching margin., At least b/4 log3 units of digits remain active after removing two losses from a b/2 information margin., The lower entropy gain exceeds the boundary cost., A rare alphabet is negligible if its prior cost dominates the normalized trit count., A prescribed weight lower bound plus an individual upper bound forces an exponential number of inverse words. reported posterior z3=supported, active z3=supported, gain z3=supported, rare z3=supported, multiplicity z3=supported.",
+      "source_ids": [
+        "s-1d61c1414c4a147ab095fc0fe31110c1"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-9cc89238c131714a3dafe647a4ea330e",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under With b equal to B times the sum of letter square-root masses the scaled low-information cost is at most 32b., Losing one tenth of a positive length interval still leaves a usable conductor. reported sum z3=supported, select z3=supported.",
+      "source_ids": [
+        "s-9cc89238c131714a3dafe647a4ea330e"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-7a1d78321ad00c3918dd141a2ac757b2",
+      "kind": "derivation",
+      "summary": "Milfoil solver evaluation under A word inverse to 5 at slope cost at most r binary digits starts below 5 times 2^r., The ordinary duration adds one tick per odd departure., A complete stage leaves the predicted count exponent after multiplying by the number of retained targets. reported bound z3=supported, ordinary z3=supported, uniform z3=supported.",
+      "source_ids": [
+        "s-7a1d78321ad00c3918dd141a2ac757b2"
+      ],
+      "independent": false,
+      "limitations": [
+        "Model-dependent result. No independent observation."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-design",
+      "kind": "simulation",
+      "summary": "The flat prior scores supply 0.60881 and the tilted prior scores worst 0.56405. Rankings describe the test design alone.",
+      "source_ids": [
+        "s-plan"
+      ],
+      "independent": false,
+      "limitations": [
+        "Hypothetical design weights only. No probability of truth or of an orbit event."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-recheck",
+      "kind": "derivation",
+      "summary": "Compared the Lean output and the Milfoil result JSON to the shipped copies, checked the theorem statements and ran the Speed directed enclosures and modulus tests.",
+      "source_ids": [
+        "s-replay"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-1d61c1414c4a147ab095fc0fe31110c1",
+        "c-9cc89238c131714a3dafe647a4ea330e",
+        "c-7a1d78321ad00c3918dd141a2ac757b2"
+      ]
+    },
+    {
+      "id": "e-holes",
+      "kind": "derivation",
+      "summary": "Exhausted compositions, checked both the rational formula and integer inverse steps. Size exceeding 27 alone does not ensure coverage.",
+      "source_ids": [
+        "s-tests",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-history",
+      "kind": "derivation",
+      "summary": "Exact enumeration of 131,220 weighted paths and 14,580 full transcript fibres. This tests the duration kernels, leaving the infinite stationary law to the proof.",
+      "source_ids": [
+        "s-tests",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-selection",
+      "kind": "derivation",
+      "summary": "For each target compared the posterior average of the next normalized density to the extension ratio, then examined support after restriction. Assuming exact conditional independence after this step would fail.",
+      "source_ids": [
+        "s-tests",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-separate",
+      "kind": "derivation",
+      "summary": "For nL gaps the odd intercepts B_i=2^{e_i}B_{i−1}+3^{i−1} peel by binary order down to the first gap, which is recovered from S. At fixed S distinct eligible lists give translated differences ±ΔB/(3Q^n), integral because their only possible denominator is a power of three and the two carries are ternary integral. Absolute size is below 2^S. Exact checks cover 784 and 7,056 ordered pairs in the two finite tests.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden",
+        "s-tests"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-stationary",
+      "kind": "derivation",
+      "summary": "Column errors are corrected around a single cycle generated by a unit difference. Full transcript likelihood is constant on the initial cylinder. Nested finite-letter conditional projections and the exponential information tail give L² convergence. If the limiting group entropy is deficient, mean ergodic averaging gives an invariant event of positive mass with many nonuniform conditional windows. The public-tree likelihood bound gives exponentially small posterior list atoms with high probability. Separation and the martingale difference bound make linearly many trit positions active with high probability, allowing intersection with that event without conditioning the inputs on it. Conditional on the public data and low starting groups, carry and word contributions are independent. Distinct supported first trits generate the block group by translation. Entropy gain is uniformly positive for fixed block size and fixed entropy and nonuniformity margins by compactness. Selecting disjoint windows contradicts equality up to sublinear error of the input and stationary output entropies.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden",
+        "s-mean"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-separate"
+      ]
+    },
+    {
+      "id": "e-typical",
+      "kind": "derivation",
+      "summary": "From zero carry, Feller compactness and stationarity of every Cesàro limit give vanishing occupation away from Haar in probability. Word likelihood ratios are uniformly bounded above at each step and approach one near Haar. Lists determine their public histories. The uniform policy residue is triangular in the public outputs. Averaging the high-probability likelihood bound over that uniform law gives the assertion.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-stationary"
+      ]
+    },
+    {
+      "id": "e-unrestricted",
+      "kind": "derivation",
+      "summary": "Average W_k(Y) conditional on X equals W_N(X)/W_m(r)=exp(−λk+o(m)) uniformly over the chosen diagonal family by the prefix bound. The chance of exceeding exp(√m) times that mean is at most exp(−√m). The remaining support lies in a single near-extreme set of size at most exp(sk+o(m)). Splitting entropy by the event costs at most log 2 plus k log Q times exp(−√m) beyond the support bound. Sampling laws remain unchanged. Given r and total duration S, X and the prefix list are exactly independent.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-uniform",
+      "kind": "derivation",
+      "summary": "The extension law is a mixture of permutations. Thus M_n=max(−log W_n) is subadditive. If its rate λ lies strictly between 0 and −log max(Q/R,1/2), every prefix has vanishing uniform fraction of length-l extensions with loss over λl/2 as l grows. Telescoping over all offsets makes almost every window of each near-extremal target exceptional. For a uniform diagonal extremal family of rate s the prefix has entropy ≤sm+o(m). Given its residue and duration, the translated target tail has entropy ≥sk−o(m) and the prefix-list carry has positive linear entropy within Cm groups by the atom bound. Their exact independence and the cyclic block entropy gain on the exceptional windows contradict the upper bound on H(Y). The forbidden interval is fixed across priors. Log ratios give continuity in ρ and λ≤−logρ near one.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-typical",
+        "c-unrestricted",
+        "c-separate"
+      ]
+    },
+    {
+      "id": "e-count",
+      "kind": "derivation",
+      "summary": "Stirling bounds with first gap fixed at two and with unrestricted first gap give the same log rate for ordinary words. Fix group lengths first, choose correction fraction η small for both duration and count margins, then choose ρ with 2Qρ^η<1. The normalized discarded mass is exponentially small. Each remaining n-group list has mass ≤R^{−(1−η)n}. One initial gap at most six solves 2^e x=4 modulo 9. Bounded padding gives all lengths with strict slack.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-uniform"
+      ]
+    },
+    {
+      "id": "e-sharp",
+      "kind": "derivation",
+      "summary": "For 1<d<1/p* the binomial count of lists of total ≤dn is o(3^n), since dH₂(1/d) increases to log₂3 at 1/p*. A list fixes a single class modulo 3^n. Some units are missed, while the list lower bound supplies the other side. Legality with the terminal condition depends only on the class modulo 3^{n+1}.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-count"
+      ]
+    },
+    {
+      "id": "e-limits",
+      "kind": "derivation",
+      "summary": "The first-gap map with e=1 fixes −1. The real bound on positive ancestors is y≤x·2^D/3^n. The guaranteed speed exceeds the balance threshold, so this estimate alone gives no descent.",
+      "source_ids": [
+        "s-proof",
+        "s-hidden"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-sharp"
+      ]
+    },
+    {
+      "id": "e-times",
+      "kind": "derivation",
+      "summary": "Use ancestors of 5 off the one-cycle and n near (1−η)log₂X/(1/p−log₂3), so odd ancestors lie below X^{1−η/2}. A bounded run of powers of three provides the interval net. The suffix numerator increments by units cover the odd modulus prime to six. The final exponent lift preserves its power there by the order gcd. The prescribed initial binary prefix handles even factors. Bounded collisions are absorbed in exponent slack. Send η down to zero and p up to p*. Directed log enclosures checked by the Speed replay.",
+      "source_ids": [
+        "s-proof",
+        "s-speed",
+        "s-replay"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single written mathematical review and scoped finite replays of the same underlying construction. No external referee or formal proof of the entropy limits. No onset bound, universal forward descent or cycle exclusion."
+      ],
+      "premise_claim_ids": [
+        "c-count"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-1d61c1414c4a147ab095fc0fe31110c1",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under When the transcript likelihood loss is small, every hidden word retains at least half the branching margin., At least b/4 log3 units of digits remain active after removing two losses from a b/2 information margin., The lower entropy gain exceeds the boundary cost., A rare alphabet is negligible if its prior cost dominates the normalized trit count., A prescribed weight lower bound plus an individual upper bound forces an exponential number of inverse words. reported posterior z3=supported, active z3=supported, gain z3=supported, rare z3=supported, multiplicity z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-1d61c1414c4a147ab095fc0fe31110c1"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "When the transcript likelihood loss is small, every hidden word retains at least half the branching margin.",
+              "At least b/4 log3 units of digits remain active after removing two losses from a b/2 information margin.",
+              "The lower entropy gain exceeds the boundary cost.",
+              "A rare alphabet is negligible if its prior cost dominates the normalized trit count.",
+              "A prescribed weight lower bound plus an individual upper bound forces an exponential number of inverse words."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "posterior z3=supported, active z3=supported, gain z3=supported, rare z3=supported, multiplicity z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-1d61c1414c4a147ab095fc0fe31110c1"
+          ],
+          "source_ids": [
+            "s-1d61c1414c4a147ab095fc0fe31110c1"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "posterior = When the transcript likelihood loss is small, every hidden word retains at least half the branching margin.",
+              "active = At least b/4 log3 units of digits remain active after removing two losses from a b/2 information margin.",
+              "gain = The lower entropy gain exceeds the boundary cost.",
+              "rare = A rare alphabet is negligible if its prior cost dominates the normalized trit count.",
+              "multiplicity = A prescribed weight lower bound plus an individual upper bound forces an exponential number of inverse words."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-9cc89238c131714a3dafe647a4ea330e",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under With b equal to B times the sum of letter square-root masses the scaled low-information cost is at most 32b., Losing one tenth of a positive length interval still leaves a usable conductor. reported sum z3=supported, select z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-9cc89238c131714a3dafe647a4ea330e"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "With b equal to B times the sum of letter square-root masses the scaled low-information cost is at most 32b.",
+              "Losing one tenth of a positive length interval still leaves a usable conductor."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "sum z3=supported, select z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-9cc89238c131714a3dafe647a4ea330e"
+          ],
+          "source_ids": [
+            "s-9cc89238c131714a3dafe647a4ea330e"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "sum = With b equal to B times the sum of letter square-root masses the scaled low-information cost is at most 32b.",
+              "select = Losing one tenth of a positive length interval still leaves a usable conductor."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-7a1d78321ad00c3918dd141a2ac757b2",
+      "class": "derived_inference",
+      "statement": "Milfoil solver evaluation under A word inverse to 5 at slope cost at most r binary digits starts below 5 times 2^r., The ordinary duration adds one tick per odd departure., A complete stage leaves the predicted count exponent after multiplying by the number of retained targets. reported bound z3=supported, ordinary z3=supported, uniform z3=supported.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-7a1d78321ad00c3918dd141a2ac757b2"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "A word inverse to 5 at slope cost at most r binary digits starts below 5 times 2^r.",
+              "The ordinary duration adds one tick per odd departure.",
+              "A complete stage leaves the predicted count exponent after multiplying by the number of retained targets."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Milfoil solver evaluation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "bound z3=supported, ordinary z3=supported, uniform z3=supported"
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-7a1d78321ad00c3918dd141a2ac757b2"
+          ],
+          "source_ids": [
+            "s-7a1d78321ad00c3918dd141a2ac757b2"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Milfoil solver evaluation",
+            "inputs": [
+              "bound = A word inverse to 5 at slope cost at most r binary digits starts below 5 times 2^r.",
+              "ordinary = The ordinary duration adds one tick per odd departure.",
+              "uniform = A complete stage leaves the predicted count exponent after multiplying by the number of retained targets."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-design",
+      "statement": "For the two hypothetical Milfoil priors in this inverse-speed review the leading test by bits per unit cost changed from ordinary word supply to the worst-cylinder argument. All four checks were performed.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-design"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Audit order sensitivity"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Audit order sensitivity"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the two hypothetical Milfoil priors in this inverse-speed review the leading test by bits per unit cost changed from ordinary word supply to the worst-cylinder argument. All four checks were performed."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-design"
+          ],
+          "source_ids": [
+            "s-plan"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Audit order sensitivity",
+            "inputs": [
+              "Audit order sensitivity"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-recheck",
+      "statement": "The pinned Hidden replay reproduced three elementary Lean results on binary numerator injectivity and composition, with 3,432 declarations including imports checked by Nanoda. Scalar replays matched for Hidden, the auxiliary posterior script and Speed. The finite code contains no machine proof of the stationary and worst-cylinder limits.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-recheck"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Reproduction of supporting checks"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Reproduction of supporting checks"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The pinned Hidden replay reproduced three elementary Lean results on binary numerator injectivity and composition, with 3,432 declarations including imports checked by Nanoda. Scalar replays matched for Hidden, the auxiliary posterior script and Speed. The finite code contains no machine proof of the stationary and worst-cylinder limits."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-recheck"
+          ],
+          "source_ids": [
+            "s-replay"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Reproduction of supporting checks",
+            "inputs": [
+              "Reproduction of supporting checks"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-holes",
+      "statement": "In Hidden §1 at L=3 and duration 13 the 30 positive three-gap lists with even first gap miss exactly classes 1, 4, 6, 20 and 26 modulo 27 in the coordinate z=(x−1)/3 with both boundary states congruent to 1 modulo 3. The duration-111 correction family covers each class twice.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-holes"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "An ordinary alphabet misses target classes"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "An ordinary alphabet misses target classes"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In Hidden §1 at L=3 and duration 13 the 30 positive three-gap lists with even first gap miss exactly classes 1, 4, 6, 20 and 26 modulo 27 in the coordinate z=(x−1)/3 with both boundary states congruent to 1 modulo 3. The duration-111 correction family covers each class twice."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-holes"
+          ],
+          "source_ids": [
+            "s-tests",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "An ordinary alphabet misses target classes",
+            "inputs": [
+              "An ordinary alphabet misses target classes"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-history",
+      "statement": "At L=2 with prescribed durations 21 then 38, the nonuniform correlated three-group carry test in the attached code has exactly uniform public outputs and conditional independence of the upper carry contribution and the word contribution in all 6,561 nonempty conditioning tables.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-history"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Correlated carry control"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Correlated carry control"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At L=2 with prescribed durations 21 then 38, the nonuniform correlated three-group carry test in the attached code has exactly uniform public outputs and conditional independence of the upper carry contribution and the word contribution in all 6,561 nonempty conditioning tables."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-history"
+          ],
+          "source_ids": [
+            "s-tests",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Correlated carry control",
+            "inputs": [
+              "Correlated carry control"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-selection",
+      "statement": "For the L=3, duration 13 or 111 test with correction probability 1/10, the twice-mean restriction of Hidden §4 removes choices at 115 of 729 two-group targets. For 21 fixed prefix-residue and duration pairs the retained prefix support changes with the target.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-selection"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Dependence after selection"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Dependence after selection"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the L=3, duration 13 or 111 test with correction probability 1/10, the twice-mean restriction of Hidden §4 removes choices at 115 of 729 two-group targets. For 21 fixed prefix-residue and duration pairs the retained prefix support changes with the target."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-selection"
+          ],
+          "source_ids": [
+            "s-tests",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Dependence after selection",
+            "inputs": [
+              "Dependence after selection"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-separate",
+      "statement": "For n groups from Hidden §1 at fixed total S and a common coded residue modulo Q^n where Q=3^L, the translated carry distinguishes the list in its first Cn groups for any fixed integer C with Q^C>2^M′, M′ the larger duration. The individual durations need not be known.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-separate"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Injectivity with only total duration known"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Injectivity with only total duration known"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For n groups from Hidden §1 at fixed total S and a common coded residue modulo Q^n where Q=3^L, the translated carry distinguishes the list in its first Cn groups for any fixed integer C with Q^C>2^M′, M′ the larger duration. The individual durations need not be known."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-separate"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden",
+            "s-tests"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Injectivity with only total duration known",
+            "inputs": [
+              "Injectivity with only total duration known"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-stationary",
+      "statement": "For the finite alphabets and continuous cutoff of Hidden §§1–2, the review finds that any stationary public posterior law is concentrated on Haar measure, even for a nonergodic lift.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-stationary"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Stationary carry argument"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Stationary carry argument"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For the finite alphabets and continuous cutoff of Hidden §§1–2, the review finds that any stationary public posterior law is concentrated on Haar measure, even for a nonergodic lift."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-stationary"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden",
+            "s-mean"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Stationary carry argument",
+            "inputs": [
+              "Stationary carry argument"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-typical",
+      "statement": "For Hidden’s independent two-duration group law with any fixed correction probability 0<ρ<1, the normalized residue density W_n=Q^n Pr(G=z mod Q^n) is at least exp(−o(n)) on uniform fraction 1−o(1) of residues.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typical"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Typical cylinder density"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Typical cylinder density"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For Hidden’s independent two-duration group law with any fixed correction probability 0<ρ<1, the normalized residue density W_n=Q^n Pr(G=z mod Q^n) is at least exp(−o(n)) on uniform fraction 1−o(1) of residues."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-typical"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Typical cylinder density",
+            "inputs": [
+              "Typical cylinder density"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-unrestricted",
+      "statement": "In the worst-cylinder contradiction of Hidden §4, with N groups, m=floor(N/(C+2)) and k=N−m, one can retain the original independent prefix draw conditional only on the m-group residue. If s is the limiting upper near-extreme counting rate, H(Y)≤sk+o(m) still holds for the k-group residual target.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-unrestricted"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Avoid changing the conditional sample"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Avoid changing the conditional sample"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "In the worst-cylinder contradiction of Hidden §4, with N groups, m=floor(N/(C+2)) and k=N−m, one can retain the original independent prefix draw conditional only on the m-group residue. If s is the limiting upper near-extreme counting rate, H(Y)≤sk+o(m) still holds for the k-group residual target."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-unrestricted"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Avoid changing the conditional sample",
+            "inputs": [
+              "Avoid changing the conditional sample"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-uniform",
+      "statement": "For each fixed admissible pair of alphabets in Hidden §§1–2 and fixed 0<ρ<1 the review obtains inf_z W_n(z)=exp(−o(n)) for the normalized independent group density, uniformly over residues modulo Q^n.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-uniform"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Worst-cylinder argument"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Worst-cylinder argument"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For each fixed admissible pair of alphabets in Hidden §§1–2 and fixed 0<ρ<1 the review obtains inf_z W_n(z)=exp(−o(n)) for the normalized independent group density, uniformly over residues modulo Q^n."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-uniform"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Worst-cylinder argument",
+            "inputs": [
+              "Worst-cylinder argument"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-count",
+      "statement": "The audit upholds Hidden (1). For each fixed 0<p<p* with H₂(p*)=p*log₂3 and p*>1/2, and each ε>0, all sufficiently large n admit at least 2^{n(H₂(p)/p−log₂3−ε)} legal inverse lists with |D−n/p|<εn from every ternary unit. H₂ is entropy in bits.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Audit of the uniform multiplicity theorem"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Audit of the uniform multiplicity theorem"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The audit upholds Hidden (1). For each fixed 0<p<p* with H₂(p*)=p*log₂3 and p*>1/2, and each ε>0, all sufficiently large n admit at least 2^{n(H₂(p)/p−log₂3−ε)} legal inverse lists with |D−n/p|<εn from every ternary unit. H₂ is entropy in bits."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-count"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Audit of the uniform multiplicity theorem",
+            "inputs": [
+              "Audit of the uniform multiplicity theorem"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-sharp",
+      "statement": "The audit upholds Hidden (2). The supremum over ternary units of the least legal inverse gap sum per step at depth n tends to 1/p*=1.64179412077248… with H₂(p*)=p*log₂3 and p*>1/2. Restricting to positive odd integer units preserves the supremum at each depth.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sharp"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Audit of sharpness and quantifiers"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Audit of sharpness and quantifiers"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The audit upholds Hidden (2). The supremum over ternary units of the least legal inverse gap sum per step at depth n tends to 1/p*=1.64179412077248… with H₂(p*)=p*log₂3 and p*>1/2. Restricting to positive odd integer units preserves the supremum at each depth."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-sharp"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Audit of sharpness and quantifiers",
+            "inputs": [
+              "Audit of sharpness and quantifiers"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-limits",
+      "statement": "The worst-root constant gives no identity for every fixed ternary unit. At x=−1 the minimum duration per step is one at every depth. The worst-case excess 1/p*−log₂3≈0.05683162 over the real balance threshold permits exponential growth of the inverse construction.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-limits"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Limits of the speed conclusion"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Limits of the speed conclusion"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The worst-root constant gives no identity for every fixed ternary unit. At x=−1 the minimum duration per step is one at every depth. The worst-case excess 1/p*−log₂3≈0.05683162 over the real balance threshold permits exponential growth of the inverse construction."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-limits"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-hidden"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Limits of the speed conclusion",
+            "inputs": [
+              "Limits of the speed conclusion"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-times",
+      "statement": "The audit supports the Speed §§1–3 lower limits for the maximum finite first hitting time of 1 in every fixed progression and interval [X,(1+δ)X) with fixed δ>0. Per ln X the lower bounds are 41.67764765565 on the shortcut clock and 67.06307639384 on the ordinary clock.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-times"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Audit of Hidden (1)–(2) for the inverse odd Collatz map I_e(x)=(2^e x−1)/3 with positive integer gaps and all states units of the ternary integers. D denotes total gap sum. The related Speed comparison covers §§1–3 only.",
+              "Audit of downstream clock bounds"
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Audit of downstream clock bounds"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The audit supports the Speed §§1–3 lower limits for the maximum finite first hitting time of 1 in every fixed progression and interval [X,(1+δ)X) with fixed δ>0. Per ln X the lower bounds are 41.67764765565 on the shortcut clock and 67.06307639384 on the ordinary clock."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-times"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-speed",
+            "s-replay"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Audit of downstream clock bounds",
+            "inputs": [
+              "Audit of downstream clock bounds"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "r-0",
+      "from": "c-recheck",
+      "to": "c-1d61c1414c4a147ab095fc0fe31110c1",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies one scalar replay included in this comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-recheck"
+      ]
+    },
+    {
+      "id": "r-1",
+      "from": "c-recheck",
+      "to": "c-9cc89238c131714a3dafe647a4ea330e",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies one scalar replay included in this comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-recheck"
+      ]
+    },
+    {
+      "id": "r-2",
+      "from": "c-recheck",
+      "to": "c-7a1d78321ad00c3918dd141a2ac757b2",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies one scalar replay included in this comparison.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-recheck"
+      ]
+    },
+    {
+      "id": "r-3",
+      "from": "c-recheck",
+      "to": "C-fed266ac7f5958b4873ef4eaf2099498",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Scope of checks for the reported list bound.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-recheck"
+      ]
+    },
+    {
+      "id": "r-4",
+      "from": "c-recheck",
+      "to": "C-2736b412e86c5439a4450b0642456f7b",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Scope of the supporting congruence checks.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-recheck"
+      ]
+    },
+    {
+      "id": "r-5",
+      "from": "c-holes",
+      "to": "C-fed266ac7f5958b4873ef4eaf2099498",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Control for the ordinary alphabet used in this reported estimate.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-holes"
+      ]
+    },
+    {
+      "id": "r-6",
+      "from": "c-history",
+      "to": "C-fed266ac7f5958b4873ef4eaf2099498",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Finite control for the carry argument.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-history"
+      ]
+    },
+    {
+      "id": "r-7",
+      "from": "c-selection",
+      "to": "C-fed266ac7f5958b4873ef4eaf2099498",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Checks the selection used in the original proof of the attributed claim.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-selection"
+      ]
+    },
+    {
+      "id": "r-8",
+      "from": "c-separate",
+      "to": "C-fed266ac7f5958b4873ef4eaf2099498",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The two entropy applications use this same separation.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-separate"
+      ]
+    },
+    {
+      "id": "r-9",
+      "from": "c-stationary",
+      "to": "c-separate",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Transfers the sampled list information to a finite number of carry digits.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-stationary"
+      ]
+    },
+    {
+      "id": "r-10",
+      "from": "c-stationary",
+      "to": "c-history",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Finite kernel check only.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-stationary"
+      ]
+    },
+    {
+      "id": "r-11",
+      "from": "c-typical",
+      "to": "c-stationary",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies every averaged limit.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-typical"
+      ]
+    },
+    {
+      "id": "r-12",
+      "from": "c-unrestricted",
+      "to": "c-selection",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The smaller finite screen demonstrates why avoiding selection is useful.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-unrestricted"
+      ]
+    },
+    {
+      "id": "r-13",
+      "from": "c-uniform",
+      "to": "c-typical",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Makes exceptional extension sets uniformly small.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-uniform"
+      ]
+    },
+    {
+      "id": "r-14",
+      "from": "c-uniform",
+      "to": "c-unrestricted",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Upper entropy bound with exact conditional independence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-uniform"
+      ]
+    },
+    {
+      "id": "r-15",
+      "from": "c-uniform",
+      "to": "c-separate",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Distinguishes lists at fixed total duration.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-uniform"
+      ]
+    },
+    {
+      "id": "r-16",
+      "from": "c-count",
+      "to": "c-uniform",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Uniform density bound is needed before discarding the correction tail.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ]
+    },
+    {
+      "id": "r-17",
+      "from": "c-count",
+      "to": "C-fed266ac7f5958b4873ef4eaf2099498",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Audits the earlier report without changing its original evidence grade.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ]
+    },
+    {
+      "id": "r-18",
+      "from": "c-count",
+      "to": "c-holes",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Finite obstruction to a counting-only argument.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ]
+    },
+    {
+      "id": "r-19",
+      "from": "c-count",
+      "to": "c-recheck",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Bounds the scope of replay evidence.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-count"
+      ]
+    },
+    {
+      "id": "r-20",
+      "from": "c-sharp",
+      "to": "c-count",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Provides the all-root upper guarantee on minimum duration.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sharp"
+      ]
+    },
+    {
+      "id": "r-21",
+      "from": "c-sharp",
+      "to": "C-91a5efc02c1859e68e97012786d3441e",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Original attributed worst-case claim under review.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-sharp"
+      ]
+    },
+    {
+      "id": "r-22",
+      "from": "c-limits",
+      "to": "c-sharp",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies the constant being interpreted.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-limits"
+      ]
+    },
+    {
+      "id": "r-23",
+      "from": "c-times",
+      "to": "c-count",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Supplies sufficiently many ancestors with prescribed duration.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-times"
+      ]
+    },
+    {
+      "id": "r-24",
+      "from": "c-times",
+      "to": "C-f0fbe85f7dfa5bfda5d722821e501ad7",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Reported time bounds reviewed here.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-times"
+      ]
+    },
+    {
+      "id": "r-25",
+      "from": "c-times",
+      "to": "C-2736b412e86c5439a4450b0642456f7b",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The fixed-progression construction is needed for these bounds.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-times"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "Can an independent referee or formal development validate the pathwise entropy gain and uniform upgrade for the sharp inverse-speed theorem?",
+      "claim_ids": [
+        "c-uniform",
+        "c-count",
+        "c-sharp"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The paper argument survived reconstruction. The extremal entropy comparison can keep the entire conditional sample, with an exponentially small in square root exceptional probability. The counted paths still permit growth in the inverse direction.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can an independent referee or formal development validate the pathwise entropy gain and uniform upgrade for the sharp inverse-speed theorem?"
+    ]
+  },
+  "method_metadata": {
+    "base": "95e9dbe398bed04acbe9f9582c71434fe9615741",
+    "materials": {
+      "Hidden.md": {
+        "sha256": "3f03d7f88fa9d51ba3c163ae7011185c14eade4d3c42c5bfefb5c0e1284f9ade",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      },
+      "Speed.md": {
+        "sha256": "12e646f17e40855df6ea94dfb4b8c0dc8d81517e590b834482fbbc40c52bdbf4",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      },
+      "Sampling.md": {
+        "sha256": "f27deec5b8f1026494a2d1a8c5b87987059802422989e32aac01ae5584b81e82",
+        "run": "RUN-6669a76e1a0ee1c0436e2c56d36d9c5a"
+      },
+      "Growth.md": {
+        "sha256": "2ac882eb5021088a18d9b67311137ed2cc8bf5840d752cf0d472e0f79d5c70ba",
+        "run": "RUN-6669a76e1a0ee1c0436e2c56d36d9c5a"
+      },
+      "Hidden-replay.zip": {
+        "sha256": "61af1fd787e4e56fa9e0e7ab5b7fb5ee75180c77c8896df4b90e64965454b3d5",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      },
+      "Speed-replay.zip": {
+        "sha256": "2742c31cdbf87a09e17ced53fc75e611bda0d6732c04fe09247b074a2139a15d",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      }
+    },
+    "design": "Solo audit at 95e9dbe398bed04acbe9f9582c71434fe9615741. Fixed map, positive gaps, sign +1, all ternary units. Alternatives classify the first failing link, or survival of review. Test supply against integer affine reversal, coding and ordinary-only holes. Test history with nonuniform carry and condition on complete public transcripts. Test worst by deleting the selection step and checking level-set and entropy inequalities from scratch, with an explicit finite failure control for selection. Replay pinned finite identities separately. A conflicting identity or open implication blocks reliance on the affected conclusion. Check all regardless of order. Budget for finite runs 4 minutes each, 1 GiB per script. Hypothetical information priors only.\n",
+    "audit_sha256": "1058eff17c32d312160ce27375bd6d341f2a08be4c28a92fda64d49709943e01",
+    "finite_check": "\"\"\"Finite attacks for the inverse-speed audit. Python 3, no dependencies.\"\"\"\nfrom fractions import Fraction as F\nfrom collections import Counter, defaultdict\nfrom itertools import combinations, product\nfrom math import gcd\nfrom decimal import Decimal as Z, getcontext\ngetcontext().prec=72\ndef G(w):\n    s=0; f=F()\n    for i,e in enumerate(w):\n        s+=e\n        f+=F(3**i,2**s)\n    return (f+F(3**len(w),2**s)-1)/3\ndef mod(g,q):return g.numerator*pow(g.denominator,-1,q)%q\ndef ordinary(l,m):\n    for c in combinations(range(1,m),l-1):\n        if c[0]%2==0:\n            yield tuple(y-x for x,y in zip((0,)+c,c+(m,)))\ndef groups(l,m):\n    q=3**l\n    return list(ordinary(l,m)), [(2*j,4*q+2-2*j)+(1,)*(l-2) for j in range(1,2*q+1)]\ndef reverse(x,w):\n    for e in w:\n        x,r=divmod(x*2**e-1,3)\n        if r or x%3==0:return False\n    return x%3==1\ndef check(l,m):\n    q=3**l\n    wo,wc=groups(l,m); g={w:G(w) for w in wo+wc}\n    holes=sorted(set(range(q))-{mod(g[w],q) for w in wo})\n    assert Counter(mod(g[w],q) for w in wc)==dict.fromkeys(range(q),2)\n    for w in g:\n        assert [r for r in range(q) if reverse(1+3*r,w)]==[mod(g[w],q)]\n    seen=set()\n    for w,v in product(g,repeat=2):\n        s=sum(w+v);u=g[w]+F(q,2**sum(w))*g[v]\n        assert u==G(w+v)\n        r=mod(u,q*q)\n        assert reverse(1+3*r,w+v)\n        A=(r-u)*2**s/q**2\n        assert A.denominator==1 and (s,r,A) not in seen\n        seen.add((s,r,A))\n    print('ordinary / correction / holes / checked ordered pairs',l,m,len(wo),len(wc),holes,len(seen))\n    return wo,wc,g\ndef history():\n    wo,wc,g=check(2,21);q=9;r0=F(1,q)\n    p=[r0]*q;p[0]+=F(1,10000);p[1]-=F(1,10000)\n    w,v=wo[:2];a=mod(g[w],q);d=mod(g[v]-g[w],q)\n    assert gcd(d,q)==1\n    joint={(i,k):p[i]/len(wo) for i in range(q) for k in wo}\n    err=[r0-sum(p[(u-mod(g[k],q))%q] for k in wo)/len(wo) for u in range(q)]\n    t=[F()]*q\n    for j in range(1,q):\n        i=d*j%q;t[i]=t[(i-d)%q]+err[(i+a)%q]\n    for i in range(q):\n        joint[i,w]+=t[i];joint[i,v]-=t[i]\n        assert sum(joint[i,k] for k in wo)==p[i]\n    assert any(t) and all(0<pr/p[i]<r0 for (i,k),pr in joint.items())\n    # Correlate all three groups. Force an ordinary and then a correction duration.\n    # This tests the conditional kernels at those durations, without a cutoff assumption.\n    def nextlaw(i,j):return F(1+(j==i%q),q+1)\n    pub=Counter(); full=defaultdict(Counter);split=defaultdict(Counter)\n    for x in range(q**3):\n        i=x%q;r=x%(q*q);h=x//(q*q)\n        for k in wo:\n            mass=joint[i,k]*nextlaw(i,x//q%q)*nextlaw(r,h)/len(wc)\n            u=mod(x+g[k],q);z=(x+g[k]-u)*2**21/q\n            for b in wc:\n                v=mod(z+g[b],q);out=(z+g[b]-v)*2**38/q\n                A=out-(2**59)*h\n                assert A.denominator==1\n                pub[u,v]+=mass\n                full[u,v,k,b][x]+=mass\n                split[r,u,v][h,A]+=mass\n    assert len(pub)==q*q and set(pub.values())=={r0*r0}\n    for row in full.values():\n        tot=sum(row.values());assert len(row)==q and len({x%(q*q) for x in row})==1\n        assert all(mass==tot*nextlaw(x%(q*q),x//(q*q)) for x,mass in row.items())\n    for row in split.values():\n        tot=sum(row.values());left=Counter();right=Counter()\n        for (h,A),mass in row.items():left[h]+=mass;right[A]+=mass\n        assert all(mass*tot==left[h]*right[A] for (h,A),mass in row.items())\n    print('history public, full, conditional independence tables, weighted paths',len(pub),len(full),len(split),sum(map(len,full.values())))\ndef extreme():\n    wo,wc,g=check(3,13);q=27\n    prior={w:(F(9,10*len(wo)) if w in wo else F(1,10*len(wc))) for w in g}\n    density=Counter();pairs=Counter()\n    for w in g:\n        density[mod(g[w],q)]+=q*prior[w]\n        for v in g:\n            pairs[mod(g[w]+F(q,2**sum(w))*g[v],q*q)]+=q*q*prior[w]*prior[v]\n    assert len(pairs)==q*q and min(pairs.values())>=F(1,100)\n    excluded=0;changing=0\n    for r in range(q):\n        sample={w:q*prior[w]/density[r] for w in g if mod(g[w],q)==r}\n        assert sum(sample.values())==1\n        selected=defaultdict(set)\n        for x in range(r,q*q,q):\n            values={w:density[mod((x-g[w])*2**sum(w)/q,q)] for w in sample}\n            mean=sum(sample[w]*values[w] for w in sample)\n            assert mean==pairs[x]/density[r]\n            kept=[w for w in sample if values[w]<=2*mean]\n            assert sum(sample[w] for w in kept)>=F(1,2)\n            excluded+=int(len(kept)<len(sample))\n            for s in {sum(w) for w in kept}: selected[s].add(tuple(w for w in kept if sum(w)==s))\n        changing+=sum(len(opts)>1 for opts in selected.values())\n    assert changing\n    print('conditional extension identities, discarded somewhere, changing retained support at fixed r,S',len(pairs),excluded,changing)\ndef clocks():\n    for x in range(1,3**6):\n        if x%3:\n            assert sum((x*2**e)%9==4 for e in range(1,7))==1\n    def fun(p):return -p*p.ln()-(1-p)*(1-p).ln()-p*Z(3).ln()\n    a=Z('0.609089767923818');b=a+Z('1e-15')\n    assert fun(a)>0>fun(b)\n    for _ in range(120):\n        x=(a+b)/2\n        if fun(x)>0:a=x\n        else:b=x\n    print('p, reciprocal, shortcut, ordinary (decimal check)')\n    for y in [a,1/a,1/(Z(2).ln()-a*Z(3).ln()),(1+a)/(Z(2).ln()-a*Z(3).ln())]:print(f'{y:.20f}')\nhistory();extreme();clocks()\n",
+    "results": "ordinary / correction / holes / checked ordered pairs 2 21 10 18 [] 784\nhistory public, full, conditional independence tables, weighted paths 81 14580 6561 131220\nordinary / correction / holes / checked ordered pairs 3 13 30 54 [1, 4, 6, 20, 26] 7056\nconditional extension identities, discarded somewhere, changing retained support at fixed r,S 729 115 21\np, reciprocal, shortcut, ordinary (decimal check)\n0.60908976792381867652\n1.64179412077248036944\n41.67764765565440278107\n67.06307639384762850112\n",
+    "planning": {
+      "flat": {
+        "in": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "algebra": 0.25,
+            "posterior": 0.25,
+            "uniform": 0.25,
+            "survives": 0.25
+          },
+          "cost_unit": "audit block",
+          "tests": {
+            "supply": {
+              "cost": 1.0,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "posterior": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "uniform": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "history": {
+              "cost": 1.2,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "posterior": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "uniform": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "worst": {
+              "cost": 1.3,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "posterior": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "uniform": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "replay": {
+              "cost": 1.4,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.45,
+                  "clean": 0.55
+                },
+                "posterior": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "uniform": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            }
+          }
+        },
+        "out": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "algebra": 0.25,
+              "posterior": 0.25,
+              "uniform": 0.25,
+              "survives": 0.25
+            },
+            "posterior": {
+              "algebra": 0.25,
+              "posterior": 0.25,
+              "uniform": 0.25,
+              "survives": 0.25
+            },
+            "conflict": null,
+            "entropy_bits": 2.0,
+            "cost_unit": "audit block",
+            "history": [],
+            "ranking": [
+              {
+                "test": "supply",
+                "cost": 1.0,
+                "forecast": {
+                  "flag": 0.25375,
+                  "clean": 0.74625
+                },
+                "expected_bits": 0.6088108831340039,
+                "bits_per_cost": 0.6088108831340039
+              },
+              {
+                "test": "history",
+                "cost": 1.2,
+                "forecast": {
+                  "flag": 0.25375,
+                  "clean": 0.74625
+                },
+                "expected_bits": 0.6088108831340039,
+                "bits_per_cost": 0.50734240261167
+              },
+              {
+                "test": "worst",
+                "cost": 1.3,
+                "forecast": {
+                  "flag": 0.25375,
+                  "clean": 0.74625
+                },
+                "expected_bits": 0.6088108831340039,
+                "bits_per_cost": 0.46831606394923375
+              },
+              {
+                "test": "replay",
+                "cost": 1.4,
+                "forecast": {
+                  "flag": 0.13125,
+                  "clean": 0.86875
+                },
+                "expected_bits": 0.1861670640996482,
+                "bits_per_cost": 0.13297647435689158
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      },
+      "tilt": {
+        "in": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "algebra": 0.1,
+            "posterior": 0.2,
+            "uniform": 0.4,
+            "survives": 0.3
+          },
+          "cost_unit": "audit block",
+          "tests": {
+            "supply": {
+              "cost": 1.0,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "posterior": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "uniform": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "history": {
+              "cost": 1.2,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "posterior": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "uniform": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "worst": {
+              "cost": 1.3,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "posterior": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "uniform": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "replay": {
+              "cost": 1.4,
+              "likelihoods": {
+                "algebra": {
+                  "flag": 0.45,
+                  "clean": 0.55
+                },
+                "posterior": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "uniform": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            }
+          }
+        },
+        "out": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "algebra": 0.1,
+              "posterior": 0.2,
+              "uniform": 0.4,
+              "survives": 0.3
+            },
+            "posterior": {
+              "algebra": 0.1,
+              "posterior": 0.2,
+              "uniform": 0.4,
+              "survives": 0.3
+            },
+            "conflict": null,
+            "entropy_bits": 1.8464393446710154,
+            "cost_unit": "audit block",
+            "history": [],
+            "ranking": [
+              {
+                "test": "worst",
+                "cost": 1.3,
+                "forecast": {
+                  "flag": 0.391,
+                  "clean": 0.609
+                },
+                "expected_bits": 0.7332673258501632,
+                "bits_per_cost": 0.5640517891155101
+              },
+              {
+                "test": "history",
+                "cost": 1.2,
+                "forecast": {
+                  "flag": 0.208,
+                  "clean": 0.792
+                },
+                "expected_bits": 0.5372246511574575,
+                "bits_per_cost": 0.4476872092978813
+              },
+              {
+                "test": "supply",
+                "cost": 1.0,
+                "forecast": {
+                  "flag": 0.1165,
+                  "clean": 0.8835
+                },
+                "expected_bits": 0.33467650080605904,
+                "bits_per_cost": 0.33467650080605904
+              },
+              {
+                "test": "replay",
+                "cost": 1.4,
+                "forecast": {
+                  "flag": 0.0675,
+                  "clean": 0.9325
+                },
+                "expected_bits": 0.10545182724489727,
+                "bits_per_cost": 0.07532273374635519
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        }
+      }
+    },
+    "solver_receipts": [
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "posterior",
+              "statement": "When the transcript likelihood loss is small, every hidden word retains at least half the branching margin.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "B": "int",
+                    "T": "int",
+                    "U": "int",
+                    "W": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "W": 1,
+                        "U": -1,
+                        "B": -1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "T": 2,
+                        "U": -2,
+                        "B": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "W": 2,
+                      "T": -2,
+                      "B": -1
+                    },
+                    "op": ">=",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "active",
+              "statement": "At least b/4 log3 units of digits remain active after removing two losses from a b/2 information margin.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "A": "int",
+                    "D": "int",
+                    "I": "int",
+                    "S": "int",
+                    "b": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "I": 2,
+                        "b": -1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "A": 1,
+                        "I": -1,
+                        "S": 1,
+                        "D": 1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "S": 8,
+                        "b": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "D": 8,
+                        "b": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "A": 4,
+                      "b": -1
+                    },
+                    "op": ">=",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "gain",
+              "statement": "The lower entropy gain exceeds the boundary cost.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "A": "int",
+                    "x": "int",
+                    "z": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "A": 1,
+                        "x": 1,
+                        "z": -1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "x": 2,
+                        "z": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "z": 1
+                      },
+                      "op": ">=",
+                      "rhs": 1
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "A": 1
+                    },
+                    "op": ">",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "rare",
+              "statement": "A rare alphabet is negligible if its prior cost dominates the normalized trit count.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "A": "int",
+                    "C": "int",
+                    "d": "int",
+                    "h": "int",
+                    "u": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "A": 1,
+                        "d": -1,
+                        "h": -1,
+                        "C": 1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "C": 1,
+                        "d": -1,
+                        "h": -1,
+                        "u": -1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "u": 1
+                      },
+                      "op": ">=",
+                      "rhs": 1
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "A": 1
+                    },
+                    "op": "<",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "multiplicity",
+              "statement": "A prescribed weight lower bound plus an individual upper bound forces an exponential number of inverse words.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "N": "int",
+                    "e": "int",
+                    "f": "int",
+                    "r": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "f": 1,
+                        "N": -1,
+                        "e": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "f": 1,
+                        "r": 1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "N": 1,
+                      "e": 1,
+                      "r": 1
+                    },
+                    "op": ">=",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "posterior",
+                    "statement": "When the transcript likelihood loss is small, every hidden word retains at least half the branching margin.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "posterior",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                },
+                {
+                  "claim": {
+                    "id": "active",
+                    "statement": "At least b/4 log3 units of digits remain active after removing two losses from a b/2 information margin.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "active",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                },
+                {
+                  "claim": {
+                    "id": "gain",
+                    "statement": "The lower entropy gain exceeds the boundary cost.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "gain",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                },
+                {
+                  "claim": {
+                    "id": "rare",
+                    "statement": "A rare alphabet is negligible if its prior cost dominates the normalized trit count.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "rare",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                },
+                {
+                  "claim": {
+                    "id": "multiplicity",
+                    "statement": "A prescribed weight lower bound plus an individual upper bound forces an exponential number of inverse words.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "multiplicity",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:1d61c1414c4a147ab095fc0fe31110c14195766387e9ea646632eea104b8f139",
+        "purpose": "Recheck the finite scalar inequalities in hiddenm separately from the written proof."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "sum",
+              "statement": "With b equal to B times the sum of letter square-root masses the scaled low-information cost is at most 32b.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "b": "int",
+                    "q": "int",
+                    "r": "int",
+                    "v": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "r": 1,
+                        "b": -8
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "v": 1,
+                        "r": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "q": 1,
+                        "v": -4
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "b": 1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "q": 1,
+                      "b": -32
+                    },
+                    "op": "<=",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "select",
+              "statement": "Losing one tenth of a positive length interval still leaves a usable conductor.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "d": "int",
+                    "g": "int",
+                    "n": "int",
+                    "u": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "d": 1,
+                        "u": 1,
+                        "n": -1
+                      },
+                      "op": "==",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "u": 10,
+                        "n": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "g": 1,
+                        "u": 1,
+                        "n": -1
+                      },
+                      "op": "==",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "n": 1
+                      },
+                      "op": ">=",
+                      "rhs": 1
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "g": 1
+                    },
+                    "op": ">=",
+                    "rhs": 1
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "sum",
+                    "statement": "With b equal to B times the sum of letter square-root masses the scaled low-information cost is at most 32b.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "sum",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                },
+                {
+                  "claim": {
+                    "id": "select",
+                    "statement": "Losing one tenth of a positive length interval still leaves a usable conductor.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "select",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:9cc89238c131714a3dafe647a4ea330ed0a84483e0e1d927faf558a2d168166c",
+        "purpose": "Recheck the finite scalar inequalities in posteriorm separately from the written proof."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "evaluate",
+          "claims": [
+            {
+              "id": "bound",
+              "statement": "A word inverse to 5 at slope cost at most r binary digits starts below 5 times 2^r.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "k": "int",
+                    "r": "int",
+                    "s": "int",
+                    "w": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "w": 1,
+                        "k": -1,
+                        "s": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "s": 1,
+                        "r": -1
+                      },
+                      "op": "<=",
+                      "rhs": 0
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "w": 1,
+                      "k": -1,
+                      "r": -1
+                    },
+                    "op": "<=",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ordinary",
+              "statement": "The ordinary duration adds one tick per odd departure.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "d": "int",
+                    "j": "int",
+                    "k": "int",
+                    "n": "int",
+                    "t": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "d": 1,
+                        "k": -1,
+                        "j": -1
+                      },
+                      "op": "==",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "k": 1,
+                        "t": -1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "j": 1,
+                        "n": -1
+                      },
+                      "op": ">=",
+                      "rhs": 0
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "d": 1,
+                      "t": -1,
+                      "n": -1
+                    },
+                    "op": ">=",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "uniform",
+              "statement": "A complete stage leaves the predicted count exponent after multiplying by the number of retained targets.",
+              "parameters": {
+                "z3": {
+                  "variables": {
+                    "a": "int",
+                    "h": "int",
+                    "s": "int",
+                    "u": "int"
+                  },
+                  "assumptions": [
+                    {
+                      "coefficients": {
+                        "u": 1,
+                        "h": -1,
+                        "a": 1
+                      },
+                      "op": "==",
+                      "rhs": 0
+                    },
+                    {
+                      "coefficients": {
+                        "s": 1,
+                        "u": -1,
+                        "a": -1
+                      },
+                      "op": "==",
+                      "rhs": 0
+                    }
+                  ],
+                  "target": {
+                    "coefficients": {
+                      "s": 1,
+                      "h": -1
+                    },
+                    "op": "==",
+                    "rhs": 0
+                  }
+                }
+              },
+              "stages": [
+                {
+                  "solvers": [
+                    "z3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "profiles": {
+              "logical_possibility": [],
+              "mathematical_possibility": [
+                {
+                  "claim": {
+                    "id": "bound",
+                    "statement": "A word inverse to 5 at slope cost at most r binary digits starts below 5 times 2^r.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "bound",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                },
+                {
+                  "claim": {
+                    "id": "ordinary",
+                    "statement": "The ordinary duration adds one tick per odd departure.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "ordinary",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                },
+                {
+                  "claim": {
+                    "id": "uniform",
+                    "statement": "A complete stage leaves the predicted count exponent after multiplying by the number of retained targets.",
+                    "assumptions": [],
+                    "domain": {},
+                    "units": {},
+                    "question": "mathematical_possibility"
+                  },
+                  "evidence": [
+                    {
+                      "solver": "z3",
+                      "claim_id": "uniform",
+                      "kind": "constraint",
+                      "status": "supported",
+                      "details": {
+                        "assumptions": "sat",
+                        "negated_target": "unsat"
+                      },
+                      "limitations": [
+                        "Checks only the explicitly bound arithmetic, assumptions, and sorts."
+                      ],
+                      "counterexample": null
+                    }
+                  ]
+                }
+              ],
+              "physical_feasibility": [],
+              "practical_feasibility": [],
+              "empirical_validity": []
+            }
+          }
+        },
+        "receipt_id": "sha256:7a1d78321ad00c3918dd141a2ac757b29c6159b60774e79e83633f4f6ca56d01",
+        "purpose": "Recheck the finite scalar inequalities in speedm separately from the written proof."
+      }
+    ],
+    "formal_scope": "Hidden.addition, Hidden.inject and Hidden.combine at Problema 652ce69c8d83720d1fc515d5e4fcf06de184697b. Lean 4.37.1, leanexport, Nanoda. Archive instructions reproduced. Finite tests via python3 audit.py and the two cited archives."
+  }
+}
