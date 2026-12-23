@@ -1,0 +1,629 @@
+schema_version: '1.3'
+id: BC-4c20495060deb7b7f7e848bf5b10f870
+submission_id: RUN-4c20495060deb7b7f7e848bf5b10f870
+input_method: source_material
+submission_sha256: da688fe9155b5ee6bbec4e00ad024e84f20ad8ac6fd9e13e421107b0231c03d6
+completed_at: '2026-12-23T13:14:01.700638Z'
+claim_dispositions:
+- candidate_id: c-order
+  disposition: created
+  claim_id: C-be1721ca9b8f591aa26bd729d3554596
+  reason: Replayed the two investigate requests from the stored priors and hypothetical
+    likelihoods. No confidence score for the mathematics follows.
+- candidate_id: c-classic
+  disposition: created
+  claim_id: C-89d1c280bfb158c8ac145ea7942fbecf
+  reason: The source explicitly counts a single division on the odd branch as part
+    of one shortcut. Its larger coefficient is a model prediction.
+- candidate_id: c-haar
+  disposition: created
+  claim_id: C-3c4cee85669c5549a4d984539bb1f2ef
+  reason: Theorem 4 and Proposition 5.4 use path frequency and first-moment counting.
+    Section 9.1 explains the scope of the particular root transfer.
+- candidate_id: c-known
+  disposition: created
+  claim_id: C-9b4dfa71bf825698802a8150e4236492
+  reason: Together the results reduce the extremal lower coefficient to evaluating
+    one parameter. Paper 383 still discusses whether that parameter reaches p*.
+- candidate_id: c-finite
+  disposition: created
+  claim_id: C-652d83c4ba2b593587e7b23db36e0232
+  reason: Apply its inequality (2), whose gap is strictly positive at every such W.
+- candidate_id: c-comparison
+  disposition: created
+  claim_id: C-50add93670805566a19e25dd02109bda
+  reason: Paper 154 separates the Leen and Weaver transfers. Use its stronger coefficient
+    for the time comparison and keep the count exponent tied to its own cutoff.
+- candidate_id: c-replay
+  disposition: created
+  claim_id: C-fc65e2623c4e5b56b965318322d58607
+  reason: Fresh elaboration treated warnings as errors. Nine explicit exports passed
+    with only propext, Classical.choice and Quot.sound permitted. Counts of dependencies
+    are not added. The first four modules use Lean 4.37.1 and the other five use 4.37.0.
+- candidate_id: c-coeff
+  disposition: created
+  claim_id: C-a8c8cd907ec753ddabce577659f85b9e
+  reason: LogCert bounds logarithms by rational sums. Rate proves strict decrease,
+    two signs, existence, uniqueness and the numerical evaluations. It also checks
+    the expressions at 0.569908 and 3/5.
+- candidate_id: c-converse
+  disposition: created
+  claim_id: C-2c37b7e3120a52cb80ee6ec0387e69c9
+  reason: The same word cannot serve different residues since 2 is a unit. The truncated
+    product measure of all words with mass p^n(1−p)^excess has total at most one.
+    Taking logs gives the bound. The formal theorem uses arbitrary finite digit cap
+    B and k=n−1.
+- candidate_id: c-entropy
+  disposition: created
+  claim_id: C-0251f967fcd75ec0a774b97241cbd685
+  reason: The proof sums the nonnegative tangent gaps of x log x and uses the distinct
+    rows for strictness. Application to an active carry block requires additional
+    estimates.
+- candidate_id: c-rare
+  disposition: created
+  claim_id: C-b7eb2ed39b8e531e88596c15154e5064
+  reason: The two subprobability sums are compared with reference masses 1/(2K) and
+    1/(2N). The application to the unrestricted sample must separately justify the
+    exceptional set and its size.
+- candidate_id: c-hit
+  disposition: created
+  claim_id: C-44ae8b9df910533fb4594e94d68707ea
+  reason: Arrival uses the path identity and forward replay. The cycle at one excludes
+    an earlier hit before reaching five. Oddness of the ancestor and uniqueness of
+    the fixed-depth word give injectivity.
+- candidate_id: c-slope
+  disposition: created
+  claim_id: C-28ebb12c4614588ab3bf7a7f79d69594
+  reason: Using paper 229, the worst limit determines Θ∞. The established finite window
+    bound was one-sided. The reduction compares guarantees rather than two measured
+    optima.
+- candidate_id: c-change
+  disposition: created
+  claim_id: C-49179c1d0c545c05827405fdee5510ff
+  reason: At fixed slope p the scale growth per shortcut is ln 2−p ln 3. Inverting
+    that small difference accounts for the amplification in the lower time bound.
+- candidate_id: c-ordinary
+  disposition: created
+  claim_id: C-52091137b3045372b3b8e09b5b091df8
+  reason: For T shortcuts with O odd steps, O ln 3=T ln 2−ln x−Σ ln(1+1/(3y)) over
+    odd inputs y. Before first hit these inputs are distinct, giving error O(ln(T+1)).
+    For T=O(ln X) this is negligible. For larger T the bound follows from the shortcuts
+    alone. Ordinary time equals T+O.
+- candidate_id: c-counts
+  disposition: created
+  claim_id: C-530105b582c9533baeb078e7498d1be1
+  reason: At p=0.569908 the strict time and count margins from Coeff.prior allow fixed
+    slack in Speed (1). Both exponents are explicit lower bounds. No ratio of actual
+    counts is inferred.
+- candidate_id: c-interior
+  disposition: created
+  claim_id: C-0d31fa2250d2529f82316c9692d10ea0
+  reason: The formal margins in Coeff.interior are strictly positive. Taking fixed
+    slack smaller than all three margins gives the displayed numbers. The power tends
+    to zero approaching p*.
+- candidate_id: c-scope
+  disposition: created
+  claim_id: C-92385551a61f561a9910b73e8aa3edb0
+  reason: The known reductions and the finite converse do not construct lists. Compare
+    the explicit theorem statements with the dependency chain in the review. No exported
+    theorem asserts Hidden (1) or (2) or Speed (1).
+created:
+  claims:
+  - claims/C-0251f967fcd75ec0a774b97241cbd685.yaml
+  - claims/C-0d31fa2250d2529f82316c9692d10ea0.yaml
+  - claims/C-28ebb12c4614588ab3bf7a7f79d69594.yaml
+  - claims/C-2c37b7e3120a52cb80ee6ec0387e69c9.yaml
+  - claims/C-3c4cee85669c5549a4d984539bb1f2ef.yaml
+  - claims/C-44ae8b9df910533fb4594e94d68707ea.yaml
+  - claims/C-49179c1d0c545c05827405fdee5510ff.yaml
+  - claims/C-50add93670805566a19e25dd02109bda.yaml
+  - claims/C-52091137b3045372b3b8e09b5b091df8.yaml
+  - claims/C-530105b582c9533baeb078e7498d1be1.yaml
+  - claims/C-652d83c4ba2b593587e7b23db36e0232.yaml
+  - claims/C-89d1c280bfb158c8ac145ea7942fbecf.yaml
+  - claims/C-92385551a61f561a9910b73e8aa3edb0.yaml
+  - claims/C-9b4dfa71bf825698802a8150e4236492.yaml
+  - claims/C-a8c8cd907ec753ddabce577659f85b9e.yaml
+  - claims/C-b7eb2ed39b8e531e88596c15154e5064.yaml
+  - claims/C-be1721ca9b8f591aa26bd729d3554596.yaml
+  - claims/C-fc65e2623c4e5b56b965318322d58607.yaml
+  evidence:
+  - evidence/E-187f74d000ad52c38e75c9e56c0904f6.yaml
+  - evidence/E-1919b03e13b655c3a01fd65524014a12.yaml
+  - evidence/E-393458d6026d55edbd909f8211e86748.yaml
+  - evidence/E-4103b7bcc14750d0a559e7981b877f93.yaml
+  - evidence/E-496faad251f8515f8881315578f64ead.yaml
+  - evidence/E-4a8313e416d95ffb8bded9bc003f642c.yaml
+  - evidence/E-5af93ccc985a545ea3d37caf37302e27.yaml
+  - evidence/E-6696edd4f80558149ecb62dd751f2eb4.yaml
+  - evidence/E-6ceb808602255fabbdeea8923da92a81.yaml
+  - evidence/E-76286235d86a57d8b1f322b616d9bd1e.yaml
+  - evidence/E-a626798b882e53bf8137b8905d7cd258.yaml
+  - evidence/E-a8b21949354855f492a3e7f1b8d51350.yaml
+  - evidence/E-beecbbe0d25750f299f1c5c1b78dffae.yaml
+  - evidence/E-c06bcb98c74f5dd9b04ea1e73bc5375b.yaml
+  - evidence/E-c5584b12ddf459aabacff61d27e5d3c9.yaml
+  - evidence/E-c6be9bde95705d6bb12f296ab5172b94.yaml
+  - evidence/E-cd4cc39826ef569bab67d1bca778ffa1.yaml
+  - evidence/E-df78c25ac9d15fd4a7574cdaf159b700.yaml
+  sources:
+  - sources/S-173e0458d8295026b2b380a9f0cfc8c4.yaml
+  - sources/S-184962d0b51e5d79bde35bbf9bf84b14.yaml
+  - sources/S-26059ec1597f5bd4a3f79b4bb8e6a26d.yaml
+  - sources/S-45dd71dae1025ae2a3aad5469c57cf52.yaml
+  - sources/S-46c703b1e3795bfa82aeb4f68312897b.yaml
+  - sources/S-8dce73c9febe5891880e0aeb158950bd.yaml
+  - sources/S-a50efc42c6d050d58d1d94f543820352.yaml
+  - sources/S-ac42c53c52515b31a64ab4b9d40aa92f.yaml
+  - sources/S-b1881ea23edb55cab90ed6bb8df75888.yaml
+  - sources/S-cd13e879659758f2963fd9929f181883.yaml
+  - sources/S-f817b74526115942836990f34277e74e.yaml
+  graph:
+  - graph/R-00ddc32cd95d599885b938c001d163d8.yaml
+  - graph/R-027dbb30f30b53b6bc0fa58591547403.yaml
+  - graph/R-0adf443a136a5a8eb6604576a21efa70.yaml
+  - graph/R-0bcbf68c91de53fab9e6fed2b0846404.yaml
+  - graph/R-0f0c811ee76f5e8299d697dbe96c0523.yaml
+  - graph/R-14eb1646757d50109c9f4f92b1c9f0e7.yaml
+  - graph/R-1d5d0eede3915a249675241f26f61b03.yaml
+  - graph/R-270a358a99e2519b993ebb2254805e60.yaml
+  - graph/R-27958a05a2705be8b8ad008fd13651f7.yaml
+  - graph/R-2e8bef0fa3fc5f04be60e1e49b4ab86e.yaml
+  - graph/R-3576fdcdc0a0562a9a3b34198f2665dd.yaml
+  - graph/R-3b776f8e3afd5976a54f4793b38bdafb.yaml
+  - graph/R-3c6858533fa35b43878daecb5641649f.yaml
+  - graph/R-574ff5d35d5c55a5b986540a33a03b6d.yaml
+  - graph/R-5cdf22917cdd530e990170e9361ba8c5.yaml
+  - graph/R-5e922672de195fa2832f949eafa6cd27.yaml
+  - graph/R-5ecd375936c15d8eb4c7d66ff19071cd.yaml
+  - graph/R-6c225d0026c35229aa42da4f3cde08ef.yaml
+  - graph/R-7193597f0db45999bce16be6a4c5d505.yaml
+  - graph/R-7218a8f9c9f256998abc0edbd1e8051b.yaml
+  - graph/R-754ff49679a25943b813ebe743711801.yaml
+  - graph/R-7e03022b579e5e73ab103e1767c2a235.yaml
+  - graph/R-81846068467e52129370f52d8f216a44.yaml
+  - graph/R-89df0e779b8e5241aa7d4b734745350e.yaml
+  - graph/R-8c238b11d2955db2aaf87b4e90987cee.yaml
+  - graph/R-925711d6cd9a529fbd262dea18fcdf83.yaml
+  - graph/R-9421563599c25c6bbf2b4397f85bb74c.yaml
+  - graph/R-95aa898aea2150c6869d51790799831a.yaml
+  - graph/R-b8d2c7d0ed1a58ed966cdbb6595f100e.yaml
+  - graph/R-bd1e8f0e2e6d5cae900994c820c8ad75.yaml
+  - graph/R-dc6ec719d0735b1fa462772a0e89a611.yaml
+  - graph/R-f23ebcfc227d58968fe2bbe619ad1adf.yaml
+  - graph/R-f5af23622747547eaafb845f98a00a83.yaml
+  - graph/R-fb3c589d1d5f5a3f840103ddd509efcf.yaml
+  questions:
+  - questions/Q-e58f5f6455385addb3cfedf3e7201297.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-0251f967fcd75ec0a774b97241cbd685.yaml
+- claims/C-0d31fa2250d2529f82316c9692d10ea0.yaml
+- claims/C-28ebb12c4614588ab3bf7a7f79d69594.yaml
+- claims/C-2c37b7e3120a52cb80ee6ec0387e69c9.yaml
+- claims/C-3c4cee85669c5549a4d984539bb1f2ef.yaml
+- claims/C-44ae8b9df910533fb4594e94d68707ea.yaml
+- claims/C-49179c1d0c545c05827405fdee5510ff.yaml
+- claims/C-50add93670805566a19e25dd02109bda.yaml
+- claims/C-52091137b3045372b3b8e09b5b091df8.yaml
+- claims/C-530105b582c9533baeb078e7498d1be1.yaml
+- claims/C-652d83c4ba2b593587e7b23db36e0232.yaml
+- claims/C-89d1c280bfb158c8ac145ea7942fbecf.yaml
+- claims/C-92385551a61f561a9910b73e8aa3edb0.yaml
+- claims/C-9b4dfa71bf825698802a8150e4236492.yaml
+- claims/C-a8c8cd907ec753ddabce577659f85b9e.yaml
+- claims/C-b7eb2ed39b8e531e88596c15154e5064.yaml
+- claims/C-be1721ca9b8f591aa26bd729d3554596.yaml
+- claims/C-fc65e2623c4e5b56b965318322d58607.yaml
+- evidence/E-187f74d000ad52c38e75c9e56c0904f6.yaml
+- evidence/E-1919b03e13b655c3a01fd65524014a12.yaml
+- evidence/E-393458d6026d55edbd909f8211e86748.yaml
+- evidence/E-4103b7bcc14750d0a559e7981b877f93.yaml
+- evidence/E-496faad251f8515f8881315578f64ead.yaml
+- evidence/E-4a8313e416d95ffb8bded9bc003f642c.yaml
+- evidence/E-5af93ccc985a545ea3d37caf37302e27.yaml
+- evidence/E-6696edd4f80558149ecb62dd751f2eb4.yaml
+- evidence/E-6ceb808602255fabbdeea8923da92a81.yaml
+- evidence/E-76286235d86a57d8b1f322b616d9bd1e.yaml
+- evidence/E-a626798b882e53bf8137b8905d7cd258.yaml
+- evidence/E-a8b21949354855f492a3e7f1b8d51350.yaml
+- evidence/E-beecbbe0d25750f299f1c5c1b78dffae.yaml
+- evidence/E-c06bcb98c74f5dd9b04ea1e73bc5375b.yaml
+- evidence/E-c5584b12ddf459aabacff61d27e5d3c9.yaml
+- evidence/E-c6be9bde95705d6bb12f296ab5172b94.yaml
+- evidence/E-cd4cc39826ef569bab67d1bca778ffa1.yaml
+- evidence/E-df78c25ac9d15fd4a7574cdaf159b700.yaml
+- graph/R-00ddc32cd95d599885b938c001d163d8.yaml
+- graph/R-027dbb30f30b53b6bc0fa58591547403.yaml
+- graph/R-0adf443a136a5a8eb6604576a21efa70.yaml
+- graph/R-0bcbf68c91de53fab9e6fed2b0846404.yaml
+- graph/R-0f0c811ee76f5e8299d697dbe96c0523.yaml
+- graph/R-14eb1646757d50109c9f4f92b1c9f0e7.yaml
+- graph/R-1d5d0eede3915a249675241f26f61b03.yaml
+- graph/R-270a358a99e2519b993ebb2254805e60.yaml
+- graph/R-27958a05a2705be8b8ad008fd13651f7.yaml
+- graph/R-2e8bef0fa3fc5f04be60e1e49b4ab86e.yaml
+- graph/R-3576fdcdc0a0562a9a3b34198f2665dd.yaml
+- graph/R-3b776f8e3afd5976a54f4793b38bdafb.yaml
+- graph/R-3c6858533fa35b43878daecb5641649f.yaml
+- graph/R-574ff5d35d5c55a5b986540a33a03b6d.yaml
+- graph/R-5cdf22917cdd530e990170e9361ba8c5.yaml
+- graph/R-5e922672de195fa2832f949eafa6cd27.yaml
+- graph/R-5ecd375936c15d8eb4c7d66ff19071cd.yaml
+- graph/R-6c225d0026c35229aa42da4f3cde08ef.yaml
+- graph/R-7193597f0db45999bce16be6a4c5d505.yaml
+- graph/R-7218a8f9c9f256998abc0edbd1e8051b.yaml
+- graph/R-754ff49679a25943b813ebe743711801.yaml
+- graph/R-7e03022b579e5e73ab103e1767c2a235.yaml
+- graph/R-81846068467e52129370f52d8f216a44.yaml
+- graph/R-89df0e779b8e5241aa7d4b734745350e.yaml
+- graph/R-8c238b11d2955db2aaf87b4e90987cee.yaml
+- graph/R-925711d6cd9a529fbd262dea18fcdf83.yaml
+- graph/R-9421563599c25c6bbf2b4397f85bb74c.yaml
+- graph/R-95aa898aea2150c6869d51790799831a.yaml
+- graph/R-b8d2c7d0ed1a58ed966cdbb6595f100e.yaml
+- graph/R-bd1e8f0e2e6d5cae900994c820c8ad75.yaml
+- graph/R-dc6ec719d0735b1fa462772a0e89a611.yaml
+- graph/R-f23ebcfc227d58968fe2bbe619ad1adf.yaml
+- graph/R-f5af23622747547eaafb845f98a00a83.yaml
+- graph/R-fb3c589d1d5f5a3f840103ddd509efcf.yaml
+- questions/Q-e58f5f6455385addb3cfedf3e7201297.yaml
+- sources/S-173e0458d8295026b2b380a9f0cfc8c4.yaml
+- sources/S-184962d0b51e5d79bde35bbf9bf84b14.yaml
+- sources/S-26059ec1597f5bd4a3f79b4bb8e6a26d.yaml
+- sources/S-45dd71dae1025ae2a3aad5469c57cf52.yaml
+- sources/S-46c703b1e3795bfa82aeb4f68312897b.yaml
+- sources/S-8dce73c9febe5891880e0aeb158950bd.yaml
+- sources/S-a50efc42c6d050d58d1d94f543820352.yaml
+- sources/S-ac42c53c52515b31a64ab4b9d40aa92f.yaml
+- sources/S-b1881ea23edb55cab90ed6bb8df75888.yaml
+- sources/S-cd13e879659758f2963fd9929f181883.yaml
+- sources/S-f817b74526115942836990f34277e74e.yaml
+connection_review:
+- considered_claim_ids:
+  - C-a0a56a1e77bf5298abe9f8d90e39f383
+  - C-28ebb12c4614588ab3bf7a7f79d69594
+  outcome: linked
+  reason: Use the audited asymptotic transfer. Compare at matched slopes.
+  candidate_id: c-change
+- considered_claim_ids:
+  - C-a0a56a1e77bf5298abe9f8d90e39f383
+  outcome: linked
+  reason: Distinguishes the prediction from the octave lower limit.
+  candidate_id: c-classic
+- considered_claim_ids:
+  - C-fc65e2623c4e5b56b965318322d58607
+  outcome: linked
+  reason: The formal transcript identifies the exact export and toolchain.
+  candidate_id: c-coeff
+- considered_claim_ids:
+  - C-9b4dfa71bf825698802a8150e4236492
+  outcome: linked
+  reason: Use the reciprocal transfer for the certified slope.
+  candidate_id: c-comparison
+- considered_claim_ids:
+  - C-fc65e2623c4e5b56b965318322d58607
+  - C-feafa37f18285dabb57b543c2ed24031
+  outcome: linked
+  reason: The formal transcript identifies the exact export and toolchain. Supplies
+    the counting direction of sharpness.
+  candidate_id: c-converse
+- considered_claim_ids:
+  - C-50add93670805566a19e25dd02109bda
+  - C-a8c8cd907ec753ddabce577659f85b9e
+  - C-1b800dccd5025db597964da7ebd94786
+  - C-a0a56a1e77bf5298abe9f8d90e39f383
+  outcome: linked
+  reason: Matched old cutoff. Power and coefficient bounds. The count relies on a
+    uniform supply of words. Use the progression transfer of Speed §§1–3.
+  candidate_id: c-counts
+- considered_claim_ids:
+  - C-fc65e2623c4e5b56b965318322d58607
+  - C-f84fdbf3749d5448854edaf7f72c6e6b
+  outcome: linked
+  reason: The formal transcript identifies the exact export and toolchain. A local
+    inequality required in the argument for the least cylinder density.
+  candidate_id: c-entropy
+- considered_claim_ids:
+  - C-9b4dfa71bf825698802a8150e4236492
+  outcome: linked
+  reason: Completeness in the limit is compatible with strict loss at any one window.
+  candidate_id: c-finite
+- considered_claim_ids:
+  - C-feafa37f18285dabb57b543c2ed24031
+  outcome: linked
+  reason: Compares the unknown extremal slope with the proposed value.
+  candidate_id: c-haar
+- considered_claim_ids:
+  - C-fc65e2623c4e5b56b965318322d58607
+  - C-a0a56a1e77bf5298abe9f8d90e39f383
+  outcome: linked
+  reason: The formal transcript identifies the exact export and toolchain. Tests the
+    integer transfer for octaves on both clocks.
+  candidate_id: c-hit
+- considered_claim_ids:
+  - C-a8c8cd907ec753ddabce577659f85b9e
+  - C-1b800dccd5025db597964da7ebd94786
+  - C-a0a56a1e77bf5298abe9f8d90e39f383
+  outcome: linked
+  reason: Checked 3/5 numerical margins. Use Hidden (1). Use the fixed class construction.
+  candidate_id: c-interior
+- considered_claim_ids:
+  - C-3c4cee85669c5549a4d984539bb1f2ef
+  outcome: linked
+  reason: The two reductions use the same optimum.
+  candidate_id: c-known
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-order
+- considered_claim_ids:
+  - C-50add93670805566a19e25dd02109bda
+  - C-a8c8cd907ec753ddabce577659f85b9e
+  - C-a0a56a1e77bf5298abe9f8d90e39f383
+  outcome: linked
+  reason: Prior shortcut family. Numerical clock expressions. Downstream ordinary
+    lower limit.
+  candidate_id: c-ordinary
+- considered_claim_ids:
+  - C-fc65e2623c4e5b56b965318322d58607
+  - C-8e9ce3b134da58108397d7fdfa9ef258
+  outcome: linked
+  reason: The formal transcript identifies the exact export and toolchain. Allows
+    using the full sample in the previous review.
+  candidate_id: c-rare
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-replay
+- considered_claim_ids:
+  - C-9b4dfa71bf825698802a8150e4236492
+  - C-fc65e2623c4e5b56b965318322d58607
+  - C-1b800dccd5025db597964da7ebd94786
+  - C-f84fdbf3749d5448854edaf7f72c6e6b
+  outcome: linked
+  reason: Identifies earlier reductions. Module scope. Stronger claim still requiring
+    machine verification. Key unresolved formal step.
+  candidate_id: c-scope
+- considered_claim_ids:
+  - C-feafa37f18285dabb57b543c2ed24031
+  - C-50add93670805566a19e25dd02109bda
+  - C-a8c8cd907ec753ddabce577659f85b9e
+  - C-9b4dfa71bf825698802a8150e4236492
+  outcome: linked
+  reason: Use the reviewed sharp cost claim. Prior slope. Evaluate the expressions.
+    Identify the Haar optimum.
+  candidate_id: c-slope
+follow_up_gaps: []
+counts:
+  created_claims: 18
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 34
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 2a574d004aa014d78ebc176d13e45da4a556bbffb1dcc0a2a7bbd1e0b24e3994
+model_decisions_sha256: cff856346ee3ce4fda6da6e6e6326a9bedd0c030de31f43d7b9c179eb78177b5
+admission_decisions:
+  claims:
+    c-order:
+      action: accept
+      reason: Replayed the two investigate requests from the stored priors and hypothetical
+        likelihoods. No confidence score for the mathematics follows.
+    c-classic:
+      action: accept
+      reason: The source explicitly counts a single division on the odd branch as
+        part of one shortcut. Its larger coefficient is a model prediction.
+    c-haar:
+      action: accept
+      reason: Theorem 4 and Proposition 5.4 use path frequency and first-moment counting.
+        Section 9.1 explains the scope of the particular root transfer.
+    c-known:
+      action: accept
+      reason: Together the results reduce the extremal lower coefficient to evaluating
+        one parameter. Paper 383 still discusses whether that parameter reaches p*.
+    c-finite:
+      action: accept
+      reason: Apply its inequality (2), whose gap is strictly positive at every such
+        W.
+    c-comparison:
+      action: accept
+      reason: Paper 154 separates the Leen and Weaver transfers. Use its stronger
+        coefficient for the time comparison and keep the count exponent tied to its
+        own cutoff.
+    c-replay:
+      action: accept
+      reason: Fresh elaboration treated warnings as errors. Nine explicit exports
+        passed with only propext, Classical.choice and Quot.sound permitted. Counts
+        of dependencies are not added. The first four modules use Lean 4.37.1 and
+        the other five use 4.37.0.
+    c-coeff:
+      action: accept
+      reason: LogCert bounds logarithms by rational sums. Rate proves strict decrease,
+        two signs, existence, uniqueness and the numerical evaluations. It also checks
+        the expressions at 0.569908 and 3/5.
+    c-converse:
+      action: accept
+      reason: The same word cannot serve different residues since 2 is a unit. The
+        truncated product measure of all words with mass p^n(1−p)^excess has total
+        at most one. Taking logs gives the bound. The formal theorem uses arbitrary
+        finite digit cap B and k=n−1.
+    c-entropy:
+      action: accept
+      reason: The proof sums the nonnegative tangent gaps of x log x and uses the
+        distinct rows for strictness. Application to an active carry block requires
+        additional estimates.
+    c-rare:
+      action: accept
+      reason: The two subprobability sums are compared with reference masses 1/(2K)
+        and 1/(2N). The application to the unrestricted sample must separately justify
+        the exceptional set and its size.
+    c-hit:
+      action: accept
+      reason: Arrival uses the path identity and forward replay. The cycle at one
+        excludes an earlier hit before reaching five. Oddness of the ancestor and
+        uniqueness of the fixed-depth word give injectivity.
+    c-slope:
+      action: accept
+      reason: Using paper 229, the worst limit determines Θ∞. The established finite
+        window bound was one-sided. The reduction compares guarantees rather than
+        two measured optima.
+    c-change:
+      action: accept
+      reason: At fixed slope p the scale growth per shortcut is ln 2−p ln 3. Inverting
+        that small difference accounts for the amplification in the lower time bound.
+    c-ordinary:
+      action: accept
+      reason: For T shortcuts with O odd steps, O ln 3=T ln 2−ln x−Σ ln(1+1/(3y))
+        over odd inputs y. Before first hit these inputs are distinct, giving error
+        O(ln(T+1)). For T=O(ln X) this is negligible. For larger T the bound follows
+        from the shortcuts alone. Ordinary time equals T+O.
+    c-counts:
+      action: accept
+      reason: At p=0.569908 the strict time and count margins from Coeff.prior allow
+        fixed slack in Speed (1). Both exponents are explicit lower bounds. No ratio
+        of actual counts is inferred.
+    c-interior:
+      action: accept
+      reason: The formal margins in Coeff.interior are strictly positive. Taking fixed
+        slack smaller than all three margins gives the displayed numbers. The power
+        tends to zero approaching p*.
+    c-scope:
+      action: accept
+      reason: The known reductions and the finite converse do not construct lists.
+        Compare the explicit theorem statements with the dependency chain in the review.
+        No exported theorem asserts Hidden (1) or (2) or Speed (1).
+  connection_review:
+    c-order:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-classic:
+      considered_claim_ids:
+      - C-a0a56a1e77bf5298abe9f8d90e39f383
+      outcome: linked
+      reason: Distinguishes the prediction from the octave lower limit.
+    c-haar:
+      considered_claim_ids:
+      - C-feafa37f18285dabb57b543c2ed24031
+      outcome: linked
+      reason: Compares the unknown extremal slope with the proposed value.
+    c-known:
+      considered_claim_ids:
+      - c-haar
+      outcome: linked
+      reason: The two reductions use the same optimum.
+    c-finite:
+      considered_claim_ids:
+      - c-known
+      outcome: linked
+      reason: Completeness in the limit is compatible with strict loss at any one
+        window.
+    c-comparison:
+      considered_claim_ids:
+      - c-known
+      outcome: linked
+      reason: Use the reciprocal transfer for the certified slope.
+    c-replay:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-coeff:
+      considered_claim_ids:
+      - c-replay
+      outcome: linked
+      reason: The formal transcript identifies the exact export and toolchain.
+    c-converse:
+      considered_claim_ids:
+      - c-replay
+      - C-feafa37f18285dabb57b543c2ed24031
+      outcome: linked
+      reason: The formal transcript identifies the exact export and toolchain. Supplies
+        the counting direction of sharpness.
+    c-entropy:
+      considered_claim_ids:
+      - c-replay
+      - C-f84fdbf3749d5448854edaf7f72c6e6b
+      outcome: linked
+      reason: The formal transcript identifies the exact export and toolchain. A local
+        inequality required in the argument for the least cylinder density.
+    c-rare:
+      considered_claim_ids:
+      - c-replay
+      - C-8e9ce3b134da58108397d7fdfa9ef258
+      outcome: linked
+      reason: The formal transcript identifies the exact export and toolchain. Allows
+        using the full sample in the previous review.
+    c-hit:
+      considered_claim_ids:
+      - c-replay
+      - C-a0a56a1e77bf5298abe9f8d90e39f383
+      outcome: linked
+      reason: The formal transcript identifies the exact export and toolchain. Tests
+        the integer transfer for octaves on both clocks.
+    c-slope:
+      considered_claim_ids:
+      - C-feafa37f18285dabb57b543c2ed24031
+      - c-comparison
+      - c-coeff
+      - c-known
+      outcome: linked
+      reason: Use the reviewed sharp cost claim. Prior slope. Evaluate the expressions.
+        Identify the Haar optimum.
+    c-change:
+      considered_claim_ids:
+      - C-a0a56a1e77bf5298abe9f8d90e39f383
+      - c-slope
+      outcome: linked
+      reason: Use the audited asymptotic transfer. Compare at matched slopes.
+    c-ordinary:
+      considered_claim_ids:
+      - c-comparison
+      - c-coeff
+      - C-a0a56a1e77bf5298abe9f8d90e39f383
+      outcome: linked
+      reason: Prior shortcut family. Numerical clock expressions. Downstream ordinary
+        lower limit.
+    c-counts:
+      considered_claim_ids:
+      - c-comparison
+      - c-coeff
+      - C-1b800dccd5025db597964da7ebd94786
+      - C-a0a56a1e77bf5298abe9f8d90e39f383
+      outcome: linked
+      reason: Matched old cutoff. Power and coefficient bounds. The count relies on
+        a uniform supply of words. Use the progression transfer of Speed §§1–3.
+    c-interior:
+      considered_claim_ids:
+      - c-coeff
+      - C-1b800dccd5025db597964da7ebd94786
+      - C-a0a56a1e77bf5298abe9f8d90e39f383
+      outcome: linked
+      reason: Checked 3/5 numerical margins. Use Hidden (1). Use the fixed class construction.
+    c-scope:
+      considered_claim_ids:
+      - c-known
+      - c-replay
+      - C-1b800dccd5025db597964da7ebd94786
+      - C-f84fdbf3749d5448854edaf7f72c6e6b
+      outcome: linked
+      reason: Identifies earlier reductions. Module scope. Stronger claim still requiring
+        machine verification. Key unresolved formal step.
+  follow_up_gaps: []
+edition: 1

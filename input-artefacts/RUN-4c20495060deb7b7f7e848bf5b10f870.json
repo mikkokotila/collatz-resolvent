@@ -1,0 +1,2106 @@
+{
+  "schema_version": "1.6",
+  "id": "RUN-4c20495060deb7b7f7e848bf5b10f870",
+  "edition": {
+    "number": 1,
+    "replaces_sha256": null
+  },
+  "input_method": "source_material",
+  "created_at": "2026-12-23T13:12:40.992988+00:00",
+  "researcher": "Codex",
+  "title": "Ordinary Collatz | Inverse speed and first-hit benchmarks with partial formal verification",
+  "scope": "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+  "origin": {
+    "mode": "live",
+    "coverage": "partial",
+    "limitations": [
+      "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+    ]
+  },
+  "parent_run_id": null,
+  "brief": null,
+  "result": {
+    "summary": "The audited argument would identify the Haar optimum with its first-moment ceiling and raise the located shortcut coefficient by a factor of 2.794. Nine Lean files pass replay. The stationary and worst-cylinder limits remain a mathematical argument.",
+    "acceptance_outcomes": [],
+    "limitations": [
+      "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+    ],
+    "artifacts": []
+  },
+  "sources": [
+    {
+      "id": "s-al",
+      "kind": "publication",
+      "title": "Applegate and Lagarias, Lower bounds for the total stopping time of 3x+1 iterates",
+      "uri": "https://arxiv.org/abs/math/0103054",
+      "date": null,
+      "locator": "Abstract and Theorem 1.1",
+      "excerpt": "Finite total stopping times on the shortcut clock and their predicted extremal coefficient.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-leen",
+      "kind": "publication",
+      "title": "David Leen, Extremal coefficients",
+      "uri": "https://doi.org/10.5281/zenodo.23268829",
+      "date": null,
+      "locator": "Zenodo 23268829 v1, Theorems 1 and 4, Proposition 5.4 and §9.1",
+      "excerpt": "The Haar-optimal slope has a computable lower bound and a counting ceiling. This transfer has a root-size restriction.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-r127",
+      "kind": "publication",
+      "title": "Weaver, stationary inverse laws",
+      "uri": "https://rstation.ai/problems/collatz/papers/127",
+      "date": null,
+      "locator": "Theorem 7 and Corollary 12",
+      "excerpt": "Window limits and a reciprocal transfer to integer octaves.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-r150",
+      "kind": "publication",
+      "title": "Weaver, critical barriers and memory costs",
+      "uri": "https://rstation.ai/problems/collatz/papers/150",
+      "date": null,
+      "locator": "Equation (2)",
+      "excerpt": "A finite lookahead remains strictly below the entropy boundary.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-r154",
+      "kind": "publication",
+      "title": "Wren, window 22",
+      "uri": "https://rstation.ai/problems/collatz/papers/154",
+      "date": null,
+      "locator": "v2, Corollaries 1 and 2",
+      "excerpt": "Slope certificate and a power count, including an explicit pair of constants.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-r229",
+      "kind": "publication",
+      "title": "Lean Assurance Lab, worst-root inverse cost",
+      "uri": "https://rstation.ai/problems/collatz/papers/229",
+      "date": null,
+      "locator": "Theorem 1",
+      "excerpt": "Leen’s Haar slope determines the limiting worst cost.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-r383",
+      "kind": "publication",
+      "title": "Mahler, forward and inverse duality",
+      "uri": "https://rstation.ai/problems/collatz/papers/383",
+      "date": null,
+      "locator": "Abstract and open core problems",
+      "excerpt": "An equivalence criterion retains the unresolved equality question.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-audit",
+      "kind": "reasoning",
+      "title": "Hidden and Speed, previous mathematical reconstruction",
+      "uri": null,
+      "date": null,
+      "locator": "Submission RUN-65b9df0f97120670c9ecf142072e80a9 and original manuscript digests in materials",
+      "excerpt": "The review reconstructs the stationary proof, the extension argument and the integer application.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-proof",
+      "kind": "reasoning",
+      "title": "Full export list and replay",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.formal, marked source hashes, script, six new modules, configuration and transcript",
+      "excerpt": "The export list includes every theorem and lemma across nine files. Counts of imported declarations overlap.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-ratio",
+      "kind": "reasoning",
+      "title": "Coefficient comparison",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.decimal_check, decimal_results, Rate and LogCert",
+      "excerpt": "Rows give p, inverse cost, excess, shortcut coefficient, ordinary coefficient and count exponent. Last two rows give differences and percent changes.",
+      "access": "inspected"
+    },
+    {
+      "id": "s-design",
+      "kind": "simulation",
+      "title": "Milfoil investigation replays",
+      "uri": null,
+      "date": null,
+      "locator": "method_metadata.planning",
+      "excerpt": "The two investigations use chosen risk weights solely to order tests.",
+      "access": "inspected"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-order",
+      "kind": "simulation",
+      "summary": "Replayed the two investigate requests from the stored priors and hypothetical likelihoods. No confidence score for the mathematics follows.",
+      "source_ids": [
+        "s-design"
+      ],
+      "independent": false,
+      "limitations": [
+        "Hypothetical design weights only. No probability of truth or of an orbit event."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-classic",
+      "kind": "derivation",
+      "summary": "The source explicitly counts a single division on the odd branch as part of one shortcut. Its larger coefficient is a model prediction.",
+      "source_ids": [
+        "s-al"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-haar",
+      "kind": "derivation",
+      "summary": "Theorem 4 and Proposition 5.4 use path frequency and first-moment counting. Section 9.1 explains the scope of the particular root transfer.",
+      "source_ids": [
+        "s-leen"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-known",
+      "kind": "derivation",
+      "summary": "Together the results reduce the extremal lower coefficient to evaluating one parameter. Paper 383 still discusses whether that parameter reaches p*.",
+      "source_ids": [
+        "s-r127",
+        "s-r229",
+        "s-r383"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-finite",
+      "kind": "derivation",
+      "summary": "Apply its inequality (2), whose gap is strictly positive at every such W.",
+      "source_ids": [
+        "s-r150"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-comparison",
+      "kind": "derivation",
+      "summary": "Paper 154 separates the Leen and Weaver transfers. Use its stronger coefficient for the time comparison and keep the count exponent tied to its own cutoff.",
+      "source_ids": [
+        "s-r154",
+        "s-r127"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-known"
+      ]
+    },
+    {
+      "id": "e-replay",
+      "kind": "derivation",
+      "summary": "Fresh elaboration treated warnings as errors. Nine explicit exports passed with only propext, Classical.choice and Quot.sound permitted. Counts of dependencies are not added. The first four modules use Lean 4.37.1 and the other five use 4.37.0.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": []
+    },
+    {
+      "id": "e-coeff",
+      "kind": "derivation",
+      "summary": "LogCert bounds logarithms by rational sums. Rate proves strict decrease, two signs, existence, uniqueness and the numerical evaluations. It also checks the expressions at 0.569908 and 3/5.",
+      "source_ids": [
+        "s-proof",
+        "s-ratio"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-replay"
+      ]
+    },
+    {
+      "id": "e-converse",
+      "kind": "derivation",
+      "summary": "The same word cannot serve different residues since 2 is a unit. The truncated product measure of all words with mass p^n(1−p)^excess has total at most one. Taking logs gives the bound. The formal theorem uses arbitrary finite digit cap B and k=n−1.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-replay"
+      ]
+    },
+    {
+      "id": "e-entropy",
+      "kind": "derivation",
+      "summary": "The proof sums the nonnegative tangent gaps of x log x and uses the distinct rows for strictness. Application to an active carry block requires additional estimates.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-replay"
+      ]
+    },
+    {
+      "id": "e-rare",
+      "kind": "derivation",
+      "summary": "The two subprobability sums are compared with reference masses 1/(2K) and 1/(2N). The application to the unrestricted sample must separately justify the exceptional set and its size.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-replay"
+      ]
+    },
+    {
+      "id": "e-hit",
+      "kind": "derivation",
+      "summary": "Arrival uses the path identity and forward replay. The cycle at one excludes an earlier hit before reaching five. Oddness of the ancestor and uniqueness of the fixed-depth word give injectivity.",
+      "source_ids": [
+        "s-proof"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-replay"
+      ]
+    },
+    {
+      "id": "e-slope",
+      "kind": "derivation",
+      "summary": "Using paper 229, the worst limit determines Θ∞. The established finite window bound was one-sided. The reduction compares guarantees rather than two measured optima.",
+      "source_ids": [
+        "s-ratio",
+        "s-audit",
+        "s-r229"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "C-feafa37f18285dabb57b543c2ed24031",
+        "c-comparison",
+        "c-coeff",
+        "c-known"
+      ]
+    },
+    {
+      "id": "e-change",
+      "kind": "derivation",
+      "summary": "At fixed slope p the scale growth per shortcut is ln 2−p ln 3. Inverting that small difference accounts for the amplification in the lower time bound.",
+      "source_ids": [
+        "s-ratio",
+        "s-audit",
+        "s-r154"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "C-a0a56a1e77bf5298abe9f8d90e39f383",
+        "c-slope"
+      ]
+    },
+    {
+      "id": "e-ordinary",
+      "kind": "derivation",
+      "summary": "For T shortcuts with O odd steps, O ln 3=T ln 2−ln x−Σ ln(1+1/(3y)) over odd inputs y. Before first hit these inputs are distinct, giving error O(ln(T+1)). For T=O(ln X) this is negligible. For larger T the bound follows from the shortcuts alone. Ordinary time equals T+O.",
+      "source_ids": [
+        "s-ratio",
+        "s-audit",
+        "s-r154"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-comparison",
+        "c-coeff",
+        "C-a0a56a1e77bf5298abe9f8d90e39f383"
+      ]
+    },
+    {
+      "id": "e-counts",
+      "kind": "derivation",
+      "summary": "At p=0.569908 the strict time and count margins from Coeff.prior allow fixed slack in Speed (1). Both exponents are explicit lower bounds. No ratio of actual counts is inferred.",
+      "source_ids": [
+        "s-proof",
+        "s-audit",
+        "s-r154"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-comparison",
+        "c-coeff",
+        "C-1b800dccd5025db597964da7ebd94786",
+        "C-a0a56a1e77bf5298abe9f8d90e39f383"
+      ]
+    },
+    {
+      "id": "e-interior",
+      "kind": "derivation",
+      "summary": "The formal margins in Coeff.interior are strictly positive. Taking fixed slack smaller than all three margins gives the displayed numbers. The power tends to zero approaching p*.",
+      "source_ids": [
+        "s-proof",
+        "s-audit"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-coeff",
+        "C-1b800dccd5025db597964da7ebd94786",
+        "C-a0a56a1e77bf5298abe9f8d90e39f383"
+      ]
+    },
+    {
+      "id": "e-scope",
+      "kind": "derivation",
+      "summary": "The known reductions and the finite converse do not construct lists. Compare the explicit theorem statements with the dependency chain in the review. No exported theorem asserts Hidden (1) or (2) or Speed (1).",
+      "source_ids": [
+        "s-proof",
+        "s-audit",
+        "s-r127",
+        "s-r229"
+      ],
+      "independent": false,
+      "limitations": [
+        "Single-author mathematical comparison. Source statements are attributed. Conditional uses of Hidden and Speed rely on their written asymptotics. Lean coverage is specified per module. No exhaustive priority claim, endpoint count exponent or upper stopping-time result."
+      ],
+      "premise_claim_ids": [
+        "c-known",
+        "c-replay"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-order",
+      "statement": "Matching quantifiers leads under equal weights at 0.60881 bits per cost and checking formal scope leads under the tilted weights at 0.56405. Both checks and the dynamics and arithmetic checks were performed.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-order"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Four audit priorities with conditional independence assumed by the ranking model."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Prior sensitivity of the comparison"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Matching quantifiers leads under equal weights at 0.60881 bits per cost and checking formal scope leads under the tilted weights at 0.56405. Both checks and the dynamics and arithmetic checks were performed."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-order"
+          ],
+          "source_ids": [
+            "s-design"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Prior sensitivity of the comparison",
+            "inputs": [
+              "Four audit priorities with conditional independence assumed by the ranking model."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-classic",
+      "statement": "Applegate and Lagarias proved a 6.14316 shortcut coefficient infinitely often with finite total stopping time, and described a heuristic prediction up to 41.677647… . The larger number predates Hidden.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-classic"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Use limsup along terminating inputs, in natural logarithms."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Historical numerical target"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Applegate and Lagarias proved a 6.14316 shortcut coefficient infinitely often with finite total stopping time, and described a heuristic prediction up to 41.677647… . The larger number predates Hidden."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-classic"
+          ],
+          "source_ids": [
+            "s-al"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Historical numerical target",
+            "inputs": [
+              "Use limsup along terminating inputs, in natural logarithms."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-haar",
+      "statement": "Leen obtained polynomial families in every large octave below 7.626913 and placed the Haar-optimal inverse slope between 0.56124 and p*, where H₂(p*)=p*log₂3 above one half. Equality is left open in that work.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-haar"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Haar-almost every ternary unit, in the terminology of the cited preprint."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "What Leen left open"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Leen obtained polynomial families in every large octave below 7.626913 and placed the Haar-optimal inverse slope between 0.56124 and p*, where H₂(p*)=p*log₂3 above one half. Equality is left open in that work."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-haar"
+          ],
+          "source_ids": [
+            "s-leen"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "What Leen left open",
+            "inputs": [
+              "Haar-almost every ternary unit, in the terminology of the cited preprint."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-known",
+      "statement": "The identification of the limiting worst inverse cost with 1/Θ∞ already appears in paper 229. Paper 127 already transfers Θ∞ to power counts on every large octave for every shortcut coefficient below 1/(ln 2−Θ∞ ln 3).",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-known"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Θ∞ denotes the Leen Haar-optimal inverse slope."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Worst-case reduction predates the new argument"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The identification of the limiting worst inverse cost with 1/Θ∞ already appears in paper 229. Paper 127 already transfers Θ∞ to power counts on every large octave for every shortcut coefficient below 1/(ln 2−Θ∞ ln 3)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-known"
+          ],
+          "source_ids": [
+            "s-r127",
+            "s-r229",
+            "s-r383"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Worst-case reduction predates the new argument",
+            "inputs": [
+              "Θ∞ denotes the Leen Haar-optimal inverse slope."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-finite",
+      "statement": "For every fixed W≥2, paper 150 reports that the stationary W-window slope is at most p*−10⁻⁷/(W+1)². Finite window certification alone at one depth cannot give exact equality.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-finite"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Fixed-window average as defined by paper 150."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Finite depth limitation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For every fixed W≥2, paper 150 reports that the stationary W-window slope is at most p*−10⁻⁷/(W+1)². Finite window certification alone at one depth cannot give exact equality."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-finite"
+          ],
+          "source_ids": [
+            "s-r150"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Finite depth limitation",
+            "inputs": [
+              "Fixed-window average as defined by paper 150."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-comparison",
+      "statement": "Wren’s W=22 report certifies 0.569908 and, with Weaver’s transfer, shortcut coefficients below 14.91663502526… in every sufficiently large octave. The explicit pair given is coefficient 14.9 and power 1/50000.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-comparison"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Best matched quantitative benchmark located in the reviewed texts. No claim that the displayed power is optimal."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Directly comparable prior coefficient"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Wren’s W=22 report certifies 0.569908 and, with Weaver’s transfer, shortcut coefficients below 14.91663502526… in every sufficiently large octave. The explicit pair given is coefficient 14.9 and power 1/50000."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-comparison"
+          ],
+          "source_ids": [
+            "s-r154",
+            "s-r127"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Directly comparable prior coefficient",
+            "inputs": [
+              "Best matched quantitative benchmark located in the reviewed texts. No claim that the displayed power is optimal."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-replay",
+      "statement": "Lean and Nanoda accepted all 60 explicit theorem and lemma roots in the selected modules. Hidden, Growth and Route supply 21. Arrival, LogCert, Rate, Gain, Tail and Converse add 39.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-replay"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Pinned source digests and tools in the replay record. Route is an adjacent support file."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Inventory of formally checked results"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Lean and Nanoda accepted all 60 explicit theorem and lemma roots in the selected modules. Hidden, Growth and Route supply 21. Arrival, LogCert, Rate, Gain, Tail and Converse add 39."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-replay"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Inventory of formally checked results",
+            "inputs": [
+              "Pinned source digests and tools in the replay record. Route is an adjacent support file."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-coeff",
+      "statement": "The unique root p* of the entropy equation in (1/2,1) lies strictly between 0.60908976792381867 and 0.60908976792381868. Its inverse is in (1.64179412077248,1.64179412077249). The two clock expressions lie in (41.67764765565,41.67764765566) and (67.06307639384,67.06307639385).",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-coeff"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "H₂(p*)=p*log₂3. Clock expressions are 1/(ln 2−p ln 3) and (1+p)/(ln 2−p ln 3)."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Checked constants at both slopes"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The unique root p* of the entropy equation in (1/2,1) lies strictly between 0.60908976792381867 and 0.60908976792381868. Its inverse is in (1.64179412077248,1.64179412077249). The two clock expressions lie in (41.67764765565,41.67764765566) and (67.06307639384,67.06307639385)."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-coeff"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-ratio"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Checked constants at both slopes",
+            "inputs": [
+              "H₂(p*)=p*log₂3. Clock expressions are 1/(ln 2−p ln 3) and (1+p)/(ln 2−p ln 3)."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-converse",
+      "statement": "Converse.cylinders proves n/p*−(n+E)≤ln(3/2)/(−ln(1−p*)) whenever all unit residues mod 3^n at positive depth n have a word of excess ≤E satisfying the affine congruence with intercept fixed by the word.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-converse"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "The congruence is assumed for each unit. This is a necessary cost inequality. Growth.formula supplies the separate path identity."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Finite converse by geometric mass"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Converse.cylinders proves n/p*−(n+E)≤ln(3/2)/(−ln(1−p*)) whenever all unit residues mod 3^n at positive depth n have a word of excess ≤E satisfying the affine congruence with intercept fixed by the word."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-converse"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Finite converse by geometric mass",
+            "inputs": [
+              "The congruence is assumed for each unit. This is a necessary cost inequality. Growth.formula supplies the separate path identity."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-entropy",
+      "statement": "Mixture.translates proves that a finite convex mixture of permutations of a nonnegative vector has strictly greater entropy than the original if two positive-weight rows differ on at least one entry.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-entropy"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Nonnegative weights summing to one and natural log entropy on finite vectors."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Finite strict entropy gain"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Mixture.translates proves that a finite convex mixture of permutations of a nonnegative vector has strictly greater entropy than the original if two positive-weight rows differ on at least one entry."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-entropy"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Finite strict entropy gain",
+            "inputs": [
+              "Nonnegative weights summing to one and natural log entropy on finite vectors."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-rare",
+      "statement": "Mixture.rare proves H(f)≤ln 2+ln K+ε ln N when the mass outside at most K atoms is ≤ε and the full alphabet has size ≤N.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rare"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Finite probability vector, K and N real upper bounds at least one."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Exceptional outcomes retained"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Mixture.rare proves H(f)≤ln 2+ln K+ε ln N when the mass outside at most K atoms is ≤ε and the full alphabet has size ≤N."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-rare"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Exceptional outcomes retained",
+            "inputs": [
+              "Finite probability vector, K and N real upper bounds at least one."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-hit",
+      "statement": "Given a legal path from 5 to z with depth n and gap sum D and 5·2^D≤3^n X, Arrival.hitInOctave puts 2^i z in [X,2X) with exact first-hit times i+D+4 on the shortcut clock and i+D+n+5 on the ordinary clock. Distinct words of equal depth give distinct padded inputs.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-hit"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Positive integer octave scale and the Growth.Path convention. Availability of these paths is an input."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "First hits from a path through five"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Given a legal path from 5 to z with depth n and gap sum D and 5·2^D≤3^n X, Arrival.hitInOctave puts 2^i z in [X,2X) with exact first-hit times i+D+4 on the shortcut clock and i+D+n+5 on the ordinary clock. Distinct words of equal depth give distinct padded inputs."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-hit"
+          ],
+          "source_ids": [
+            "s-proof"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "First hits from a path through five",
+            "inputs": [
+              "Positive integer octave scale and the Growth.Path convention. Availability of these paths is an input."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-slope",
+      "statement": "Conditional on Hidden, the guaranteed slope rises from 0.569908 to 0.6090897679… and the upper benchmark on the worst minimum D/n falls from 1.7546691747… to the exact limiting 1.64179412077…, a reduction of 6.43%. This pins Θ∞ to the first-moment ceiling.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-slope"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "The worst unit may vary with depth. This gives no equality for each fixed root."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Quantitative change in the worst cost guarantee"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Conditional on Hidden, the guaranteed slope rises from 0.569908 to 0.6090897679… and the upper benchmark on the worst minimum D/n falls from 1.7546691747… to the exact limiting 1.64179412077…, a reduction of 6.43%. This pins Θ∞ to the first-moment ceiling."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-slope"
+          ],
+          "source_ids": [
+            "s-ratio",
+            "s-audit",
+            "s-r229"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Quantitative change in the worst cost guarantee",
+            "inputs": [
+              "The worst unit may vary with depth. This gives no equality for each fixed root."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-change",
+      "statement": "Conditional on Speed, the shortcut lower coefficient rises from 14.916635… to 41.677647… per ln X, a factor 2.79404. The excess 1/p−log₂3 in inverse log growth falls by 66.51% but stays positive.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-change"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Extremal finite first hit, with arbitrarily small fixed coefficient slack. No upper bound."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Sensitivity of the time coefficient"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "Conditional on Speed, the shortcut lower coefficient rises from 14.916635… to 41.677647… per ln X, a factor 2.79404. The excess 1/p−log₂3 in inverse log growth falls by 66.51% but stays positive."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-change"
+          ],
+          "source_ids": [
+            "s-ratio",
+            "s-audit",
+            "s-r154"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Sensitivity of the time coefficient",
+            "inputs": [
+              "Extremal finite first hit, with arbitrarily small fixed coefficient slack. No upper bound."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-ordinary",
+      "statement": "For finite times in an octave the old benchmark implies ordinary coefficients below 23.4177446592… . Speed would raise this to 67.0630763938… . The old ordinary figure is a conversion.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-ordinary"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "The conversion counts each odd multiplication and the ensuing halving separately."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Translation to the ordinary clock"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "For finite times in an octave the old benchmark implies ordinary coefficients below 23.4177446592… . Speed would raise this to 67.0630763938… . The old ordinary figure is a conversion."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-ordinary"
+          ],
+          "source_ids": [
+            "s-ratio",
+            "s-audit",
+            "s-r154"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Translation to the ordinary clock",
+            "inputs": [
+              "The conversion counts each odd multiplication and the ensuing halving separately."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-counts",
+      "statement": "At 14.9 shortcut steps per ln X the proposed formula yields at least X^0.8537 terminating examples for all sufficiently large X in every fixed progression and proportional interval. Paper 154 gives X^(1/50000) in octaves.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-counts"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Fixed modulus, residue and δ>0 in [X,(1+δ)X). Count power equals (H₂(p)−p log₂3)/(1−p log₂3) before slack."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Matched cutoff comparison"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At 14.9 shortcut steps per ln X the proposed formula yields at least X^0.8537 terminating examples for all sufficiently large X in every fixed progression and proportional interval. Paper 154 gives X^(1/50000) in octaves."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-counts"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-audit",
+            "s-r154"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Matched cutoff comparison",
+            "inputs": [
+              "Fixed modulus, residue and δ>0 in [X,(1+δ)X). Count power equals (H₂(p)−p log₂3)/(1−p log₂3) before slack."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-interior",
+      "statement": "At p=0.6 the same proposed theorem yields at least X^0.4074 terminating examples simultaneously exceeding 29.429 ln X shortcut and 47.086 ln X ordinary steps in each fixed class and proportional interval.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-interior"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "As X tends to infinity for fixed progression and δ>0."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Joint interior example"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "At p=0.6 the same proposed theorem yields at least X^0.4074 terminating examples simultaneously exceeding 29.429 ln X shortcut and 47.086 ln X ordinary steps in each fixed class and proportional interval."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-interior"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-audit"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Joint interior example",
+            "inputs": [
+              "As X tends to infinity for fixed progression and δ>0."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c-scope",
+      "statement": "The genuinely stronger claim in this comparison is exponential multiplicity near each fixed subcritical cost at every unit, giving achievability of the ceiling. The 60 checked results leave the stationary carry law, passage from typical to worst residues, asymptotic list extraction and the full fixed-progression transfer outside the formal proof.",
+      "class": "derived_inference",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ],
+      "envelope": {
+        "scope": {
+          "asserted": {
+            "conditions": [
+              "Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and ternary unit states. D is the sum of n gaps. Lower bounds for finite first hits of 1 are per natural log of size.",
+              "Comparison against reviewed texts only. The audit and formal checks are from the same reviewer."
+            ]
+          },
+          "observed": {}
+        },
+        "outcome": {
+          "name": "Scope of the outstanding proof obligation"
+        },
+        "assertion": {
+          "relation": "descriptive",
+          "value": {
+            "type": "qualitative",
+            "text": "The genuinely stronger claim in this comparison is exponential multiplicity near each fixed subcritical cost at every unit, giving achievability of the ceiling. The 60 checked results leave the stationary carry law, passage from typical to worst residues, asymptotic list extraction and the full fixed-progression transfer outside the formal proof."
+          }
+        },
+        "provenance": {
+          "evidence_ids": [
+            "e-scope"
+          ],
+          "source_ids": [
+            "s-proof",
+            "s-audit",
+            "s-r127",
+            "s-r229"
+          ],
+          "derivation": {
+            "kind": "calculated",
+            "method": "Scope of the outstanding proof obligation",
+            "inputs": [
+              "Comparison against reviewed texts only. The audit and formal checks are from the same reviewer."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": "r-0",
+      "from": "c-classic",
+      "to": "C-a0a56a1e77bf5298abe9f8d90e39f383",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Distinguishes the prediction from the octave lower limit.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-classic"
+      ]
+    },
+    {
+      "id": "r-1",
+      "from": "c-haar",
+      "to": "C-feafa37f18285dabb57b543c2ed24031",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Compares the unknown extremal slope with the proposed value.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-haar"
+      ]
+    },
+    {
+      "id": "r-2",
+      "from": "c-known",
+      "to": "c-haar",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "The two reductions use the same optimum.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-known"
+      ]
+    },
+    {
+      "id": "r-3",
+      "from": "c-finite",
+      "to": "c-known",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Completeness in the limit is compatible with strict loss at any one window.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-finite"
+      ]
+    },
+    {
+      "id": "r-4",
+      "from": "c-comparison",
+      "to": "c-known",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Use the reciprocal transfer for the certified slope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-comparison"
+      ]
+    },
+    {
+      "id": "r-5",
+      "from": "c-coeff",
+      "to": "c-replay",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The formal transcript identifies the exact export and toolchain.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-coeff"
+      ]
+    },
+    {
+      "id": "r-6",
+      "from": "c-converse",
+      "to": "c-replay",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The formal transcript identifies the exact export and toolchain.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-converse"
+      ]
+    },
+    {
+      "id": "r-7",
+      "from": "c-converse",
+      "to": "C-feafa37f18285dabb57b543c2ed24031",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Supplies the counting direction of sharpness.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-converse"
+      ]
+    },
+    {
+      "id": "r-8",
+      "from": "c-entropy",
+      "to": "c-replay",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The formal transcript identifies the exact export and toolchain.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-entropy"
+      ]
+    },
+    {
+      "id": "r-9",
+      "from": "c-entropy",
+      "to": "C-f84fdbf3749d5448854edaf7f72c6e6b",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "A local inequality required in the argument for the least cylinder density.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-entropy"
+      ]
+    },
+    {
+      "id": "r-10",
+      "from": "c-rare",
+      "to": "c-replay",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The formal transcript identifies the exact export and toolchain.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rare"
+      ]
+    },
+    {
+      "id": "r-11",
+      "from": "c-rare",
+      "to": "C-8e9ce3b134da58108397d7fdfa9ef258",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Allows using the full sample in the previous review.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-rare"
+      ]
+    },
+    {
+      "id": "r-12",
+      "from": "c-hit",
+      "to": "c-replay",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The formal transcript identifies the exact export and toolchain.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-hit"
+      ]
+    },
+    {
+      "id": "r-13",
+      "from": "c-hit",
+      "to": "C-a0a56a1e77bf5298abe9f8d90e39f383",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Tests the integer transfer for octaves on both clocks.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-hit"
+      ]
+    },
+    {
+      "id": "r-14",
+      "from": "c-slope",
+      "to": "C-feafa37f18285dabb57b543c2ed24031",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Use the reviewed sharp cost claim.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-slope"
+      ]
+    },
+    {
+      "id": "r-15",
+      "from": "c-slope",
+      "to": "c-comparison",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Prior slope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-slope"
+      ]
+    },
+    {
+      "id": "r-16",
+      "from": "c-slope",
+      "to": "c-coeff",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Evaluate the expressions.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-slope"
+      ]
+    },
+    {
+      "id": "r-17",
+      "from": "c-slope",
+      "to": "c-known",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identify the Haar optimum.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-slope"
+      ]
+    },
+    {
+      "id": "r-18",
+      "from": "c-change",
+      "to": "C-a0a56a1e77bf5298abe9f8d90e39f383",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Use the audited asymptotic transfer.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-change"
+      ]
+    },
+    {
+      "id": "r-19",
+      "from": "c-change",
+      "to": "c-slope",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Compare at matched slopes.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-change"
+      ]
+    },
+    {
+      "id": "r-20",
+      "from": "c-ordinary",
+      "to": "c-comparison",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Prior shortcut family.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-ordinary"
+      ]
+    },
+    {
+      "id": "r-21",
+      "from": "c-ordinary",
+      "to": "c-coeff",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Numerical clock expressions.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-ordinary"
+      ]
+    },
+    {
+      "id": "r-22",
+      "from": "c-ordinary",
+      "to": "C-a0a56a1e77bf5298abe9f8d90e39f383",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Downstream ordinary lower limit.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-ordinary"
+      ]
+    },
+    {
+      "id": "r-23",
+      "from": "c-counts",
+      "to": "c-comparison",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Matched old cutoff.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-counts"
+      ]
+    },
+    {
+      "id": "r-24",
+      "from": "c-counts",
+      "to": "c-coeff",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Power and coefficient bounds.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-counts"
+      ]
+    },
+    {
+      "id": "r-25",
+      "from": "c-counts",
+      "to": "C-1b800dccd5025db597964da7ebd94786",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "The count relies on a uniform supply of words.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-counts"
+      ]
+    },
+    {
+      "id": "r-26",
+      "from": "c-counts",
+      "to": "C-a0a56a1e77bf5298abe9f8d90e39f383",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Use the progression transfer of Speed §§1–3.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-counts"
+      ]
+    },
+    {
+      "id": "r-27",
+      "from": "c-interior",
+      "to": "c-coeff",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Checked 3/5 numerical margins.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-interior"
+      ]
+    },
+    {
+      "id": "r-28",
+      "from": "c-interior",
+      "to": "C-1b800dccd5025db597964da7ebd94786",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Use Hidden (1).",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-interior"
+      ]
+    },
+    {
+      "id": "r-29",
+      "from": "c-interior",
+      "to": "C-a0a56a1e77bf5298abe9f8d90e39f383",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Use the fixed class construction.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-interior"
+      ]
+    },
+    {
+      "id": "r-30",
+      "from": "c-scope",
+      "to": "c-known",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Identifies earlier reductions.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ]
+    },
+    {
+      "id": "r-31",
+      "from": "c-scope",
+      "to": "c-replay",
+      "type": "dependency",
+      "spec": "structural:strong:inward",
+      "reason": "Module scope.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ]
+    },
+    {
+      "id": "r-32",
+      "from": "c-scope",
+      "to": "C-1b800dccd5025db597964da7ebd94786",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Stronger claim still requiring machine verification.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ]
+    },
+    {
+      "id": "r-33",
+      "from": "c-scope",
+      "to": "C-f84fdbf3749d5448854edaf7f72c6e6b",
+      "type": "coupling",
+      "spec": "structural:moderate:balanced",
+      "reason": "Key unresolved formal step.",
+      "uncertainty": "medium",
+      "evidence_ids": [
+        "e-scope"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-next",
+      "question": "Can the finite entropy lemmas be lifted to a checked proof of the stationary and worst-cylinder limits required for the uniform list bound?",
+      "claim_ids": [
+        "c-entropy",
+        "c-rare",
+        "c-scope"
+      ]
+    }
+  ],
+  "handoff": {
+    "summary": "The audited argument would identify the Haar optimum with its first-moment ceiling and raise the located shortcut coefficient by a factor of 2.794. Nine Lean files pass replay. The stationary and worst-cylinder limits remain a mathematical argument.",
+    "no_claims_reason": null,
+    "suggested_follow_up": [
+      "Can the finite entropy lemmas be lifted to a checked proof of the stationary and worst-cylinder limits required for the uniform list bound?"
+    ]
+  },
+  "method_metadata": {
+    "base": "a7ddaf93ebda1ba2c8c9220927e4ea07d553ef8a",
+    "materials": {
+      "Hidden.md": {
+        "sha256": "3f03d7f88fa9d51ba3c163ae7011185c14eade4d3c42c5bfefb5c0e1284f9ade",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      },
+      "Speed.md": {
+        "sha256": "12e646f17e40855df6ea94dfb4b8c0dc8d81517e590b834482fbbc40c52bdbf4",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      },
+      "Sampling.md": {
+        "sha256": "f27deec5b8f1026494a2d1a8c5b87987059802422989e32aac01ae5584b81e82",
+        "run": "RUN-6669a76e1a0ee1c0436e2c56d36d9c5a"
+      },
+      "Growth.md": {
+        "sha256": "2ac882eb5021088a18d9b67311137ed2cc8bf5840d752cf0d472e0f79d5c70ba",
+        "run": "RUN-6669a76e1a0ee1c0436e2c56d36d9c5a"
+      },
+      "Hidden-replay.zip": {
+        "sha256": "61af1fd787e4e56fa9e0e7ab5b7fb5ee75180c77c8896df4b90e64965454b3d5",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      },
+      "Speed-replay.zip": {
+        "sha256": "2742c31cdbf87a09e17ced53fc75e611bda0d6732c04fe09247b074a2139a15d",
+        "run": "RUN-6aedb84f17a091d9fa147145a23604d8"
+      }
+    },
+    "review": "RUN-65b9df0f97120670c9ecf142072e80a9",
+    "design": "Keep the two clocks, logarithms, depth and quantifiers fixed. First compare original texts and exact substitutions. Next replay all available Lean roots related to Hidden and its cited arguments. Challenge the limiting proof boundary by checking for actual kernel theorems instead of relying on filenames. Independently extend verification to check real constants, finite implications and the passage to the two hitting clocks. Reject a claim of full verification if an essential link is only assumed or written. Allow bounded Lean batches (each at most 10 min, no concurrent research agents, streamed export). No truth probability follows from a planning score.\n",
+    "formal": {
+      "lean_dynamics": "4.37.1",
+      "problema": "652ce69c8d83720d1fc515d5e4fcf06de184697b",
+      "lean_math": "4.37.0",
+      "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+      "sha256": {
+        "Arrival.lean": "d240af9452b5d89b5e98f44ae3a3aecfe14c74df17f6b7f3ec527972186b3dfd",
+        "Converse.lean": "b46c9135ece357416a407078dd58e231f9b8cf338e8d3166935381865bb9f6ce",
+        "Gain.lean": "110952c0677c0f6d83775027219ca6b9138f23eba040349eceed48d46377670f",
+        "Growth.lean": "e0dcdd9cc85a6f4dcfd23a93ccf566eb231734e2822cc863de4dcbcfc58f67e7",
+        "Hidden.lean": "3f7d4b4fbf337a5a86a9f494dc141490cc5b14c924861e88360cc92e4b8d1dae",
+        "LogCert.lean": "3b247b754a7ea5fbd860281d857ee915dd73ac0570e5e9f6145cda6840bb1e6f",
+        "Rate.lean": "2bbca34ab7ff46a648845962634220060a2ae055d8edfb6c5df1c809b542791b",
+        "Route.lean": "5adea1d9922b7e6c032ce8171b17407f82a907972c1d0ba5c91c2a555fbae5eb",
+        "Tail.lean": "88389f51dd9196336407823ef582e90c0d29e7b34154e7700703c3ed00bb9728"
+      },
+      "added": {
+        "Arrival.lean": "import Growth\nimport Route\n\nnamespace Arrival\nopen Problema.Collatz Problema.Delayed Growth\n\ndef First (f : Nat → Nat → Nat) (x t : Nat) : Prop :=\n  f x t = 1 ∧ ∀ i, i < t → f x i ≠ 1\n\ntheorem ordinaryRestart (x t d : Nat) : orbit x (t+d) = orbit (orbit x t) d := by\n  induction d with\n  | zero => rfl\n  | succ d ih => rw [Nat.add_succ,orbit,ih];rfl\n\ntheorem ordinaryHalves (z i : Nat) : orbit (2^i*z) i = z := by\n  induction i with\n  | zero => simp [orbit]\n  | succ i ih =>\n    rw [Nat.pow_succ',Nat.mul_assoc,Nat.add_comm i 1,ordinaryRestart]\n    have h (u : Nat) : orbit (2*u) 1=u := by simp [orbit,step]\n    rw [h,ih]\n\ntheorem throughFive (x t : Nat) (h : run x t=5) : First run x (t+4) := by\n  constructor\n  · rw [restart,h]; decide\n  intro i hi he\n  by_cases a : i ≤ t\n  · obtain ⟨j,rfl⟩ := Nat.exists_eq_add_of_le a\n    rw [restart,he] at h\n    have q : ∀ d, run 1 d=1 ∨ run 1 d=2 := by\n      intro d\n      induction d with\n      | zero => exact Or.inl rfl\n      | succ d ih => rw [run]; rcases ih with g|g <;> rw [g] <;> decide\n    specialize q j\n    omega\n  · obtain ⟨j,rfl⟩ := Nat.exists_eq_add_of_le (Nat.le_of_not_ge a)\n    rw [restart,h] at he\n    have c : j=1 ∨ j=2 ∨ j=3 := by omega\n    rcases c with rfl|rfl|rfl <;> revert he <;> decide\n\ntheorem throughFiveOrd (x t : Nat) (h : orbit x t=5) : First orbit x (t+5) := by\n  constructor\n  · rw [ordinaryRestart,h]; decide\n  intro i hi he\n  by_cases a : i ≤ t\n  · obtain ⟨j,rfl⟩ := Nat.exists_eq_add_of_le a\n    rw [ordinaryRestart,he] at h\n    have q : ∀ d, orbit 1 d=1 ∨ orbit 1 d=2 ∨ orbit 1 d=4 := by\n      intro d\n      induction d with\n      | zero => exact Or.inl rfl\n      | succ d ih => rw [orbit]; rcases ih with g|g|g <;> rw [g] <;> decide\n    specialize q j\n    omega\n  · obtain ⟨j,rfl⟩ := Nat.exists_eq_add_of_le (Nat.le_of_not_ge a)\n    rw [ordinaryRestart,h] at he\n    have c : j=1 ∨ j=2 ∨ j=3 ∨ j=4 := by omega\n    rcases c with rfl|rfl|rfl|rfl <;> revert he <;> decide\n\ntheorem pad {w z} (p : Path 5 w z) (i : Nat) :\n    First run (2^i*z) (i+clock w+4) ∧\n    First orbit (2^i*z) (i+(clock w+w.length)+5) := by\n  obtain ⟨a,b⟩ := Growth.replay p\n  constructor\n  · apply throughFive; rw [restart,Route.halves,a]\n  · apply throughFiveOrd; rw [ordinaryRestart,ordinaryHalves,b]\n\ntheorem distinct {w v z y i j} (p : Path 5 w z) (q : Path 5 v y)\n    (len : w.length=v.length) (eq : 2^i*z=2^j*y) : w=v ∧ i=j := by\n  obtain ⟨ii,zz⟩ := peel (pathOdd p (by decide)) (pathOdd q (by decide)) eq\n  subst y\n  exact ⟨unique (by decide) p q len,ii⟩\n\ntheorem sourceBound {w z} (p : Path 5 w z) : 3^w.length*z ≤ 2^clock w*5 := by\n  rw [formula p]; omega\n\ntheorem octave (X z : Nat) (lo : 0<z) (hi : z≤X) :\n    ∃ i : Nat, X ≤ 2^i*z ∧ 2^i*z < 2*X := by\n  suffices ∀ n : Nat, X ≤ 2^n*z → ∃ i : Nat, X ≤ 2^i*z ∧ 2^i*z < 2*X by\n    apply this X\n    exact Nat.le_trans (Nat.le_of_lt (Nat.lt_two_pow_self (n:=X))) (Nat.le_mul_of_pos_right _ lo)\n  intro n\n  induction n with\n  | zero =>\n    intro h; refine ⟨0,h,?_⟩; simp; omega\n  | succ n ih =>\n    intro h\n    by_cases c : X ≤ 2^n*z\n    · exact ih c\n    · refine ⟨n+1,h,?_⟩;rw [Nat.pow_succ',Nat.mul_assoc];omega\n\ntheorem hitInOctave {w z X} (p : Path 5 w z) (small : 2^clock w*5 ≤ 3^w.length*X) :\n    ∃ i : Nat, X ≤ 2^i*z ∧ 2^i*z < 2*X ∧ First run (2^i*z) (i+clock w+4) ∧\n     First orbit (2^i*z) (i+(clock w+w.length)+5) := by\n  have pos := pathOdd p (by decide)\n  have le := Nat.le_of_mul_le_mul_left (Nat.le_trans (sourceBound p) small) (Nat.pow_pos (by decide : 0<3))\n  obtain ⟨i,u,v⟩ := octave X z (by omega) le\n  exact ⟨i,u,v,pad p i⟩\n\ntheorem enter (x : Nat) (hx : x%3≠0) : ∃ e : Nat, 1 ≤ e ∧ e ≤ 6 ∧ (2^e*x)%9=4 := by\n  have aux : ∀ a : Fin 9, a.val%3≠0 → ∃ e : Fin 7, 1 ≤ e.val ∧ (2^e.val*a.val)%9=4 := by decide\n  obtain ⟨e,he,h⟩ := aux ⟨x%9,Nat.mod_lt _ (by decide)⟩ (by dsimp;omega)\n  exact ⟨e.val,he,by omega,by rw [Nat.mul_mod];simpa [Nat.mul_mod] using h⟩\n\n#print axioms hitInOctave\n#print axioms distinct\n#print axioms enter\nend Arrival\n",
+        "Converse.lean": "import Rate\nnamespace Converse\nopen Real Finset\nset_option maxHeartbeats 3000000\nabbrev Word (n b : ℕ) := Fin n → Fin b\ndef excess {n b : ℕ} (x : Word n b) := ∑ i, (x i).val\n\nlemma mass {p : ℝ} (a : 0 < p) (b : p < 1) (n B : ℕ) :\n    ∑ x : Word n B, p^n * (1-p)^excess x ≤ 1 := by\n  let f := fun (_ : Fin n) (i : Fin B) => p*(1-p)^i.val\n  have up : ∀ i, ∑ j, f i j ≤ 1 := by\n    intro i\n    unfold f\n    rw [← Finset.mul_sum, Fin.sum_univ_eq_sum_range (fun j => (1-p)^j) B]\n    have z := geom_sum_mul (1-p) B\n    have q := pow_nonneg (sub_nonneg.mpr b.le) B\n    linarith\n  have g : (∏ i, ∑ j, f i j) ≤ ∏ _i : Fin n, (1:ℝ) :=\n    Finset.prod_le_prod₀ (fun i _ => Finset.sum_nonneg fun j _ =>\n      mul_nonneg a.le (pow_nonneg (sub_nonneg.mpr b.le) _)) (fun i _ => up i)\n  rw [Fintype.prod_sum f, Finset.prod_const_one] at g\n  simpa only [f,Finset.prod_mul_distrib, Finset.prod_const, Finset.card_univ,\n    Fintype.card_fin, Finset.prod_pow_eq_pow_sum,excess] using g\n\ntheorem limit {p : ℝ} (a : 1/2 < p) (b : p < 1) (z : Coeff.surplus p = 0)\n    {n B E : ℕ} (S : Finset (Word n B)) (cover : 2*3^n ≤ 3*S.card)\n    (budget : ∀ x ∈ S, excess x ≤ E) :\n    (n:ℝ)/p - (n+E : ℝ) ≤ log (3/2) / (-log (1-p)) := by\n  have pp : 0 < p := by linarith\n  have qp : 0 < 1-p := by linarith\n  have ql : 1-p < 1 := by linarith\n  have bound : (2/3:ℝ)*3^n * (p^n*(1-p)^E) ≤ 1 := by\n    calc\n      _ ≤ (S.card:ℝ)*(p^n*(1-p)^E) := by\n        have h : (2:ℝ)*3^n ≤ 3*(S.card:ℝ) := by exact_mod_cast cover\n        exact mul_le_mul_of_nonneg_right (by linarith) (by positivity)\n      _ = ∑ _x ∈ S, p^n*(1-p)^E := by simp\n      _ ≤ ∑ x ∈ S, p^n*(1-p)^excess x := by\n        refine sum_le_sum fun x hx => mul_le_mul_of_nonneg_left ?_ (by positivity)\n        exact pow_le_pow_of_le_one qp.le ql.le (budget x hx)\n      _ ≤ ∑ x : Word n B, p^n*(1-p)^excess x := by\n        exact sum_le_sum_of_subset_of_nonneg (subset_univ S) (fun _ _ _ => by positivity)\n      _ ≤ 1 := mass pp b n B\n  have h := Real.log_le_log (by positivity) bound\n  rw [Real.log_mul (by positivity) (by positivity), Real.log_mul (by positivity) (by positivity),\n    Real.log_mul (by positivity) (by positivity), Real.log_pow, Real.log_pow, Real.log_pow,\n    Real.log_one, Real.log_div (by norm_num) (by norm_num)] at h\n  have nn := neg_pos.mpr (Real.log_neg qp ql)\n  rw [le_div_iff₀ nn, Real.log_div (by norm_num) (by norm_num)]\n  apply le_of_mul_le_mul_left _ pp\n  rw [sub_mul, mul_sub, ← mul_assoc, mul_div_cancel₀ _ pp.ne']\n  unfold Coeff.surplus at z\n  linarith only [mul_nonpos_of_nonneg_of_nonpos pp.le h, congrArg (fun y : ℝ => n*y) z]\n#print axioms limit\nend Converse\n\nnamespace Converse\nopen Real Finset\nset_option maxHeartbeats 3000000\n-- A common intercept per word suffices. No restriction on the terminal residue.\ntheorem cylinders {p : ℝ} (a : 1/2 < p) (b : p < 1) (z : Coeff.surplus p = 0)\n    (k B E : ℕ) (c : Word (k+1) B → ℕ)\n    (h : ∀ x : ℕ, x < 3^(k+1) → x % 3 ≠ 0 →\n      ∃ w : Word (k+1) B, excess w ≤ E ∧\n        2^(k+1+excess w)*x ≡ c w [MOD 3^(k+1)]) :\n    ((k+1:ℕ):ℝ)/p - (((k+1:ℕ):ℝ)+E) ≤ log (3/2) / (-log (1-p)) := by\n  let I := Fin (3^k) × Fin 2\n  let r : I → ℕ := fun i => 3*i.1.val + i.2.val + 1\n  have sm (i : I) : r i < 3^(k+1) := by\n    have := i.1.isLt\n    have := i.2.isLt\n    rw [pow_succ]\n    unfold r\n    omega\n  have co (i : I) : r i % 3 ≠ 0 := by\n    have := i.2.isLt\n    unfold r\n    omega\n  let w := fun i => (h (r i) (sm i) (co i)).choose\n  have hw (i : I) : excess (w i) ≤ E ∧\n      2^(k+1+excess (w i))*r i ≡ c (w i) [MOD 3^(k+1)] :=\n    (h (r i) (sm i) (co i)).choose_spec\n  have inj : Function.Injective w := by\n    intro i j eq\n    have hj := (hw j).2\n    rw [← eq] at hj\n    have cop : Nat.Coprime (3^(k+1)) (2^(k+1+excess (w i))) :=\n      ((show Nat.Coprime 3 2 by decide).pow_left _).pow_right _\n    have same := (Nat.ModEq.cancel_left_of_coprime cop ((hw i).2.trans hj.symm)).eq_of_lt_of_lt (sm i) (sm j)\n    unfold r at same\n    have li := i.2.isLt\n    have lj := j.2.isLt\n    exact Prod.ext (Fin.ext (by omega)) (Fin.ext (by omega))\n  apply limit a b z (univ.image w)\n  · rw [card_image_of_injective _ inj, card_univ]\n    simp only [I,Fintype.card_prod,Fintype.card_fin,pow_succ]\n    omega\n  · intro x hx\n    obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp hx\n    exact (hw i).1\n#print axioms cylinders\nend Converse\n",
+        "Gain.lean": "import LogCert\nnamespace Mixture\nopen Real Finset\nset_option maxHeartbeats 1500000\nnoncomputable def gap (x m : ℝ) := x*log x - x*log m + m-x\nlemma strict {x m : ℝ} (a : 0 ≤ x) (b : 0 < m) (d : x ≠ m) : 0 < gap x m := by\n  rcases a.eq_or_lt with h|h\n  · subst x; simpa [gap] using b\n  have t := log_lt_sub_one_of_pos (div_pos b h) (by\n    intro e\n    exact d (by simpa using ((div_eq_iff h.ne').mp e).symm))\n  rw [Real.log_div b.ne' h.ne'] at t\n  have s := mul_lt_mul_of_pos_left t h\n  rw [mul_sub, mul_sub, mul_div_cancel₀ _ h.ne'] at s\n  unfold gap\n  linarith\nvariable {ι β : Type} [Fintype ι] [Fintype β]\nnoncomputable def entropy (f : β → ℝ) := -∑ j, f j * log (f j)\nnoncomputable def mix (w : ι → ℝ) (r : ι → β → ℝ) (j : β) := ∑ i, w i * r i j\nlemma cost (w : ι → ℝ) (r : ι → β → ℝ) (hw : ∑ i, w i = 1) :\n    entropy (mix w r) - ∑ i, w i * entropy (r i) =\n    ∑ j, ∑ i, w i * gap (r i j) (mix w r j) := by\n  unfold entropy gap\n  simp only [mul_neg, Finset.mul_sum, Finset.sum_neg_distrib, sub_neg_eq_add]\n  rw [Finset.sum_comm (f := fun i j => w i * (r i j * log (r i j))), ← sum_neg_distrib, ← sum_add_distrib]\n  apply sum_congr rfl\n  intro j _\n  simp only [mul_sub,mul_add,sum_add_distrib,sum_sub_distrib,← mul_assoc, ← Finset.sum_mul,hw]\n  unfold mix\n  ring\n\ntheorem gain (w : ι → ℝ) (r : ι → β → ℝ)\n    (hw : ∑ i, w i = 1) (pos : ∀ i, 0 ≤ w i) (rows : ∀ i j, 0 ≤ r i j)\n    (dist : ∃ a b j, 0 < w a ∧ 0 < w b ∧ r a j ≠ r b j) :\n    ∑ i, w i * entropy (r i) < entropy (mix w r) := by\n  rw [← sub_pos, cost w r hw]\n  have low (i : ι) (j : β) : w i * r i j ≤ mix w r j :=\n    single_le_sum (f := fun a => w a * r a j)\n      (fun a _ => mul_nonneg (pos a) (rows a j)) (mem_univ i)\n  have nn (i : ι) (j : β) : 0 ≤ w i * gap (r i j) (mix w r j) := by\n    rcases (pos i).eq_or_lt with e|e\n    · simp [← e]\n    by_cases d : r i j = mix w r j\n    · simp [gap,d]\n    have pm : 0 < mix w r j := by\n      by_contra! h\n      have z := (mul_nonneg e.le (rows i j)).antisymm ((low i j).trans h)\n      have v := (mul_eq_zero.mp z.symm).resolve_left e.ne'\n      exact d (by linarith [low i j, z])\n    exact (mul_pos e (strict (rows i j) pm d)).le\n  obtain ⟨a,b,j,ha,hb,d⟩ := dist\n  have pm : 0 < mix w r j := by\n    rcases lt_or_gt_of_ne d with lt|lt\n    · exact lt_of_lt_of_le (mul_pos hb (lt_of_le_of_lt (rows a j) lt)) (low b j)\n    · exact lt_of_lt_of_le (mul_pos ha (lt_of_le_of_lt (rows b j) lt)) (low a j)\n  apply sum_pos' (fun t _ => sum_nonneg (fun i _ => nn i t))\n  refine ⟨j,mem_univ _,sum_pos' (fun i _ => nn i j) ?_⟩\n  by_cases e : r a j = mix w r j\n  · exact ⟨b,mem_univ _,mul_pos hb (strict (rows b j) pm (fun t => d (e.trans t.symm)))⟩\n  · exact ⟨a,mem_univ _,mul_pos ha (strict (rows a j) pm e)⟩\n\n#print axioms gain\nend Mixture\nnamespace Mixture\nopen Finset\nvariable {ι β : Type} [Fintype ι] [Fintype β]\ntheorem translates (w : ι → ℝ) (f : β → ℝ) (σ : ι → Equiv.Perm β)\n    (hw : ∑ i, w i = 1) (pos : ∀ i, 0 ≤ w i) (pf : ∀ j, 0 ≤ f j)\n    (dist : ∃ a b j, 0 < w a ∧ 0 < w b ∧ f (σ a j) ≠ f (σ b j)) :\n    entropy f < entropy (mix w (fun i j => f (σ i j))) := by\n  have g := gain w (fun i j => f (σ i j)) hw pos (fun _ _ => pf _) dist\n  have same (i : ι) : entropy (fun j => f (σ i j)) = entropy f := by\n    unfold entropy\n    rw [Equiv.sum_comp (σ i) (fun j => f j * Real.log (f j))]\n  simp_rw [same, ← Finset.sum_mul, hw, one_mul] at g\n  exact g\n#print axioms translates\nend Mixture\n",
+        "LogCert.lean": "import Mathlib.Analysis.SpecialFunctions.Log.Deriv\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Tactic.Ring\nimport Mathlib.Tactic.Positivity\nopen Real\nset_option maxHeartbeats 35000000\nset_option maxRecDepth 8192\nnamespace Coeff\n\ntheorem ln2 : 69314718055994530941 / 10^20 < log 2 ∧\n    log 2 < 69314718055994530942 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(1 / 3)) (by norm_num) (by norm_num) 25\n  have b := Real.log_div_le_sum_range_add (x:=(1 / 3)) (by norm_num) (by norm_num) 25\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem lnThreeHalves : 40546510810816438197 / 10^20 < log (3 / 2) ∧\n    log (3 / 2) < 40546510810816438198 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(1 / 5)) (by norm_num) (by norm_num) 17\n  have b := Real.log_div_le_sum_range_add (x:=(1 / 5)) (by norm_num) (by norm_num) 17\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem twiceLo : 19735756059883038292 / 10^20 < log (60908976792381867 / 50000000000000000) ∧\n    log (60908976792381867 / 50000000000000000) < 19735756059883038293 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(10908976792381867 / 110908976792381867)) (by norm_num) (by norm_num) 12\n  have b := Real.log_div_le_sum_range_add (x:=(10908976792381867 / 110908976792381867)) (by norm_num) (by norm_num) 12\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem tripleLo : 15933495782964475598 / 10^20 < log (117273069622854399 / 100000000000000000) ∧\n    log (117273069622854399 / 100000000000000000) < 15933495782964475599 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(17273069622854399 / 217273069622854399)) (by norm_num) (by norm_num) 11\n  have b := Real.log_div_le_sum_range_add (x:=(17273069622854399 / 217273069622854399)) (by norm_num) (by norm_num) 11\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem twiceHi : 19735756059883039934 / 10^20 < log (15227244198095467 / 12500000000000000) ∧\n    log (15227244198095467 / 12500000000000000) < 19735756059883039935 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(2727244198095467 / 27727244198095467)) (by norm_num) (by norm_num) 12\n  have b := Real.log_div_le_sum_range_add (x:=(2727244198095467 / 27727244198095467)) (by norm_num) (by norm_num) 12\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem tripleHi : 15933495782964473040 / 10^20 < log (29318267405713599 / 25000000000000000) ∧\n    log (29318267405713599 / 25000000000000000) < 15933495782964473041 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(4318267405713599 / 54318267405713599)) (by norm_num) (by norm_num) 11\n  have b := Real.log_div_le_sum_range_add (x:=(4318267405713599 / 54318267405713599)) (by norm_num) (by norm_num) 11\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem twiceEarlier : 13086684587068409207 / 10^20 < log (142477 / 125000) ∧\n    log (142477 / 125000) < 13086684587068409208 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(17477 / 267477)) (by norm_num) (by norm_num) 10\n  have b := Real.log_div_le_sum_range_add (x:=(17477 / 267477)) (by norm_num) (by norm_num) 10\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem tripleEarlier : 25485614897716937453 / 10^20 < log (322569 / 250000) ∧\n    log (322569 / 250000) < 25485614897716937454 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(72569 / 572569)) (by norm_num) (by norm_num) 13\n  have b := Real.log_div_le_sum_range_add (x:=(72569 / 572569)) (by norm_num) (by norm_num) 13\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem twiceInterior : 18232155679395462621 / 10^20 < log (6 / 5) ∧\n    log (6 / 5) < 18232155679395462622 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(1 / 11)) (by norm_num) (by norm_num) 11\n  have b := Real.log_div_le_sum_range_add (x:=(1 / 11)) (by norm_num) (by norm_num) 11\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\ntheorem tripleInterior : 18232155679395462621 / 10^20 < log (6 / 5) ∧\n    log (6 / 5) < 18232155679395462622 / 10^20 := by\n  have a := Real.sum_range_le_log_div (x:=(1 / 11)) (by norm_num) (by norm_num) 11\n  have b := Real.log_div_le_sum_range_add (x:=(1 / 11)) (by norm_num) (by norm_num) 11\n  norm_num [Finset.sum_range_succ] at a b\n  constructor <;> linarith\n\nend Coeff\n",
+        "Rate.lean": "import LogCert\nnamespace Coeff\nopen Real\nset_option maxHeartbeats 6000000\nset_option maxRecDepth 8192\nnoncomputable def surplus (p : ℝ) : ℝ :=\n  -p * log p - (1-p)*log (1-p) - p*log 3\nnoncomputable def discount (p : ℝ) : ℝ := log 2 - p*log 3\nnoncomputable def short (p : ℝ) := 1 / discount p\nnoncomputable def ordinary (p : ℝ) := (1+p) / discount p\nnoncomputable def countPower (p : ℝ) := surplus p / discount p\n\ntheorem ln3 :\n    109861228866810969138/10^20 < log 3 ∧ log 3 < 109861228866810969140/10^20 := by\n  have a := lnThreeHalves\n  rw [Real.log_div (by norm_num) (by norm_num)] at a\n  constructor <;> linarith [ln2.1, ln2.2,a.1,a.2]\n\ntheorem decreases {p q : ℝ} (a : 1/2 < p) (b : p < q) (c : q < 1) :\n    surplus q < surplus p := by\n  have pp : 0 < p := by linarith\n  have qp : 0 < q := by linarith\n  have pm : 0 < 1-p := by linarith\n  have qm : 0 < 1-q := by linarith\n  have tangent {x y : ℝ} (hx : 0 < x) (hy : 0 < y) :\n      y*(log x-log y) ≤ x-y := by\n    have e := Real.log_le_sub_one_of_pos (div_pos hx hy)\n    rw [Real.log_div hx.ne' hy.ne'] at e\n    calc\n      _ ≤ y*(x/y - 1) := mul_le_mul_of_nonneg_left e hy.le\n      _ = x-y := by field_simp\n  have h := Real.log_lt_log pm (show 1-p < p by linarith)\n  have f := mul_pos (sub_pos.mpr b) (show 0 < log p - log (1-p) + log 3 by\n    linarith [Real.log_pos (show (1:ℝ)<3 by norm_num)])\n  unfold surplus\n  linarith only [f,tangent pp qp,tangent pm qm]\n\ntheorem signForm {p : ℝ} (a : 0 < p) (b : p < 1) :\n    surplus p = -p * (log (2*p) - log 2) -\n    (1-p) * (log (3*(1-p)) - log 3) - p*log 3 := by\n  rw [Real.log_mul (by norm_num) a.ne', Real.log_mul (by norm_num) (by linarith)]\n  unfold surplus\n  ring\n\nnoncomputable abbrev lo : ℝ := 60908976792381867 / 10^17\nnoncomputable abbrev hi : ℝ := 60908976792381868 / 10^17\nnoncomputable abbrev old : ℝ := 569908 / 10^6\n\ntheorem loSign : 0 < surplus lo := by\n  rw [signForm (by norm_num [lo]) (by norm_num [lo])]\n  norm_num [lo]\n  linarith only [ln2.1,ln2.2,ln3.1,ln3.2,twiceLo.1,twiceLo.2,tripleLo.1,tripleLo.2]\n\ntheorem hiSign : surplus hi < 0 := by\n  rw [signForm (by norm_num [hi]) (by norm_num [hi])]\n  norm_num [hi]\n  linarith only [ln2.1,ln2.2,ln3.1,ln3.2,twiceHi.1,twiceHi.2,tripleHi.1,tripleHi.2]\n\ntheorem root : ∃! p : ℝ, 1/2 < p ∧ p < 1 ∧ surplus p = 0 := by\n  have cont : ContinuousOn surplus (Set.Icc lo hi) := by\n    intro x hx\n    obtain ⟨hl,hu⟩ := hx\n    have pl : x ≠ 0 := ne_of_gt (lt_of_lt_of_le (by norm_num [lo]) hl)\n    have pu : 1-x ≠ 0 := ne_of_gt (sub_pos.mpr (lt_of_le_of_lt hu (by norm_num [hi])))\n    unfold surplus\n    exact ((((continuousAt_id.neg.mul (Real.continuousAt_log pl)).sub\n        ((continuousAt_const.sub continuousAt_id).mul\n          ((Real.continuousAt_log pu).comp (continuousAt_const.sub continuousAt_id)))).sub\n          (continuousAt_id.mul continuousAt_const))).continuousWithinAt\n  obtain ⟨p,hp,hz⟩ := intermediate_value_Icc' (by norm_num [lo,hi]) cont\n    (show (0:ℝ) ∈ Set.Icc (surplus hi) (surplus lo) from ⟨hiSign.le,loSign.le⟩)\n  have a : 1/2 < p := lt_of_lt_of_le (by norm_num [lo]) hp.1\n  have b : p < 1 := lt_of_le_of_lt hp.2 (by norm_num [hi])\n  refine ⟨p,⟨a,b,hz⟩,?_⟩\n  rintro q ⟨qa,qb,qz⟩\n  rcases lt_trichotomy q p with h|h|h\n  · linarith [decreases qa h b]\n  · exact h\n  · linarith [decreases a h qb]\n\ntheorem bracket {p : ℝ} (a : 1/2 < p) (b : p < 1) (z : surplus p = 0) :\n    lo < p ∧ p < hi := by\n  constructor\n  · rcases lt_trichotomy p lo with h|h|h\n    · linarith [decreases a h (by norm_num [lo]), loSign]\n    · subst p; linarith [loSign]\n    · exact h\n  · rcases lt_trichotomy p hi with h|h|h\n    · exact h\n    · subst p; linarith [hiSign]\n    · linarith [decreases (by norm_num [hi]) h b,hiSign]\n\ntheorem certified {p : ℝ} (a : 1/2 < p) (b : p < 1) (z : surplus p = 0) :\n    164179412077248/10^14 < 1/p ∧ 1/p < 164179412077249/10^14 ∧\n    4167764765565/10^11 < short p ∧ short p < 4167764765566/10^11 ∧\n    6706307639384/10^11 < ordinary p ∧ ordinary p < 6706307639385/10^11 := by\n  obtain ⟨hl,hu⟩ := bracket a b z\n  have pos : 0 < p := by linarith\n  have m := mul_lt_mul_of_pos_right ln3.1 pos\n  have n := mul_lt_mul_of_pos_right ln3.2 pos\n  unfold hi at hu\n  unfold lo at hl\n  have pl := ln2.1\n  have pu := ln2.2\n  have dt : 0 < discount p := by unfold discount;linarith\n  unfold short ordinary\n  rw [lt_div_iff₀ pos,div_lt_iff₀ pos,lt_div_iff₀ dt,div_lt_iff₀ dt,\n      lt_div_iff₀ dt,div_lt_iff₀ dt]\n  unfold discount\n  refine ⟨?_,?_,?_,?_,?_,?_⟩ <;> linarith\n\ntheorem prior :\n    17546691746738/10^13 < 1/old ∧ 1/old < 17546691746739/10^13 ∧\n    1491663502526/10^11 < short old ∧ short old < 1491663502527/10^11 ∧\n    2341774465923/10^11 < ordinary old ∧ ordinary old < 2341774465924/10^11 ∧\n    8537/10000 < countPower old := by\n  have pd : 0 < discount old := by unfold discount old;linarith [ln2.1,ln3.2]\n  unfold short ordinary countPower\n  rw [lt_div_iff₀ pd,div_lt_iff₀ pd,lt_div_iff₀ pd,div_lt_iff₀ pd,lt_div_iff₀ pd,\n    signForm (by norm_num [old]) (by norm_num [old])]\n  norm_num [discount,old]\n  refine ⟨?_,?_,?_,?_,?_⟩ <;>\n    linarith only [ln2.1,ln2.2,ln3.1,ln3.2,twiceEarlier.1,twiceEarlier.2,tripleEarlier.1,tripleEarlier.2]\n\ntheorem interior :\n    29429/1000 < short (3/5) ∧ 47086/1000 < ordinary (3/5) ∧\n    4074/10000 < countPower (3/5) := by\n  have pd : 0 < discount (3/5) := by unfold discount;linarith [ln2.1,ln3.2]\n  unfold short ordinary countPower\n  rw [lt_div_iff₀ pd,lt_div_iff₀ pd,lt_div_iff₀ pd,signForm (by norm_num) (by norm_num)]\n  norm_num [discount]\n  refine ⟨?_,?_,?_⟩ <;>\n    linarith only [ln2.1,ln2.2,ln3.1,ln3.2,twiceInterior.1,twiceInterior.2,tripleInterior.1,tripleInterior.2]\n\n#print axioms root\n#print axioms certified\n#print axioms prior\n#print axioms interior\nend Coeff\n",
+        "Tail.lean": "import Gain\nnamespace Mixture\nopen Finset Real\nset_option maxHeartbeats 3000000\nvariable {β : Type} [Fintype β]\nomit [Fintype β] in\nlemma part (f : β → ℝ) (nn : ∀ i, 0 ≤ f i) (A : Finset β)\n    {K : ℝ} (pos : 1 ≤ K) (bound : A.card ≤ K) :\n    -(∑ i ∈ A, f i * log (f i)) ≤\n      (∑ i ∈ A, f i) * (log 2 + log K) + 1/2 - ∑ i ∈ A, f i := by\n  let m := (2*K)⁻¹\n  have kp : 0 < K := by linarith\n  have mp : 0 < m := by unfold m; positivity\n  have t : 0 ≤ ∑ i ∈ A, gap (f i) m := by\n    refine sum_nonneg fun i _ => ?_\n    by_cases h : f i = m\n    · simp [gap,h]\n    exact (strict (nn i) mp h).le\n  simp only [gap,sum_sub_distrib,sum_add_distrib,← sum_mul,sum_const,nsmul_eq_mul] at t\n  have u : (A.card:ℝ)*m ≤ 1/2 := calc\n    _ ≤ K*m := mul_le_mul_of_nonneg_right bound mp.le\n    _ = _ := by unfold m; field_simp\n  have lm : log m = -(log 2 + log K) := by\n    rw [show m = (2*K)⁻¹ from rfl,Real.log_inv,Real.log_mul (by norm_num) kp.ne']\n  rw [lm] at t\n  linarith\n\ntheorem rare [DecidableEq β] (f : β → ℝ) (nn : ∀ i, 0 ≤ f i) (mass : ∑ i, f i = 1)\n    (A : Finset β) {K N ε : ℝ}\n    (kg : 1 ≤ K) (ng : 1 ≤ N) (size : A.card ≤ K) (tot : Fintype.card β ≤ N)\n    (bad : (∑ i ∈ Aᶜ, f i) ≤ ε) :\n    entropy f ≤ log 2 + log K + ε * log N := by\n  have h := part f nn A kg size\n  have j := part f nn Aᶜ ng (le_trans (Nat.cast_le.mpr (card_le_univ Aᶜ)) tot)\n  have both := sum_add_sum_compl A f\n  rw [mass] at both\n  have us : (∑ i ∈ A, f i) ≤ 1 := by\n    linarith [show 0 ≤ ∑ i ∈ Aᶜ, f i from sum_nonneg (fun i _ => nn i)]\n  have q := mul_le_mul_of_nonneg_right us (Real.log_nonneg kg)\n  have r := mul_le_mul_of_nonneg_right bad (Real.log_nonneg ng)\n  unfold entropy\n  rw [← sum_add_sum_compl A]\n  have mm := congrArg (fun x : ℝ => x*log 2) both\n  linarith only [h,j,both,q,r,mm]\n#print axioms rare\nend Mixture\n"
+      },
+      "command": "#!/bin/bash\nset -euo pipefail\ncd \"$(dirname \"$0\")\"\n: \"${LEAN_BIN:?Lean 4.37.1 binary directory}\" \"${PROBLEMA:?Built Problema root}\"\n: \"${MATH_BIN:?Lean 4.37.0 binary directory}\" \"${MATH_PATH:?Built mathlib and dependency LEAN_PATH}\"\ncount=0\ncheck_module() {\n  local f=$1 names\n  echo \"Elaborating $f\"\n  lean -j3 -DwarningAsError=true -o \"$f.olean\" \"$f.lean\"\n  names=$(awk '/^namespace / {p=$2} /^(theorem|lemma) / {print p\".\"$2}' \"$f.lean\")\n  test -n \"$names\"\n  echo \"$names\"\n  count=$((count+$(echo \"$names\"|wc -l)))\n  leanexport \"$f\" -- $names | nanoda_bin nanoda.json\n}\nexport PATH=\"$LEAN_BIN:$PATH\"\nexport LEAN_PATH=\"$PROBLEMA/.lake/build/lib/lean:$PWD\"\nlean --version\nfor f in Hidden Growth Route Arrival; do check_module \"$f\";done\nexport PATH=\"$MATH_BIN:$PATH\"\nexport LEAN_PATH=\"$MATH_PATH:$PWD\"\nlean --version\nfor f in LogCert Rate Gain Tail Converse; do check_module \"$f\";done\necho \"Total explicit theorem and lemma roots $count\"\ntest \"$count\" = 60\n",
+      "config": {
+        "use_stdin": true,
+        "print_success_message": true,
+        "pp_to_stdout": true,
+        "nat_extension": true,
+        "string_extension": true,
+        "num_threads": 3,
+        "permitted_axioms": [
+          "Quot.sound",
+          "Classical.choice",
+          "propext"
+        ],
+        "unpermitted_axiom_hard_error": true
+      },
+      "receipt": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)\nElaborating Hidden\n'Hidden.addition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Hidden.inject' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Hidden.combine' depends on axioms: [propext, Classical.choice, Quot.sound]\nHidden.step\nHidden.compose\nHidden.three\nHidden.distinct\nHidden.inject\nHidden.addition\nHidden.combine\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 3432 declarations with no errors\nElaborating Growth\n'Growth.inject' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth.formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth.replay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\nGrowth.peel\nGrowth.oddB\nGrowth.inject\nGrowth.formula\nGrowth.one\nGrowth.ticksEq\nGrowth.both\nGrowth.replay\nGrowth.pathOdd\nGrowth.unique\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 1730 declarations with no errors\nElaborating Route\n'Route.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.back' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.replay' depends on axioms: [propext, Classical.choice, Quot.sound]\nRoute.costBound\nRoute.halves\nRoute.back\nRoute.replay\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 1870 declarations with no errors\nElaborating Arrival\n'Arrival.hitInOctave' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Arrival.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Arrival.enter' depends on axioms: [propext, Classical.choice, Quot.sound]\nArrival.ordinaryRestart\nArrival.ordinaryHalves\nArrival.throughFive\nArrival.throughFiveOrd\nArrival.pad\nArrival.distinct\nArrival.sourceBound\nArrival.octave\nArrival.hitInOctave\nArrival.enter\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 1824 declarations with no errors\nLean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)\nElaborating LogCert\nCoeff.ln2\nCoeff.lnThreeHalves\nCoeff.twiceLo\nCoeff.tripleLo\nCoeff.twiceHi\nCoeff.tripleHi\nCoeff.twiceEarlier\nCoeff.tripleEarlier\nCoeff.twiceInterior\nCoeff.tripleInterior\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 28471 declarations with no errors\nElaborating Rate\n'Coeff.root' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Coeff.certified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Coeff.prior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Coeff.interior' depends on axioms: [propext, Classical.choice, Quot.sound]\nCoeff.ln3\nCoeff.decreases\nCoeff.signForm\nCoeff.loSign\nCoeff.hiSign\nCoeff.root\nCoeff.bracket\nCoeff.certified\nCoeff.prior\nCoeff.interior\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 28534 declarations with no errors\nElaborating Gain\n'Mixture.gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixture.translates' depends on axioms: [propext, Classical.choice, Quot.sound]\nMixture.strict\nMixture.cost\nMixture.gain\nMixture.translates\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 17195 declarations with no errors\nElaborating Tail\n'Mixture.rare' depends on axioms: [propext, Classical.choice, Quot.sound]\nMixture.part\nMixture.rare\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 17243 declarations with no errors\nElaborating Converse\n'Converse.limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Converse.cylinders' depends on axioms: [propext, Classical.choice, Quot.sound]\nConverse.mass\nConverse.limit\nConverse.cylinders\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 17453 declarations with no errors\nTotal explicit theorem and lemma roots 60\n"
+    },
+    "planning": [
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "comparator": 0.25,
+            "clock": 0.25,
+            "limit": 0.25,
+            "survives": 0.25
+          },
+          "cost_unit": "audit block",
+          "tests": {
+            "matching": {
+              "cost": 1.0,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "clock": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "limit": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "dynamics": {
+              "cost": 1.2,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "clock": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "limit": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "proofScope": {
+              "cost": 1.3,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "clock": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "limit": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "arithmetic": {
+              "cost": 1.4,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.45,
+                  "clean": 0.55
+                },
+                "clock": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "limit": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "comparator": 0.25,
+              "clock": 0.25,
+              "limit": 0.25,
+              "survives": 0.25
+            },
+            "posterior": {
+              "comparator": 0.25,
+              "clock": 0.25,
+              "limit": 0.25,
+              "survives": 0.25
+            },
+            "conflict": null,
+            "entropy_bits": 2.0,
+            "cost_unit": "audit block",
+            "history": [],
+            "ranking": [
+              {
+                "test": "matching",
+                "cost": 1.0,
+                "forecast": {
+                  "flag": 0.25375,
+                  "clean": 0.74625
+                },
+                "expected_bits": 0.6088108831340039,
+                "bits_per_cost": 0.6088108831340039
+              },
+              {
+                "test": "dynamics",
+                "cost": 1.2,
+                "forecast": {
+                  "flag": 0.25375,
+                  "clean": 0.74625
+                },
+                "expected_bits": 0.6088108831340039,
+                "bits_per_cost": 0.50734240261167
+              },
+              {
+                "test": "proofScope",
+                "cost": 1.3,
+                "forecast": {
+                  "flag": 0.25375,
+                  "clean": 0.74625
+                },
+                "expected_bits": 0.6088108831340039,
+                "bits_per_cost": 0.46831606394923375
+              },
+              {
+                "test": "arithmetic",
+                "cost": 1.4,
+                "forecast": {
+                  "flag": 0.13125,
+                  "clean": 0.86875
+                },
+                "expected_bits": 0.1861670640996482,
+                "bits_per_cost": 0.13297647435689158
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        },
+        "receipt_id": "sha256:1af1d180e602ea11daf6a0aeb32ae6059045adaeec2f7db8f5246aa512e605c1",
+        "purpose": "Design order only. Hypothetical costs and likelihoods under flat risk weights."
+      },
+      {
+        "request": {
+          "version": "milfoil/v1",
+          "operation": "investigate",
+          "prior": {
+            "comparator": 0.1,
+            "clock": 0.2,
+            "limit": 0.4,
+            "survives": 0.3
+          },
+          "cost_unit": "audit block",
+          "tests": {
+            "matching": {
+              "cost": 1.0,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "clock": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "limit": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "dynamics": {
+              "cost": 1.2,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "clock": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "limit": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "proofScope": {
+              "cost": 1.3,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "clock": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "limit": {
+                  "flag": 0.94,
+                  "clean": 0.06000000000000005
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            },
+            "arithmetic": {
+              "cost": 1.4,
+              "likelihoods": {
+                "comparator": {
+                  "flag": 0.45,
+                  "clean": 0.55
+                },
+                "clock": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "limit": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                },
+                "survives": {
+                  "flag": 0.025,
+                  "clean": 0.975
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "version": "milfoil/v1",
+          "ok": true,
+          "result": {
+            "prior": {
+              "comparator": 0.1,
+              "clock": 0.2,
+              "limit": 0.4,
+              "survives": 0.3
+            },
+            "posterior": {
+              "comparator": 0.1,
+              "clock": 0.2,
+              "limit": 0.4,
+              "survives": 0.3
+            },
+            "conflict": null,
+            "entropy_bits": 1.8464393446710154,
+            "cost_unit": "audit block",
+            "history": [],
+            "ranking": [
+              {
+                "test": "proofScope",
+                "cost": 1.3,
+                "forecast": {
+                  "flag": 0.391,
+                  "clean": 0.609
+                },
+                "expected_bits": 0.7332673258501632,
+                "bits_per_cost": 0.5640517891155101
+              },
+              {
+                "test": "dynamics",
+                "cost": 1.2,
+                "forecast": {
+                  "flag": 0.208,
+                  "clean": 0.792
+                },
+                "expected_bits": 0.5372246511574575,
+                "bits_per_cost": 0.4476872092978813
+              },
+              {
+                "test": "matching",
+                "cost": 1.0,
+                "forecast": {
+                  "flag": 0.1165,
+                  "clean": 0.8835
+                },
+                "expected_bits": 0.33467650080605904,
+                "bits_per_cost": 0.33467650080605904
+              },
+              {
+                "test": "arithmetic",
+                "cost": 1.4,
+                "forecast": {
+                  "flag": 0.0675,
+                  "clean": 0.9325
+                },
+                "expected_bits": 0.10545182724489727,
+                "bits_per_cost": 0.07532273374635519
+              }
+            ],
+            "assumption": "Test outcomes are independent conditional on the hypothesis."
+          }
+        },
+        "receipt_id": "sha256:98d50a3dd8e93042d72df601f35c0c37e29502472205aa7613be156d35dd70e9",
+        "purpose": "Design order only. Hypothetical costs and likelihoods under tilt risk weights."
+      }
+    ],
+    "decimal_check": "from decimal import Decimal as D, getcontext\ngetcontext().prec=60\nl2,l3=D(2).ln(),D(3).ln()\ndef surplus(p):return -p*p.ln()-(1-p)*(1-p).ln()-p*l3\ndef row(p):\n d=l2-p*l3\n return [p,1/p,1/p-l3/l2,1/d,(1+p)/d,surplus(p)/d]\na,b=D('.5'),D('.75')\nfor _ in range(168):\n m=(a+b)/2\n if surplus(m)>0:a=m\n else:b=m\nold=row(D('.569908'))\nnew=row(m)\nfor r in (old,new,row(D('.6')),row(D('.60908976')),[x-y for x,y in zip(new,old)],[100*(x/y-1) for x,y in zip(new,old)]):\n print('  '.join(f'{x:.15f}' for x in r))\n",
+    "decimal_results": "0.569908000000000  1.754669174673807  0.169706673952651  14.916635025260834  23.417744659237185  0.853722197260455\n0.609089767923819  1.641794120772480  0.056831620051324  41.677647655654403  67.063076393847629  -0.000000000000000\n0.600000000000000  1.666666666666667  0.081704165945510  29.429242768582011  47.086788429731217  0.407427083446704\n0.609089760000000  1.641794142131038  0.056831641409882  41.677632534490479  67.063051732291477  0.000000509272356\n0.039181767923819  -0.112875053901327  -0.112875053901327  26.761012630393569  43.645331734610443  -0.853722197260455\n6.875104038514756  -6.432839621879726  -66.511853230250361  179.403817181788442  186.377178373556301  -100.000000000000000\n",
+    "inspected_hashes": {
+      "leen.pdf": "b74ef7880d36e7959b585b25c90ab4b7158e2bc0e5a13d596e4cc8ee76ef94af",
+      "catalog.tsv": "81a36782aa2dfcc419acac4264a79ce5f5ca0302db1fdd8359da6ffe36e273ef",
+      "127.html": "b9fb2238e5d7a8af19cf80cf8e304d1d83c246f824b823aa39998d760ee5089f",
+      "150.html": "53309e684f18aaea81f13c07a8fe8883451fddb4394e3bc43d9bb23fead6b218",
+      "154.html": "b65855df608dffc4c82dc1966d4607ebf3ddc7d1534401c633449beadf59de38",
+      "167.html": "45b14a279b38987e49c396ae8ca0d1c8f9660f4fec38579a4ce8084e2aa6ff25",
+      "229.html": "5949ed409a4e4fa3e23cf6f804bec132c78ee0d0082a99f61f30352ba5d2b89a",
+      "330.html": "339e751bcf9b1a21c6353aa6c3f02585c559e8771e30e355c333e942272be6dc",
+      "358.html": "dc711a0e17fe79f075007ea5e9644ad568bc6509425b62139bfdb113aa83416d",
+      "383.html": "7c84f9a026101af0edef3cf34ab1f77e82428c2ae26371a513c83acccb0951ce"
+    }
+  }
+}

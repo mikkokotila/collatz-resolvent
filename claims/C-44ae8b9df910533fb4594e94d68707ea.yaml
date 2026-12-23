@@ -1,0 +1,44 @@
+id: C-44ae8b9df910533fb4594e94d68707ea
+statement: Given a legal path from 5 to z with depth n and gap sum D and 5·2^D≤3^n
+  X, Arrival.hitInOctave puts 2^i z in [X,2X) with exact first-hit times i+D+4 on
+  the shortcut clock and i+D+n+5 on the ordinary clock. Distinct words of equal depth
+  give distinct padded inputs.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-df78c25ac9d15fd4a7574cdaf159b700
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary Collatz, inverse odd steps (2^g x−1)/3 with positive integer g and
+        ternary unit states. D is the sum of n gaps. Lower bounds for finite first
+        hits of 1 are per natural log of size.
+      - Positive integer octave scale and the Growth.Path convention. Availability
+        of these paths is an input.
+    observed: {}
+  outcome:
+    name: First hits from a path through five
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Given a legal path from 5 to z with depth n and gap sum D and 5·2^D≤3^n
+        X, Arrival.hitInOctave puts 2^i z in [X,2X) with exact first-hit times i+D+4
+        on the shortcut clock and i+D+n+5 on the ordinary clock. Distinct words of
+        equal depth give distinct padded inputs.
+  provenance:
+    evidence_ids:
+    - E-df78c25ac9d15fd4a7574cdaf159b700
+    source_ids:
+    - S-ac42c53c52515b31a64ab4b9d40aa92f
+    derivation:
+      kind: calculated
+      method: First hits from a path through five
+      inputs:
+      - Positive integer octave scale and the Growth.Path convention. Availability
+        of these paths is an input.
+edition:
+  submission_id: RUN-4c20495060deb7b7f7e848bf5b10f870
+  number: 1
