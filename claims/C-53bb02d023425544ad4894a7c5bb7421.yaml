@@ -1,0 +1,41 @@
+id: C-53bb02d023425544ad4894a7c5bb7421
+statement: Draw.universal gives, for every real r>1/p*, some L,D with D<rL such that
+  every x<3^(L+1) congruent to 1 modulo 3 admits L legal steps costing at most D and
+  ending congruent to 1 modulo 3.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0b7ea26ecdac541e895f54459460c004
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive inverse gaps g with 2^g x=1+3y between natural units modulo three,
+        allowing repeats. The cost c(n) is the smallest total budget covering all
+        starts for n steps. The number p* is the unique root of H₂(p)=p log₂3 in (1/2,1).
+        Forward times count steps until the first visit to 1, using natural logarithms.
+      - The length and budget may depend on r. Strict inequality forces L>0.
+    observed: {}
+  outcome:
+    name: All prices above the limiting floor
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Draw.universal gives, for every real r>1/p*, some L,D with D<rL such that
+        every x<3^(L+1) congruent to 1 modulo 3 admits L legal steps costing at most
+        D and ending congruent to 1 modulo 3.
+  provenance:
+    evidence_ids:
+    - E-0b7ea26ecdac541e895f54459460c004
+    source_ids:
+    - S-2f8fbaa1f0065df68fec86ba0ad674cf
+    derivation:
+      kind: calculated
+      method: All prices above the limiting floor
+      inputs:
+      - The length and budget may depend on r. Strict inequality forces L>0.
+edition:
+  submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+  number: 1

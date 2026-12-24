@@ -1,0 +1,44 @@
+id: C-56deecbd06f650f8ae5ba49052dd7c57
+statement: For a plan as in Draw.cheap with positive L,C and 0<u<1, a bounded-above
+  cost at most v near the uniform L-trit marginal has total expected cost below r(n+1)
+  for U-almost all n, for every r>v and every sequence of starting distributions p(n).
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2495e3b4b74254c58a095d0217fe78c4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive inverse gaps g with 2^g x=1+3y between natural units modulo three,
+        allowing repeats. The cost c(n) is the smallest total budget covering all
+        starts for n steps. The number p* is the unique root of H₂(p)=p log₂3 in (1/2,1).
+        Forward times count steps until the first visit to 1, using natural logarithms.
+      - The neighbourhood bound holds for every distribution with that marginal. The
+        price bound concerns the sum over times 0 through n.
+    observed: {}
+  outcome:
+    name: A starting distribution may change with the horizon
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a plan as in Draw.cheap with positive L,C and 0<u<1, a bounded-above
+        cost at most v near the uniform L-trit marginal has total expected cost below
+        r(n+1) for U-almost all n, for every r>v and every sequence of starting distributions
+        p(n).
+  provenance:
+    evidence_ids:
+    - E-2495e3b4b74254c58a095d0217fe78c4
+    source_ids:
+    - S-2f8fbaa1f0065df68fec86ba0ad674cf
+    derivation:
+      kind: calculated
+      method: A starting distribution may change with the horizon
+      inputs:
+      - The neighbourhood bound holds for every distribution with that marginal. The
+        price bound concerns the sum over times 0 through n.
+edition:
+  submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+  number: 1

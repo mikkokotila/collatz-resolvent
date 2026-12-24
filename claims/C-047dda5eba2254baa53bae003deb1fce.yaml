@@ -1,0 +1,39 @@
+id: C-047dda5eba2254baa53bae003deb1fce
+statement: Amano’s October 2021 report gives the shortcut coefficient 2/ln(4/3), about
+  6.9521, infinitely often, using 19,065,883,794 critical paths.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6ebdb26d46ae5be0b5c47c3fe9d1f95c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive inverse gaps g with 2^g x=1+3y between natural units modulo three,
+        allowing repeats. The cost c(n) is the smallest total budget covering all
+        starts for n steps. The number p* is the unique root of H₂(p)=p log₂3 in (1/2,1).
+        Forward times count steps until the first visit to 1, using natural logarithms.
+      - Shortcut clock. This is an infinitely-often assertion.
+    observed: {}
+  outcome:
+    name: Amano’s intermediate bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Amano’s October 2021 report gives the shortcut coefficient 2/ln(4/3),
+        about 6.9521, infinitely often, using 19,065,883,794 critical paths.
+  provenance:
+    evidence_ids:
+    - E-6ebdb26d46ae5be0b5c47c3fe9d1f95c
+    source_ids:
+    - S-09eeed8b33c15f938cd0178c9b39f113
+    derivation:
+      kind: calculated
+      method: Amano’s intermediate bound
+      inputs:
+      - Shortcut clock. This is an infinitely-often assertion.
+edition:
+  submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+  number: 1

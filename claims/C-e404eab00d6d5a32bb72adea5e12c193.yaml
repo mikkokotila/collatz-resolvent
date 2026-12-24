@@ -1,0 +1,43 @@
+id: C-e404eab00d6d5a32bb72adea5e12c193
+statement: If binom(m,i)>3^(i+2) and m+3<r(i+2), arbitrarily long schedules of length
+  L give each starting residue 1 modulo 3 a legal sign-preserving path, with mean
+  cost below rL over uniform input digits.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9ecdc98f7b4451739a2ea5ae14ec8e7d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive inverse gaps g with 2^g x=1+3y between natural units modulo three,
+        allowing repeats. The cost c(n) is the smallest total budget covering all
+        starts for n steps. The number p* is the unique root of H₂(p)=p log₂3 in (1/2,1).
+        Forward times count steps until the first visit to 1, using natural logarithms.
+      - This is a common length and an average price, allowing different costs by
+        residue.
+    observed: {}
+  outcome:
+    name: Uniform input average
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If binom(m,i)>3^(i+2) and m+3<r(i+2), arbitrarily long schedules of length
+        L give each starting residue 1 modulo 3 a legal sign-preserving path, with
+        mean cost below rL over uniform input digits.
+  provenance:
+    evidence_ids:
+    - E-9ecdc98f7b4451739a2ea5ae14ec8e7d
+    source_ids:
+    - S-2f8fbaa1f0065df68fec86ba0ad674cf
+    derivation:
+      kind: calculated
+      method: Uniform input average
+      inputs:
+      - This is a common length and an average price, allowing different costs by
+        residue.
+edition:
+  submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+  number: 1

@@ -1,0 +1,41 @@
+id: C-bb1b3a1877b557508c14f642b659381b
+statement: Given a legal n-step inverse walk from 5 to z with cost D and 0<z≤X, some
+  i≥0 puts y=2^i z in [X,2X) with exact first-hit times i+D+4 and i+D+n+5 under the
+  shortcut and ordinary maps respectively.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9e88dd358b325dac8193b6f83d901b95
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive inverse gaps g with 2^g x=1+3y between natural units modulo three,
+        allowing repeats. The cost c(n) is the smallest total budget covering all
+        starts for n steps. The number p* is the unique root of H₂(p)=p log₂3 in (1/2,1).
+        Forward times count steps until the first visit to 1, using natural logarithms.
+      - The ordinary map counts 3x+1 and the next halving separately.
+    observed: {}
+  outcome:
+    name: First arrival through 5
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Given a legal n-step inverse walk from 5 to z with cost D and 0<z≤X, some
+        i≥0 puts y=2^i z in [X,2X) with exact first-hit times i+D+4 and i+D+n+5 under
+        the shortcut and ordinary maps respectively.
+  provenance:
+    evidence_ids:
+    - E-9e88dd358b325dac8193b6f83d901b95
+    source_ids:
+    - S-294e1cda269152a7bf96503dd260fa2c
+    derivation:
+      kind: calculated
+      method: First arrival through 5
+      inputs:
+      - The ordinary map counts 3x+1 and the next halving separately.
+edition:
+  submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+  number: 1

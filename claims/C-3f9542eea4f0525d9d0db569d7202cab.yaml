@@ -1,0 +1,45 @@
+id: C-3f9542eea4f0525d9d0db569d7202cab
+statement: For a faithful expansion with 0<ρ<1 and a uniform depth-N lower density
+  exp(−bN), the entropy of d endpoint trits conditional on duration at depth n is
+  at least (−ln cap−b)n+N ln ρ−ln(Cn+1) when d≥Cn. Here C is the long correction cost
+  and cap is max(3^(i+2)/R,1/2) for ordinary family size R.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3fb390777e275980a966f8dde54acf17
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive inverse gaps g with 2^g x=1+3y between natural units modulo three,
+        allowing repeats. The cost c(n) is the smallest total budget covering all
+        starts for n steps. The number p* is the unique root of H₂(p)=p log₂3 in (1/2,1).
+        Forward times count steps until the first visit to 1, using natural logarithms.
+      - Positive b,N. The conditional entropy is under the word posterior, for a fixed
+        sign-one input and suffix parameter.
+    observed: {}
+  outcome:
+    name: Digits retain information given duration
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a faithful expansion with 0<ρ<1 and a uniform depth-N lower density
+        exp(−bN), the entropy of d endpoint trits conditional on duration at depth
+        n is at least (−ln cap−b)n+N ln ρ−ln(Cn+1) when d≥Cn. Here C is the long correction
+        cost and cap is max(3^(i+2)/R,1/2) for ordinary family size R.
+  provenance:
+    evidence_ids:
+    - E-3fb390777e275980a966f8dde54acf17
+    source_ids:
+    - S-2f8fbaa1f0065df68fec86ba0ad674cf
+    derivation:
+      kind: calculated
+      method: Digits retain information given duration
+      inputs:
+      - Positive b,N. The conditional entropy is under the word posterior, for a fixed
+        sign-one input and suffix parameter.
+edition:
+  submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+  number: 1
