@@ -1,0 +1,44 @@
+id: C-4068e3afb4ee577b8ac3cf25cfdba709
+statement: Lean theorem Inverse.ceiling establishes without a window or density hypothesis
+  that the least budget c(n) covering every natural starting unit modulo three satisfies
+  c(n)/n → 1/p*. Here H₂(p*)=p* log₂3 and 1/2<p*<1.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-57e1d42f9a24588b93ca219c318ad566
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive inverse gaps g with 2^g x=1+3y between natural units modulo three,
+        allowing repeats. The cost c(n) is the smallest total budget covering all
+        starts for n steps. The number p* is the unique root of H₂(p)=p log₂3 in (1/2,1).
+        Forward times count steps until the first visit to 1, using natural logarithms.
+      - The denominator n counts inverse odd steps. The endpoint remains a unit. The
+        theorem is asymptotic.
+    observed: {}
+  outcome:
+    name: Unconditional theorem for natural units
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean theorem Inverse.ceiling establishes without a window or density hypothesis
+        that the least budget c(n) covering every natural starting unit modulo three
+        satisfies c(n)/n → 1/p*. Here H₂(p*)=p* log₂3 and 1/2<p*<1.
+  provenance:
+    evidence_ids:
+    - E-57e1d42f9a24588b93ca219c318ad566
+    source_ids:
+    - S-2f8fbaa1f0065df68fec86ba0ad674cf
+    - S-bd7fdc39cd3d5a2b92a410f01738060f
+    derivation:
+      kind: calculated
+      method: Unconditional theorem for natural units
+      inputs:
+      - The denominator n counts inverse odd steps. The endpoint remains a unit. The
+        theorem is asymptotic.
+edition:
+  submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+  number: 1

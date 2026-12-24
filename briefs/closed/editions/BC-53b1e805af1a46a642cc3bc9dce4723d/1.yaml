@@ -1,0 +1,878 @@
+schema_version: '1.3'
+id: BC-53b1e805af1a46a642cc3bc9dce4723d
+submission_id: RUN-53b1e805af1a46a642cc3bc9dce4723d
+input_method: source_material
+submission_sha256: 1dbaa57ba77fd5a3fa4ea0539d89b54814c561cbb72e7e5e793c219061385013
+completed_at: '2026-12-24T09:52:00.159471Z'
+claim_dispositions:
+- candidate_id: c-uniform
+  disposition: created
+  claim_id: C-48903dea01e2562bbd35af0abaff57bc
+  reason: Station.lean, Draw.uniform and Scale.lean, Draw.flat_scale. A persistent
+    deficit forces a linear gain exceeding the subadditive defect.
+- candidate_id: c-cheap
+  disposition: created
+  claim_id: C-56deecbd06f650f8ae5ba49052dd7c57
+  reason: Circuit.lean constructs the system and steady time averages. Price.lean
+    compares the cost to the entropy deficit.
+- candidate_id: c-average
+  disposition: created
+  claim_id: C-e404eab00d6d5a32bb72adea5e12c193
+  reason: MeanPrice.lean, Draw.good_schedule applies the public plan to point zero.
+    Routes.lean assigns paths to every input.
+- candidate_id: c-twins
+  disposition: created
+  claim_id: C-48ebd9441d4b507aa6a9dcb74ddccabc
+  reason: Twins.lean prepends distinct correction words. Each suffix input is a permutation
+    of the uniform remaining digits.
+- candidate_id: c-worst
+  disposition: created
+  claim_id: C-7b3040a95e1c5928a481ddcf26fb28c3
+  reason: Private.lean bounds the minimum by the expected journey bill. Attain.lean
+    uses Draw.worst and Draw.private_block with a point mass on a maximizing residue
+    chosen afresh at each length.
+- candidate_id: c-universal
+  disposition: created
+  claim_id: C-53bb02d023425544ad4894a7c5bb7421
+  reason: Attain.lean chooses an intermediate price and a long enough schedule to
+    absorb the fixed overhead from two initial steps.
+- candidate_id: c-ceiling
+  disposition: created
+  claim_id: C-4068e3afb4ee577b8ac3cf25cfdba709
+  reason: Attain.lean selects Coeff.root and applies the reverse direction of Inverse.exact_reduction
+    to Draw.universal. The printed theorem has no parameters.
+- candidate_id: c-scope
+  disposition: created
+  claim_id: C-237faf1317955182848d7b524ec0ce4e
+  reason: The theorem body in the signature receipt invokes Draw.universal. Neither
+    a multiplicity conclusion nor a statement about stopping times occurs in that
+    type.
+- candidate_id: c-barrier
+  disposition: created
+  claim_id: C-1c2d95848c6a5568b39b26e443abcfc7
+  reason: Branch.lean, Inverse.sharp_iff_no_barrier uses coherent bounded representatives.
+- candidate_id: c-typical
+  disposition: created
+  claim_id: C-f14b60ed2b9b53f18bc5b0f5660c575a
+  reason: Typical.lean, Inverse.typical_iff_mean and Prediction.lean, Inverse.typical_iff_bias
+    use uniform input averages. Each tolerance may use a different length.
+- candidate_id: c-failure
+  disposition: created
+  claim_id: C-afa97c819837518386c67296ce463125
+  reason: Carry.lean, Inverse.no_low_update. Two first histograms have residues 17
+    and 19. The second corrections give different counts at 6. The finite control
+    in collision.py checks m=28.
+- candidate_id: c-digits
+  disposition: created
+  claim_id: C-3f9542eea4f0525d9d0db569d7202cab
+  reason: Faithful.lean constructs the expansion. Projected.lean, Inverse.conditional_digits
+    uses equal-duration separation and bounds the entropy of the duration.
+- candidate_id: c-crowd
+  disposition: created
+  claim_id: C-8861e98beead5a1d90a36f8c1867581a
+  reason: Obstruction.lean, Inverse.flat_iff_not_crowded uses the bound from Amplify.lean
+    and a propagated density floor.
+- candidate_id: c-full
+  disposition: created
+  claim_id: C-7a7d780d0b61524283d66b7eb7a610ce
+  reason: Compared the original source bytes with the pinned handoff and every original
+    hash in the admitted run. Rebuilt with warnings as errors. The fresh log equals
+    the delivered log byte for byte, including the export stream digest.
+- candidate_id: c-direct
+  disposition: created
+  claim_id: C-d2a2e314db7a5d3394a5b7ffbef465e1
+  reason: A clean import of Attain verifies the target by assignment. A direct leanexport
+    Attain invocation fed the theorem closure to the checker without the supplied
+    stream inspector.
+- candidate_id: c-order
+  disposition: created
+  claim_id: C-386db3dabc205f06a2872b14ed7f6962
+  reason: Two investigative runs used equal and completion-weighted alternatives.
+    Each returned a ranking without conflict.
+- candidate_id: c-clocks
+  disposition: created
+  claim_id: C-bb1b3a1877b557508c14f642b659381b
+  reason: Clocks.lean, Octave.reverse, firstS, firstO and arrive. The forward orbit
+    of 1 cannot pass through 5.
+- candidate_id: c-depth
+  disposition: created
+  claim_id: C-4199a6f6752159d58f5e080c8e59c759
+  reason: Threshold.lean, Octave.chooseDepth. Round b ln(2X) upward and use the inverse
+    cost limit and the endpoint bound 3^n z≤5·2^D.
+- candidate_id: c-octave
+  disposition: created
+  claim_id: C-df5da9baa77659f4b2630fac696a28ea
+  reason: FirstHits.lean, Octave.first_hits uses Octave.parameters and times. Choose
+    b slightly below p*/(ln2−p* ln3) and r slightly above 1/p*.
+- candidate_id: c-numeric
+  disposition: created
+  claim_id: C-9cb974fdff3556f38c1c5d46ee6ce191
+  reason: FirstHits.lean, Octave.numerical specializes Octave.first_hits using Coeff.root
+    and Coeff.certified. Target.lean assigns the exact rational statement.
+- candidate_id: c-extended
+  disposition: created
+  claim_id: C-b724940c68405e9fab99d669d29147b7
+  reason: Checked exact type assignments and preserved the original 72 Lean module
+    files and the ordered 410 original export names. ReplayAll ran in a clean source
+    directory.
+- candidate_id: c-limits
+  disposition: created
+  claim_id: C-e1722ecb8d915c9faa9e3ba4e446dffe
+  reason: The types quantify a single natural witness per scale and no multiplicity
+    or congruence parameter. The original WindowConstruction remains a separate sufficient
+    hypothesis.
+- candidate_id: c-prediction
+  disposition: created
+  claim_id: C-66b1439750dc51219a976a0f38736f4d
+  reason: The stochastic-model comparison is historical. Octave.first_hits proves
+    the deterministic lower statement directly.
+- candidate_id: c-history
+  disposition: created
+  claim_id: C-047dda5eba2254baa53bae003deb1fce
+  reason: Amano, abstract and Theorem 1. This is a report of the result, without a
+    rerun of its enumeration.
+- candidate_id: c-population
+  disposition: created
+  claim_id: C-266ab882c27b5716be7d35114ddbdb69
+  reason: Read the W=22 report with paper 229, Theorem 1. The direct block theorem
+    supplies the uniform limiting quantifier independently.
+- candidate_id: c-design
+  disposition: created
+  claim_id: C-b652ad691c4d510096743f1d769fc5c8
+  reason: The two designs use the same test costs and different diagnostic priors.
+    Both checks ran.
+created:
+  claims:
+  - claims/C-047dda5eba2254baa53bae003deb1fce.yaml
+  - claims/C-1c2d95848c6a5568b39b26e443abcfc7.yaml
+  - claims/C-237faf1317955182848d7b524ec0ce4e.yaml
+  - claims/C-266ab882c27b5716be7d35114ddbdb69.yaml
+  - claims/C-386db3dabc205f06a2872b14ed7f6962.yaml
+  - claims/C-3f9542eea4f0525d9d0db569d7202cab.yaml
+  - claims/C-4068e3afb4ee577b8ac3cf25cfdba709.yaml
+  - claims/C-4199a6f6752159d58f5e080c8e59c759.yaml
+  - claims/C-48903dea01e2562bbd35af0abaff57bc.yaml
+  - claims/C-48ebd9441d4b507aa6a9dcb74ddccabc.yaml
+  - claims/C-53bb02d023425544ad4894a7c5bb7421.yaml
+  - claims/C-56deecbd06f650f8ae5ba49052dd7c57.yaml
+  - claims/C-66b1439750dc51219a976a0f38736f4d.yaml
+  - claims/C-7a7d780d0b61524283d66b7eb7a610ce.yaml
+  - claims/C-7b3040a95e1c5928a481ddcf26fb28c3.yaml
+  - claims/C-8861e98beead5a1d90a36f8c1867581a.yaml
+  - claims/C-9cb974fdff3556f38c1c5d46ee6ce191.yaml
+  - claims/C-afa97c819837518386c67296ce463125.yaml
+  - claims/C-b652ad691c4d510096743f1d769fc5c8.yaml
+  - claims/C-b724940c68405e9fab99d669d29147b7.yaml
+  - claims/C-bb1b3a1877b557508c14f642b659381b.yaml
+  - claims/C-d2a2e314db7a5d3394a5b7ffbef465e1.yaml
+  - claims/C-df5da9baa77659f4b2630fac696a28ea.yaml
+  - claims/C-e1722ecb8d915c9faa9e3ba4e446dffe.yaml
+  - claims/C-e404eab00d6d5a32bb72adea5e12c193.yaml
+  - claims/C-f14b60ed2b9b53f18bc5b0f5660c575a.yaml
+  evidence:
+  - evidence/E-0b7ea26ecdac541e895f54459460c004.yaml
+  - evidence/E-1c947b22ed4b51a0ae0adb1fdf6e8a19.yaml
+  - evidence/E-2495e3b4b74254c58a095d0217fe78c4.yaml
+  - evidence/E-254d3ed56ddf598ca1c6a86a205fc50b.yaml
+  - evidence/E-3dcf4ee93c0d53a9b0d611fac724ef66.yaml
+  - evidence/E-3fb390777e275980a966f8dde54acf17.yaml
+  - evidence/E-4d4d8b21b9b5572b9dd53f01fa09ed8c.yaml
+  - evidence/E-57e1d42f9a24588b93ca219c318ad566.yaml
+  - evidence/E-5abde2513f155938987e182990106b52.yaml
+  - evidence/E-6e514e63fdc9501e9b723d12144a97b0.yaml
+  - evidence/E-6ebdb26d46ae5be0b5c47c3fe9d1f95c.yaml
+  - evidence/E-7a2965ed71ce5d5dba682c95507f1585.yaml
+  - evidence/E-8e2ebfcedf505e47ae8476c950b70017.yaml
+  - evidence/E-9541e0c3ed9456348e1c45884221bf35.yaml
+  - evidence/E-9e88dd358b325dac8193b6f83d901b95.yaml
+  - evidence/E-9ecdc98f7b4451739a2ea5ae14ec8e7d.yaml
+  - evidence/E-a68d520e19c35c18a309e6a59365b84f.yaml
+  - evidence/E-acdf5513b47a5a6489b777223d00b5b4.yaml
+  - evidence/E-ae82adec87ef5ecc8fe73f1f72b56801.yaml
+  - evidence/E-b82057578f1256789205536137943ae8.yaml
+  - evidence/E-b8cbd4324fef59869b2b8a2a5c4d72e4.yaml
+  - evidence/E-c8b6c130e8745ade9846d336e1aa9a06.yaml
+  - evidence/E-c963eeb7013c52d18f47523621c56ca4.yaml
+  - evidence/E-d56b00e6d8b3527e8e6dc053e9371f58.yaml
+  - evidence/E-e38f40874c035a86a14133b58c2e0616.yaml
+  - evidence/E-e9bcfbda3b9c5271b92e664bf05ff6ff.yaml
+  sources:
+  - sources/S-09ba1bde13e2524ab86f9a2b2d4f3617.yaml
+  - sources/S-09eeed8b33c15f938cd0178c9b39f113.yaml
+  - sources/S-16a3a4e5a1d256c5a878228d5708d408.yaml
+  - sources/S-18986a03f5a75963aed664dbfea29745.yaml
+  - sources/S-21e6a2af24075d23a8f688303bf994de.yaml
+  - sources/S-294e1cda269152a7bf96503dd260fa2c.yaml
+  - sources/S-2ab10bfec2ce51a5bda651e433f644df.yaml
+  - sources/S-2f8fbaa1f0065df68fec86ba0ad674cf.yaml
+  - sources/S-54b0ee84eaf1554cab72cbd8d55361bc.yaml
+  - sources/S-59ac7346115d5e41badac2baa4e7e7a3.yaml
+  - sources/S-6409699200875731bd7a4b61febf5216.yaml
+  - sources/S-8289a3a35d0c50f4978fce668ae4aee8.yaml
+  - sources/S-b3c4f2f2d60156c99fcfcc49d8cf59a5.yaml
+  - sources/S-bd7fdc39cd3d5a2b92a410f01738060f.yaml
+  - sources/S-d0f8e26d078b58bdac13a0af33f03fc9.yaml
+  graph:
+  - graph/R-088104588c5554b893a21d5ad65ae570.yaml
+  - graph/R-0c5624676dff55fb978f4ae9daa58f7b.yaml
+  - graph/R-0fc9fb1e102455619d11da292211ce00.yaml
+  - graph/R-0ff5a01656c85c17abdf17cb85537506.yaml
+  - graph/R-1534983b8208512d9215aba777032e30.yaml
+  - graph/R-1f276435f1ed517291f48e3c28ec8e9e.yaml
+  - graph/R-225b1b451cf5599bb19803df3758d78f.yaml
+  - graph/R-27bb29320b725c0c9d68ef930e509fb2.yaml
+  - graph/R-32baf801feaa52018257b16a728bb585.yaml
+  - graph/R-335c449cfd0950abb0084a85ef0d216b.yaml
+  - graph/R-35130540c5ee537a9784383c723b9fbe.yaml
+  - graph/R-37d16ca1673f5059ba2f36c4e042169d.yaml
+  - graph/R-423977e072e95b288e1163419d50ce7c.yaml
+  - graph/R-47f3d41c85db5c1c98245024de3fd855.yaml
+  - graph/R-49b8addf003e549ebc907673a6f04439.yaml
+  - graph/R-4c3770fc10125c84b295c51540d9fed3.yaml
+  - graph/R-4f7b29bf94e05642ba1280d5024c2303.yaml
+  - graph/R-53d5f21391d05078996f2ddcaea5149f.yaml
+  - graph/R-55e5c3acb83f5b4ab7615a3ba2d8c7a0.yaml
+  - graph/R-58dd9dc3952c5bb595239f27f76b0f65.yaml
+  - graph/R-601cf91a08ef5a0f92eafac38b1e3160.yaml
+  - graph/R-6388d4f7fb9d5a99a7a5aff0758aefda.yaml
+  - graph/R-6a8a0f483e0550a69d7351b5dabd6f99.yaml
+  - graph/R-79324b5c3a6250109a28b73ca5312f13.yaml
+  - graph/R-8b0ff8f0586a5856ad9900ea10e99c85.yaml
+  - graph/R-91606e98800157adb5202536a21f97f9.yaml
+  - graph/R-96c816e04296555fbefdd174ac962fbf.yaml
+  - graph/R-978b5b2381095b2da345415d4bfe0c49.yaml
+  - graph/R-a0522a2e1bd055eb8fe0d4c0a6803c8e.yaml
+  - graph/R-ad268ba41010500ab8fee1aca8aa42fb.yaml
+  - graph/R-ae0dffceb180504b80554a9858c6077d.yaml
+  - graph/R-ae7bafc6984f5d0f9242e19111ea695a.yaml
+  - graph/R-b2dd30c88a995d3a80c8bb5905bf2fb0.yaml
+  - graph/R-b4864a33ea1c5b218ce95bfa1a3998bf.yaml
+  - graph/R-bbfe97e3ba645564a745f93c544cefe4.yaml
+  - graph/R-bf3b448cb8805b2684283024ce7eb25f.yaml
+  - graph/R-c28acbe03148512293e2ac4304b8f1dc.yaml
+  - graph/R-c913a8c9ebf352e3b1e537f446620e50.yaml
+  - graph/R-cc45552ce67e5aa3b751c82c29e489ed.yaml
+  - graph/R-d00d15b3e9f75cd6b09721e18a6e7c49.yaml
+  - graph/R-d627e01465725a60a1f085b255d39e5b.yaml
+  - graph/R-dcbcf46c2f405f379a28563551528f2f.yaml
+  - graph/R-df35293d8d8957e2b0adf6db14f90240.yaml
+  - graph/R-e2f7a6c4b17259989b5f82269036780c.yaml
+  - graph/R-e816de82e1bd5931b203fede809ab8b2.yaml
+  - graph/R-f30a8dddf4875028be572f0235c48d44.yaml
+  - graph/R-fc32b78643ec5316b9926f364ec68853.yaml
+  - graph/R-fc8a1dbbada75be38516a51996093a88.yaml
+  - graph/R-fc8bf8c709985bfea4007fed679b162c.yaml
+  questions:
+  - questions/Q-9661f802a4755500ba01d049dc931ebf.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-047dda5eba2254baa53bae003deb1fce.yaml
+- claims/C-1c2d95848c6a5568b39b26e443abcfc7.yaml
+- claims/C-237faf1317955182848d7b524ec0ce4e.yaml
+- claims/C-266ab882c27b5716be7d35114ddbdb69.yaml
+- claims/C-386db3dabc205f06a2872b14ed7f6962.yaml
+- claims/C-3f9542eea4f0525d9d0db569d7202cab.yaml
+- claims/C-4068e3afb4ee577b8ac3cf25cfdba709.yaml
+- claims/C-4199a6f6752159d58f5e080c8e59c759.yaml
+- claims/C-48903dea01e2562bbd35af0abaff57bc.yaml
+- claims/C-48ebd9441d4b507aa6a9dcb74ddccabc.yaml
+- claims/C-53bb02d023425544ad4894a7c5bb7421.yaml
+- claims/C-56deecbd06f650f8ae5ba49052dd7c57.yaml
+- claims/C-66b1439750dc51219a976a0f38736f4d.yaml
+- claims/C-7a7d780d0b61524283d66b7eb7a610ce.yaml
+- claims/C-7b3040a95e1c5928a481ddcf26fb28c3.yaml
+- claims/C-8861e98beead5a1d90a36f8c1867581a.yaml
+- claims/C-9cb974fdff3556f38c1c5d46ee6ce191.yaml
+- claims/C-afa97c819837518386c67296ce463125.yaml
+- claims/C-b652ad691c4d510096743f1d769fc5c8.yaml
+- claims/C-b724940c68405e9fab99d669d29147b7.yaml
+- claims/C-bb1b3a1877b557508c14f642b659381b.yaml
+- claims/C-d2a2e314db7a5d3394a5b7ffbef465e1.yaml
+- claims/C-df5da9baa77659f4b2630fac696a28ea.yaml
+- claims/C-e1722ecb8d915c9faa9e3ba4e446dffe.yaml
+- claims/C-e404eab00d6d5a32bb72adea5e12c193.yaml
+- claims/C-f14b60ed2b9b53f18bc5b0f5660c575a.yaml
+- evidence/E-0b7ea26ecdac541e895f54459460c004.yaml
+- evidence/E-1c947b22ed4b51a0ae0adb1fdf6e8a19.yaml
+- evidence/E-2495e3b4b74254c58a095d0217fe78c4.yaml
+- evidence/E-254d3ed56ddf598ca1c6a86a205fc50b.yaml
+- evidence/E-3dcf4ee93c0d53a9b0d611fac724ef66.yaml
+- evidence/E-3fb390777e275980a966f8dde54acf17.yaml
+- evidence/E-4d4d8b21b9b5572b9dd53f01fa09ed8c.yaml
+- evidence/E-57e1d42f9a24588b93ca219c318ad566.yaml
+- evidence/E-5abde2513f155938987e182990106b52.yaml
+- evidence/E-6e514e63fdc9501e9b723d12144a97b0.yaml
+- evidence/E-6ebdb26d46ae5be0b5c47c3fe9d1f95c.yaml
+- evidence/E-7a2965ed71ce5d5dba682c95507f1585.yaml
+- evidence/E-8e2ebfcedf505e47ae8476c950b70017.yaml
+- evidence/E-9541e0c3ed9456348e1c45884221bf35.yaml
+- evidence/E-9e88dd358b325dac8193b6f83d901b95.yaml
+- evidence/E-9ecdc98f7b4451739a2ea5ae14ec8e7d.yaml
+- evidence/E-a68d520e19c35c18a309e6a59365b84f.yaml
+- evidence/E-acdf5513b47a5a6489b777223d00b5b4.yaml
+- evidence/E-ae82adec87ef5ecc8fe73f1f72b56801.yaml
+- evidence/E-b82057578f1256789205536137943ae8.yaml
+- evidence/E-b8cbd4324fef59869b2b8a2a5c4d72e4.yaml
+- evidence/E-c8b6c130e8745ade9846d336e1aa9a06.yaml
+- evidence/E-c963eeb7013c52d18f47523621c56ca4.yaml
+- evidence/E-d56b00e6d8b3527e8e6dc053e9371f58.yaml
+- evidence/E-e38f40874c035a86a14133b58c2e0616.yaml
+- evidence/E-e9bcfbda3b9c5271b92e664bf05ff6ff.yaml
+- graph/R-088104588c5554b893a21d5ad65ae570.yaml
+- graph/R-0c5624676dff55fb978f4ae9daa58f7b.yaml
+- graph/R-0fc9fb1e102455619d11da292211ce00.yaml
+- graph/R-0ff5a01656c85c17abdf17cb85537506.yaml
+- graph/R-1534983b8208512d9215aba777032e30.yaml
+- graph/R-1f276435f1ed517291f48e3c28ec8e9e.yaml
+- graph/R-225b1b451cf5599bb19803df3758d78f.yaml
+- graph/R-27bb29320b725c0c9d68ef930e509fb2.yaml
+- graph/R-32baf801feaa52018257b16a728bb585.yaml
+- graph/R-335c449cfd0950abb0084a85ef0d216b.yaml
+- graph/R-35130540c5ee537a9784383c723b9fbe.yaml
+- graph/R-37d16ca1673f5059ba2f36c4e042169d.yaml
+- graph/R-423977e072e95b288e1163419d50ce7c.yaml
+- graph/R-47f3d41c85db5c1c98245024de3fd855.yaml
+- graph/R-49b8addf003e549ebc907673a6f04439.yaml
+- graph/R-4c3770fc10125c84b295c51540d9fed3.yaml
+- graph/R-4f7b29bf94e05642ba1280d5024c2303.yaml
+- graph/R-53d5f21391d05078996f2ddcaea5149f.yaml
+- graph/R-55e5c3acb83f5b4ab7615a3ba2d8c7a0.yaml
+- graph/R-58dd9dc3952c5bb595239f27f76b0f65.yaml
+- graph/R-601cf91a08ef5a0f92eafac38b1e3160.yaml
+- graph/R-6388d4f7fb9d5a99a7a5aff0758aefda.yaml
+- graph/R-6a8a0f483e0550a69d7351b5dabd6f99.yaml
+- graph/R-79324b5c3a6250109a28b73ca5312f13.yaml
+- graph/R-8b0ff8f0586a5856ad9900ea10e99c85.yaml
+- graph/R-91606e98800157adb5202536a21f97f9.yaml
+- graph/R-96c816e04296555fbefdd174ac962fbf.yaml
+- graph/R-978b5b2381095b2da345415d4bfe0c49.yaml
+- graph/R-a0522a2e1bd055eb8fe0d4c0a6803c8e.yaml
+- graph/R-ad268ba41010500ab8fee1aca8aa42fb.yaml
+- graph/R-ae0dffceb180504b80554a9858c6077d.yaml
+- graph/R-ae7bafc6984f5d0f9242e19111ea695a.yaml
+- graph/R-b2dd30c88a995d3a80c8bb5905bf2fb0.yaml
+- graph/R-b4864a33ea1c5b218ce95bfa1a3998bf.yaml
+- graph/R-bbfe97e3ba645564a745f93c544cefe4.yaml
+- graph/R-bf3b448cb8805b2684283024ce7eb25f.yaml
+- graph/R-c28acbe03148512293e2ac4304b8f1dc.yaml
+- graph/R-c913a8c9ebf352e3b1e537f446620e50.yaml
+- graph/R-cc45552ce67e5aa3b751c82c29e489ed.yaml
+- graph/R-d00d15b3e9f75cd6b09721e18a6e7c49.yaml
+- graph/R-d627e01465725a60a1f085b255d39e5b.yaml
+- graph/R-dcbcf46c2f405f379a28563551528f2f.yaml
+- graph/R-df35293d8d8957e2b0adf6db14f90240.yaml
+- graph/R-e2f7a6c4b17259989b5f82269036780c.yaml
+- graph/R-e816de82e1bd5931b203fede809ab8b2.yaml
+- graph/R-f30a8dddf4875028be572f0235c48d44.yaml
+- graph/R-fc32b78643ec5316b9926f364ec68853.yaml
+- graph/R-fc8a1dbbada75be38516a51996093a88.yaml
+- graph/R-fc8bf8c709985bfea4007fed679b162c.yaml
+- questions/Q-9661f802a4755500ba01d049dc931ebf.yaml
+- sources/S-09ba1bde13e2524ab86f9a2b2d4f3617.yaml
+- sources/S-09eeed8b33c15f938cd0178c9b39f113.yaml
+- sources/S-16a3a4e5a1d256c5a878228d5708d408.yaml
+- sources/S-18986a03f5a75963aed664dbfea29745.yaml
+- sources/S-21e6a2af24075d23a8f688303bf994de.yaml
+- sources/S-294e1cda269152a7bf96503dd260fa2c.yaml
+- sources/S-2ab10bfec2ce51a5bda651e433f644df.yaml
+- sources/S-2f8fbaa1f0065df68fec86ba0ad674cf.yaml
+- sources/S-54b0ee84eaf1554cab72cbd8d55361bc.yaml
+- sources/S-59ac7346115d5e41badac2baa4e7e7a3.yaml
+- sources/S-6409699200875731bd7a4b61febf5216.yaml
+- sources/S-8289a3a35d0c50f4978fce668ae4aee8.yaml
+- sources/S-b3c4f2f2d60156c99fcfcc49d8cf59a5.yaml
+- sources/S-bd7fdc39cd3d5a2b92a410f01738060f.yaml
+- sources/S-d0f8e26d078b58bdac13a0af33f03fc9.yaml
+connection_review:
+- considered_claim_ids:
+  - C-56deecbd06f650f8ae5ba49052dd7c57
+  - C-ae9518c03daf52d5905351786a51b0bd
+  - C-feba3896f1735d00bc04e4bde212e664
+  outcome: linked
+  reason: The public plan controls the average bill. Redistribution near the uniform
+    law pays the short cost. The correction rows supply legal fallback paths.
+  candidate_id: c-average
+- considered_claim_ids:
+  - C-4068e3afb4ee577b8ac3cf25cfdba709
+  outcome: linked
+  reason: The attained limit rules out a barrier in this criterion.
+  candidate_id: c-barrier
+- considered_claim_ids:
+  - C-53bb02d023425544ad4894a7c5bb7421
+  - C-b2976bbc8d955728badd927566749c59
+  - C-feafa37f18285dabb57b543c2ed24031
+  - C-a8c8cd907ec753ddabce577659f85b9e
+  - C-75ca2f6b4ba257fb94847db40d904ab0
+  outcome: linked
+  reason: Supplies the finite blocks at every real price required by the reduction.
+    Converts sign-preserving blocks to a limit for every natural unit. Independently
+    of the manuscript route, this formal proof addresses its inverse cost conclusion
+    for natural representatives. The calibrated numerical interval for the reciprocal
+    applies to the same unique root. The original formal audit stopped at a different
+    sufficient hypothesis.
+  candidate_id: c-ceiling
+- considered_claim_ids:
+  - C-48903dea01e2562bbd35af0abaff57bc
+  outcome: linked
+  reason: The entropy limit makes the neighbourhood comparison effective along U.
+  candidate_id: c-cheap
+- considered_claim_ids:
+  - C-44ae8b9df910533fb4594e94d68707ea
+  outcome: linked
+  reason: The new argument supplies the first-arrival and placement assertions for
+    both clocks.
+  candidate_id: c-clocks
+- considered_claim_ids:
+  - C-610466389d8353239570d3b819084fe5
+  outcome: linked
+  reason: Refines the density obstruction by counting small classes.
+  candidate_id: c-crowd
+- considered_claim_ids:
+  - C-4068e3afb4ee577b8ac3cf25cfdba709
+  outcome: linked
+  reason: The sharp uniform price supplies the path at this depth.
+  candidate_id: c-depth
+- considered_claim_ids:
+  - C-b724940c68405e9fab99d669d29147b7
+  outcome: linked
+  reason: The ordering applies to the two parts of this verification.
+  candidate_id: c-design
+- considered_claim_ids:
+  - C-370d3b14cb5a50cc8ee640714269e9cd
+  outcome: linked
+  reason: Equal-duration separation preserves entropy in the projected pair of duration
+    and digits.
+  candidate_id: c-digits
+- considered_claim_ids:
+  - C-7a7d780d0b61524283d66b7eb7a610ce
+  - C-4068e3afb4ee577b8ac3cf25cfdba709
+  outcome: linked
+  reason: The smaller export isolates the theorem from the combined root list. The
+    exact signature and body are printed in the separate receipt.
+  candidate_id: c-direct
+- considered_claim_ids:
+  - C-7a7d780d0b61524283d66b7eb7a610ce
+  - C-9cb974fdff3556f38c1c5d46ee6ce191
+  - C-df5da9baa77659f4b2630fac696a28ea
+  outcome: linked
+  reason: Rebuild includes every earlier module. The direct export includes the exact
+    rational assertion. The direct export includes the general result.
+  candidate_id: c-extended
+- considered_claim_ids:
+  - C-feba3896f1735d00bc04e4bde212e664
+  outcome: linked
+  reason: The failure involves successive uses of the same two-choice correction mechanism.
+  candidate_id: c-failure
+- considered_claim_ids:
+  - C-6756fa8562d552c18e2de1da1a9765db
+  outcome: linked
+  reason: This export extends the previous 41-module audit.
+  candidate_id: c-full
+- considered_claim_ids:
+  - C-89d1c280bfb158c8ac145ea7942fbecf
+  - C-3c4cee85669c5549a4d984539bb1f2ef
+  outcome: linked
+  reason: Intermediate benchmark after the Applegate and Lagarias bound. The later
+    octave count has stronger frequency quantifiers.
+  candidate_id: c-history
+- considered_claim_ids:
+  - C-9cb974fdff3556f38c1c5d46ee6ce191
+  - C-237faf1317955182848d7b524ec0ce4e
+  - C-530105b582c9533baeb078e7498d1be1
+  - C-92385551a61f561a9910b73e8aa3edb0
+  outcome: linked
+  reason: Single witness for both clocks. The new proof adds the first-hit statement
+    to the earlier scope. The proposed abundance estimate would need more. The earlier
+    audit addressed a different proof and smaller export.
+  candidate_id: c-limits
+- considered_claim_ids:
+  - C-df5da9baa77659f4b2630fac696a28ea
+  - C-a8c8cd907ec753ddabce577659f85b9e
+  outcome: linked
+  reason: The existence theorem applies below the two limiting constants. The numerical
+    inequalities hold at the same unique root.
+  candidate_id: c-numeric
+- considered_claim_ids:
+  - C-bb1b3a1877b557508c14f642b659381b
+  - C-4199a6f6752159d58f5e080c8e59c759
+  - C-49179c1d0c545c05827405fdee5510ff
+  outcome: linked
+  reason: Placement and both exact first visits. The chosen inverse depth supplies
+    the length. Gives existence directly for the earlier conditional benchmark without
+    importing the count argument.
+  candidate_id: c-octave
+- considered_claim_ids:
+  - C-d2a2e314db7a5d3394a5b7ffbef465e1
+  outcome: linked
+  reason: The order concerns the signature and replay checks used to assess the delivery.
+  candidate_id: c-order
+- considered_claim_ids:
+  - C-50add93670805566a19e25dd02109bda
+  - C-9b4dfa71bf825698802a8150e4236492
+  - C-4068e3afb4ee577b8ac3cf25cfdba709
+  outcome: linked
+  reason: The earlier numerical report. Identifies the separate bridge. The new proof
+    quantifies over every starting unit in its definition of cost.
+  candidate_id: c-population
+- considered_claim_ids:
+  - C-89d1c280bfb158c8ac145ea7942fbecf
+  - C-df5da9baa77659f4b2630fac696a28ea
+  outcome: linked
+  reason: Applegate and Lagarias discuss the heuristic value. The checked deterministic
+    quantifiers are explicit.
+  candidate_id: c-prediction
+- considered_claim_ids:
+  - C-4068e3afb4ee577b8ac3cf25cfdba709
+  - C-e8b2eb6cedaa537e80e546efc4be752c
+  - C-1b800dccd5025db597964da7ebd94786
+  outcome: linked
+  reason: The exported type fixes the scope of the unconditional result. The earlier
+    sufficient window construction is a different implication. A uniform word count
+    would say more about path multiplicities than the budget theorem.
+  candidate_id: c-scope
+- considered_claim_ids:
+  - C-feba3896f1735d00bc04e4bde212e664
+  outcome: linked
+  reason: Two legal initial choices of the same cost are available.
+  candidate_id: c-twins
+- considered_claim_ids:
+  - C-e338f31eead75b31b357528d6606a0e5
+  outcome: linked
+  reason: Both diagnostics use the earlier normalized distribution.
+  candidate_id: c-typical
+- considered_claim_ids: []
+  outcome: no_justified_connection
+  reason: Within this submission the other findings use separate premises. No evidential
+    reliance on a previous submission is required for this calculation.
+  candidate_id: c-uniform
+- considered_claim_ids:
+  - C-90568f553dc9589fa4ec41534e8d28e3
+  - C-e404eab00d6d5a32bb72adea5e12c193
+  - C-48ebd9441d4b507aa6a9dcb74ddccabc
+  - C-7b3040a95e1c5928a481ddcf26fb28c3
+  outcome: linked
+  reason: The intermediate price admits the required binomial surplus. The schedule
+    can be made arbitrarily long. The two distinct lifts cost a fixed overhead. The
+    private plan turns their mean toll into a common bound.
+  candidate_id: c-universal
+- considered_claim_ids:
+  - C-56deecbd06f650f8ae5ba49052dd7c57
+  outcome: linked
+  reason: The private plan permits a horizon-dependent worst input.
+  candidate_id: c-worst
+follow_up_gaps: []
+counts:
+  created_claims: 26
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 49
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: 4ee16651909e4d003fcc8a8fe6231ab6cee5e65e24ea4e8165f7cdb11c7ce48a
+model_decisions_sha256: 568dfba17347db1418d58be1b2a7733cb8a04f6af8af921c49d0c7398a85e8ac
+admission_decisions:
+  claims:
+    c-uniform:
+      action: accept
+      reason: Station.lean, Draw.uniform and Scale.lean, Draw.flat_scale. A persistent
+        deficit forces a linear gain exceeding the subadditive defect.
+    c-cheap:
+      action: accept
+      reason: Circuit.lean constructs the system and steady time averages. Price.lean
+        compares the cost to the entropy deficit.
+    c-average:
+      action: accept
+      reason: MeanPrice.lean, Draw.good_schedule applies the public plan to point
+        zero. Routes.lean assigns paths to every input.
+    c-twins:
+      action: accept
+      reason: Twins.lean prepends distinct correction words. Each suffix input is
+        a permutation of the uniform remaining digits.
+    c-worst:
+      action: accept
+      reason: Private.lean bounds the minimum by the expected journey bill. Attain.lean
+        uses Draw.worst and Draw.private_block with a point mass on a maximizing residue
+        chosen afresh at each length.
+    c-universal:
+      action: accept
+      reason: Attain.lean chooses an intermediate price and a long enough schedule
+        to absorb the fixed overhead from two initial steps.
+    c-ceiling:
+      action: accept
+      reason: Attain.lean selects Coeff.root and applies the reverse direction of
+        Inverse.exact_reduction to Draw.universal. The printed theorem has no parameters.
+    c-scope:
+      action: accept
+      reason: The theorem body in the signature receipt invokes Draw.universal. Neither
+        a multiplicity conclusion nor a statement about stopping times occurs in that
+        type.
+    c-barrier:
+      action: accept
+      reason: Branch.lean, Inverse.sharp_iff_no_barrier uses coherent bounded representatives.
+    c-typical:
+      action: accept
+      reason: Typical.lean, Inverse.typical_iff_mean and Prediction.lean, Inverse.typical_iff_bias
+        use uniform input averages. Each tolerance may use a different length.
+    c-failure:
+      action: accept
+      reason: Carry.lean, Inverse.no_low_update. Two first histograms have residues
+        17 and 19. The second corrections give different counts at 6. The finite control
+        in collision.py checks m=28.
+    c-digits:
+      action: accept
+      reason: Faithful.lean constructs the expansion. Projected.lean, Inverse.conditional_digits
+        uses equal-duration separation and bounds the entropy of the duration.
+    c-crowd:
+      action: accept
+      reason: Obstruction.lean, Inverse.flat_iff_not_crowded uses the bound from Amplify.lean
+        and a propagated density floor.
+    c-full:
+      action: accept
+      reason: Compared the original source bytes with the pinned handoff and every
+        original hash in the admitted run. Rebuilt with warnings as errors. The fresh
+        log equals the delivered log byte for byte, including the export stream digest.
+    c-direct:
+      action: accept
+      reason: A clean import of Attain verifies the target by assignment. A direct
+        leanexport Attain invocation fed the theorem closure to the checker without
+        the supplied stream inspector.
+    c-order:
+      action: accept
+      reason: Two investigative runs used equal and completion-weighted alternatives.
+        Each returned a ranking without conflict.
+    c-clocks:
+      action: accept
+      reason: Clocks.lean, Octave.reverse, firstS, firstO and arrive. The forward
+        orbit of 1 cannot pass through 5.
+    c-depth:
+      action: accept
+      reason: Threshold.lean, Octave.chooseDepth. Round b ln(2X) upward and use the
+        inverse cost limit and the endpoint bound 3^n z≤5·2^D.
+    c-octave:
+      action: accept
+      reason: FirstHits.lean, Octave.first_hits uses Octave.parameters and times.
+        Choose b slightly below p*/(ln2−p* ln3) and r slightly above 1/p*.
+    c-numeric:
+      action: accept
+      reason: FirstHits.lean, Octave.numerical specializes Octave.first_hits using
+        Coeff.root and Coeff.certified. Target.lean assigns the exact rational statement.
+    c-extended:
+      action: accept
+      reason: Checked exact type assignments and preserved the original 72 Lean module
+        files and the ordered 410 original export names. ReplayAll ran in a clean
+        source directory.
+    c-limits:
+      action: accept
+      reason: The types quantify a single natural witness per scale and no multiplicity
+        or congruence parameter. The original WindowConstruction remains a separate
+        sufficient hypothesis.
+    c-prediction:
+      action: accept
+      reason: The stochastic-model comparison is historical. Octave.first_hits proves
+        the deterministic lower statement directly.
+    c-history:
+      action: accept
+      reason: Amano, abstract and Theorem 1. This is a report of the result, without
+        a rerun of its enumeration.
+    c-population:
+      action: accept
+      reason: Read the W=22 report with paper 229, Theorem 1. The direct block theorem
+        supplies the uniform limiting quantifier independently.
+    c-design:
+      action: accept
+      reason: The two designs use the same test costs and different diagnostic priors.
+        Both checks ran.
+  connection_review:
+    c-uniform:
+      considered_claim_ids: []
+      outcome: no_justified_connection
+      reason: Within this submission the other findings use separate premises. No
+        evidential reliance on a previous submission is required for this calculation.
+    c-cheap:
+      considered_claim_ids:
+      - c-uniform
+      outcome: linked
+      reason: The entropy limit makes the neighbourhood comparison effective along
+        U.
+    c-average:
+      considered_claim_ids:
+      - c-cheap
+      - C-ae9518c03daf52d5905351786a51b0bd
+      - C-feba3896f1735d00bc04e4bde212e664
+      outcome: linked
+      reason: The public plan controls the average bill. Redistribution near the uniform
+        law pays the short cost. The correction rows supply legal fallback paths.
+    c-twins:
+      considered_claim_ids:
+      - C-feba3896f1735d00bc04e4bde212e664
+      outcome: linked
+      reason: Two legal initial choices of the same cost are available.
+    c-worst:
+      considered_claim_ids:
+      - c-cheap
+      outcome: linked
+      reason: The private plan permits a horizon-dependent worst input.
+    c-universal:
+      considered_claim_ids:
+      - C-90568f553dc9589fa4ec41534e8d28e3
+      - c-average
+      - c-twins
+      - c-worst
+      outcome: linked
+      reason: The intermediate price admits the required binomial surplus. The schedule
+        can be made arbitrarily long. The two distinct lifts cost a fixed overhead.
+        The private plan turns their mean toll into a common bound.
+    c-ceiling:
+      considered_claim_ids:
+      - c-universal
+      - C-b2976bbc8d955728badd927566749c59
+      - C-feafa37f18285dabb57b543c2ed24031
+      - C-a8c8cd907ec753ddabce577659f85b9e
+      - C-75ca2f6b4ba257fb94847db40d904ab0
+      outcome: linked
+      reason: Supplies the finite blocks at every real price required by the reduction.
+        Converts sign-preserving blocks to a limit for every natural unit. Independently
+        of the manuscript route, this formal proof addresses its inverse cost conclusion
+        for natural representatives. The calibrated numerical interval for the reciprocal
+        applies to the same unique root. The original formal audit stopped at a different
+        sufficient hypothesis.
+    c-scope:
+      considered_claim_ids:
+      - c-ceiling
+      - C-e8b2eb6cedaa537e80e546efc4be752c
+      - C-1b800dccd5025db597964da7ebd94786
+      outcome: linked
+      reason: The exported type fixes the scope of the unconditional result. The earlier
+        sufficient window construction is a different implication. A uniform word
+        count would say more about path multiplicities than the budget theorem.
+    c-barrier:
+      considered_claim_ids:
+      - c-ceiling
+      outcome: linked
+      reason: The attained limit rules out a barrier in this criterion.
+    c-typical:
+      considered_claim_ids:
+      - C-e338f31eead75b31b357528d6606a0e5
+      outcome: linked
+      reason: Both diagnostics use the earlier normalized distribution.
+    c-failure:
+      considered_claim_ids:
+      - C-feba3896f1735d00bc04e4bde212e664
+      outcome: linked
+      reason: The failure involves successive uses of the same two-choice correction
+        mechanism.
+    c-digits:
+      considered_claim_ids:
+      - C-370d3b14cb5a50cc8ee640714269e9cd
+      outcome: linked
+      reason: Equal-duration separation preserves entropy in the projected pair of
+        duration and digits.
+    c-crowd:
+      considered_claim_ids:
+      - C-610466389d8353239570d3b819084fe5
+      outcome: linked
+      reason: Refines the density obstruction by counting small classes.
+    c-full:
+      considered_claim_ids:
+      - C-6756fa8562d552c18e2de1da1a9765db
+      outcome: linked
+      reason: This export extends the previous 41-module audit.
+    c-direct:
+      considered_claim_ids:
+      - c-full
+      - c-ceiling
+      outcome: linked
+      reason: The smaller export isolates the theorem from the combined root list.
+        The exact signature and body are printed in the separate receipt.
+    c-order:
+      considered_claim_ids:
+      - c-direct
+      outcome: linked
+      reason: The order concerns the signature and replay checks used to assess the
+        delivery.
+    c-clocks:
+      considered_claim_ids:
+      - C-44ae8b9df910533fb4594e94d68707ea
+      outcome: linked
+      reason: The new argument supplies the first-arrival and placement assertions
+        for both clocks.
+    c-depth:
+      considered_claim_ids:
+      - c-ceiling
+      outcome: linked
+      reason: The sharp uniform price supplies the path at this depth.
+    c-octave:
+      considered_claim_ids:
+      - c-clocks
+      - c-depth
+      - C-49179c1d0c545c05827405fdee5510ff
+      outcome: linked
+      reason: Placement and both exact first visits. The chosen inverse depth supplies
+        the length. Gives existence directly for the earlier conditional benchmark
+        without importing the count argument.
+    c-numeric:
+      considered_claim_ids:
+      - c-octave
+      - C-a8c8cd907ec753ddabce577659f85b9e
+      outcome: linked
+      reason: The existence theorem applies below the two limiting constants. The
+        numerical inequalities hold at the same unique root.
+    c-extended:
+      considered_claim_ids:
+      - c-full
+      - c-numeric
+      - c-octave
+      outcome: linked
+      reason: Rebuild includes every earlier module. The direct export includes the
+        exact rational assertion. The direct export includes the general result.
+    c-limits:
+      considered_claim_ids:
+      - c-numeric
+      - c-scope
+      - C-530105b582c9533baeb078e7498d1be1
+      - C-92385551a61f561a9910b73e8aa3edb0
+      outcome: linked
+      reason: Single witness for both clocks. The new proof adds the first-hit statement
+        to the earlier scope. The proposed abundance estimate would need more. The
+        earlier audit addressed a different proof and smaller export.
+    c-prediction:
+      considered_claim_ids:
+      - C-89d1c280bfb158c8ac145ea7942fbecf
+      - c-octave
+      outcome: linked
+      reason: Applegate and Lagarias discuss the heuristic value. The checked deterministic
+        quantifiers are explicit.
+    c-history:
+      considered_claim_ids:
+      - C-89d1c280bfb158c8ac145ea7942fbecf
+      - C-3c4cee85669c5549a4d984539bb1f2ef
+      outcome: linked
+      reason: Intermediate benchmark after the Applegate and Lagarias bound. The later
+        octave count has stronger frequency quantifiers.
+    c-population:
+      considered_claim_ids:
+      - C-50add93670805566a19e25dd02109bda
+      - C-9b4dfa71bf825698802a8150e4236492
+      - c-ceiling
+      outcome: linked
+      reason: The earlier numerical report. Identifies the separate bridge. The new
+        proof quantifies over every starting unit in its definition of cost.
+    c-design:
+      considered_claim_ids:
+      - c-extended
+      outcome: linked
+      reason: The ordering applies to the two parts of this verification.
+  follow_up_gaps: []
+edition: 1
